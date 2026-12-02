@@ -1179,7 +1179,7 @@
       "Mono Reflection",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/EasternExorcist-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/EasternExorcist-Trainer-v1.zip",
     "description": "Mono metadata resolver enumerating CapacityProp and PlayerProperties directly without value scanning.",
     "description_vi": "Bộ phân giải metadata Mono liệt kê trực tiếp CapacityProp và PlayerProperties mà không cần quét giá trị.",
     "version": "v1.0.0",
@@ -1247,7 +1247,7 @@
       "Singleton Keeper",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Figment-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Figment-Trainer-v1.zip",
     "description": "Plug-and-play cheat table following PlayerManager and CameraManager singleton roots with a 3000ms scene-keeper.",
     "description_vi": "Bảng cheat cắm là chạy, bám theo gốc singleton của PlayerManager và CameraManager với bộ giữ cảnh 3000ms.",
     "version": "v1.0.0",
@@ -1305,7 +1305,7 @@
       "Animator Hook",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Figment2-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Figment2-Trainer-v1.zip",
     "description": "Custom resolver traversing non-standard 'Figment' assembly definitions, scaling root-motion Animator.speed.",
     "description_vi": "Bộ phân giải tùy chỉnh duyệt các định nghĩa assembly 'Figment' không chuẩn và nhân tốc độ Animator.speed của root-motion.",
     "version": "v1.0.0",
@@ -1371,7 +1371,7 @@
       "Pawn Reflection",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Jotun-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Jotun-Trainer-v1.zip",
     "description": "Direct reflection through PlayerHealthBar._pawn, giving unlimited god power charges and 10x attack multipliers.",
     "description_vi": "Reflection trực tiếp qua PlayerHealthBar._pawn, cho vô hạn lượt sức mạnh thần và hệ số tấn công x10.",
     "version": "v1.0.0",
@@ -1436,7 +1436,7 @@
       "VTable Hook",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Redacted-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Redacted-Trainer-v1.zip",
     "description": "Unreal Engine 4 shipping binary hook blocking player health decrements with player-vtable validation.",
     "description_vi": "Hook file thực thi shipping của Unreal Engine 4 chặn việc giảm máu của người chơi, có kiểm tra vtable của người chơi.",
     "version": "v1.2.1",
@@ -1492,7 +1492,7 @@
       "Singleton Keeper",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/RiverCityGirls-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/RiverCityGirls-Trainer-v1.zip",
     "description": "Tracks PlayerManager.s_instance and PlayerAttributes with persistent scene hooks and stat caps.",
     "description_vi": "Theo dõi PlayerManager.s_instance và PlayerAttributes bằng hook cảnh bền vững và giới hạn chỉ số.",
     "version": "v1.0.0",
@@ -1564,7 +1564,7 @@
       "Pointer Path",
       "Cheat Engine"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/ScourgeBringer-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/ScourgeBringer-Trainer-v1.zip",
     "description": "Direct module pointer path [[ScourgeBringer.exe+1F57F98]+8] anchored to player object; zero scripts needed.",
     "description_vi": "Đường dẫn con trỏ module trực tiếp [[ScourgeBringer.exe+1F57F98]+8] neo vào đối tượng người chơi, không cần script.",
     "version": "v1.0.0",
@@ -1628,7 +1628,7 @@
       "WebView2",
       "CDP Python"
     ],
-    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/SolCesto-Trainer-v1.zip",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SolCesto-Trainer-v1.zip",
     "description": "Direct WebSocket CDP bridge connecting to msedgewebview2.exe Web Worker runtime (workermain.js).",
     "description_vi": "Cầu nối WebSocket CDP trực tiếp tới runtime Web Worker (workermain.js) của msedgewebview2.exe.",
     "version": "v1.0.0",
