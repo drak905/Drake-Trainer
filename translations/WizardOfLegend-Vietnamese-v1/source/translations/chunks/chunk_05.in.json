@@ -1,0 +1,836 @@
+[
+ {
+  "id": 426,
+  "ctx": "skillsinfo VineDash.description",
+  "en": "Releases earthen drills that strike and slowly impale enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 427,
+  "ctx": "skillsinfo VineDash.empowered (+1 more)",
+  "en": "Drills gain an explosive finale!",
+  "phase": "B"
+ },
+ {
+  "id": 429,
+  "ctx": "skillsinfo PoisonDash.description",
+  "en": "Tear forward while throwing behind a toxic bomb that poisons foes!",
+  "phase": "B"
+ },
+ {
+  "id": 430,
+  "ctx": "skillsinfo PoisonDash.empowered",
+  "en": "Throw an extra toxic bomb forward!",
+  "phase": "B"
+ },
+ {
+  "id": 432,
+  "ctx": "skillsinfo VinePullDash.description",
+  "en": "Unleash a set of vines that pull nearby enemies close to you!",
+  "phase": "B"
+ },
+ {
+  "id": 433,
+  "ctx": "skillsinfo VinePullDash.empowered",
+  "en": "Pulled enemies are now poisoned and rooted!",
+  "phase": "B"
+ },
+ {
+  "id": 435,
+  "ctx": "skillsinfo UseEarthEnhance.description",
+  "en": "Generates a magnetic aura that causes basic arcana to hurl stone projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 436,
+  "ctx": "skillsinfo UseEarthEnhance.empowered",
+  "en": "Instantly explodes a ring of stones that briefly stuns enemies they strike!",
+  "phase": "B"
+ },
+ {
+  "id": 438,
+  "ctx": "skillsinfo UseShatterStone.description",
+  "en": "Strike a boulder to shatter it into a ring of shrapnel!",
+  "phase": "B"
+ },
+ {
+  "id": 439,
+  "ctx": "skillsinfo UseShatterStone.empowered",
+  "en": "Deals extra damage over a larger area!",
+  "phase": "B"
+ },
+ {
+  "id": 441,
+  "ctx": "skillsinfo UseEarthRebound.description",
+  "en": "Mark foes with a series of rocky strikes that explode as you leap back!",
+  "phase": "B"
+ },
+ {
+  "id": 442,
+  "ctx": "skillsinfo UseEarthRebound.empowered",
+  "en": "Adds an extra strike to the rhythm!",
+  "phase": "B"
+ },
+ {
+  "id": 444,
+  "ctx": "skillsinfo StalwartDefenders.description",
+  "en": "Designed by Virtuosos Shamrock63 and Slamuel, this arcana allows you to form a quartet of chess knights that leap to your defense!",
+  "phase": "B"
+ },
+ {
+  "id": 445,
+  "ctx": "skillsinfo StalwartDefenders.empowered",
+  "en": "Knights jump in place for a secondary shock after their initial leap!",
+  "phase": "B"
+ },
+ {
+  "id": 447,
+  "ctx": "skillsinfo SummonBoulderShield.description",
+  "en": "Form a protective ring of stone shields!",
+  "phase": "B"
+ },
+ {
+  "id": 448,
+  "ctx": "skillsinfo SummonBoulderShield.empowered",
+  "en": "Forms additional shields!",
+  "phase": "B"
+ },
+ {
+  "id": 450,
+  "ctx": "skillsinfo UseSpikeRing.description",
+  "en": "Pulverize the ground to drive cascading rings of earth spikes!",
+  "phase": "B"
+ },
+ {
+  "id": 451,
+  "ctx": "skillsinfo UseSpikeRing.empowered",
+  "en": "Raises all rings simultaneously but deals less damage overall!",
+  "phase": "B"
+ },
+ {
+  "id": 453,
+  "ctx": "skillsinfo UseGraspingEarth.description",
+  "en": "Designed by Virtuoso Laurent Sweert, this arcana allows you to grasp all foes in the area with giant stone fists!",
+  "phase": "B"
+ },
+ {
+  "id": 454,
+  "ctx": "skillsinfo UseGraspingEarth.empowered",
+  "en": "Starts off at max radius and crushes enemies more quickly!",
+  "phase": "B"
+ },
+ {
+  "id": 456,
+  "ctx": "skillsinfo UseHammerThrow.description",
+  "en": "Solidify a giant hammer of stone and whirl it about before hurling it forward!",
+  "phase": "B"
+ },
+ {
+  "id": 457,
+  "ctx": "skillsinfo UseHammerThrow.empowered",
+  "en": "Spins faster and longer!",
+  "phase": "B"
+ },
+ {
+  "id": 459,
+  "ctx": "skillsinfo UseEarthJump.description",
+  "en": "Launch into the air and crash down on all nearby foes to stun them!",
+  "phase": "B"
+ },
+ {
+  "id": 460,
+  "ctx": "skillsinfo UseEarthJump.empowered",
+  "en": "Launches even higher and creates rippling earth waves on landing!",
+  "phase": "B"
+ },
+ {
+  "id": 462,
+  "ctx": "skillsinfo UseEarthDrill.description",
+  "en": "Drive forward and rock enemies with a giant drill made of stone!",
+  "phase": "B"
+ },
+ {
+  "id": 463,
+  "ctx": "skillsinfo UseEarthDrill.empowered",
+  "en": "Adds an additional drill charge!",
+  "phase": "B"
+ },
+ {
+  "id": 465,
+  "ctx": "skillsinfo UseShieldCharge.description",
+  "en": "Shield incoming attacks as you charge forward, stunning enemies in your path!",
+  "phase": "B"
+ },
+ {
+  "id": 466,
+  "ctx": "skillsinfo UseShieldCharge.empowered",
+  "en": "Increases the durability, damage, and speed of your aegis!",
+  "phase": "B"
+ },
+ {
+  "id": 468,
+  "ctx": "skillsinfo UseWhirlingAxe.description",
+  "en": "Form and hurl a stone tomahawk at your foes! Can be used repeatedly for a short duration.",
+  "phase": "B"
+ },
+ {
+  "id": 469,
+  "ctx": "skillsinfo UseWhirlingAxe.empowered",
+  "en": "Throw two tomahawks at a time but each deals reduced damage!",
+  "phase": "B"
+ },
+ {
+  "id": 471,
+  "ctx": "skillsinfo UseThrowBoulder.description",
+  "en": "Hurl a boulder that stuns foes!",
+  "phase": "B"
+ },
+ {
+  "id": 472,
+  "ctx": "skillsinfo UseThrowBoulder.empowered",
+  "en": "Boulder explodes on impact and damages nearby foes!",
+  "phase": "B"
+ },
+ {
+  "id": 474,
+  "ctx": "skillsinfo UsePoisonBolas.description",
+  "en": "Hurl bolas made of toxic vines to entangle and poison foes!",
+  "phase": "B"
+ },
+ {
+  "id": 475,
+  "ctx": "skillsinfo UsePoisonBolas.empowered",
+  "en": "Bolas no longer stop upon hitting a foe!",
+  "phase": "B"
+ },
+ {
+  "id": 477,
+  "ctx": "skillsinfo UseEarthCascade.description",
+  "en": "Unleash a cascade of obsidian daggers!",
+  "phase": "B"
+ },
+ {
+  "id": 478,
+  "ctx": "skillsinfo UseEarthCascade.empowered",
+  "en": "Daggers deal more damage and stun enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 480,
+  "ctx": "skillsinfo UseEarthWheel.description",
+  "en": "Form rocky buzzsaws that tear forward!",
+  "phase": "B"
+ },
+ {
+  "id": 481,
+  "ctx": "skillsinfo UseEarthWheel.empowered",
+  "en": "Forms an additional buzzsaw!",
+  "phase": "B"
+ },
+ {
+  "id": 483,
+  "ctx": "skillsinfo UseDragonStomp.description",
+  "en": "Conjures tunneling dragons that drives away foes!",
+  "phase": "B"
+ },
+ {
+  "id": 484,
+  "ctx": "skillsinfo UseDragonStomp.empowered",
+  "en": "Conjures an additional dragon and travels further!",
+  "phase": "B"
+ },
+ {
+  "id": 486,
+  "ctx": "skillsinfo SummonChurningEarth.description",
+  "en": "Rupture the earth with rapidly tunneling vines to continually damage enemies in a line!",
+  "phase": "B"
+ },
+ {
+  "id": 487,
+  "ctx": "skillsinfo SummonChurningEarth.empowered",
+  "en": "Increases rippling duration and distance covered by vines!",
+  "phase": "B"
+ },
+ {
+  "id": 489,
+  "ctx": "skillsinfo UseEarthAxe.description",
+  "en": "Hurl a giant stone axe into the air that crashes down on enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 490,
+  "ctx": "skillsinfo UseEarthAxe.empowered",
+  "en": "Increases damage and crash area of axes!",
+  "phase": "B"
+ },
+ {
+  "id": 492,
+  "ctx": "skillsinfo UseVineWave.description",
+  "en": "Cultivate a row of entwining vines that roots foes!",
+  "phase": "B"
+ },
+ {
+  "id": 493,
+  "ctx": "skillsinfo UseVineWave.empowered",
+  "en": "Vines poison any foes they root!",
+  "phase": "B"
+ },
+ {
+  "id": 495,
+  "ctx": "skillsinfo UsePlantBarrage.description",
+  "en": "Uproot a cactus familiar that unleashes a spikey barrage of needles!",
+  "phase": "B"
+ },
+ {
+  "id": 496,
+  "ctx": "skillsinfo UsePlantBarrage.empowered",
+  "en": "Increases range and duration!",
+  "phase": "B"
+ },
+ {
+  "id": 498,
+  "ctx": "skillsinfo UseEarthSeekers.description",
+  "en": "Summon seekers that home in on and stomp nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 499,
+  "ctx": "skillsinfo UseEarthSeekers.empowered",
+  "en": "Seekers now spawn a toxic bomb after stomping on an enemy!",
+  "phase": "B"
+ },
+ {
+  "id": 501,
+  "ctx": "skillsinfo UseEarthMinion.description",
+  "en": "Summon an agent of earth that crushes foes!",
+  "phase": "B"
+ },
+ {
+  "id": 502,
+  "ctx": "skillsinfo UseEarthMinion.empowered",
+  "en": "Agent has a double stomp!",
+  "phase": "B"
+ },
+ {
+  "id": 504,
+  "ctx": "skillsinfo UseEarthWard.description",
+  "en": "Summon a ward of earth that periodically stuns foes and increases all earth damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 505,
+  "ctx": "skillsinfo UseEarthWard.empowered",
+  "en": "Ward area is increased and also increases air damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 507,
+  "ctx": "skillsinfo ShockTouchBasic.description",
+  "en": "Jolt foes with a burst of electricity!",
+  "phase": "B"
+ },
+ {
+  "id": 508,
+  "ctx": "skillsinfo ShockTouchBasic.empowered",
+  "en": "Final blow creates a shocking electric blast!",
+  "phase": "B"
+ },
+ {
+  "id": 510,
+  "ctx": "skillsinfo UseLightningFistBasic.description",
+  "en": "Release a surge of electric energy in a circular area! Can be charged for boosted effect!",
+  "phase": "B"
+ },
+ {
+  "id": 511,
+  "ctx": "skillsinfo UseLightningFistBasic.empowered",
+  "en": "Charged blast deals extra damage and stuns for a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 513,
+  "ctx": "skillsinfo BoltRailBasic.description",
+  "en": "Direct a short stream of lightning!",
+  "phase": "B"
+ },
+ {
+  "id": 514,
+  "ctx": "skillsinfo BoltRailBasic.empowered",
+  "en": "Final burst is larger and shocks foes!",
+  "phase": "B"
+ },
+ {
+  "id": 516,
+  "ctx": "skillsinfo ThunderOrbBasic.description",
+  "en": "Discharge an electric disc that bursts before dissipating!",
+  "phase": "B"
+ },
+ {
+  "id": 517,
+  "ctx": "skillsinfo ThunderOrbBasic.empowered",
+  "en": "Disc bounces once before bursting!",
+  "phase": "B"
+ },
+ {
+  "id": 519,
+  "ctx": "skillsinfo ThunderDash.description",
+  "en": "Jolt ahead as a burst of lightning shocks foes in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 520,
+  "ctx": "skillsinfo ThunderDash.empowered",
+  "en": "Burst covers a larger area and shocks for a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 522,
+  "ctx": "skillsinfo LightningShadowDash.description",
+  "en": "Forms an electrified afterimage that tracks your path and explodes when it catches up to you!",
+  "phase": "B"
+ },
+ {
+  "id": 523,
+  "ctx": "skillsinfo LightningShadowDash.empowered",
+  "en": "Explosion is larger and deals more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 525,
+  "ctx": "skillsinfo LightningDash.description",
+  "en": "Jolt ahead and leave behind a line of shocking current!",
+  "phase": "B"
+ },
+ {
+  "id": 526,
+  "ctx": "skillsinfo LightningDash.empowered",
+  "en": "Throws an additional shock line in front of you!",
+  "phase": "B"
+ },
+ {
+  "id": 528,
+  "ctx": "skillsinfo ChainedDash.description",
+  "en": "Jolt ahead, leaving behind electric orbs that are chained together after a short delay!",
+  "phase": "B"
+ },
+ {
+  "id": 529,
+  "ctx": "skillsinfo ChainedDash.empowered",
+  "en": "Lightning chains deal additional damage!",
+  "phase": "B"
+ },
+ {
+  "id": 531,
+  "ctx": "skillsinfo UseElectricAura.description",
+  "en": "Generate a field of electricity that shocks enemies you touch and causes the last hit of your basic arcana to summon a lightning bolt!",
+  "phase": "B"
+ },
+ {
+  "id": 532,
+  "ctx": "skillsinfo UseElectricAura.empowered",
+  "en": "Creates shocking pulses!",
+  "phase": "B"
+ },
+ {
+  "id": 534,
+  "ctx": "skillsinfo UseLightningFist.description",
+  "en": "Generate a stationary sphere of arcing current!",
+  "phase": "B"
+ },
+ {
+  "id": 535,
+  "ctx": "skillsinfo UseLightningFist.empowered",
+  "en": "Sphere is larger and has a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 537,
+  "ctx": "skillsinfo UseMagSphere.description",
+  "en": "Designed by Virtuoso David Gottsegen, this arcana allows you to pull all nearby projectiles into an orbit around you!",
+  "phase": "B"
+ },
+ {
+  "id": 538,
+  "ctx": "skillsinfo UseMagSphere.empowered",
+  "en": "All projectiles shock foes!",
+  "phase": "B"
+ },
+ {
+  "id": 540,
+  "ctx": "skillsinfo UseShockNova.description",
+  "en": "Hold to charge up and release an explosion of electricity that shocks all foes in the area at maximum charge!",
+  "phase": "B"
+ },
+ {
+  "id": 541,
+  "ctx": "skillsinfo UseShockNova.empowered",
+  "en": "Nova charges up faster and has an increased radius!",
+  "phase": "B"
+ },
+ {
+  "id": 543,
+  "ctx": "skillsinfo UseThunderDrop.description",
+  "en": "Volt into the sky before crashing down on a bolt of lightning to shock all foes in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 544,
+  "ctx": "skillsinfo UseThunderDrop.empowered",
+  "en": "Creates a secondary aftershock!",
+  "phase": "B"
+ },
+ {
+  "id": 546,
+  "ctx": "skillsinfo UsePiercingShock.description",
+  "en": "Dart forward and pin all foes in your path with a piercing lightning needle!",
+  "phase": "B"
+ },
+ {
+  "id": 547,
+  "ctx": "skillsinfo UsePiercingShock.empowered",
+  "en": "Dart forward quicker with a more powerful needle!",
+  "phase": "B"
+ },
+ {
+  "id": 549,
+  "ctx": "skillsinfo TeleStrike.description",
+  "en": "Ride a bolt of lightning to shock foes in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 550,
+  "ctx": "skillsinfo TeleStrike.empowered",
+  "en": "Increases the number of strikes!",
+  "phase": "B"
+ },
+ {
+  "id": 552,
+  "ctx": "skillsinfo UseVoltSplinter.description",
+  "en": "Generate a protective ring of charged orbs that ricochet from foe to foe!",
+  "phase": "B"
+ },
+ {
+  "id": 553,
+  "ctx": "skillsinfo UseVoltSplinter.empowered",
+  "en": "Pinballs last longer and have more ricochet charges!",
+  "phase": "B"
+ },
+ {
+  "id": 555,
+  "ctx": "skillsinfo UseShockLace.description",
+  "en": "Strikes a ring of lightning pins with a shocking current that laces them together!",
+  "phase": "B"
+ },
+ {
+  "id": 556,
+  "ctx": "skillsinfo UseShockLace.empowered",
+  "en": "Strikes a larger ring with additional pins to lace together! ",
+  "phase": "B"
+ },
+ {
+  "id": 558,
+  "ctx": "skillsinfo UseLightningShuriken.description",
+  "en": "Hurl an electrified star that shocks any enemy it strikes!",
+  "phase": "B"
+ },
+ {
+  "id": 559,
+  "ctx": "skillsinfo UseLightningShuriken.empowered",
+  "en": "Stars shock for a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 561,
+  "ctx": "skillsinfo UseLightningXStrike.description",
+  "en": "Fire off a pair of magnetized orbs that fly forward while bouncing off of each other!",
+  "phase": "B"
+ },
+ {
+  "id": 562,
+  "ctx": "skillsinfo UseLightningXStrike.empowered",
+  "en": "Each bounce now creates an electric burst!",
+  "phase": "B"
+ },
+ {
+  "id": 564,
+  "ctx": "skillsinfo UseCurrentBurst.description",
+  "en": "Send out an electric orb that fires a continuous lightning stream at the first enemy it strikes!",
+  "phase": "B"
+ },
+ {
+  "id": 565,
+  "ctx": "skillsinfo UseCurrentBurst.empowered",
+  "en": "Lightning stream deals additional damage and reverses polarity, drawing in the target hit!",
+  "phase": "B"
+ },
+ {
+  "id": 567,
+  "ctx": "skillsinfo UseShockSpear.description",
+  "en": "Conjure a spear of lightning that bounces between enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 568,
+  "ctx": "skillsinfo UseShockSpear.empowered",
+  "en": "Spear bounces more times and shocks for a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 570,
+  "ctx": "skillsinfo ShootBallLightning.description",
+  "en": "Hold to charge up and release a devastating ball of lightning that shocks at maximum charge!",
+  "phase": "B"
+ },
+ {
+  "id": 572,
+  "ctx": "skillsinfo ShootBoltClaymore.description",
+  "en": "Release a charged orb that can be detonated to strike all nearby foes with lightning!",
+  "phase": "B"
+ },
+ {
+  "id": 573,
+  "ctx": "skillsinfo ShootBoltClaymore.empowered",
+  "en": "Increases the orb's damage and area of effect!",
+  "phase": "B"
+ },
+ {
+  "id": 575,
+  "ctx": "skillsinfo UseThunderFan.description",
+  "en": "Form a double weave of shocking sparks that slowly move outward!",
+  "phase": "B"
+ },
+ {
+  "id": 576,
+  "ctx": "skillsinfo UseThunderFan.empowered",
+  "en": "Sparks fire a lightning stream back to you when they dissipate!",
+  "phase": "B"
+ },
+ {
+  "id": 578,
+  "ctx": "skillsinfo SummonThunderWave.description",
+  "en": "Generate a series of lightning strikes that shock foes!",
+  "phase": "B"
+ },
+ {
+  "id": 579,
+  "ctx": "skillsinfo SummonThunderWave.empowered",
+  "en": "All strikes generate near simultaneously and deal extra damage!",
+  "phase": "B"
+ },
+ {
+  "id": 581,
+  "ctx": "skillsinfo UseIonSpike.description",
+  "en": "Generate a charged orb that syncs up with nearby orbs before releasing a stream of lightning!",
+  "phase": "B"
+ },
+ {
+  "id": 582,
+  "ctx": "skillsinfo UseIonSpike.empowered",
+  "en": "Orbs now spawn on a trio of extra orbs on targets they hit!",
+  "phase": "B"
+ },
+ {
+  "id": 584,
+  "ctx": "skillsinfo UseThunderAnchor.description",
+  "en": "Throws out an anchor that generates a surge of lightning between you and the anchor!",
+  "phase": "B"
+ },
+ {
+  "id": 585,
+  "ctx": "skillsinfo UseThunderAnchor.empowered",
+  "en": "Anchor lasts longer and creates more streams!",
+  "phase": "B"
+ },
+ {
+  "id": 587,
+  "ctx": "skillsinfo UseShockLine.description",
+  "en": "Throw out a wire of current that shocks any enemies that it comes into contact with!",
+  "phase": "B"
+ },
+ {
+  "id": 588,
+  "ctx": "skillsinfo UseShockLine.empowered",
+  "en": "Throws out two additional wires to the sides!",
+  "phase": "B"
+ },
+ {
+  "id": 590,
+  "ctx": "skillsinfo UseShockDragon.description",
+  "en": "Conjures a dragon that speeds along a circuit before crashing down on the enemy!",
+  "phase": "B"
+ },
+ {
+  "id": 591,
+  "ctx": "skillsinfo UseShockDragon.empowered",
+  "en": "The dragon now travels faster and covers more distance!",
+  "phase": "B"
+ },
+ {
+  "id": 593,
+  "ctx": "skillsinfo UseThunderSeekers.description",
+  "en": "Summon seekers that home in on and shock nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 594,
+  "ctx": "skillsinfo UseThunderSeekers.empowered",
+  "en": "Seekers now rapidly track other enemies, creating a chain reaction!",
+  "phase": "B"
+ },
+ {
+  "id": 596,
+  "ctx": "skillsinfo UseLightningMinion.description",
+  "en": "Summon an agent of lightning that assaults foes with a stream of lightning!",
+  "phase": "B"
+ },
+ {
+  "id": 597,
+  "ctx": "skillsinfo UseLightningMinion.empowered",
+  "en": "Lightning streams last longer and deal more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 599,
+  "ctx": "skillsinfo UseLightningWard.description",
+  "en": "Summon a lightning ward that shocks foes randomly and increases all lightning damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 600,
+  "ctx": "skillsinfo UseLightningWard.empowered",
+  "en": "Ward area is increased and also increases earth damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 602,
+  "ctx": "skillsinfo IceDaggerBasic.description",
+  "en": "Pierce foes with conjured ice daggers!",
+  "phase": "B"
+ },
+ {
+  "id": 603,
+  "ctx": "skillsinfo IceDaggerBasic.empowered",
+  "en": "Throws out a piercing dagger on the final strike!",
+  "phase": "B"
+ },
+ {
+  "id": 605,
+  "ctx": "skillsinfo AquaCrestBasic.description",
+  "en": "Unleashes a trio of water ripples!",
+  "phase": "B"
+ },
+ {
+  "id": 606,
+  "ctx": "skillsinfo AquaCrestBasic.empowered",
+  "en": "Final ripple is now a spreadshot!",
+  "phase": "B"
+ },
+ {
+  "id": 608,
+  "ctx": "skillsinfo UseIceChargeSwordBasic.description",
+  "en": "Slashes with icy blades that cut through enemies! Can be charged for boosted effect!",
+  "phase": "B"
+ },
+ {
+  "id": 609,
+  "ctx": "skillsinfo UseIceChargeSwordBasic.empowered",
+  "en": "Increases size and freeze duration!",
+  "phase": "B"
+ },
+ {
+  "id": 611,
+  "ctx": "skillsinfo WaterArcBasic.description",
+  "en": "Direct an arcing stream of water!",
+  "phase": "B"
+ },
+ {
+  "id": 612,
+  "ctx": "skillsinfo WaterArcBasic.empowered",
+  "en": "Unleashes a burst of ice on impact!",
+  "phase": "B"
+ },
+ {
+  "id": 614,
+  "ctx": "skillsinfo WaterDash.description",
+  "en": "Race forward while enveloped in a watery globe that briefly shields you!",
+  "phase": "B"
+ },
+ {
+  "id": 615,
+  "ctx": "skillsinfo WaterDash.empowered",
+  "en": "Increases shield durability!",
+  "phase": "B"
+ },
+ {
+  "id": 617,
+  "ctx": "skillsinfo IceDash.description",
+  "en": "Race forward while leaving behind a frozen decoy!",
+  "phase": "B"
+ },
+ {
+  "id": 618,
+  "ctx": "skillsinfo IceDash.empowered",
+  "en": "Leaves an extra decoy at the end of the dash!",
+  "phase": "B"
+ },
+ {
+  "id": 620,
+  "ctx": "skillsinfo BubbleDash.description",
+  "en": "Surround yourself in a flurry of bubbles!",
+  "phase": "B"
+ },
+ {
+  "id": 621,
+  "ctx": "skillsinfo BubbleDash.empowered",
+  "en": "Increases the size of all bubbles!",
+  "phase": "B"
+ },
+ {
+  "id": 623,
+  "ctx": "skillsinfo FrostWingDash.description",
+  "en": "Race forward on frozen wings that unleash a cone of freezing feathers behind you!",
+  "phase": "B"
+ },
+ {
+  "id": 624,
+  "ctx": "skillsinfo FrostWingDash.empowered",
+  "en": "Unleashes additional feathers!",
+  "phase": "B"
+ },
+ {
+  "id": 626,
+  "ctx": "skillsinfo UseAquaCooling.description",
+  "en": "Enter a calming state where every last hit of your basic arcana lowers all cooldowns!",
+  "phase": "B"
+ },
+ {
+  "id": 627,
+  "ctx": "skillsinfo UseAquaCooling.empowered",
+  "en": "Immediately lowers cooldowns on use!",
+  "phase": "B"
+ },
+ {
+  "id": 629,
+  "ctx": "skillsinfo UseCreepingTendril.description",
+  "en": "Designed by Virtuoso Verdestrom, this arcana creates a tendril of water that binds and travels to any foes it hits!",
+  "phase": "B"
+ },
+ {
+  "id": 630,
+  "ctx": "skillsinfo UseCreepingTendril.empowered",
+  "en": "Tendrils spin faster and deal more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 632,
+  "ctx": "skillsinfo UseWaterBlast.description",
+  "en": "Pull in enemies with a series of water balls before blasting them away with a massive deluge!",
+  "phase": "B"
+ },
+ {
+  "id": 633,
+  "ctx": "skillsinfo UseWaterBlast.empowered",
+  "en": "Envelops you with an additional water ball to shield you while casting!",
+  "phase": "B"
+ }
+]

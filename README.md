@@ -5,6 +5,8 @@
 [![Games Supported](https://img.shields.io/badge/Games%20Supported-25%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
+> The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
+
 A curated preservation suite of custom **game trainers, in-game HUD overlay menus, native DLL proxy injectors, BepInEx Harmony plugins, and bytecode patches** created by Drake.
 
 Every trainer in this repository is built to be **100% portable, non-destructive, and self-contained**. They require no Cheat Engine, no paid trainer subscriptions, and no complex injection tools.
@@ -55,17 +57,20 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 7 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 10 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
 | **Afterimage** | v3.1.0 | UE4SS RichTextBlock Hook & Runtime Dict | [translations/Afterimage-Vietnamese-v3.1](translations/Afterimage-Vietnamese-v3.1) |
+| **Astral Ascent** | v1.0.0 | Localisation Dictionary Replacement (13,808 entries, game 2.7.6) | [translations/AstralAscent-Vietnamese-v1](translations/AstralAscent-Vietnamese-v1) |
 | **Bō: Path of the Teal Lotus** | v1.0.0 | BepInEx Text Mesh Pro (TMP) Font Injection | [translations/Bo-Vietnamese-v1](translations/Bo-Vietnamese-v1) |
 | **Dead Cells** | v1.0.0 | PAK Asset Injection & HashLink String Hook | [translations/DeadCells-Vietnamese-v1](translations/DeadCells-Vietnamese-v1) |
+| **Death's Gambit: Afterlife** | v1.0.0 | New Language Column in the Game's Own Table + Noto Serif Font (`xdelta3` patch) | [translations/DeathsGambit-Vietnamese-v1](translations/DeathsGambit-Vietnamese-v1) |
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
 | **Guacamelee! STCE** | v1.0.0 | Bitmap Font Atlas Replacement & String Dict | [translations/Guacamelee-STCE-Vietnamese-v1](translations/Guacamelee-STCE-Vietnamese-v1) |
 | **9 Years of Shadows** | v1.0.0 | BepInEx Font Injector & UI String Table | [translations/NineYearsOfShadows-Vietnamese-v1](translations/NineYearsOfShadows-Vietnamese-v1) |
 | **Voidwrought** | v1.0.0 | BepInEx Unity Localization Interceptor | [translations/Voidwrought-Vietnamese-v1](translations/Voidwrought-Vietnamese-v1) |
+| **Wizard of Legend** | v1.0.0 | BepInEx 5 Plugin (Harmony) Language Entry | [translations/WizardOfLegend-Vietnamese-v1](translations/WizardOfLegend-Vietnamese-v1) |
 
 ---
 
@@ -84,6 +89,8 @@ cd Drake-Trainer/trainers/14.Shogun-Showdown
 ./Install.bat
 ```
 
+> **Game on another drive?** The Astral Ascent, Death's Gambit, Guacamelee! STCE and Wizard of Legend installers (trainers and Vietnamese packs) look in the Epic manifest first and then in `EpicGames\<game>` on every drive, so a game moved to `F:\EpicGames` is found without extra steps. Use `-GameDir` / `-GamePath` for any other place.
+
 ### To Uninstall
 Double-click `Uninstall.bat` in the trainer folder. The script automatically removes the injection loader and restores the original vanilla backup (`.VANILLA`).
 
@@ -97,7 +104,7 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (32 packages)
+├── packages/                          # Ready-to-use standalone ZIP archives (35 packages)
 ├── trainers/                          # Organized trainer projects (25 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
@@ -126,14 +133,17 @@ Drake-Trainer/
 │   └── 25.SpeedBrawl/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (7 games)
+└── translations/                      # Preserved Vietnamese localization packs (10 games)
     ├── Afterimage-Vietnamese-v3.1/
+    ├── AstralAscent-Vietnamese-v1/
     ├── Bo-Vietnamese-v1/
     ├── DeadCells-Vietnamese-v1/
+    ├── DeathsGambit-Vietnamese-v1/
     ├── GhostSong-Vietnamese-v1/
     ├── Guacamelee-STCE-Vietnamese-v1/
     ├── NineYearsOfShadows-Vietnamese-v1/
-    └── Voidwrought-Vietnamese-v1/
+    ├── Voidwrought-Vietnamese-v1/
+    └── WizardOfLegend-Vietnamese-v1/
 ```
 
 ---

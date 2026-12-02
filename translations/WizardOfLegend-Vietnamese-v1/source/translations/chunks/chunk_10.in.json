@@ -1,0 +1,692 @@
+[
+ {
+  "id": 1612,
+  "ctx": "dialog MuseumExtra-Enemy1[0].message (speaker MuseumExtra-Enemy1)",
+  "en": "These knights look so menacing with their glowing eyes.",
+  "phase": "B"
+ },
+ {
+  "id": 1613,
+  "ctx": "dialog MuseumExtra-Enemy2[0].message (speaker MuseumExtra-Enemy2)",
+  "en": "These rogues turn invisible! How are you supposed to fight against that?",
+  "phase": "B"
+ },
+ {
+  "id": 1614,
+  "ctx": "dialog MuseumExtra-Chaos0[0].message (speaker MuseumExtra-Chaos0)",
+  "en": "I totally would have had tons of gems and coins!",
+  "phase": "B"
+ },
+ {
+  "id": 1615,
+  "ctx": "dialog MuseumExtra-Chaos0[1].message (speaker MuseumExtra-Chaos0a)",
+  "en": "But definitely not any chaos arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1616,
+  "ctx": "dialog MuseumExtra-CourseStart0[0].message (speaker MuseumExtra-CourseStart0)",
+  "en": "Air Burst arcana is super useful here!",
+  "phase": "B"
+ },
+ {
+  "id": 1617,
+  "ctx": "dialog MuseumExtra-CourseStart0[1].message (speaker -)",
+  "en": "You can use it to dash over pits and away from attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 1618,
+  "ctx": "dialog MuseumExtra-CourseEnd0[0].message (speaker MuseumExtra-CourseEnd0)",
+  "en": "These snacks are perfect after that exercise!",
+  "phase": "B"
+ },
+ {
+  "id": 1619,
+  "ctx": "dialog MuseumExtra-CourseEnd0[1].message (speaker MuseumExtra-CourseEnd0a)",
+  "en": "Sometimes I think he comes here just for the cookies.",
+  "phase": "B"
+ },
+ {
+  "id": 1620,
+  "ctx": "dialog MuseumExtra-CourseEnd1[0].message (speaker MuseumExtra-CourseEnd1)",
+  "en": "That course is super tiring. But after a few tries I managed to get the upper hand on that blob!",
+  "phase": "B"
+ },
+ {
+  "id": 1621,
+  "ctx": "dialog MuseumExtra-Legend0[0].message (speaker MuseumExtra-Legend0)",
+  "en": "I didn't know that these wizards ran around with enchanted cloaks too.",
+  "phase": "B"
+ },
+ {
+  "id": 1622,
+  "ctx": "dialog MuseumExtra-Legend0[1].message (speaker -)",
+  "en": "Functional and stylish! An elegant combination.",
+  "phase": "B"
+ },
+ {
+  "id": 1623,
+  "ctx": "dialog MuseumExtra-Legend1[0].message (speaker MuseumExtra-Legend1)",
+  "en": "I'm so hungry after that interactive course. I'm going for a sushi dinner course after this!",
+  "phase": "B"
+ },
+ {
+  "id": 1624,
+  "ctx": "dialog MuseumExtra-Legend2[0].message (speaker MuseumExtra-Legend2)",
+  "en": "They finally opened this exhibit and now I can see why it took so long.",
+  "phase": "B"
+ },
+ {
+  "id": 1625,
+  "ctx": "dialog MuseumExtra-Legend2[1].message (speaker -)",
+  "en": "With so many exquisite pieces, I can't imagine how long it took to collect them all.",
+  "phase": "B"
+ },
+ {
+  "id": 1626,
+  "ctx": "dialog MuseumExtra-Legend3[0].message (speaker MuseumExtra-Legend3)",
+  "en": "I don't see that color in the wardrobe...",
+  "phase": "B"
+ },
+ {
+  "id": 1627,
+  "ctx": "dialog MuseumExtra-Legend3[1].message (speaker MuseumExtra-Legend3a)",
+  "en": "It's my own enchanted cloak! It makes me twice as charming!",
+  "phase": "B"
+ },
+ {
+  "id": 1628,
+  "ctx": "dialog MuseumExtra-Legend4[0].message (speaker MuseumExtra-Legend4)",
+  "en": "With a full grimoire, the arcana combinations must have been endless!",
+  "phase": "B"
+ },
+ {
+  "id": 1629,
+  "ctx": "dialog MuseumExtra-Legend4[1].message (speaker -)",
+  "en": "It must have taken forever just to pick which ones to use!",
+  "phase": "B"
+ },
+ {
+  "id": 1630,
+  "ctx": "dialog MuseumWorkerEpilogue-Landing0[0].message (speaker MuseumWorker-Block)",
+  "en": "Excuse me, are you ok?",
+  "phase": "B"
+ },
+ {
+  "id": 1631,
+  "ctx": "dialog MuseumWorkerEpilogue-Landing1[0].message (speaker MuseumWorker-Block)",
+  "en": "We're not sure what happened, but this section is closed for cleaning.",
+  "phase": "B"
+ },
+ {
+  "id": 1632,
+  "ctx": "dialog MuseumWorkerEpilogue-Landing1[1].message (speaker -)",
+  "en": "Don't worry, some of these old artifacts still have a lot of magic in them and these things happen from time to time.",
+  "phase": "B"
+ },
+ {
+  "id": 1633,
+  "ctx": "dialog MuseumWorkerEpilogue-Landing1[2].message (speaker -)",
+  "en": "The rest of the exhibit is still open, so please feel free to continue your trip.",
+  "phase": "B"
+ },
+ {
+  "id": 1634,
+  "ctx": "dialog MuseumWorkerEpilogue-StartRoom[0].message (speaker MuseumWorkerEpilogue-StartRoom)",
+  "en": "Welcome to the Wizard of Legend Exhibit!",
+  "phase": "B"
+ },
+ {
+  "id": 1635,
+  "ctx": "dialog MuseumWorkerEpilogue-StartRoom[1].message (speaker -)",
+  "en": "The Wizard of Legend was the first wizard ever to have successfully completed the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1636,
+  "ctx": "dialog MuseumWorkerEpilogue-StartRoom[2].message (speaker -)",
+  "en": "However, we have no records following their completion of the trials. It's almost as if they just disappeared!",
+  "phase": "B"
+ },
+ {
+  "id": 1637,
+  "ctx": "dialog MuseumWorkerEpilogue-ExtraSpellsRoom[0].message (speaker MuseumWorkerEpilogue-ExtraSpellsRoom)",
+  "en": "These are some of the arcana that were used by the Wizard of Legend in the trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1638,
+  "ctx": "dialog MuseumWorkerEpilogue-ExtraSpellsRoom[1].message (speaker -)",
+  "en": "Mastering arcana on the fly was one of the traits that made the Wizard of Legend amazing!",
+  "phase": "B"
+ },
+ {
+  "id": 1639,
+  "ctx": "dialog MuseumPlacardEpilogue-MainOutfit[0].message (speaker MuseumPlacard)",
+  "en": "The Cloak of Legend",
+  "phase": "B"
+ },
+ {
+  "id": 1640,
+  "ctx": "dialog MuseumPlacardEpilogue-MainRelic[0].message (speaker MuseumPlacard)",
+  "en": "The Relic of Legend",
+  "phase": "B"
+ },
+ {
+  "id": 1641,
+  "ctx": "dialog MuseumPlacardEpilogue-MainSpells[0].message (speaker MuseumPlacard)",
+  "en": "The arcana favored by the Wizard of Legend",
+  "phase": "B"
+ },
+ {
+  "id": 1642,
+  "ctx": "dialog MuseumPlacardEpilogue-NpcHall[0].message (speaker MuseumPlacard)",
+  "en": "Magical beings that were in attendance at the Chaos Trials",
+  "phase": "B"
+ },
+ {
+  "id": 1643,
+  "ctx": "dialog MuseumPlacardEpilogue-ExtraRelics[0].message (speaker MuseumPlacard)",
+  "en": "The collection of relics found by the Wizard of Legend in the Trials",
+  "phase": "B"
+ },
+ {
+  "id": 1644,
+  "ctx": "dialog MuseumPlacardEpilogue-Coop[0].message (speaker MuseumPlacard)",
+  "en": "A second set of wizarding articles found during the Legendary Trial",
+  "phase": "B"
+ },
+ {
+  "id": 1645,
+  "ctx": "dialog EpilogueExtra-Start0[0].message (speaker EpilogueExtra-Start0)",
+  "en": "It feels like it took forever to get to this exhibit.",
+  "phase": "B"
+ },
+ {
+  "id": 1646,
+  "ctx": "dialog EpilogueExtra-Start1[0].message (speaker EpilogueExtra-Start1)",
+  "en": "I wonder if there was some special reason for choosing these arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1647,
+  "ctx": "dialog EpilogueExtra-Start1[1].message (speaker EpilogueExtra-Start1a)",
+  "en": "Maybe, but it looks like a random hand to me.",
+  "phase": "B"
+ },
+ {
+  "id": 1648,
+  "ctx": "dialog EpilogueExtra-Paintings0[0].message (speaker EpilogueExtra-Paintings0)",
+  "en": "These portraits aren't enchanted but it feels like they're speaking to me.",
+  "phase": "B"
+ },
+ {
+  "id": 1649,
+  "ctx": "dialog EpilogueExtra-Paintings0[1].message (speaker EpilogueExtra-Paintings0a)",
+  "en": "There's definitely a sense of familiarity in some of these pieces.",
+  "phase": "B"
+ },
+ {
+  "id": 1650,
+  "ctx": "dialog EpilogueExtra-Spells0[0].message (speaker EpilogueExtra-Spells0)",
+  "en": "I swear this exhibit was different the last time we came.",
+  "phase": "B"
+ },
+ {
+  "id": 1651,
+  "ctx": "dialog EpilogueExtra-Spells0[1].message (speaker EpilogueExtra-Spells0a)",
+  "en": "It may seem that way after seeing so many arcana, but that's impossible, right?",
+  "phase": "B"
+ },
+ {
+  "id": 1652,
+  "ctx": "dialog EpilogueExtra-Relics0[0].message (speaker EpilogueExtra-Relics0)",
+  "en": "I wonder how many relics wizards normally had in trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1653,
+  "ctx": "dialog EpilogueExtra-Relics1[0].message (speaker EpilogueExtra-Relics1)",
+  "en": "Each relic may have been unique but there sure were a lot of them!",
+  "phase": "B"
+ },
+ {
+  "id": 1654,
+  "ctx": "dialog EpilogueExtra-Other0[0].message (speaker EpilogueExtra-Other0)",
+  "en": "I feel like there was a deeper meaning to the existence of these pieces.",
+  "phase": "B"
+ },
+ {
+  "id": 1655,
+  "ctx": "dialog EpilogueExtra-Other0[1].message (speaker -)",
+  "en": "Almost like a piece of history was lost here.",
+  "phase": "B"
+ },
+ {
+  "id": 1656,
+  "ctx": "dialog EpilogueExtra-End0[0].message (speaker EpilogueExtra-End0)",
+  "en": "That was a fun trip! What should we do now?",
+  "phase": "B"
+ },
+ {
+  "id": 1657,
+  "ctx": "dialog EpilogueExtra-End0[1].message (speaker EpilogueExtra-End0a)",
+  "en": "I'm so tired. I think I need to lay down for a bit.",
+  "phase": "B"
+ },
+ {
+  "id": 1658,
+  "ctx": "dialog EpilogueExtra-End1[0].message (speaker EpilogueExtra-End1)",
+  "en": "The emotion in this piece is great! Clearing the trials must have felt amazing!",
+  "phase": "B"
+ },
+ {
+  "id": 1659,
+  "ctx": "dialog EpilogueExtra-End1[1].message (speaker -)",
+  "en": "But it does make me wonder what kind of adventures they went on afterwards.",
+  "phase": "B"
+ },
+ {
+  "id": 1660,
+  "ctx": "dialog EpilogueExtra-End1[2].message (speaker -)",
+  "en": "Maybe they'll have another exhibit on some of those.",
+  "phase": "B"
+ },
+ {
+  "id": 1661,
+  "ctx": "dialog EpilogueExtra-End2[0].message (speaker EpilogueExtra-End2)",
+  "en": "Such a vast distance was but a stone's throw away.",
+  "phase": "B"
+ },
+ {
+  "id": 1662,
+  "ctx": "dialog EpilogueExtra-End2[1].message (speaker EpilogueExtra-End2a)",
+  "en": "I'm glad it's a short trip because I really like it here! It lights up my day every time!",
+  "phase": "B"
+ },
+ {
+  "id": 1663,
+  "ctx": "dialog EpilogueExtra-End2[2].message (speaker EpilogueExtra-End2b)",
+  "en": "It's a nice place, yes. I'm particularly fond of the frozen delights.",
+  "phase": "B"
+ },
+ {
+  "id": 1664,
+  "ctx": "dialog EpilogueExtra-End3[0].message (speaker EpilogueExtra-End3)",
+  "en": "Wow! The ventilation in this museum is great! They've got some great fans!",
+  "phase": "B"
+ },
+ {
+  "id": 1665,
+  "ctx": "dialog EpilogueExtra-End3[1].message (speaker EpilogueExtra-End3b)",
+  "en": "It's pretty cool. Metal and lightning working together as always.",
+  "phase": "B"
+ },
+ {
+  "id": 1666,
+  "ctx": "dialog EpilogueExtra-End3[2].message (speaker EpilogueExtra-End3a)",
+  "en": "It's wonderful how everything runs on electricity!",
+  "phase": "B"
+ },
+ {
+  "id": 1667,
+  "ctx": "dialog Bundy[0].message (speaker Bundy) (+1 more)",
+  "en": "Thank you for visiting the museum!",
+  "phase": "B"
+ },
+ {
+  "id": 1668,
+  "ctx": "dialog SpellBook-PlayerRoomTutorial[0].message (speaker SpellBook)",
+  "en": "A pleasure to meet you. I'm Tomi and I'll be cataloguing all the arcana you come across.",
+  "phase": "B"
+ },
+ {
+  "id": 1669,
+  "ctx": "dialog SpellBook-PlayerRoomTutorial[1].message (speaker -)",
+  "en": "Let's peruse through your gallery now.",
+  "phase": "B"
+ },
+ {
+  "id": 1670,
+  "ctx": "dialog SpellBook-PlayerRoom[0].message (speaker SpellBook)",
+  "en": "Fire arcana are always portrayed in such exquisite colors. Every plume feels vibrant and alive.",
+  "phase": "B"
+ },
+ {
+  "id": 1671,
+  "ctx": "dialog SpellBook-PlayerRoom[1].message (speaker -)",
+  "en": "Air arcana usually exhibit fantastic forms that accentuate their potent effects. Quite fitting for an unseen force.",
+  "phase": "B"
+ },
+ {
+  "id": 1672,
+  "ctx": "dialog SpellBook-PlayerRoom[2].message (speaker -)",
+  "en": "Earth arcana often display exceptional texture and stunning detail. You can practically feel the ridges.",
+  "phase": "B"
+ },
+ {
+  "id": 1673,
+  "ctx": "dialog SpellBook-PlayerRoom[3].message (speaker -)",
+  "en": "Lightning arcana depict dynamic tone with dazzling contrasts. It serves to properly illustrate their raw energy.",
+  "phase": "B"
+ },
+ {
+  "id": 1674,
+  "ctx": "dialog SpellBook-PlayerRoom[4].message (speaker -)",
+  "en": "Water arcana frequently contain beautifully elegant patterns. It's easy to get lost in the power of the piece.",
+  "phase": "B"
+ },
+ {
+  "id": 1675,
+  "ctx": "dialog SpellBook-Hub[0].message (speaker SpellBook)",
+  "en": "Another fine work to add to the gallery. This one looks to be quite the powerful piece.",
+  "phase": "B"
+ },
+ {
+  "id": 1676,
+  "ctx": "dialog SpellBook-PvP[0].message (speaker SpellBook)",
+  "en": "Did you know that you can quick swap your stock arcana into your hand?",
+  "phase": "B"
+ },
+ {
+  "id": 1677,
+  "ctx": "dialog SpellBook-PvP[1].message (speaker -)",
+  "en": "Press and hold the menu button, then press the arcana button you want to swap to or vice versa!",
+  "phase": "B"
+ },
+ {
+  "id": 1678,
+  "ctx": "dialog SpellBook-PvP[2].message (speaker -)",
+  "en": "Remember, you can only swap out standard arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1679,
+  "ctx": "dialog SpellBook-Ending[0].message (speaker SpellBook)",
+  "en": "Flawlessly executed. Surely there was never any doubt you'd make it this far.",
+  "phase": "B"
+ },
+ {
+  "id": 1680,
+  "ctx": "dialog Wardrobe-PlayerRoomTutorial[0].message (speaker Wardrobe)",
+  "en": "Allow me to introduce myself. My name is Ward and all of your enchanted attire will be in my charge.",
+  "phase": "B"
+ },
+ {
+  "id": 1681,
+  "ctx": "dialog Wardrobe-PlayerRoomTutorial[1].message (speaker -)",
+  "en": "Now let's see what fashionable outfits I have ready for you!",
+  "phase": "B"
+ },
+ {
+  "id": 1682,
+  "ctx": "dialog Wardrobe-PlayerRoom[0].message (speaker Wardrobe)",
+  "en": "Good day to you! I do believe a lighter color is in fashion!",
+  "phase": "B"
+ },
+ {
+  "id": 1683,
+  "ctx": "dialog Wardrobe-PlayerRoom[1].message (speaker -)",
+  "en": "An outfit for every need and occasion! Which one strikes your fancy today?",
+  "phase": "B"
+ },
+ {
+  "id": 1684,
+  "ctx": "dialog Wardrobe-PlayerRoom[2].message (speaker -)",
+  "en": "A fine outfit for a fine day I say!",
+  "phase": "B"
+ },
+ {
+  "id": 1685,
+  "ctx": "dialog Wardrobe-Hub[0].message (speaker Wardrobe)",
+  "en": "An excellent addition to your collection! Quite charming and fashionable!",
+  "phase": "B"
+ },
+ {
+  "id": 1686,
+  "ctx": "dialog Wardrobe-Ending[0].message (speaker Wardrobe)",
+  "en": "Bravo! An elegant display of power and grace!",
+  "phase": "B"
+ },
+ {
+  "id": 1687,
+  "ctx": "dialog Mimic-PlayerRoomTutorial[0].message (speaker Mimic)",
+  "en": "Hey, I'm Mimi and I'll be snacking on all the relics you find!",
+  "phase": "B"
+ },
+ {
+  "id": 1688,
+  "ctx": "dialog Mimic-PlayerRoomTutorial[1].message (speaker -)",
+  "en": "But don't worry! They'll be safe and ready whenever you need them!",
+  "phase": "B"
+ },
+ {
+  "id": 1689,
+  "ctx": "dialog Mimic-PlayerRoom[0].message (speaker Mimic)",
+  "en": "A varied relic collection is a powerful and tasty asset for all wizards!",
+  "phase": "B"
+ },
+ {
+  "id": 1690,
+  "ctx": "dialog Mimic-PlayerRoom[1].message (speaker -)",
+  "en": "Having the wisdom to choose the best relic to have with your arcana is really important!",
+  "phase": "B"
+ },
+ {
+  "id": 1691,
+  "ctx": "dialog Mimic-PlayerRoom[2].message (speaker -)",
+  "en": "I hope you have the courage to try new relics with unknown flavors and effects!",
+  "phase": "B"
+ },
+ {
+  "id": 1692,
+  "ctx": "dialog Mimic-Hub[0].message (speaker Mimic)",
+  "en": "This one tastes a little funny! It'll take some getting used to!",
+  "phase": "B"
+ },
+ {
+  "id": 1693,
+  "ctx": "dialog Mimic-Ending[0].message (speaker Mimic)",
+  "en": "You did great! After all that, I bet you're ready to eat a relic too!",
+  "phase": "B"
+ },
+ {
+  "id": 1694,
+  "ctx": "dialog Mirror-PlayerRoomTutorial[0].message (speaker Mirror)",
+  "en": "I'm Veres, the enchanted looking glass!",
+  "phase": "B"
+ },
+ {
+  "id": 1695,
+  "ctx": "dialog Mirror-PlayerRoomTutorial[1].message (speaker -)",
+  "en": "Just stop on by and I'll tell you how stylish you are!",
+  "phase": "B"
+ },
+ {
+  "id": 1696,
+  "ctx": "dialog Mirror-PlayerRoom[0].message (speaker Mirror)",
+  "en": "It's a lovely day for nostalgia isn't it?",
+  "phase": "B"
+ },
+ {
+  "id": 1697,
+  "ctx": "dialog Mirror-PlayerRoom[0].confirmText (speaker Mirror)",
+  "en": "Sure is",
+  "phase": "B"
+ },
+ {
+  "id": 1698,
+  "ctx": "dialog Mirror-PlayerRoom[0].cancelText (speaker Mirror)",
+  "en": "Not really",
+  "phase": "B"
+ },
+ {
+  "id": 1699,
+  "ctx": "dialog Mirror-PlayerRoom[1].message (speaker -)",
+  "en": "Would you like to relive your trip to the museum?",
+  "phase": "B"
+ },
+ {
+  "id": 1700,
+  "ctx": "dialog Mirror-PlayerRoom[1].confirmText (speaker -)",
+  "en": "Sure",
+  "phase": "B"
+ },
+ {
+  "id": 1701,
+  "ctx": "dialog Mirror-PlayerRoom[1].cancelText (speaker -)",
+  "en": "Not now",
+  "phase": "B"
+ },
+ {
+  "id": 1702,
+  "ctx": "dialog Mirror-PlayerRoom[2].message (speaker -)",
+  "en": "Alright then. So there you were...",
+  "phase": "B"
+ },
+ {
+  "id": 1703,
+  "ctx": "dialog Mirror-Ending[0].message (speaker Mirror)",
+  "en": "Take a look at yourself! You're legendary!",
+  "phase": "B"
+ },
+ {
+  "id": 1705,
+  "ctx": "dialog PlayerRoomTutorial-Intro0[1].message (speaker -)",
+  "en": "Pardon me, are you alright?",
+  "phase": "B"
+ },
+ {
+  "id": 1706,
+  "ctx": "dialog PlayerRoomTutorial-Intro0[2].message (speaker -)",
+  "en": "That looked like quite a tumble there.",
+  "phase": "B"
+ },
+ {
+  "id": 1707,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[0].message (speaker Mirror)",
+  "en": "Whew, glad to see that you're okay.",
+  "phase": "B"
+ },
+ {
+  "id": 1708,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[1].message (speaker -)",
+  "en": "Welcome to your new home away from home!",
+  "phase": "B"
+ },
+ {
+  "id": 1709,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[2].message (speaker -)",
+  "en": "As a wizard invited to participate in the Chaos Trials, your accommodations and our services are provided by the Magic Council!",
+  "phase": "B"
+ },
+ {
+  "id": 1710,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[3].message (speaker -)",
+  "en": "Also included is a one time stipend of 100 chaos gems!",
+  "phase": "B"
+ },
+ {
+  "id": 1711,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[4].message (speaker -)",
+  "en": "You'll have to excuse the mess. We weren't expecting any guests so soon!",
+  "phase": "B"
+ },
+ {
+  "id": 1712,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[5].message (speaker -)",
+  "en": "But not to worry! We'll have everything sorted out shortly!",
+  "phase": "B"
+ },
+ {
+  "id": 1713,
+  "ctx": "dialog PlayerRoomTutorial-Intro1[6].message (speaker -)",
+  "en": "In the meantime, let's do a round of introductions!",
+  "phase": "B"
+ },
+ {
+  "id": 1714,
+  "ctx": "dialog HumanKnight0-HubIntro[0].message (speaker HumanKnight)",
+  "en": "Halt!",
+  "phase": "B"
+ },
+ {
+  "id": 1715,
+  "ctx": "dialog HumanKnight0-HubIntro[1].message (speaker -)",
+  "en": "Only wizards who have been invited to participate in the Chaos Trials are allowed past this point!",
+  "phase": "B"
+ },
+ {
+  "id": 1716,
+  "ctx": "dialog HumanKnight0-HubIntro[2].message (speaker -)",
+  "en": "Oh, you're the last minute entrant. The Council has informed us of your arrival.",
+  "phase": "B"
+ },
+ {
+  "id": 1717,
+  "ctx": "dialog HumanKnight0-HubIntro[3].message (speaker -)",
+  "en": "You are free to proceed.",
+  "phase": "B"
+ },
+ {
+  "id": 1718,
+  "ctx": "dialog HumanKnight0-Hub[0].message (speaker HumanKnight)",
+  "en": "Make sure you've properly prepared yourself before heading into the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1719,
+  "ctx": "dialog HumanKnight0-Hub[1].message (speaker -)",
+  "en": "I've seen countless wizards blindly run into the Trials only to return hanging their heads in defeat.",
+  "phase": "B"
+ },
+ {
+  "id": 1720,
+  "ctx": "dialog HumanKnight1-Hub[0].message (speaker HumanKnight)",
+  "en": "The portal to the Chaos Trials is just up ahead.",
+  "phase": "B"
+ },
+ {
+  "id": 1721,
+  "ctx": "dialog HumanKnight1-Hub[1].message (speaker -)",
+  "en": "Only the bravest of wizards dare to take on the Magic Council's challenges.",
+  "phase": "B"
+ },
+ {
+  "id": 1722,
+  "ctx": "dialog HumanKnight2-Hub[0].message (speaker HumanKnight)",
+  "en": "By participating in the Chaos Trials, you agree that the Magic Council is not responsible...",
+  "phase": "B"
+ },
+ {
+  "id": 1723,
+  "ctx": "dialog HumanKnight2-Hub[1].message (speaker -)",
+  "en": "for any injuries or death that may occur during the event.",
+  "phase": "B"
+ },
+ {
+  "id": 1724,
+  "ctx": "dialog HumanKnight2-Hub[2].message (speaker -)",
+  "en": "Well, good luck!",
+  "phase": "B"
+ },
+ {
+  "id": 1725,
+  "ctx": "dialog HumanKnight3-Hub[0].message (speaker HumanKnight)",
+  "en": "Many great Wizards have come before you, but not one has managed to best the Council's trials in their entirety.",
+  "phase": "B"
+ },
+ {
+  "id": 1726,
+  "ctx": "dialog HumanKnight3-Hub[1].message (speaker -)",
+  "en": "You should consider yourself lucky to even get a glimpse of a council member.",
+  "phase": "B"
+ },
+ {
+  "id": 1727,
+  "ctx": "dialog HumanKnight3-Hub[2].message (speaker -)",
+  "en": "It's rumored that even the head of the Magic Council, Master Sura, partakes in the trials.",
+  "phase": "B"
+ }
+]

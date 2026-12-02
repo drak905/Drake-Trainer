@@ -17,7 +17,23 @@
 #include <math.h>
 #include "globals_table.h"
 
-#define THIS_RVA        0xA61AD08ull
+/* Per-build addresses. The exe is matched by PE SizeOfImage; an unknown build disables the trainer (log says so).
+ * 2.7.1 = original package build. 2.7.6 = found with tools/aa find_tag_sites.py + this-pattern scan on the updated exe
+ * (object layout identical: all 300 registered field offsets unchanged; only RVAs moved). */
+typedef struct {
+    unsigned long image_size;
+    unsigned long long this_rva, getter, tag_extrajump, tag_damageboost;
+    unsigned long long sites[5];                    /* RVAs of `call getter`: extraJump x2, damageBoost x3 */
+} Profile;
+static const Profile PROFILES[] = {
+    { 0xD05D000ul, 0xA61AD08ull, 0x439BA40ull, 0xC986100ull, 0xC996200ull,
+      { 0x337F6A1ull, 0x337FA7Full, 0x1503825ull, 0x3327702ull, 0x3327717ull } },   /* Astral Ascent 2.7.1 */
+    { 0xD08C000ul, 0xA644E98ull, 0x43A75B0ull, 0xC9B2CD0ull, 0xC9C2790ull,
+      { 0x33880E1ull, 0x33884BFull, 0x15099E5ull, 0x3330AE2ull, 0x3330AF7ull } },  /* Astral Ascent 2.7.6 */
+};
+static const Profile *g_prof = &PROFILES[0];
+#define THIS_RVA             (g_prof->this_rva)
+#define NSITES               5
 /* signature of the retail object (defaults written by the registration function) */
 #define SIG_OFF_A       0x1C45F0   /* 75.0  global_val_dialog_maxRecursiveRepetion */
 #define SIG_OFF_B       0x1C45F8   /* 0.33  global_val_portraitResize */
@@ -49,12 +65,10 @@ static volatile LONG g_calls_jump, g_calls_dmg, g_sites_patched;
  *   tag 'extraJump'   -> 99   (air jump limit = extraJump + 2)
  *   tag 'damageBoost' -> +1000 (damage multiplier = 1 + damageBoost + ..., verified in the damage routine @0x141503813)
  * Tag identity = address of the game's global std::string object for that tag. */
-#define RVA_AURA_GETTER      0x439BA40ull
-#define RVA_TAG_EXTRAJUMP    0xC986100ull
-#define RVA_TAG_DAMAGEBOOST  0xC996200ull
-static const unsigned long long HOOK_SITES[] = {   /* RVAs of `call getter` instructions */
-    0x337F6A1ull, 0x337FA7Full,                     /* extraJump  x2 */
-    0x1503825ull, 0x3327702ull, 0x3327717ull };     /* damageBoost x3 */
+#define RVA_AURA_GETTER      (g_prof->getter)
+#define RVA_TAG_EXTRAJUMP    (g_prof->tag_extrajump)
+#define RVA_TAG_DAMAGEBOOST  (g_prof->tag_damageboost)
+#define HOOK_SITES           (g_prof->sites)
 typedef double (*AuraGetFn)(void *, double, const void *);
 static AuraGetFn g_auraOrig;
 static unsigned char *g_modbase;
@@ -341,7 +355,7 @@ static void install_hooks(void) {
     unsigned long long target = (unsigned long long)(void *)auraHook;
     memcpy(stub + 2, &target, 8);
     stub[10] = 0xFF; stub[11] = 0xE0;               /* jmp rax */
-    for (unsigned i = 0; i < sizeof HOOK_SITES / sizeof HOOK_SITES[0]; i++) {
+    for (unsigned i = 0; i < NSITES; i++) {
         unsigned char *p = g_modbase + HOOK_SITES[i];
         int rel; memcpy(&rel, p + 1, 4);
         if (p[0] != 0xE8) { logf_("hooks: site %llx is not a call (%02x) - skipped", HOOK_SITES[i], p[0]); continue; }
@@ -358,7 +372,7 @@ static void install_hooks(void) {
         FlushInstructionCache(GetCurrentProcess(), p, 8);
         g_sites_patched++;
     }
-    logf_("hooks: %ld/%d call sites patched, stub at %p", g_sites_patched, (int)(sizeof HOOK_SITES / sizeof HOOK_SITES[0]), (void *)stub);
+    logf_("hooks: %ld/%d call sites patched, stub at %p", g_sites_patched, NSITES, (void *)stub);
 }
 
 static DWORD WINAPI init_thread(LPVOID p) {
@@ -368,6 +382,11 @@ static DWORD WINAPI init_thread(LPVOID p) {
     strncpy(g_dir, dll, sizeof g_dir - 1);
     snprintf(g_logpath, sizeof g_logpath, "%s\\aa_debugmenu.log", dll);
     unsigned char *base = (unsigned char *)GetModuleHandleA(NULL);
+    { IMAGE_DOS_HEADER *dh = (IMAGE_DOS_HEADER *)base; IMAGE_NT_HEADERS *nt = (IMAGE_NT_HEADERS *)(base + dh->e_lfanew);
+      unsigned long isz = nt->OptionalHeader.SizeOfImage; int found = 0;
+      for (unsigned i = 0; i < sizeof PROFILES / sizeof PROFILES[0]; i++) if (PROFILES[i].image_size == isz) { g_prof = &PROFILES[i]; found = 1; }
+      if (!found) { logf_("--- start. unknown exe build (SizeOfImage %lx) - trainer disabled, a rebuild is needed", isz); return 0; }
+      logf_("build profile: SizeOfImage %lx (%s)", isz, g_prof == &PROFILES[0] ? "2.7.1" : "2.7.6"); }
     unsigned char *t = base + THIS_RVA;
     logf_("--- start. module base %p, expected game object %p", (void *)base, (void *)t);
     /* wait until the registration code has initialised the object, verify the signature */

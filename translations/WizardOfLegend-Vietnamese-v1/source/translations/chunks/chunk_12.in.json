@@ -1,0 +1,548 @@
+[
+ {
+  "id": 1857,
+  "ctx": "dialog Doctor[2].confirmText (speaker -)",
+  "en": "For science",
+  "phase": "B"
+ },
+ {
+  "id": 1858,
+  "ctx": "dialog Doctor[3].message (speaker -)",
+  "en": "Sorry but I can't take those arcana. Come back when you find some new ones!",
+  "phase": "B"
+ },
+ {
+  "id": 1859,
+  "ctx": "dialog Doctor[4].message (speaker -)",
+  "en": "Thanks! Here's a little something for you.",
+  "phase": "B"
+ },
+ {
+  "id": 1860,
+  "ctx": "dialog Doctor[5].message (speaker -)",
+  "en": "Good luck!",
+  "phase": "B"
+ },
+ {
+  "id": 1861,
+  "ctx": "dialog RelicCollector[0].message (speaker RelicCollector)",
+  "en": "Allow me to buy your relics! Just drop it on the ground and I'll pay you based on my appraisal!",
+  "phase": "B"
+ },
+ {
+  "id": 1862,
+  "ctx": "dialog RelicCollector[1].message (speaker -)",
+  "en": "Not bad.",
+  "phase": "B"
+ },
+ {
+  "id": 1863,
+  "ctx": "dialog RelicCollector[2].message (speaker -)",
+  "en": "That's a good one.",
+  "phase": "B"
+ },
+ {
+  "id": 1864,
+  "ctx": "dialog RelicCollector[3].message (speaker -)",
+  "en": "I'll buy it at a high price!",
+  "phase": "B"
+ },
+ {
+  "id": 1865,
+  "ctx": "dialog CardShuffler[0].message (speaker CardShuffler)",
+  "en": "Give me one of your arcana to shuffle and I'll let you choose two to keep from my hand!",
+  "phase": "B"
+ },
+ {
+  "id": 1866,
+  "ctx": "dialog CardShuffler[1].message (speaker -)",
+  "en": "Oh? A Token of Luck! I'll take that instead of an arcana! What do you say?",
+  "phase": "B"
+ },
+ {
+  "id": 1867,
+  "ctx": "dialog CardShuffler[1].confirmText (speaker -)",
+  "en": "Take it",
+  "phase": "B"
+ },
+ {
+  "id": 1868,
+  "ctx": "dialog CardShuffler[1].cancelText (speaker -) (+1 more)",
+  "en": "Not interested",
+  "phase": "B"
+ },
+ {
+  "id": 1869,
+  "ctx": "dialog CardShuffler[2].message (speaker -)",
+  "en": "What do you say?",
+  "phase": "B"
+ },
+ {
+  "id": 1870,
+  "ctx": "dialog CardShuffler[2].confirmText (speaker -)",
+  "en": "I'm game",
+  "phase": "B"
+ },
+ {
+  "id": 1871,
+  "ctx": "dialog CardShuffler[3].message (speaker -)",
+  "en": "Sorry but I can't take any of those! That would be cruel!",
+  "phase": "B"
+ },
+ {
+  "id": 1872,
+  "ctx": "dialog CardShuffler[4].message (speaker -)",
+  "en": "Hope you chose wisely!",
+  "phase": "B"
+ },
+ {
+  "id": 1873,
+  "ctx": "dialog CardShuffler[5].message (speaker -)",
+  "en": "Unfortunately, I don't seem to have enough arcana to play at the moment! Maybe next time!",
+  "phase": "B"
+ },
+ {
+  "id": 1874,
+  "ctx": "dialog CardShuffler-RandomBuild[0].message (speaker CardShuffler)",
+  "en": "What is life without some mystery? How about we shuffle things around for your next run through the Chaos Trials?",
+  "phase": "B"
+ },
+ {
+  "id": 1875,
+  "ctx": "dialog CardShuffler-RandomBuild[1].message (speaker -)",
+  "en": "It'll cost you just 10 gems for a randomized build.",
+  "phase": "B"
+ },
+ {
+  "id": 1876,
+  "ctx": "dialog CardShuffler-RandomBuild[1].confirmText (speaker -)",
+  "en": "Deal!",
+  "phase": "B"
+ },
+ {
+  "id": 1877,
+  "ctx": "dialog CardShuffler-RandomBuild[1].cancelText (speaker -)",
+  "en": "No surprises.",
+  "phase": "B"
+ },
+ {
+  "id": 1878,
+  "ctx": "dialog CardShuffler-RandomBuild[2].message (speaker -)",
+  "en": "I'm sorry, but it seems you don't have enough gems to venture into the unknown.",
+  "phase": "B"
+ },
+ {
+  "id": 1879,
+  "ctx": "dialog CardShuffler-RandomBuild[3].message (speaker -)",
+  "en": "Thanks! I'll have everything shuffled up when you enter the Chaos Trails. The mystery is half the fun!",
+  "phase": "B"
+ },
+ {
+  "id": 1880,
+  "ctx": "dialog ItemMerchant-Air[0].message (speaker ItemMerchant)",
+  "en": "What a great view! I think I can see my cave from here!",
+  "phase": "B"
+ },
+ {
+  "id": 1881,
+  "ctx": "dialog ItemMerchant-FinalBossLevel[0].message (speaker ItemMerchant)",
+  "en": "It's creepy in here. Make sure you have all the relics you need.",
+  "phase": "B"
+ },
+ {
+  "id": 1882,
+  "ctx": "dialog SpellMerchant-Air[0].message (speaker SpellMerchant)",
+  "en": "These arcana sales are sure to blow you away!",
+  "phase": "B"
+ },
+ {
+  "id": 1883,
+  "ctx": "dialog SpellMerchant-FinalBossLevel[0].message (speaker SpellMerchant)",
+  "en": "Last chance to pick up one of my amazing works!",
+  "phase": "B"
+ },
+ {
+  "id": 1884,
+  "ctx": "dialog LoopNpc-FinalBossLevel[0].message (speaker Looper)",
+  "en": "I suppose when you get to the end, you start reminiscing about the beginning.",
+  "phase": "B"
+ },
+ {
+  "id": 1885,
+  "ctx": "dialog LoopNpc-FinalBossLevel[1].message (speaker -)",
+  "en": "If you want to go full circle, it's going to a take bit of chaos to get there.",
+  "phase": "B"
+ },
+ {
+  "id": 1886,
+  "ctx": "dialog LoopNpc-FinalBossLevel[2].message (speaker -)",
+  "en": "Would you like to spend 25 chaos gems to go back to the beginning?",
+  "phase": "B"
+ },
+ {
+  "id": 1887,
+  "ctx": "dialog LoopNpc-FinalBossLevel[2].confirmText (speaker -)",
+  "en": "It's a bargain",
+  "phase": "B"
+ },
+ {
+  "id": 1888,
+  "ctx": "dialog LoopNpc-FinalBossLevel[2].cancelText (speaker -)",
+  "en": "Hahaha!",
+  "phase": "B"
+ },
+ {
+  "id": 1889,
+  "ctx": "dialog LoopNpc-FinalBossLevel[3].message (speaker -)",
+  "en": "Make sure you are certain, as things may not have been quite as rosy as you remember.",
+  "phase": "B"
+ },
+ {
+  "id": 1890,
+  "ctx": "dialog LoopNpc-FinalBossLevel[3].confirmText (speaker -)",
+  "en": "I'm ready",
+  "phase": "B"
+ },
+ {
+  "id": 1891,
+  "ctx": "dialog LoopNpc-FinalBossLevel[4].message (speaker -)",
+  "en": "You seem to be lacking in the gem department.",
+  "phase": "B"
+ },
+ {
+  "id": 1892,
+  "ctx": "dialog LoopNpc-FinalBossLevel[5].message (speaker -)",
+  "en": "Hold on to your hood. This may seem a bit familiar.",
+  "phase": "B"
+ },
+ {
+  "id": 1893,
+  "ctx": "dialog CursedMerchant-Hub[0].message (speaker CursedMerchant)",
+  "en": "These relics will cost you more than just a few gems...",
+  "phase": "B"
+ },
+ {
+  "id": 1894,
+  "ctx": "dialog CursedMerchant-Hub[1].message (speaker -)",
+  "en": "Remember to be careful what you wish for.",
+  "phase": "B"
+ },
+ {
+  "id": 1895,
+  "ctx": "dialog AirBoss-Intro[0].message (speaker AirBoss)",
+  "en": "It would be a shame for you to come this far and choke under pressure.",
+  "phase": "B"
+ },
+ {
+  "id": 1896,
+  "ctx": "dialog AirBoss-Intro[1].message (speaker -)",
+  "en": "Throw caution to the wind and give me your all!",
+  "phase": "B"
+ },
+ {
+  "id": 1897,
+  "ctx": "dialog AirBoss-Win[0].message (speaker AirBoss)",
+  "en": "Sailing against the wind, are you?",
+  "phase": "B"
+ },
+ {
+  "id": 1898,
+  "ctx": "dialog AirBoss-Win[1].message (speaker -)",
+  "en": "Then catch your breath while you can, for turbulent times lie ahead.",
+  "phase": "B"
+ },
+ {
+  "id": 1899,
+  "ctx": "dialog AirBoss-Ending[0].message (speaker AirBoss)",
+  "en": "A breathtaking performance.",
+  "phase": "B"
+ },
+ {
+  "id": 1900,
+  "ctx": "dialog AirBoss-Ending[1].message (speaker -)",
+  "en": "Any doubts of your skill have been completely scattered to the wind.",
+  "phase": "B"
+ },
+ {
+  "id": 1901,
+  "ctx": "dialog Banker[0].message (speaker Banker)",
+  "en": "Is there anything quite as splendid as a magnificent pile of gold?",
+  "phase": "B"
+ },
+ {
+  "id": 1902,
+  "ctx": "dialog Banker[1].message (speaker -)",
+  "en": "Let's make a deal! All of your gold for all of my chaos gems!",
+  "phase": "B"
+ },
+ {
+  "id": 1903,
+  "ctx": "dialog Banker[2].message (speaker -)",
+  "en": "You don't seem to have enough glittering goodness to make it worth my while.",
+  "phase": "B"
+ },
+ {
+  "id": 1904,
+  "ctx": "dialog Banker[3].message (speaker -)",
+  "en": "Good as gold! Let's do it again next time!",
+  "phase": "B"
+ },
+ {
+  "id": 1905,
+  "ctx": "dialog BossRushNpc-Hub[0].message (speaker BossRushNpc)",
+  "en": "You are formally invited to a special engagement of the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1906,
+  "ctx": "dialog BossRushNpc-Hub[1].message (speaker -)",
+  "en": "Please note that you won't be able to take any cursed relics or gold with you.",
+  "phase": "B"
+ },
+ {
+  "id": 1907,
+  "ctx": "dialog BossRushNpc-Hub[2].message (speaker -)",
+  "en": "Would you like to spend 10 chaos gems to participate?",
+  "phase": "B"
+ },
+ {
+  "id": 1908,
+  "ctx": "dialog BossRushNpc-Hub[2].confirmText (speaker -) (+1 more)",
+  "en": "Let's go!",
+  "phase": "B"
+ },
+ {
+  "id": 1909,
+  "ctx": "dialog BossRushNpc-Hub[3].message (speaker -)",
+  "en": "Unfortunately, it seems you are short on gems. Remember that honor comes at a price.",
+  "phase": "B"
+ },
+ {
+  "id": 1910,
+  "ctx": "dialog BossRushNpc-Hub[4].message (speaker -)",
+  "en": "Very well. Please enter through the adjacent portal when you are ready.",
+  "phase": "B"
+ },
+ {
+  "id": 1911,
+  "ctx": "dialog DifficultyNpc-Hub[0].message (speaker DifficultyNpc)",
+  "en": "You there! Your eyes tell me you're searching for a real challenge!",
+  "phase": "B"
+ },
+ {
+  "id": 1912,
+  "ctx": "dialog DifficultyNpc-Hub[1].message (speaker -)",
+  "en": "I know a way through the Chaos Trials that will test even the greatest of wizards!",
+  "phase": "B"
+ },
+ {
+  "id": 1913,
+  "ctx": "dialog DifficultyNpc-Hub[2].message (speaker -)",
+  "en": "How about it? It'll cost you just 10 gems to test your true potential!",
+  "phase": "B"
+ },
+ {
+  "id": 1914,
+  "ctx": "dialog DifficultyNpc-Hub[2].cancelText (speaker -)",
+  "en": "I'm not ready",
+  "phase": "B"
+ },
+ {
+  "id": 1915,
+  "ctx": "dialog DifficultyNpc-Hub[3].message (speaker -)",
+  "en": "What a shame. It seems you don't have enough gems.",
+  "phase": "B"
+ },
+ {
+  "id": 1916,
+  "ctx": "dialog DifficultyNpc-Hub[4].message (speaker -)",
+  "en": "I like your bold attitude! Please use the portal next to us when you are ready!",
+  "phase": "B"
+ },
+ {
+  "id": 1917,
+  "ctx": "dialog PvP-Statue-Default[0].message (speaker PvPStageDefault)",
+  "en": "Pure PvP!",
+  "phase": "B"
+ },
+ {
+  "id": 1918,
+  "ctx": "dialog PvP-Statue-Fire[0].message (speaker PvPStageFire)",
+  "en": "Deal double damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1919,
+  "ctx": "dialog PvP-Statue-Ice[0].message (speaker PvPStageIce)",
+  "en": "Signature charges at center!",
+  "phase": "B"
+ },
+ {
+  "id": 1920,
+  "ctx": "dialog PvP-Statue-Air[0].message (speaker PvPStageAir)",
+  "en": "Lowered cooldowns and faster movement!",
+  "phase": "B"
+ },
+ {
+  "id": 1921,
+  "ctx": "dialog PvP-Statue-Earth[0].message (speaker PvPStageEarth)",
+  "en": "Lowered stun durations!",
+  "phase": "B"
+ },
+ {
+  "id": 1922,
+  "ctx": "dialog PvP-Statue-Lightning[0].message (speaker PvPStageLightning)",
+  "en": "Arcana spawns are enhanced!",
+  "phase": "B"
+ },
+ {
+  "id": 1923,
+  "ctx": "dialog PvP-Statue-Chaos[0].message (speaker PvPStageChaos)",
+  "en": "Enemies spawn constantly!",
+  "phase": "B"
+ },
+ {
+  "id": 1924,
+  "ctx": "dialog LightningBoss-Intro[0].message (speaker LightningBossA)",
+  "en": "It's shocking that you made it this far!",
+  "phase": "B"
+ },
+ {
+  "id": 1925,
+  "ctx": "dialog LightningBoss-Intro[1].message (speaker LightningBossB)",
+  "en": "But we're here to make sure you stay grounded.",
+  "phase": "B"
+ },
+ {
+  "id": 1926,
+  "ctx": "dialog LightningBoss-Win[0].message (speaker LightningBossA)",
+  "en": "We didn't expect you to put up so much resistance!",
+  "phase": "B"
+ },
+ {
+  "id": 1927,
+  "ctx": "dialog LightningBoss-Win[1].message (speaker LightningBossB)",
+  "en": "But you really know how to amp things up!",
+  "phase": "B"
+ },
+ {
+  "id": 1928,
+  "ctx": "dialog LightningBossA-Ending[0].message (speaker LightningBossA)",
+  "en": "What an electrifying adventure!",
+  "phase": "B"
+ },
+ {
+  "id": 1929,
+  "ctx": "dialog LightningBossB-Ending[0].message (speaker LightningBossB)",
+  "en": "You've really lived up to your potential.",
+  "phase": "B"
+ },
+ {
+  "id": 1930,
+  "ctx": "dialog SpellMerchant-Lightning[0].message (speaker SpellMerchant)",
+  "en": "See anything that sparks your interest?",
+  "phase": "B"
+ },
+ {
+  "id": 1931,
+  "ctx": "dialog ItemMerchant-Lightning[0].message (speaker ItemMerchant)",
+  "en": "This place always gives me the jitters!",
+  "phase": "B"
+ },
+ {
+  "id": 1932,
+  "ctx": "dialog LoadoutNpc-PlayerRoomTutorial[0].message (speaker LoadoutNpc)",
+  "en": "Hey there! My name is Cammy and I'm here to help you remember your favorite sets of relics, arcana, and outfits!",
+  "phase": "B"
+ },
+ {
+  "id": 1933,
+  "ctx": "dialog LoadoutNpc-PlayerRoomTutorial[1].message (speaker -)",
+  "en": "Why don't we take a quick picture right now to remember this moment?",
+  "phase": "B"
+ },
+ {
+  "id": 1934,
+  "ctx": "dialog LoadoutNpc-PlayerRoom[0].message (speaker LoadoutNpc)",
+  "en": "I'm loving your look today! Let's take a picture to remember it!",
+  "phase": "B"
+ },
+ {
+  "id": 1935,
+  "ctx": "dialog LoadoutNpc-PlayerRoom[1].message (speaker -)",
+  "en": "It's great to reminisce about the past, but make sure you don't lose focus of your goal!",
+  "phase": "B"
+ },
+ {
+  "id": 1936,
+  "ctx": "dialog LoadoutNpc-PlayerRoom[2].message (speaker -)",
+  "en": "Hey! Want to take a look at some of your past looks?",
+  "phase": "B"
+ },
+ {
+  "id": 1937,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[0].message (speaker JukeboxNpc)",
+  "en": "Hey hey! What do you say we shake things up a bit?",
+  "phase": "B"
+ },
+ {
+  "id": 1938,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[1].message (speaker -)",
+  "en": "Let's sink into some smooth jazz tracks!",
+  "phase": "B"
+ },
+ {
+  "id": 1939,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[1].confirmText (speaker -)",
+  "en": "Let's jam!",
+  "phase": "B"
+ },
+ {
+  "id": 1940,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[1].cancelText (speaker -)",
+  "en": "Maybe later",
+  "phase": "B"
+ },
+ {
+  "id": 1941,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[2].message (speaker -)",
+  "en": "What do you say to a nice piano solo?",
+  "phase": "B"
+ },
+ {
+  "id": 1942,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[2].confirmText (speaker -)",
+  "en": "Sounds good!",
+  "phase": "B"
+ },
+ {
+  "id": 1943,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[2].cancelText (speaker -)",
+  "en": "I'll pass",
+  "phase": "B"
+ },
+ {
+  "id": 1944,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[3].message (speaker -)",
+  "en": "You can never go wrong with a classic!",
+  "phase": "B"
+ },
+ {
+  "id": 1945,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[3].confirmText (speaker -)",
+  "en": "That's right!",
+  "phase": "B"
+ },
+ {
+  "id": 1946,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[3].cancelText (speaker -)",
+  "en": "Nah",
+  "phase": "B"
+ },
+ {
+  "id": 1947,
+  "ctx": "dialog JukeboxNpc-PlayerRoom[4].message (speaker -)",
+  "en": "Here we go!",
+  "phase": "B"
+ }
+]

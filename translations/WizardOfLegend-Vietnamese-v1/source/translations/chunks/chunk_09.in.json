@@ -1,0 +1,650 @@
+[
+ {
+  "id": 1367,
+  "ctx": "itemsinfo HalfHammer.description",
+  "en": "Increases damage and cooldowns for each enemy defeated!",
+  "phase": "B"
+ },
+ {
+  "id": 1369,
+  "ctx": "itemsinfo EvadeUpCritDown.description",
+  "en": "Increases chance to evade but halves your critical hit chance!",
+  "phase": "B"
+ },
+ {
+  "id": 1371,
+  "ctx": "itemsinfo EnemyCountUp.description",
+  "en": "Doubles the number of enemies and lowers their health!",
+  "phase": "B"
+ },
+ {
+  "id": 1373,
+  "ctx": "itemsinfo ExitRoomLocatorItem.description",
+  "en": "Instantly teleports you to the exit when entering a new stage, but the encounter is significantly more difficult! Absorbs other keys.",
+  "phase": "B"
+ },
+ {
+  "id": 1375,
+  "ctx": "itemsinfo HealthToGold.description",
+  "en": "Converts some of your current health to gold on each floor! Effect applies instantly on pick up.",
+  "phase": "B"
+ },
+ {
+  "id": 1377,
+  "ctx": "itemsinfo PlayerEnemyStatusImmune.description",
+  "en": "All players and enemies are now immune to elemental status effects and deal extra damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1379,
+  "ctx": "itemsinfo BasicChargeTimeUp.description",
+  "en": "Increases basic arcana damage and reduces the charge time for any basic arcana with a charged final attack! Increases cooldowns for all arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1381,
+  "ctx": "itemsinfo MaxHPDownDamageUpPercent.description",
+  "en": "Max health is reduced but damage is increased as health gets lower!",
+  "phase": "B"
+ },
+ {
+  "id": 1383,
+  "ctx": "itemsinfo SummonDamageDurationUpCooldownUp.description",
+  "en": "Increases the damage, duration, and cooldown for all summon arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1385,
+  "ctx": "itemsinfo CritDamageUpDamageDown.description",
+  "en": "Lowers all damage dealt but critical hit damage is significantly increased!",
+  "phase": "B"
+ },
+ {
+  "id": 1387,
+  "ctx": "itemsinfo NoPlatinumDamageUp.description",
+  "en": "All chaos gems found are no longer gained, but increase damage instead!",
+  "phase": "B"
+ },
+ {
+  "id": 1389,
+  "ctx": "itemsinfo BuyWithPlat.description",
+  "en": "Enables you to purchase items with chaos gems when you don't have sufficient gold!",
+  "phase": "B"
+ },
+ {
+  "id": 1391,
+  "ctx": "itemsinfo DamageOnStageLoad.description",
+  "en": "Increases damage when first arriving on a stage but lowers damage after a short duration! Has no effect on Council Member stages.",
+  "phase": "B"
+ },
+ {
+  "id": 1393,
+  "ctx": "itemsinfo SignatureOnStageLoad.description",
+  "en": "Arrive on new stages with a fully charged signature in hand! Signature charge and decay rates are reduced!",
+  "phase": "B"
+ },
+ {
+  "id": 1395,
+  "ctx": "itemsinfo ProjDamageUpMeleeDamageDown.description",
+  "en": "All projectile arcana deal increased damage, but melee arcana damage is reduced!",
+  "phase": "B"
+ },
+ {
+  "id": 1397,
+  "ctx": "itemsinfo EmpoweredDamageUp.description",
+  "en": "Increases damage of all enhanced arcana! Damage decreased for all arcana that are not enhanced.",
+  "phase": "B"
+ },
+ {
+  "id": 1399,
+  "ctx": "itemsinfo ReplaceNonCursedRelics.description",
+  "en": "Replaces all non-cursed relics in your inventory with a random cursed relic! Increase health and movement speed for each cursed relic in your inventory!",
+  "phase": "B"
+ },
+ {
+  "id": 1401,
+  "ctx": "itemsinfo CritChanceDownDamageUp.description",
+  "en": "Increases critical hit damage but lowers critical hit chance!",
+  "phase": "B"
+ },
+ {
+  "id": 1403,
+  "ctx": "itemsinfo CurseEveryFloor.description",
+  "en": "Gain a cursed relic at the start of each stage! Does not apply if inventory is full of cursed relics.",
+  "phase": "B"
+ },
+ {
+  "id": 1523,
+  "ctx": "dialog Template[0].message (speaker ItemMerchant)",
+  "en": "Default Message",
+  "phase": "B"
+ },
+ {
+  "id": 1524,
+  "ctx": "dialog MuseumWorker-Lobby[0].message (speaker MuseumWorker-Lobby)",
+  "en": "Welcome to the Museum of Lanova!",
+  "phase": "B"
+ },
+ {
+  "id": 1525,
+  "ctx": "dialog MuseumWorker-Lobby[1].message (speaker -)",
+  "en": "Here's a complimentary Air Burst dash arcana for your convenience!",
+  "phase": "B"
+ },
+ {
+  "id": 1526,
+  "ctx": "dialog MuseumWorker-Arcana[0].message (speaker MuseumWorker-Arcana)",
+  "en": "Hey there! Here are a couple of arcana for you to try out!",
+  "phase": "B"
+ },
+ {
+  "id": 1527,
+  "ctx": "dialog MuseumWorker-Arcana[1].message (speaker -)",
+  "en": "While these replicas won't have any real effects, you can use them in the museum's interactive exhibits!",
+  "phase": "B"
+ },
+ {
+  "id": 1528,
+  "ctx": "dialog MuseumWorker-Arcana[2].message (speaker -)",
+  "en": "Try giving those training dummies a good one-two!",
+  "phase": "B"
+ },
+ {
+  "id": 1529,
+  "ctx": "dialog MuseumWorker-Signature[0].message (speaker MuseumWorker-Signature)",
+  "en": "Welcome to the signature arcana exhibit! Try this one out!",
+  "phase": "B"
+ },
+ {
+  "id": 1530,
+  "ctx": "dialog MuseumWorker-Signature[1].message (speaker -)",
+  "en": "When fully charged, the Exploding Fireball signature arcana lets you hurl three fireballs in quick succession!",
+  "phase": "B"
+ },
+ {
+  "id": 1531,
+  "ctx": "dialog MuseumWorker-Signature[2].message (speaker -)",
+  "en": "Signature arcana are normally charged by striking targets with spells.",
+  "phase": "B"
+ },
+ {
+  "id": 1532,
+  "ctx": "dialog MuseumWorker-Signature[3].message (speaker -)",
+  "en": "But for the purposes of this exhibit, you can pick up the blue magic orb in the practice area!",
+  "phase": "B"
+ },
+ {
+  "id": 1533,
+  "ctx": "dialog MuseumWorker-Boss[0].message (speaker MuseumWorker-Boss)",
+  "en": "The Chaos Trials were an annual invitational event, administered by the Lanovian Council of Magic.",
+  "phase": "B"
+ },
+ {
+  "id": 1534,
+  "ctx": "dialog MuseumWorker-Boss[1].message (speaker -)",
+  "en": "These powerful wizards were masters of their chosen elements and fashioned the trials for contestants to undertake.",
+  "phase": "B"
+ },
+ {
+  "id": 1535,
+  "ctx": "dialog MuseumWorker-Enemy[0].message (speaker MuseumWorker-Enemy)",
+  "en": "The Chaos Trials featured a variety of formidable foes conjured from chaos energy.",
+  "phase": "B"
+ },
+ {
+  "id": 1536,
+  "ctx": "dialog MuseumWorker-Enemy[1].message (speaker -)",
+  "en": "Some of these conjured enemies would also be imbued with the elements to pose an even greater threat.",
+  "phase": "B"
+ },
+ {
+  "id": 1537,
+  "ctx": "dialog MuseumWorker-Chaos[0].message (speaker MuseumWorker-Chaos)",
+  "en": "Chaos arcana were specialized arcana, crafted directly from chaos energies, that required great skill and finesse to activate.",
+  "phase": "B"
+ },
+ {
+  "id": 1538,
+  "ctx": "dialog MuseumWorker-Chaos[1].message (speaker -)",
+  "en": "Only wizards who successfully completed the Chaos Trials were entrusted with the possession of chaos arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1539,
+  "ctx": "dialog MuseumWorker-Chaos[2].message (speaker -)",
+  "en": "However, very little is known about the use of these arcana as none of these legendary wizards are around today.",
+  "phase": "B"
+ },
+ {
+  "id": 1540,
+  "ctx": "dialog MuseumWorker-Course[0].message (speaker MuseumWorker-Course)",
+  "en": "Welcome to the Chaos Trials interactive course!",
+  "phase": "B"
+ },
+ {
+  "id": 1541,
+  "ctx": "dialog MuseumWorker-Course[1].message (speaker -)",
+  "en": "This course will give you an idea of what it was like to take on the Chaos Trials!",
+  "phase": "B"
+ },
+ {
+  "id": 1542,
+  "ctx": "dialog MuseumWorker-Course[2].message (speaker -)",
+  "en": "Good luck! I know you can do it!",
+  "phase": "B"
+ },
+ {
+  "id": 1543,
+  "ctx": "dialog MuseumWorker-Block[0].message (speaker MuseumWorker-Block)",
+  "en": "This section of the exhibit will be opening very shortly. We apologize for the inconvenience.",
+  "phase": "B"
+ },
+ {
+  "id": 1544,
+  "ctx": "dialog MuseumFinalEventNpc[0].message (speaker MuseumPlacard)",
+  "en": "The Insignia of Legend was a mark of distinction granted only to those wizards who successfully overcame the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1545,
+  "ctx": "dialog MuseumFinalEventNpc[1].message (speaker -)",
+  "en": "Other than its ceremonial use, not much else is known about this relic other than that it was crafted directly from chaos energy.",
+  "phase": "B"
+ },
+ {
+  "id": 1546,
+  "ctx": "dialog MuseumInfo-Arcana[0].message (speaker MuseumPlacard)",
+  "en": "On display are some of the arcana that wizards used in the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1547,
+  "ctx": "dialog MuseumInfo-Arcana[1].message (speaker -)",
+  "en": "These arcana were created by virtuosos who imbued their masterpieces with elements refined from chaos.",
+  "phase": "B"
+ },
+ {
+  "id": 1548,
+  "ctx": "dialog MuseumInfo-Arcana[2].message (speaker -)",
+  "en": "By channeling their magical energies through these arcana, wizards would summon the powerful elements depicted in these works.",
+  "phase": "B"
+ },
+ {
+  "id": 1549,
+  "ctx": "dialog MuseumInfo-Signature[0].message (speaker MuseumPlacard)",
+  "en": "Signature arcana were rare, specialized versions of standard arcana that absorbed nearby magical energy.",
+  "phase": "B"
+ },
+ {
+  "id": 1550,
+  "ctx": "dialog MuseumInfo-Signature[1].message (speaker -)",
+  "en": "When fully charged, these arcana released devastatingly powerful versions of the spell they contained.",
+  "phase": "B"
+ },
+ {
+  "id": 1551,
+  "ctx": "dialog MuseumInfo-LegendIntro[0].message (speaker MuseumPlacard)",
+  "en": "Wizards who entered the Chaos Trials were usually garbed in a standard wizarding cloak as shown here.",
+  "phase": "B"
+ },
+ {
+  "id": 1552,
+  "ctx": "dialog MuseumInfo-LegendIntro[1].message (speaker -)",
+  "en": "They were allowed to enter the trials with one of each of the four classes of arcana as well as a relic of their choosing.",
+  "phase": "B"
+ },
+ {
+  "id": 1553,
+  "ctx": "dialog MuseumInfo-LegendRelic[0].message (speaker MuseumPlacard)",
+  "en": "On display here are some of the relics that were used by wizards in the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1554,
+  "ctx": "dialog MuseumInfo-LegendRelic[1].message (speaker -)",
+  "en": "Each of these unique relics had powerful attributes that wizards used to great effect in the trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1555,
+  "ctx": "dialog MuseumInfo-LegendOutfit[0].message (speaker MuseumPlacard)",
+  "en": "Wizarding cloaks used in the Chaos Trials were optimized for quick movement and arcana use.",
+  "phase": "B"
+ },
+ {
+  "id": 1556,
+  "ctx": "dialog MuseumInfo-LegendOutfit[1].message (speaker -)",
+  "en": "Many of these cloaks were even enchanted by skilled tailors to have a variety of potent effects.",
+  "phase": "B"
+ },
+ {
+  "id": 1557,
+  "ctx": "dialog MuseumInfo-LegendRoom[0].message (speaker MuseumPlacard)",
+  "en": "Wizards entering the Chaos Trials often had grimoires full of arcana in their possession.",
+  "phase": "B"
+ },
+ {
+  "id": 1558,
+  "ctx": "dialog MuseumInfo-LegendRoom[1].message (speaker -)",
+  "en": "However, as only one arcana of each class could be used in the trials, they were required to fashion a limited hand that suited their strengths.",
+  "phase": "B"
+ },
+ {
+  "id": 1559,
+  "ctx": "dialog MuseumPlacard-Lobby[0].message (speaker MuseumPlacard)",
+  "en": "This way to the Chaos Trials Exhibit",
+  "phase": "B"
+ },
+ {
+  "id": 1560,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro0[0].message (speaker MuseumPlacard)",
+  "en": "A Lightning Element Arcana",
+  "phase": "B"
+ },
+ {
+  "id": 1561,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro1[0].message (speaker MuseumPlacard)",
+  "en": "A Water Element Arcana",
+  "phase": "B"
+ },
+ {
+  "id": 1562,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro2[0].message (speaker MuseumPlacard)",
+  "en": "A Fire Element Arcana",
+  "phase": "B"
+ },
+ {
+  "id": 1563,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro3[0].message (speaker MuseumPlacard)",
+  "en": "Air Element Arcana",
+  "phase": "B"
+ },
+ {
+  "id": 1564,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro4[0].message (speaker MuseumPlacard)",
+  "en": "Earth Element Arcana",
+  "phase": "B"
+ },
+ {
+  "id": 1565,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro5[0].message (speaker MuseumPlacard)",
+  "en": "Every arcana was handcrafted by a skilled virtuoso like the one shown here.",
+  "phase": "B"
+ },
+ {
+  "id": 1566,
+  "ctx": "dialog MuseumPlacard-ArcanaIntro6[0].message (speaker MuseumPlacard)",
+  "en": "Wizards of the time typically favored a six arcana hand fashioned to their style.",
+  "phase": "B"
+ },
+ {
+  "id": 1567,
+  "ctx": "dialog MuseumPlacard-ArcanaPractice0[0].message (speaker MuseumPlacard)",
+  "en": "Basic Arcana: Wind Slash",
+  "phase": "B"
+ },
+ {
+  "id": 1568,
+  "ctx": "dialog MuseumPlacard-ArcanaPractice1[0].message (speaker MuseumPlacard)",
+  "en": "Standard Arcana: Dragon Arc",
+  "phase": "B"
+ },
+ {
+  "id": 1569,
+  "ctx": "dialog MuseumPlacard-SponsorMain[0].message (speaker MuseumPlacard)",
+  "en": "The Museum of Lanova would like to thank our most generous sponsors.",
+  "phase": "B"
+ },
+ {
+  "id": 1570,
+  "ctx": "dialog MuseumPlacard-SponsorDohnbi[0].message (speaker MuseumPlacard)",
+  "en": "Museum Chairman Dohnbi Kim",
+  "phase": "B"
+ },
+ {
+  "id": 1571,
+  "ctx": "dialog MuseumPlacard-SponsorJason[0].message (speaker MuseumPlacard)",
+  "en": "Museum Benefactor Jason Choi",
+  "phase": "B"
+ },
+ {
+  "id": 1572,
+  "ctx": "dialog MuseumPlacard-SponsorJacob[0].message (speaker MuseumPlacard)",
+  "en": "Museum Benefactors Jacob Burch, Melissa Hill, and Indy",
+  "phase": "B"
+ },
+ {
+  "id": 1573,
+  "ctx": "dialog MuseumPlacard-ArcanaSignature0[0].message (speaker MuseumPlacard)",
+  "en": "Signature Arcana: Whirling Tornado",
+  "phase": "B"
+ },
+ {
+  "id": 1574,
+  "ctx": "dialog MuseumPlacard-ArcanaSignature1[0].message (speaker MuseumPlacard)",
+  "en": "Signature Arcana: Flame Breath",
+  "phase": "B"
+ },
+ {
+  "id": 1575,
+  "ctx": "dialog MuseumPlacard-ArcanaSignature2[0].message (speaker MuseumPlacard)",
+  "en": "Signature Arcana: Ball Lightning",
+  "phase": "B"
+ },
+ {
+  "id": 1576,
+  "ctx": "dialog MuseumPlacard-ArcanaOverdrive0[0].message (speaker MuseumPlacard)",
+  "en": "Signature arcana were more elaborate in their design and effect when compared to their standard counterparts.",
+  "phase": "B"
+ },
+ {
+  "id": 1577,
+  "ctx": "dialog MuseumPlacard-ArcanaOverdrive1[0].message (speaker MuseumPlacard)",
+  "en": "Signature Arcana: Exploding Fireball",
+  "phase": "B"
+ },
+ {
+  "id": 1578,
+  "ctx": "dialog MuseumPlacard-Boss0[0].message (speaker MuseumPlacard)",
+  "en": "Council Member: Flame Empress Zeal",
+  "phase": "B"
+ },
+ {
+  "id": 1579,
+  "ctx": "dialog MuseumPlacard-Boss1[0].message (speaker MuseumPlacard)",
+  "en": "Council Member: Earth Lord Atlas",
+  "phase": "B"
+ },
+ {
+  "id": 1580,
+  "ctx": "dialog MuseumPlacard-Boss2[0].message (speaker MuseumPlacard)",
+  "en": "Council Member: Frost Queen Freiya",
+  "phase": "B"
+ },
+ {
+  "id": 1581,
+  "ctx": "dialog MuseumPlacard-Enemy0[0].message (speaker MuseumPlacard)",
+  "en": "A mighty chaos knight readies for battle.",
+  "phase": "B"
+ },
+ {
+  "id": 1582,
+  "ctx": "dialog MuseumPlacard-Enemy1[0].message (speaker MuseumPlacard)",
+  "en": "A stealthy chaos rogue shifts into the shadows.",
+  "phase": "B"
+ },
+ {
+  "id": 1583,
+  "ctx": "dialog MuseumPlacard-Enemy2[0].message (speaker MuseumPlacard)",
+  "en": "A fearsome chaos mage prepares an arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1584,
+  "ctx": "dialog MuseumPlacard-Chaos0[0].message (speaker MuseumPlacard)",
+  "en": "Chaos gems were rare crystals that were often used as currency by various artificers of the time.",
+  "phase": "B"
+ },
+ {
+  "id": 1585,
+  "ctx": "dialog MuseumPlacard-Chaos1[0].message (speaker MuseumPlacard)",
+  "en": "Standard metallic coins were also used to trade for goods and services.",
+  "phase": "B"
+ },
+ {
+  "id": 1586,
+  "ctx": "dialog MuseumPlacard-Chaos2[0].message (speaker MuseumPlacard)",
+  "en": "Rare Chaos Arcana with unknown effects.",
+  "phase": "B"
+ },
+ {
+  "id": 1587,
+  "ctx": "dialog MuseumExtra-Entrance0[0].message (speaker MuseumExtra-Entrance0)",
+  "en": "I love to come by to relax and feed the birds.",
+  "phase": "B"
+ },
+ {
+  "id": 1588,
+  "ctx": "dialog MuseumExtra-Entrance0[1].message (speaker -)",
+  "en": "If you're looking for the Museum of Lanova, it's just up ahead.",
+  "phase": "B"
+ },
+ {
+  "id": 1589,
+  "ctx": "dialog MuseumExtra-Lobby0[0].message (speaker MuseumExtra-Lobby0)",
+  "en": "I'm supposed to meet my friend for the Chaos Trials exhibit, but she's running a bit late.",
+  "phase": "B"
+ },
+ {
+  "id": 1590,
+  "ctx": "dialog MuseumExtra-Lobby1[0].message (speaker MuseumExtra-Lobby1)",
+  "en": "We love coming to the museum! All of the exhibits are so fun and interactive!",
+  "phase": "B"
+ },
+ {
+  "id": 1591,
+  "ctx": "dialog MuseumExtra-Lobby1[1].message (speaker MuseumExtra-Lobby1a)",
+  "en": "He always gets so excited about this place.",
+  "phase": "B"
+ },
+ {
+  "id": 1592,
+  "ctx": "dialog MuseumExtra-Lobby2[0].message (speaker MuseumExtra-Lobby2)",
+  "en": "Did you know that true wizards never ever take their hoods off?",
+  "phase": "B"
+ },
+ {
+  "id": 1593,
+  "ctx": "dialog MuseumExtra-Lobby2[1].message (speaker MuseumExtra-Lobby2a)",
+  "en": "Never ever? Ever ever ever?",
+  "phase": "B"
+ },
+ {
+  "id": 1594,
+  "ctx": "dialog MuseumExtra-Lobby2[2].message (speaker MuseumExtra-Lobby2)",
+  "en": "Never.",
+  "phase": "B"
+ },
+ {
+  "id": 1595,
+  "ctx": "dialog MuseumExtra-ArcanaDisplay0[0].message (speaker MuseumExtra-ArcanaDisplay0)",
+  "en": "It's always surprising to see just how many different arcana they had back in the day.",
+  "phase": "B"
+ },
+ {
+  "id": 1596,
+  "ctx": "dialog MuseumExtra-ArcanaDisplay0[1].message (speaker MuseumExtra-ArcanaDisplay0a)",
+  "en": "It makes sense as each arcana crafting virtuoso had different designs and goals in mind.",
+  "phase": "B"
+ },
+ {
+  "id": 1597,
+  "ctx": "dialog MuseumExtra-ArcanaDisplay1[0].message (speaker MuseumExtra-ArcanaDisplay1)",
+  "en": "It's great that arcana are protected by the magic they're created with.",
+  "phase": "B"
+ },
+ {
+  "id": 1598,
+  "ctx": "dialog MuseumExtra-ArcanaDisplay1[1].message (speaker -)",
+  "en": "It means I can take all the flash photos I want!",
+  "phase": "B"
+ },
+ {
+  "id": 1599,
+  "ctx": "dialog MuseumExtra-ArcanaPractice0[0].message (speaker MuseumExtra-ArcanaPractice0)",
+  "en": "That Dragon Arc arcana would be awesome at a fireworks show!",
+  "phase": "B"
+ },
+ {
+  "id": 1600,
+  "ctx": "dialog MuseumExtra-ArcanaPractice1[0].message (speaker MuseumExtra-ArcanaPractice1)",
+  "en": "Yes! This is what I got into costume for!",
+  "phase": "B"
+ },
+ {
+  "id": 1601,
+  "ctx": "dialog MuseumExtra-ArcanaPractice2[0].message (speaker MuseumExtra-ArcanaPractice2)",
+  "en": "He's so excited to try all the arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1602,
+  "ctx": "dialog MuseumExtra-ArcanaSignature0[0].message (speaker MuseumExtra-ArcanaSignature0)",
+  "en": "These flames feel surprisingly nice and toasty! I'm glad I didn't bring a sweater.",
+  "phase": "B"
+ },
+ {
+  "id": 1603,
+  "ctx": "dialog MuseumExtra-ArcanaSignature0[1].message (speaker MuseumExtra-ArcanaSignature0a)",
+  "en": "Too. Hot. Must. Leave. Now.",
+  "phase": "B"
+ },
+ {
+  "id": 1604,
+  "ctx": "dialog MuseumExtra-ArcanaSignature1[0].message (speaker MuseumExtra-ArcanaSignature1)",
+  "en": "I've read all the books written about signature arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1605,
+  "ctx": "dialog MuseumExtra-ArcanaSignature1[1].message (speaker -)",
+  "en": "They all seemed to have enhancements that altered their spells in some way to make them more effective.",
+  "phase": "B"
+ },
+ {
+  "id": 1606,
+  "ctx": "dialog MuseumExtra-ArcanaOverdrive0[0].message (speaker MuseumExtra-ArcanaOverdrive0)",
+  "en": "Shooting giant balls of fire from your hands is awesome!",
+  "phase": "B"
+ },
+ {
+  "id": 1607,
+  "ctx": "dialog MuseumExtra-ArcanaOverdrive0[1].message (speaker MuseumExtra-ArcanaOverdrive0a)",
+  "en": "I know right! Use a few slashes to get into the groove, then blast them away!",
+  "phase": "B"
+ },
+ {
+  "id": 1608,
+  "ctx": "dialog MuseumExtra-Boss0[0].message (speaker MuseumExtra-Boss0)",
+  "en": "Zeal's my favorite! Her style is lit-erally on fire!",
+  "phase": "B"
+ },
+ {
+  "id": 1609,
+  "ctx": "dialog MuseumExtra-Boss0[1].message (speaker MuseumExtra-Boss0a)",
+  "en": "It appears she was quite the pistol indeed.",
+  "phase": "B"
+ },
+ {
+  "id": 1610,
+  "ctx": "dialog MuseumExtra-Boss1[0].message (speaker MuseumExtra-Boss1)",
+  "en": "I read somewhere that Freiya was the first Council Member and Atlas joined shortly after meeting her.",
+  "phase": "B"
+ },
+ {
+  "id": 1611,
+  "ctx": "dialog MuseumExtra-Enemy0[0].message (speaker MuseumExtra-Enemy0)",
+  "en": "This chaos army looks pretty strong. Taking on all of them at once would be scary!",
+  "phase": "B"
+ }
+]

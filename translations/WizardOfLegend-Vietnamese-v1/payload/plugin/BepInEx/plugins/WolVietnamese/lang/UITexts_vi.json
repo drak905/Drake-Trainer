@@ -1,0 +1,904 @@
+{
+ "uiTexts": [
+  {
+   "uiTextID": "titleScreen-version",
+   "displayText": "RC v1.0"
+  },
+  {
+   "uiTextID": "titleScreen-startPrompt",
+   "displayText": "Nhấn nút bất kỳ"
+  },
+  {
+   "uiTextID": "titleScreen-onePlayer",
+   "displayText": "Một Người Chơi"
+  },
+  {
+   "uiTextID": "titleScreen-twoPlayers",
+   "displayText": "Hai Người Chơi"
+  },
+  {
+   "uiTextID": "titleScreen-versus",
+   "displayText": "Đối Kháng"
+  },
+  {
+   "uiTextID": "titleScreen-options",
+   "displayText": "Tùy chọn"
+  },
+  {
+   "uiTextID": "titleScreen-credits",
+   "displayText": "Giới thiệu nhóm làm game"
+  },
+  {
+   "uiTextID": "titleScreen-exit",
+   "displayText": "Thoát"
+  },
+  {
+   "uiTextID": "titleScreen-connect2ndController",
+   "displayText": "Vui lòng kết nối tay cầm thứ hai"
+  },
+  {
+   "uiTextID": "language-English",
+   "displayText": "English"
+  },
+  {
+   "uiTextID": "language-Spanish",
+   "displayText": "ESPAÑOL"
+  },
+  {
+   "uiTextID": "language-Chinese",
+   "displayText": "汉语中文"
+  },
+  {
+   "uiTextID": "language-Japanese",
+   "displayText": "日本語"
+  },
+  {
+   "uiTextID": "language-Korean",
+   "displayText": "한국어"
+  },
+  {
+   "uiTextID": "language-French",
+   "displayText": "Français"
+  },
+  {
+   "uiTextID": "language-German",
+   "displayText": "Deutsch"
+  },
+  {
+   "uiTextID": "language-Russian",
+   "displayText": "Русский"
+  },
+  {
+   "uiTextID": "language-Developer",
+   "displayText": "Nhà Phát Triển"
+  },
+  {
+   "uiTextID": "language-Zzyzx",
+   "displayText": "Zzyzx"
+  },
+  {
+   "uiTextID": "optionsMenu-title",
+   "displayText": "Tùy chọn"
+  },
+  {
+   "uiTextID": "confirmWindow-title",
+   "displayText": "Bạn chắc chứ?"
+  },
+  {
+   "uiTextID": "confirmWindow-titleSecond",
+   "displayText": "Thật sự chắc chứ?"
+  },
+  {
+   "uiTextID": "confirmWindow-titleThird",
+   "displayText": "Chắc chắn tuyệt đối chứ?"
+  },
+  {
+   "uiTextID": "confirmWindow-titleRestart",
+   "displayText": "Chơi lại từ đầu?"
+  },
+  {
+   "uiTextID": "confirmWindow-cancel",
+   "displayText": "Không"
+  },
+  {
+   "uiTextID": "confirmWindow-confirm",
+   "displayText": "Có"
+  },
+  {
+   "uiTextID": "optionsMenu-videoBanner",
+   "displayText": "- Hình Ảnh -"
+  },
+  {
+   "uiTextID": "optionsMenu-resolution",
+   "displayText": "Độ Phân Giải"
+  },
+  {
+   "uiTextID": "optionsMenu-fullscreen",
+   "displayText": "Toàn Màn Hình"
+  },
+  {
+   "uiTextID": "optionsMenu-brightness",
+   "displayText": "Độ Sáng"
+  },
+  {
+   "uiTextID": "optionsMenu-vsync",
+   "displayText": "V-Sync"
+  },
+  {
+   "uiTextID": "optionsMenu-systemCursor",
+   "displayText": "Con Trỏ Hệ Thống"
+  },
+  {
+   "uiTextID": "optionsMenu-audioBanner",
+   "displayText": "- Âm Thanh -"
+  },
+  {
+   "uiTextID": "optionsMenu-music",
+   "displayText": "Nhạc Nền"
+  },
+  {
+   "uiTextID": "optionsMenu-sfx",
+   "displayText": "Hiệu Ứng Âm"
+  },
+  {
+   "uiTextID": "optionsMenu-gameplayBanner",
+   "displayText": "- Lối Chơi -"
+  },
+  {
+   "uiTextID": "optionsMenu-cameraShake",
+   "displayText": "Rung Màn Hình"
+  },
+  {
+   "uiTextID": "optionsMenu-minimapSize",
+   "displayText": "Cỡ Bản Đồ Nhỏ"
+  },
+  {
+   "uiTextID": "optionsMenu-numbers",
+   "displayText": "Hiện Con Số"
+  },
+  {
+   "uiTextID": "optionsMenu-gamepad",
+   "displayText": "Nút Tay Cầm"
+  },
+  {
+   "uiTextID": "optionsMenu-gamepadValue",
+   "displayText": "Kiểu "
+  },
+  {
+   "uiTextID": "optionsMenu-systemBanner",
+   "displayText": "- Hệ Thống -"
+  },
+  {
+   "uiTextID": "optionsMenu-language",
+   "displayText": "Ngôn Ngữ"
+  },
+  {
+   "uiTextID": "optionsMenu-buttonConfig",
+   "displayText": "Cài Đặt Phím"
+  },
+  {
+   "uiTextID": "optionsMenu-resetData",
+   "displayText": "Xóa Dữ Liệu Lưu"
+  },
+  {
+   "uiTextID": "optionsMenu-setDefaults",
+   "displayText": "Đặt Về Mặc Định"
+  },
+  {
+   "uiTextID": "optionsMenu-goBack",
+   "displayText": "Quay lại"
+  },
+  {
+   "uiTextID": "keyConfigMenu-title",
+   "displayText": "Cài Đặt Phím"
+  },
+  {
+   "uiTextID": "keyConfigMenu-moveUp",
+   "displayText": "Đi Lên"
+  },
+  {
+   "uiTextID": "keyConfigMenu-moveDown",
+   "displayText": "Đi Xuống"
+  },
+  {
+   "uiTextID": "keyConfigMenu-moveLeft",
+   "displayText": "Đi Trái"
+  },
+  {
+   "uiTextID": "keyConfigMenu-moveRight",
+   "displayText": "Đi Phải"
+  },
+  {
+   "uiTextID": "keyConfigMenu-spell0",
+   "displayText": "Phép 1"
+  },
+  {
+   "uiTextID": "keyConfigMenu-spell1",
+   "displayText": "Phép 2"
+  },
+  {
+   "uiTextID": "keyConfigMenu-spell2",
+   "displayText": "Phép 3"
+  },
+  {
+   "uiTextID": "keyConfigMenu-spell3",
+   "displayText": "Phép 4"
+  },
+  {
+   "uiTextID": "keyConfigMenu-spell4",
+   "displayText": "Phép 5"
+  },
+  {
+   "uiTextID": "keyConfigMenu-spell5",
+   "displayText": "Phép 6"
+  },
+  {
+   "uiTextID": "keyConfigMenu-interact",
+   "displayText": "Tương Tác"
+  },
+  {
+   "uiTextID": "keyConfigMenu-menu",
+   "displayText": "Túi Đồ"
+  },
+  {
+   "uiTextID": "keyConfigMenu-map",
+   "displayText": "Bản Đồ"
+  },
+  {
+   "uiTextID": "keyConfigMenu-mouseAim",
+   "displayText": "Ngắm Bằng Chuột"
+  },
+  {
+   "uiTextID": "keyConfigMenu-setDefaults",
+   "displayText": "Đặt Về Mặc Định"
+  },
+  {
+   "uiTextID": "keyConfigMenu-goBack",
+   "displayText": "Quay lại"
+  },
+  {
+   "uiTextID": "keyConfigMenu-anyKey",
+   "displayText": "Nhấn Phím Bất Kỳ\n(Esc để hủy)"
+  },
+  {
+   "uiTextID": "pauseMenu-title",
+   "displayText": "Tạm Dừng"
+  },
+  {
+   "uiTextID": "pauseMenu-resume",
+   "displayText": "Tiếp tục"
+  },
+  {
+   "uiTextID": "pauseMenu-titleScreen",
+   "displayText": "Màn Hình Chính"
+  },
+  {
+   "uiTextID": "pauseMenu-skip",
+   "displayText": "Bỏ Qua Khu"
+  },
+  {
+   "uiTextID": "pauseMenu-options",
+   "displayText": "Tùy chọn"
+  },
+  {
+   "uiTextID": "pauseMenu-quit",
+   "displayText": "Thoát Game"
+  },
+  {
+   "uiTextID": "gameController-stageTitle",
+   "displayText": "Tầng"
+  },
+  {
+   "uiTextID": "minimap-enemyIcons",
+   "displayText": "Kẻ Địch"
+  },
+  {
+   "uiTextID": "stageTitle-iceStage",
+   "displayText": "Ngục Giá Lạnh"
+  },
+  {
+   "uiTextID": "stageTitle-earthStage",
+   "displayText": "Sân Vườn Sống"
+  },
+  {
+   "uiTextID": "stageTitle-fireStage",
+   "displayText": "Lò Lửa Rực Cháy"
+  },
+  {
+   "uiTextID": "stageTitle-Hub",
+   "displayText": "Quảng Trường Lanova"
+  },
+  {
+   "uiTextID": "stageTitle-Tutorial",
+   "displayText": "Bảo Tàng Lanova"
+  },
+  {
+   "uiTextID": "loadingScreen-loading",
+   "displayText": "Đang Tải ..."
+  },
+  {
+   "uiTextID": "loadingScreen-pressButton",
+   "displayText": "Nhấn nút bất kỳ"
+  },
+  {
+   "uiTextID": "loadingScreen-generation0",
+   "displayText": "Tái Tạo Lâu Đài"
+  },
+  {
+   "uiTextID": "loadingScreen-generation1",
+   "displayText": "Khắc Họa Bố Cục"
+  },
+  {
+   "uiTextID": "loadingScreen-generation2",
+   "displayText": "Xua Tan Bóng Tối"
+  },
+  {
+   "uiTextID": "loadingScreen-generation3",
+   "displayText": "Chọn Món Yêu Thích"
+  },
+  {
+   "uiTextID": "loadingScreen-generation4",
+   "displayText": "Trang Trí Nội Thất"
+  },
+  {
+   "uiTextID": "loadingScreen-generation5",
+   "displayText": "Triệu Hồi Kẻ Địch"
+  },
+  {
+   "uiTextID": "loadingScreen-generation6",
+   "displayText": "Hiện Thực Hóa Phòng"
+  },
+  {
+   "uiTextID": "loadingScreen-generation7",
+   "displayText": "Hoàn Thiện Hoa Văn"
+  },
+  {
+   "uiTextID": "loadingScreen-generation8",
+   "displayText": "Sẵn Sàng Nào"
+  },
+  {
+   "uiTextID": "startPrompt-pressToJoin",
+   "displayText": "Nhấn\n  hoặc  \nĐể Tham Gia"
+  },
+  {
+   "uiTextID": "playerMenu-buttonPrompt",
+   "displayText": "Menu"
+  },
+  {
+   "uiTextID": "playerMenu-spellsTitle",
+   "displayText": "- Arcana -"
+  },
+  {
+   "uiTextID": "playerMenu-swapping",
+   "displayText": "Đang Đổi"
+  },
+  {
+   "uiTextID": "playerMenu-swapPrompt",
+   "displayText": "Nhấn\nĐể Đổi"
+  },
+  {
+   "uiTextID": "playerMenu-dropPrompt",
+   "displayText": "Nhấn\nĐể Bỏ"
+  },
+  {
+   "uiTextID": "playerMenu-relicsTitle",
+   "displayText": "- Di Vật -"
+  },
+  {
+   "uiTextID": "playerMenu-infoTitle",
+   "displayText": "- Thông Tin -"
+  },
+  {
+   "uiTextID": "playerMenu-empowered",
+   "displayText": "Cường hóa: "
+  },
+  {
+   "uiTextID": "deathSummary-title",
+   "displayText": "Kết Quả"
+  },
+  {
+   "uiTextID": "deathSummary-stage",
+   "displayText": "Màn Đạt Được"
+  },
+  {
+   "uiTextID": "deathSummary-time",
+   "displayText": "Tổng Thời Gian"
+  },
+  {
+   "uiTextID": "deathSummary-gold",
+   "displayText": "Vàng Tìm Được"
+  },
+  {
+   "uiTextID": "deathSummary-plat",
+   "displayText": "Ngọc Thu Thập"
+  },
+  {
+   "uiTextID": "deathSummary-enemy",
+   "displayText": "Kẻ Địch Bị Hạ"
+  },
+  {
+   "uiTextID": "deathSummary-confirm",
+   "displayText": "Tiếp tục"
+  },
+  {
+   "uiTextID": "deathSummary-cancel",
+   "displayText": "Thoát"
+  },
+  {
+   "uiTextID": "levelSummary-titlePrefixStandard",
+   "displayText": "Màn"
+  },
+  {
+   "uiTextID": "levelSummary-titleSuffixStandard",
+   "displayText": "Vượt Qua!"
+  },
+  {
+   "uiTextID": "levelSummary-titlePrefixBoss",
+   "displayText": "Trùm"
+  },
+  {
+   "uiTextID": "levelSummary-titleSuffixBoss",
+   "displayText": "Bị Hạ Gục!"
+  },
+  {
+   "uiTextID": "levelSummary-time",
+   "displayText": "Thời Gian"
+  },
+  {
+   "uiTextID": "levelSummary-map",
+   "displayText": "Bản Đồ"
+  },
+  {
+   "uiTextID": "levelSummary-gold",
+   "displayText": "Vàng"
+  },
+  {
+   "uiTextID": "levelSummary-plat",
+   "displayText": "Ngọc"
+  },
+  {
+   "uiTextID": "levelSummary-statsTitle",
+   "displayText": "Thống Kê"
+  },
+  {
+   "uiTextID": "levelSummary-statsValue",
+   "displayText": "Sát Thương Cơ Bản\nSát Thương Phép\nKẻ Địch Bị Hạ\nSát Thương Nhận\nVàng Đã Tiêu"
+  },
+  {
+   "uiTextID": "levelSummary-statsValuePvp",
+   "displayText": "Thưởng PvP"
+  },
+  {
+   "uiTextID": "levelSummary-statsValueTotal",
+   "displayText": "Tổng Điểm"
+  },
+  {
+   "uiTextID": "levelSummary-continue",
+   "displayText": "Tiếp tục"
+  },
+  {
+   "uiTextID": "bossRoom-comboCounter",
+   "displayText": " đòn!"
+  },
+  {
+   "uiTextID": "bossRoom-comboAnnounce",
+   "displayText": " ĐÒN COMBO!!"
+  },
+  {
+   "uiTextID": "bossRoom-pvpWait",
+   "displayText": "...Nhưng..."
+  },
+  {
+   "uiTextID": "bossRoom-pvpReady",
+   "displayText": "Chỉ có thể có một người sống sót!"
+  },
+  {
+   "uiTextID": "bossRoom-fight",
+   "displayText": "CHIẾN!"
+  },
+  {
+   "uiTextID": "bossRoom-victory",
+   "displayText": "CHIẾN THẮNG!"
+  },
+  {
+   "uiTextID": "pvp-ready",
+   "displayText": "Sẵn Sàng Nào!"
+  },
+  {
+   "uiTextID": "pvp-round",
+   "displayText": "Vòng"
+  },
+  {
+   "uiTextID": "pvp-finalRound",
+   "displayText": "Vòng Cuối"
+  },
+  {
+   "uiTextID": "pvp-fight",
+   "displayText": "CHIẾN!"
+  },
+  {
+   "uiTextID": "pvp-victory",
+   "displayText": "CHIẾN THẮNG!"
+  },
+  {
+   "uiTextID": "pvp-double",
+   "displayText": "HẠ GỤC CẢ HAI!"
+  },
+  {
+   "uiTextID": "pvp-winner",
+   "displayText": "Thắng!"
+  },
+  {
+   "uiTextID": "pvp-confirm",
+   "displayText": "Đấu Lại"
+  },
+  {
+   "uiTextID": "pvp-cancel",
+   "displayText": "Thoát"
+  },
+  {
+   "uiTextID": "unlockNotifier-unlockHeader",
+   "displayText": " Đã Mở Khóa!"
+  },
+  {
+   "uiTextID": "unlockNotifier-arcanaInfo",
+   "displayText": "Bạn có thể trang bị arcana này bằng cách nói chuyện với Tomi!"
+  },
+  {
+   "uiTextID": "unlockNotifier-relicInfo",
+   "displayText": "Bạn có thể trang bị di vật này bằng cách nói chuyện với Mimi!"
+  },
+  {
+   "uiTextID": "unlockNotifier-outfitInfo",
+   "displayText": "Bạn có thể mặc trang phục này bằng cách nói chuyện với Ward!"
+  },
+  {
+   "uiTextID": "spellBookUI-more",
+   "displayText": "Thêm"
+  },
+  {
+   "uiTextID": "spellBookUI-new",
+   "displayText": "Mới"
+  },
+  {
+   "uiTextID": "spellBookUI-arcana",
+   "displayText": "Arcana"
+  },
+  {
+   "uiTextID": "spellBookUI-playerBasic",
+   "displayText": "Cơ Bản"
+  },
+  {
+   "uiTextID": "spellBookUI-playerMove",
+   "displayText": "Lướt"
+  },
+  {
+   "uiTextID": "spellBookUI-playerStandard",
+   "displayText": "Tiêu Chuẩn"
+  },
+  {
+   "uiTextID": "spellBookUI-playerSignature",
+   "displayText": "Tuyệt Chiêu"
+  },
+  {
+   "uiTextID": "spellBookUI-playerAllArcana",
+   "displayText": "Tất Cả Arcana"
+  },
+  {
+   "uiTextID": "spellBookUI-playerSelect",
+   "displayText": "Chọn"
+  },
+  {
+   "uiTextID": "spellBookUI-playerCancel",
+   "displayText": "Thoát"
+  },
+  {
+   "uiTextID": "spellBookUI-elementFire",
+   "displayText": "Lửa"
+  },
+  {
+   "uiTextID": "spellBookUI-elementAir",
+   "displayText": "Gió"
+  },
+  {
+   "uiTextID": "spellBookUI-elementEarth",
+   "displayText": "Đất"
+  },
+  {
+   "uiTextID": "spellBookUI-elementLightning",
+   "displayText": "Sét"
+  },
+  {
+   "uiTextID": "spellBookUI-elementWater",
+   "displayText": "Nước"
+  },
+  {
+   "uiTextID": "spellBookUI-elementChaos",
+   "displayText": "Hỗn Loạn"
+  },
+  {
+   "uiTextID": "spellBookUI-cardSelect",
+   "displayText": "Trang Bị"
+  },
+  {
+   "uiTextID": "spellBookUI-cardCancel",
+   "displayText": "Quay lại"
+  },
+  {
+   "uiTextID": "relicChestUI-typeSelect",
+   "displayText": "Mở"
+  },
+  {
+   "uiTextID": "relicChestUI-typeCancel",
+   "displayText": "Thoát"
+  },
+  {
+   "uiTextID": "relicChestUI-typeOffense",
+   "displayText": "Tấn Công"
+  },
+  {
+   "uiTextID": "relicChestUI-typeDefense",
+   "displayText": "Phòng Thủ"
+  },
+  {
+   "uiTextID": "relicChestUI-typeMisc",
+   "displayText": "Khác"
+  },
+  {
+   "uiTextID": "relicChestUI-selectionSelect",
+   "displayText": "Trang Bị"
+  },
+  {
+   "uiTextID": "relicChestUI-selectionCancel",
+   "displayText": "Đóng"
+  },
+  {
+   "uiTextID": "relicChestUI-selectionLockedTitle",
+   "displayText": "???"
+  },
+  {
+   "uiTextID": "relicChestUI-selectionLockedText",
+   "displayText": "Bị Khóa"
+  },
+  {
+   "uiTextID": "wardrobeUI-outfitLockedTitle",
+   "displayText": "???"
+  },
+  {
+   "uiTextID": "wardrobeUI-outfitLockedText",
+   "displayText": "Bị Khóa"
+  },
+  {
+   "uiTextID": "wardrobeUI-increaseStat",
+   "displayText": "- Tăng "
+  },
+  {
+   "uiTextID": "wardrobeUI-decreaseStat",
+   "displayText": "- Giảm "
+  },
+  {
+   "uiTextID": "wardrobeUI-statNone",
+   "displayText": "- Chuẩn mực của pháp sư"
+  },
+  {
+   "uiTextID": "wardrobeUI-statHealth",
+   "displayText": "Máu Tối Đa"
+  },
+  {
+   "uiTextID": "wardrobeUI-statSpeed",
+   "displayText": "Tốc Độ Chạy"
+  },
+  {
+   "uiTextID": "wardrobeUI-statRun",
+   "displayText": "Độ Trễ Chạy Nước Rút"
+  },
+  {
+   "uiTextID": "wardrobeUI-statEvade",
+   "displayText": "Tỉ Lệ Né"
+  },
+  {
+   "uiTextID": "wardrobeUI-statDefense",
+   "displayText": "Phòng Thủ"
+  },
+  {
+   "uiTextID": "wardrobeUI-statArmor",
+   "displayText": "Giáp"
+  },
+  {
+   "uiTextID": "wardrobeUI-statCritChance",
+   "displayText": "Tỉ Lệ Chí Mạng"
+  },
+  {
+   "uiTextID": "wardrobeUI-statCritDamage",
+   "displayText": "Sát Thương Chí Mạng"
+  },
+  {
+   "uiTextID": "wardrobeUI-statDamage",
+   "displayText": "Sát Thương"
+  },
+  {
+   "uiTextID": "wardrobeUI-statCooldown",
+   "displayText": "Thời Gian Hồi"
+  },
+  {
+   "uiTextID": "storeItem-skillEmpowered",
+   "displayText": "Cường hóa!"
+  },
+  {
+   "uiTextID": "storeItem-sale",
+   "displayText": "Giảm Giá!"
+  },
+  {
+   "uiTextID": "combat-evade",
+   "displayText": "Né!"
+  },
+  {
+   "uiTextID": "combat-guard",
+   "displayText": "Đỡ!"
+  },
+  {
+   "uiTextID": "playerName-0",
+   "displayText": "Người Chơi 1"
+  },
+  {
+   "uiTextID": "playerName-1",
+   "displayText": "Người Chơi 2"
+  },
+  {
+   "uiTextID": "enemyName-minibossKnight",
+   "displayText": "Hiệp Sĩ Húc"
+  },
+  {
+   "uiTextID": "enemyName-minibossLancer",
+   "displayText": "Thương Binh Thần Tốc"
+  },
+  {
+   "uiTextID": "enemyName-minibossMage",
+   "displayText": "Pháp Sư Bùng Nổ"
+  },
+  {
+   "uiTextID": "enemyName-minibossSummoner",
+   "displayText": "Đại Triệu Hồi Sư"
+  },
+  {
+   "uiTextID": "enemyName-minibossRogue",
+   "displayText": "Đạo Tặc Phản Đòn"
+  },
+  {
+   "uiTextID": "enemyName-minibossArcher",
+   "displayText": "Cung Thủ Lượn"
+  },
+  {
+   "uiTextID": "enemyName-minibossCoffin",
+   "displayText": "Người Khổng Lồ Nghiền Nát"
+  },
+  {
+   "uiTextID": "enemyName-minibossCyclops",
+   "displayText": "Cyclops Nổ Tung"
+  },
+  {
+   "uiTextID": "enemyName-bossFire",
+   "displayText": "Nữ Hoàng Lửa Zeal"
+  },
+  {
+   "uiTextID": "enemyName-bossEarth",
+   "displayText": "Lãnh Chúa Đất Atlas"
+  },
+  {
+   "uiTextID": "enemyName-bossIce",
+   "displayText": "Nữ Hoàng Băng Freiya"
+  },
+  {
+   "uiTextID": "enemyName-bossChaos",
+   "displayText": "Bậc Thầy Sura"
+  },
+  {
+   "uiTextID": "exitRoom-victory",
+   "displayText": "VƯỢT QUA MÀN!"
+  },
+  {
+   "uiTextID": "inventory-cursedTag",
+   "displayText": "Bị Nguyền"
+  },
+  {
+   "uiTextID": "controllerLayout-pause",
+   "displayText": "Tạm Dừng"
+  },
+  {
+   "uiTextID": "controllerLayout-move",
+   "displayText": "Di Chuyển"
+  },
+  {
+   "uiTextID": "optionsMenu-lockControllerAim",
+   "displayText": "Khóa Ngắm Tay Cầm"
+  },
+  {
+   "uiTextID": "optionsMenu-lockControllerInput",
+   "displayText": "Khóa Thiết Bị Nhập"
+  },
+  {
+   "uiTextID": "optionsMenu-dashToMouse",
+   "displayText": "Lướt Về Phía Chuột"
+  },
+  {
+   "uiTextID": "loadoutMenu-save",
+   "displayText": "Lưu Bộ Đồ"
+  },
+  {
+   "uiTextID": "loadoutMenu-load",
+   "displayText": "Tải Bộ Đồ"
+  },
+  {
+   "uiTextID": "stageTitle-airStage",
+   "displayText": "Cung Điện Trên Mây"
+  },
+  {
+   "uiTextID": "enemyName-bossAir",
+   "displayText": "Quân Vương Gió Shuu"
+  },
+  {
+   "uiTextID": "wardrobeUI-statFall",
+   "displayText": "- Thêm Hồi Máu"
+  },
+  {
+   "uiTextID": "wardrobeUI-statPride",
+   "displayText": "- Vô Hiệu Hóa Khiên"
+  },
+  {
+   "uiTextID": "wardrobeUI-statODRate",
+   "displayText": "Nạp Tuyệt Chiêu"
+  },
+  {
+   "uiTextID": "wardrobeUI-statODDamage",
+   "displayText": "Sát Thương Tuyệt Chiêu"
+  },
+  {
+   "uiTextID": "wardrobeUI-statHealAmount",
+   "displayText": "Hồi Máu Nhận Vào"
+  },
+  {
+   "uiTextID": "wardrobeUI-statHealCrit",
+   "displayText": "Hồi Máu Chí Mạng"
+  },
+  {
+   "uiTextID": "enemyName-bossLightning",
+   "displayText": "Song Sinh Sấm Sét"
+  },
+  {
+   "uiTextID": "stageTitle-lightningStage",
+   "displayText": "Pháo Đài Sấm Rền"
+  },
+  {
+   "uiTextID": "wardrobeUI-gold",
+   "displayText": "- Tăng Lượng Vàng Nhận"
+  },
+  {
+   "uiTextID": "wardrobeUI-platinum",
+   "displayText": "- Tăng Lượng Ngọc Nhận"
+  },
+  {
+   "uiTextID": "runHistoryUI-gameMode-standard",
+   "displayText": "Hỗn Loạn"
+  },
+  {
+   "uiTextID": "runHistoryUI-gameMode-speed",
+   "displayText": "Tốc Hành"
+  },
+  {
+   "uiTextID": "runHistoryUI-gameMode-endless",
+   "displayText": "Vô Tận"
+  },
+  {
+   "uiTextID": "runHistoryUI-resetData",
+   "displayText": "Xóa Dữ Liệu Lượt Chơi"
+  },
+  {
+   "uiTextID": "loadoutMenu-equipped",
+   "displayText": "Đã Trang Bị"
+  },
+  {
+   "uiTextID": "groupItem-contains",
+   "displayText": "Gồm các di vật sau:"
+  }
+ ]
+}

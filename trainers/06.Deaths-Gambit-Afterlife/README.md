@@ -1,4 +1,7 @@
-# Death's Gambit Afterlife — In-Game Trainer v4 (Portable Patch)
+﻿# Death's Gambit Afterlife — In-Game Trainer v4 (Portable Patch)
+
+> **v4.1 (2026-12-02):** the installer now knows the Vietnamese build of `data.win` (see `DeathsGambit-Vietnamese-v1`). `Apply-Patch.ps1` on a Vietnamese-only file gives Vietnamese + trainer; `Revert-Patch.ps1` on Vietnamese + trainer gives Vietnamese only and never wipes it. It also finds the game on any drive (`EpicGames\DeathsGambitAfterlifMUr7y`). Patch files are in `deltas\` (`v2t` = the old `dg_trainer_v4.xdelta`).
+
 
 One-file patch that unlocks an in-game trainer for the **Epic Games build** of
 Death's Gambit Afterlife. No tools to install, no account needed: this folder
@@ -92,3 +95,4 @@ Epic Games → Library → Death's Gambit → ⋯ → **Verify**. Your saves are
 - Patched `data.win` SHA256
   `EBC3582E4C28868AA73E181BCDC313E65A3485A835D94672018DF3494F5C1530`
 - The installer verifies both hashes automatically.
+

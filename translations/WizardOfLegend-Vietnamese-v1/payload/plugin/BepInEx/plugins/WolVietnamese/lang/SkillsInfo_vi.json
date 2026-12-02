@@ -1,0 +1,1204 @@
+{
+ "skillInfos": [
+  {
+   "skillID": "FlameStrikeBasic",
+   "displayName": "Đòn Lửa (Cơ Bản)",
+   "description": "Thổi bay kẻ địch bằng những luồng lửa! Có thể tích lực để tăng hiệu quả!",
+   "empowered": "Đòn cuối khi tích lực giờ thiêu kẻ địch và phá hủy đạn của chúng!"
+  },
+  {
+   "skillID": "UseFireOrbBasic",
+   "displayName": "Yo-yo Lửa (Cơ Bản)",
+   "description": "Ném những quả cầu lửa bay ra rồi quay về với bạn!",
+   "empowered": "Yo-yo bay nhanh hơn và tầm với xa hơn!"
+  },
+  {
+   "skillID": "FlameCrossBasic",
+   "displayName": "Thập Tự Lửa (Cơ Bản)",
+   "description": "Bắn ra những đợt lửa đan chéo nhau!",
+   "empowered": "Lửa bay nhanh hơn và xa hơn!"
+  },
+  {
+   "skillID": "FireBounceBasic",
+   "displayName": "Lửa Nảy (Cơ Bản)",
+   "description": "Phóng những quả cầu lửa nảy tưng tưng!",
+   "empowered": "Cầu lửa xuyên qua kẻ địch!"
+  },
+  {
+   "skillID": "FlameShieldDash",
+   "displayName": "Lướt Bốc Cháy (Lướt)",
+   "description": "Lướt tới và nhóm lên vòng lửa quanh người, thiêu kẻ địch bạn chạm vào!",
+   "empowered": "Vòng lửa nổ tung khi hết hạn, lại đốt cháy kẻ địch!"
+  },
+  {
+   "skillID": "FireDash",
+   "displayName": "Lướt Thiêu Đốt (Lướt)",
+   "description": "Lướt tới và để lại lửa sau lưng!",
+   "empowered": "Thêm một vụ nổ khi tiếp đất, thiêu kẻ địch!"
+  },
+  {
+   "skillID": "MagmaBombDash",
+   "displayName": "Lướt Dung Nham (Lướt)",
+   "description": "Kích hoạt mìn nổ tự dẫn đến kẻ địch gần đó!",
+   "empowered": "Mìn tồn tại lâu hơn và bán kính nổ lớn hơn!"
+  },
+  {
+   "skillID": "FireMineDash",
+   "displayName": "Lướt Pháo Sáng (Lướt)",
+   "description": "Lướt tới và triệu hồi một loạt pháo sáng đi cùng!",
+   "empowered": "Triệu hồi thêm pháo sáng!"
+  },
+  {
+   "skillID": "Berserk",
+   "displayName": "Cuồng Nộ Tiếp Lửa",
+   "description": "Bùng lên cơn cuồng nộ rực lửa, tăng tốc các arcana cơ bản!",
+   "empowered": "Nổ tung khi kích hoạt, thiêu kẻ địch xung quanh!"
+  },
+  {
+   "skillID": "UseCircleBurner",
+   "displayName": "Vương Miện Thiêu Đốt",
+   "description": "Thổi bay kẻ địch quanh bạn bằng vòng hào quang lửa rực cháy!",
+   "empowered": "Lửa cháy lâu hơn, gây nhiều sát thương hơn!"
+  },
+  {
+   "skillID": "UseRisingDragon",
+   "displayName": "Ngọn Lửa Anh Hùng",
+   "description": "Xoáy lên trời trong khi cơn lốc lửa hút kẻ địch xung quanh!",
+   "empowered": "Tăng số lần đánh và thiêu kẻ địch khi tiếp đất!"
+  },
+  {
+   "skillID": "UseFlameLeap",
+   "displayName": "Cú Nhảy Rực Lửa",
+   "description": "Phóng lên không trung rồi lao xuống trong một vụ nổ rực lửa!",
+   "empowered": "Cú lao xuống giờ đốt cháy kẻ địch!"
+  },
+  {
+   "skillID": "UseExplosiveCharge",
+   "displayName": "Cú Húc Nổ Tung",
+   "description": "Xông qua kẻ địch, gắn lên chúng một quả nổ hẹn giờ!",
+   "empowered": "Vụ nổ thiêu kẻ địch!"
+  },
+  {
+   "skillID": "UseFlamePunch",
+   "displayName": "Vòng Lặp Lửa",
+   "description": "Tung ra một chuỗi đòn rực lửa!",
+   "empowered": "Chuỗi đòn rộng hơn và thiêu kẻ địch!"
+  },
+  {
+   "skillID": "UseFlameWolf",
+   "displayName": "Pháo Địa Ngục",
+   "description": "Lao tới với cú vồ thiêu đốt rồi thổi bay kẻ địch bằng một đợt lửa cháy!",
+   "empowered": "Thêm một đợt thứ hai!"
+  },
+  {
+   "skillID": "UseFlameSwirl",
+   "displayName": "Đòn Quét Rực Lửa",
+   "description": "Xoay tới trong khi vung roi lửa rực cháy!",
+   "empowered": "Tăng bán kính lửa!"
+  },
+  {
+   "skillID": "UseBlazingBlitz",
+   "displayName": "Đột Kích Rực Lửa",
+   "description": "Lướt tới và nện kẻ địch bằng loạt cú đấm lửa!",
+   "empowered": "Tăng số cú đấm!"
+  },
+  {
+   "skillID": "UseBlazingCombo",
+   "displayName": "Cuộc Tấn Công Rực Lửa",
+   "description": "Lướt tới, tóm mọi kẻ địch trên đường đi rồi tung loạt cầu lửa tấn công dồn dập!",
+   "empowered": "Tăng số cầu lửa!"
+  },
+  {
+   "skillID": "UseFireBlast",
+   "displayName": "Hơi Thở Lửa",
+   "description": "Thổi bay kẻ địch bằng một hơi thở lửa!",
+   "empowered": "Đốt cháy mọi kẻ địch trúng đòn!"
+  },
+  {
+   "skillID": "SummonHomingMissiles",
+   "displayName": "Pháo Sáng Truy Đuổi",
+   "description": "Nhóm lên vòng pháo sáng lao thẳng đến kẻ địch gần nhất!",
+   "empowered": "Nhóm thêm pháo sáng và tăng thời gian tồn tại!"
+  },
+  {
+   "skillID": "UseFlameReturner",
+   "displayName": "Loạt Đạn Dẫn Đường",
+   "description": "Bắn ra loạt đạn dẫn đường bay cong rồi quay về với bạn!",
+   "empowered": "Đạn dẫn đường to hơn và nhiều hơn!"
+  },
+  {
+   "skillID": "ShootFireArc",
+   "displayName": "Cung Rồng",
+   "description": "Tung ra một dòng thác rồng lửa!",
+   "empowered": "Tung hai rồng cùng lúc và tăng số lần tích lực!"
+  },
+  {
+   "skillID": "ShootFireball",
+   "displayName": "Cầu Lửa Nổ",
+   "description": "Bắn một quả cầu lửa khổng lồ nổ tung khi trúng đích!",
+   "empowered": "Tăng bán kính vụ nổ!"
+  },
+  {
+   "skillID": "UseFlakField",
+   "displayName": "Chùm Lửa Phân Hình",
+   "description": "Ném ra quả cầu lửa ngủ yên, nổ nhiều lần khi chạm vào!",
+   "empowered": "Vụ nổ cuối đốt cháy kẻ địch!"
+  },
+  {
+   "skillID": "UseFlameSlash",
+   "displayName": "Rìu Chẻ Lửa",
+   "description": "Chém ra một làn sóng lửa đốt cháy mọi kẻ địch trên đường đi!",
+   "empowered": "Chém bằng cả hai tay để tạo làn sóng rộng hơn, bay xa hơn!"
+  },
+  {
+   "skillID": "UseFlameBuster",
+   "displayName": "Dung Hợp Lửa",
+   "description": "Bắn một cầu lửa, theo sau là mũi tên lửa có thể dung hợp để bung ra loạt tên!",
+   "empowered": "Dung hợp bung ra nhiều tên hơn nữa!"
+  },
+  {
+   "skillID": "UseVacuumFlame",
+   "displayName": "Địa Ngục Cuồng Nộ",
+   "description": "Giữ để tích lực rồi thả quả cầu lửa phình to, nổ tung khi tích đầy!",
+   "empowered": "Tích lực nhanh gấp đôi!"
+  },
+  {
+   "skillID": "UseFireBeam",
+   "displayName": "Tia Địa Ngục",
+   "description": "Tung ra cặp tia lửa đan chéo, gây sát thương và thiêu kẻ địch!",
+   "empowered": "Tăng sát thương và tầm xa!"
+  },
+  {
+   "skillID": "UseCombustionWave",
+   "displayName": "Bứt Tốc Bốc Cháy",
+   "description": "Thổi bay kẻ địch bằng chuỗi vụ nổ liên hoàn!",
+   "empowered": "Vụ nổ cuối thiêu cháy cả khu vực!"
+  },
+  {
+   "skillID": "SummonFireWall",
+   "displayName": "Tường Lửa",
+   "description": "Đốt cháy mặt đất, tạo một vệt lửa rực cháy!",
+   "empowered": "Tường lửa hình thành nhanh hơn và kéo dài hơn!"
+  },
+  {
+   "skillID": "UseFireBombard",
+   "displayName": "Pháo Kích Phun Trào",
+   "description": "Đập xuống đất, khiến lửa phun trào dội xuống khu vực theo một đường thẳng!",
+   "empowered": "Lửa phun trào giờ đốt cháy kẻ địch!"
+  },
+  {
+   "skillID": "SummonMeteorStrike",
+   "displayName": "Thiên Thạch Giáng Xuống",
+   "description": "Gọi một thiên thạch rơi xuống từ bầu trời!",
+   "empowered": "Thiên thạch chính gây ít sát thương hơn nhưng gọi thêm thiên thạch nhỏ làm choáng kẻ địch xung quanh!"
+  },
+  {
+   "skillID": "UseFlameTrap",
+   "displayName": "Khe Nứt Nuốt Chửng",
+   "description": "Giáng xuống đất, tạo các khe nứt rực lửa nhốt kẻ địch gần đó!",
+   "empowered": "Tạo thêm khe nứt!"
+  },
+  {
+   "skillID": "UseFlameSeekers",
+   "displayName": "Lửa Truy Tìm",
+   "description": "Triệu hồi vật truy tìm lao vào kẻ địch gần đó và nổ khi chạm!",
+   "empowered": "Vật truy tìm giờ nổ bật khỏi mục tiêu đầu tiên và tìm thêm một mục tiêu nữa!"
+  },
+  {
+   "skillID": "UseFireMinion",
+   "displayName": "Đặc Vụ Xạ Lửa",
+   "description": "Triệu hồi một đặc vụ lửa tấn công kẻ địch bằng loạt cầu lửa dồn dập!",
+   "empowered": "Đặc vụ tấn công thường xuyên hơn nhưng gây ít sát thương hơn!"
+  },
+  {
+   "skillID": "UseFireWard",
+   "displayName": "Bùa Hộ Mệnh Lửa",
+   "description": "Triệu hồi bùa hộ mệnh lửa gây sát thương kẻ địch và tăng mọi sát thương lửa trong khu vực!",
+   "empowered": "Tăng phạm vi bùa và tăng cả sát thương nước trong khu vực!"
+  },
+  {
+   "skillID": "WindSlashBasic",
+   "displayName": "Chém Gió (Cơ Bản)",
+   "description": "Chém ra những vòng cung gió sắc bén!",
+   "empowered": "Mỗi nhát chém giờ tạo thêm đạn gió!"
+  },
+  {
+   "skillID": "UseAirStreakBasic",
+   "displayName": "Nhát Chém Cắt Lìa (Cơ Bản)",
+   "description": "Tung ra loạt gió cắt dồn dập! Có thể tích lực để tăng hiệu quả!",
+   "empowered": "Đòn cuối lớn hơn hẳn!"
+  },
+  {
+   "skillID": "AirSpinBasic",
+   "displayName": "Vòng Xoáy Khí (Cơ Bản)",
+   "description": "Ném một đĩa khí bay quanh người bạn!",
+   "empowered": "Ném hai đĩa cùng lúc!"
+  },
+  {
+   "skillID": "AirDartBasic",
+   "displayName": "Tia Xuyên Thấu (Cơ Bản)",
+   "description": "Phóng những tia khí xuyên thấu!",
+   "empowered": "Mỗi lần kích hoạt có thêm một đòn đánh!"
+  },
+  {
+   "skillID": "Dash",
+   "displayName": "Bùng Nổ Khí (Lướt)",
+   "description": "Lướt tới bằng luồng khí và đẩy lùi kẻ địch bằng sóng xung kích của gió!",
+   "empowered": "Tạo luồng khí lớn hơn, làm chậm mọi kẻ địch trúng đòn!"
+  },
+  {
+   "skillID": "AirChannelDash",
+   "displayName": "Loạt Gió (Lướt)",
+   "description": "Lướt tới, triệu hồi một loạt mũi tên gió sau lưng!",
+   "empowered": "Triệu hồi thêm tên! Mỗi tên có thêm đòn đánh!"
+  },
+  {
+   "skillID": "SlicingFieldDash",
+   "displayName": "Bùng Nổ Lưỡi Dao (Lướt)",
+   "description": "Lướt tới và tạo một cơn lốc gió cắt!",
+   "empowered": "Cơn lốc kéo dài hơn!"
+  },
+  {
+   "skillID": "AirTrapDash",
+   "displayName": "Bẫy Xoáy (Lướt)",
+   "description": "Lướt tới, để lại bẫy gió đẩy kẻ địch gần đó theo hướng bạn lướt!",
+   "empowered": "Bẫy tồn tại lâu hơn và tầm xa hơn!"
+  },
+  {
+   "skillID": "UseWindDefense",
+   "displayName": "Gió Nhẹ Né Tránh",
+   "description": "Bao quanh bạn bằng dòng khí khiến mọi đòn tấn công trượt khi bạn đang di chuyển!",
+   "empowered": "Tăng tốc độ di chuyển và cho phép bạn chạy qua hố!"
+  },
+  {
+   "skillID": "SummonTumbleFist",
+   "displayName": "Bão Xoắn Ốc",
+   "description": "Hút kẻ địch bằng vòng gió xoáy rồi đánh văng chúng!",
+   "empowered": "Tăng thời gian xoáy và đòn cuối hất kẻ địch đi xa hơn!"
+  },
+  {
+   "skillID": "UseAeroRipple",
+   "displayName": "Cánh Hoa Tàn",
+   "description": "Hút và làm chậm mọi kẻ địch trong khu vực!",
+   "empowered": "Triệu hồi thêm một cánh hoa gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseDragonBreath",
+   "displayName": "Rồng Phun Gió",
+   "description": "Triệu hồi rồng gió hút kẻ địch vào rồi thổi bay chúng!",
+   "empowered": "Tăng vùng nổ!"
+  },
+  {
+   "skillID": "SummonTornado",
+   "displayName": "Lốc Xoáy Cuồn Cuộn",
+   "description": "Tung ra cơn lốc gió dữ dội bảo vệ bạn!",
+   "empowered": "Tăng thời gian xoáy!"
+  },
+  {
+   "skillID": "UseBabylonScales",
+   "displayName": "Cán Cân Babylon",
+   "description": "Do bậc thầy Sean 'Ariamaki' Riedinger thiết kế, arcana này giúp bạn giảm thời gian hồi và đoạt tốc độ từ kẻ địch bằng một luồng khí bùng nổ!",
+   "empowered": "Tăng mức giảm thời gian hồi!"
+  },
+  {
+   "skillID": "UseWindSlam",
+   "displayName": "Cú Đập Trên Không",
+   "description": "Phóng lên trời bằng tia khí rồi đập xuống đất, tạo một vụ nổ gió dữ dội!",
+   "empowered": "Tạo các vụ nổ gió nhỏ hơn lan về phía trước sau khi chạm đất!"
+  },
+  {
+   "skillID": "UseHeroicLeap",
+   "displayName": "Cú Nhảy Anh Hùng",
+   "description": "Do bậc thầy Michael Belloy thiết kế, arcana này giúp bạn tóm một kẻ địch và nhảy vọt lên không trước khi lao xuống!",
+   "empowered": "Cú lao xuống gây nhiều sát thương hơn và làm chậm kẻ địch!"
+  },
+  {
+   "skillID": "UseWhirlwind",
+   "displayName": "Gió Lốc Xé Toạc",
+   "description": "Xoay tít về phía trước và kéo kẻ địch gần đó theo sau!",
+   "empowered": "Di chuyển và xoay nhanh hơn nữa, gây nhiều sát thương hơn!"
+  },
+  {
+   "skillID": "UseSlicingBarrage",
+   "displayName": "Xích Cắt",
+   "description": "Xông tới trong khi tung loạt nhát chém gió dồn dập!",
+   "empowered": "Nhát chém to hơn và nhiều hơn!"
+  },
+  {
+   "skillID": "UseTornadoKick",
+   "displayName": "Bão Xông Tới",
+   "description": "Bay tới cùng vòng gió xoáy khóa chặt kẻ địch đầu tiên bị đánh trúng!",
+   "empowered": "Tăng thời gian xoáy!"
+  },
+  {
+   "skillID": "UseVortexWave",
+   "displayName": "Thẳng Hàng Cuồng Phong",
+   "description": "Tung ra luồng gió cuồn cuộn ép kẻ địch bị trúng phải xếp thẳng hàng!",
+   "empowered": "Hiệu ứng thẳng hàng bay xa hơn và kéo dài hơn!"
+  },
+  {
+   "skillID": "ShootArrow",
+   "displayName": "Gió Giật Dồn",
+   "description": "Tung nhanh một loạt gió cắt!",
+   "empowered": "Gió xuyên qua kẻ địch!"
+  },
+  {
+   "skillID": "ShootVacuumShot",
+   "displayName": "Luồng Hút Bão",
+   "description": "Phóng luồng khí hút kẻ địch vào và làm chúng choáng khi đập vào tường!",
+   "empowered": "Phá hủy mọi đạn của kẻ địch!"
+  },
+  {
+   "skillID": "SwordThrow",
+   "displayName": "Boomerang Lốc Xoáy",
+   "description": "Ném một dòng khí xoáy tít rồi quay về với bạn!",
+   "empowered": "Tạo thêm một boomerang trước khi quay về với bạn!"
+  },
+  {
+   "skillID": "UseMindControlCloud",
+   "displayName": "Mentis Imperium",
+   "description": "Do bậc thầy Claire Astrid thiết kế, arcana này bắn mũi tên mây khiến kẻ địch rối loạn, tự tấn công mình và đồng bọn!",
+   "empowered": "Kẻ địch rối loạn giờ di chuyển và tấn công nhanh hơn!"
+  },
+  {
+   "skillID": "UseWindFalcon",
+   "displayName": "Săn Chim Ưng Mờ Ảo",
+   "description": "Ném một con chim ưng gió liên tục tấn công kẻ địch đầu tiên nó chạm phải!",
+   "empowered": "Chim ưng bay nhanh hơn và tấn công thường xuyên hơn!"
+  },
+  {
+   "skillID": "UseTwister",
+   "displayName": "Lốc Xoáy Phá Vỡ",
+   "description": "Tung ra luồng khí chậm rãi làm chậm và gây sát thương mọi kẻ địch gần đó!",
+   "empowered": "Lốc xoáy dừng lại ngay sau khi tung ra nhưng vẫn xoay tại chỗ!"
+  },
+  {
+   "skillID": "UseWindBall",
+   "displayName": "Bão Tố Dữ Dội",
+   "description": "Giữ để tích lực rồi thả quả cầu gió bão, co sập khi tích đầy!",
+   "empowered": "Tích lực nhanh gấp đôi!"
+  },
+  {
+   "skillID": "MultiShot",
+   "displayName": "Loạt Gió Giật",
+   "description": "Tung loạt gió xuyên thấu theo hình quạt!",
+   "empowered": "Bắn thêm đạn!"
+  },
+  {
+   "skillID": "UseAirWave",
+   "displayName": "Cú Choáng Siêu Thanh",
+   "description": "Bắn ra một loạt sóng âm làm choáng mọi kẻ địch bị trúng!",
+   "empowered": "Tăng quãng đường bay!"
+  },
+  {
+   "skillID": "UseWindSeekers",
+   "displayName": "Chân Không Truy Tìm",
+   "description": "Triệu hồi vật truy tìm lao vào kẻ địch và co sập khi chạm, hút kẻ địch xung quanh!",
+   "empowered": "Vật truy tìm giờ tạo cơn lốc khi trúng đích, làm chậm và gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseWindMinion",
+   "displayName": "Đặc Vụ Gió Xoáy",
+   "description": "Triệu hồi một đặc vụ gió quật kẻ địch bằng gió xoáy!",
+   "empowered": "Đặc vụ di chuyển và tấn công nhanh hơn!"
+  },
+  {
+   "skillID": "UseWindWard",
+   "displayName": "Bùa Hộ Mệnh Gió",
+   "description": "Triệu hồi bùa hộ mệnh khí làm chậm kẻ địch và tăng mọi sát thương gió trong khu vực!",
+   "empowered": "Tăng phạm vi bùa và tăng cả sát thương lửa trong khu vực!"
+  },
+  {
+   "skillID": "EarthSpikeBasic",
+   "displayName": "Nắm Đấm Đất (Cơ Bản)",
+   "description": "Nện kẻ địch bằng những nắm đấm đất khổng lồ!",
+   "empowered": "Trở thành arcana một đòn với nắm đấm to hơn nữa, phá hủy đạn!"
+  },
+  {
+   "skillID": "VineWhipBasic",
+   "displayName": "Dây Leo Lưỡi Dao (Cơ Bản)",
+   "description": "Liên tục quất dây leo lưỡi dao để chém kẻ địch!",
+   "empowered": "Dây leo cuối giờ thành một tua xuyên thấu đánh kẻ địch nhiều lần!"
+  },
+  {
+   "skillID": "UseEarthAxeBasic",
+   "displayName": "Chẻ Hắc Diện Thạch (Cơ Bản)",
+   "description": "Vung rìu chiến khổng lồ quét một vùng rộng! Có thể tích lực để tăng hiệu quả!",
+   "empowered": "Rìu nổ tung khi tích đầy lực!"
+  },
+  {
+   "skillID": "UseRockThrowBasic",
+   "displayName": "Phát Bắn Đá (Cơ Bản)",
+   "description": "Bắn đá liên hồi!",
+   "empowered": "Giảm sát thương nhưng bắn hai viên đá mỗi lần!"
+  },
+  {
+   "skillID": "EarthDash",
+   "displayName": "Vệt Gai (Lướt)",
+   "description": "Xé đất lao tới và để lại vệt gai đất!",
+   "empowered": "Gai tiếp tục mọc lên ngay cả sau khi lướt xong!"
+  },
+  {
+   "skillID": "VineDash",
+   "displayName": "Đào Hầm Lao Tới (Lướt)",
+   "description": "Phóng mũi khoan đất đâm xuyên và từ từ ghim chặt kẻ địch!",
+   "empowered": "Mũi khoan có thêm màn nổ kết thúc!"
+  },
+  {
+   "skillID": "PoisonDash",
+   "displayName": "Bẫy Độc (Lướt)",
+   "description": "Lao vút về phía trước, ném lại phía sau một quả bom độc làm kẻ địch trúng độc!",
+   "empowered": "Ném thêm một quả bom độc về phía trước!"
+  },
+  {
+   "skillID": "VinePullDash",
+   "displayName": "Dây Leo Quấn Chặt (Lướt)",
+   "description": "Tung ra một loạt dây leo kéo kẻ địch gần đó về phía bạn!",
+   "empowered": "Kẻ địch bị kéo giờ sẽ trúng độc và bị trói chặt!"
+  },
+  {
+   "skillID": "UseEarthEnhance",
+   "displayName": "Đòn Nối Từ Tính",
+   "description": "Tạo ra hào quang từ tính khiến arcana cơ bản ném đá bay ra!",
+   "empowered": "Lập tức nổ tung một vòng đá, làm choáng kẻ địch bị trúng trong thoáng chốc!"
+  },
+  {
+   "skillID": "UseShatterStone",
+   "displayName": "Đòn Đập Vỡ",
+   "description": "Đập vỡ tảng đá thành một vòng mảnh vụn văng tứ tung!",
+   "empowered": "Gây thêm sát thương trên vùng rộng hơn!"
+  },
+  {
+   "skillID": "UseEarthRebound",
+   "displayName": "Nhịp Lùi Xa",
+   "description": "Đánh dấu kẻ địch bằng chuỗi đòn đá nổ tung khi bạn nhảy lùi lại!",
+   "empowered": "Thêm một đòn nữa vào nhịp đánh!"
+  },
+  {
+   "skillID": "StalwartDefenders",
+   "displayName": "Hộ Vệ Kiên Cường",
+   "description": "Do các Nghệ Nhân Shamrock63 và Slamuel thiết kế, arcana này cho bạn triệu hồi bốn quân mã cờ vua nhảy tới bảo vệ bạn!",
+   "empowered": "Quân mã nhảy tại chỗ tạo thêm một cú chấn động sau cú nhảy đầu tiên!"
+  },
+  {
+   "skillID": "SummonBoulderShield",
+   "displayName": "Khiên Đất",
+   "description": "Tạo một vòng khiên đá bảo vệ!",
+   "empowered": "Tạo thêm khiên!"
+  },
+  {
+   "skillID": "UseSpikeRing",
+   "displayName": "Vòng Terra",
+   "description": "Nghiền nát mặt đất để dựng lên những vòng gai đất nối tiếp nhau!",
+   "empowered": "Dựng tất cả các vòng cùng lúc nhưng tổng sát thương thấp hơn!"
+  },
+  {
+   "skillID": "UseGraspingEarth",
+   "displayName": "Đất Nắm Chặt",
+   "description": "Do Nghệ Nhân Laurent Sweert thiết kế, arcana này cho bạn tóm gọn mọi kẻ địch trong khu vực bằng những nắm đấm đá khổng lồ!",
+   "empowered": "Bắt đầu ở bán kính tối đa và nghiền nát kẻ địch nhanh hơn!"
+  },
+  {
+   "skillID": "UseHammerThrow",
+   "displayName": "Búa Của Atlas",
+   "description": "Đúc một chiếc búa đá khổng lồ, xoay tít rồi phóng thẳng về phía trước!",
+   "empowered": "Xoay nhanh hơn và lâu hơn!"
+  },
+  {
+   "skillID": "UseEarthJump",
+   "displayName": "Cú Vào Địa Chấn",
+   "description": "Phóng lên không trung rồi giáng xuống mọi kẻ địch gần đó để làm choáng chúng!",
+   "empowered": "Bật cao hơn nữa và tạo sóng đất lan ra khi tiếp đất!"
+  },
+  {
+   "skillID": "UseEarthDrill",
+   "displayName": "Mũi Khoan Kiến Tạo",
+   "description": "Lao tới và nghiền nát kẻ địch bằng mũi khoan đá khổng lồ!",
+   "empowered": "Thêm một lần khoan xung phong!"
+  },
+  {
+   "skillID": "UseShieldCharge",
+   "displayName": "Xung Phong Khiên",
+   "description": "Chặn đòn tấn công khi bạn lao tới, làm choáng kẻ địch cản đường!",
+   "empowered": "Tăng độ bền, sát thương và tốc độ của khiên!"
+  },
+  {
+   "skillID": "UseWhirlingAxe",
+   "displayName": "Rìu Ném Cứng Như Đá",
+   "description": "Tạo và ném rìu đá về phía kẻ địch! Có thể dùng liên tục trong thời gian ngắn.",
+   "empowered": "Ném hai chiếc rìu cùng lúc nhưng mỗi chiếc gây ít sát thương hơn!"
+  },
+  {
+   "skillID": "UseThrowBoulder",
+   "displayName": "Tảng Đá Hạ Gục",
+   "description": "Ném tảng đá làm choáng kẻ địch!",
+   "empowered": "Tảng đá nổ khi va chạm và gây sát thương cho kẻ địch gần đó!"
+  },
+  {
+   "skillID": "UsePoisonBolas",
+   "displayName": "Bola Độc",
+   "description": "Ném dây bola từ dây leo độc để quấn chặt và đầu độc kẻ địch!",
+   "empowered": "Dây bola không dừng lại khi trúng kẻ địch nữa!"
+  },
+  {
+   "skillID": "UseEarthCascade",
+   "displayName": "Thác Hắc Diện Thạch",
+   "description": "Tung ra một trận mưa dao găm hắc diệu thạch!",
+   "empowered": "Dao găm gây nhiều sát thương hơn và làm choáng kẻ địch!"
+  },
+  {
+   "skillID": "UseEarthWheel",
+   "displayName": "Rock n' Roll",
+   "description": "Tạo những lưỡi cưa đá lao vút về phía trước!",
+   "empowered": "Tạo thêm một lưỡi cưa!"
+  },
+  {
+   "skillID": "UseDragonStomp",
+   "displayName": "Rồng Lao Xuống",
+   "description": "Triệu hồi những con rồng đào hầm húc văng kẻ địch!",
+   "empowered": "Triệu hồi thêm một con rồng và đi xa hơn!"
+  },
+  {
+   "skillID": "SummonChurningEarth",
+   "displayName": "Vết Nứt Gợn Sóng",
+   "description": "Xé toạc mặt đất bằng dây leo đào hầm cực nhanh, liên tục gây sát thương cho kẻ địch trên một đường thẳng!",
+   "empowered": "Tăng thời gian gợn sóng và quãng đường dây leo bò qua!"
+  },
+  {
+   "skillID": "UseEarthAxe",
+   "displayName": "Rìu Động Đất",
+   "description": "Ném chiếc rìu đá khổng lồ lên không trung rồi giáng xuống đầu kẻ địch!",
+   "empowered": "Tăng sát thương và vùng giáng xuống của rìu!"
+  },
+  {
+   "skillID": "UseVineWave",
+   "displayName": "Dây Leo Ôm Siết",
+   "description": "Gieo một hàng dây leo quấn quýt trói chặt kẻ địch!",
+   "empowered": "Dây leo đầu độc mọi kẻ địch mà chúng trói!"
+  },
+  {
+   "skillID": "UsePlantBarrage",
+   "displayName": "Vũ Điệu Gai",
+   "description": "Nhổ một chú xương rồng phục tùng bắn loạt kim gai nhọn!",
+   "empowered": "Tăng tầm bắn và thời gian!"
+  },
+  {
+   "skillID": "UseEarthSeekers",
+   "displayName": "Đá Truy Tìm",
+   "description": "Triệu hồi các truy sát thể tự tìm đến và giẫm nát kẻ địch gần đó!",
+   "empowered": "Truy sát thể giờ sẽ tạo một quả bom độc sau khi giẫm lên kẻ địch!"
+  },
+  {
+   "skillID": "UseEarthMinion",
+   "displayName": "Đặc Vụ Giậm Đất",
+   "description": "Triệu hồi một sứ giả của đất nghiền nát kẻ địch!",
+   "empowered": "Sứ giả giẫm hai lần!"
+  },
+  {
+   "skillID": "UseEarthWard",
+   "displayName": "Bùa Hộ Mệnh Đá",
+   "description": "Triệu hồi một bùa hộ đất định kỳ làm choáng kẻ địch và tăng mọi sát thương đất gây ra trong khu vực!",
+   "empowered": "Mở rộng vùng bùa hộ và còn tăng sát thương gió gây ra trong khu vực!"
+  },
+  {
+   "skillID": "ShockTouchBasic",
+   "displayName": "Chạm Tia Lửa (Cơ Bản)",
+   "description": "Giật điện kẻ địch bằng một luồng điện bùng phát!",
+   "empowered": "Đòn cuối tạo ra vụ nổ điện giật!"
+  },
+  {
+   "skillID": "UseLightningFistBasic",
+   "displayName": "Nổ Rực Sáng (Cơ Bản)",
+   "description": "Giải phóng luồng điện năng dâng trào trong vùng tròn! Có thể tụ lực để tăng hiệu quả!",
+   "empowered": "Vụ nổ tụ lực gây thêm sát thương và làm choáng lâu hơn!"
+  },
+  {
+   "skillID": "BoltRailBasic",
+   "displayName": "Ray Sét (Cơ Bản)",
+   "description": "Điều khiển một dòng sét ngắn!",
+   "empowered": "Đợt nổ cuối lớn hơn và giật điện kẻ địch!"
+  },
+  {
+   "skillID": "ThunderOrbBasic",
+   "displayName": "Đĩa Volt (Cơ Bản)",
+   "description": "Phóng đĩa điện nổ tung trước khi tan biến!",
+   "empowered": "Đĩa nảy lên một lần trước khi nổ tung!"
+  },
+  {
+   "skillID": "ThunderDash",
+   "displayName": "Đường Sấm (Lướt)",
+   "description": "Giật lao về phía trước khi một luồng sét giật điện kẻ địch trong khu vực!",
+   "empowered": "Vụ nổ phủ vùng rộng hơn và giật điện lâu hơn!"
+  },
+  {
+   "skillID": "LightningShadowDash",
+   "displayName": "Vệt Volt (Lướt)",
+   "description": "Tạo bóng ảnh nhiễm điện bám theo đường đi của bạn và nổ tung khi đuổi kịp bạn!",
+   "empowered": "Vụ nổ lớn hơn và gây nhiều sát thương hơn!"
+  },
+  {
+   "skillID": "LightningDash",
+   "displayName": "Đường Giật (Lướt)",
+   "description": "Giật lao về phía trước và để lại một vệt dòng điện giật!",
+   "empowered": "Tung thêm một vệt điện giật phía trước bạn!"
+  },
+  {
+   "skillID": "ChainedDash",
+   "displayName": "Đường Mạch (Lướt)",
+   "description": "Giật lao về phía trước, để lại những quả cầu điện được nối lại với nhau thành chuỗi sau một khoảng trễ ngắn!",
+   "empowered": "Dây xích sét gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseElectricAura",
+   "displayName": "Hóa Thân Sét",
+   "description": "Tạo trường điện giật kẻ địch bạn chạm vào và khiến đòn cuối của arcana cơ bản triệu hồi một tia sét!",
+   "empowered": "Tạo các xung điện giật!"
+  },
+  {
+   "skillID": "UseLightningFist",
+   "displayName": "Cầu Hồ Quang",
+   "description": "Tạo một quả cầu đứng yên đầy dòng điện phóng hồ quang!",
+   "empowered": "Quả cầu lớn hơn và tồn tại lâu hơn!"
+  },
+  {
+   "skillID": "UseMagSphere",
+   "displayName": "Từ Cầu",
+   "description": "Do Nghệ Nhân David Gottsegen thiết kế, arcana này cho bạn hút mọi đạn bay gần đó thành vòng quay quanh bạn!",
+   "empowered": "Mọi đạn đều giật điện kẻ địch!"
+  },
+  {
+   "skillID": "UseShockNova",
+   "displayName": "Nova Giật Điện",
+   "description": "Giữ để tụ lực và giải phóng vụ nổ điện giật mọi kẻ địch trong khu vực khi đầy lực!",
+   "empowered": "Vụ nổ tụ lực nhanh hơn và có bán kính lớn hơn!"
+  },
+  {
+   "skillID": "UseThunderDrop",
+   "displayName": "Sấm Giáng",
+   "description": "Phóng vút lên trời rồi giáng xuống theo tia sét, giật điện mọi kẻ địch trong khu vực!",
+   "empowered": "Tạo thêm một đợt dư chấn!"
+  },
+  {
+   "skillID": "UsePiercingShock",
+   "displayName": "Kim Điện",
+   "description": "Lao vút tới và ghim mọi kẻ địch trên đường bằng một mũi kim sét xuyên thấu!",
+   "empowered": "Lao nhanh hơn với mũi kim mạnh hơn!"
+  },
+  {
+   "skillID": "TeleStrike",
+   "displayName": "Đột Kích Điện Giật",
+   "description": "Cưỡi tia sét để giật điện kẻ địch trong khu vực!",
+   "empowered": "Tăng số đòn đánh!"
+  },
+  {
+   "skillID": "UseVoltSplinter",
+   "displayName": "Pinball Volt",
+   "description": "Tạo một vòng cầu tích điện bảo vệ nảy từ kẻ địch này sang kẻ địch khác!",
+   "empowered": "Bi nảy tồn tại lâu hơn và có thêm lần nảy!"
+  },
+  {
+   "skillID": "UseShockLace",
+   "displayName": "Sét Đan Xen",
+   "description": "Đánh một vòng cọc sét bằng dòng điện giật nối chúng lại với nhau!",
+   "empowered": "Đánh vòng lớn hơn với thêm cọc để nối lại với nhau! "
+  },
+  {
+   "skillID": "UseLightningShuriken",
+   "displayName": "Tia Sao",
+   "description": "Ném ngôi sao nhiễm điện giật mọi kẻ địch nó trúng!",
+   "empowered": "Ngôi sao giật điện lâu hơn!"
+  },
+  {
+   "skillID": "UseLightningXStrike",
+   "displayName": "Phá Từ Tính",
+   "description": "Bắn một cặp cầu từ hóa bay về phía trước và nảy khỏi nhau!",
+   "empowered": "Mỗi lần nảy giờ tạo ra một đợt nổ điện!"
+  },
+  {
+   "skillID": "UseCurrentBurst",
+   "displayName": "Máy Phát Trì Hoãn",
+   "description": "Phóng quả cầu điện bắn liên tục dòng sét vào kẻ địch đầu tiên nó trúng!",
+   "empowered": "Dòng sét gây thêm sát thương và đảo cực, kéo mục tiêu bị trúng lại gần!"
+  },
+  {
+   "skillID": "UseShockSpear",
+   "displayName": "Xung Nảy",
+   "description": "Triệu hồi ngọn giáo sét nảy giữa các kẻ địch!",
+   "empowered": "Giáo nảy nhiều lần hơn và giật điện lâu hơn!"
+  },
+  {
+   "skillID": "ShootBallLightning",
+   "displayName": "Sét Cầu",
+   "description": "Giữ để tụ lực và phóng quả cầu sét hủy diệt giật điện khi đầy lực!",
+   "empowered": "Tích lực nhanh gấp đôi!"
+  },
+  {
+   "skillID": "ShootBoltClaymore",
+   "displayName": "Kiếm Lớn Sét",
+   "description": "Phóng quả cầu tích điện có thể kích nổ để giáng sét vào mọi kẻ địch gần đó!",
+   "empowered": "Tăng sát thương và phạm vi tác dụng của quả cầu!"
+  },
+  {
+   "skillID": "UseThunderFan",
+   "displayName": "Dàn Tia Lửa",
+   "description": "Tạo hai lớp tia lửa điện giật từ từ lan ra ngoài!",
+   "empowered": "Tia lửa bắn dòng sét ngược về phía bạn khi tan biến!"
+  },
+  {
+   "skillID": "SummonThunderWave",
+   "displayName": "Xích Sấm Rền",
+   "description": "Tạo một loạt tia sét giật điện kẻ địch!",
+   "empowered": "Mọi tia sét xuất hiện gần như cùng lúc và gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseIonSpike",
+   "displayName": "Gai Ion",
+   "description": "Tạo quả cầu tích điện đồng bộ với các quả cầu gần đó trước khi xả ra một dòng sét!",
+   "empowered": "Quả cầu giờ sinh thêm ba quả cầu phụ lên mục tiêu mà chúng trúng!"
+  },
+  {
+   "skillID": "UseThunderAnchor",
+   "displayName": "Neo Xung Điện",
+   "description": "Ném ra một chiếc neo tạo luồng sét dâng trào giữa bạn và chiếc neo!",
+   "empowered": "Neo tồn tại lâu hơn và tạo nhiều dòng sét hơn!"
+  },
+  {
+   "skillID": "UseShockLine",
+   "displayName": "Dây Giật",
+   "description": "Ném ra một sợi dây điện giật mọi kẻ địch nó chạm vào!",
+   "empowered": "Ném thêm hai sợi dây sang hai bên!"
+  },
+  {
+   "skillID": "UseShockDragon",
+   "displayName": "Mạch Rồng",
+   "description": "Triệu hồi con rồng lao dọc theo mạch điện rồi giáng xuống kẻ địch!",
+   "empowered": "Rồng giờ bay nhanh hơn và đi xa hơn!"
+  },
+  {
+   "skillID": "UseThunderSeekers",
+   "displayName": "Sấm Truy Tìm",
+   "description": "Triệu hồi các truy sát thể tự tìm đến và giật điện kẻ địch gần đó!",
+   "empowered": "Truy sát thể giờ lao nhanh sang kẻ địch khác, gây phản ứng dây chuyền!"
+  },
+  {
+   "skillID": "UseLightningMinion",
+   "displayName": "Đặc Vụ Giật Đường",
+   "description": "Triệu hồi một sứ giả của sét tấn công kẻ địch bằng dòng sét!",
+   "empowered": "Dòng sét kéo dài hơn và gây nhiều sát thương hơn!"
+  },
+  {
+   "skillID": "UseLightningWard",
+   "displayName": "Bùa Hộ Mệnh Sét",
+   "description": "Triệu hồi bùa hộ sét giật điện kẻ địch ngẫu nhiên và tăng mọi sát thương sét gây ra trong khu vực!",
+   "empowered": "Mở rộng vùng bùa hộ và còn tăng sát thương đất gây ra trong khu vực!"
+  },
+  {
+   "skillID": "IceDaggerBasic",
+   "displayName": "Dao Găm Băng (Cơ Bản)",
+   "description": "Đâm xuyên kẻ địch bằng dao găm băng được triệu hồi!",
+   "empowered": "Ném ra một con dao găm xuyên thấu ở đòn cuối!"
+  },
+  {
+   "skillID": "AquaCrestBasic",
+   "displayName": "Dòng Triều Xoáy (Cơ Bản)",
+   "description": "Tung ra ba gợn sóng nước!",
+   "empowered": "Gợn sóng cuối giờ là đòn bắn tỏa!"
+  },
+  {
+   "skillID": "UseIceChargeSwordBasic",
+   "displayName": "Lưỡi Kiếm Băng (Cơ Bản)",
+   "description": "Chém bằng lưỡi băng xuyên qua kẻ địch! Có thể tụ lực để tăng hiệu quả!",
+   "empowered": "Tăng kích thước và thời gian đóng băng!"
+  },
+  {
+   "skillID": "WaterArcBasic",
+   "displayName": "Cung Thủy (Cơ Bản)",
+   "description": "Điều khiển một dòng nước cong vòng!",
+   "empowered": "Tạo đợt nổ băng khi va chạm!"
+  },
+  {
+   "skillID": "WaterDash",
+   "displayName": "Mũi Sóng (Lướt)",
+   "description": "Lao vút tới trong quả cầu nước che chắn bạn trong thoáng chốc!",
+   "empowered": "Tăng độ bền của khiên!"
+  },
+  {
+   "skillID": "IceDash",
+   "displayName": "Đòn Giả Băng (Lướt)",
+   "description": "Lao vút tới và để lại một mồi nhử đóng băng!",
+   "empowered": "Để lại thêm một mồi nhử ở cuối đường lướt!"
+  },
+  {
+   "skillID": "BubbleDash",
+   "displayName": "Bong Bóng Nổ (Lướt)",
+   "description": "Bao quanh mình bằng một cơn lốc bong bóng!",
+   "empowered": "Tăng kích thước mọi bong bóng!"
+  },
+  {
+   "skillID": "FrostWingDash",
+   "displayName": "Cánh Băng (Lướt)",
+   "description": "Lao vút tới trên đôi cánh băng tung hình nón lông vũ đóng băng phía sau bạn!",
+   "empowered": "Tung thêm lông vũ!"
+  },
+  {
+   "skillID": "UseAquaCooling",
+   "displayName": "Dòng Chảy Êm Dịu",
+   "description": "Vào trạng thái bình tĩnh, mỗi đòn cuối của arcana cơ bản sẽ giảm mọi thời gian hồi!",
+   "empowered": "Giảm ngay thời gian hồi khi dùng!"
+  },
+  {
+   "skillID": "UseCreepingTendril",
+   "displayName": "Tua Bò Lan",
+   "description": "Do Nghệ Nhân Verdestrom thiết kế, arcana này tạo một dây nước trói và bò theo mọi kẻ địch nó trúng!",
+   "empowered": "Dây nước xoay nhanh hơn và gây nhiều sát thương hơn!"
+  },
+  {
+   "skillID": "UseWaterBlast",
+   "displayName": "Triều Cường Nổ",
+   "description": "Kéo kẻ địch lại bằng chuỗi cầu nước rồi cuốn phăng chúng bằng trận đại hồng thủy!",
+   "empowered": "Bao bạn bằng thêm một quả cầu nước để che chắn khi đang niệm phép!"
+  },
+  {
+   "skillID": "UseAquaBlitz",
+   "displayName": "Đột Kích Thác Đổ",
+   "description": "Phóng ra chuỗi giọt nước rồi dùng chúng giáng liên hoàn đòn vào kẻ địch!",
+   "empowered": "Bao bạn trong một quả cầu nước hộ thân, nổ tung khi kết thúc đợt đột kích!"
+  },
+  {
+   "skillID": "CircleStrike",
+   "displayName": "Xoáy Nước",
+   "description": "Gom những dòng nước xoáy cuộn quanh bạn!",
+   "empowered": "Tung một đợt băng giá lạnh buốt cuối cùng!"
+  },
+  {
+   "skillID": "SummonSwordStorm",
+   "displayName": "Cardice Prime",
+   "description": "Triệu hồi vòng lưỡi kiếm băng quay tít!",
+   "empowered": "Triệu hồi thêm lưỡi kiếm, và tất cả bay tỏa ra khi thả!"
+  },
+  {
+   "skillID": "UseIceChakram",
+   "displayName": "Chakram Bông Tuyết",
+   "description": "Triệu hồi chakram bông tuyết xoay tròn lan ra ngoài!",
+   "empowered": "Chakram xoay ngược vào trong sau khi mở rộng!"
+  },
+  {
+   "skillID": "UseWaterSlam",
+   "displayName": "Nhị Phân Tóe Nước",
+   "description": "Ném ra luồng nước hút kẻ địch vào, rồi phóng lên trời và tóe xuống!",
+   "empowered": "Khi tóe xuống, tạo thêm các luồng nước bùng nổ!"
+  },
+  {
+   "skillID": "FreezingLunge",
+   "displayName": "Thập Tự Băng Hà",
+   "description": "Lướt tới và triệu hồi nắm đấm băng khổng lồ đập kẻ địch!",
+   "empowered": "Nắm đấm nổ tung và bắn ra hình quạt mảnh băng!"
+  },
+  {
+   "skillID": "UseIceBoomerang",
+   "displayName": "Loan Đao Băng",
+   "description": "Ném thanh kiếm xoay tít, từ từ bay về phía bạn và chém kẻ địch trên đường đi!",
+   "empowered": "Tăng sát thương và kích thước của thanh kiếm!"
+  },
+  {
+   "skillID": "UseAquaPrison",
+   "displayName": "Ngục Nước",
+   "description": "Bắn ra ngục nước bao lấy kẻ địch đầu tiên nó trúng!",
+   "empowered": "Thêm một lần tích ngục và tăng tốc độ của ngục!"
+  },
+  {
+   "skillID": "UseWaterBounce",
+   "displayName": "Bong Bóng Nảy",
+   "description": "Ném bong bóng nước nảy lên mỗi khi trúng kẻ địch hoặc tường!",
+   "empowered": "Tăng tốc độ bong bóng và số lần nó đánh trúng kẻ địch!"
+  },
+  {
+   "skillID": "ThrowIceLance",
+   "displayName": "Giáo Băng",
+   "description": "Triệu hồi ngọn giáo băng đâm xuyên kẻ địch và đóng băng chúng vào tường!",
+   "empowered": "Giáo to hơn, nhanh hơn và gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseWaterBall",
+   "displayName": "Sóng Vỡ Thủy",
+   "description": "Giữ để tích lực, rồi thả quả cầu nước xoay tít, tạo trận lũ nổ tung khi đầy lực!",
+   "empowered": "Tích lực nhanh gấp đôi!"
+  },
+  {
+   "skillID": "SummonBubbleBarrage",
+   "displayName": "Loạt Bong Bóng",
+   "description": "Bắn dồn dập chuỗi bong bóng nổ!",
+   "empowered": "Bong bóng to hơn và gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseFrostFan",
+   "displayName": "Quạt Băng",
+   "description": "Ném ra hình quạt dao găm băng làm kẻ địch đóng băng!",
+   "empowered": "Dao găm bay xa hơn và xuyên qua kẻ địch!"
+  },
+  {
+   "skillID": "SummonIceWave",
+   "displayName": "Cột Băng Dội Lại",
+   "description": "Triệu hồi chuỗi cột băng tuôn ra rồi quay về phía bạn!",
+   "empowered": "Cột băng bay xa hơn!"
+  },
+  {
+   "skillID": "UseAquaBeam",
+   "displayName": "Tia Nước",
+   "description": "Tung dòng nước xối xả thổi bay kẻ địch!",
+   "empowered": "Tăng độ rộng của tia nước!"
+  },
+  {
+   "skillID": "SummonBlizzard",
+   "displayName": "Bão Hoàn Hảo",
+   "description": "Ngưng tụ bão mưa đá và mảnh băng trút xuống kẻ địch!",
+   "empowered": "Tăng kích thước và thời gian của cơn bão!"
+  },
+  {
+   "skillID": "SummonShark",
+   "displayName": "Mồi Đóng Băng",
+   "description": "Tung mồi nhử đóng băng, dụ cả kẻ địch lẫn cá mập khổng lồ!",
+   "empowered": "Dụ cá mập to hơn để gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseAquaDragon",
+   "displayName": "Rồng Cuộn Sóng",
+   "description": "Thả những con rồng nước truy đuổi và tấn công kẻ địch!",
+   "empowered": "Vệt của mỗi con rồng dài hơn và đánh kẻ địch thêm vài lần!"
+  },
+  {
+   "skillID": "SummonIceSeekers",
+   "displayName": "Băng Truy Tìm",
+   "description": "Triệu hồi vật truy tìm lao tới và đóng băng kẻ địch gần đó!",
+   "empowered": "Vật truy tìm tạo một đợt cột băng khi va chạm!"
+  },
+  {
+   "skillID": "UseWaterMinion",
+   "displayName": "Đặc Vụ Xung Nước",
+   "description": "Triệu hồi một đặc vụ nước phun giọt nước tỏa rộng vào kẻ địch!",
+   "empowered": "Thêm giọt nước để bắn tỏa rộng hơn!"
+  },
+  {
+   "skillID": "UseWaterWard",
+   "displayName": "Bùa Hộ Mệnh Băng",
+   "description": "Triệu hồi bùa hộ mệnh băng giá định kỳ đóng băng kẻ địch và tăng mọi sát thương nước trong khu vực!",
+   "empowered": "Mở rộng khu vực bùa và tăng cả sát thương sét trong khu vực!"
+  },
+  {
+   "skillID": "UseChaosScytheBasic",
+   "displayName": "Lưỡi Hái Hỗn Loạn (Cơ Bản)",
+   "description": "Chém kẻ địch bằng lưỡi hái năng lượng hỗn loạn! Có thể tích lực để tăng hiệu ứng!"
+  },
+  {
+   "skillID": "UseChaosBasic",
+   "displayName": "Nghiền Nát Hỗn Loạn (Cơ Bản)",
+   "description": "Tạo khe nứt hỗn loạn đánh kẻ địch, rồi nén lại và bắn thẳng về phía trước!"
+  },
+  {
+   "skillID": "ChaosDash",
+   "displayName": "Khe Nứt Hỗn Loạn (Lướt)",
+   "description": "Lướt qua khe nứt do hỗn loạn nguyên thủy xé ra!"
+  },
+  {
+   "skillID": "ChaosCloneDash",
+   "displayName": "Vang Vọng Hỗn Loạn (Lướt)",
+   "description": "Bao bạn trong lớp chắn tấn công khi lướt! Tạo bản sao bóng mờ tấn công theo hướng lần lướt kế tiếp!"
+  },
+  {
+   "skillID": "UseVoidShift",
+   "displayName": "Can Thiệp Huyền Bí",
+   "description": "Do Cao Thủ Kaleb Daugherty thiết kế, arcana này dịch chuyển mọi kẻ địch gần đó vào bão hỗn loạn!"
+  },
+  {
+   "skillID": "UseMortalCoil",
+   "displayName": "Cõi Trần",
+   "description": "Do Cao Thủ Nathan 'MortisXII' Cannell thiết kế, arcana này đâm xuyên mọi kẻ địch trên một đường bằng ngọn giáo hỗn loạn và kéo chúng về phía bạn!"
+  },
+  {
+   "skillID": "UseChaosBall",
+   "displayName": "Pháo Hỗn Loạn",
+   "description": "Giữ để tích lực, rồi thả chùm cầu hỗn loạn bất ổn giáng loạt đòn vào kẻ địch bị trúng!"
+  },
+  {
+   "skillID": "UseChaosBeam",
+   "displayName": "Tia Bóp Méo",
+   "description": "Phóng ra tia năng lượng hỗn loạn!"
+  },
+  {
+   "skillID": "UseChaosSwordSummon",
+   "displayName": "Dấu Ấn Bất Hòa",
+   "description": "Phóng ngọn thương hỗn loạn gọi quả báo hỗn loạn giáng xuống khi va chạm!"
+  },
+  {
+   "skillID": "UseChaosSwordStorm",
+   "displayName": "Hư Vô Xuyên Thấu",
+   "description": "Ngưng tụ cả vùng lưỡi kiếm hư vô trút xuống kẻ địch!"
+  },
+  {
+   "skillID": "UseChaosCluster",
+   "displayName": "Diễu Hành Hư Vô",
+   "description": "Ném chùm cầu hỗn loạn nổ tung khi chạm đất!"
+  },
+  {
+   "skillID": "UsePhantomKnights",
+   "displayName": "Lữ Đoàn Bóng Ma",
+   "description": "Chỉ huy đội quân kỵ sĩ hỗn loạn xông lên tấn công kẻ địch!"
+  },
+  {
+   "skillID": "UseChaosMinion",
+   "displayName": "Đặc Vụ Chớp Hư Vô",
+   "description": "Triệu hồi đặc vụ hỗn loạn bắn loạt đòn định hướng vào kẻ địch gần đó!"
+  },
+  {
+   "skillID": "UseChaosEraser",
+   "displayName": "Chung Cuộc Tuyệt Đối",
+   "description": "Ném quả cầu hỗn loạn nguyên thủy xóa sổ mọi kẻ địch trên đường! Kẻ địch không thể xóa sổ sẽ chịu sát thương nặng."
+  },
+  {
+   "skillID": "UseChaosLunge",
+   "displayName": "Tấn Công Trọng Lực",
+   "description": "Lao tới và đánh mọi kẻ địch bằng năng lượng graviton, khiến chúng chịu sát thương sau một thoáng trễ!"
+  },
+  {
+   "skillID": "UseDragonGrade",
+   "displayName": "Rồng Sa Xuống",
+   "description": "Gọi rồng hỗn loạn giáng xuống từ trời! Arcana này hấp thụ các arcana rồng khác!"
+  },
+  {
+   "skillID": "UsePhantomLancers",
+   "displayName": "Phi Đội Bóng Ma",
+   "description": "Chỉ huy bộ tứ thương hỗn loạn bay lên trời rồi lao xuống kẻ địch!"
+  },
+  {
+   "skillID": "UseChaosWard",
+   "displayName": "Bùa Hộ Mệnh Hỗn Loạn",
+   "description": "Triệu hồi bùa hộ mệnh hỗn loạn ném cầu năng lượng nội phá vào kẻ địch gần đó và tăng mọi sát thương trong khu vực!"
+  },
+  {
+   "skillID": "UseAeroRing",
+   "displayName": "Màn Xoáy",
+   "description": "Bao quanh bạn vòng gió xoáy gây sát thương và đẩy lùi kẻ địch!",
+   "empowered": "Tăng kích thước và tốc độ của gió!"
+  },
+  {
+   "skillID": "UseAirSentry",
+   "displayName": "Lính Canh Gió",
+   "description": "Ném một vật bắn kẻ địch trong khu vực!",
+   "empowered": "Tăng số đòn tối đa có thể tung ra!"
+  },
+  {
+   "skillID": "UseVortexOrbital",
+   "displayName": "Tùy Tùng Bão",
+   "description": "Gọi một đàn gió xoáy bao quanh và bảo vệ bạn!",
+   "empowered": "Thêm một cơn lốc!"
+  },
+  {
+   "skillID": "UseSonicBoom",
+   "displayName": "Phá Âm Thanh",
+   "description": "Tung loạt gió ầm vang có thể điều hướng tùy ý!",
+   "empowered": "Gió giờ xuyên qua kẻ địch!"
+  },
+  {
+   "skillID": "UseEarthBoomerang",
+   "displayName": "Cánh Hoa Dao Cạo",
+   "description": "Ném ra một bông hoa xoay tại chỗ rồi quay về với bạn!",
+   "empowered": "Thêm một lần tích!"
+  },
+  {
+   "skillID": "UseExplodingBoulder",
+   "displayName": "Bão Gai Dữ Dội",
+   "description": "Giữ để tích lực, rồi thả bó dây leo gai nổ thành chông sắt khi đầy lực!",
+   "empowered": "Tích lực nhanh gấp đôi!"
+  },
+  {
+   "skillID": "UseVineJump",
+   "displayName": "Thường Xuân Bay Vút",
+   "description": "Ném ra dây leo kéo bạn tới kẻ địch bị trúng bằng cú đá bay mạnh mẽ!",
+   "empowered": "Dây leo to hơn, gây thêm sát thương và choáng lâu hơn!"
+  },
+  {
+   "skillID": "UseDrillFan",
+   "displayName": "Xoắn Ốc Rền Vang",
+   "description": "Tung hình quạt mũi khoan đất đâm và từ từ xuyên kẻ địch!",
+   "empowered": "Mũi khoan có thêm màn nổ kết thúc!"
+  },
+  {
+   "skillID": "UseShockVolley",
+   "displayName": "Hỗn Độn Năng Động",
+   "description": "Tung mưa tia lửa nảy khỏi mọi kẻ địch chúng đánh trúng!",
+   "empowered": "Tăng số tia lửa tích trữ!"
+  },
+  {
+   "skillID": "UseShockBoomerang",
+   "displayName": "Tuabin Đôi",
+   "description": "Ném tuabin xoay tít, tách ra và tạo dòng sét khi bay về phía bạn!",
+   "empowered": "Dòng sét gây thêm sát thương và xuất hiện thường xuyên hơn!"
+  },
+  {
+   "skillID": "UseLightningSword",
+   "displayName": "Nhịp Rực Sáng",
+   "description": "Đâm kẻ địch bằng thanh kiếm sét thuần khiết, tạo thêm kiếm khi chạm!",
+   "empowered": "Tạo thêm nhiều kiếm nữa!"
+  },
+  {
+   "skillID": "UseShockWhip",
+   "displayName": "Hạ Gục Rực Sáng",
+   "description": "Giáng cây búa hùng mạnh vào kẻ địch rồi triệu sét đánh xuống!",
+   "empowered": "Vụ nổ sét giờ hút kẻ địch vào!"
+  },
+  {
+   "skillID": "UseFrostBlock",
+   "displayName": "Pháo Đài Băng Vĩnh Cửu",
+   "description": "Bọc bạn trong khối băng vĩnh cửu bất khả xâm phạm, nổ tung và đóng băng kẻ địch gần đó!",
+   "empowered": "Tạo vòng bẫy băng nổ hút kẻ địch vào để gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseFrostSwing",
+   "displayName": "Balestra Pha Lê",
+   "description": "Tung hai cú lao kèm nhát chém băng quét ngang!",
+   "empowered": "Thêm cú lao thứ ba vào đòn đánh!"
+  },
+  {
+   "skillID": "UseWhirlpool",
+   "displayName": "Vòng Xoáy Anh Hùng",
+   "description": "Bật lên không và triệu hồi quả cầu nước xoáy hút kẻ địch vào rồi thổi bay!",
+   "empowered": "Xoáy nước kéo dài hơn và gây thêm sát thương!"
+  },
+  {
+   "skillID": "UseFrostSurf",
+   "displayName": "Trốn Chạy Băng Giá",
+   "description": "Lướt đi trên ván băng cực chất, kéo kẻ địch theo sau!",
+   "empowered": "Lướt ván lâu hơn!"
+  },
+  {
+   "skillID": "UsePhantomRoguesBasic",
+   "displayName": "Sư Đoàn Bóng Ma (Cơ Bản)",
+   "description": "Chỉ huy một tên trộm hỗn loạn lướt tới và chém đôi mọi kẻ địch cản đường!"
+  },
+  {
+   "skillID": "PhantomMageDash",
+   "displayName": "Mệnh Lệnh Bóng Ma (Lướt)",
+   "description": "Chỉ huy cặp pháp sư hỗn loạn trút loạt năng lượng hỗn loạn lên kẻ địch!"
+  },
+  {
+   "skillID": "UsePhantomArchers",
+   "displayName": "Đại Đội Bóng Ma",
+   "description": "Chỉ huy bộ ba cung thủ hỗn loạn khóa chặt kẻ địch bằng mưa tên!"
+  },
+  {
+   "skillID": "UsePhantomSummoners",
+   "displayName": "Hội Bóng Ma",
+   "description": "Chỉ huy cặp triệu hồi sư hỗn loạn triệu hồi và điều khiển cầu hỗn loạn đánh kẻ địch!"
+  },
+  {
+   "skillID": "UseChaosWeapons",
+   "displayName": "Lưỡi Lượng Tử",
+   "description": "Tập hợp kho vũ khí từ nhiều chiều không gian, tung sức mạnh mỗi khi kích hoạt bất kỳ arcana nào!"
+  },
+  {
+   "skillID": "UseChaosDrop",
+   "displayName": "Bất Hòa Tinh Tú",
+   "description": "Dịch chuyển lên không qua khe nứt hỗn loạn và trút loạt đòn hỗn loạn xuống kẻ địch!"
+  }
+ ]
+}

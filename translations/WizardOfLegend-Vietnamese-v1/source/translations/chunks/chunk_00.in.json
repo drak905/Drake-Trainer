@@ -1,0 +1,1262 @@
+[
+ {
+  "id": 0,
+  "ctx": "uitexts titleScreen-version.displayText",
+  "en": "RC v1.0",
+  "phase": "A"
+ },
+ {
+  "id": 1,
+  "ctx": "uitexts titleScreen-startPrompt.displayText",
+  "en": "Press Any Button",
+  "phase": "A"
+ },
+ {
+  "id": 2,
+  "ctx": "uitexts titleScreen-onePlayer.displayText",
+  "en": "Single Player",
+  "phase": "A"
+ },
+ {
+  "id": 3,
+  "ctx": "uitexts titleScreen-twoPlayers.displayText",
+  "en": "Two Players",
+  "phase": "A"
+ },
+ {
+  "id": 4,
+  "ctx": "uitexts titleScreen-versus.displayText",
+  "en": "Versus",
+  "phase": "A"
+ },
+ {
+  "id": 5,
+  "ctx": "uitexts titleScreen-options.displayText (+2 more)",
+  "en": "Options",
+  "phase": "A"
+ },
+ {
+  "id": 6,
+  "ctx": "uitexts titleScreen-credits.displayText",
+  "en": "Credits",
+  "phase": "A"
+ },
+ {
+  "id": 7,
+  "ctx": "uitexts titleScreen-exit.displayText",
+  "en": "Quit",
+  "phase": "A"
+ },
+ {
+  "id": 8,
+  "ctx": "uitexts titleScreen-connect2ndController.displayText",
+  "en": "Please connect a second controller",
+  "phase": "A"
+ },
+ {
+  "id": 9,
+  "ctx": "uitexts language-English.displayText",
+  "en": "English",
+  "phase": "A"
+ },
+ {
+  "id": 10,
+  "ctx": "uitexts language-Spanish.displayText",
+  "en": "ESPAÑOL",
+  "phase": "A"
+ },
+ {
+  "id": 14,
+  "ctx": "uitexts language-French.displayText",
+  "en": "Français",
+  "phase": "A"
+ },
+ {
+  "id": 15,
+  "ctx": "uitexts language-German.displayText",
+  "en": "Deutsch",
+  "phase": "A"
+ },
+ {
+  "id": 17,
+  "ctx": "uitexts language-Developer.displayText",
+  "en": "Developer",
+  "phase": "A"
+ },
+ {
+  "id": 18,
+  "ctx": "uitexts language-Zzyzx.displayText",
+  "en": "Zzyzx",
+  "phase": "A"
+ },
+ {
+  "id": 19,
+  "ctx": "uitexts confirmWindow-title.displayText",
+  "en": "Are you sure?",
+  "phase": "A"
+ },
+ {
+  "id": 20,
+  "ctx": "uitexts confirmWindow-titleSecond.displayText",
+  "en": "Like really sure?",
+  "phase": "A"
+ },
+ {
+  "id": 21,
+  "ctx": "uitexts confirmWindow-titleThird.displayText",
+  "en": "Like super sure?",
+  "phase": "A"
+ },
+ {
+  "id": 22,
+  "ctx": "uitexts confirmWindow-titleRestart.displayText",
+  "en": "Restart the game?",
+  "phase": "A"
+ },
+ {
+  "id": 23,
+  "ctx": "uitexts confirmWindow-cancel.displayText (+1 more)",
+  "en": "No",
+  "phase": "A"
+ },
+ {
+  "id": 24,
+  "ctx": "uitexts confirmWindow-confirm.displayText (+1 more)",
+  "en": "Yes",
+  "phase": "A"
+ },
+ {
+  "id": 25,
+  "ctx": "uitexts optionsMenu-videoBanner.displayText",
+  "en": "- Video -",
+  "phase": "A"
+ },
+ {
+  "id": 26,
+  "ctx": "uitexts optionsMenu-resolution.displayText",
+  "en": "Resolution",
+  "phase": "A"
+ },
+ {
+  "id": 27,
+  "ctx": "uitexts optionsMenu-fullscreen.displayText",
+  "en": "Fullscreen",
+  "phase": "A"
+ },
+ {
+  "id": 28,
+  "ctx": "uitexts optionsMenu-brightness.displayText",
+  "en": "Brightness",
+  "phase": "A"
+ },
+ {
+  "id": 29,
+  "ctx": "uitexts optionsMenu-vsync.displayText",
+  "en": "V-Sync",
+  "phase": "A"
+ },
+ {
+  "id": 30,
+  "ctx": "uitexts optionsMenu-systemCursor.displayText",
+  "en": "System Cursor",
+  "phase": "A"
+ },
+ {
+  "id": 31,
+  "ctx": "uitexts optionsMenu-audioBanner.displayText",
+  "en": "- Audio -",
+  "phase": "A"
+ },
+ {
+  "id": 32,
+  "ctx": "uitexts optionsMenu-music.displayText",
+  "en": "Music",
+  "phase": "A"
+ },
+ {
+  "id": 33,
+  "ctx": "uitexts optionsMenu-sfx.displayText",
+  "en": "SFX",
+  "phase": "A"
+ },
+ {
+  "id": 34,
+  "ctx": "uitexts optionsMenu-gameplayBanner.displayText",
+  "en": "- Gameplay -",
+  "phase": "A"
+ },
+ {
+  "id": 35,
+  "ctx": "uitexts optionsMenu-cameraShake.displayText",
+  "en": "Camera Shake",
+  "phase": "A"
+ },
+ {
+  "id": 36,
+  "ctx": "uitexts optionsMenu-minimapSize.displayText",
+  "en": "Minimap Size",
+  "phase": "A"
+ },
+ {
+  "id": 37,
+  "ctx": "uitexts optionsMenu-numbers.displayText",
+  "en": "Display Numbers",
+  "phase": "A"
+ },
+ {
+  "id": 38,
+  "ctx": "uitexts optionsMenu-gamepad.displayText",
+  "en": "Controller Buttons",
+  "phase": "A"
+ },
+ {
+  "id": 39,
+  "ctx": "uitexts optionsMenu-gamepadValue.displayText",
+  "en": "Type ",
+  "phase": "A"
+ },
+ {
+  "id": 40,
+  "ctx": "uitexts optionsMenu-systemBanner.displayText",
+  "en": "- System -",
+  "phase": "A"
+ },
+ {
+  "id": 41,
+  "ctx": "uitexts optionsMenu-language.displayText",
+  "en": "Language",
+  "phase": "A"
+ },
+ {
+  "id": 42,
+  "ctx": "uitexts optionsMenu-buttonConfig.displayText (+1 more)",
+  "en": "Key Config",
+  "phase": "A"
+ },
+ {
+  "id": 43,
+  "ctx": "uitexts optionsMenu-resetData.displayText",
+  "en": "Reset Save Data",
+  "phase": "A"
+ },
+ {
+  "id": 44,
+  "ctx": "uitexts optionsMenu-setDefaults.displayText (+1 more)",
+  "en": "Set Default Values",
+  "phase": "A"
+ },
+ {
+  "id": 45,
+  "ctx": "uitexts optionsMenu-goBack.displayText (+2 more)",
+  "en": "Back",
+  "phase": "A"
+ },
+ {
+  "id": 46,
+  "ctx": "uitexts keyConfigMenu-moveUp.displayText",
+  "en": "Move Up",
+  "phase": "A"
+ },
+ {
+  "id": 47,
+  "ctx": "uitexts keyConfigMenu-moveDown.displayText",
+  "en": "Move Down",
+  "phase": "A"
+ },
+ {
+  "id": 48,
+  "ctx": "uitexts keyConfigMenu-moveLeft.displayText",
+  "en": "Move Left",
+  "phase": "A"
+ },
+ {
+  "id": 49,
+  "ctx": "uitexts keyConfigMenu-moveRight.displayText",
+  "en": "Move Right",
+  "phase": "A"
+ },
+ {
+  "id": 50,
+  "ctx": "uitexts keyConfigMenu-spell0.displayText",
+  "en": "Spell 1",
+  "phase": "A"
+ },
+ {
+  "id": 51,
+  "ctx": "uitexts keyConfigMenu-spell1.displayText",
+  "en": "Spell 2",
+  "phase": "A"
+ },
+ {
+  "id": 52,
+  "ctx": "uitexts keyConfigMenu-spell2.displayText",
+  "en": "Spell 3",
+  "phase": "A"
+ },
+ {
+  "id": 53,
+  "ctx": "uitexts keyConfigMenu-spell3.displayText",
+  "en": "Spell 4",
+  "phase": "A"
+ },
+ {
+  "id": 54,
+  "ctx": "uitexts keyConfigMenu-spell4.displayText",
+  "en": "Spell 5",
+  "phase": "A"
+ },
+ {
+  "id": 55,
+  "ctx": "uitexts keyConfigMenu-spell5.displayText",
+  "en": "Spell 6",
+  "phase": "A"
+ },
+ {
+  "id": 56,
+  "ctx": "uitexts keyConfigMenu-interact.displayText",
+  "en": "Interact",
+  "phase": "A"
+ },
+ {
+  "id": 57,
+  "ctx": "uitexts keyConfigMenu-menu.displayText",
+  "en": "Inventory",
+  "phase": "A"
+ },
+ {
+  "id": 58,
+  "ctx": "uitexts keyConfigMenu-map.displayText (+1 more)",
+  "en": "Map",
+  "phase": "A"
+ },
+ {
+  "id": 59,
+  "ctx": "uitexts keyConfigMenu-mouseAim.displayText",
+  "en": "Use Mouse Aim",
+  "phase": "A"
+ },
+ {
+  "id": 60,
+  "ctx": "uitexts keyConfigMenu-anyKey.displayText",
+  "en": "Press Any Key\n(Esc to cancel)",
+  "phase": "A"
+ },
+ {
+  "id": 61,
+  "ctx": "uitexts pauseMenu-title.displayText",
+  "en": "Paused",
+  "phase": "A"
+ },
+ {
+  "id": 62,
+  "ctx": "uitexts pauseMenu-resume.displayText",
+  "en": "Resume",
+  "phase": "A"
+ },
+ {
+  "id": 63,
+  "ctx": "uitexts pauseMenu-titleScreen.displayText",
+  "en": "Title Screen",
+  "phase": "A"
+ },
+ {
+  "id": 64,
+  "ctx": "uitexts pauseMenu-skip.displayText",
+  "en": "Skip Area",
+  "phase": "A"
+ },
+ {
+  "id": 65,
+  "ctx": "uitexts pauseMenu-quit.displayText",
+  "en": "Quit Game",
+  "phase": "A"
+ },
+ {
+  "id": 66,
+  "ctx": "uitexts gameController-stageTitle.displayText (+1 more)",
+  "en": "Level",
+  "phase": "A"
+ },
+ {
+  "id": 67,
+  "ctx": "uitexts minimap-enemyIcons.displayText",
+  "en": "Enemies",
+  "phase": "A"
+ },
+ {
+  "id": 68,
+  "ctx": "uitexts stageTitle-iceStage.displayText",
+  "en": "Chilling Dungeons",
+  "phase": "A"
+ },
+ {
+  "id": 69,
+  "ctx": "uitexts stageTitle-earthStage.displayText",
+  "en": "Living Courtyards",
+  "phase": "A"
+ },
+ {
+  "id": 70,
+  "ctx": "uitexts stageTitle-fireStage.displayText",
+  "en": "Burning Furnaces",
+  "phase": "A"
+ },
+ {
+  "id": 71,
+  "ctx": "uitexts stageTitle-Hub.displayText",
+  "en": "Lanova Plaza",
+  "phase": "A"
+ },
+ {
+  "id": 72,
+  "ctx": "uitexts stageTitle-Tutorial.displayText",
+  "en": "Lanova Museum",
+  "phase": "A"
+ },
+ {
+  "id": 73,
+  "ctx": "uitexts loadingScreen-loading.displayText",
+  "en": "Loading ...",
+  "phase": "A"
+ },
+ {
+  "id": 74,
+  "ctx": "uitexts loadingScreen-pressButton.displayText",
+  "en": "Press any button",
+  "phase": "A"
+ },
+ {
+  "id": 75,
+  "ctx": "uitexts loadingScreen-generation0.displayText",
+  "en": "Reshaping Castle",
+  "phase": "A"
+ },
+ {
+  "id": 76,
+  "ctx": "uitexts loadingScreen-generation1.displayText",
+  "en": "Carving Layout",
+  "phase": "A"
+ },
+ {
+  "id": 77,
+  "ctx": "uitexts loadingScreen-generation2.displayText",
+  "en": "Clearing Darkness",
+  "phase": "A"
+ },
+ {
+  "id": 78,
+  "ctx": "uitexts loadingScreen-generation3.displayText",
+  "en": "Selecting Favorites",
+  "phase": "A"
+ },
+ {
+  "id": 79,
+  "ctx": "uitexts loadingScreen-generation4.displayText",
+  "en": "Stylizing Interior",
+  "phase": "A"
+ },
+ {
+  "id": 80,
+  "ctx": "uitexts loadingScreen-generation5.displayText",
+  "en": "Summoning Enemies",
+  "phase": "A"
+ },
+ {
+  "id": 81,
+  "ctx": "uitexts loadingScreen-generation6.displayText",
+  "en": "Materializing Rooms",
+  "phase": "A"
+ },
+ {
+  "id": 82,
+  "ctx": "uitexts loadingScreen-generation7.displayText",
+  "en": "Finalizing Pattern",
+  "phase": "A"
+ },
+ {
+  "id": 83,
+  "ctx": "uitexts loadingScreen-generation8.displayText",
+  "en": "Get Ready",
+  "phase": "A"
+ },
+ {
+  "id": 84,
+  "ctx": "uitexts startPrompt-pressToJoin.displayText",
+  "en": "Press\n  or  \nTo Join",
+  "phase": "A"
+ },
+ {
+  "id": 85,
+  "ctx": "uitexts playerMenu-buttonPrompt.displayText",
+  "en": "Menu",
+  "phase": "A"
+ },
+ {
+  "id": 86,
+  "ctx": "uitexts playerMenu-spellsTitle.displayText",
+  "en": "- Arcana -",
+  "phase": "A"
+ },
+ {
+  "id": 87,
+  "ctx": "uitexts playerMenu-swapping.displayText",
+  "en": "Swapping",
+  "phase": "A"
+ },
+ {
+  "id": 88,
+  "ctx": "uitexts playerMenu-swapPrompt.displayText",
+  "en": "Press\nTo Swap",
+  "phase": "A"
+ },
+ {
+  "id": 89,
+  "ctx": "uitexts playerMenu-dropPrompt.displayText",
+  "en": "Press\nTo Drop",
+  "phase": "A"
+ },
+ {
+  "id": 90,
+  "ctx": "uitexts playerMenu-relicsTitle.displayText",
+  "en": "- Relics -",
+  "phase": "A"
+ },
+ {
+  "id": 91,
+  "ctx": "uitexts playerMenu-infoTitle.displayText",
+  "en": "- Info -",
+  "phase": "A"
+ },
+ {
+  "id": 92,
+  "ctx": "uitexts playerMenu-empowered.displayText",
+  "en": "Enhanced: ",
+  "phase": "A"
+ },
+ {
+  "id": 93,
+  "ctx": "uitexts deathSummary-title.displayText",
+  "en": "Results",
+  "phase": "A"
+ },
+ {
+  "id": 94,
+  "ctx": "uitexts deathSummary-stage.displayText",
+  "en": "Stage Reached",
+  "phase": "A"
+ },
+ {
+  "id": 95,
+  "ctx": "uitexts deathSummary-time.displayText",
+  "en": "Total Time",
+  "phase": "A"
+ },
+ {
+  "id": 96,
+  "ctx": "uitexts deathSummary-gold.displayText",
+  "en": "Gold Found",
+  "phase": "A"
+ },
+ {
+  "id": 97,
+  "ctx": "uitexts deathSummary-plat.displayText",
+  "en": "Gems Collected",
+  "phase": "A"
+ },
+ {
+  "id": 98,
+  "ctx": "uitexts deathSummary-enemy.displayText",
+  "en": "Enemies Defeated",
+  "phase": "A"
+ },
+ {
+  "id": 99,
+  "ctx": "uitexts deathSummary-confirm.displayText (+1 more)",
+  "en": "Continue",
+  "phase": "A"
+ },
+ {
+  "id": 100,
+  "ctx": "uitexts deathSummary-cancel.displayText (+3 more)",
+  "en": "Exit",
+  "phase": "A"
+ },
+ {
+  "id": 101,
+  "ctx": "uitexts levelSummary-titlePrefixStandard.displayText",
+  "en": "Stage",
+  "phase": "A"
+ },
+ {
+  "id": 102,
+  "ctx": "uitexts levelSummary-titleSuffixStandard.displayText",
+  "en": "Cleared!",
+  "phase": "A"
+ },
+ {
+  "id": 103,
+  "ctx": "uitexts levelSummary-titlePrefixBoss.displayText",
+  "en": "Boss",
+  "phase": "A"
+ },
+ {
+  "id": 104,
+  "ctx": "uitexts levelSummary-titleSuffixBoss.displayText",
+  "en": "Defeated!",
+  "phase": "A"
+ },
+ {
+  "id": 105,
+  "ctx": "uitexts levelSummary-time.displayText",
+  "en": "Time",
+  "phase": "A"
+ },
+ {
+  "id": 106,
+  "ctx": "uitexts levelSummary-gold.displayText",
+  "en": "Gold",
+  "phase": "A"
+ },
+ {
+  "id": 107,
+  "ctx": "uitexts levelSummary-plat.displayText",
+  "en": "Gems",
+  "phase": "A"
+ },
+ {
+  "id": 108,
+  "ctx": "uitexts levelSummary-statsTitle.displayText",
+  "en": "Stats",
+  "phase": "A"
+ },
+ {
+  "id": 109,
+  "ctx": "uitexts levelSummary-statsValue.displayText",
+  "en": "Basic Damage\nSpell Damage\nEnemies Defeated\nDamage Taken\nGold Spent",
+  "phase": "A"
+ },
+ {
+  "id": 110,
+  "ctx": "uitexts levelSummary-statsValuePvp.displayText",
+  "en": "PvP Bonus",
+  "phase": "A"
+ },
+ {
+  "id": 111,
+  "ctx": "uitexts levelSummary-statsValueTotal.displayText",
+  "en": "Total Points",
+  "phase": "A"
+ },
+ {
+  "id": 112,
+  "ctx": "uitexts bossRoom-comboCounter.displayText",
+  "en": " hits!",
+  "phase": "A"
+ },
+ {
+  "id": 113,
+  "ctx": "uitexts bossRoom-comboAnnounce.displayText",
+  "en": " HIT COMBO!!",
+  "phase": "A"
+ },
+ {
+  "id": 114,
+  "ctx": "uitexts bossRoom-pvpWait.displayText",
+  "en": "...But...",
+  "phase": "A"
+ },
+ {
+  "id": 115,
+  "ctx": "uitexts bossRoom-pvpReady.displayText",
+  "en": "There can be only one!",
+  "phase": "A"
+ },
+ {
+  "id": 116,
+  "ctx": "uitexts bossRoom-fight.displayText (+1 more)",
+  "en": "FIGHT!",
+  "phase": "A"
+ },
+ {
+  "id": 117,
+  "ctx": "uitexts bossRoom-victory.displayText (+1 more)",
+  "en": "VICTORY!",
+  "phase": "A"
+ },
+ {
+  "id": 118,
+  "ctx": "uitexts pvp-ready.displayText",
+  "en": "Get Ready!",
+  "phase": "A"
+ },
+ {
+  "id": 119,
+  "ctx": "uitexts pvp-round.displayText",
+  "en": "Round",
+  "phase": "A"
+ },
+ {
+  "id": 120,
+  "ctx": "uitexts pvp-finalRound.displayText",
+  "en": "Final Round",
+  "phase": "A"
+ },
+ {
+  "id": 121,
+  "ctx": "uitexts pvp-double.displayText",
+  "en": "DOUBLE KO!",
+  "phase": "A"
+ },
+ {
+  "id": 122,
+  "ctx": "uitexts pvp-winner.displayText",
+  "en": "Wins!",
+  "phase": "A"
+ },
+ {
+  "id": 123,
+  "ctx": "uitexts pvp-confirm.displayText",
+  "en": "Rematch",
+  "phase": "A"
+ },
+ {
+  "id": 124,
+  "ctx": "uitexts unlockNotifier-unlockHeader.displayText",
+  "en": " Unlocked!",
+  "phase": "A"
+ },
+ {
+  "id": 125,
+  "ctx": "uitexts unlockNotifier-arcanaInfo.displayText",
+  "en": "You can now equip this arcana by talking to Tomi!",
+  "phase": "A"
+ },
+ {
+  "id": 126,
+  "ctx": "uitexts unlockNotifier-relicInfo.displayText",
+  "en": "You can now equip this relic by talking to Mimi!",
+  "phase": "A"
+ },
+ {
+  "id": 127,
+  "ctx": "uitexts unlockNotifier-outfitInfo.displayText",
+  "en": "You can now equip this outfit by talking to Ward!",
+  "phase": "A"
+ },
+ {
+  "id": 128,
+  "ctx": "uitexts spellBookUI-more.displayText",
+  "en": "More",
+  "phase": "A"
+ },
+ {
+  "id": 129,
+  "ctx": "uitexts spellBookUI-new.displayText",
+  "en": "New",
+  "phase": "A"
+ },
+ {
+  "id": 130,
+  "ctx": "uitexts spellBookUI-arcana.displayText",
+  "en": "Arcana",
+  "phase": "A"
+ },
+ {
+  "id": 131,
+  "ctx": "uitexts spellBookUI-playerBasic.displayText",
+  "en": "Basic",
+  "phase": "A"
+ },
+ {
+  "id": 132,
+  "ctx": "uitexts spellBookUI-playerMove.displayText",
+  "en": "Dash",
+  "phase": "A"
+ },
+ {
+  "id": 133,
+  "ctx": "uitexts spellBookUI-playerStandard.displayText",
+  "en": "Standard",
+  "phase": "A"
+ },
+ {
+  "id": 134,
+  "ctx": "uitexts spellBookUI-playerSignature.displayText",
+  "en": "Signature",
+  "phase": "A"
+ },
+ {
+  "id": 135,
+  "ctx": "uitexts spellBookUI-playerAllArcana.displayText",
+  "en": "All Arcana",
+  "phase": "A"
+ },
+ {
+  "id": 136,
+  "ctx": "uitexts spellBookUI-playerSelect.displayText",
+  "en": "Select",
+  "phase": "A"
+ },
+ {
+  "id": 137,
+  "ctx": "uitexts spellBookUI-elementFire.displayText",
+  "en": "Fire",
+  "phase": "A"
+ },
+ {
+  "id": 138,
+  "ctx": "uitexts spellBookUI-elementAir.displayText",
+  "en": "Air",
+  "phase": "A"
+ },
+ {
+  "id": 139,
+  "ctx": "uitexts spellBookUI-elementEarth.displayText",
+  "en": "Earth",
+  "phase": "A"
+ },
+ {
+  "id": 140,
+  "ctx": "uitexts spellBookUI-elementLightning.displayText",
+  "en": "Lightning",
+  "phase": "A"
+ },
+ {
+  "id": 141,
+  "ctx": "uitexts spellBookUI-elementWater.displayText",
+  "en": "Water",
+  "phase": "A"
+ },
+ {
+  "id": 142,
+  "ctx": "uitexts spellBookUI-elementChaos.displayText (+1 more)",
+  "en": "Chaos",
+  "phase": "A"
+ },
+ {
+  "id": 143,
+  "ctx": "uitexts spellBookUI-cardSelect.displayText (+1 more)",
+  "en": "Equip",
+  "phase": "A"
+ },
+ {
+  "id": 144,
+  "ctx": "uitexts relicChestUI-typeSelect.displayText",
+  "en": "Open",
+  "phase": "A"
+ },
+ {
+  "id": 145,
+  "ctx": "uitexts relicChestUI-typeOffense.displayText",
+  "en": "Offense",
+  "phase": "A"
+ },
+ {
+  "id": 146,
+  "ctx": "uitexts relicChestUI-typeDefense.displayText (+1 more)",
+  "en": "Defense",
+  "phase": "A"
+ },
+ {
+  "id": 147,
+  "ctx": "uitexts relicChestUI-typeMisc.displayText",
+  "en": "Misc",
+  "phase": "A"
+ },
+ {
+  "id": 148,
+  "ctx": "uitexts relicChestUI-selectionCancel.displayText",
+  "en": "Close",
+  "phase": "A"
+ },
+ {
+  "id": 150,
+  "ctx": "uitexts relicChestUI-selectionLockedText.displayText (+1 more)",
+  "en": "Locked",
+  "phase": "A"
+ },
+ {
+  "id": 151,
+  "ctx": "uitexts wardrobeUI-increaseStat.displayText",
+  "en": "- Increases ",
+  "phase": "A"
+ },
+ {
+  "id": 152,
+  "ctx": "uitexts wardrobeUI-decreaseStat.displayText",
+  "en": "- Decreases ",
+  "phase": "A"
+ },
+ {
+  "id": 153,
+  "ctx": "uitexts wardrobeUI-statNone.displayText",
+  "en": "- A wizarding standard",
+  "phase": "A"
+ },
+ {
+  "id": 154,
+  "ctx": "uitexts wardrobeUI-statHealth.displayText",
+  "en": "Max Health",
+  "phase": "A"
+ },
+ {
+  "id": 155,
+  "ctx": "uitexts wardrobeUI-statSpeed.displayText",
+  "en": "Run Speed",
+  "phase": "A"
+ },
+ {
+  "id": 156,
+  "ctx": "uitexts wardrobeUI-statRun.displayText",
+  "en": "Sprint Delay",
+  "phase": "A"
+ },
+ {
+  "id": 157,
+  "ctx": "uitexts wardrobeUI-statEvade.displayText",
+  "en": "Evade Chance",
+  "phase": "A"
+ },
+ {
+  "id": 158,
+  "ctx": "uitexts wardrobeUI-statArmor.displayText",
+  "en": "Armor",
+  "phase": "A"
+ },
+ {
+  "id": 159,
+  "ctx": "uitexts wardrobeUI-statCritChance.displayText",
+  "en": "Critical Chance",
+  "phase": "A"
+ },
+ {
+  "id": 160,
+  "ctx": "uitexts wardrobeUI-statCritDamage.displayText",
+  "en": "Critical Damage",
+  "phase": "A"
+ },
+ {
+  "id": 161,
+  "ctx": "uitexts wardrobeUI-statDamage.displayText",
+  "en": "Damage",
+  "phase": "A"
+ },
+ {
+  "id": 162,
+  "ctx": "uitexts wardrobeUI-statCooldown.displayText",
+  "en": "Cooldowns",
+  "phase": "A"
+ },
+ {
+  "id": 163,
+  "ctx": "uitexts storeItem-skillEmpowered.displayText",
+  "en": "Enhanced!",
+  "phase": "A"
+ },
+ {
+  "id": 164,
+  "ctx": "uitexts storeItem-sale.displayText",
+  "en": "Sale!",
+  "phase": "A"
+ },
+ {
+  "id": 165,
+  "ctx": "uitexts combat-evade.displayText",
+  "en": "Evade!",
+  "phase": "A"
+ },
+ {
+  "id": 166,
+  "ctx": "uitexts combat-guard.displayText",
+  "en": "Guard!",
+  "phase": "A"
+ },
+ {
+  "id": 167,
+  "ctx": "uitexts playerName-0.displayText",
+  "en": "Player1",
+  "phase": "A"
+ },
+ {
+  "id": 168,
+  "ctx": "uitexts playerName-1.displayText",
+  "en": "Player2",
+  "phase": "A"
+ },
+ {
+  "id": 169,
+  "ctx": "uitexts enemyName-minibossKnight.displayText",
+  "en": "Crash Knight",
+  "phase": "A"
+ },
+ {
+  "id": 170,
+  "ctx": "uitexts enemyName-minibossLancer.displayText",
+  "en": "Fleet Lancer",
+  "phase": "A"
+ },
+ {
+  "id": 171,
+  "ctx": "uitexts enemyName-minibossMage.displayText",
+  "en": "Burst Mage",
+  "phase": "A"
+ },
+ {
+  "id": 172,
+  "ctx": "uitexts enemyName-minibossSummoner.displayText",
+  "en": "Grand Summoner",
+  "phase": "A"
+ },
+ {
+  "id": 173,
+  "ctx": "uitexts enemyName-minibossRogue.displayText",
+  "en": "Counter Rogue",
+  "phase": "A"
+ },
+ {
+  "id": 174,
+  "ctx": "uitexts enemyName-minibossArcher.displayText",
+  "en": "Strafe Archer",
+  "phase": "A"
+ },
+ {
+  "id": 175,
+  "ctx": "uitexts enemyName-minibossCoffin.displayText",
+  "en": "Crush Colossus",
+  "phase": "A"
+ },
+ {
+  "id": 176,
+  "ctx": "uitexts enemyName-minibossCyclops.displayText",
+  "en": "Blast Cyclops",
+  "phase": "A"
+ },
+ {
+  "id": 177,
+  "ctx": "uitexts enemyName-bossFire.displayText (+1 more)",
+  "en": "Flame Empress Zeal",
+  "phase": "A"
+ },
+ {
+  "id": 178,
+  "ctx": "uitexts enemyName-bossEarth.displayText (+1 more)",
+  "en": "Earth Lord Atlas",
+  "phase": "A"
+ },
+ {
+  "id": 179,
+  "ctx": "uitexts enemyName-bossIce.displayText (+1 more)",
+  "en": "Frost Queen Freiya",
+  "phase": "A"
+ },
+ {
+  "id": 180,
+  "ctx": "uitexts enemyName-bossChaos.displayText (+2 more)",
+  "en": "Master Sura",
+  "phase": "A"
+ },
+ {
+  "id": 181,
+  "ctx": "uitexts exitRoom-victory.displayText",
+  "en": "STAGE CLEARED!",
+  "phase": "A"
+ },
+ {
+  "id": 182,
+  "ctx": "uitexts inventory-cursedTag.displayText",
+  "en": "Cursed",
+  "phase": "A"
+ },
+ {
+  "id": 183,
+  "ctx": "uitexts controllerLayout-pause.displayText",
+  "en": "Pause",
+  "phase": "A"
+ },
+ {
+  "id": 184,
+  "ctx": "uitexts controllerLayout-move.displayText",
+  "en": "Movement",
+  "phase": "A"
+ },
+ {
+  "id": 185,
+  "ctx": "uitexts optionsMenu-lockControllerAim.displayText",
+  "en": "Lock Controller Aim",
+  "phase": "A"
+ },
+ {
+  "id": 186,
+  "ctx": "uitexts optionsMenu-lockControllerInput.displayText",
+  "en": "Lock Input Device",
+  "phase": "A"
+ },
+ {
+  "id": 187,
+  "ctx": "uitexts optionsMenu-dashToMouse.displayText",
+  "en": "Dash to Mouse",
+  "phase": "A"
+ },
+ {
+  "id": 188,
+  "ctx": "uitexts loadoutMenu-save.displayText",
+  "en": "Save Build",
+  "phase": "A"
+ },
+ {
+  "id": 189,
+  "ctx": "uitexts loadoutMenu-load.displayText",
+  "en": "Load Build",
+  "phase": "A"
+ },
+ {
+  "id": 190,
+  "ctx": "uitexts stageTitle-airStage.displayText",
+  "en": "Sky Palace",
+  "phase": "A"
+ },
+ {
+  "id": 191,
+  "ctx": "uitexts enemyName-bossAir.displayText (+1 more)",
+  "en": "Wind Sovereign Shuu",
+  "phase": "A"
+ },
+ {
+  "id": 192,
+  "ctx": "uitexts wardrobeUI-statFall.displayText",
+  "en": "- Adds Health Regen",
+  "phase": "A"
+ },
+ {
+  "id": 193,
+  "ctx": "uitexts wardrobeUI-statPride.displayText",
+  "en": "- Shields Disabled",
+  "phase": "A"
+ },
+ {
+  "id": 194,
+  "ctx": "uitexts wardrobeUI-statODRate.displayText",
+  "en": "Signature Charge",
+  "phase": "A"
+ },
+ {
+  "id": 195,
+  "ctx": "uitexts wardrobeUI-statODDamage.displayText",
+  "en": "Signature Damage",
+  "phase": "A"
+ },
+ {
+  "id": 196,
+  "ctx": "uitexts wardrobeUI-statHealAmount.displayText",
+  "en": "Healing Received",
+  "phase": "A"
+ },
+ {
+  "id": 197,
+  "ctx": "uitexts wardrobeUI-statHealCrit.displayText",
+  "en": "Critical Heal",
+  "phase": "A"
+ },
+ {
+  "id": 198,
+  "ctx": "uitexts enemyName-bossLightning.displayText",
+  "en": "Thunder Twins",
+  "phase": "A"
+ },
+ {
+  "id": 199,
+  "ctx": "uitexts stageTitle-lightningStage.displayText",
+  "en": "Thundering Keep",
+  "phase": "A"
+ },
+ {
+  "id": 200,
+  "ctx": "uitexts wardrobeUI-gold.displayText",
+  "en": "- Increases Gold Gain",
+  "phase": "A"
+ },
+ {
+  "id": 201,
+  "ctx": "uitexts wardrobeUI-platinum.displayText",
+  "en": "- Increases Gem Gain",
+  "phase": "A"
+ },
+ {
+  "id": 202,
+  "ctx": "uitexts runHistoryUI-gameMode-speed.displayText",
+  "en": "Rush",
+  "phase": "A"
+ },
+ {
+  "id": 203,
+  "ctx": "uitexts runHistoryUI-gameMode-endless.displayText",
+  "en": "Endless",
+  "phase": "A"
+ },
+ {
+  "id": 204,
+  "ctx": "uitexts runHistoryUI-resetData.displayText",
+  "en": "Reset Run Data",
+  "phase": "A"
+ },
+ {
+  "id": 205,
+  "ctx": "uitexts loadoutMenu-equipped.displayText",
+  "en": "Equipped",
+  "phase": "A"
+ },
+ {
+  "id": 206,
+  "ctx": "uitexts groupItem-contains.displayText",
+  "en": "Contains the following relics:",
+  "phase": "A"
+ },
+ {
+  "id": 207,
+  "ctx": "skillsinfo FlameStrikeBasic.displayName",
+  "en": "Flame Strike (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 210,
+  "ctx": "skillsinfo UseFireOrbBasic.displayName",
+  "en": "Fiery Yo-yo (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 213,
+  "ctx": "skillsinfo FlameCrossBasic.displayName",
+  "en": "Flame Cross (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 216,
+  "ctx": "skillsinfo FireBounceBasic.displayName",
+  "en": "Bouncing Blaze (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 219,
+  "ctx": "skillsinfo FlameShieldDash.displayName",
+  "en": "Ignition Rush (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 222,
+  "ctx": "skillsinfo FireDash.displayName",
+  "en": "Searing Rush (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 225,
+  "ctx": "skillsinfo MagmaBombDash.displayName",
+  "en": "Magma Rush (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 228,
+  "ctx": "skillsinfo FireMineDash.displayName",
+  "en": "Flare Rush (Dash)",
+  "phase": "A"
+ }
+]

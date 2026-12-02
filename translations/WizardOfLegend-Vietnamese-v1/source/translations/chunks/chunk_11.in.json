@@ -1,0 +1,770 @@
+[
+ {
+  "id": 1728,
+  "ctx": "dialog HumanKnight3-Hub[3].message (speaker -)",
+  "en": "The few that have faced him in combat say he wielded strange arcana that they'd never seen the likes of before.",
+  "phase": "B"
+ },
+ {
+  "id": 1729,
+  "ctx": "dialog WizardNPC0-Hub[0].message (speaker WizardNPC0)",
+  "en": "I was finally able to meet Frost Queen Freiya.",
+  "phase": "B"
+ },
+ {
+  "id": 1730,
+  "ctx": "dialog WizardNPC0-Hub[1].message (speaker -)",
+  "en": "But she defeated me in a matter of seconds...",
+  "phase": "B"
+ },
+ {
+  "id": 1731,
+  "ctx": "dialog WizardNPC0-Hub[2].message (speaker -)",
+  "en": "Just thinking about her cold laugh sends chills down my spine.",
+  "phase": "B"
+ },
+ {
+  "id": 1732,
+  "ctx": "dialog WizardNPC0-PvP[0].message (speaker WizardNPC0)",
+  "en": "Battling other wizards is a great way to hone your skills!",
+  "phase": "B"
+ },
+ {
+  "id": 1733,
+  "ctx": "dialog WizardNPC1-Hub[0].message (speaker WizardNPC1)",
+  "en": "It's great that they allow you to participate in the Chaos Trials with a friend!",
+  "phase": "B"
+ },
+ {
+  "id": 1734,
+  "ctx": "dialog WizardNPC1-Hub[1].message (speaker -)",
+  "en": "Although, I can't say I was really useful in our last attempt.",
+  "phase": "B"
+ },
+ {
+  "id": 1735,
+  "ctx": "dialog WizardNPC1-Hub[2].message (speaker WizardNPC2)",
+  "en": "It's ok, our teamwork has really been improving! I'm sure we can do even better next time!",
+  "phase": "B"
+ },
+ {
+  "id": 1736,
+  "ctx": "dialog WizardNPC1-PvP[0].message (speaker WizardNPC1)",
+  "en": "I almost had you that time!",
+  "phase": "B"
+ },
+ {
+  "id": 1737,
+  "ctx": "dialog WizardNPC1-PvP[1].message (speaker -)",
+  "en": "I can't believe you landed that arcana at the last second for the win!",
+  "phase": "B"
+ },
+ {
+  "id": 1738,
+  "ctx": "dialog WizardNPC1-PvP[2].message (speaker WizardNPC2)",
+  "en": "Yeah, that was a really close battle!",
+  "phase": "B"
+ },
+ {
+  "id": 1739,
+  "ctx": "dialog WizardNPC1-PvP[3].message (speaker -)",
+  "en": "You've really improved over the past few weeks!",
+  "phase": "B"
+ },
+ {
+  "id": 1740,
+  "ctx": "dialog TownNPC0-Hub[0].message (speaker TownNPC0)",
+  "en": "It's my dream to one day live the exciting life of a traveling artisan!",
+  "phase": "B"
+ },
+ {
+  "id": 1741,
+  "ctx": "dialog TownNPC0-Hub[1].message (speaker -)",
+  "en": "There's so much to learn about all the different relics found across the land!",
+  "phase": "B"
+ },
+ {
+  "id": 1742,
+  "ctx": "dialog TownNPC0-Hub[2].message (speaker -)",
+  "en": "One important lesson I've learned is that some relics only truly shine when paired with another!",
+  "phase": "B"
+ },
+ {
+  "id": 1743,
+  "ctx": "dialog TownNPC0-Hub[3].message (speaker -)",
+  "en": "It's all about building an effective collection!",
+  "phase": "B"
+ },
+ {
+  "id": 1744,
+  "ctx": "dialog TownNPC1-Hub[0].message (speaker TownNPC1)",
+  "en": "I attended the Wizard Academy for a few years when I was younger, but I did terribly.",
+  "phase": "B"
+ },
+ {
+  "id": 1745,
+  "ctx": "dialog TownNPC1-Hub[1].message (speaker -)",
+  "en": "I wish I had studied harder when I had the chance.",
+  "phase": "B"
+ },
+ {
+  "id": 1746,
+  "ctx": "dialog TownNPC1-Hub[2].message (speaker -)",
+  "en": "But I still like to practice using simple arcana when I get the chance.",
+  "phase": "B"
+ },
+ {
+  "id": 1747,
+  "ctx": "dialog TownNPC1-Hub[3].message (speaker -)",
+  "en": "The training helps me clear my head and is great exercise too!",
+  "phase": "B"
+ },
+ {
+  "id": 1748,
+  "ctx": "dialog TownNPC2-Hub[0].message (speaker TownNPC2)",
+  "en": "Lanova Plaza is always so lively!",
+  "phase": "B"
+ },
+ {
+  "id": 1749,
+  "ctx": "dialog TownNPC2-Hub[1].message (speaker -)",
+  "en": "Wizards from all around the world come here to train and participate in the Chaos Trials!",
+  "phase": "B"
+ },
+ {
+  "id": 1750,
+  "ctx": "dialog ItemMerchant-Hub[0].message (speaker ItemMerchant)",
+  "en": "These are some of the finest relics in Lanova and a worthy addition to any wizard's collection!",
+  "phase": "B"
+ },
+ {
+  "id": 1751,
+  "ctx": "dialog ItemMerchant-Hub[1].message (speaker -)",
+  "en": "Each of these priceless unique relics was painstakingly crafted to perfection!",
+  "phase": "B"
+ },
+ {
+  "id": 1752,
+  "ctx": "dialog ItemMerchant-Hub[2].message (speaker -)",
+  "en": "The sooner these are sold, the sooner I can get my hands on even more unique relics!",
+  "phase": "B"
+ },
+ {
+  "id": 1753,
+  "ctx": "dialog ItemMerchant-Ice[0].message (speaker ItemMerchant)",
+  "en": "These mittens were worth every gem! Gotta stay warm you know.",
+  "phase": "B"
+ },
+ {
+  "id": 1754,
+  "ctx": "dialog ItemMerchant-Earth[0].message (speaker ItemMerchant)",
+  "en": "The air here is so invigorating! I feel ten years younger!",
+  "phase": "B"
+ },
+ {
+  "id": 1755,
+  "ctx": "dialog ItemMerchant-Fire[0].message (speaker ItemMerchant)",
+  "en": "Wow! Things got warm real quick! It's a fire sale!",
+  "phase": "B"
+ },
+ {
+  "id": 1756,
+  "ctx": "dialog ItemMerchant-Ending[0].message (speaker ItemMerchant)",
+  "en": "You really did it! Looks like you have a few legendary relics up your sleeve!",
+  "phase": "B"
+ },
+ {
+  "id": 1757,
+  "ctx": "dialog SpellMerchant-Hub[0].message (speaker SpellMerchant)",
+  "en": "These fantastic arcana are my latest works!",
+  "phase": "B"
+ },
+ {
+  "id": 1758,
+  "ctx": "dialog SpellMerchant-Hub[1].message (speaker -)",
+  "en": "Each one is guaranteed to get you fired up!",
+  "phase": "B"
+ },
+ {
+  "id": 1759,
+  "ctx": "dialog SpellMerchant-Hub[2].message (speaker -)",
+  "en": "It always inspires me to make even greater works whenever wizards purchase my arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1760,
+  "ctx": "dialog SpellMerchant-Ice[0].message (speaker SpellMerchant)",
+  "en": "It's so hard to craft arcana when everything keeps freezing!",
+  "phase": "B"
+ },
+ {
+  "id": 1761,
+  "ctx": "dialog SpellMerchant-Earth[0].message (speaker SpellMerchant)",
+  "en": "This place is as refreshing as my arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1762,
+  "ctx": "dialog SpellMerchant-Fire[0].message (speaker SpellMerchant)",
+  "en": "Ugh. Everything's so hot... like my arcana sales!",
+  "phase": "B"
+ },
+ {
+  "id": 1763,
+  "ctx": "dialog SpellMerchant-Ending[0].message (speaker SpellMerchant)",
+  "en": "Congratulations! That's quite a beautiful composition you've put together!",
+  "phase": "B"
+ },
+ {
+  "id": 1764,
+  "ctx": "dialog Jeweler-Ending[0].message (speaker Jeweler)",
+  "en": "A sparkling display of skill! You are, without a doubt, a cut above!",
+  "phase": "B"
+ },
+ {
+  "id": 1765,
+  "ctx": "dialog OutfitMerchant-Hub[0].message (speaker OutfitMerchant)",
+  "en": "Bored with your outfit? I can add my own special twist, the Savile Special!",
+  "phase": "B"
+ },
+ {
+  "id": 1766,
+  "ctx": "dialog OutfitMerchant-Hub[1].message (speaker -)",
+  "en": "It will remove your outfit's current enchantments and Shift it to a fast Pace-d blend of Vigor and Tempo!",
+  "phase": "B"
+ },
+ {
+  "id": 1767,
+  "ctx": "dialog OutfitMerchant-Hub[2].message (speaker -) (+1 more)",
+  "en": "Fashion is pain my friend. You don't seem to have enough for a makeover.",
+  "phase": "B"
+ },
+ {
+  "id": 1768,
+  "ctx": "dialog OutfitMerchant-Hub[3].message (speaker -)",
+  "en": "It'll be 5 gems to alter your outfit. Do we have a deal?",
+  "phase": "B"
+ },
+ {
+  "id": 1769,
+  "ctx": "dialog OutfitMerchant-Hub[3].confirmText (speaker -)",
+  "en": "Sounds good",
+  "phase": "B"
+ },
+ {
+  "id": 1770,
+  "ctx": "dialog OutfitMerchant-Hub[3].cancelText (speaker -) (+2 more)",
+  "en": "Nevermind",
+  "phase": "B"
+ },
+ {
+  "id": 1771,
+  "ctx": "dialog OutfitMerchant-Hub[4].message (speaker -)",
+  "en": "A perfect fit! Even the council would be envious of your new look!",
+  "phase": "B"
+ },
+ {
+  "id": 1772,
+  "ctx": "dialog OutfitMerchant-Hub[5].message (speaker -)",
+  "en": "Keep in mind, these alterations are temporary and will wear off if you change outfits!",
+  "phase": "B"
+ },
+ {
+  "id": 1773,
+  "ctx": "dialog OutfitMerchant-Hub[6].message (speaker -) (+1 more)",
+  "en": "Sorry, but I won't be able to alter your current outfit.",
+  "phase": "B"
+ },
+ {
+  "id": 1774,
+  "ctx": "dialog OutfitMerchant-Hub[7].message (speaker -) (+1 more)",
+  "en": "The enchantment on that cloak is just beyond my control.",
+  "phase": "B"
+ },
+ {
+  "id": 1775,
+  "ctx": "dialog OutfitMerchant-Run[0].message (speaker OutfitMerchant)",
+  "en": "Just in time! I've managed to acquire some high quality threads that will boost an outfit's effects!",
+  "phase": "B"
+ },
+ {
+  "id": 1776,
+  "ctx": "dialog OutfitMerchant-Run[1].message (speaker -)",
+  "en": "I'll enhance your outfit in exchange for that Token of Elegance! What do you say?",
+  "phase": "B"
+ },
+ {
+  "id": 1777,
+  "ctx": "dialog OutfitMerchant-Run[1].confirmText (speaker -) (+1 more)",
+  "en": "All yours",
+  "phase": "B"
+ },
+ {
+  "id": 1778,
+  "ctx": "dialog OutfitMerchant-Run[1].cancelText (speaker -) (+2 more)",
+  "en": "Not today",
+  "phase": "B"
+ },
+ {
+  "id": 1779,
+  "ctx": "dialog OutfitMerchant-Run[2].message (speaker -)",
+  "en": "It'll run you 100 gold but it'll be worth it! What do you say?",
+  "phase": "B"
+ },
+ {
+  "id": 1780,
+  "ctx": "dialog OutfitMerchant-Run[2].confirmText (speaker -)",
+  "en": "Make me shine",
+  "phase": "B"
+ },
+ {
+  "id": 1781,
+  "ctx": "dialog OutfitMerchant-Run[3].message (speaker -)",
+  "en": "I forgot to mention that the fitting process may cause a bit of discomfort. Are you still interested?",
+  "phase": "B"
+ },
+ {
+  "id": 1782,
+  "ctx": "dialog OutfitMerchant-Run[3].confirmText (speaker -)",
+  "en": "Shiny",
+  "phase": "B"
+ },
+ {
+  "id": 1783,
+  "ctx": "dialog OutfitMerchant-Run[4].message (speaker -)",
+  "en": "What a perfect fit! Another bespoke master work!",
+  "phase": "B"
+ },
+ {
+  "id": 1784,
+  "ctx": "dialog OutfitMerchant-Ending[0].message (speaker OutfitMerchant)",
+  "en": "Those threads are still as flawless as the day they were spun! A fine garment for an even finer wizard!",
+  "phase": "B"
+ },
+ {
+  "id": 1785,
+  "ctx": "dialog EpicBeardWizard-Hub[0].message (speaker EpicBeardWizard)",
+  "en": "I've participated in the Chaos Trials for so many years, I've managed to gain some clout with the Council.",
+  "phase": "B"
+ },
+ {
+  "id": 1786,
+  "ctx": "dialog EpicBeardWizard-Hub[1].message (speaker -)",
+  "en": "Perhaps you'd like to visit a particular council member first in the trials. A few gems could go a long way.",
+  "phase": "B"
+ },
+ {
+  "id": 1787,
+  "ctx": "dialog EpicBeardWizard-Hub[2].message (speaker -)",
+  "en": "But it seems like you don't have any gems to rub together. Maybe another time.",
+  "phase": "B"
+ },
+ {
+  "id": 1788,
+  "ctx": "dialog EpicBeardWizard-Hub[3].message (speaker -)",
+  "en": "Would you like to begin in the Chilling Dungeons for 10 chaos gems?",
+  "phase": "B"
+ },
+ {
+  "id": 1789,
+  "ctx": "dialog EpicBeardWizard-Hub[3].confirmText (speaker -)",
+  "en": "Sounds frosty!",
+  "phase": "B"
+ },
+ {
+  "id": 1790,
+  "ctx": "dialog EpicBeardWizard-Hub[3].cancelText (speaker -) (+8 more)",
+  "en": "No thanks",
+  "phase": "B"
+ },
+ {
+  "id": 1791,
+  "ctx": "dialog EpicBeardWizard-Hub[4].message (speaker -)",
+  "en": "Would you like to begin in the Living Courtyards for 10 chaos gems?",
+  "phase": "B"
+ },
+ {
+  "id": 1792,
+  "ctx": "dialog EpicBeardWizard-Hub[4].confirmText (speaker -)",
+  "en": "Let's rock!",
+  "phase": "B"
+ },
+ {
+  "id": 1793,
+  "ctx": "dialog EpicBeardWizard-Hub[5].message (speaker -)",
+  "en": "Would you like to begin in the Burning Furnaces for 10 chaos gems?",
+  "phase": "B"
+ },
+ {
+  "id": 1794,
+  "ctx": "dialog EpicBeardWizard-Hub[5].confirmText (speaker -)",
+  "en": "Fired up!",
+  "phase": "B"
+ },
+ {
+  "id": 1795,
+  "ctx": "dialog EpicBeardWizard-Hub[6].message (speaker -)",
+  "en": "Would you like to begin in the Sky Palace for 10 chaos gems?",
+  "phase": "B"
+ },
+ {
+  "id": 1796,
+  "ctx": "dialog EpicBeardWizard-Hub[6].confirmText (speaker -)",
+  "en": "Let's fly!",
+  "phase": "B"
+ },
+ {
+  "id": 1797,
+  "ctx": "dialog EpicBeardWizard-Hub[7].message (speaker -)",
+  "en": "Would you like to begin in the Thundering Keep for 10 chaos gems?",
+  "phase": "B"
+ },
+ {
+  "id": 1798,
+  "ctx": "dialog EpicBeardWizard-Hub[7].confirmText (speaker -)",
+  "en": "Charged up!",
+  "phase": "B"
+ },
+ {
+  "id": 1799,
+  "ctx": "dialog EpicBeardWizard-Hub[8].message (speaker -)",
+  "en": "Thank you young wizard. Just hop in the portal and I'll make sure you get to where you want to be.",
+  "phase": "B"
+ },
+ {
+  "id": 1800,
+  "ctx": "dialog EpicBeardWizard-Ending[0].message (speaker EpicBeardWizard)",
+  "en": "Never doubted you for a minute. A strong start is the basis for a strong finish!",
+  "phase": "B"
+ },
+ {
+  "id": 1801,
+  "ctx": "dialog Jeweler-Hub[0].message (speaker Jeweler)",
+  "en": "A fine day to be out. I'm looking to purchase some chaos gems from aspiring young wizards.",
+  "phase": "B"
+ },
+ {
+  "id": 1802,
+  "ctx": "dialog Jeweler-Hub[1].message (speaker -)",
+  "en": "But it seems like I'll have to look elsewhere.",
+  "phase": "B"
+ },
+ {
+  "id": 1803,
+  "ctx": "dialog Jeweler-Hub[2].message (speaker -)",
+  "en": "I'll pay 200 gold coins for 20 of your chaos gems. Sound enticing to you?",
+  "phase": "B"
+ },
+ {
+  "id": 1804,
+  "ctx": "dialog Jeweler-Hub[2].confirmText (speaker -)",
+  "en": "Cha-ching!",
+  "phase": "B"
+ },
+ {
+  "id": 1805,
+  "ctx": "dialog Jeweler-Hub[3].message (speaker -)",
+  "en": "Ah, yes... the color and clarity of these gems are nothing short of perfect. I can never get enough.",
+  "phase": "B"
+ },
+ {
+  "id": 1806,
+  "ctx": "dialog IceBoss-Intro[0].message (speaker IceBoss)",
+  "en": "It's too late to be getting cold feet...",
+  "phase": "B"
+ },
+ {
+  "id": 1807,
+  "ctx": "dialog IceBoss-Intro[1].message (speaker -)",
+  "en": "Because I'm about to freeze you in your tracks!",
+  "phase": "B"
+ },
+ {
+  "id": 1808,
+  "ctx": "dialog IceBoss-Win[0].message (speaker IceBoss)",
+  "en": "Not bad. You certainly know how to stay cool.",
+  "phase": "B"
+ },
+ {
+  "id": 1809,
+  "ctx": "dialog IceBoss-Win[1].message (speaker -)",
+  "en": "Ta ta for now and stay frosty!",
+  "phase": "B"
+ },
+ {
+  "id": 1810,
+  "ctx": "dialog IceBoss-Ending[0].message (speaker IceBoss)",
+  "en": "Well done on your achievement.",
+  "phase": "B"
+ },
+ {
+  "id": 1811,
+  "ctx": "dialog IceBoss-Ending[1].message (speaker -)",
+  "en": "Keeping a cool head in the face of absolute chaos has served you well.",
+  "phase": "B"
+ },
+ {
+  "id": 1812,
+  "ctx": "dialog EarthBoss-Intro[0].message (speaker EarthBoss)",
+  "en": "I hope your trip here hasn't been too terra-ble...",
+  "phase": "B"
+ },
+ {
+  "id": 1813,
+  "ctx": "dialog EarthBoss-Intro[1].message (speaker -)",
+  "en": "Because you're about to get crushed!",
+  "phase": "B"
+ },
+ {
+  "id": 1814,
+  "ctx": "dialog EarthBoss-Win[0].message (speaker EarthBoss)",
+  "en": "Your will is stronger than diamond!",
+  "phase": "B"
+ },
+ {
+  "id": 1815,
+  "ctx": "dialog EarthBoss-Win[1].message (speaker -)",
+  "en": "Farewell, a rocky journey awaits you!",
+  "phase": "B"
+ },
+ {
+  "id": 1816,
+  "ctx": "dialog EarthBoss-Ending[0].message (speaker EarthBoss)",
+  "en": "You've an unbreakable resolve!",
+  "phase": "B"
+ },
+ {
+  "id": 1817,
+  "ctx": "dialog EarthBoss-Ending[1].message (speaker -)",
+  "en": "Grounded determination and perseverance has granted you this triumph!",
+  "phase": "B"
+ },
+ {
+  "id": 1818,
+  "ctx": "dialog FireBoss-Intro[0].message (speaker FireBoss)",
+  "en": "Are you warmed up yet?",
+  "phase": "B"
+ },
+ {
+  "id": 1819,
+  "ctx": "dialog FireBoss-Intro[1].message (speaker -)",
+  "en": "Because I'm bringing the heat!",
+  "phase": "B"
+ },
+ {
+  "id": 1820,
+  "ctx": "dialog FireBoss-Win[0].message (speaker FireBoss)",
+  "en": "You're really on fire this time!",
+  "phase": "B"
+ },
+ {
+  "id": 1821,
+  "ctx": "dialog FireBoss-Win[1].message (speaker -)",
+  "en": "Hope you can keep up the streak! Cheers!",
+  "phase": "B"
+ },
+ {
+  "id": 1822,
+  "ctx": "dialog FireBoss-Ending[0].message (speaker FireBoss)",
+  "en": "You did it! Way to go!",
+  "phase": "B"
+ },
+ {
+  "id": 1823,
+  "ctx": "dialog FireBoss-Ending[1].message (speaker -)",
+  "en": "Quick thinking and quicker reflexes always light the way to victory!",
+  "phase": "B"
+ },
+ {
+  "id": 1824,
+  "ctx": "dialog FinalBoss-Intro[0].message (speaker FinalBossHoodless)",
+  "en": "Congratulations on getting to this point, but no wizard has ever managed to best me.",
+  "phase": "B"
+ },
+ {
+  "id": 1825,
+  "ctx": "dialog FinalBoss-Intro[1].message (speaker -)",
+  "en": "This is the end of the line for you as well.",
+  "phase": "B"
+ },
+ {
+  "id": 1826,
+  "ctx": "dialog FinalBoss-Intro[2].message (speaker -)",
+  "en": "Now, let us begin the final challenge!",
+  "phase": "B"
+ },
+ {
+  "id": 1827,
+  "ctx": "dialog FinalBoss-IntroChaos[0].message (speaker FinalBossHoodless)",
+  "en": "Not bad! It seems I have underestimated you.",
+  "phase": "B"
+ },
+ {
+  "id": 1828,
+  "ctx": "dialog FinalBoss-IntroChaos[1].message (speaker -)",
+  "en": "Let us begin a true duel between wizards!",
+  "phase": "B"
+ },
+ {
+  "id": 1830,
+  "ctx": "dialog FinalBoss-IntroSuper[1].message (speaker -)",
+  "en": "Alright. You've made your point. No more games.",
+  "phase": "B"
+ },
+ {
+  "id": 1831,
+  "ctx": "dialog FinalBoss-Win[0].message (speaker FinalBoss)",
+  "en": "Enough! With this level of skill and power...",
+  "phase": "B"
+ },
+ {
+  "id": 1832,
+  "ctx": "dialog FinalBoss-Win[1].message (speaker -)",
+  "en": "Without a doubt, you are worthy of becoming a Wizard of Legend!",
+  "phase": "B"
+ },
+ {
+  "id": 1833,
+  "ctx": "dialog FinalBoss-Win[2].message (speaker -)",
+  "en": "But enough talk! We must celebrate to mark this occasion!",
+  "phase": "B"
+ },
+ {
+  "id": 1834,
+  "ctx": "dialog FinalBoss-Ending[0].message (speaker FinalBoss)",
+  "en": "You've proven yourself to be a fine wizard.",
+  "phase": "B"
+ },
+ {
+  "id": 1835,
+  "ctx": "dialog FinalBoss-Ending[1].message (speaker -)",
+  "en": "A wizard worthy of legend even.",
+  "phase": "B"
+ },
+ {
+  "id": 1836,
+  "ctx": "dialog FinalBoss-Ending0[0].message (speaker FinalBoss)",
+  "en": "Congratulations on accomplishing what very few have been able to achieve.",
+  "phase": "B"
+ },
+ {
+  "id": 1837,
+  "ctx": "dialog FinalBoss-Ending1[0].message (speaker FinalBoss)",
+  "en": "This is the Insignia of Legend.",
+  "phase": "B"
+ },
+ {
+  "id": 1838,
+  "ctx": "dialog FinalBoss-Ending1[1].message (speaker -)",
+  "en": "It is a mark of distinction awarded to those who have cleared the Chaos Trials.",
+  "phase": "B"
+ },
+ {
+  "id": 1839,
+  "ctx": "dialog FinalBoss-Ending1[2].message (speaker -)",
+  "en": "Take it as a testament to your skill and as a reminder of your accomplishments.",
+  "phase": "B"
+ },
+ {
+  "id": 1840,
+  "ctx": "dialog FinalBoss-Ending2[0].message (speaker FinalBoss)",
+  "en": "In addition, you have proven yourself worthy and capable of wielding chaos arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1841,
+  "ctx": "dialog FinalBoss-Ending2[1].message (speaker -)",
+  "en": "Take this arcana and show the world the might of a Wizard of Legend.",
+  "phase": "B"
+ },
+ {
+  "id": 1842,
+  "ctx": "dialog FinalBoss-Ending3[0].message (speaker FinalBoss)",
+  "en": "The insignia is also your key to returning home.",
+  "phase": "B"
+ },
+ {
+  "id": 1843,
+  "ctx": "dialog FinalBoss-Ending3[1].message (speaker -)",
+  "en": "Your interaction with the insignia from your time appears to have linked our two worlds.",
+  "phase": "B"
+ },
+ {
+  "id": 1844,
+  "ctx": "dialog FinalBoss-Ending3[2].message (speaker -)",
+  "en": "I have prepared a special teleportation altar up ahead.",
+  "phase": "B"
+ },
+ {
+  "id": 1845,
+  "ctx": "dialog FinalBoss-Ending3[3].message (speaker -)",
+  "en": "You will be able to use the insignia there to return to your time once you are ready.",
+  "phase": "B"
+ },
+ {
+  "id": 1846,
+  "ctx": "dialog FinalBoss-Ending3[4].message (speaker -)",
+  "en": "It was a pleasure to meet someone of your skill and talent.",
+  "phase": "B"
+ },
+ {
+  "id": 1847,
+  "ctx": "dialog CursedMerchant[0].message (speaker CursedMerchant)",
+  "en": "Choose wisely my friend. These relics come at a certain price.",
+  "phase": "B"
+ },
+ {
+  "id": 1848,
+  "ctx": "dialog CursedMerchant[1].message (speaker -)",
+  "en": "Don't let your greed for power become your downfall.",
+  "phase": "B"
+ },
+ {
+  "id": 1849,
+  "ctx": "dialog PinataTaunt[0].message (speaker Pinata)",
+  "en": "Combo breaker! You'll have to craft a better spell combo than that to win!",
+  "phase": "B"
+ },
+ {
+  "id": 1850,
+  "ctx": "dialog PinataTaunt[1].message (speaker -)",
+  "en": "Outta stars! You'll have to work quicker than that to get me to burst!",
+  "phase": "B"
+ },
+ {
+  "id": 1851,
+  "ctx": "dialog PinataTaunt[2].message (speaker -)",
+  "en": "Fully healed! You'll have to hit harder than that to bring me down!",
+  "phase": "B"
+ },
+ {
+  "id": 1852,
+  "ctx": "dialog PinataTaunt[3].message (speaker -)",
+  "en": "Blast me away with a strong enough combo and I'll give you a reward!",
+  "phase": "B"
+ },
+ {
+  "id": 1853,
+  "ctx": "dialog Doctor[0].message (speaker Doctor)",
+  "en": "I'm studying the effects of long term arcana use.",
+  "phase": "B"
+ },
+ {
+  "id": 1854,
+  "ctx": "dialog Doctor[1].message (speaker -)",
+  "en": "Would you like to donate an arcana to research?",
+  "phase": "B"
+ },
+ {
+  "id": 1855,
+  "ctx": "dialog Doctor[1].confirmText (speaker -)",
+  "en": "Sure thing",
+  "phase": "B"
+ },
+ {
+  "id": 1856,
+  "ctx": "dialog Doctor[2].message (speaker -)",
+  "en": "Would you like to donate that Token of Health for my research?",
+  "phase": "B"
+ }
+]

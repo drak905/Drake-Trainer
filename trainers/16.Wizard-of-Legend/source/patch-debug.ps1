@@ -1,8 +1,16 @@
 param(
   [string]$Src = "E:\002.Github\043.ReverseEngine\game-backup\wol\Assembly-CSharp.dll",
-  [string]$Dst = "E:\EpicGames\WizardofLegend\Wizard of Legend_Data\Managed\Assembly-CSharp.dll",
-  [string]$Managed = "E:\EpicGames\WizardofLegend\Wizard of Legend_Data\Managed"
+  [string]$Dst = "",
+  [string]$Managed = ""
 )
+# Game folder: the old E:\EpicGames path stays first; if the game was moved (now F:\EpicGames) use that.
+if (-not $Managed) {
+  $Managed = "E:\EpicGames\WizardofLegend\Wizard of Legend_Data\Managed"
+  foreach ($c in "E:\EpicGames\WizardofLegend", "F:\EpicGames\WizardofLegend") {
+    if (Test-Path (Join-Path $c "Wizard of Legend_Data\Managed\Assembly-CSharp.dll")) { $Managed = Join-Path $c "Wizard of Legend_Data\Managed"; break }
+  }
+}
+if (-not $Dst) { $Dst = Join-Path $Managed "Assembly-CSharp.dll" }
 $ProgressPreference = 'SilentlyContinue'
 Add-Type -Path "E:\002.Github\043.ReverseEngine\tools\cecil\pkg\lib\net40\Mono.Cecil.dll"
 
