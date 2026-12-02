@@ -1,0 +1,872 @@
+[
+ {
+  "id": 208,
+  "ctx": "skillsinfo FlameStrikeBasic.description",
+  "en": "Blast enemies away with plumes of flames! Can be charged for boosted effect!",
+  "phase": "B"
+ },
+ {
+  "id": 209,
+  "ctx": "skillsinfo FlameStrikeBasic.empowered",
+  "en": "Charged final blast now burns enemies and destroys enemy projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 211,
+  "ctx": "skillsinfo UseFireOrbBasic.description",
+  "en": "Hurl flaming orbs that fly out and return to you!",
+  "phase": "B"
+ },
+ {
+  "id": 212,
+  "ctx": "skillsinfo UseFireOrbBasic.empowered",
+  "en": "Yo-yos travel faster and have longer reach!",
+  "phase": "B"
+ },
+ {
+  "id": 214,
+  "ctx": "skillsinfo FlameCrossBasic.description",
+  "en": "Fire off waves of criss crossing flames!",
+  "phase": "B"
+ },
+ {
+  "id": 215,
+  "ctx": "skillsinfo FlameCrossBasic.empowered",
+  "en": "Flames travel faster and further!",
+  "phase": "B"
+ },
+ {
+  "id": 217,
+  "ctx": "skillsinfo FireBounceBasic.description",
+  "en": "Fling bouncing balls of fire!",
+  "phase": "B"
+ },
+ {
+  "id": 218,
+  "ctx": "skillsinfo FireBounceBasic.empowered",
+  "en": "Fireballs pass through enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 220,
+  "ctx": "skillsinfo FlameShieldDash.description",
+  "en": "Rush forward and ignite a fiery aura around you that burns foes you come into contact with!",
+  "phase": "B"
+ },
+ {
+  "id": 221,
+  "ctx": "skillsinfo FlameShieldDash.empowered",
+  "en": "Aura explodes when it expires, setting enemies ablaze again!",
+  "phase": "B"
+ },
+ {
+  "id": 223,
+  "ctx": "skillsinfo FireDash.description",
+  "en": "Rush forward and leave flames in your wake!",
+  "phase": "B"
+ },
+ {
+  "id": 224,
+  "ctx": "skillsinfo FireDash.empowered",
+  "en": "Adds an explosion on landing that burns foes!",
+  "phase": "B"
+ },
+ {
+  "id": 226,
+  "ctx": "skillsinfo MagmaBombDash.description",
+  "en": "Ignite explosive mines that home in on nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 227,
+  "ctx": "skillsinfo MagmaBombDash.empowered",
+  "en": "Mines now last longer and have an increased blast radius!",
+  "phase": "B"
+ },
+ {
+  "id": 229,
+  "ctx": "skillsinfo FireMineDash.description",
+  "en": "Rush forward and conjure a volley of accompanying flares!",
+  "phase": "B"
+ },
+ {
+  "id": 230,
+  "ctx": "skillsinfo FireMineDash.empowered",
+  "en": "Conjures additional flares!",
+  "phase": "B"
+ },
+ {
+  "id": 232,
+  "ctx": "skillsinfo Berserk.description",
+  "en": "Enter a burning rage that speeds up basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 233,
+  "ctx": "skillsinfo Berserk.empowered",
+  "en": "Explodes when activated to burn foes in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 235,
+  "ctx": "skillsinfo UseCircleBurner.description",
+  "en": "Blast away enemies around you with a burning halo of flames!",
+  "phase": "B"
+ },
+ {
+  "id": 236,
+  "ctx": "skillsinfo UseCircleBurner.empowered",
+  "en": "Flames last longer, dealing more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 238,
+  "ctx": "skillsinfo UseRisingDragon.description",
+  "en": "Spiral into the sky while a flaming vortex draws in nearby foes!",
+  "phase": "B"
+ },
+ {
+  "id": 239,
+  "ctx": "skillsinfo UseRisingDragon.empowered",
+  "en": "Increases number of hits and burns enemies on landing!",
+  "phase": "B"
+ },
+ {
+  "id": 241,
+  "ctx": "skillsinfo UseFlameLeap.description",
+  "en": "Blast into the air and come crashing down into a fiery explosion!",
+  "phase": "B"
+ },
+ {
+  "id": 242,
+  "ctx": "skillsinfo UseFlameLeap.empowered",
+  "en": "Crash down now ignites enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 244,
+  "ctx": "skillsinfo UseExplosiveCharge.description",
+  "en": "Charge through enemies, marking them with a timed explosive!",
+  "phase": "B"
+ },
+ {
+  "id": 245,
+  "ctx": "skillsinfo UseExplosiveCharge.empowered",
+  "en": "Explosions burn enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 247,
+  "ctx": "skillsinfo UseFlamePunch.description",
+  "en": "Unleashes a fiery combo!",
+  "phase": "B"
+ },
+ {
+  "id": 248,
+  "ctx": "skillsinfo UseFlamePunch.empowered",
+  "en": "Combo is larger and burns enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 250,
+  "ctx": "skillsinfo UseFlameWolf.description",
+  "en": "Burst forward with a scorching lunge before blasting away enemies with a round of burning flames!",
+  "phase": "B"
+ },
+ {
+  "id": 251,
+  "ctx": "skillsinfo UseFlameWolf.empowered",
+  "en": "Adds a secondary round!",
+  "phase": "B"
+ },
+ {
+  "id": 253,
+  "ctx": "skillsinfo UseFlameSwirl.description",
+  "en": "Spin forward while swinging a blazing whip of flames!",
+  "phase": "B"
+ },
+ {
+  "id": 254,
+  "ctx": "skillsinfo UseFlameSwirl.empowered",
+  "en": "Increases flame radius!",
+  "phase": "B"
+ },
+ {
+  "id": 256,
+  "ctx": "skillsinfo UseBlazingBlitz.description",
+  "en": "Dash forward and pummel a foe with barrage of fiery punches!",
+  "phase": "B"
+ },
+ {
+  "id": 257,
+  "ctx": "skillsinfo UseBlazingBlitz.empowered",
+  "en": "Increases punch count!",
+  "phase": "B"
+ },
+ {
+  "id": 259,
+  "ctx": "skillsinfo UseBlazingCombo.description",
+  "en": "Dash forward, grabbing all enemies in your path before unleashing an onslaught of fireballs!",
+  "phase": "B"
+ },
+ {
+  "id": 260,
+  "ctx": "skillsinfo UseBlazingCombo.empowered",
+  "en": "Increases fireball count!",
+  "phase": "B"
+ },
+ {
+  "id": 262,
+  "ctx": "skillsinfo UseFireBlast.description",
+  "en": "Blast away enemies with a breath of fire!",
+  "phase": "B"
+ },
+ {
+  "id": 263,
+  "ctx": "skillsinfo UseFireBlast.empowered",
+  "en": "Ignites all enemies it hits!",
+  "phase": "B"
+ },
+ {
+  "id": 265,
+  "ctx": "skillsinfo SummonHomingMissiles.description",
+  "en": "Ignite a halo of flares that home in on the nearest foe!",
+  "phase": "B"
+ },
+ {
+  "id": 266,
+  "ctx": "skillsinfo SummonHomingMissiles.empowered",
+  "en": "Ignites additional flares and increases duration!",
+  "phase": "B"
+ },
+ {
+  "id": 268,
+  "ctx": "skillsinfo UseFlameReturner.description",
+  "en": "Fire off a volley of arcing tracers that return to you!",
+  "phase": "B"
+ },
+ {
+  "id": 269,
+  "ctx": "skillsinfo UseFlameReturner.empowered",
+  "en": "Tracers are larger and more numerous!",
+  "phase": "B"
+ },
+ {
+  "id": 271,
+  "ctx": "skillsinfo ShootFireArc.description",
+  "en": "Unleashes a torrent of fiery dragons!",
+  "phase": "B"
+ },
+ {
+  "id": 272,
+  "ctx": "skillsinfo ShootFireArc.empowered",
+  "en": "Unleashes two dragons simultaneously and increases number of charges!",
+  "phase": "B"
+ },
+ {
+  "id": 274,
+  "ctx": "skillsinfo ShootFireball.description",
+  "en": "Fire a massive fireball that explodes on impact!",
+  "phase": "B"
+ },
+ {
+  "id": 275,
+  "ctx": "skillsinfo ShootFireball.empowered",
+  "en": "Increases the blast radius!",
+  "phase": "B"
+ },
+ {
+  "id": 277,
+  "ctx": "skillsinfo UseFlakField.description",
+  "en": "Throw out a ball of dormant flames that explodes multiple times on contact!",
+  "phase": "B"
+ },
+ {
+  "id": 278,
+  "ctx": "skillsinfo UseFlakField.empowered",
+  "en": "Final burst ignites enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 280,
+  "ctx": "skillsinfo UseFlameSlash.description",
+  "en": "Carve out a wave of flames that ignites all enemies in its path!",
+  "phase": "B"
+ },
+ {
+  "id": 281,
+  "ctx": "skillsinfo UseFlameSlash.empowered",
+  "en": "Cleave with both hands to create a wider wave that travels further!",
+  "phase": "B"
+ },
+ {
+  "id": 283,
+  "ctx": "skillsinfo UseFlameBuster.description",
+  "en": "Fire off a fireball, followed by a flaming arrow that can be fused to release a burst of arrows!",
+  "phase": "B"
+ },
+ {
+  "id": 284,
+  "ctx": "skillsinfo UseFlameBuster.empowered",
+  "en": "Fusion releases even more arrows!",
+  "phase": "B"
+ },
+ {
+  "id": 286,
+  "ctx": "skillsinfo UseVacuumFlame.description",
+  "en": "Hold to charge up and release an expanding ball of fire that explodes at maximum charge!",
+  "phase": "B"
+ },
+ {
+  "id": 287,
+  "ctx": "skillsinfo UseVacuumFlame.empowered (+4 more)",
+  "en": "Charges up twice as quickly!",
+  "phase": "B"
+ },
+ {
+  "id": 289,
+  "ctx": "skillsinfo UseFireBeam.description",
+  "en": "Unleash a pair of criss-crossing fire beams that damage and burn enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 290,
+  "ctx": "skillsinfo UseFireBeam.empowered",
+  "en": "Increases damage and range!",
+  "phase": "B"
+ },
+ {
+  "id": 292,
+  "ctx": "skillsinfo UseCombustionWave.description",
+  "en": "Blast enemies away with a chain of explosions!",
+  "phase": "B"
+ },
+ {
+  "id": 293,
+  "ctx": "skillsinfo UseCombustionWave.empowered",
+  "en": "Final explosion ignites the area on fire!",
+  "phase": "B"
+ },
+ {
+  "id": 295,
+  "ctx": "skillsinfo SummonFireWall.description",
+  "en": "Ignite the ground to create a blazing trail of flames!",
+  "phase": "B"
+ },
+ {
+  "id": 296,
+  "ctx": "skillsinfo SummonFireWall.empowered",
+  "en": "Wall forms quicker and extends further!",
+  "phase": "B"
+ },
+ {
+  "id": 298,
+  "ctx": "skillsinfo UseFireBombard.description",
+  "en": "Slam the ground, causing an eruption of flames that bombard the area in a line!",
+  "phase": "B"
+ },
+ {
+  "id": 299,
+  "ctx": "skillsinfo UseFireBombard.empowered",
+  "en": "Eruptions now ignite foes!",
+  "phase": "B"
+ },
+ {
+  "id": 301,
+  "ctx": "skillsinfo SummonMeteorStrike.description",
+  "en": "Call down a meteor from the skies!",
+  "phase": "B"
+ },
+ {
+  "id": 302,
+  "ctx": "skillsinfo SummonMeteorStrike.empowered",
+  "en": "Main meteor deals less damage but calls down smaller meteors to stun foes in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 304,
+  "ctx": "skillsinfo UseFlameTrap.description",
+  "en": "Strike the ground, creating burning fissures that trap nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 305,
+  "ctx": "skillsinfo UseFlameTrap.empowered",
+  "en": "Creates additional fissures!",
+  "phase": "B"
+ },
+ {
+  "id": 307,
+  "ctx": "skillsinfo UseFlameSeekers.description",
+  "en": "Summon seekers that home in on nearby enemies and explode on contact!",
+  "phase": "B"
+ },
+ {
+  "id": 308,
+  "ctx": "skillsinfo UseFlameSeekers.empowered",
+  "en": "Seekers now explosively bounce off their initial target and seek an additional target!",
+  "phase": "B"
+ },
+ {
+  "id": 310,
+  "ctx": "skillsinfo UseFireMinion.description",
+  "en": "Summon an agent of fire that engages foes with a rapid barrage of fireballs!",
+  "phase": "B"
+ },
+ {
+  "id": 311,
+  "ctx": "skillsinfo UseFireMinion.empowered",
+  "en": "Agents attack more often but deal less damage!",
+  "phase": "B"
+ },
+ {
+  "id": 313,
+  "ctx": "skillsinfo UseFireWard.description",
+  "en": "Summon a ward of fire that damages enemies and increases all fire damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 314,
+  "ctx": "skillsinfo UseFireWard.empowered",
+  "en": "Ward area is increased and also increases water damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 316,
+  "ctx": "skillsinfo WindSlashBasic.description",
+  "en": "Carves arcs of slashing wind!",
+  "phase": "B"
+ },
+ {
+  "id": 317,
+  "ctx": "skillsinfo WindSlashBasic.empowered",
+  "en": "Slashes now create extra wind projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 319,
+  "ctx": "skillsinfo UseAirStreakBasic.description",
+  "en": "Unleash a barrage of cutting winds! Can be charged for boosted effect!",
+  "phase": "B"
+ },
+ {
+  "id": 320,
+  "ctx": "skillsinfo UseAirStreakBasic.empowered",
+  "en": "Final strike is significantly larger!",
+  "phase": "B"
+ },
+ {
+  "id": 322,
+  "ctx": "skillsinfo AirSpinBasic.description",
+  "en": "Throw a disc of air into orbit around you!",
+  "phase": "B"
+ },
+ {
+  "id": 323,
+  "ctx": "skillsinfo AirSpinBasic.empowered",
+  "en": "Throws two discs at the same time!",
+  "phase": "B"
+ },
+ {
+  "id": 325,
+  "ctx": "skillsinfo AirDartBasic.description",
+  "en": "Release piercing jet streams of air!",
+  "phase": "B"
+ },
+ {
+  "id": 326,
+  "ctx": "skillsinfo AirDartBasic.empowered",
+  "en": "Each activation has an additional hit!",
+  "phase": "B"
+ },
+ {
+  "id": 328,
+  "ctx": "skillsinfo Dash.description",
+  "en": "Dash forward on a burst of air and knock back foes with a shockwave of wind!",
+  "phase": "B"
+ },
+ {
+  "id": 329,
+  "ctx": "skillsinfo Dash.empowered",
+  "en": "Creates a larger burst that slows all foes hit!",
+  "phase": "B"
+ },
+ {
+  "id": 331,
+  "ctx": "skillsinfo AirChannelDash.description",
+  "en": "Dash forward, summoning a series of wind arrows behind you!",
+  "phase": "B"
+ },
+ {
+  "id": 332,
+  "ctx": "skillsinfo AirChannelDash.empowered",
+  "en": "Summon additional arrows! Each arrow has additional hits!",
+  "phase": "B"
+ },
+ {
+  "id": 334,
+  "ctx": "skillsinfo SlicingFieldDash.description",
+  "en": "Dash forward and create a vortex of cutting winds!",
+  "phase": "B"
+ },
+ {
+  "id": 335,
+  "ctx": "skillsinfo SlicingFieldDash.empowered",
+  "en": "Vortex lasts longer!",
+  "phase": "B"
+ },
+ {
+  "id": 337,
+  "ctx": "skillsinfo AirTrapDash.description",
+  "en": "Dash forward, leaving behind a wind trap that propels nearby enemies into the direction of your dash!",
+  "phase": "B"
+ },
+ {
+  "id": 338,
+  "ctx": "skillsinfo AirTrapDash.empowered",
+  "en": "Traps now last longer and have increased range!",
+  "phase": "B"
+ },
+ {
+  "id": 340,
+  "ctx": "skillsinfo UseWindDefense.description",
+  "en": "Encircles you in a current of air that causes all incoming attacks to miss while you are moving!",
+  "phase": "B"
+ },
+ {
+  "id": 341,
+  "ctx": "skillsinfo UseWindDefense.empowered",
+  "en": "Increases movement speed and allows you to run over pits!",
+  "phase": "B"
+ },
+ {
+  "id": 343,
+  "ctx": "skillsinfo SummonTumbleFist.description",
+  "en": "Draw in foes with a ring of tumbling winds before striking them away!",
+  "phase": "B"
+ },
+ {
+  "id": 344,
+  "ctx": "skillsinfo SummonTumbleFist.empowered",
+  "en": "Increases tumble duration and final blow knocks foes further away!",
+  "phase": "B"
+ },
+ {
+  "id": 346,
+  "ctx": "skillsinfo UseAeroRipple.description",
+  "en": "Draw in and slow all enemies in an area!",
+  "phase": "B"
+ },
+ {
+  "id": 347,
+  "ctx": "skillsinfo UseAeroRipple.empowered",
+  "en": "Conjures an additional petal that deals additional damage!",
+  "phase": "B"
+ },
+ {
+  "id": 349,
+  "ctx": "skillsinfo UseDragonBreath.description",
+  "en": "Conjures a dragon formed of wind to draw in enemies before blasting them away!",
+  "phase": "B"
+ },
+ {
+  "id": 350,
+  "ctx": "skillsinfo UseDragonBreath.empowered",
+  "en": "Increases the blast area!",
+  "phase": "B"
+ },
+ {
+  "id": 352,
+  "ctx": "skillsinfo SummonTornado.description",
+  "en": "Unleash a protective vortex of fierce winds!",
+  "phase": "B"
+ },
+ {
+  "id": 353,
+  "ctx": "skillsinfo SummonTornado.empowered",
+  "en": "Whirling duration increased!",
+  "phase": "B"
+ },
+ {
+  "id": 355,
+  "ctx": "skillsinfo UseBabylonScales.description",
+  "en": "Designed by Virtuoso Sean 'Ariamaki' Riedinger, this arcana allows you to lower active cooldowns and steal speed from enemies by blasting them with a burst of air!",
+  "phase": "B"
+ },
+ {
+  "id": 356,
+  "ctx": "skillsinfo UseBabylonScales.empowered",
+  "en": "Increases the cooldown reduction!",
+  "phase": "B"
+ },
+ {
+  "id": 358,
+  "ctx": "skillsinfo UseWindSlam.description",
+  "en": "Rocket into the sky on an air jet before slamming into the ground to create a violent burst of wind!",
+  "phase": "B"
+ },
+ {
+  "id": 359,
+  "ctx": "skillsinfo UseWindSlam.empowered",
+  "en": "Creates smaller wind bursts that ripples forward after impact!",
+  "phase": "B"
+ },
+ {
+  "id": 361,
+  "ctx": "skillsinfo UseHeroicLeap.description",
+  "en": "Designed by Virtuoso Michael Belloy, this arcana allows you to seize a foe and leap high into the air before crashing down!",
+  "phase": "B"
+ },
+ {
+  "id": 362,
+  "ctx": "skillsinfo UseHeroicLeap.empowered",
+  "en": "Crash deals more damage and slows foes!",
+  "phase": "B"
+ },
+ {
+  "id": 364,
+  "ctx": "skillsinfo UseWhirlwind.description",
+  "en": "Rapidly spin forward and pull nearby enemies into your wake!",
+  "phase": "B"
+ },
+ {
+  "id": 365,
+  "ctx": "skillsinfo UseWhirlwind.empowered",
+  "en": "Move and spin even faster, dealing more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 367,
+  "ctx": "skillsinfo UseSlicingBarrage.description",
+  "en": "Rush forward while unleashing a flurry of wind slashes!",
+  "phase": "B"
+ },
+ {
+  "id": 368,
+  "ctx": "skillsinfo UseSlicingBarrage.empowered",
+  "en": "Slashes are larger and more numerous!",
+  "phase": "B"
+ },
+ {
+  "id": 370,
+  "ctx": "skillsinfo UseTornadoKick.description",
+  "en": "Fly forward with a ring of tumbling winds that locks onto the first enemy struck!",
+  "phase": "B"
+ },
+ {
+  "id": 371,
+  "ctx": "skillsinfo UseTornadoKick.empowered",
+  "en": "Increases the tumbling duration!",
+  "phase": "B"
+ },
+ {
+  "id": 373,
+  "ctx": "skillsinfo UseVortexWave.description",
+  "en": "Unleash a flowing burst of wind that forcefully lines up foes it strikes!",
+  "phase": "B"
+ },
+ {
+  "id": 374,
+  "ctx": "skillsinfo UseVortexWave.empowered",
+  "en": "Alignment travels further and lasts longer!",
+  "phase": "B"
+ },
+ {
+  "id": 376,
+  "ctx": "skillsinfo ShootArrow.description",
+  "en": "Unleash a quick salvo of cutting winds!",
+  "phase": "B"
+ },
+ {
+  "id": 377,
+  "ctx": "skillsinfo ShootArrow.empowered",
+  "en": "Winds pierce enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 379,
+  "ctx": "skillsinfo ShootVacuumShot.description",
+  "en": "Release a burst of air that drafts foes and stuns them against walls!",
+  "phase": "B"
+ },
+ {
+  "id": 380,
+  "ctx": "skillsinfo ShootVacuumShot.empowered",
+  "en": "Destroys all enemy projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 382,
+  "ctx": "skillsinfo SwordThrow.description",
+  "en": "Hurl a rapidly revolving air current that returns to you!",
+  "phase": "B"
+ },
+ {
+  "id": 383,
+  "ctx": "skillsinfo SwordThrow.empowered",
+  "en": "Creates an additional boomerang before returning to you!",
+  "phase": "B"
+ },
+ {
+  "id": 385,
+  "ctx": "skillsinfo UseMindControlCloud.description",
+  "en": "Designed by Virtuoso Claire Astrid, this arcana fires off a cloudy arrow that confuses an enemy, causing it to attack itself and other enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 386,
+  "ctx": "skillsinfo UseMindControlCloud.empowered",
+  "en": "Confused enemy now moves and attacks more quickly!",
+  "phase": "B"
+ },
+ {
+  "id": 388,
+  "ctx": "skillsinfo UseWindFalcon.description",
+  "en": "Hurl a falcon of wind that repeatedly assails the first enemy it strikes!",
+  "phase": "B"
+ },
+ {
+  "id": 389,
+  "ctx": "skillsinfo UseWindFalcon.empowered",
+  "en": "Falcons fly faster and strike more often!",
+  "phase": "B"
+ },
+ {
+  "id": 391,
+  "ctx": "skillsinfo UseTwister.description",
+  "en": "Unleash a slow moving burst of air that slows and damages all nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 392,
+  "ctx": "skillsinfo UseTwister.empowered",
+  "en": "Twister stops shortly after being unleashed but continues to spin in place!",
+  "phase": "B"
+ },
+ {
+  "id": 394,
+  "ctx": "skillsinfo UseWindBall.description",
+  "en": "Hold to charge up and release a stormy ball of wind that implodes at maximum charge!",
+  "phase": "B"
+ },
+ {
+  "id": 396,
+  "ctx": "skillsinfo MultiShot.description",
+  "en": "Release a volley of piercing winds in a cone!",
+  "phase": "B"
+ },
+ {
+  "id": 397,
+  "ctx": "skillsinfo MultiShot.empowered",
+  "en": "Fires additional projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 399,
+  "ctx": "skillsinfo UseAirWave.description",
+  "en": "Fire off a series of sound waves that stun any enemies they strike!",
+  "phase": "B"
+ },
+ {
+  "id": 400,
+  "ctx": "skillsinfo UseAirWave.empowered",
+  "en": "Increases the distance traveled!",
+  "phase": "B"
+ },
+ {
+  "id": 402,
+  "ctx": "skillsinfo UseWindSeekers.description",
+  "en": "Summon seekers that home in on enemies and implode on contact, drawing in nearby foes!",
+  "phase": "B"
+ },
+ {
+  "id": 403,
+  "ctx": "skillsinfo UseWindSeekers.empowered",
+  "en": "Seekers now spawn a vortex on impact that slows and deals additional damage!",
+  "phase": "B"
+ },
+ {
+  "id": 405,
+  "ctx": "skillsinfo UseWindMinion.description",
+  "en": "Summon an agent of wind that buffets foes with whirling winds!",
+  "phase": "B"
+ },
+ {
+  "id": 406,
+  "ctx": "skillsinfo UseWindMinion.empowered",
+  "en": "Agents move and attack more quickly!",
+  "phase": "B"
+ },
+ {
+  "id": 408,
+  "ctx": "skillsinfo UseWindWard.description",
+  "en": "Summon a ward of air that slows enemies and increases all air damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 409,
+  "ctx": "skillsinfo UseWindWard.empowered",
+  "en": "Ward area is increased and also increases fire damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 411,
+  "ctx": "skillsinfo EarthSpikeBasic.description",
+  "en": "Pummel foes with gigantic earth fists!",
+  "phase": "B"
+ },
+ {
+  "id": 412,
+  "ctx": "skillsinfo EarthSpikeBasic.empowered",
+  "en": "Becomes a single hit arcana with an even bigger fist that destroys projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 414,
+  "ctx": "skillsinfo VineWhipBasic.description",
+  "en": "Repeatedly whip a bladed vine to slash foes!",
+  "phase": "B"
+ },
+ {
+  "id": 415,
+  "ctx": "skillsinfo VineWhipBasic.empowered",
+  "en": "Final vine now becomes a piercing tendril that strikes foes multiple times!",
+  "phase": "B"
+ },
+ {
+  "id": 417,
+  "ctx": "skillsinfo UseEarthAxeBasic.description",
+  "en": "Swing a massive battle axe that covers a wide area! Can be charged for boosted effect!",
+  "phase": "B"
+ },
+ {
+  "id": 418,
+  "ctx": "skillsinfo UseEarthAxeBasic.empowered",
+  "en": "Axe explodes when fully charged!",
+  "phase": "B"
+ },
+ {
+  "id": 420,
+  "ctx": "skillsinfo UseRockThrowBasic.description",
+  "en": "Rapidly fire stones!",
+  "phase": "B"
+ },
+ {
+  "id": 421,
+  "ctx": "skillsinfo UseRockThrowBasic.empowered",
+  "en": "Reduces damage but shoots two stones at a time!",
+  "phase": "B"
+ },
+ {
+  "id": 423,
+  "ctx": "skillsinfo EarthDash.description",
+  "en": "Tear forward and leave behind a trail of earthen spikes!",
+  "phase": "B"
+ },
+ {
+  "id": 424,
+  "ctx": "skillsinfo EarthDash.empowered",
+  "en": "Spikes continue to form even after the dash is complete!",
+  "phase": "B"
+ }
+]

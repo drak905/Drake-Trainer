@@ -17,6 +17,15 @@ if (-not $GameDir) {
     }
   }
 }
+if (-not $GameDir) {   # no Epic manifest (game moved to another drive): look in common folders on every fixed drive
+  foreach ($d in (Get-PSDrive -PSProvider FileSystem | Where-Object { $_.Root -match '^[A-Za-z]:\\$' })) {
+    foreach ($base in @("EpicGames","Epic Games","Program Files\Epic Games","GOG Games","GOGGalaxy","GOG Galaxy\Games","Games")) {
+      foreach ($n in @("GuacameleeSTCE","Guacamelee Super Turbo Championship Edition","Guacamelee! Super Turbo Championship Edition","Guacamelee STCE")) {
+        $p = Join-Path $d.Root "$base\$n"; if (-not $GameDir -and (Test-GameDir $p)) { $GameDir = $p }
+      }
+    }
+  }
+}
 if (-not $GameDir) { $GameDir = Read-Host "Paste the game folder (contains Game.exe)" }
 $GameDir = $GameDir.Trim('"').TrimEnd('\')
 if (-not (Test-GameDir $GameDir)) { throw "Game.exe not found in '$GameDir'." }

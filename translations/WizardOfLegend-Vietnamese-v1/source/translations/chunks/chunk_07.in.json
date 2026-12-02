@@ -1,0 +1,764 @@
+[
+ {
+  "id": 861,
+  "ctx": "itemsinfo FreezeChanceUp.description",
+  "en": "Adds a chance to freeze foes!",
+  "phase": "B"
+ },
+ {
+  "id": 863,
+  "ctx": "itemsinfo AoEStatusEffects.description",
+  "en": "All elemental status effects have a chance to cause a burst that spreads their effects!",
+  "phase": "B"
+ },
+ {
+  "id": 865,
+  "ctx": "itemsinfo BurnLevelUp.description",
+  "en": "Increases ferocity of your burn status effects!",
+  "phase": "B"
+ },
+ {
+  "id": 867,
+  "ctx": "itemsinfo ShockLevelUp.description",
+  "en": "Increases duration of your shock status effects!",
+  "phase": "B"
+ },
+ {
+  "id": 869,
+  "ctx": "itemsinfo PoisonLevelUp.description",
+  "en": "Increases potency of your poison status effects!",
+  "phase": "B"
+ },
+ {
+  "id": 871,
+  "ctx": "itemsinfo CritChanceUp.description",
+  "en": "Increases critical hit chance!",
+  "phase": "B"
+ },
+ {
+  "id": 873,
+  "ctx": "itemsinfo CritDamageUp.description",
+  "en": "Increases critical hit damage!",
+  "phase": "B"
+ },
+ {
+  "id": 875,
+  "ctx": "itemsinfo LaserSightItem.description",
+  "en": "Gain the ability to foresee the trajectory of your arcana! Increases critical hit chance of projectile arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 877,
+  "ctx": "itemsinfo MeleeCritChanceUp.description",
+  "en": "Designed by Artisan Mathosse Feadur, this relic triples the critical hit chance for all melee arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 879,
+  "ctx": "itemsinfo BasicCancelIncreasesCrit.description",
+  "en": "Following up a basic arcana with another arcana increases its critical hit chance!",
+  "phase": "B"
+ },
+ {
+  "id": 881,
+  "ctx": "itemsinfo CritAfterEvade.description",
+  "en": "After evading an attack, all of your attacks are critical hits for a short duration!",
+  "phase": "B"
+ },
+ {
+  "id": 883,
+  "ctx": "itemsinfo CritUpAtLowHealth.description",
+  "en": "Increases critical hit chance at low health!",
+  "phase": "B"
+ },
+ {
+  "id": 885,
+  "ctx": "itemsinfo OutOfCombatCrit.description",
+  "en": "Not using arcana for a short period of time causes your next spell to be a critical hit!",
+  "phase": "B"
+ },
+ {
+  "id": 887,
+  "ctx": "itemsinfo SuperCritChance.description",
+  "en": "Adds a small chance of dealing massive damage with your critical hits!",
+  "phase": "B"
+ },
+ {
+  "id": 889,
+  "ctx": "itemsinfo WanderersFigurine.description",
+  "en": "Increases the damage of your signature arcana! Core of the [<color=#FFCC00>Perfect Time Crystal</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 891,
+  "ctx": "itemsinfo ODIncreaseOnUse.description",
+  "en": "Your charged signature arcana deals more damage every time you use it!",
+  "phase": "B"
+ },
+ {
+  "id": 893,
+  "ctx": "itemsinfo IncreaseWaveSize.description",
+  "en": "Signature arcana takes longer to charge, but always results in a critical hit!",
+  "phase": "B"
+ },
+ {
+  "id": 895,
+  "ctx": "itemsinfo WaveDamageUp.description",
+  "en": "Adds a chance to activate your charged signature arcana without expending the charge!",
+  "phase": "B"
+ },
+ {
+  "id": 897,
+  "ctx": "itemsinfo OverdriveDoubler.description",
+  "en": "Signature arcana takes longer to charge, but can be used twice on a single charge!",
+  "phase": "B"
+ },
+ {
+  "id": 899,
+  "ctx": "itemsinfo BuffWithOverdrive.description",
+  "en": "Damage and movement speed is increased while signature arcana is fully charged! Your signature charge also lasts longer!",
+  "phase": "B"
+ },
+ {
+  "id": 901,
+  "ctx": "itemsinfo OnBasicFireArcItem.description",
+  "en": "Adds a chance to fire off a pair of Dragon Arcs when using basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 903,
+  "ctx": "itemsinfo OnBasicAirTwisterItem.description",
+  "en": "Adds a chance to release a Breaking Twister when using basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 905,
+  "ctx": "itemsinfo OnBasicEarthDrillItem.description",
+  "en": "Adds a chance to release an Earth Drill when using basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 907,
+  "ctx": "itemsinfo OnBasicLightningStrikeItem.description",
+  "en": "Adds a chance to throw out a Ball Lightning when using basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 909,
+  "ctx": "itemsinfo OnBasicWaterShotItem.description",
+  "en": "Adds a chance to shoot a Bouncing Bubble when using basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 911,
+  "ctx": "itemsinfo DoubleAttackChance.description",
+  "en": "All basic arcana have a secondary hit that deals reduced damage!",
+  "phase": "B"
+ },
+ {
+  "id": 913,
+  "ctx": "itemsinfo FireAura.description",
+  "en": "Summons an aura that damages nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 915,
+  "ctx": "itemsinfo WindAuraItem.description",
+  "en": "Summons an aura that repels nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 917,
+  "ctx": "itemsinfo PoisonAura.description",
+  "en": "Summons an aura that poisons and roots nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 919,
+  "ctx": "itemsinfo LightningAura.description",
+  "en": "Summons an aura that calls down lightning on nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 921,
+  "ctx": "itemsinfo FrostAura.description",
+  "en": "Summons an aura that freezes nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 923,
+  "ctx": "itemsinfo BuffWithFriendship.description",
+  "en": "Increase damage and movement speed! Has boosted effects when you're with a true friend!",
+  "phase": "B"
+ },
+ {
+  "id": 925,
+  "ctx": "itemsinfo ExplosionOnKillChance.description",
+  "en": "Adds a chance that enemies will explode when defeated!",
+  "phase": "B"
+ },
+ {
+  "id": 927,
+  "ctx": "itemsinfo FreezeOnKillChance.description",
+  "en": "Defeated enemies have a chance to explode and freeze nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 929,
+  "ctx": "itemsinfo FireArcanaCountItem.description",
+  "en": "Each fire arcana unlocked increases the chance of dealing double damage on arcana use!",
+  "phase": "B"
+ },
+ {
+  "id": 931,
+  "ctx": "itemsinfo LightningArcanaCountItem.description",
+  "en": "Each lightning arcana unlocked increases the chance to increase the stun duration and signature charge on arcana used!",
+  "phase": "B"
+ },
+ {
+  "id": 933,
+  "ctx": "itemsinfo SevenFlushFire.description",
+  "en": "Holding seven fire arcana increases damage! All arcana burns foes!",
+  "phase": "B"
+ },
+ {
+  "id": 935,
+  "ctx": "itemsinfo SevenFlushLightning.description",
+  "en": "Holding seven lightning arcana increases critical chance! All arcana shocks foes!",
+  "phase": "B"
+ },
+ {
+  "id": 937,
+  "ctx": "itemsinfo HealthUp.description",
+  "en": "Increases max health!",
+  "phase": "B"
+ },
+ {
+  "id": 939,
+  "ctx": "itemsinfo MaxHealthUpOnHeal.description",
+  "en": "All healing increases your max health up to a certain limit!",
+  "phase": "B"
+ },
+ {
+  "id": 941,
+  "ctx": "itemsinfo MaxHealthUpOnTakeDamage.description",
+  "en": "Taking damage increases your max health up to a certain limit! Ingredient of the [<color=#FFCC00>Dependable Cake</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 943,
+  "ctx": "itemsinfo HealthUpWithEmpowered.description",
+  "en": "Increases health for each enhanced arcana held!",
+  "phase": "B"
+ },
+ {
+  "id": 945,
+  "ctx": "itemsinfo HealthUpWithMoveArcana.description",
+  "en": "Increases max health for each movement arcana equipped!",
+  "phase": "B"
+ },
+ {
+  "id": 947,
+  "ctx": "itemsinfo HealthUpWithDefRelics.description",
+  "en": "Increases max health for each defensive relic held!",
+  "phase": "B"
+ },
+ {
+  "id": 949,
+  "ctx": "itemsinfo HealOnPlatPickup.description",
+  "en": "Regain health when picking up chaos gems!",
+  "phase": "B"
+ },
+ {
+  "id": 951,
+  "ctx": "itemsinfo HealOnCrit.description",
+  "en": "Regenerate health every time you land a critical hit! Required for the [<color=#FFCC00>Sanguine Attire</color>]",
+  "phase": "B"
+ },
+ {
+  "id": 953,
+  "ctx": "itemsinfo HealWithPitKill.description",
+  "en": "Regain health by pushing enemies into pits!",
+  "phase": "B"
+ },
+ {
+  "id": 955,
+  "ctx": "itemsinfo HealWithMapReveal.description",
+  "en": "On clearing a stage, receive a heal based on the map reveal percentage!",
+  "phase": "B"
+ },
+ {
+  "id": 957,
+  "ctx": "itemsinfo OverdriveToHealth.description",
+  "en": "Using a charged signature arcana heals you instead of producing a signature spell!",
+  "phase": "B"
+ },
+ {
+  "id": 959,
+  "ctx": "itemsinfo ArmorHPUpWithCursedRelics.description",
+  "en": "Each cursed relic in your inventory increases your armor and max health!",
+  "phase": "B"
+ },
+ {
+  "id": 961,
+  "ctx": "itemsinfo ArmorUp.description",
+  "en": "Increases armor!",
+  "phase": "B"
+ },
+ {
+  "id": 963,
+  "ctx": "itemsinfo ArmorUpAtLowHealth.description",
+  "en": "Increases armor while at low health!",
+  "phase": "B"
+ },
+ {
+  "id": 965,
+  "ctx": "itemsinfo DefenseUpOnTakeDamage.description",
+  "en": "Increases armor for a short duration after taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 967,
+  "ctx": "itemsinfo ArmorUpWithGold.description",
+  "en": "Increases armor based on how much gold you currently have!",
+  "phase": "B"
+ },
+ {
+  "id": 969,
+  "ctx": "itemsinfo ArmorUpWithInventoryCount.description",
+  "en": "Increases armor for each relic held!",
+  "phase": "B"
+ },
+ {
+  "id": 971,
+  "ctx": "itemsinfo ArmorUpWithPlatCount.description",
+  "en": "Regenerate health every time you pick up a chaos gem and increases armor based on the amount of chaos gems held!",
+  "phase": "B"
+ },
+ {
+  "id": 973,
+  "ctx": "itemsinfo MoveSpeedUp.description",
+  "en": "Increases movement speed!",
+  "phase": "B"
+ },
+ {
+  "id": 975,
+  "ctx": "itemsinfo MoveSpeedUpPerCD.description",
+  "en": "Increase movement speed every time an arcana is used! Speed is increased for each arcana on cooldown.",
+  "phase": "B"
+ },
+ {
+  "id": 977,
+  "ctx": "itemsinfo HorseMaskItem.description",
+  "en": "Designed by Artisan Tacobowl8, this relic allows you to look quite dashing as you gallop to max speed with ease!",
+  "phase": "B"
+ },
+ {
+  "id": 979,
+  "ctx": "itemsinfo EnhanceDash.description",
+  "en": "Enhances your dash arcana and lowers its cooldown!",
+  "phase": "B"
+ },
+ {
+  "id": 981,
+  "ctx": "itemsinfo IgnorePits.description",
+  "en": "Briefly hover over pits!",
+  "phase": "B"
+ },
+ {
+  "id": 983,
+  "ctx": "itemsinfo DashInvulnerability.description",
+  "en": "Evade all attacks while dashing! Evading attacks in this way grants signature charge energy!",
+  "phase": "B"
+ },
+ {
+  "id": 985,
+  "ctx": "itemsinfo EvadeUp.description",
+  "en": "Adds a chance to evade attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 987,
+  "ctx": "itemsinfo EvadeCrit.description",
+  "en": "Evade all critical hits!",
+  "phase": "B"
+ },
+ {
+  "id": 989,
+  "ctx": "itemsinfo EvadeUpAtLowHealth.description",
+  "en": "Adds a chance to evade while at low health!",
+  "phase": "B"
+ },
+ {
+  "id": 991,
+  "ctx": "itemsinfo EvadeUpOnHurt.description",
+  "en": "Evade all attacks for a short while after taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 993,
+  "ctx": "itemsinfo InvulnerableOnMultiHurt.description",
+  "en": "Briefly become invulnerable after taking damage in quick succession!",
+  "phase": "B"
+ },
+ {
+  "id": 995,
+  "ctx": "itemsinfo IgnoreHurtDuringCast.description",
+  "en": "You can no longer be interrupted while activating arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 997,
+  "ctx": "itemsinfo OverdriveDefense.description",
+  "en": "Damage received is expended from your signature meter while you have sufficient charge to shield the attack!",
+  "phase": "B"
+ },
+ {
+  "id": 999,
+  "ctx": "itemsinfo OverhealGrantsShield.description",
+  "en": "When healed for more than your maximum health, gain a shield equal to half of the excess heal amount!",
+  "phase": "B"
+ },
+ {
+  "id": 1001,
+  "ctx": "itemsinfo ShieldWithOverdriveTimeOut.description",
+  "en": "Gain a shield every time a charged signature is not activated and times out!",
+  "phase": "B"
+ },
+ {
+  "id": 1003,
+  "ctx": "itemsinfo ProjectileNegateShield.description",
+  "en": "Summon a defensive shield that orbits you and negates projectiles!",
+  "phase": "B"
+ },
+ {
+  "id": 1005,
+  "ctx": "itemsinfo ReflectProjectileShield.description",
+  "en": "Summons a shield that reflects one projectile! Shield breaks after reflect and respawns on a timer.",
+  "phase": "B"
+ },
+ {
+  "id": 1007,
+  "ctx": "itemsinfo ElementalResistanceUpOnHurt.description",
+  "en": "Increases all elemental resistances to a limit when taking damage from an elemental attack!",
+  "phase": "B"
+ },
+ {
+  "id": 1009,
+  "ctx": "itemsinfo FireResistanceUp.description",
+  "en": "Increases resistance to fire based attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 1011,
+  "ctx": "itemsinfo AirResistanceUp.description",
+  "en": "Increases resistance to air based attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 1013,
+  "ctx": "itemsinfo EarthResistanceUp.description",
+  "en": "Increases resistance to earth based attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 1015,
+  "ctx": "itemsinfo LightningResistanceUp.description",
+  "en": "Increases resistance to lightning based attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 1017,
+  "ctx": "itemsinfo WaterResistanceUp.description",
+  "en": "Increases resistance to water based attacks!",
+  "phase": "B"
+ },
+ {
+  "id": 1019,
+  "ctx": "itemsinfo ElementalResistanceWithArcana.description",
+  "en": "Holding arcana of matching elements increases resistance to that element! Requires two or more arcana of the same element.",
+  "phase": "B"
+ },
+ {
+  "id": 1021,
+  "ctx": "itemsinfo BurnImmune.description",
+  "en": "Prevents burn status effect!",
+  "phase": "B"
+ },
+ {
+  "id": 1023,
+  "ctx": "itemsinfo SlowImmune.description",
+  "en": "Prevents slow status effect!",
+  "phase": "B"
+ },
+ {
+  "id": 1025,
+  "ctx": "itemsinfo PoisonImmune.description",
+  "en": "Prevents poison status effect!",
+  "phase": "B"
+ },
+ {
+  "id": 1027,
+  "ctx": "itemsinfo ShockImmune.description",
+  "en": "Prevents shock status effect!",
+  "phase": "B"
+ },
+ {
+  "id": 1029,
+  "ctx": "itemsinfo FreezeImmune.description",
+  "en": "Prevents freeze status effect!",
+  "phase": "B"
+ },
+ {
+  "id": 1031,
+  "ctx": "itemsinfo StatueCamo.description",
+  "en": "Increases healing received from all sources!",
+  "phase": "B"
+ },
+ {
+  "id": 1033,
+  "ctx": "itemsinfo PreventHealDecrease.description",
+  "en": "Healing potions no longer decrease in effectiveness every time they're used!",
+  "phase": "B"
+ },
+ {
+  "id": 1035,
+  "ctx": "itemsinfo HealDropBoostItem.description",
+  "en": "Health orbs drop more frequently!",
+  "phase": "B"
+ },
+ {
+  "id": 1037,
+  "ctx": "itemsinfo CritHealChanceUpLow.description",
+  "en": "Increases the chance of receiving critical heals!",
+  "phase": "B"
+ },
+ {
+  "id": 1039,
+  "ctx": "itemsinfo RetributionHeal.description",
+  "en": "Regenerate health after taking damage by quickly attacking foes!",
+  "phase": "B"
+ },
+ {
+  "id": 1041,
+  "ctx": "itemsinfo SequenceDefense.description",
+  "en": "Memorizes the last three attacks taken and reduces damage from attacks of the same type!",
+  "phase": "B"
+ },
+ {
+  "id": 1043,
+  "ctx": "itemsinfo PaperDefense.description",
+  "en": "Every point of damage received adds a page to this thesis! Every page added increases armor! (Maximum 1000 pages)",
+  "phase": "B"
+ },
+ {
+  "id": 1045,
+  "ctx": "itemsinfo MindControlOnHurt.description",
+  "en": "Adds a chance to charm enemies when taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1047,
+  "ctx": "itemsinfo StunShield.description",
+  "en": "Release a burst of wind when taking damage that stuns and pushes away nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1049,
+  "ctx": "itemsinfo RootShield.description",
+  "en": "Releases a grove of poisonous rooting vines when taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1051,
+  "ctx": "itemsinfo ShockShield.description",
+  "en": "Release a burst of lightning when taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1053,
+  "ctx": "itemsinfo DestroyEnemyProjectilesOnHit.description",
+  "en": "Destroys all projectiles in the area when hit by a projectile!",
+  "phase": "B"
+ },
+ {
+  "id": 1055,
+  "ctx": "itemsinfo BurstOnDotItem.description",
+  "en": "Create a defensive elemental burst whenever you are afflicted by a status effect!",
+  "phase": "B"
+ },
+ {
+  "id": 1057,
+  "ctx": "itemsinfo PotionPack.description",
+  "en": "Revive with low health when defeated! This relic creates health orbs when dropped and is destroyed on use.",
+  "phase": "B"
+ },
+ {
+  "id": 1059,
+  "ctx": "itemsinfo ResurrectArcanaLoss.description",
+  "en": "Sacrifice all standard arcana in your hand to revive from defeat!",
+  "phase": "B"
+ },
+ {
+  "id": 1061,
+  "ctx": "itemsinfo DeathProofCrown.description",
+  "en": "When taking damage that would defeat you, gain full signature charge and briefly become immune to defeat!",
+  "phase": "B"
+ },
+ {
+  "id": 1063,
+  "ctx": "itemsinfo IgnoreDeathChance.description",
+  "en": "Adds a chance to resist defeat, but becomes less effective each time it activates! This relic is destroyed when dropped.",
+  "phase": "B"
+ },
+ {
+  "id": 1065,
+  "ctx": "itemsinfo ParryHeal.description",
+  "en": "Immediately pressing forward into an attack will guard the attack and heal at low health! Right half of the [<color=#FFCC00>Ancestral Gauntlets</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1067,
+  "ctx": "itemsinfo ParrySidestep.description",
+  "en": "Immediately pressing forward into an attack will guard the attack and give signature charge!",
+  "phase": "B"
+ },
+ {
+  "id": 1069,
+  "ctx": "itemsinfo CapDamageItem.description",
+  "en": "Reduces damage received to a maximum of 10% of max health!",
+  "phase": "B"
+ },
+ {
+  "id": 1071,
+  "ctx": "itemsinfo LimitedGuard.description",
+  "en": "Completely guard against attacks and makes you invulnerable for a brief period afterwards! This relic will break after a number of hits and is destroyed when dropped.",
+  "phase": "B"
+ },
+ {
+  "id": 1073,
+  "ctx": "itemsinfo AirArcanaCountItem.description",
+  "en": "Each air arcana unlocked increases the chance to restore a dash charge and evade all attacks while dashing!",
+  "phase": "B"
+ },
+ {
+  "id": 1075,
+  "ctx": "itemsinfo EarthArcanaCountItem.description",
+  "en": "Each earth arcana unlocked increases the chance to automatically parry an attack!",
+  "phase": "B"
+ },
+ {
+  "id": 1077,
+  "ctx": "itemsinfo SevenFlushAir.description",
+  "en": "Holding seven air arcana increases movement speed and evade chance! All arcana also slows foes!",
+  "phase": "B"
+ },
+ {
+  "id": 1079,
+  "ctx": "itemsinfo SevenFlushEarth.description",
+  "en": "Holding seven earth arcana increases health and armor! You also ignore stun and knockback when taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1081,
+  "ctx": "itemsinfo PlayerStart.description",
+  "en": "A ticket to Lanova Museum's newly opened Chaos Trials exhibit!",
+  "phase": "B"
+ },
+ {
+  "id": 1083,
+  "ctx": "itemsinfo ReduceCooldown.description",
+  "en": "Reduces all cooldowns!",
+  "phase": "B"
+ },
+ {
+  "id": 1085,
+  "ctx": "itemsinfo TozysPocketWatch.description",
+  "en": "Designed by Artisan Curt 'Tozy' Toczydlowski, this relic reduces cooldowns but also reduces signature charge rate!",
+  "phase": "B"
+ },
+ {
+  "id": 1087,
+  "ctx": "itemsinfo SpeedBoostOnSurvivalClear.description",
+  "en": "Reduces cooldowns on all movement arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1089,
+  "ctx": "itemsinfo DashCancelLowersCD.description",
+  "en": "Using a dash arcana immediately after another arcana lowers cooldowns for all arcana of the same element as your dash!",
+  "phase": "B"
+ },
+ {
+  "id": 1091,
+  "ctx": "itemsinfo AltElementLowersCD.description",
+  "en": "Using an arcana of a different element reduces the cooldown of the previously used arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1093,
+  "ctx": "itemsinfo ResetCDChance.description",
+  "en": "Adds a chance that an arcana will not go on cooldown after use!",
+  "phase": "B"
+ },
+ {
+  "id": 1095,
+  "ctx": "itemsinfo FreeCooldownsAtLowHealth.description",
+  "en": "Designed by Artisan PerdyDarnSavvy, this relic activates when taking damage at low health and briefly removes the cooldown on all arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1097,
+  "ctx": "itemsinfo OverdriveToResetCDs.description",
+  "en": "Using a charged signature arcana resets all arcana cooldowns!",
+  "phase": "B"
+ },
+ {
+  "id": 1099,
+  "ctx": "itemsinfo KillsLowerCDs.description",
+  "en": "Defeating foes lowers active cooldowns!",
+  "phase": "B"
+ },
+ {
+  "id": 1101,
+  "ctx": "itemsinfo FreeDashChargesOnKillChance.description",
+  "en": "Defeating enemies grants a chance to temporarily add unlimited charges to your dash arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1103,
+  "ctx": "itemsinfo ReduceCDWithCursedRelics.description",
+  "en": "Each cursed relic in your inventory lowers your cooldowns and increases signature charge rate!",
+  "phase": "B"
+ },
+ {
+  "id": 1105,
+  "ctx": "itemsinfo OverdriveGainUp.description",
+  "en": "Increases overall signature charge gained from attacking enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1107,
+  "ctx": "itemsinfo OverdriveMaxAtLowHealth.description",
+  "en": "Signature charges faster at low health!",
+  "phase": "B"
+ },
+ {
+  "id": 1109,
+  "ctx": "itemsinfo KeepSigOnDash.description",
+  "en": "Using dash arcana prevents your signature charge from decaying!",
+  "phase": "B"
+ },
+ {
+  "id": 1111,
+  "ctx": "itemsinfo HealOverdriveItem.description",
+  "en": "Receive signature charge when healed!",
+  "phase": "B"
+ },
+ {
+  "id": 1113,
+  "ctx": "itemsinfo OverdriveOnTakeDamage.description",
+  "en": "Gain signature charge when taking damage!",
+  "phase": "B"
+ }
+]

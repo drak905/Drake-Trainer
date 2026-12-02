@@ -12,6 +12,15 @@ if (-not $GameDir) {
     }
   }
 }
+if (-not $GameDir) {
+  foreach ($d in (Get-PSDrive -PSProvider FileSystem | Where-Object { $_.Root -match '^[A-Za-z]:\\$' })) {
+    foreach ($rel in @('EpicGames\AstralAscentuVPSi','Epic Games\AstralAscentuVPSi','Program Files\Epic Games\AstralAscent','Epic Games\AstralAscent','EpicGames\AstralAscent')) {
+      $c = Join-Path $d.Root $rel
+      if (Test-Path (Join-Path $c 'Astral Ascent.exe')) { $GameDir = $c; break }
+    }
+    if ($GameDir) { break }
+  }
+}
 if (-not $GameDir) { $GameDir = Read-Host "Path of the Astral Ascent folder" }
 $GameDir = $GameDir.Trim('"').TrimEnd('\')
 if (-not (Test-Path (Join-Path $GameDir 'Astral Ascent.exe'))) { throw "'Astral Ascent.exe' not found in '$GameDir'." }

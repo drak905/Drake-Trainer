@@ -1,0 +1,782 @@
+[
+ {
+  "id": 635,
+  "ctx": "skillsinfo UseAquaBlitz.description",
+  "en": "Blasts out a chain of water blobs before using them to pummel foes with a series of blows!",
+  "phase": "B"
+ },
+ {
+  "id": 636,
+  "ctx": "skillsinfo UseAquaBlitz.empowered",
+  "en": "Envelops you with a ball of water to shield you that explodes at the end of your blitz!",
+  "phase": "B"
+ },
+ {
+  "id": 638,
+  "ctx": "skillsinfo CircleStrike.description",
+  "en": "Gathers swirling currents of water that envelop you!",
+  "phase": "B"
+ },
+ {
+  "id": 639,
+  "ctx": "skillsinfo CircleStrike.empowered",
+  "en": "Unleashes a final burst of freezing ice!",
+  "phase": "B"
+ },
+ {
+  "id": 641,
+  "ctx": "skillsinfo SummonSwordStorm.description",
+  "en": "Conjure a rapidly revolving ring of icy blades!",
+  "phase": "B"
+ },
+ {
+  "id": 642,
+  "ctx": "skillsinfo SummonSwordStorm.empowered",
+  "en": "Conjures additional blades and all blades fly outward when released!",
+  "phase": "B"
+ },
+ {
+  "id": 644,
+  "ctx": "skillsinfo UseIceChakram.description",
+  "en": "Conjure snowflake chakrams that orbit outwards!",
+  "phase": "B"
+ },
+ {
+  "id": 645,
+  "ctx": "skillsinfo UseIceChakram.empowered",
+  "en": "Chakrams orbit back inwards after expanding!",
+  "phase": "B"
+ },
+ {
+  "id": 647,
+  "ctx": "skillsinfo UseWaterSlam.description",
+  "en": "Throw out a burst of water that draws in foes before blasting into the sky and splashing down!",
+  "phase": "B"
+ },
+ {
+  "id": 648,
+  "ctx": "skillsinfo UseWaterSlam.empowered",
+  "en": "Splashdown creates additional water bursts!",
+  "phase": "B"
+ },
+ {
+  "id": 650,
+  "ctx": "skillsinfo FreezingLunge.description",
+  "en": "Dash forward and conjure a colossal frozen fist to strike foes!",
+  "phase": "B"
+ },
+ {
+  "id": 651,
+  "ctx": "skillsinfo FreezingLunge.empowered",
+  "en": "Fist explodes and fires off a cone of ice shards!",
+  "phase": "B"
+ },
+ {
+  "id": 653,
+  "ctx": "skillsinfo UseIceBoomerang.description",
+  "en": "Throw out a rapidly spinning sword that slowly returns to you as it slices enemies in its path!",
+  "phase": "B"
+ },
+ {
+  "id": 654,
+  "ctx": "skillsinfo UseIceBoomerang.empowered",
+  "en": "Increases the damage and size of the sword!",
+  "phase": "B"
+ },
+ {
+  "id": 656,
+  "ctx": "skillsinfo UseAquaPrison.description",
+  "en": "Fire off a prison of water that envelops the first enemy it strikes!",
+  "phase": "B"
+ },
+ {
+  "id": 657,
+  "ctx": "skillsinfo UseAquaPrison.empowered",
+  "en": "Gain an extra prison charge and increase the prison's speed!",
+  "phase": "B"
+ },
+ {
+  "id": 659,
+  "ctx": "skillsinfo UseWaterBounce.description",
+  "en": "Throw out a bubble of water that bounces every time it strikes an enemy or wall!",
+  "phase": "B"
+ },
+ {
+  "id": 660,
+  "ctx": "skillsinfo UseWaterBounce.empowered",
+  "en": "Increases bubble speed and number of times it can strike enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 662,
+  "ctx": "skillsinfo ThrowIceLance.description",
+  "en": "Conjure a spear of ice that impales foes and freezes them against walls!",
+  "phase": "B"
+ },
+ {
+  "id": 663,
+  "ctx": "skillsinfo ThrowIceLance.empowered",
+  "en": "Spear is larger, moves faster, and deals more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 665,
+  "ctx": "skillsinfo UseWaterBall.description",
+  "en": "Hold to charge up and release a rapidly spinning ball of water that creates an explosive deluge at maximum charge!",
+  "phase": "B"
+ },
+ {
+  "id": 667,
+  "ctx": "skillsinfo SummonBubbleBarrage.description",
+  "en": "Rapidly fire a stream of explosive bubbles!",
+  "phase": "B"
+ },
+ {
+  "id": 668,
+  "ctx": "skillsinfo SummonBubbleBarrage.empowered",
+  "en": "Bubbles are larger and deal more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 670,
+  "ctx": "skillsinfo UseFrostFan.description",
+  "en": "Throw out a fan of frost daggers that freeze enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 671,
+  "ctx": "skillsinfo UseFrostFan.empowered",
+  "en": "Daggers fly further and pierce through enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 673,
+  "ctx": "skillsinfo SummonIceWave.description",
+  "en": "Conjure a series of icicles that cascade out and return to you!",
+  "phase": "B"
+ },
+ {
+  "id": 674,
+  "ctx": "skillsinfo SummonIceWave.empowered",
+  "en": "Icicles travel further!",
+  "phase": "B"
+ },
+ {
+  "id": 676,
+  "ctx": "skillsinfo UseAquaBeam.description",
+  "en": "Unleash a torrent of water to blast away enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 677,
+  "ctx": "skillsinfo UseAquaBeam.empowered",
+  "en": "Beam's width is increased!",
+  "phase": "B"
+ },
+ {
+  "id": 679,
+  "ctx": "skillsinfo SummonBlizzard.description",
+  "en": "Condense a storm of hail and ice shards that rains down on foes!",
+  "phase": "B"
+ },
+ {
+  "id": 680,
+  "ctx": "skillsinfo SummonBlizzard.empowered",
+  "en": "Increases storm size and duration!",
+  "phase": "B"
+ },
+ {
+  "id": 682,
+  "ctx": "skillsinfo SummonShark.description",
+  "en": "Lob a frozen decoy that lures in foes and giant sharks alike!",
+  "phase": "B"
+ },
+ {
+  "id": 683,
+  "ctx": "skillsinfo SummonShark.empowered",
+  "en": "Lures a larger shark for increased damage!",
+  "phase": "B"
+ },
+ {
+  "id": 685,
+  "ctx": "skillsinfo UseAquaDragon.description",
+  "en": "Unleash watery dragons that track and assault your foes!",
+  "phase": "B"
+ },
+ {
+  "id": 686,
+  "ctx": "skillsinfo UseAquaDragon.empowered",
+  "en": "Each dragon's trail is longer and strikes foes an additional number of times!",
+  "phase": "B"
+ },
+ {
+  "id": 688,
+  "ctx": "skillsinfo SummonIceSeekers.description",
+  "en": "Summon seekers that home in on and freeze nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 689,
+  "ctx": "skillsinfo SummonIceSeekers.empowered",
+  "en": "Seekers spawn a wave of icicles on impact!",
+  "phase": "B"
+ },
+ {
+  "id": 691,
+  "ctx": "skillsinfo UseWaterMinion.description",
+  "en": "Summon an agent of water that douses foes with a spread of water blobs!",
+  "phase": "B"
+ },
+ {
+  "id": 692,
+  "ctx": "skillsinfo UseWaterMinion.empowered",
+  "en": "Adds more water blobs for a wider spread shot!",
+  "phase": "B"
+ },
+ {
+  "id": 694,
+  "ctx": "skillsinfo UseWaterWard.description",
+  "en": "Summon a ward of frost that periodically freezes foes and increases all water damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 695,
+  "ctx": "skillsinfo UseWaterWard.empowered",
+  "en": "Ward area is increased and also increases lightning damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 697,
+  "ctx": "skillsinfo UseChaosScytheBasic.description",
+  "en": "Slice through enemies with a scythe made of chaos energy! Can be charged for a boosted effect!",
+  "phase": "B"
+ },
+ {
+  "id": 699,
+  "ctx": "skillsinfo UseChaosBasic.description",
+  "en": "Create a chaotic rift to strike foes before compressing it and firing it forward!",
+  "phase": "B"
+ },
+ {
+  "id": 701,
+  "ctx": "skillsinfo ChaosDash.description",
+  "en": "Dash through a rift torn open by primal chaos!",
+  "phase": "B"
+ },
+ {
+  "id": 703,
+  "ctx": "skillsinfo ChaosCloneDash.description",
+  "en": "Envelops you in an offensive barrier around you as you dash! Project spectral copies of yourself that attack in the direction of your next dash!",
+  "phase": "B"
+ },
+ {
+  "id": 705,
+  "ctx": "skillsinfo UseVoidShift.description",
+  "en": "Designed by Virtuoso Kaleb Daugherty, this arcana allows you to teleport all nearby enemies into a chaos storm!",
+  "phase": "B"
+ },
+ {
+  "id": 707,
+  "ctx": "skillsinfo UseMortalCoil.description",
+  "en": "Designed by Virtuoso Nathan 'MortisXII' Cannell, this arcana allows you to impale all enemies in a line with a spear of chaos and drag them to you!",
+  "phase": "B"
+ },
+ {
+  "id": 709,
+  "ctx": "skillsinfo UseChaosBall.description",
+  "en": "Hold to charge up and release an unstable cluster of chaos orbs that unleashes a barrage of strikes on any enemy hit!",
+  "phase": "B"
+ },
+ {
+  "id": 711,
+  "ctx": "skillsinfo UseChaosBeam.description",
+  "en": "Discharges a beam of chaos energy!",
+  "phase": "B"
+ },
+ {
+  "id": 713,
+  "ctx": "skillsinfo UseChaosSwordSummon.description",
+  "en": "Hurl a lance of chaos that calls down chaotic retribution on impact!",
+  "phase": "B"
+ },
+ {
+  "id": 715,
+  "ctx": "skillsinfo UseChaosSwordStorm.description",
+  "en": "Condenses a field of void blades that rain down on foes!",
+  "phase": "B"
+ },
+ {
+  "id": 717,
+  "ctx": "skillsinfo UseChaosCluster.description",
+  "en": "Throw out a cluster of chaos orbs that explode on landing!",
+  "phase": "B"
+ },
+ {
+  "id": 719,
+  "ctx": "skillsinfo UsePhantomKnights.description",
+  "en": "Command a legion of chaos knights that rush forth and attack enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 721,
+  "ctx": "skillsinfo UseChaosMinion.description",
+  "en": "Summon an agent of chaos that unleashes a series of directed blasts on nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 723,
+  "ctx": "skillsinfo UseChaosEraser.description",
+  "en": "Throws out an orb of primal chaos that erases all enemies in its path! Enemies that cannot be erased will take heavy damage instead.",
+  "phase": "B"
+ },
+ {
+  "id": 725,
+  "ctx": "skillsinfo UseChaosLunge.description",
+  "en": "Lunge forward and strike all enemies with a blast of graviton energy, causing them to take damage after a brief delay!",
+  "phase": "B"
+ },
+ {
+  "id": 727,
+  "ctx": "skillsinfo UseDragonGrade.description",
+  "en": "Call down a chaos dragon to crash down from the skies! This arcana absorbs other dragon arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 729,
+  "ctx": "skillsinfo UsePhantomLancers.description",
+  "en": "Command a quartet of chaos lancers that take to the skies and crash down on enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 731,
+  "ctx": "skillsinfo UseChaosWard.description",
+  "en": "Summon a ward of chaos that lobs orbs of imploding energy at nearby enemies and increases all damage done in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 733,
+  "ctx": "skillsinfo UseAeroRing.description",
+  "en": "Surrounds you with a ring of vortex winds that damage and knockback enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 734,
+  "ctx": "skillsinfo UseAeroRing.empowered",
+  "en": "Increases the size and speed of the winds!",
+  "phase": "B"
+ },
+ {
+  "id": 736,
+  "ctx": "skillsinfo UseAirSentry.description",
+  "en": "Throw a projectile that shoots enemies in the area!",
+  "phase": "B"
+ },
+ {
+  "id": 737,
+  "ctx": "skillsinfo UseAirSentry.empowered",
+  "en": "Increases max number of attacks that can be unleashed!",
+  "phase": "B"
+ },
+ {
+  "id": 739,
+  "ctx": "skillsinfo UseVortexOrbital.description",
+  "en": "Draft a bevy of whirling winds to surround and protect you!",
+  "phase": "B"
+ },
+ {
+  "id": 740,
+  "ctx": "skillsinfo UseVortexOrbital.empowered",
+  "en": "Adds an extra whirlwind!",
+  "phase": "B"
+ },
+ {
+  "id": 742,
+  "ctx": "skillsinfo UseSonicBoom.description",
+  "en": "Release a barrage of booming winds that can be directed at will!",
+  "phase": "B"
+ },
+ {
+  "id": 743,
+  "ctx": "skillsinfo UseSonicBoom.empowered",
+  "en": "Winds now pierce enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 745,
+  "ctx": "skillsinfo UseEarthBoomerang.description",
+  "en": "Throws out a flower that spins in place before returning to you!",
+  "phase": "B"
+ },
+ {
+  "id": 746,
+  "ctx": "skillsinfo UseEarthBoomerang.empowered",
+  "en": "Adds an extra charge!",
+  "phase": "B"
+ },
+ {
+  "id": 748,
+  "ctx": "skillsinfo UseExplodingBoulder.description",
+  "en": "Hold to charge up and release a bundle of thorny vines that explode into caltrops at maximum charge!",
+  "phase": "B"
+ },
+ {
+  "id": 750,
+  "ctx": "skillsinfo UseVineJump.description",
+  "en": "Throws out a vine that pulls you towards enemies hit with a powerful flying kick!",
+  "phase": "B"
+ },
+ {
+  "id": 751,
+  "ctx": "skillsinfo UseVineJump.empowered",
+  "en": "Vine is larger, deals more damage, and stuns for a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 753,
+  "ctx": "skillsinfo UseDrillFan.description",
+  "en": "Releases a fan of earthen drills that strike and slowly impale enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 755,
+  "ctx": "skillsinfo UseShockVolley.description",
+  "en": "Release a shower of sparks that bounce off any enemies they strike!",
+  "phase": "B"
+ },
+ {
+  "id": 756,
+  "ctx": "skillsinfo UseShockVolley.empowered",
+  "en": "Increases the number of sparks stored!",
+  "phase": "B"
+ },
+ {
+  "id": 758,
+  "ctx": "skillsinfo UseShockBoomerang.description",
+  "en": "Throw out a rapidly revolving turbine that splits and creates streams of lightning while returning to you!",
+  "phase": "B"
+ },
+ {
+  "id": 759,
+  "ctx": "skillsinfo UseShockBoomerang.empowered",
+  "en": "Lightning streams deal more damage and are released more frequently!",
+  "phase": "B"
+ },
+ {
+  "id": 761,
+  "ctx": "skillsinfo UseLightningSword.description",
+  "en": "Stab at foes with a sword of pure lightning that generates additional swords on contact!",
+  "phase": "B"
+ },
+ {
+  "id": 762,
+  "ctx": "skillsinfo UseLightningSword.empowered",
+  "en": "Generates even more swords!",
+  "phase": "B"
+ },
+ {
+  "id": 764,
+  "ctx": "skillsinfo UseShockWhip.description",
+  "en": "Strike enemies with a mighty hammer before bringing down the lightning!",
+  "phase": "B"
+ },
+ {
+  "id": 765,
+  "ctx": "skillsinfo UseShockWhip.empowered",
+  "en": "Lightning blast now pulls enemies in!",
+  "phase": "B"
+ },
+ {
+  "id": 767,
+  "ctx": "skillsinfo UseFrostBlock.description",
+  "en": "Encases you in an invulnerable block of permafrost that explodes and freezes nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 768,
+  "ctx": "skillsinfo UseFrostBlock.empowered",
+  "en": "Creates a ring of exploding ice traps that draw in enemies for extra damage!",
+  "phase": "B"
+ },
+ {
+  "id": 770,
+  "ctx": "skillsinfo UseFrostSwing.description",
+  "en": "Executes a double lunge with a sweeping slash of frost!",
+  "phase": "B"
+ },
+ {
+  "id": 771,
+  "ctx": "skillsinfo UseFrostSwing.empowered",
+  "en": "Incorporates a third lunge into the attack!",
+  "phase": "B"
+ },
+ {
+  "id": 773,
+  "ctx": "skillsinfo UseWhirlpool.description",
+  "en": "Burst into the air and summon a whirling ball of water to draw in and blast away your foes!",
+  "phase": "B"
+ },
+ {
+  "id": 774,
+  "ctx": "skillsinfo UseWhirlpool.empowered",
+  "en": "Maelstrom lasts longer dealing more damage!",
+  "phase": "B"
+ },
+ {
+  "id": 776,
+  "ctx": "skillsinfo UseFrostSurf.description",
+  "en": "Surf away on a radical board of ice, dragging enemies in your wake!",
+  "phase": "B"
+ },
+ {
+  "id": 777,
+  "ctx": "skillsinfo UseFrostSurf.empowered",
+  "en": "Surf for a longer duration!",
+  "phase": "B"
+ },
+ {
+  "id": 779,
+  "ctx": "skillsinfo UsePhantomRoguesBasic.description",
+  "en": "Command a chaos rogue to dash forward and double slash any enemies in its way!",
+  "phase": "B"
+ },
+ {
+  "id": 781,
+  "ctx": "skillsinfo PhantomMageDash.description",
+  "en": "Command a pair of chaos mages to release a barrage of chaos energies upon enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 783,
+  "ctx": "skillsinfo UsePhantomArchers.description",
+  "en": "Command a trio of chaos archers to lock down enemies with a flurry of arrows!",
+  "phase": "B"
+ },
+ {
+  "id": 785,
+  "ctx": "skillsinfo UsePhantomSummoners.description",
+  "en": "Command a pair of chaos summoners to summon and direct chaos orbs against your enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 787,
+  "ctx": "skillsinfo UseChaosWeapons.description",
+  "en": "Assemble an arsenal of weapons from various dimensions that unleash their power when any arcana is activated!",
+  "phase": "B"
+ },
+ {
+  "id": 789,
+  "ctx": "skillsinfo UseChaosDrop.description",
+  "en": "Teleport into the air through a chaotic rift and unleash a barrage of chaos blasts down on foes!",
+  "phase": "B"
+ },
+ {
+  "id": 791,
+  "ctx": "itemsinfo HealingPotion.description",
+  "en": "Restores some health!",
+  "phase": "B"
+ },
+ {
+  "id": 793,
+  "ctx": "itemsinfo DamageUp.description",
+  "en": "Increases all damage dealt!",
+  "phase": "B"
+ },
+ {
+  "id": 795,
+  "ctx": "itemsinfo DamageUpAtMaxHealth.description",
+  "en": "Restores all health on pick up! Increases all damage dealt while at full health! This relic is destroyed when dropped.",
+  "phase": "B"
+ },
+ {
+  "id": 797,
+  "ctx": "itemsinfo DamageUpAtLowHealth.description",
+  "en": "Damage increased while at low health!",
+  "phase": "B"
+ },
+ {
+  "id": 799,
+  "ctx": "itemsinfo DamageUpWhenHurt.description",
+  "en": "Increases damage dealt for a short while after taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 801,
+  "ctx": "itemsinfo DamageUpWithMapReveal.description",
+  "en": "Increases damage based on how much of the map you have revealed! Damage increase lasts for the entire trial.",
+  "phase": "B"
+ },
+ {
+  "id": 803,
+  "ctx": "itemsinfo DamageUpWithGold.description",
+  "en": "Increases damage based on how much gold you currently have!",
+  "phase": "B"
+ },
+ {
+  "id": 805,
+  "ctx": "itemsinfo DamageUpWithSameElement.description",
+  "en": "Equipping arcana of the same element increases damage!",
+  "phase": "B"
+ },
+ {
+  "id": 807,
+  "ctx": "itemsinfo DamageUpWithDiffElement.description",
+  "en": "Equipping arcana of differing elements increases damage!",
+  "phase": "B"
+ },
+ {
+  "id": 809,
+  "ctx": "itemsinfo DamageUpWithInventoryCount.description",
+  "en": "Increase damage based on number of relics in inventory!",
+  "phase": "B"
+ },
+ {
+  "id": 811,
+  "ctx": "itemsinfo DamageUpWithPlatCount.description",
+  "en": "Gain signature charge every time you pick up a chaos gem and increases damage based on the amount of chaos gems held!",
+  "phase": "B"
+ },
+ {
+  "id": 813,
+  "ctx": "itemsinfo DamageUpWithKills.description",
+  "en": "Designed by Artisan Steven Wu, this relic increases all damage for every enemy defeated, but loses effectiveness when taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 815,
+  "ctx": "itemsinfo DamageUpWithBossPerfect.description",
+  "en": "Restores all health on pick up! Damage is increased every time a Magic Council member is defeated without taking damage! This relic is destroyed when dropped.",
+  "phase": "B"
+ },
+ {
+  "id": 817,
+  "ctx": "itemsinfo ProjectileDamageUp.description",
+  "en": "Increases damage for all projectile arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 819,
+  "ctx": "itemsinfo DamageUpWithDash.description",
+  "en": "Using dash arcana increases the damage of your next arcana! This effect can be stacked three times!",
+  "phase": "B"
+ },
+ {
+  "id": 821,
+  "ctx": "itemsinfo MovementSkillDamageUp.description",
+  "en": "Increases the damage of all movement arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 823,
+  "ctx": "itemsinfo BaseJumpSkillDamageUp.description",
+  "en": "Increases the damage of all jump arcana! Each jump arcana used within a short period further increases damage!",
+  "phase": "B"
+ },
+ {
+  "id": 825,
+  "ctx": "itemsinfo DamageUpWithCC.description",
+  "en": "Increase damage against foes that are inflicted with a status ailment!",
+  "phase": "B"
+ },
+ {
+  "id": 827,
+  "ctx": "itemsinfo DamageCritUpWithCursedRelics.description",
+  "en": "Each cursed relic in your inventory increases your damage and critical hit chance!",
+  "phase": "B"
+ },
+ {
+  "id": 829,
+  "ctx": "itemsinfo EmpowerAllArcanaAtMaxHealth.description",
+  "en": "Restores all health on pick up! Enhances all arcana while at full health! This relic is destroyed when dropped.",
+  "phase": "B"
+ },
+ {
+  "id": 831,
+  "ctx": "itemsinfo EmpowerBasicItem.description",
+  "en": "Enhances basic arcana and increases its critical hit chance!",
+  "phase": "B"
+ },
+ {
+  "id": 833,
+  "ctx": "itemsinfo EmpowerArcanaOnStageLoad.description",
+  "en": "Randomly enhances an arcana at the beginning of each stage!",
+  "phase": "B"
+ },
+ {
+  "id": 835,
+  "ctx": "itemsinfo MagicianHat.description",
+  "en": "Adds a chance to enhance any arcana used and lower its cooldown! Required for the [<color=#FFCC00>Magician's Outfit</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 837,
+  "ctx": "itemsinfo EnemyHPBars.description",
+  "en": "Reveals health bars for all enemies in the Chaos Trials! Slightly increases all damage dealt!",
+  "phase": "B"
+ },
+ {
+  "id": 839,
+  "ctx": "itemsinfo BlackWolfCoat.description",
+  "en": "Increases fire and lightning arcana damage, but lowers damage for other elements!",
+  "phase": "B"
+ },
+ {
+  "id": 841,
+  "ctx": "itemsinfo FireDamageUp.description",
+  "en": "Increases fire damage!",
+  "phase": "B"
+ },
+ {
+  "id": 843,
+  "ctx": "itemsinfo AirDamageUp.description",
+  "en": "Increases air damage!",
+  "phase": "B"
+ },
+ {
+  "id": 845,
+  "ctx": "itemsinfo EarthDamageUp.description",
+  "en": "Increases earth damage!",
+  "phase": "B"
+ },
+ {
+  "id": 847,
+  "ctx": "itemsinfo LightningDamageUp.description",
+  "en": "Increases lightning damage!",
+  "phase": "B"
+ },
+ {
+  "id": 849,
+  "ctx": "itemsinfo WaterDamageUp.description",
+  "en": "Increases water damage!",
+  "phase": "B"
+ },
+ {
+  "id": 851,
+  "ctx": "itemsinfo IceStanza.description",
+  "en": "Increases ice damage! First half of the [<color=#FFCC00>Poem of Fiery Rime</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 853,
+  "ctx": "itemsinfo BurnChanceUp.description",
+  "en": "Adds a chance to burn foes!",
+  "phase": "B"
+ },
+ {
+  "id": 855,
+  "ctx": "itemsinfo SlowChanceUp.description",
+  "en": "Adds a chance to slow foes!",
+  "phase": "B"
+ },
+ {
+  "id": 857,
+  "ctx": "itemsinfo PoisonChanceUp.description",
+  "en": "Adds a chance to poison foes!",
+  "phase": "B"
+ },
+ {
+  "id": 859,
+  "ctx": "itemsinfo ShockChanceUp.description",
+  "en": "Adds a chance to shock foes!",
+  "phase": "B"
+ }
+]

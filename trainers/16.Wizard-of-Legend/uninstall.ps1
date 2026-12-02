@@ -5,6 +5,7 @@ param([string]$GamePath = "")
 $candidatePaths = @(
     $GamePath,
     "E:\EpicGames\WizardofLegend",
+    "F:\EpicGames\WizardofLegend",
     "C:\Program Files\Epic Games\WizardofLegend",
     "C:\Program Files (x86)\Steam\steamapps\common\Wizard of Legend",
     "D:\SteamLibrary\steamapps\common\Wizard of Legend",

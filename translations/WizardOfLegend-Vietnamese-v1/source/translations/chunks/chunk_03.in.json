@@ -1,0 +1,1262 @@
+[
+ {
+  "id": 1234,
+  "ctx": "itemsinfo DoctorHpDamage.displayName",
+  "en": "Elixir of Might",
+  "phase": "A"
+ },
+ {
+  "id": 1236,
+  "ctx": "itemsinfo FrostFlameStanza.displayName",
+  "en": "Poem of Fiery Rime",
+  "phase": "A"
+ },
+ {
+  "id": 1238,
+  "ctx": "itemsinfo WanderersSet.displayName",
+  "en": "Perfect Time Crystal",
+  "phase": "A"
+ },
+ {
+  "id": 1240,
+  "ctx": "itemsinfo GradSet.displayName",
+  "en": "Prestigious Diploma",
+  "phase": "A"
+ },
+ {
+  "id": 1242,
+  "ctx": "itemsinfo MagicianSet.displayName",
+  "en": "Magician's Outfit",
+  "phase": "A"
+ },
+ {
+  "id": 1244,
+  "ctx": "itemsinfo UnicornMask.displayName",
+  "en": "Unicorn Disguise",
+  "phase": "A"
+ },
+ {
+  "id": 1246,
+  "ctx": "itemsinfo ParrySet.displayName",
+  "en": "Ancestral Gauntlets",
+  "phase": "A"
+ },
+ {
+  "id": 1248,
+  "ctx": "itemsinfo ParryTrio.displayName",
+  "en": "Fury of Cerberus",
+  "phase": "A"
+ },
+ {
+  "id": 1250,
+  "ctx": "itemsinfo PerfectRoomLocatorItem.displayName",
+  "en": "Master Key",
+  "phase": "A"
+ },
+ {
+  "id": 1252,
+  "ctx": "itemsinfo VampireSet.displayName",
+  "en": "Sanguine Attire",
+  "phase": "A"
+ },
+ {
+  "id": 1254,
+  "ctx": "itemsinfo MaxHealthUpRegen.displayName",
+  "en": "Dependable Cake",
+  "phase": "A"
+ },
+ {
+  "id": 1256,
+  "ctx": "itemsinfo StatusChanceUpGroupItem.displayName",
+  "en": "Hunter's Satchel",
+  "phase": "A"
+ },
+ {
+  "id": 1257,
+  "ctx": "itemsinfo OnBasicUseGroupItem.displayName",
+  "en": "Cabi's Box of Sweets",
+  "phase": "A"
+ },
+ {
+  "id": 1258,
+  "ctx": "itemsinfo ChargeFamiliarGroupItem.displayName",
+  "en": "Sprite Bouquet",
+  "phase": "A"
+ },
+ {
+  "id": 1259,
+  "ctx": "itemsinfo ResistanceUpGroupItem.displayName",
+  "en": "Chromatic Carry-On",
+  "phase": "A"
+ },
+ {
+  "id": 1260,
+  "ctx": "itemsinfo ImmuneGroupItem.displayName",
+  "en": "Seasonal Suitcase",
+  "phase": "A"
+ },
+ {
+  "id": 1261,
+  "ctx": "itemsinfo AuraGroupItem.displayName",
+  "en": "Power Stone Pack",
+  "phase": "A"
+ },
+ {
+  "id": 1262,
+  "ctx": "itemsinfo DiscountGroupItem.displayName",
+  "en": "VIP Membership",
+  "phase": "A"
+ },
+ {
+  "id": 1263,
+  "ctx": "itemsinfo WithCursedRelicsGroupItem.displayName",
+  "en": "Curse Eater's Bundle",
+  "phase": "A"
+ },
+ {
+  "id": 1264,
+  "ctx": "itemsinfo RoomLocatorGroupItem.displayName",
+  "en": "Cosmic Key Chain",
+  "phase": "A"
+ },
+ {
+  "id": 1265,
+  "ctx": "itemsinfo GoldGroupItem.displayName",
+  "en": "Vault of Midas",
+  "phase": "A"
+ },
+ {
+  "id": 1266,
+  "ctx": "itemsinfo ArcanaCountGroupItem.displayName",
+  "en": "Painter's Tote Bag",
+  "phase": "A"
+ },
+ {
+  "id": 1267,
+  "ctx": "itemsinfo SummonGroupItem.displayName",
+  "en": "Legendary Library",
+  "phase": "A"
+ },
+ {
+  "id": 1268,
+  "ctx": "itemsinfo FireStanza.displayName",
+  "en": "Stanza of Flames",
+  "phase": "A"
+ },
+ {
+  "id": 1270,
+  "ctx": "itemsinfo WanderersDoll.displayName",
+  "en": "Volatile Gemstone",
+  "phase": "A"
+ },
+ {
+  "id": 1272,
+  "ctx": "itemsinfo GradBouquet.displayName",
+  "en": "Graduation Bouquet",
+  "phase": "A"
+ },
+ {
+  "id": 1274,
+  "ctx": "itemsinfo MagicianWand.displayName",
+  "en": "Magician's Wand",
+  "phase": "A"
+ },
+ {
+  "id": 1276,
+  "ctx": "itemsinfo ParryStun.displayName",
+  "en": "Lastborn's Gauntlet",
+  "phase": "A"
+ },
+ {
+  "id": 1278,
+  "ctx": "itemsinfo GlassCannon.displayName",
+  "en": "Glass Cannon",
+  "phase": "A"
+ },
+ {
+  "id": 1280,
+  "ctx": "itemsinfo Vampiricism.displayName",
+  "en": "Vampire's Fangs",
+  "phase": "A"
+ },
+ {
+  "id": 1282,
+  "ctx": "itemsinfo HalfGlass.displayName",
+  "en": "Tiny Crocodile Heart",
+  "phase": "A"
+ },
+ {
+  "id": 1284,
+  "ctx": "itemsinfo MaxHPDownRegenAtLowHP.displayName",
+  "en": "Spiked Emergency Kit",
+  "phase": "A"
+ },
+ {
+  "id": 1286,
+  "ctx": "itemsinfo ResurrectRing.displayName",
+  "en": "Horned Halo",
+  "phase": "A"
+ },
+ {
+  "id": 1288,
+  "ctx": "itemsinfo DoubleToil.displayName",
+  "en": "Double Toil",
+  "phase": "A"
+ },
+ {
+  "id": 1290,
+  "ctx": "itemsinfo DoubleTrouble.displayName",
+  "en": "Double Trouble",
+  "phase": "A"
+ },
+ {
+  "id": 1292,
+  "ctx": "itemsinfo CursedSeal.displayName",
+  "en": "Anchor of Burden",
+  "phase": "A"
+ },
+ {
+  "id": 1294,
+  "ctx": "itemsinfo AttackSpeedItem.displayName",
+  "en": "Silver Spinning Top",
+  "phase": "A"
+ },
+ {
+  "id": 1296,
+  "ctx": "itemsinfo IgnoreDashSlide.displayName",
+  "en": "Flashy Boots",
+  "phase": "A"
+ },
+ {
+  "id": 1298,
+  "ctx": "itemsinfo BasicDamageUpOtherDamageDown.displayName",
+  "en": "Double Edged Cestus",
+  "phase": "A"
+ },
+ {
+  "id": 1300,
+  "ctx": "itemsinfo DamageUpNoOverdrive.displayName",
+  "en": "Sharpened Stylus",
+  "phase": "A"
+ },
+ {
+  "id": 1302,
+  "ctx": "itemsinfo DamageUpVsBoss.displayName",
+  "en": "Paronomasicon",
+  "phase": "A"
+ },
+ {
+  "id": 1304,
+  "ctx": "itemsinfo DamageUpStorePriceUp.displayName",
+  "en": "Golden Saber of Envy",
+  "phase": "A"
+ },
+ {
+  "id": 1306,
+  "ctx": "itemsinfo ArmorUpStorePriceUp.displayName",
+  "en": "Golden Armor of Envy",
+  "phase": "A"
+ },
+ {
+  "id": 1308,
+  "ctx": "itemsinfo ArmorUpDamageDown.displayName",
+  "en": "Tortoise Shield",
+  "phase": "A"
+ },
+ {
+  "id": 1310,
+  "ctx": "itemsinfo ArmorUpLoseGoldOnHit.displayName",
+  "en": "Armor of Greed",
+  "phase": "A"
+ },
+ {
+  "id": 1312,
+  "ctx": "itemsinfo PlayerEnemyCritChanceUp.displayName",
+  "en": "Crimson Clover",
+  "phase": "A"
+ },
+ {
+  "id": 1314,
+  "ctx": "itemsinfo EvadeUpEnemyDamageUp.displayName",
+  "en": "Nog's Heavenly Boots",
+  "phase": "A"
+ },
+ {
+  "id": 1316,
+  "ctx": "itemsinfo HealOnStartZeroGold.displayName",
+  "en": "Overpriced Insurance",
+  "phase": "A"
+ },
+ {
+  "id": 1318,
+  "ctx": "itemsinfo BankLoan.displayName",
+  "en": "Ominous Loan Note",
+  "phase": "A"
+ },
+ {
+  "id": 1320,
+  "ctx": "itemsinfo NoPlatinumAllGold.displayName",
+  "en": "Alchemist's Stone",
+  "phase": "A"
+ },
+ {
+  "id": 1322,
+  "ctx": "itemsinfo ArcanaBalancer.displayName",
+  "en": "Titan's Equilibrium",
+  "phase": "A"
+ },
+ {
+  "id": 1324,
+  "ctx": "itemsinfo ReduceCDReduceDamage.displayName",
+  "en": "Cruel Chess Clock",
+  "phase": "A"
+ },
+ {
+  "id": 1326,
+  "ctx": "itemsinfo FirstHitDamageUp.displayName",
+  "en": "Stealthy Haladie",
+  "phase": "A"
+ },
+ {
+  "id": 1328,
+  "ctx": "itemsinfo DamageUpSkillsCostGold.displayName",
+  "en": "Mercenary's Dagger",
+  "phase": "A"
+ },
+ {
+  "id": 1330,
+  "ctx": "itemsinfo DamageUpClearInventory.displayName",
+  "en": "Adorable Mimic",
+  "phase": "A"
+ },
+ {
+  "id": 1332,
+  "ctx": "itemsinfo OverdriveUpEmptyOnHurt.displayName",
+  "en": "Tattered Scroll",
+  "phase": "A"
+ },
+ {
+  "id": 1334,
+  "ctx": "itemsinfo DamageUpNoEnemyKnockback.displayName",
+  "en": "Bewitching Glue",
+  "phase": "A"
+ },
+ {
+  "id": 1336,
+  "ctx": "itemsinfo FullHPOnStartNoHeals.displayName",
+  "en": "Large Red Button",
+  "phase": "A"
+ },
+ {
+  "id": 1338,
+  "ctx": "itemsinfo EnemyHealthDownEnemyDamageUp.displayName",
+  "en": "Abhorrent Cologne",
+  "phase": "A"
+ },
+ {
+  "id": 1340,
+  "ctx": "itemsinfo EnemyHealthDownPlayerHealthDown.displayName",
+  "en": "Broken Plague Flask",
+  "phase": "A"
+ },
+ {
+  "id": 1342,
+  "ctx": "itemsinfo FlatDamage.displayName",
+  "en": "Rules of Contingency",
+  "phase": "A"
+ },
+ {
+  "id": 1344,
+  "ctx": "itemsinfo NoRandomPits.displayName",
+  "en": "Makeshift Bridge",
+  "phase": "A"
+ },
+ {
+  "id": 1346,
+  "ctx": "itemsinfo RandomSkillAfterUse.displayName",
+  "en": "Aberrant Deck",
+  "phase": "A"
+ },
+ {
+  "id": 1348,
+  "ctx": "itemsinfo OneHPOneDamage.displayName",
+  "en": "Chaotic Comedy",
+  "phase": "A"
+ },
+ {
+  "id": 1350,
+  "ctx": "itemsinfo RandomExplosiveBarrels.displayName",
+  "en": "Conga Drum Set",
+  "phase": "A"
+ },
+ {
+  "id": 1352,
+  "ctx": "itemsinfo LoseArcanaRelicOnHurtChance.displayName",
+  "en": "Rulebook of Thieves",
+  "phase": "A"
+ },
+ {
+  "id": 1354,
+  "ctx": "itemsinfo ReduceCDPlayerEnemy.displayName",
+  "en": "Chaotic Pendulum",
+  "phase": "A"
+ },
+ {
+  "id": 1356,
+  "ctx": "itemsinfo EnemyPlayerMoveSpeedUp.displayName",
+  "en": "Quantum Capacitor",
+  "phase": "A"
+ },
+ {
+  "id": 1358,
+  "ctx": "itemsinfo RandomElementalEnemies.displayName",
+  "en": "Melting Pot",
+  "phase": "A"
+ },
+ {
+  "id": 1360,
+  "ctx": "itemsinfo VampireSoul.displayName",
+  "en": "Death's Scythe",
+  "phase": "A"
+ },
+ {
+  "id": 1362,
+  "ctx": "itemsinfo RandomDisasters.displayName",
+  "en": "Catastrophic Codex",
+  "phase": "A"
+ },
+ {
+  "id": 1364,
+  "ctx": "itemsinfo ExplosionOnKill.displayName",
+  "en": "Fatal Firecrackers",
+  "phase": "A"
+ },
+ {
+  "id": 1366,
+  "ctx": "itemsinfo HalfHammer.displayName",
+  "en": "Strongman's Hammer",
+  "phase": "A"
+ },
+ {
+  "id": 1368,
+  "ctx": "itemsinfo EvadeUpCritDown.displayName",
+  "en": "Tipsy Gladius",
+  "phase": "A"
+ },
+ {
+  "id": 1370,
+  "ctx": "itemsinfo EnemyCountUp.displayName",
+  "en": "Retro Floor Plan",
+  "phase": "A"
+ },
+ {
+  "id": 1372,
+  "ctx": "itemsinfo ExitRoomLocatorItem.displayName",
+  "en": "Cracked Sapphire Key",
+  "phase": "A"
+ },
+ {
+  "id": 1374,
+  "ctx": "itemsinfo HealthToGold.displayName",
+  "en": "Golden Contract",
+  "phase": "A"
+ },
+ {
+  "id": 1376,
+  "ctx": "itemsinfo PlayerEnemyStatusImmune.displayName",
+  "en": "Pie of Five Fruits",
+  "phase": "A"
+ },
+ {
+  "id": 1378,
+  "ctx": "itemsinfo BasicChargeTimeUp.displayName",
+  "en": "Glove of Patience",
+  "phase": "A"
+ },
+ {
+  "id": 1380,
+  "ctx": "itemsinfo MaxHPDownDamageUpPercent.displayName",
+  "en": "Heartrender's Amulet",
+  "phase": "A"
+ },
+ {
+  "id": 1382,
+  "ctx": "itemsinfo SummonDamageDurationUpCooldownUp.displayName",
+  "en": "Mystic Sage's Memoir",
+  "phase": "A"
+ },
+ {
+  "id": 1384,
+  "ctx": "itemsinfo CritDamageUpDamageDown.displayName",
+  "en": "Oversized Needle",
+  "phase": "A"
+ },
+ {
+  "id": 1386,
+  "ctx": "itemsinfo NoPlatinumDamageUp.displayName",
+  "en": "Pewter Bracelet",
+  "phase": "A"
+ },
+ {
+  "id": 1388,
+  "ctx": "itemsinfo BuyWithPlat.displayName",
+  "en": "Wallet of Splendor",
+  "phase": "A"
+ },
+ {
+  "id": 1390,
+  "ctx": "itemsinfo DamageOnStageLoad.displayName",
+  "en": "Kugo's Stopwatch",
+  "phase": "A"
+ },
+ {
+  "id": 1392,
+  "ctx": "itemsinfo SignatureOnStageLoad.displayName",
+  "en": "Jak's Ocarina",
+  "phase": "A"
+ },
+ {
+  "id": 1394,
+  "ctx": "itemsinfo ProjDamageUpMeleeDamageDown.displayName",
+  "en": "Blinding Binoculars",
+  "phase": "A"
+ },
+ {
+  "id": 1396,
+  "ctx": "itemsinfo EmpoweredDamageUp.displayName",
+  "en": "Luxury Handbag",
+  "phase": "A"
+ },
+ {
+  "id": 1398,
+  "ctx": "itemsinfo ReplaceNonCursedRelics.displayName",
+  "en": "Nox's Cloak",
+  "phase": "A"
+ },
+ {
+  "id": 1400,
+  "ctx": "itemsinfo CritChanceDownDamageUp.displayName",
+  "en": "Jeremiah's Needle",
+  "phase": "A"
+ },
+ {
+  "id": 1402,
+  "ctx": "itemsinfo CurseEveryFloor.displayName",
+  "en": "Curse of the Forager",
+  "phase": "A"
+ },
+ {
+  "id": 1404,
+  "ctx": "outfitsinfo Hope.displayText",
+  "en": "Hope",
+  "phase": "A"
+ },
+ {
+  "id": 1405,
+  "ctx": "outfitsinfo Patience.displayText",
+  "en": "Patience",
+  "phase": "A"
+ },
+ {
+  "id": 1406,
+  "ctx": "outfitsinfo Vigor.displayText",
+  "en": "Vigor",
+  "phase": "A"
+ },
+ {
+  "id": 1407,
+  "ctx": "outfitsinfo Pace.displayText",
+  "en": "Pace",
+  "phase": "A"
+ },
+ {
+  "id": 1408,
+  "ctx": "outfitsinfo Grit.displayText",
+  "en": "Grit",
+  "phase": "A"
+ },
+ {
+  "id": 1409,
+  "ctx": "outfitsinfo Switch.displayText",
+  "en": "Shift",
+  "phase": "A"
+ },
+ {
+  "id": 1410,
+  "ctx": "outfitsinfo Tempo.displayText",
+  "en": "Tempo",
+  "phase": "A"
+ },
+ {
+  "id": 1411,
+  "ctx": "outfitsinfo Awe.displayText",
+  "en": "Awe",
+  "phase": "A"
+ },
+ {
+  "id": 1412,
+  "ctx": "outfitsinfo Rule.displayText",
+  "en": "Rule",
+  "phase": "A"
+ },
+ {
+  "id": 1413,
+  "ctx": "outfitsinfo Venture.displayText",
+  "en": "Venture",
+  "phase": "A"
+ },
+ {
+  "id": 1414,
+  "ctx": "outfitsinfo Pride.displayText",
+  "en": "Pride",
+  "phase": "A"
+ },
+ {
+  "id": 1415,
+  "ctx": "outfitsinfo Fall.displayText",
+  "en": "Fall",
+  "phase": "A"
+ },
+ {
+  "id": 1416,
+  "ctx": "outfitsinfo Fury.displayText",
+  "en": "Fury",
+  "phase": "A"
+ },
+ {
+  "id": 1417,
+  "ctx": "outfitsinfo Pink.displayText",
+  "en": "Spirit",
+  "phase": "A"
+ },
+ {
+  "id": 1418,
+  "ctx": "outfitsinfo Savile.displayText (+1 more)",
+  "en": "Savile",
+  "phase": "A"
+ },
+ {
+  "id": 1419,
+  "ctx": "outfitsinfo Greed.displayText",
+  "en": "Avarice",
+  "phase": "A"
+ },
+ {
+  "id": 1420,
+  "ctx": "outfitsinfo Chaos.displayText",
+  "en": "Shadow",
+  "phase": "A"
+ },
+ {
+  "id": 1421,
+  "ctx": "speakers MuseumWorker-Lobby.displayName",
+  "en": "Anna",
+  "phase": "A"
+ },
+ {
+  "id": 1422,
+  "ctx": "speakers MuseumWorker-Arcana.displayName",
+  "en": "Corey",
+  "phase": "A"
+ },
+ {
+  "id": 1423,
+  "ctx": "speakers MuseumWorker-Signature.displayName",
+  "en": "Diana",
+  "phase": "A"
+ },
+ {
+  "id": 1424,
+  "ctx": "speakers MuseumWorker-Boss.displayName",
+  "en": "Harry",
+  "phase": "A"
+ },
+ {
+  "id": 1425,
+  "ctx": "speakers MuseumWorker-Enemy.displayName",
+  "en": "Genie",
+  "phase": "A"
+ },
+ {
+  "id": 1426,
+  "ctx": "speakers MuseumWorker-Chaos.displayName",
+  "en": "Isaac",
+  "phase": "A"
+ },
+ {
+  "id": 1427,
+  "ctx": "speakers MuseumWorker-Course.displayName",
+  "en": "Jessie",
+  "phase": "A"
+ },
+ {
+  "id": 1428,
+  "ctx": "speakers MuseumWorker-Block.displayName",
+  "en": "Zack",
+  "phase": "A"
+ },
+ {
+  "id": 1429,
+  "ctx": "speakers MuseumWorkerEpilogue-StartRoom.displayName",
+  "en": "Taylor",
+  "phase": "A"
+ },
+ {
+  "id": 1430,
+  "ctx": "speakers MuseumWorkerEpilogue-ExtraSpellsRoom.displayName",
+  "en": "Remi",
+  "phase": "A"
+ },
+ {
+  "id": 1431,
+  "ctx": "speakers MuseumPlacard.displayName",
+  "en": "Info",
+  "phase": "A"
+ },
+ {
+  "id": 1432,
+  "ctx": "speakers MuseumExtra-Entrance0.displayName",
+  "en": "Alex",
+  "phase": "A"
+ },
+ {
+  "id": 1433,
+  "ctx": "speakers MuseumExtra-Lobby0.displayName",
+  "en": "Matt",
+  "phase": "A"
+ },
+ {
+  "id": 1434,
+  "ctx": "speakers MuseumExtra-Lobby1.displayName",
+  "en": "Jacob",
+  "phase": "A"
+ },
+ {
+  "id": 1435,
+  "ctx": "speakers MuseumExtra-Lobby1a.displayName",
+  "en": "Melissa",
+  "phase": "A"
+ },
+ {
+  "id": 1436,
+  "ctx": "speakers MuseumExtra-Lobby2.displayName",
+  "en": "Spike",
+  "phase": "A"
+ },
+ {
+  "id": 1437,
+  "ctx": "speakers MuseumExtra-Lobby2a.displayName",
+  "en": "Maya",
+  "phase": "A"
+ },
+ {
+  "id": 1438,
+  "ctx": "speakers MuseumExtra-ArcanaDisplay0.displayName",
+  "en": "Sam",
+  "phase": "A"
+ },
+ {
+  "id": 1439,
+  "ctx": "speakers MuseumExtra-ArcanaDisplay0a.displayName",
+  "en": "Hanna",
+  "phase": "A"
+ },
+ {
+  "id": 1440,
+  "ctx": "speakers MuseumExtra-ArcanaDisplay1.displayName",
+  "en": "Mary",
+  "phase": "A"
+ },
+ {
+  "id": 1441,
+  "ctx": "speakers MuseumExtra-ArcanaPractice0.displayName",
+  "en": "Anders",
+  "phase": "A"
+ },
+ {
+  "id": 1442,
+  "ctx": "speakers MuseumExtra-ArcanaPractice1.displayName",
+  "en": "Kara",
+  "phase": "A"
+ },
+ {
+  "id": 1443,
+  "ctx": "speakers MuseumExtra-ArcanaPractice2.displayName",
+  "en": "Betty",
+  "phase": "A"
+ },
+ {
+  "id": 1444,
+  "ctx": "speakers MuseumExtra-ArcanaSignature0.displayName",
+  "en": "Kimberly",
+  "phase": "A"
+ },
+ {
+  "id": 1445,
+  "ctx": "speakers MuseumExtra-ArcanaSignature0a.displayName",
+  "en": "Mike",
+  "phase": "A"
+ },
+ {
+  "id": 1446,
+  "ctx": "speakers MuseumExtra-ArcanaSignature1.displayName",
+  "en": "Jean",
+  "phase": "A"
+ },
+ {
+  "id": 1447,
+  "ctx": "speakers MuseumExtra-ArcanaOverdrive0.displayName",
+  "en": "Buster",
+  "phase": "A"
+ },
+ {
+  "id": 1448,
+  "ctx": "speakers MuseumExtra-ArcanaOverdrive0a.displayName",
+  "en": "Ray",
+  "phase": "A"
+ },
+ {
+  "id": 1449,
+  "ctx": "speakers MuseumExtra-Boss0.displayName",
+  "en": "Lara",
+  "phase": "A"
+ },
+ {
+  "id": 1450,
+  "ctx": "speakers MuseumExtra-Boss0a.displayName",
+  "en": "Winston",
+  "phase": "A"
+ },
+ {
+  "id": 1451,
+  "ctx": "speakers MuseumExtra-Boss1.displayName",
+  "en": "Fred",
+  "phase": "A"
+ },
+ {
+  "id": 1452,
+  "ctx": "speakers MuseumExtra-Enemy0.displayName",
+  "en": "Sean",
+  "phase": "A"
+ },
+ {
+  "id": 1453,
+  "ctx": "speakers MuseumExtra-Enemy1.displayName",
+  "en": "Alice",
+  "phase": "A"
+ },
+ {
+  "id": 1454,
+  "ctx": "speakers MuseumExtra-Enemy2.displayName",
+  "en": "Hamilton",
+  "phase": "A"
+ },
+ {
+  "id": 1455,
+  "ctx": "speakers MuseumExtra-Chaos0.displayName",
+  "en": "Don",
+  "phase": "A"
+ },
+ {
+  "id": 1456,
+  "ctx": "speakers MuseumExtra-Chaos0a.displayName",
+  "en": "Stacy",
+  "phase": "A"
+ },
+ {
+  "id": 1457,
+  "ctx": "speakers MuseumExtra-CourseStart0.displayName",
+  "en": "Chris",
+  "phase": "A"
+ },
+ {
+  "id": 1458,
+  "ctx": "speakers MuseumExtra-CourseEnd0.displayName",
+  "en": "David",
+  "phase": "A"
+ },
+ {
+  "id": 1459,
+  "ctx": "speakers MuseumExtra-CourseEnd0a.displayName",
+  "en": "Carol",
+  "phase": "A"
+ },
+ {
+  "id": 1460,
+  "ctx": "speakers MuseumExtra-CourseEnd1.displayName",
+  "en": "Nathan",
+  "phase": "A"
+ },
+ {
+  "id": 1461,
+  "ctx": "speakers MuseumExtra-Legend0.displayName",
+  "en": "Liam",
+  "phase": "A"
+ },
+ {
+  "id": 1462,
+  "ctx": "speakers MuseumExtra-Legend1.displayName",
+  "en": "Song",
+  "phase": "A"
+ },
+ {
+  "id": 1463,
+  "ctx": "speakers MuseumExtra-Legend2.displayName",
+  "en": "Claire",
+  "phase": "A"
+ },
+ {
+  "id": 1464,
+  "ctx": "speakers MuseumExtra-Legend3.displayName",
+  "en": "Marie",
+  "phase": "A"
+ },
+ {
+  "id": 1465,
+  "ctx": "speakers MuseumExtra-Legend3a.displayName",
+  "en": "Seth",
+  "phase": "A"
+ },
+ {
+  "id": 1466,
+  "ctx": "speakers MuseumExtra-Legend4.displayName",
+  "en": "Lenny",
+  "phase": "A"
+ },
+ {
+  "id": 1467,
+  "ctx": "speakers EpilogueExtra-Start0.displayName",
+  "en": "Finn",
+  "phase": "A"
+ },
+ {
+  "id": 1468,
+  "ctx": "speakers EpilogueExtra-Start1.displayName",
+  "en": "Karen",
+  "phase": "A"
+ },
+ {
+  "id": 1469,
+  "ctx": "speakers EpilogueExtra-Start1a.displayName",
+  "en": "Gary",
+  "phase": "A"
+ },
+ {
+  "id": 1470,
+  "ctx": "speakers EpilogueExtra-Paintings0.displayName",
+  "en": "Grant",
+  "phase": "A"
+ },
+ {
+  "id": 1471,
+  "ctx": "speakers EpilogueExtra-Paintings0a.displayName",
+  "en": "Jones",
+  "phase": "A"
+ },
+ {
+  "id": 1472,
+  "ctx": "speakers EpilogueExtra-Spells0.displayName",
+  "en": "Ellie",
+  "phase": "A"
+ },
+ {
+  "id": 1473,
+  "ctx": "speakers EpilogueExtra-Spells0a.displayName",
+  "en": "Ren",
+  "phase": "A"
+ },
+ {
+  "id": 1474,
+  "ctx": "speakers EpilogueExtra-Relics0.displayName",
+  "en": "Lance",
+  "phase": "A"
+ },
+ {
+  "id": 1475,
+  "ctx": "speakers EpilogueExtra-Relics1.displayName",
+  "en": "Erin",
+  "phase": "A"
+ },
+ {
+  "id": 1476,
+  "ctx": "speakers EpilogueExtra-Other0.displayName",
+  "en": "Lisa",
+  "phase": "A"
+ },
+ {
+  "id": 1477,
+  "ctx": "speakers EpilogueExtra-End0.displayName",
+  "en": "Jenny",
+  "phase": "A"
+ },
+ {
+  "id": 1478,
+  "ctx": "speakers EpilogueExtra-End0a.displayName",
+  "en": "Lauren",
+  "phase": "A"
+ },
+ {
+  "id": 1479,
+  "ctx": "speakers EpilogueExtra-End1.displayName",
+  "en": "Morgan",
+  "phase": "A"
+ },
+ {
+  "id": 1480,
+  "ctx": "speakers EpilogueExtra-End2.displayName",
+  "en": "Arthur",
+  "phase": "A"
+ },
+ {
+  "id": 1481,
+  "ctx": "speakers EpilogueExtra-End2a.displayName",
+  "en": "Joy",
+  "phase": "A"
+ },
+ {
+  "id": 1482,
+  "ctx": "speakers EpilogueExtra-End2b.displayName",
+  "en": "Friday",
+  "phase": "A"
+ },
+ {
+  "id": 1483,
+  "ctx": "speakers EpilogueExtra-End3.displayName",
+  "en": "Ciel",
+  "phase": "A"
+ },
+ {
+  "id": 1484,
+  "ctx": "speakers EpilogueExtra-End3a.displayName",
+  "en": "Julia",
+  "phase": "A"
+ },
+ {
+  "id": 1485,
+  "ctx": "speakers EpilogueExtra-End3b.displayName",
+  "en": "Jin",
+  "phase": "A"
+ },
+ {
+  "id": 1486,
+  "ctx": "speakers SpellBook.displayName",
+  "en": "Tomi",
+  "phase": "A"
+ },
+ {
+  "id": 1487,
+  "ctx": "speakers Wardrobe.displayName",
+  "en": "Ward",
+  "phase": "A"
+ },
+ {
+  "id": 1488,
+  "ctx": "speakers Mimic.displayName",
+  "en": "Mimi",
+  "phase": "A"
+ },
+ {
+  "id": 1489,
+  "ctx": "speakers Mirror.displayName",
+  "en": "Veres",
+  "phase": "A"
+ },
+ {
+  "id": 1490,
+  "ctx": "speakers WizardNPC0.displayName",
+  "en": "Fenris",
+  "phase": "A"
+ },
+ {
+  "id": 1491,
+  "ctx": "speakers WizardNPC1.displayName",
+  "en": "Cedric",
+  "phase": "A"
+ },
+ {
+  "id": 1492,
+  "ctx": "speakers WizardNPC2.displayName",
+  "en": "Sibyl",
+  "phase": "A"
+ },
+ {
+  "id": 1493,
+  "ctx": "speakers TownNPC0.displayName",
+  "en": "Kane",
+  "phase": "A"
+ },
+ {
+  "id": 1494,
+  "ctx": "speakers TownNPC1.displayName",
+  "en": "Varik",
+  "phase": "A"
+ },
+ {
+  "id": 1495,
+  "ctx": "speakers TownNPC2.displayName",
+  "en": "Lynn",
+  "phase": "A"
+ },
+ {
+  "id": 1496,
+  "ctx": "speakers HumanKnight.displayName",
+  "en": "Lanova Knight",
+  "phase": "A"
+ },
+ {
+  "id": 1497,
+  "ctx": "speakers ItemMerchant.displayName",
+  "en": "Artisan Andres",
+  "phase": "A"
+ },
+ {
+  "id": 1498,
+  "ctx": "speakers SpellMerchant.displayName",
+  "en": "Virtuoso Iris",
+  "phase": "A"
+ },
+ {
+  "id": 1499,
+  "ctx": "speakers EpicBeardWizard.displayName",
+  "en": "Mah-lind",
+  "phase": "A"
+ },
+ {
+  "id": 1500,
+  "ctx": "speakers Jeweler.displayName",
+  "en": "Jade",
+  "phase": "A"
+ },
+ {
+  "id": 1501,
+  "ctx": "speakers LightningBossA.displayName",
+  "en": "Lightning Maven Juno",
+  "phase": "A"
+ },
+ {
+  "id": 1502,
+  "ctx": "speakers LightningBossB.displayName",
+  "en": "Thunder Ace Suman",
+  "phase": "A"
+ },
+ {
+  "id": 1503,
+  "ctx": "speakers CursedMerchant.displayName",
+  "en": "Nox the Unfortunate",
+  "phase": "A"
+ },
+ {
+  "id": 1504,
+  "ctx": "speakers Pinata.displayName",
+  "en": "Taffy",
+  "phase": "A"
+ },
+ {
+  "id": 1505,
+  "ctx": "speakers Doctor.displayName",
+  "en": "Doctor Song",
+  "phase": "A"
+ },
+ {
+  "id": 1506,
+  "ctx": "speakers RelicCollector.displayName",
+  "en": "Cremire the Collector",
+  "phase": "A"
+ },
+ {
+  "id": 1507,
+  "ctx": "speakers CardShuffler.displayName",
+  "en": "Nocturne the Cardist",
+  "phase": "A"
+ },
+ {
+  "id": 1508,
+  "ctx": "speakers Bundy.displayName",
+  "en": "Bundy",
+  "phase": "A"
+ },
+ {
+  "id": 1509,
+  "ctx": "speakers Robin.displayName",
+  "en": "Robin",
+  "phase": "A"
+ },
+ {
+  "id": 1510,
+  "ctx": "speakers Banker.displayName",
+  "en": "Doki the Banker",
+  "phase": "A"
+ },
+ {
+  "id": 1511,
+  "ctx": "speakers Looper.displayName",
+  "en": "Strange Time Keeper",
+  "phase": "A"
+ },
+ {
+  "id": 1512,
+  "ctx": "speakers BossRushNpc.displayName",
+  "en": "Sir Goodspeed",
+  "phase": "A"
+ },
+ {
+  "id": 1513,
+  "ctx": "speakers DifficultyNpc.displayName",
+  "en": "Mah-linda",
+  "phase": "A"
+ },
+ {
+  "id": 1514,
+  "ctx": "speakers PvPStageDefault.displayName",
+  "en": "Tournament Arena",
+  "phase": "A"
+ },
+ {
+  "id": 1515,
+  "ctx": "speakers PvPStageFire.displayName",
+  "en": "Arena of Fury",
+  "phase": "A"
+ },
+ {
+  "id": 1516,
+  "ctx": "speakers PvPStageIce.displayName",
+  "en": "Arena of Destruction",
+  "phase": "A"
+ },
+ {
+  "id": 1517,
+  "ctx": "speakers PvPStageAir.displayName",
+  "en": "Arena of Celerity",
+  "phase": "A"
+ },
+ {
+  "id": 1518,
+  "ctx": "speakers PvPStageEarth.displayName",
+  "en": "Arena of Stability",
+  "phase": "A"
+ },
+ {
+  "id": 1519,
+  "ctx": "speakers PvPStageLightning.displayName",
+  "en": "Arena of Enhancement",
+  "phase": "A"
+ },
+ {
+  "id": 1520,
+  "ctx": "speakers PvPStageChaos.displayName",
+  "en": "Arena of Anarchy",
+  "phase": "A"
+ },
+ {
+  "id": 1521,
+  "ctx": "speakers LoadoutNpc.displayName",
+  "en": "Cammy",
+  "phase": "A"
+ },
+ {
+  "id": 1522,
+  "ctx": "speakers JukeboxNpc.displayName",
+  "en": "Melody",
+  "phase": "A"
+ }
+]

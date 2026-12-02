@@ -3,13 +3,19 @@ Astral Ascent - in-game trainer (portable patch v1)
 For the OFFLINE, SINGLE-PLAYER game only. It does not touch anti-cheat or online features (the game has none
 that matter here), and it does not modify Astral Ascent.exe, Assets.dat or your save files.
 
-Tested on: Astral Ascent 2.7.1, Epic Games build, Windows 11, x64.
+Tested on: Astral Ascent 2.7.1 (full live test) and 2.7.6 (Epic update; exe sha256 714E5E36...787A), Epic Games build, Windows 11, x64.
+           One winmm.dll holds both builds and picks the right addresses from the exe at start-up. On 2.7.6 the start-up
+           check, the 5/5 hook patch and the built-in self-test (HP / mana / currency) passed; unlimited jump and
+           one-hit kill hooks were not yet seen on a real jump/hit in 2.7.6 (see aa_debugmenu.log hook counters).
+           A newer game update moves the addresses again: the log then says "unknown exe build" and the trainer stays off
+           (source\tools has the scripts that find the new addresses).
 Needs:     Windows installed in C:\Windows (the DLL forwards to C:\Windows\System32\winmm.dll).
 
 INSTALL
   1. Close the game completely (check Task Manager for "Astral Ascent.exe").
   2. Double-click Install.bat   (or: powershell -ExecutionPolicy Bypass -File install.ps1 -GameDir "D:\path\to\game").
-     It finds the Epic install folder automatically, checks the exe version, backs up any existing winmm.dll
+     It finds the Epic install folder automatically (Epic manifest, else an EpicGames folder on any drive, e.g.
+     F:\EpicGames\AstralAscentuVPSi), checks the exe version, backs up any existing winmm.dll
      and copies winmm.dll into the game folder.
   3. Start the game from the Epic Games launcher (starting the exe directly makes it exit immediately - Epic
      Online Services needs the launcher). Load your save, then press F10.

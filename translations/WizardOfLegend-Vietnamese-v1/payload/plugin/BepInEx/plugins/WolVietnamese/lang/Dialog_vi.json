@@ -1,0 +1,2735 @@
+{
+ "entries": [
+  {
+   "ID": "Template",
+   "messages": [
+    {
+     "leftSideSpeaker": true,
+     "leftActive": false,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": false,
+     "rightSpeakerID": "ItemMerchant",
+     "message": "Tin nhắn mặc định",
+     "messageColor": "#FFFFFF",
+     "showOptions": 0,
+     "confirmText": "Có",
+     "cancelText": "Không"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Lobby",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Lobby",
+     "message": "Chào mừng đến Bảo Tàng Lanova!"
+    },
+    {
+     "message": "Mình tặng bạn arcana lướt Bùng Nổ Khí cho tiện nhé!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Arcana",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Arcana",
+     "message": "Chào bạn! Có vài arcana cho bạn thử đây!"
+    },
+    {
+     "message": "Bản sao này không có tác dụng thật, nhưng bạn dùng được ở các khu trưng bày tương tác của bảo tàng!"
+    },
+    {
+     "message": "Thử tung cho mấy hình nộm tập luyện kia một combo đi!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Signature",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Signature",
+     "message": "Chào mừng đến khu trưng bày arcana tuyệt chiêu! Thử cái này đi!"
+    },
+    {
+     "message": "Khi đầy năng lượng, arcana tuyệt chiêu Cầu Lửa Nổ cho bạn ném liền ba quả cầu lửa!"
+    },
+    {
+     "message": "Arcana tuyệt chiêu thường được nạp năng lượng bằng cách đánh trúng mục tiêu bằng phép."
+    },
+    {
+     "message": "Nhưng với khu trưng bày này, bạn có thể nhặt quả cầu phép màu xanh ở khu luyện tập!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Boss",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Boss",
+     "message": "Thử Thách Hỗn Loạn là sự kiện mời thi đấu hằng năm, do Hội Đồng Pháp Sư Lanova tổ chức."
+    },
+    {
+     "message": "Những pháp sư quyền năng này là bậc thầy của nguyên tố mình chọn và đã dựng nên các thử thách cho thí sinh."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Enemy",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Enemy",
+     "message": "Thử Thách Hỗn Loạn có nhiều kẻ địch đáng gờm được triệu hồi từ năng lượng hỗn loạn."
+    },
+    {
+     "message": "Một số kẻ địch này còn được tẩm nguyên tố để trở nên nguy hiểm hơn."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Chaos",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Chaos",
+     "message": "Arcana hỗn loạn là arcana đặc biệt, chế tạo trực tiếp từ năng lượng hỗn loạn, đòi hỏi kỹ năng và sự khéo léo lớn để kích hoạt."
+    },
+    {
+     "message": "Chỉ pháp sư hoàn thành Thử Thách Hỗn Loạn mới được giao giữ arcana hỗn loạn."
+    },
+    {
+     "message": "Tuy nhiên, người ta biết rất ít về cách dùng các arcana này vì ngày nay không còn pháp sư huyền thoại nào."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Course",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Course",
+     "message": "Chào mừng đến chặng thực hành Thử Thách Hỗn Loạn!"
+    },
+    {
+     "message": "Chặng này giúp bạn hình dung việc vượt Thử Thách Hỗn Loạn ra sao!"
+    },
+    {
+     "message": "Chúc may mắn! Mình tin bạn làm được!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorker-Block",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Block",
+     "message": "Khu trưng bày này sẽ sớm mở cửa. Mong bạn thông cảm!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumFinalEventNpc",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Phù Hiệu Huyền Thoại là dấu hiệu vinh danh, chỉ trao cho những pháp sư vượt qua Thử Thách Hỗn Loạn."
+    },
+    {
+     "message": "Ngoài dùng trong nghi lễ, người ta biết rất ít về di vật này, chỉ biết nó được chế tác trực tiếp từ năng lượng hỗn loạn."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumInfo-Arcana",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Trưng bày một số arcana mà pháp sư từng dùng trong Thử Thách Hỗn Loạn."
+    },
+    {
+     "message": "Các arcana này do những bậc nghệ nhân tạo ra, thổi vào kiệt tác những nguyên tố tinh luyện từ hỗn loạn."
+    },
+    {
+     "message": "Dẫn năng lượng phép thuật qua các arcana này, pháp sư triệu hồi những nguyên tố hùng mạnh được khắc họa trong tác phẩm."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumInfo-Signature",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana tuyệt chiêu là phiên bản đặc biệt hiếm của arcana tiêu chuẩn, hấp thụ năng lượng phép thuật xung quanh."
+    },
+    {
+     "message": "Khi đầy năng lượng, các arcana này tung ra phiên bản uy lực kinh hoàng của phép bên trong."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumInfo-LegendIntro",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Pháp sư bước vào Thử Thách Hỗn Loạn thường mặc áo choàng pháp sư tiêu chuẩn như trưng bày ở đây."
+    },
+    {
+     "message": "Họ được mang vào thử thách mỗi loại trong bốn loại arcana một cái, cùng một di vật tự chọn."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumInfo-LegendRelic",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Trưng bày một số di vật pháp sư từng dùng trong Thử Thách Hỗn Loạn."
+    },
+    {
+     "message": "Mỗi di vật độc đáo này có sức mạnh riêng mà pháp sư tận dụng hiệu quả trong thử thách."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumInfo-LegendOutfit",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Áo choàng pháp sư dùng trong Thử Thách Hỗn Loạn được tối ưu cho di chuyển nhanh và dùng arcana."
+    },
+    {
+     "message": "Nhiều áo choàng còn được thợ may lành nghề phù phép, mang nhiều hiệu ứng mạnh mẽ."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumInfo-LegendRoom",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Pháp sư bước vào Thử Thách Hỗn Loạn thường mang theo cuốn sách phép đầy arcana."
+    },
+    {
+     "message": "Tuy nhiên, vì mỗi loại chỉ dùng được một arcana trong thử thách, họ phải chọn một bộ arcana giới hạn hợp với sở trường."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Lobby",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Lối này đến Triển Lãm Thử Thách Hỗn Loạn"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Nguyên Tố Sét"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Nguyên Tố Nước"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Nguyên Tố Lửa"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro3",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Nguyên Tố Gió"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro4",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Nguyên Tố Đất"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro5",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Mỗi arcana đều do một nghệ nhân lành nghề chế tác thủ công, như cái được trưng bày ở đây."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaIntro6",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Pháp sư thời đó thường chuộng bộ sáu arcana phù hợp phong cách của mình."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaPractice0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Cơ Bản: Chém Gió"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaPractice1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Tiêu Chuẩn: Cung Rồng"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-SponsorMain",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Bảo Tàng Lanova xin cảm ơn các nhà tài trợ hào phóng nhất."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-SponsorDohnbi",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Chủ Tịch Bảo Tàng Dohnbi Kim"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-SponsorJason",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Nhà Hảo Tâm Bảo Tàng Jason Choi"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-SponsorJacob",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Các Nhà Hảo Tâm Bảo Tàng Jacob Burch, Melissa Hill và Indy"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaSignature0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Tuyệt Chiêu: Lốc Xoáy Cuồn Cuộn"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaSignature1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Tuyệt Chiêu: Hơi Thở Lửa"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaSignature2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Tuyệt Chiêu: Sét Cầu"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaOverdrive0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana tuyệt chiêu có thiết kế và hiệu ứng cầu kỳ hơn so với arcana tiêu chuẩn."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-ArcanaOverdrive1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Tuyệt Chiêu: Cầu Lửa Nổ"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Boss0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Thành Viên Hội Đồng: Nữ Hoàng Lửa Zeal"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Boss1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Thành Viên Hội Đồng: Lãnh Chúa Đất Atlas"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Boss2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Thành Viên Hội Đồng: Nữ Hoàng Băng Freiya"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Enemy0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Một hiệp sĩ hỗn loạn hùng mạnh sẵn sàng giao chiến."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Enemy1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Một thích khách hỗn loạn lén lút lẩn vào bóng tối."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Enemy2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Một pháp sư hỗn loạn đáng sợ đang chuẩn bị arcana."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Chaos0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Ngọc hỗn loạn là tinh thể hiếm, thường được các nghệ nhân thời đó dùng làm tiền tệ."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Chaos1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Tiền xu kim loại thông thường cũng được dùng để đổi hàng hóa và dịch vụ."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacard-Chaos2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Arcana Hỗn Loạn hiếm, chưa rõ hiệu ứng."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Entrance0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Entrance0",
+     "message": "Mình hay ghé đây thư giãn và cho chim ăn."
+    },
+    {
+     "message": "Nếu bạn tìm Bảo Tàng Lanova thì nó ở ngay phía trước kìa."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Lobby0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Lobby0",
+     "message": "Mình hẹn gặp bạn để xem triển lãm Thử Thách Hỗn Loạn, nhưng bạn ấy đến hơi trễ."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Lobby1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Lobby1",
+     "message": "Tụi mình mê đến bảo tàng lắm! Khu nào cũng vui và có thể tương tác!"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-Lobby1a",
+     "message": "Cậu ấy lúc nào cũng phấn khích với chỗ này."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Lobby2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Lobby2",
+     "message": "Bạn biết không, pháp sư thực thụ không bao giờ cởi mũ trùm đầu đâu!"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-Lobby2a",
+     "message": "Không bao giờ á? Không bao giờ bao giờ luôn á?"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-Lobby2",
+     "message": "Không bao giờ."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaDisplay0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaDisplay0",
+     "message": "Lần nào mình cũng ngạc nhiên vì ngày xưa họ có nhiều loại arcana đến vậy."
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaDisplay0a",
+     "message": "Cũng dễ hiểu thôi, vì mỗi nghệ nhân chế tạo arcana có thiết kế và mục tiêu riêng."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaDisplay1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaDisplay1",
+     "message": "Thật tuyệt khi arcana được bảo vệ bằng chính phép thuật tạo ra chúng."
+    },
+    {
+     "message": "Nghĩa là mình chụp ảnh bật đèn flash thoải mái!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaPractice0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaPractice0",
+     "message": "Arcana Cung Rồng kia mà bắn trong show pháo hoa thì tuyệt phải biết!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaPractice1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaPractice1",
+     "message": "Tuyệt! Mình hóa trang là để chờ giây phút này!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaPractice2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaPractice2",
+     "message": "Cậu ấy háo hức thử hết các arcana lắm."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaSignature0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaSignature0",
+     "message": "Lửa này ấm áp dễ chịu bất ngờ! May mà mình không mang áo len."
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaSignature0a",
+     "message": "Nóng. Quá. Phải. Đi. Ngay."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaSignature1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaSignature1",
+     "message": "Mình đọc hết sách viết về arcana tuyệt chiêu rồi."
+    },
+    {
+     "message": "Hình như chúng đều có cường hóa biến đổi phép theo cách nào đó để hiệu quả hơn."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-ArcanaOverdrive0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaOverdrive0",
+     "message": "Bắn quả cầu lửa khổng lồ từ tay đỉnh thật đấy!"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-ArcanaOverdrive0a",
+     "message": "Đúng rồi! Chém vài nhát cho vào nhịp, rồi bắn bay chúng đi!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Boss0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Boss0",
+     "message": "Zeal là người mình mê nhất! Phong cách của cô ấy cháy bỏng theo đúng nghĩa đen!"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-Boss0a",
+     "message": "Có vẻ cô ấy đúng là người nóng như lửa thật."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Boss1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Boss1",
+     "message": "Mình đọc đâu đó là Freiya là thành viên Hội Đồng đầu tiên và Atlas gia nhập ngay sau khi gặp cô ấy."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Enemy0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Enemy0",
+     "message": "Đội quân hỗn loạn này trông khá mạnh. Đối đầu cả bọn cùng lúc chắc đáng sợ lắm!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Enemy1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Enemy1",
+     "message": "Mấy hiệp sĩ này trông đáng sợ thật, mắt phát sáng nữa chứ."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Enemy2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Enemy2",
+     "message": "Mấy tên đạo tặc này tàng hình luôn! Đánh sao nổi đây?"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Chaos0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Chaos0",
+     "message": "Đáng lẽ mình đã có cả đống ngọc và tiền xu rồi!"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-Chaos0a",
+     "message": "Nhưng chắc chắn là không có arcana hỗn loạn nào."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-CourseStart0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-CourseStart0",
+     "message": "Arcana Bùng Nổ Khí ở đây siêu hữu dụng!"
+    },
+    {
+     "message": "Bạn có thể dùng nó để lướt qua hố và né đòn tấn công!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-CourseEnd0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-CourseEnd0",
+     "message": "Mấy món ăn vặt này hợp quá sau buổi tập vận động!"
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-CourseEnd0a",
+     "message": "Đôi lúc mình nghĩ anh ấy đến đây chỉ vì bánh quy."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-CourseEnd1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-CourseEnd1",
+     "message": "Chặng đó mệt kinh khủng. Nhưng thử vài lần là mình thắng được con quái nhầy rồi!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Legend0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Legend0",
+     "message": "Mình không biết mấy pháp sư này cũng mặc áo choàng phù phép đấy."
+    },
+    {
+     "message": "Vừa tiện dụng vừa thời trang! Quá thanh lịch!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Legend1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Legend1",
+     "message": "Đói quá sau chặng tương tác đó. Xong là mình đi ăn sushi liền!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Legend2",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Legend2",
+     "message": "Cuối cùng họ cũng mở khu trưng bày này, giờ mình hiểu sao lâu vậy rồi."
+    },
+    {
+     "message": "Nhiều món tinh xảo thế này, không biết sưu tầm hết mất bao lâu."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Legend3",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Legend3",
+     "message": "Mình không thấy màu đó trong Tủ Đồ..."
+    },
+    {
+     "leftSpeakerID": "MuseumExtra-Legend3a",
+     "message": "Áo choàng phù phép của riêng mình đó! Nó làm mình duyên gấp đôi!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumExtra-Legend4",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumExtra-Legend4",
+     "message": "Có đủ sách phép thì số cách kết hợp arcana chắc là vô tận!"
+    },
+    {
+     "message": "Chỉ chọn dùng cái nào thôi chắc cũng mất cả đời!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorkerEpilogue-Landing0",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Block",
+     "message": "Xin lỗi, bạn có sao không?"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorkerEpilogue-Landing1",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorker-Block",
+     "message": "Mình không rõ chuyện gì đã xảy ra, nhưng khu này đang đóng cửa để dọn dẹp."
+    },
+    {
+     "message": "Đừng lo, một số cổ vật này vẫn còn nhiều phép thuật và thỉnh thoảng sẽ xảy ra chuyện như vậy."
+    },
+    {
+     "message": "Phần còn lại của khu trưng bày vẫn mở, bạn cứ tiếp tục tham quan nhé."
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorkerEpilogue-StartRoom",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorkerEpilogue-StartRoom",
+     "message": "Chào mừng đến với Khu Trưng Bày Pháp Sư Huyền Thoại!"
+    },
+    {
+     "message": "Pháp Sư Huyền Thoại là pháp sư đầu tiên hoàn thành Thử Thách Hỗn Loạn."
+    },
+    {
+     "message": "Tuy nhiên, chúng ta không có ghi chép nào sau khi họ hoàn thành thử thách. Cứ như họ đã biến mất vậy!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumWorkerEpilogue-ExtraSpellsRoom",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumWorkerEpilogue-ExtraSpellsRoom",
+     "message": "Đây là một số arcana Pháp Sư Huyền Thoại đã dùng trong thử thách."
+    },
+    {
+     "message": "Làm chủ arcana ngay tại trận là một trong những điểm làm nên sự phi thường của Pháp Sư Huyền Thoại!"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacardEpilogue-MainOutfit",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Áo Choàng Huyền Thoại"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacardEpilogue-MainRelic",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Di Vật Huyền Thoại"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacardEpilogue-MainSpells",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Các arcana được Pháp Sư Huyền Thoại ưa dùng"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacardEpilogue-NpcHall",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Những sinh vật huyền bí đã tham dự Thử Thách Hỗn Loạn"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacardEpilogue-ExtraRelics",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Bộ sưu tập di vật Pháp Sư Huyền Thoại tìm được trong Thử Thách"
+    }
+   ]
+  },
+  {
+   "ID": "MuseumPlacardEpilogue-Coop",
+   "messages": [
+    {
+     "leftSpeakerID": "MuseumPlacard",
+     "message": "Bộ vật phẩm pháp sư thứ hai tìm thấy trong Thử Thách Huyền Thoại"
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Start0",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Start0",
+     "message": "Mình thấy như đi mãi mới tới được khu này."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Start1",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Start1",
+     "message": "Không biết có lý do đặc biệt nào để chọn những arcana này không."
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-Start1a",
+     "message": "Có thể lắm, nhưng mình thấy giống chọn bừa thôi."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Paintings0",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Paintings0",
+     "message": "Mấy bức chân dung này không phù phép, mà mình vẫn thấy như chúng đang nói chuyện với mình."
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-Paintings0a",
+     "message": "Chắc chắn có cảm giác quen thuộc ở một số tác phẩm này."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Spells0",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Spells0",
+     "message": "Mình thề khu này khác hẳn lần trước mình đến."
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-Spells0a",
+     "message": "Xem nhiều arcana quá nên có thể thấy vậy, nhưng đâu thể nào, đúng không?"
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Relics0",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Relics0",
+     "message": "Không biết pháp sư thường có bao nhiêu di vật trong thử thách."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Relics1",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Relics1",
+     "message": "Mỗi di vật có thể độc nhất, nhưng đúng là nhiều thật!"
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-Other0",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-Other0",
+     "message": "Mình thấy những món này tồn tại là có ý nghĩa sâu xa hơn."
+    },
+    {
+     "message": "Cứ như một phần lịch sử đã bị mất ở đây."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-End0",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-End0",
+     "message": "Chuyến đi vui ghê! Giờ mình làm gì tiếp nhỉ?"
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-End0a",
+     "message": "Mệt quá. Mình nghĩ cần nằm nghỉ một lát."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-End1",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-End1",
+     "message": "Tác phẩm này đầy cảm xúc! Vượt qua thử thách chắc tuyệt lắm!"
+    },
+    {
+     "message": "Nhưng cũng khiến mình tự hỏi sau đó họ đã có những cuộc phiêu lưu nào."
+    },
+    {
+     "message": "Biết đâu họ sẽ có khu trưng bày về chuyện đó."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-End2",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-End2",
+     "message": "Quãng đường xa thế mà chỉ như một bước chân."
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-End2a",
+     "message": "Mình mừng vì đi ngắn thôi, vì mình thích chỗ này lắm! Lần nào cũng làm mình vui cả ngày!"
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-End2b",
+     "message": "Ừ, chỗ này đẹp thật. Mình đặc biệt mê mấy món đông lạnh."
+    }
+   ]
+  },
+  {
+   "ID": "EpilogueExtra-End3",
+   "messages": [
+    {
+     "leftSpeakerID": "EpilogueExtra-End3",
+     "message": "Chà! Bảo tàng này thông gió tốt thật! Quạt gì mà xịn!"
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-End3b",
+     "message": "Khá ngầu đó. Kim loại và sét phối hợp như mọi khi."
+    },
+    {
+     "leftSpeakerID": "EpilogueExtra-End3a",
+     "message": "Mọi thứ chạy bằng điện thật tuyệt vời!"
+    }
+   ]
+  },
+  {
+   "ID": "Bundy",
+   "messages": [
+    {
+     "leftSpeakerID": "Bundy",
+     "message": "Cảm ơn bạn đã ghé thăm bảo tàng!"
+    }
+   ]
+  },
+  {
+   "ID": "Robin",
+   "messages": [
+    {
+     "leftSpeakerID": "Robin",
+     "message": "Cảm ơn bạn đã ghé thăm bảo tàng!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellBook-PlayerRoomTutorial",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellBook",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Rất vui được gặp bạn. Mình là Tomi, và mình sẽ lưu lại mọi arcana bạn gặp."
+    },
+    {
+     "message": "Giờ cùng xem qua phòng trưng bày của bạn nào."
+    }
+   ]
+  },
+  {
+   "ID": "SpellBook-PlayerRoom",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellBook",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Arcana Lửa luôn được vẽ với màu sắc tuyệt đẹp. Từng ngọn lửa đều rực rỡ và sống động."
+    },
+    {
+     "message": "Arcana Gió thường có hình dáng kỳ ảo làm nổi bật sức mạnh. Rất hợp với một lực vô hình."
+    },
+    {
+     "message": "Arcana Đất thường có kết cấu xuất sắc và chi tiết ấn tượng. Gần như sờ được từng đường gờ."
+    },
+    {
+     "message": "Arcana Sét thể hiện sắc độ sống động với độ tương phản chói lòa. Nhờ vậy năng lượng thô của chúng hiện rõ."
+    },
+    {
+     "message": "Arcana Nước thường mang những họa tiết thanh nhã tuyệt đẹp. Dễ lạc vào sức mạnh của tác phẩm."
+    }
+   ]
+  },
+  {
+   "ID": "SpellBook-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellBook",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Thêm một tác phẩm đẹp cho phòng trưng bày. Cái này trông khá mạnh đấy."
+    }
+   ]
+  },
+  {
+   "ID": "SpellBook-PvP",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellBook",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Bạn biết là có thể đổi nhanh arcana dự trữ vào tay không?"
+    },
+    {
+     "message": "Nhấn giữ nút thực đơn, rồi nhấn nút arcana bạn muốn đổi, hoặc làm ngược lại!"
+    },
+    {
+     "message": "Nhớ nhé, chỉ đổi được arcana tiêu chuẩn thôi!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellBook-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellBook",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Quá hoàn hảo. Chắc chắn mình chưa bao giờ nghi ngờ bạn sẽ đi được xa thế này."
+    }
+   ]
+  },
+  {
+   "ID": "Wardrobe-PlayerRoomTutorial",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Wardrobe",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Cho phép mình tự giới thiệu. Mình là Ward, mọi trang phục phù phép của bạn do mình trông coi."
+    },
+    {
+     "message": "Giờ xem mình chuẩn bị cho bạn những bộ thời trang nào nhé!"
+    }
+   ]
+  },
+  {
+   "ID": "Wardrobe-PlayerRoom",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Wardrobe",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chào bạn! Mình nghĩ màu sáng hơn đang là mốt đấy!"
+    },
+    {
+     "message": "Có trang phục cho mọi nhu cầu và dịp! Hôm nay bạn thích bộ nào?"
+    },
+    {
+     "message": "Một bộ đẹp cho một ngày đẹp, đúng không nào!"
+    }
+   ]
+  },
+  {
+   "ID": "Wardrobe-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Wardrobe",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Bổ sung tuyệt vời cho bộ sưu tập của bạn! Duyên dáng và thời trang!"
+    }
+   ]
+  },
+  {
+   "ID": "Wardrobe-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Wardrobe",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Hoan hô! Màn trình diễn sức mạnh và duyên dáng thật thanh lịch!"
+    }
+   ]
+  },
+  {
+   "ID": "Mimic-PlayerRoomTutorial",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mimic",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chào, mình là Mimi và mình sẽ nhâm nhi mọi di vật bạn tìm được!"
+    },
+    {
+     "message": "Nhưng đừng lo! Chúng sẽ an toàn và sẵn sàng mỗi khi bạn cần!"
+    }
+   ]
+  },
+  {
+   "ID": "Mimic-PlayerRoom",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mimic",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Bộ di vật đa dạng là vũ khí mạnh mẽ và ngon lành cho mọi pháp sư!"
+    },
+    {
+     "message": "Biết chọn di vật hợp nhất với arcana của bạn là điều cực kỳ quan trọng!"
+    },
+    {
+     "message": "Mình mong bạn đủ can đảm thử những di vật mới với vị và hiệu ứng lạ!"
+    }
+   ]
+  },
+  {
+   "ID": "Mimic-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mimic",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Cái này vị hơi lạ! Phải làm quen một chút!"
+    }
+   ]
+  },
+  {
+   "ID": "Mimic-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mimic",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Bạn giỏi lắm! Sau tất cả, chắc bạn cũng sẵn sàng ăn một di vật rồi!"
+    }
+   ]
+  },
+  {
+   "ID": "Mirror-PlayerRoomTutorial",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mirror",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Mình là Veres, tấm gương phù phép!"
+    },
+    {
+     "message": "Cứ ghé qua, mình sẽ nói bạn sành điệu cỡ nào!"
+    }
+   ]
+  },
+  {
+   "ID": "Mirror-PlayerRoom",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mirror",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "showOptions": 1,
+     "confirmText": "Đúng vậy",
+     "cancelText": "Không hẳn",
+     "message": "Hôm nay là ngày đẹp để hoài niệm, đúng không?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Có chứ",
+     "cancelText": "Để sau",
+     "message": "Bạn có muốn sống lại chuyến tham quan bảo tàng không?"
+    },
+    {
+     "showOptions": 0,
+     "message": "Được thôi. Vậy là bạn đã ở đó..."
+    }
+   ]
+  },
+  {
+   "ID": "Mirror-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mirror",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Nhìn bạn kìa! Bạn là huyền thoại!"
+    }
+   ]
+  },
+  {
+   "ID": "PlayerRoomTutorial-Intro0",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mirror",
+     "message": "..."
+    },
+    {
+     "message": "Xin lỗi, bạn có sao không?"
+    },
+    {
+     "message": "Cú ngã đó trông đau thật."
+    }
+   ]
+  },
+  {
+   "ID": "PlayerRoomTutorial-Intro1",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Mirror",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Phù, mừng là bạn không sao."
+    },
+    {
+     "message": "Chào mừng đến ngôi nhà thứ hai của bạn!"
+    },
+    {
+     "message": "Là pháp sư được mời tham gia Thử Thách Hỗn Loạn, chỗ ở và dịch vụ của bạn do Hội Đồng Pháp Sư lo hết!"
+    },
+    {
+     "message": "Kèm theo là khoản trợ cấp một lần 100 ngọc hỗn loạn!"
+    },
+    {
+     "message": "Bạn thông cảm cho sự bừa bộn nhé. Mình không ngờ có khách sớm vậy!"
+    },
+    {
+     "message": "Nhưng đừng lo! Mọi thứ sẽ được sắp xếp xong ngay thôi!"
+    },
+    {
+     "message": "Trong lúc đó, mình làm quen với nhau nhé!"
+    }
+   ]
+  },
+  {
+   "ID": "HumanKnight0-HubIntro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "HumanKnight",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đứng lại!"
+    },
+    {
+     "message": "Chỉ pháp sư được mời tham gia Thử Thách Hỗn Loạn mới được qua điểm này!"
+    },
+    {
+     "message": "À, cậu là người đăng ký phút chót. Hội Đồng đã báo cho chúng tôi về cậu."
+    },
+    {
+     "message": "Cậu có thể đi tiếp."
+    }
+   ]
+  },
+  {
+   "ID": "HumanKnight0-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "HumanKnight",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Hãy chuẩn bị thật kỹ trước khi vào Thử Thách Hỗn Loạn."
+    },
+    {
+     "message": "Tôi đã thấy vô số pháp sư lao vào Thử Thách mà không nghĩ, rồi cúi đầu thất bại quay về."
+    }
+   ]
+  },
+  {
+   "ID": "HumanKnight1-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "HumanKnight",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Cổng dẫn vào Thử Thách Hỗn Loạn ở ngay phía trước."
+    },
+    {
+     "message": "Chỉ những pháp sư dũng cảm nhất mới dám nhận thử thách của Hội Đồng Pháp Sư."
+    }
+   ]
+  },
+  {
+   "ID": "HumanKnight2-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "HumanKnight",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Khi tham gia Thử Thách Hỗn Loạn, cậu đồng ý rằng Hội Đồng Pháp Sư không chịu trách nhiệm..."
+    },
+    {
+     "message": "về bất kỳ thương tích hay cái chết nào có thể xảy ra trong sự kiện."
+    },
+    {
+     "message": "Chà, chúc may mắn!"
+    }
+   ]
+  },
+  {
+   "ID": "HumanKnight3-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "HumanKnight",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Nhiều pháp sư vĩ đại đã đến trước cậu, nhưng chưa ai vượt qua trọn vẹn thử thách của Hội Đồng."
+    },
+    {
+     "message": "Cậu nên coi mình may mắn nếu chỉ thoáng thấy một thành viên Hội Đồng."
+    },
+    {
+     "message": "Nghe đồn ngay cả người đứng đầu Hội Đồng Pháp Sư, Bậc Thầy Sura, cũng tham gia thử thách."
+    },
+    {
+     "message": "Những người từng giao chiến với hắn đều nói hắn dùng những arcana kỳ lạ mà họ chưa từng thấy bao giờ."
+    }
+   ]
+  },
+  {
+   "ID": "WizardNPC0-Hub",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "WizardNPC0",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Cuối cùng mình cũng được gặp Nữ Hoàng Băng Freiya."
+    },
+    {
+     "message": "Nhưng cô ấy hạ mình chỉ trong vài giây..."
+    },
+    {
+     "message": "Chỉ nghĩ đến tiếng cười lạnh lẽo của cô ấy là mình đã rùng mình ớn lạnh."
+    }
+   ]
+  },
+  {
+   "ID": "WizardNPC0-PvP",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "WizardNPC0",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Đấu với các pháp sư khác là cách tuyệt vời để rèn kỹ năng đấy!"
+    }
+   ]
+  },
+  {
+   "ID": "WizardNPC1-Hub",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "WizardNPC1",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Thật tuyệt khi họ cho phép bạn tham gia Thử Thách Hỗn Loạn cùng một người bạn!"
+    },
+    {
+     "message": "Dù vậy, mình không dám nói lần trước mình giúp được nhiều."
+    },
+    {
+     "leftSpeakerID": "WizardNPC2",
+     "message": "Không sao đâu, tinh thần đồng đội của tụi mình đang tiến bộ lắm! Mình tin lần sau sẽ còn giỏi hơn nữa!"
+    }
+   ]
+  },
+  {
+   "ID": "WizardNPC1-PvP",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "WizardNPC1",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Suýt nữa là mình hạ được bạn rồi!"
+    },
+    {
+     "message": "Không thể tin bạn tung được arcana đó vào giây cuối để giành chiến thắng!"
+    },
+    {
+     "leftSpeakerID": "WizardNPC2",
+     "message": "Ừ, trận đó sát nút thật!"
+    },
+    {
+     "message": "Mấy tuần nay bạn tiến bộ thật nhiều!"
+    }
+   ]
+  },
+  {
+   "ID": "TownNPC0-Hub",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "TownNPC0",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Mình mơ có ngày được sống cuộc đời thú vị của một nghệ nhân lang thang!"
+    },
+    {
+     "message": "Có biết bao điều để học về đủ loại di vật khắp vùng đất này!"
+    },
+    {
+     "message": "Mình học được một bài quan trọng: có những di vật chỉ thật sự tỏa sáng khi đi cặp với di vật khác!"
+    },
+    {
+     "message": "Tất cả là xây dựng một bộ sưu tập hiệu quả!"
+    }
+   ]
+  },
+  {
+   "ID": "TownNPC1-Hub",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "TownNPC1",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Hồi trẻ mình học ở Học Viện Pháp Sư vài năm, nhưng học dở tệ."
+    },
+    {
+     "message": "Giá mà hồi đó mình chăm học hơn."
+    },
+    {
+     "message": "Nhưng có dịp là mình vẫn thích luyện mấy arcana đơn giản."
+    },
+    {
+     "message": "Luyện tập giúp mình thông đầu óc, lại còn là bài tập thể dục tuyệt vời nữa!"
+    }
+   ]
+  },
+  {
+   "ID": "TownNPC2-Hub",
+   "messages": [
+    {
+     "leftActive": false,
+     "leftSpeakerID": "TownNPC2",
+     "rightActive": false,
+     "rightSpeakerID": "Player",
+     "message": "Quảng Trường Lanova lúc nào cũng nhộn nhịp!"
+    },
+    {
+     "message": "Pháp sư từ khắp nơi trên thế giới đến đây để luyện tập và tham gia Thử Thách Hỗn Loạn!"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đây là những di vật tinh xảo nhất Lanova, rất xứng đáng góp mặt trong bộ sưu tập của mọi pháp sư!"
+    },
+    {
+     "message": "Mỗi di vật độc nhất vô giá này đều được chế tác tỉ mỉ đến hoàn hảo!"
+    },
+    {
+     "message": "Bán càng nhanh, mình càng sớm có thêm nhiều di vật độc nhất khác!"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Ice",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đôi găng tay này đáng từng viên ngọc! Phải giữ ấm chứ, bạn biết mà."
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Earth",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Không khí ở đây sảng khoái quá! Mình thấy trẻ ra mười tuổi!"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Fire",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chà! Nóng lên nhanh thật! Hàng đang cháy... à nhầm, đang xả kho!"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Bạn làm được rồi! Xem ra bạn còn giấu vài di vật huyền thoại trong tay áo!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Những arcana tuyệt vời này là tác phẩm mới nhất của mình!"
+    },
+    {
+     "message": "Cái nào cũng đảm bảo khiến bạn bừng bừng khí thế!"
+    },
+    {
+     "message": "Mỗi lần có pháp sư mua arcana của mình, mình lại có cảm hứng làm ra tác phẩm còn tuyệt hơn!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Ice",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Khó chế tạo arcana quá khi cái gì cũng đóng băng!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Earth",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Nơi này sảng khoái y như arcana của mình!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Fire",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ugh. Cái gì cũng nóng hừng hực... như doanh số arcana của mình!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chúc mừng bạn! Bạn đã ghép nên một bản phối thật đẹp!"
+    }
+   ]
+  },
+  {
+   "ID": "Jeweler-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Jeweler",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Màn trình diễn kỹ năng lấp lánh! Không còn nghi ngờ gì, cậu cắt hẳn một đẳng cấp!"
+    }
+   ]
+  },
+  {
+   "ID": "OutfitMerchant-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "OutfitMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chán trang phục rồi à? Mình có thể thêm nét riêng, gói Savile Đặc Biệt!"
+    },
+    {
+     "message": "Mình sẽ xóa phép ếm hiện có của trang phục và Chuyển nó sang hỗn hợp Sinh Lực và Nhịp Độ, nhanh vun vút!"
+    },
+    {
+     "message": "Làm đẹp là phải chịu đau, bạn ơi. Bạn có vẻ chưa đủ để lột xác."
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Được đấy",
+     "cancelText": "Thôi bỏ đi",
+     "message": "Chỉnh trang phục hết 5 ngọc. Chốt nhé?"
+    },
+    {
+     "showOptions": 0,
+     "message": "Vừa vặn hoàn hảo! Đến Hội Đồng cũng phải ghen tị với diện mạo mới của bạn!"
+    },
+    {
+     "message": "Nhớ nhé, những chỉnh sửa này chỉ tạm thời và sẽ mất khi bạn đổi trang phục!"
+    },
+    {
+     "message": "Xin lỗi, mình không chỉnh được trang phục hiện tại của bạn."
+    },
+    {
+     "message": "Phép ếm trên chiếc áo choàng đó vượt quá khả năng của mình."
+    }
+   ]
+  },
+  {
+   "ID": "OutfitMerchant-Run",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "OutfitMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đúng lúc quá! Mình vừa kiếm được ít vải chất lượng cao có thể tăng hiệu ứng cho trang phục!"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Của bạn đó",
+     "cancelText": "Để hôm khác",
+     "message": "Mình sẽ cường hóa trang phục của bạn để đổi lấy Huy Hiệu Thanh Lịch đó! Bạn thấy sao?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Làm mình tỏa sáng",
+     "cancelText": "Để hôm khác",
+     "message": "Giá là 100 vàng nhưng đáng đồng tiền lắm! Bạn thấy sao?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Lấp lánh",
+     "cancelText": "Thôi bỏ đi",
+     "message": "Mình quên nói, quá trình thử đồ có thể hơi khó chịu một chút. Bạn vẫn muốn chứ?"
+    },
+    {
+     "showOptions": 0,
+     "message": "Vừa vặn quá đi! Thêm một kiệt tác may đo!"
+    },
+    {
+     "message": "Làm đẹp là phải chịu đau, bạn ơi. Bạn có vẻ chưa đủ để lột xác."
+    },
+    {
+     "message": "Xin lỗi, mình không chỉnh được trang phục hiện tại của bạn."
+    },
+    {
+     "message": "Phép ếm trên chiếc áo choàng đó vượt quá khả năng của mình."
+    }
+   ]
+  },
+  {
+   "ID": "OutfitMerchant-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "OutfitMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Những sợi vải này vẫn hoàn mỹ như ngày mới dệt! Bộ đồ đẹp cho một pháp sư còn đẹp hơn!"
+    }
+   ]
+  },
+  {
+   "ID": "EpicBeardWizard-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "EpicBeardWizard",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Tôi tham gia Thử Thách Hỗn Loạn nhiều năm nên cũng có chút tiếng nói với Hội Đồng."
+    },
+    {
+     "message": "Có lẽ cậu muốn ghé thăm một thành viên Hội Đồng nào đó trước. Vài viên ngọc có thể giúp được nhiều."
+    },
+    {
+     "message": "Nhưng có vẻ cậu chẳng có viên ngọc nào cả. Để lần khác vậy."
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Nghe mát lạnh đó!",
+     "cancelText": "Không, cảm ơn",
+     "message": "Cậu có muốn bắt đầu ở Ngục Giá Lạnh với 10 ngọc hỗn loạn không?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Quẩy thôi!",
+     "cancelText": "Không, cảm ơn",
+     "message": "Cậu có muốn bắt đầu ở Sân Vườn Sống với 10 ngọc hỗn loạn không?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Bốc lửa rồi!",
+     "cancelText": "Không, cảm ơn",
+     "message": "Cậu có muốn bắt đầu ở Lò Lửa Rực Cháy với 10 ngọc hỗn loạn không?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Bay thôi!",
+     "cancelText": "Không, cảm ơn",
+     "message": "Cậu có muốn bắt đầu ở Cung Điện Trên Mây với 10 ngọc hỗn loạn không?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Nạp đầy năng lượng!",
+     "cancelText": "Không, cảm ơn",
+     "message": "Cậu có muốn bắt đầu ở Pháo Đài Sấm Rền với 10 ngọc hỗn loạn không?"
+    },
+    {
+     "showOptions": 0,
+     "message": "Cảm ơn cậu, pháp sư trẻ. Cứ bước vào cổng dịch chuyển, tôi sẽ đưa cậu đến nơi cậu muốn."
+    }
+   ]
+  },
+  {
+   "ID": "EpicBeardWizard-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "EpicBeardWizard",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Tôi chưa từng nghi ngờ cậu phút nào. Khởi đầu mạnh mẽ là nền tảng cho cái kết mạnh mẽ!"
+    }
+   ]
+  },
+  {
+   "ID": "Jeweler-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Jeweler",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Một ngày đẹp trời để ra ngoài. Tôi đang muốn mua ít ngọc hỗn loạn từ các pháp sư trẻ đầy hoài bão."
+    },
+    {
+     "message": "Nhưng có vẻ tôi phải tìm chỗ khác rồi."
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Ting ting!",
+     "cancelText": "Để hôm khác",
+     "message": "Tôi trả 200 vàng cho 20 ngọc hỗn loạn của cậu. Nghe hấp dẫn chứ?"
+    },
+    {
+     "showOptions": 0,
+     "message": "À, đúng rồi... màu sắc và độ trong của những viên ngọc này hoàn hảo hết chỗ nói. Tôi chẳng bao giờ thấy đủ."
+    }
+   ]
+  },
+  {
+   "ID": "IceBoss-Intro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "IceBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Giờ mà chùn chân thì muộn rồi..."
+    },
+    {
+     "message": "Vì ta sắp đóng băng ngươi ngay tại chỗ!"
+    }
+   ]
+  },
+  {
+   "ID": "IceBoss-Win",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "IceBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Không tệ. Ngươi biết cách giữ bình tĩnh đấy."
+    },
+    {
+     "message": "Tạm biệt nhé, nhớ giữ cái đầu lạnh!"
+    }
+   ]
+  },
+  {
+   "ID": "IceBoss-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "IceBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Làm tốt lắm."
+    },
+    {
+     "message": "Giữ cái đầu lạnh trước hỗn loạn tuyệt đối đã giúp ngươi thành công."
+    }
+   ]
+  },
+  {
+   "ID": "EarthBoss-Intro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "EarthBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Hy vọng chuyến đi đến đây không quá đất-đau..."
+    },
+    {
+     "message": "Vì ngươi sắp bị nghiền nát rồi!"
+    }
+   ]
+  },
+  {
+   "ID": "EarthBoss-Win",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "EarthBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ý chí của ngươi cứng hơn cả kim cương!"
+    },
+    {
+     "message": "Tạm biệt, một hành trình gập ghềnh đang chờ ngươi!"
+    }
+   ]
+  },
+  {
+   "ID": "EarthBoss-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "EarthBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi có quyết tâm không gì lay chuyển nổi!"
+    },
+    {
+     "message": "Chính ý chí vững vàng và sự kiên trì đã mang lại chiến thắng này cho ngươi!"
+    }
+   ]
+  },
+  {
+   "ID": "FireBoss-Intro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FireBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi khởi động xong chưa?"
+    },
+    {
+     "message": "Vì ta sắp tung lửa nóng đây!"
+    }
+   ]
+  },
+  {
+   "ID": "FireBoss-Win",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FireBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Lần này ngươi bốc lửa thật rồi!"
+    },
+    {
+     "message": "Mong ngươi giữ được phong độ! Cạn ly!"
+    }
+   ]
+  },
+  {
+   "ID": "FireBoss-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FireBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi làm được rồi! Giỏi lắm!"
+    },
+    {
+     "message": "Tư duy nhanh và phản xạ nhanh hơn luôn thắp sáng con đường đến chiến thắng!"
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Intro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBossHoodless",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chúc mừng ngươi đã đến được đây, nhưng chưa pháp sư nào từng đánh bại được ta."
+    },
+    {
+     "message": "Ngươi cũng sẽ dừng bước tại đây."
+    },
+    {
+     "message": "Nào, hãy bắt đầu thử thách cuối cùng!"
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-IntroChaos",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBossHoodless",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Không tệ! Có vẻ ta đã đánh giá thấp ngươi."
+    },
+    {
+     "message": "Hãy bắt đầu một trận quyết đấu thực sự giữa các pháp sư!"
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-IntroSuper",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "......."
+    },
+    {
+     "message": "Được rồi. Ngươi đã chứng minh được rồi. Hết trò chơi."
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Win",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đủ rồi! Với kỹ năng và sức mạnh này..."
+    },
+    {
+     "message": "Không còn nghi ngờ gì, ngươi xứng đáng trở thành Pháp Sư Huyền Thoại!"
+    },
+    {
+     "message": "Nhưng nói thế đủ rồi! Ta phải ăn mừng để ghi dấu dịp này!"
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi đã chứng tỏ mình là một pháp sư giỏi."
+    },
+    {
+     "message": "Thậm chí là một pháp sư xứng danh huyền thoại."
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Ending0",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chúc mừng ngươi đã làm được điều mà rất ít người làm nổi."
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Ending1",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đây là Phù Hiệu Huyền Thoại."
+    },
+    {
+     "message": "Đó là dấu hiệu vinh danh dành cho những ai đã vượt qua Thử Thách Hỗn Loạn."
+    },
+    {
+     "message": "Hãy giữ nó làm minh chứng cho kỹ năng và lời nhắc về thành tựu của ngươi."
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Ending2",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngoài ra, ngươi đã chứng tỏ đủ xứng đáng và năng lực để sử dụng arcana hỗn loạn."
+    },
+    {
+     "message": "Hãy nhận arcana này và cho thế giới thấy sức mạnh của một Pháp Sư Huyền Thoại."
+    }
+   ]
+  },
+  {
+   "ID": "FinalBoss-Ending3",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "FinalBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Phù hiệu cũng là chìa khóa để ngươi trở về nhà."
+    },
+    {
+     "message": "Việc ngươi tiếp xúc với phù hiệu từ thời đại của ngươi dường như đã nối hai thế giới của chúng ta."
+    },
+    {
+     "message": "Ta đã chuẩn bị một bệ dịch chuyển đặc biệt ở phía trước."
+    },
+    {
+     "message": "Ở đó ngươi có thể dùng phù hiệu để trở về thời đại của mình khi đã sẵn sàng."
+    },
+    {
+     "message": "Thật vui khi được gặp một người có kỹ năng và tài năng như ngươi."
+    }
+   ]
+  },
+  {
+   "ID": "CursedMerchant",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "CursedMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chọn cho khôn, bạn ta. Những di vật này đều có cái giá của nó."
+    },
+    {
+     "message": "Đừng để lòng tham sức mạnh trở thành nguyên nhân hủy diệt ngươi."
+    }
+   ]
+  },
+  {
+   "ID": "PinataTaunt",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Pinata",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Phá combo! Bạn phải tạo combo phép tốt hơn thế mới thắng được!"
+    },
+    {
+     "message": "Hết sao rồi! Bạn phải nhanh tay hơn thế mới làm mình nổ tung được!"
+    },
+    {
+     "message": "Hồi đầy máu! Bạn phải đánh mạnh hơn thế mới hạ được mình!"
+    },
+    {
+     "message": "Thổi bay mình bằng một combo đủ mạnh, mình sẽ tặng bạn phần thưởng!"
+    }
+   ]
+  },
+  {
+   "ID": "Doctor",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Doctor",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Tôi đang nghiên cứu tác động của việc dùng arcana lâu dài."
+    },
+    {
+     "message": "Cậu có muốn hiến một arcana cho nghiên cứu không?",
+     "showOptions": 1,
+     "confirmText": "Chắc chắn rồi",
+     "cancelText": "Không, cảm ơn"
+    },
+    {
+     "message": "Cậu có muốn hiến Huy Hiệu Sức Khỏe đó cho nghiên cứu của tôi không?",
+     "showOptions": 1,
+     "confirmText": "Vì khoa học",
+     "cancelText": "Không, cảm ơn"
+    },
+    {
+     "showOptions": 0,
+     "message": "Xin lỗi, mình không nhận mấy arcana đó được. Tìm được cái mới thì quay lại nhé!"
+    },
+    {
+     "message": "Cảm ơn bạn! Có chút quà nhỏ cho bạn đây."
+    },
+    {
+     "message": "Chúc may mắn!"
+    }
+   ]
+  },
+  {
+   "ID": "RelicCollector",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "RelicCollector",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Để mình mua di vật của bạn nhé! Cứ thả xuống đất, mình sẽ trả tiền theo giá định!"
+    },
+    {
+     "rightActive": false,
+     "message": "Cũng không tệ."
+    },
+    {
+     "message": "Món này ngon đấy."
+    },
+    {
+     "message": "Mình sẽ mua với giá cao!"
+    }
+   ]
+  },
+  {
+   "ID": "CardShuffler",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "CardShuffler",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đưa mình một arcana để xáo trộn, mình sẽ cho bạn chọn hai cái từ bộ bài của mình!"
+    },
+    {
+     "message": "Ồ? Huy Hiệu May Mắn! Mình nhận cái này thay cho arcana! Bạn thấy sao?",
+     "showOptions": 1,
+     "confirmText": "Nhận đi",
+     "cancelText": "Không hứng thú"
+    },
+    {
+     "message": "Bạn thấy sao?",
+     "showOptions": 1,
+     "confirmText": "Chơi luôn",
+     "cancelText": "Không hứng thú"
+    },
+    {
+     "showOptions": 0,
+     "message": "Xin lỗi, mình không nhận cái nào trong số đó được! Vậy thì ác quá!"
+    },
+    {
+     "message": "Mong là bạn chọn đúng!"
+    },
+    {
+     "message": "Tiếc quá, lúc này mình không đủ arcana để chơi! Để lần sau nhé!"
+    }
+   ]
+  },
+  {
+   "ID": "CardShuffler-RandomBuild",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "CardShuffler",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Cuộc sống mà không có chút bí ẩn thì còn gì vui? Xáo trộn mọi thứ cho lượt Thử Thách Hỗn Loạn tới của bạn nhé?"
+    },
+    {
+     "showOptions": 1,
+     "confirmText": "Chốt!",
+     "cancelText": "Không bất ngờ.",
+     "message": "Chỉ tốn 10 ngọc cho một bộ ngẫu nhiên thôi."
+    },
+    {
+     "showOptions": 0,
+     "message": "Xin lỗi, có vẻ bạn không đủ ngọc để bước vào cõi vô định."
+    },
+    {
+     "showOptions": 0,
+     "message": "Cảm ơn bạn! Mình sẽ xáo trộn hết khi bạn vào Thử Thách Hỗn Loạn. Bí ẩn là một nửa niềm vui!"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Air",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Cảnh đẹp quá! Hình như mình thấy hang của mình từ đây!"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-FinalBossLevel",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ở đây rợn người quá. Nhớ mang đủ di vật cần thiết nhé."
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Air",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đợt giảm giá arcana này đảm bảo thổi bay bạn!"
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-FinalBossLevel",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Cơ hội cuối để rinh một tác phẩm tuyệt vời của mình!"
+    }
+   ]
+  },
+  {
+   "ID": "LoopNpc-FinalBossLevel",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Looper",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chắc đến cuối con đường, người ta lại hay nhớ về lúc ban đầu."
+    },
+    {
+     "message": "Muốn quay về điểm xuất phát thì cần chút hỗn loạn đấy."
+    },
+    {
+     "showOptions": 1,
+     "message": "Bạn có muốn trả 25 ngọc hỗn loạn để quay về từ đầu không?",
+     "confirmText": "Quá hời",
+     "cancelText": "Haha!"
+    },
+    {
+     "showOptions": 1,
+     "message": "Phải chắc chắn nhé, vì mọi thứ có thể không màu hồng như bạn nhớ đâu.",
+     "confirmText": "Sẵn sàng",
+     "cancelText": "Thôi bỏ đi"
+    },
+    {
+     "showOptions": 0,
+     "message": "Có vẻ bạn đang thiếu ngọc rồi."
+    },
+    {
+     "showOptions": 0,
+     "message": "Giữ chặt mũ trùm nhé. Cảnh này có thể hơi quen đấy."
+    }
+   ]
+  },
+  {
+   "ID": "CursedMerchant-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "CursedMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Những di vật này sẽ khiến bạn trả giá nhiều hơn vài viên ngọc..."
+    },
+    {
+     "message": "Nhớ cẩn thận với điều mình ước."
+    }
+   ]
+  },
+  {
+   "ID": "AirBoss-Intro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "AirBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Đi đến tận đây mà gục ngã dưới áp lực thì tiếc lắm."
+    },
+    {
+     "message": "Mặc kệ gió bão, dốc hết sức ra đây!"
+    }
+   ]
+  },
+  {
+   "ID": "AirBoss-Win",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "AirBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi định ngược gió mà đi sao?"
+    },
+    {
+     "message": "Vậy thì nghỉ lấy hơi khi còn có thể, vì phía trước là những ngày giông bão."
+    }
+   ]
+  },
+  {
+   "ID": "AirBoss-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "AirBoss",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Một màn trình diễn nghẹt thở."
+    },
+    {
+     "message": "Mọi nghi ngờ về tài nghệ của ngươi đã bị gió cuốn đi hết."
+    }
+   ]
+  },
+  {
+   "ID": "Banker",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "Banker",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Còn gì tuyệt hơn một núi vàng lộng lẫy không?"
+    },
+    {
+     "message": "Giao kèo đi! Toàn bộ vàng của bạn đổi lấy toàn bộ ngọc hỗn loạn của tôi!",
+     "showOptions": 1,
+     "confirmText": "Của bạn đó",
+     "cancelText": "Không, cảm ơn"
+    },
+    {
+     "showOptions": 0,
+     "message": "Có vẻ bạn không có đủ vàng lấp lánh để tôi bõ công."
+    },
+    {
+     "message": "Chuẩn như vàng! Lần sau làm tiếp nhé!"
+    }
+   ]
+  },
+  {
+   "ID": "BossRushNpc-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "BossRushNpc",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Mời bạn tham dự một đợt Thử Thách Hỗn Loạn đặc biệt."
+    },
+    {
+     "message": "Xin lưu ý: bạn không thể mang theo di vật bị nguyền hay vàng vào đó."
+    },
+    {
+     "showOptions": 1,
+     "message": "Bạn có muốn trả 10 ngọc hỗn loạn để tham gia không?",
+     "confirmText": "Đi thôi!",
+     "cancelText": "Không, cảm ơn"
+    },
+    {
+     "showOptions": 0,
+     "message": "Tiếc là bạn không đủ ngọc. Hãy nhớ rằng vinh dự luôn có giá của nó."
+    },
+    {
+     "showOptions": 0,
+     "message": "Được thôi. Khi sẵn sàng, mời bạn vào cổng dịch chuyển bên cạnh."
+    }
+   ]
+  },
+  {
+   "ID": "DifficultyNpc-Hub",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "DifficultyNpc",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Này, bạn kia! Ánh mắt bạn cho thấy bạn đang tìm một thử thách thực sự!"
+    },
+    {
+     "message": "Mình biết một lối qua Thử Thách Hỗn Loạn có thể thử thách cả những pháp sư vĩ đại nhất!"
+    },
+    {
+     "showOptions": 1,
+     "message": "Thế nào? Chỉ tốn 10 ngọc để thử sức thật sự của bạn thôi!",
+     "confirmText": "Đi thôi!",
+     "cancelText": "Mình chưa sẵn sàng"
+    },
+    {
+     "showOptions": 0,
+     "message": "Tiếc ghê. Có vẻ bạn không đủ ngọc."
+    },
+    {
+     "showOptions": 0,
+     "message": "Mình thích tinh thần táo bạo của bạn! Sẵn sàng thì dùng cổng dịch chuyển bên cạnh nhé!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Default",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageDefault",
+     "message": "PvP thuần túy!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Fire",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageFire",
+     "message": "Gây gấp đôi sát thương!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Ice",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageIce",
+     "message": "Tuyệt chiêu nạp ở trung tâm!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Air",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageAir",
+     "message": "Giảm thời gian hồi và di chuyển nhanh hơn!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Earth",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageEarth",
+     "message": "Giảm thời gian choáng!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Lightning",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageLightning",
+     "message": "Arcana xuất hiện đã được cường hóa!"
+    }
+   ]
+  },
+  {
+   "ID": "PvP-Statue-Chaos",
+   "messages": [
+    {
+     "leftSpeakerID": "PvPStageChaos",
+     "message": "Kẻ địch xuất hiện liên tục!"
+    }
+   ]
+  },
+  {
+   "ID": "LightningBoss-Intro",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "LightningBossA",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi mà đi được đến đây thì thật chấn động!"
+    },
+    {
+     "leftSpeakerID": "LightningBossB",
+     "message": "Nhưng bọn ta ở đây để bảo đảm ngươi phải xuống đất."
+    }
+   ]
+  },
+  {
+   "ID": "LightningBoss-Win",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "LightningBossA",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Bọn ta không ngờ ngươi chống cự dữ vậy!"
+    },
+    {
+     "leftSpeakerID": "LightningBossB",
+     "message": "Nhưng ngươi đúng là biết cách đẩy mọi thứ lên cao trào!"
+    }
+   ]
+  },
+  {
+   "ID": "LightningBossA-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "LightningBossA",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Thật là một cuộc phiêu lưu điện giật!"
+    }
+   ]
+  },
+  {
+   "ID": "LightningBossB-Ending",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "LightningBossB",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Ngươi đã thực sự phát huy hết tiềm năng."
+    }
+   ]
+  },
+  {
+   "ID": "SpellMerchant-Lightning",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "SpellMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Có món nào làm bạn nổi hứng không?"
+    }
+   ]
+  },
+  {
+   "ID": "ItemMerchant-Lightning",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "ItemMerchant",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chỗ này lúc nào cũng làm mình run bần bật!"
+    }
+   ]
+  },
+  {
+   "ID": "LoadoutNpc-PlayerRoomTutorial",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "LoadoutNpc",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Chào bạn! Mình là Cammy, mình ở đây để giúp bạn ghi nhớ những bộ di vật, arcana và trang phục yêu thích!"
+    },
+    {
+     "message": "Chụp nhanh một tấm ngay bây giờ để lưu lại khoảnh khắc này nhé?"
+    }
+   ]
+  },
+  {
+   "ID": "LoadoutNpc-PlayerRoom",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "LoadoutNpc",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Mình mê diện mạo hôm nay của bạn quá! Chụp một tấm để nhớ nhé!"
+    },
+    {
+     "message": "Hồi tưởng quá khứ thì hay đấy, nhưng đừng quên mục tiêu của bạn nhé!"
+    },
+    {
+     "message": "Này! Muốn xem lại vài diện mạo trước đây của bạn không?"
+    }
+   ]
+  },
+  {
+   "ID": "JukeboxNpc-PlayerRoom",
+   "messages": [
+    {
+     "leftActive": true,
+     "leftSpeakerID": "JukeboxNpc",
+     "rightActive": true,
+     "rightSpeakerID": "Player",
+     "message": "Này này! Mình đổi gió một chút nhé?"
+    },
+    {
+     "message": "Cùng chìm vào vài bản jazz êm ái nào!",
+     "showOptions": 1,
+     "confirmText": "Quẩy thôi!",
+     "cancelText": "Để sau"
+    },
+    {
+     "message": "Một bản piano solo nhẹ nhàng thì sao nhỉ?",
+     "showOptions": 1,
+     "confirmText": "Nghe được đó!",
+     "cancelText": "Mình bỏ qua"
+    },
+    {
+     "message": "Nhạc kinh điển thì không bao giờ sai!",
+     "showOptions": 1,
+     "confirmText": "Chuẩn rồi!",
+     "cancelText": "Thôi"
+    },
+    {
+     "message": "Bắt đầu nào!",
+     "showOptions": 0
+    }
+   ]
+  }
+ ]
+}

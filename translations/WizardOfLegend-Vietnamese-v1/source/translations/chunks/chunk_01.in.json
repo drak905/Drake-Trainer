@@ -1,0 +1,1274 @@
+[
+ {
+  "id": 231,
+  "ctx": "skillsinfo Berserk.displayName",
+  "en": "Fuelled Berserk",
+  "phase": "A"
+ },
+ {
+  "id": 234,
+  "ctx": "skillsinfo UseCircleBurner.displayName",
+  "en": "Searing Crown",
+  "phase": "A"
+ },
+ {
+  "id": 237,
+  "ctx": "skillsinfo UseRisingDragon.displayName",
+  "en": "Heroic Blaze",
+  "phase": "A"
+ },
+ {
+  "id": 240,
+  "ctx": "skillsinfo UseFlameLeap.displayName",
+  "en": "Blazing Vault",
+  "phase": "A"
+ },
+ {
+  "id": 243,
+  "ctx": "skillsinfo UseExplosiveCharge.displayName",
+  "en": "Explosive Charge",
+  "phase": "A"
+ },
+ {
+  "id": 246,
+  "ctx": "skillsinfo UseFlamePunch.displayName",
+  "en": "Burn Cycle",
+  "phase": "A"
+ },
+ {
+  "id": 249,
+  "ctx": "skillsinfo UseFlameWolf.displayName",
+  "en": "Inferno Cannon",
+  "phase": "A"
+ },
+ {
+  "id": 252,
+  "ctx": "skillsinfo UseFlameSwirl.displayName",
+  "en": "Blazing Lariat",
+  "phase": "A"
+ },
+ {
+  "id": 255,
+  "ctx": "skillsinfo UseBlazingBlitz.displayName",
+  "en": "Blazing Blitz",
+  "phase": "A"
+ },
+ {
+  "id": 258,
+  "ctx": "skillsinfo UseBlazingCombo.displayName",
+  "en": "Blazing Onslaught",
+  "phase": "A"
+ },
+ {
+  "id": 261,
+  "ctx": "skillsinfo UseFireBlast.displayName",
+  "en": "Flame Breath",
+  "phase": "A"
+ },
+ {
+  "id": 264,
+  "ctx": "skillsinfo SummonHomingMissiles.displayName",
+  "en": "Homing Flares",
+  "phase": "A"
+ },
+ {
+  "id": 267,
+  "ctx": "skillsinfo UseFlameReturner.displayName",
+  "en": "Tracer Barrage",
+  "phase": "A"
+ },
+ {
+  "id": 270,
+  "ctx": "skillsinfo ShootFireArc.displayName",
+  "en": "Dragon Arc",
+  "phase": "A"
+ },
+ {
+  "id": 273,
+  "ctx": "skillsinfo ShootFireball.displayName",
+  "en": "Exploding Fireball",
+  "phase": "A"
+ },
+ {
+  "id": 276,
+  "ctx": "skillsinfo UseFlakField.displayName",
+  "en": "Fractal Flare",
+  "phase": "A"
+ },
+ {
+  "id": 279,
+  "ctx": "skillsinfo UseFlameSlash.displayName",
+  "en": "Flame Cleaver",
+  "phase": "A"
+ },
+ {
+  "id": 282,
+  "ctx": "skillsinfo UseFlameBuster.displayName",
+  "en": "Flame Fusion",
+  "phase": "A"
+ },
+ {
+  "id": 285,
+  "ctx": "skillsinfo UseVacuumFlame.displayName",
+  "en": "Raging Inferno",
+  "phase": "A"
+ },
+ {
+  "id": 288,
+  "ctx": "skillsinfo UseFireBeam.displayName",
+  "en": "Inferno Beam",
+  "phase": "A"
+ },
+ {
+  "id": 291,
+  "ctx": "skillsinfo UseCombustionWave.displayName",
+  "en": "Ignition Drive",
+  "phase": "A"
+ },
+ {
+  "id": 294,
+  "ctx": "skillsinfo SummonFireWall.displayName",
+  "en": "Fire Wall",
+  "phase": "A"
+ },
+ {
+  "id": 297,
+  "ctx": "skillsinfo UseFireBombard.displayName",
+  "en": "Erupting Cannonade",
+  "phase": "A"
+ },
+ {
+  "id": 300,
+  "ctx": "skillsinfo SummonMeteorStrike.displayName",
+  "en": "Crashing Meteor",
+  "phase": "A"
+ },
+ {
+  "id": 303,
+  "ctx": "skillsinfo UseFlameTrap.displayName",
+  "en": "Engulfing Fissure",
+  "phase": "A"
+ },
+ {
+  "id": 306,
+  "ctx": "skillsinfo UseFlameSeekers.displayName",
+  "en": "Flame Seekers",
+  "phase": "A"
+ },
+ {
+  "id": 309,
+  "ctx": "skillsinfo UseFireMinion.displayName",
+  "en": "Rapid Fire Agent",
+  "phase": "A"
+ },
+ {
+  "id": 312,
+  "ctx": "skillsinfo UseFireWard.displayName",
+  "en": "Ward of Flames",
+  "phase": "A"
+ },
+ {
+  "id": 315,
+  "ctx": "skillsinfo WindSlashBasic.displayName",
+  "en": "Wind Slash (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 318,
+  "ctx": "skillsinfo UseAirStreakBasic.displayName",
+  "en": "Severing Slash (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 321,
+  "ctx": "skillsinfo AirSpinBasic.displayName",
+  "en": "Air Spinner (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 324,
+  "ctx": "skillsinfo AirDartBasic.displayName",
+  "en": "Perforating Jet (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 327,
+  "ctx": "skillsinfo Dash.displayName",
+  "en": "Air Burst (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 330,
+  "ctx": "skillsinfo AirChannelDash.displayName",
+  "en": "Wind Salvo (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 333,
+  "ctx": "skillsinfo SlicingFieldDash.displayName",
+  "en": "Razor Burst (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 336,
+  "ctx": "skillsinfo AirTrapDash.displayName",
+  "en": "Vortex Trap (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 339,
+  "ctx": "skillsinfo UseWindDefense.displayName",
+  "en": "Evading Zephyr",
+  "phase": "A"
+ },
+ {
+  "id": 342,
+  "ctx": "skillsinfo SummonTumbleFist.displayName",
+  "en": "Spiraling Typhoon",
+  "phase": "A"
+ },
+ {
+  "id": 345,
+  "ctx": "skillsinfo UseAeroRipple.displayName",
+  "en": "Fading Petal",
+  "phase": "A"
+ },
+ {
+  "id": 348,
+  "ctx": "skillsinfo UseDragonBreath.displayName",
+  "en": "Dragon Blast",
+  "phase": "A"
+ },
+ {
+  "id": 351,
+  "ctx": "skillsinfo SummonTornado.displayName",
+  "en": "Whirling Tornado",
+  "phase": "A"
+ },
+ {
+  "id": 354,
+  "ctx": "skillsinfo UseBabylonScales.displayName",
+  "en": "Scales of Babylon",
+  "phase": "A"
+ },
+ {
+  "id": 357,
+  "ctx": "skillsinfo UseWindSlam.displayName",
+  "en": "Airborne Slam",
+  "phase": "A"
+ },
+ {
+  "id": 360,
+  "ctx": "skillsinfo UseHeroicLeap.displayName",
+  "en": "Heroic Leap",
+  "phase": "A"
+ },
+ {
+  "id": 363,
+  "ctx": "skillsinfo UseWhirlwind.displayName",
+  "en": "Tearing Whirlwind",
+  "phase": "A"
+ },
+ {
+  "id": 366,
+  "ctx": "skillsinfo UseSlicingBarrage.displayName",
+  "en": "Shearing Chain",
+  "phase": "A"
+ },
+ {
+  "id": 369,
+  "ctx": "skillsinfo UseTornadoKick.displayName",
+  "en": "Rushing Typhoon",
+  "phase": "A"
+ },
+ {
+  "id": 372,
+  "ctx": "skillsinfo UseVortexWave.displayName",
+  "en": "Gale-force Alignment",
+  "phase": "A"
+ },
+ {
+  "id": 375,
+  "ctx": "skillsinfo ShootArrow.displayName",
+  "en": "Wind Flurry",
+  "phase": "A"
+ },
+ {
+  "id": 378,
+  "ctx": "skillsinfo ShootVacuumShot.displayName",
+  "en": "Storm Draft",
+  "phase": "A"
+ },
+ {
+  "id": 381,
+  "ctx": "skillsinfo SwordThrow.displayName",
+  "en": "Cyclone Boomerang",
+  "phase": "A"
+ },
+ {
+  "id": 384,
+  "ctx": "skillsinfo UseMindControlCloud.displayName",
+  "en": "Mentis Imperium",
+  "phase": "A"
+ },
+ {
+  "id": 387,
+  "ctx": "skillsinfo UseWindFalcon.displayName",
+  "en": "Blurring Falconry",
+  "phase": "A"
+ },
+ {
+  "id": 390,
+  "ctx": "skillsinfo UseTwister.displayName",
+  "en": "Breaking Twister",
+  "phase": "A"
+ },
+ {
+  "id": 393,
+  "ctx": "skillsinfo UseWindBall.displayName",
+  "en": "Furious Tempest",
+  "phase": "A"
+ },
+ {
+  "id": 395,
+  "ctx": "skillsinfo MultiShot.displayName",
+  "en": "Gust Volley",
+  "phase": "A"
+ },
+ {
+  "id": 398,
+  "ctx": "skillsinfo UseAirWave.displayName",
+  "en": "Mach Stunner",
+  "phase": "A"
+ },
+ {
+  "id": 401,
+  "ctx": "skillsinfo UseWindSeekers.displayName",
+  "en": "Vacuum Seekers",
+  "phase": "A"
+ },
+ {
+  "id": 404,
+  "ctx": "skillsinfo UseWindMinion.displayName",
+  "en": "Whirling Wind Agent",
+  "phase": "A"
+ },
+ {
+  "id": 407,
+  "ctx": "skillsinfo UseWindWard.displayName",
+  "en": "Ward of Winds",
+  "phase": "A"
+ },
+ {
+  "id": 410,
+  "ctx": "skillsinfo EarthSpikeBasic.displayName",
+  "en": "Earth Knuckles (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 413,
+  "ctx": "skillsinfo VineWhipBasic.displayName",
+  "en": "Bladed Vine (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 416,
+  "ctx": "skillsinfo UseEarthAxeBasic.displayName",
+  "en": "Obsidian Splitter (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 419,
+  "ctx": "skillsinfo UseRockThrowBasic.displayName",
+  "en": "Stone Shot (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 422,
+  "ctx": "skillsinfo EarthDash.displayName",
+  "en": "Spike Track (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 425,
+  "ctx": "skillsinfo VineDash.displayName",
+  "en": "Tunneling Drive (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 428,
+  "ctx": "skillsinfo PoisonDash.displayName",
+  "en": "Toxic Trap (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 431,
+  "ctx": "skillsinfo VinePullDash.displayName",
+  "en": "Entangling Vines (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 434,
+  "ctx": "skillsinfo UseEarthEnhance.displayName",
+  "en": "Magnetic Follow-up",
+  "phase": "A"
+ },
+ {
+  "id": 437,
+  "ctx": "skillsinfo UseShatterStone.displayName",
+  "en": "Shattering Strike",
+  "phase": "A"
+ },
+ {
+  "id": 440,
+  "ctx": "skillsinfo UseEarthRebound.displayName",
+  "en": "Fadeaway Rhythm",
+  "phase": "A"
+ },
+ {
+  "id": 443,
+  "ctx": "skillsinfo StalwartDefenders.displayName",
+  "en": "Stalwart Defenders",
+  "phase": "A"
+ },
+ {
+  "id": 446,
+  "ctx": "skillsinfo SummonBoulderShield.displayName",
+  "en": "Earthen Aegis",
+  "phase": "A"
+ },
+ {
+  "id": 449,
+  "ctx": "skillsinfo UseSpikeRing.displayName",
+  "en": "Terra Ring",
+  "phase": "A"
+ },
+ {
+  "id": 452,
+  "ctx": "skillsinfo UseGraspingEarth.displayName",
+  "en": "Grasping Earth",
+  "phase": "A"
+ },
+ {
+  "id": 455,
+  "ctx": "skillsinfo UseHammerThrow.displayName",
+  "en": "Hammer of Atlas",
+  "phase": "A"
+ },
+ {
+  "id": 458,
+  "ctx": "skillsinfo UseEarthJump.displayName",
+  "en": "Seismic Entry",
+  "phase": "A"
+ },
+ {
+  "id": 461,
+  "ctx": "skillsinfo UseEarthDrill.displayName",
+  "en": "Tectonic Drill",
+  "phase": "A"
+ },
+ {
+  "id": 464,
+  "ctx": "skillsinfo UseShieldCharge.displayName",
+  "en": "Aegis Charge",
+  "phase": "A"
+ },
+ {
+  "id": 467,
+  "ctx": "skillsinfo UseWhirlingAxe.displayName",
+  "en": "Rock-solid Tomahawk",
+  "phase": "A"
+ },
+ {
+  "id": 470,
+  "ctx": "skillsinfo UseThrowBoulder.displayName",
+  "en": "Knockout Boulder",
+  "phase": "A"
+ },
+ {
+  "id": 473,
+  "ctx": "skillsinfo UsePoisonBolas.displayName",
+  "en": "Toxic Bolas",
+  "phase": "A"
+ },
+ {
+  "id": 476,
+  "ctx": "skillsinfo UseEarthCascade.displayName",
+  "en": "Obsidian Cascade",
+  "phase": "A"
+ },
+ {
+  "id": 479,
+  "ctx": "skillsinfo UseEarthWheel.displayName",
+  "en": "Rock n' Roll",
+  "phase": "A"
+ },
+ {
+  "id": 482,
+  "ctx": "skillsinfo UseDragonStomp.displayName",
+  "en": "Dragon Dive",
+  "phase": "A"
+ },
+ {
+  "id": 485,
+  "ctx": "skillsinfo SummonChurningEarth.displayName",
+  "en": "Rippling Rupture",
+  "phase": "A"
+ },
+ {
+  "id": 488,
+  "ctx": "skillsinfo UseEarthAxe.displayName",
+  "en": "Earthquake Axe",
+  "phase": "A"
+ },
+ {
+  "id": 491,
+  "ctx": "skillsinfo UseVineWave.displayName",
+  "en": "Embracing Vines",
+  "phase": "A"
+ },
+ {
+  "id": 494,
+  "ctx": "skillsinfo UsePlantBarrage.displayName",
+  "en": "Prickly Ballet",
+  "phase": "A"
+ },
+ {
+  "id": 497,
+  "ctx": "skillsinfo UseEarthSeekers.displayName",
+  "en": "Stone Seekers",
+  "phase": "A"
+ },
+ {
+  "id": 500,
+  "ctx": "skillsinfo UseEarthMinion.displayName",
+  "en": "Earth Stomp Agent",
+  "phase": "A"
+ },
+ {
+  "id": 503,
+  "ctx": "skillsinfo UseEarthWard.displayName",
+  "en": "Ward of Stones",
+  "phase": "A"
+ },
+ {
+  "id": 506,
+  "ctx": "skillsinfo ShockTouchBasic.displayName",
+  "en": "Spark Contact (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 509,
+  "ctx": "skillsinfo UseLightningFistBasic.displayName",
+  "en": "Radiant Blast (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 512,
+  "ctx": "skillsinfo BoltRailBasic.displayName",
+  "en": "Bolt Rail (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 515,
+  "ctx": "skillsinfo ThunderOrbBasic.displayName",
+  "en": "Volt Disc (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 518,
+  "ctx": "skillsinfo ThunderDash.displayName",
+  "en": "Thunder Line (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 521,
+  "ctx": "skillsinfo LightningShadowDash.displayName",
+  "en": "Volt Tracer (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 524,
+  "ctx": "skillsinfo LightningDash.displayName",
+  "en": "Shock Line (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 527,
+  "ctx": "skillsinfo ChainedDash.displayName",
+  "en": "Circuit Line (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 530,
+  "ctx": "skillsinfo UseElectricAura.displayName",
+  "en": "Lightning Aspect",
+  "phase": "A"
+ },
+ {
+  "id": 533,
+  "ctx": "skillsinfo UseLightningFist.displayName",
+  "en": "Arc Sphere",
+  "phase": "A"
+ },
+ {
+  "id": 536,
+  "ctx": "skillsinfo UseMagSphere.displayName",
+  "en": "Magsphere",
+  "phase": "A"
+ },
+ {
+  "id": 539,
+  "ctx": "skillsinfo UseShockNova.displayName",
+  "en": "Shock Nova",
+  "phase": "A"
+ },
+ {
+  "id": 542,
+  "ctx": "skillsinfo UseThunderDrop.displayName",
+  "en": "Thunder Drop",
+  "phase": "A"
+ },
+ {
+  "id": 545,
+  "ctx": "skillsinfo UsePiercingShock.displayName",
+  "en": "Voltaic Needle",
+  "phase": "A"
+ },
+ {
+  "id": 548,
+  "ctx": "skillsinfo TeleStrike.displayName",
+  "en": "Shock Assault",
+  "phase": "A"
+ },
+ {
+  "id": 551,
+  "ctx": "skillsinfo UseVoltSplinter.displayName",
+  "en": "Volt Pinball",
+  "phase": "A"
+ },
+ {
+  "id": 554,
+  "ctx": "skillsinfo UseShockLace.displayName",
+  "en": "Laced Lightning",
+  "phase": "A"
+ },
+ {
+  "id": 557,
+  "ctx": "skillsinfo UseLightningShuriken.displayName",
+  "en": "Star Bolt",
+  "phase": "A"
+ },
+ {
+  "id": 560,
+  "ctx": "skillsinfo UseLightningXStrike.displayName",
+  "en": "Magnetic Breakers",
+  "phase": "A"
+ },
+ {
+  "id": 563,
+  "ctx": "skillsinfo UseCurrentBurst.displayName",
+  "en": "Deferred Dynamo",
+  "phase": "A"
+ },
+ {
+  "id": 566,
+  "ctx": "skillsinfo UseShockSpear.displayName",
+  "en": "Bouncing Surge",
+  "phase": "A"
+ },
+ {
+  "id": 569,
+  "ctx": "skillsinfo ShootBallLightning.displayName",
+  "en": "Ball Lightning",
+  "phase": "A"
+ },
+ {
+  "id": 571,
+  "ctx": "skillsinfo ShootBoltClaymore.displayName",
+  "en": "Bolt Claymore",
+  "phase": "A"
+ },
+ {
+  "id": 574,
+  "ctx": "skillsinfo UseThunderFan.displayName",
+  "en": "Spark Array",
+  "phase": "A"
+ },
+ {
+  "id": 577,
+  "ctx": "skillsinfo SummonThunderWave.displayName",
+  "en": "Thundering Chain",
+  "phase": "A"
+ },
+ {
+  "id": 580,
+  "ctx": "skillsinfo UseIonSpike.displayName",
+  "en": "Ion Spike",
+  "phase": "A"
+ },
+ {
+  "id": 583,
+  "ctx": "skillsinfo UseThunderAnchor.displayName",
+  "en": "Surge Anchor",
+  "phase": "A"
+ },
+ {
+  "id": 586,
+  "ctx": "skillsinfo UseShockLine.displayName",
+  "en": "Shock Wire",
+  "phase": "A"
+ },
+ {
+  "id": 589,
+  "ctx": "skillsinfo UseShockDragon.displayName",
+  "en": "Dragon Circuit",
+  "phase": "A"
+ },
+ {
+  "id": 592,
+  "ctx": "skillsinfo UseThunderSeekers.displayName",
+  "en": "Thunder Seekers",
+  "phase": "A"
+ },
+ {
+  "id": 595,
+  "ctx": "skillsinfo UseLightningMinion.displayName",
+  "en": "Line Shock Agent",
+  "phase": "A"
+ },
+ {
+  "id": 598,
+  "ctx": "skillsinfo UseLightningWard.displayName",
+  "en": "Ward of Lightning",
+  "phase": "A"
+ },
+ {
+  "id": 601,
+  "ctx": "skillsinfo IceDaggerBasic.displayName",
+  "en": "Ice Dagger (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 604,
+  "ctx": "skillsinfo AquaCrestBasic.displayName",
+  "en": "Rip Tide (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 607,
+  "ctx": "skillsinfo UseIceChargeSwordBasic.displayName",
+  "en": "Frost Blade (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 610,
+  "ctx": "skillsinfo WaterArcBasic.displayName",
+  "en": "Aqua Arc (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 613,
+  "ctx": "skillsinfo WaterDash.displayName",
+  "en": "Wave Front (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 616,
+  "ctx": "skillsinfo IceDash.displayName",
+  "en": "Frost Feint (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 619,
+  "ctx": "skillsinfo BubbleDash.displayName",
+  "en": "Bubble Blast (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 622,
+  "ctx": "skillsinfo FrostWingDash.displayName",
+  "en": "Frost Wing (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 625,
+  "ctx": "skillsinfo UseAquaCooling.displayName",
+  "en": "Calming Flow",
+  "phase": "A"
+ },
+ {
+  "id": 628,
+  "ctx": "skillsinfo UseCreepingTendril.displayName",
+  "en": "Creeping Tendrils",
+  "phase": "A"
+ },
+ {
+  "id": 631,
+  "ctx": "skillsinfo UseWaterBlast.displayName",
+  "en": "Tidal Blast",
+  "phase": "A"
+ },
+ {
+  "id": 634,
+  "ctx": "skillsinfo UseAquaBlitz.displayName",
+  "en": "Cascading Blitz",
+  "phase": "A"
+ },
+ {
+  "id": 637,
+  "ctx": "skillsinfo CircleStrike.displayName",
+  "en": "Aqua Vortex",
+  "phase": "A"
+ },
+ {
+  "id": 640,
+  "ctx": "skillsinfo SummonSwordStorm.displayName",
+  "en": "Cardice Prime",
+  "phase": "A"
+ },
+ {
+  "id": 643,
+  "ctx": "skillsinfo UseIceChakram.displayName",
+  "en": "Snowflake Chakrams",
+  "phase": "A"
+ },
+ {
+  "id": 646,
+  "ctx": "skillsinfo UseWaterSlam.displayName",
+  "en": "Binary Splashdown",
+  "phase": "A"
+ },
+ {
+  "id": 649,
+  "ctx": "skillsinfo FreezingLunge.displayName",
+  "en": "Glacial Cross",
+  "phase": "A"
+ },
+ {
+  "id": 652,
+  "ctx": "skillsinfo UseIceBoomerang.displayName",
+  "en": "Frost Scimitar",
+  "phase": "A"
+ },
+ {
+  "id": 655,
+  "ctx": "skillsinfo UseAquaPrison.displayName",
+  "en": "Water Prison",
+  "phase": "A"
+ },
+ {
+  "id": 658,
+  "ctx": "skillsinfo UseWaterBounce.displayName",
+  "en": "Bouncing Bubble",
+  "phase": "A"
+ },
+ {
+  "id": 661,
+  "ctx": "skillsinfo ThrowIceLance.displayName",
+  "en": "Ice Spear",
+  "phase": "A"
+ },
+ {
+  "id": 664,
+  "ctx": "skillsinfo UseWaterBall.displayName",
+  "en": "Aqua Breaker",
+  "phase": "A"
+ },
+ {
+  "id": 666,
+  "ctx": "skillsinfo SummonBubbleBarrage.displayName",
+  "en": "Bubble Barrage",
+  "phase": "A"
+ },
+ {
+  "id": 669,
+  "ctx": "skillsinfo UseFrostFan.displayName",
+  "en": "Frost Fan",
+  "phase": "A"
+ },
+ {
+  "id": 672,
+  "ctx": "skillsinfo SummonIceWave.displayName",
+  "en": "Rebounding Icicles",
+  "phase": "A"
+ },
+ {
+  "id": 675,
+  "ctx": "skillsinfo UseAquaBeam.displayName",
+  "en": "Aqua Beam",
+  "phase": "A"
+ },
+ {
+  "id": 678,
+  "ctx": "skillsinfo SummonBlizzard.displayName",
+  "en": "Perfect Storm",
+  "phase": "A"
+ },
+ {
+  "id": 681,
+  "ctx": "skillsinfo SummonShark.displayName",
+  "en": "Frozen Bait",
+  "phase": "A"
+ },
+ {
+  "id": 684,
+  "ctx": "skillsinfo UseAquaDragon.displayName",
+  "en": "Dragon Surge",
+  "phase": "A"
+ },
+ {
+  "id": 687,
+  "ctx": "skillsinfo SummonIceSeekers.displayName",
+  "en": "Ice Seekers",
+  "phase": "A"
+ },
+ {
+  "id": 690,
+  "ctx": "skillsinfo UseWaterMinion.displayName",
+  "en": "Water Pulse Agent",
+  "phase": "A"
+ },
+ {
+  "id": 693,
+  "ctx": "skillsinfo UseWaterWard.displayName",
+  "en": "Ward of Frost",
+  "phase": "A"
+ },
+ {
+  "id": 696,
+  "ctx": "skillsinfo UseChaosScytheBasic.displayName",
+  "en": "Chaos Reaper (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 698,
+  "ctx": "skillsinfo UseChaosBasic.displayName",
+  "en": "Chaos Crusher (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 700,
+  "ctx": "skillsinfo ChaosDash.displayName",
+  "en": "Chaotic Rift (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 702,
+  "ctx": "skillsinfo ChaosCloneDash.displayName",
+  "en": "Chaotic Echoes (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 704,
+  "ctx": "skillsinfo UseVoidShift.displayName",
+  "en": "Arcane Intervention",
+  "phase": "A"
+ },
+ {
+  "id": 706,
+  "ctx": "skillsinfo UseMortalCoil.displayName",
+  "en": "Mortal Coil",
+  "phase": "A"
+ },
+ {
+  "id": 708,
+  "ctx": "skillsinfo UseChaosBall.displayName",
+  "en": "Chaotic Buster",
+  "phase": "A"
+ },
+ {
+  "id": 710,
+  "ctx": "skillsinfo UseChaosBeam.displayName",
+  "en": "Distortion Beam",
+  "phase": "A"
+ },
+ {
+  "id": 712,
+  "ctx": "skillsinfo UseChaosSwordSummon.displayName",
+  "en": "Mark of Discord",
+  "phase": "A"
+ },
+ {
+  "id": 714,
+  "ctx": "skillsinfo UseChaosSwordStorm.displayName",
+  "en": "Piercing Void",
+  "phase": "A"
+ },
+ {
+  "id": 716,
+  "ctx": "skillsinfo UseChaosCluster.displayName",
+  "en": "Null Parade",
+  "phase": "A"
+ },
+ {
+  "id": 718,
+  "ctx": "skillsinfo UsePhantomKnights.displayName",
+  "en": "Phantom Brigade",
+  "phase": "A"
+ },
+ {
+  "id": 720,
+  "ctx": "skillsinfo UseChaosMinion.displayName",
+  "en": "Null Flash Agent",
+  "phase": "A"
+ },
+ {
+  "id": 722,
+  "ctx": "skillsinfo UseChaosEraser.displayName",
+  "en": "Absolute Finale",
+  "phase": "A"
+ },
+ {
+  "id": 724,
+  "ctx": "skillsinfo UseChaosLunge.displayName",
+  "en": "Gravity Onslaught",
+  "phase": "A"
+ },
+ {
+  "id": 726,
+  "ctx": "skillsinfo UseDragonGrade.displayName",
+  "en": "Dragon Fall",
+  "phase": "A"
+ },
+ {
+  "id": 728,
+  "ctx": "skillsinfo UsePhantomLancers.displayName",
+  "en": "Phantom Squadron",
+  "phase": "A"
+ },
+ {
+  "id": 730,
+  "ctx": "skillsinfo UseChaosWard.displayName",
+  "en": "Ward of Chaos",
+  "phase": "A"
+ },
+ {
+  "id": 732,
+  "ctx": "skillsinfo UseAeroRing.displayName",
+  "en": "Vortex Veil",
+  "phase": "A"
+ },
+ {
+  "id": 735,
+  "ctx": "skillsinfo UseAirSentry.displayName",
+  "en": "Wind Sentry",
+  "phase": "A"
+ },
+ {
+  "id": 738,
+  "ctx": "skillsinfo UseVortexOrbital.displayName",
+  "en": "Storm Entourage",
+  "phase": "A"
+ },
+ {
+  "id": 741,
+  "ctx": "skillsinfo UseSonicBoom.displayName",
+  "en": "Sonic Breaker",
+  "phase": "A"
+ },
+ {
+  "id": 744,
+  "ctx": "skillsinfo UseEarthBoomerang.displayName",
+  "en": "Razor Petals",
+  "phase": "A"
+ },
+ {
+  "id": 747,
+  "ctx": "skillsinfo UseExplodingBoulder.displayName",
+  "en": "Violent Thornstorm",
+  "phase": "A"
+ },
+ {
+  "id": 749,
+  "ctx": "skillsinfo UseVineJump.displayName",
+  "en": "Soaring Ivy",
+  "phase": "A"
+ },
+ {
+  "id": 752,
+  "ctx": "skillsinfo UseDrillFan.displayName",
+  "en": "Spiral Rumblers",
+  "phase": "A"
+ },
+ {
+  "id": 754,
+  "ctx": "skillsinfo UseShockVolley.displayName",
+  "en": "Dynamic Disarray",
+  "phase": "A"
+ },
+ {
+  "id": 757,
+  "ctx": "skillsinfo UseShockBoomerang.displayName",
+  "en": "Twin Turbines",
+  "phase": "A"
+ },
+ {
+  "id": 760,
+  "ctx": "skillsinfo UseLightningSword.displayName",
+  "en": "Radiant Beat",
+  "phase": "A"
+ },
+ {
+  "id": 763,
+  "ctx": "skillsinfo UseShockWhip.displayName",
+  "en": "Radiant Knockout",
+  "phase": "A"
+ },
+ {
+  "id": 766,
+  "ctx": "skillsinfo UseFrostBlock.displayName",
+  "en": "Permafrost Bulwark",
+  "phase": "A"
+ },
+ {
+  "id": 769,
+  "ctx": "skillsinfo UseFrostSwing.displayName",
+  "en": "Crystalline Balestra",
+  "phase": "A"
+ },
+ {
+  "id": 772,
+  "ctx": "skillsinfo UseWhirlpool.displayName",
+  "en": "Heroic Maelstrom",
+  "phase": "A"
+ },
+ {
+  "id": 775,
+  "ctx": "skillsinfo UseFrostSurf.displayName",
+  "en": "Glacial Getaway",
+  "phase": "A"
+ },
+ {
+  "id": 778,
+  "ctx": "skillsinfo UsePhantomRoguesBasic.displayName",
+  "en": "Phantom Division (Basic)",
+  "phase": "A"
+ },
+ {
+  "id": 780,
+  "ctx": "skillsinfo PhantomMageDash.displayName",
+  "en": "Phantom Order (Dash)",
+  "phase": "A"
+ },
+ {
+  "id": 782,
+  "ctx": "skillsinfo UsePhantomArchers.displayName",
+  "en": "Phantom Company",
+  "phase": "A"
+ },
+ {
+  "id": 784,
+  "ctx": "skillsinfo UsePhantomSummoners.displayName",
+  "en": "Phantom Guild",
+  "phase": "A"
+ },
+ {
+  "id": 786,
+  "ctx": "skillsinfo UseChaosWeapons.displayName",
+  "en": "Quantum Edge",
+  "phase": "A"
+ },
+ {
+  "id": 788,
+  "ctx": "skillsinfo UseChaosDrop.displayName",
+  "en": "Astral Dissonance",
+  "phase": "A"
+ },
+ {
+  "id": 790,
+  "ctx": "itemsinfo HealingPotion.displayName",
+  "en": "Healing Potion",
+  "phase": "A"
+ },
+ {
+  "id": 792,
+  "ctx": "itemsinfo DamageUp.displayName",
+  "en": "Amulet of Sundering",
+  "phase": "A"
+ },
+ {
+  "id": 794,
+  "ctx": "itemsinfo DamageUpAtMaxHealth.displayName",
+  "en": "Idealist's Vest",
+  "phase": "A"
+ },
+ {
+  "id": 796,
+  "ctx": "itemsinfo DamageUpAtLowHealth.displayName",
+  "en": "Berserker's Helm",
+  "phase": "A"
+ },
+ {
+  "id": 798,
+  "ctx": "itemsinfo DamageUpWhenHurt.displayName",
+  "en": "Berserker's Axe",
+  "phase": "A"
+ },
+ {
+  "id": 800,
+  "ctx": "itemsinfo DamageUpWithMapReveal.displayName",
+  "en": "Cartographer's Quill",
+  "phase": "A"
+ },
+ {
+  "id": 802,
+  "ctx": "itemsinfo DamageUpWithGold.displayName",
+  "en": "Dagger of Midas",
+  "phase": "A"
+ },
+ {
+  "id": 804,
+  "ctx": "itemsinfo DamageUpWithSameElement.displayName",
+  "en": "Royal Flush",
+  "phase": "A"
+ },
+ {
+  "id": 806,
+  "ctx": "itemsinfo DamageUpWithDiffElement.displayName",
+  "en": "Captain's Ring",
+  "phase": "A"
+ },
+ {
+  "id": 808,
+  "ctx": "itemsinfo DamageUpWithInventoryCount.displayName",
+  "en": "Merchant's Cart",
+  "phase": "A"
+ },
+ {
+  "id": 810,
+  "ctx": "itemsinfo DamageUpWithPlatCount.displayName",
+  "en": "Jade's Jeweled Tiara",
+  "phase": "A"
+ },
+ {
+  "id": 812,
+  "ctx": "itemsinfo DamageUpWithKills.displayName",
+  "en": "Sinister Ledger",
+  "phase": "A"
+ },
+ {
+  "id": 814,
+  "ctx": "itemsinfo DamageUpWithBossPerfect.displayName",
+  "en": "Idealist's Scorecard",
+  "phase": "A"
+ },
+ {
+  "id": 816,
+  "ctx": "itemsinfo ProjectileDamageUp.displayName",
+  "en": "Gloves of Gambit",
+  "phase": "A"
+ },
+ {
+  "id": 818,
+  "ctx": "itemsinfo DamageUpWithDash.displayName",
+  "en": "Boots of Celerity",
+  "phase": "A"
+ },
+ {
+  "id": 820,
+  "ctx": "itemsinfo MovementSkillDamageUp.displayName",
+  "en": "Soccer Cleats",
+  "phase": "A"
+ }
+]

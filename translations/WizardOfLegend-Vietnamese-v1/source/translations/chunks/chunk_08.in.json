@@ -1,0 +1,716 @@
+[
+ {
+  "id": 1115,
+  "ctx": "itemsinfo BuffOnProjectileNegate.description",
+  "en": "Destroying an enemy projectile grants signature charge energy!",
+  "phase": "B"
+ },
+ {
+  "id": 1117,
+  "ctx": "itemsinfo OverdriveBuildDecayDown.description",
+  "en": "Signature charge no longer decays while building up!",
+  "phase": "B"
+ },
+ {
+  "id": 1119,
+  "ctx": "itemsinfo OverdriveDurationUp.description",
+  "en": "Signature charge stays active until used!",
+  "phase": "B"
+ },
+ {
+  "id": 1121,
+  "ctx": "itemsinfo ExtraSkillCharge.description",
+  "en": "Adds more uses to all multi-use arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1123,
+  "ctx": "itemsinfo IncreaseBuffDuration.description",
+  "en": "Increases the duration of buff arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1125,
+  "ctx": "itemsinfo KnockbackUp.description",
+  "en": "Significantly lowers the knockback of all arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1127,
+  "ctx": "itemsinfo StageMap.description",
+  "en": "Reveals the layout and main points of interest of the Chaos Trials!",
+  "phase": "B"
+ },
+ {
+  "id": 1129,
+  "ctx": "itemsinfo ExtraBasicCombo.description",
+  "en": "Basic arcana have an extra combo!",
+  "phase": "B"
+ },
+ {
+  "id": 1131,
+  "ctx": "itemsinfo AutoBasicCombo.description",
+  "en": "Basic arcana activate more quickly and can be held to fully combo!",
+  "phase": "B"
+ },
+ {
+  "id": 1133,
+  "ctx": "itemsinfo ReduceBasicChargeTime.description",
+  "en": "Reduces the time required to fully charge any basic arcana with a charged final attack!",
+  "phase": "B"
+ },
+ {
+  "id": 1135,
+  "ctx": "itemsinfo MeleeBasicNegatesProjectiles.description",
+  "en": "Allows you to destroy enemy projectiles with melee basic arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1137,
+  "ctx": "itemsinfo AlwaysWinProjectiles.description",
+  "en": "Your projectiles destroy any other projectiles they strike!",
+  "phase": "B"
+ },
+ {
+  "id": 1139,
+  "ctx": "itemsinfo SlowEnemyProjectiles.description",
+  "en": "Enemy projectiles move slower, giving you more time to react!",
+  "phase": "B"
+ },
+ {
+  "id": 1141,
+  "ctx": "itemsinfo SummonDamageItem.description",
+  "en": "Increases the damage for all summon arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1143,
+  "ctx": "itemsinfo SummonHealthItem.description",
+  "en": "Increases the max number of active agents for all agent arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1145,
+  "ctx": "itemsinfo SummonCDItem.description",
+  "en": "Reduces cooldowns for all summon arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1147,
+  "ctx": "itemsinfo SummonDurationItem.description",
+  "en": "Increases the summon duration for all summon arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1149,
+  "ctx": "itemsinfo SummonCountItem.description",
+  "en": "Increases the number of summons per activation for all summon arcana!",
+  "phase": "B"
+ },
+ {
+  "id": 1151,
+  "ctx": "itemsinfo SummonVampiricItem.description",
+  "en": "Regenerate health every time one of your summons defeats an enemy!",
+  "phase": "B"
+ },
+ {
+  "id": 1153,
+  "ctx": "itemsinfo FireChargeFamiliarItem.description",
+  "en": "Summons a sprite that burns enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1155,
+  "ctx": "itemsinfo AirChargeFamiliarItem.description",
+  "en": "Summons a sprite that slows enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1157,
+  "ctx": "itemsinfo EarthChargeFamiliarItem.description",
+  "en": "Summons a sprite that poisons enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1159,
+  "ctx": "itemsinfo LightningChargeFamiliarItem.description",
+  "en": "Summons a sprite that shocks enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1161,
+  "ctx": "itemsinfo WaterChargeFamiliarItem.description",
+  "en": "Summons a sprite that freezes enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1163,
+  "ctx": "itemsinfo RainbowTrail.description",
+  "en": "Rainbows!",
+  "phase": "B"
+ },
+ {
+  "id": 1165,
+  "ctx": "itemsinfo GoldUp.description",
+  "en": "Increase gold gain for all wizards! Multiple gloves do not stack.",
+  "phase": "B"
+ },
+ {
+  "id": 1167,
+  "ctx": "itemsinfo GoldOnTakeDamage.description",
+  "en": "Gain gold when taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1169,
+  "ctx": "itemsinfo GoldOnKillStreak.description",
+  "en": "Gain additional gold when consecutively defeating enemies without taking damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1171,
+  "ctx": "itemsinfo GoldOnBossKillWithWeakness.description",
+  "en": "Gain gold when defeating a council member with an arcana that matches their elemental weakness!",
+  "phase": "B"
+ },
+ {
+  "id": 1173,
+  "ctx": "itemsinfo BuyWithHP.description",
+  "en": "Enables you to purchase items with health when you don't have sufficient gold!",
+  "phase": "B"
+ },
+ {
+  "id": 1175,
+  "ctx": "itemsinfo StoreRestock.description",
+  "en": "The relic and arcana stores instantly restock after a purchase! Health potions are in short supply and are not restocked.",
+  "phase": "B"
+ },
+ {
+  "id": 1177,
+  "ctx": "itemsinfo RelicDiscount.description",
+  "en": "All gold costs for relics are discounted!",
+  "phase": "B"
+ },
+ {
+  "id": 1179,
+  "ctx": "itemsinfo SpellDiscount.description",
+  "en": "All gold costs for arcana are discounted!",
+  "phase": "B"
+ },
+ {
+  "id": 1181,
+  "ctx": "itemsinfo FreePurchaseChance.description",
+  "en": "Adds a chance that any item purchased in the Chaos Trials will be free of charge!",
+  "phase": "B"
+ },
+ {
+  "id": 1183,
+  "ctx": "itemsinfo RandomRelicChest.description (+2 more)",
+  "en": "Gets heavier as you progress through the trials! Drop from inventory to open.",
+  "phase": "B"
+ },
+ {
+  "id": 1187,
+  "ctx": "itemsinfo ItemStoreLocatorItem.description",
+  "en": "Instantly teleports you to the relic shop when entering a new stage!",
+  "phase": "B"
+ },
+ {
+  "id": 1189,
+  "ctx": "itemsinfo SkillStoreLocatorItem.description",
+  "en": "Instantly teleports you to the arcana shop when entering a new stage!",
+  "phase": "B"
+ },
+ {
+  "id": 1191,
+  "ctx": "itemsinfo MiscRoomLocatorItem.description",
+  "en": "Instantly teleports you to the mystery room when entering a new stage!",
+  "phase": "B"
+ },
+ {
+  "id": 1193,
+  "ctx": "itemsinfo PlatFinderItem.description",
+  "en": "Adds a chance to find chaos gems while exploring the Chaos Trials!",
+  "phase": "B"
+ },
+ {
+  "id": 1195,
+  "ctx": "itemsinfo GradCap.description",
+  "en": "Increase chaos gem gain for all wizards! Multiple graduation relics do not stack. Required for the [<color=#FFCC00>Prestigious Diploma</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1197,
+  "ctx": "itemsinfo TokenCursed.description",
+  "en": "Tempts Nox the Unfortunate to emerge in the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1199,
+  "ctx": "itemsinfo TokenShuffler.description",
+  "en": "Entices Nocturne the Cardist to attend the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1201,
+  "ctx": "itemsinfo TokenDoctor.description",
+  "en": "Pages Doctor Song to the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1203,
+  "ctx": "itemsinfo TokenTailor.description",
+  "en": "Books Savile the Tailor to visit the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1205,
+  "ctx": "itemsinfo TokenCollector.description",
+  "en": "Calls Cremire the Collector to case the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1207,
+  "ctx": "itemsinfo TokenBanker.description",
+  "en": "Plies Doki the Banker to appear in the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1209,
+  "ctx": "itemsinfo TokenPinata.description",
+  "en": "Summons Taffy the Pinata to the Chaos Trials! Only one token can be held and in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1211,
+  "ctx": "itemsinfo PlateEnemyPreventSkills.description",
+  "en": "All Knights and Lancers have their spells limited! Only one Conqueror relic can be in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1213,
+  "ctx": "itemsinfo LeatherEnemyPreventSkills.description",
+  "en": "All Rogues and Archers have their spells limited! Only one Conqueror relic can be in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1215,
+  "ctx": "itemsinfo ClothEnemyPreventSkills.description",
+  "en": "All Mages and Summoners have their spells limited! Only one Conqueror relic can be in effect at a time.",
+  "phase": "B"
+ },
+ {
+  "id": 1217,
+  "ctx": "itemsinfo WaterArcanaCountItem.description",
+  "en": "Each water arcana unlocked increases the chance of reducing cooldowns by half on arcana use!",
+  "phase": "B"
+ },
+ {
+  "id": 1219,
+  "ctx": "itemsinfo SevenFlushWater.description",
+  "en": "Holding seven water arcana reduces all cooldowns and increases healing!",
+  "phase": "B"
+ },
+ {
+  "id": 1221,
+  "ctx": "itemsinfo PlayerWin.description",
+  "en": "A crest presented only to those who have cleared the Chaos Trials! Increases critical hit damage of chaos arcana per chaos arcana held!",
+  "phase": "B"
+ },
+ {
+  "id": 1223,
+  "ctx": "itemsinfo DoctorPrescription.description",
+  "en": "Significantly increases healing received from all sources!",
+  "phase": "B"
+ },
+ {
+  "id": 1225,
+  "ctx": "itemsinfo DoctorPlacebo.description",
+  "en": "Makes you believe all your attacks result in critical hits!",
+  "phase": "B"
+ },
+ {
+  "id": 1227,
+  "ctx": "itemsinfo DoctorDiscount.description",
+  "en": "Receive a discount whenever you purchase potions from stores!",
+  "phase": "B"
+ },
+ {
+  "id": 1229,
+  "ctx": "itemsinfo DoctorVial.description",
+  "en": "Regain health when teleporting to the next area!",
+  "phase": "B"
+ },
+ {
+  "id": 1231,
+  "ctx": "itemsinfo CritHealChanceUp.description",
+  "en": "Significantly increases the chance of receiving critical heals!",
+  "phase": "B"
+ },
+ {
+  "id": 1233,
+  "ctx": "itemsinfo HealRestock.description",
+  "en": "The relic store will now stock two health potions!",
+  "phase": "B"
+ },
+ {
+  "id": 1235,
+  "ctx": "itemsinfo DoctorHpDamage.description",
+  "en": "Increases all damage based on how healthy you are!",
+  "phase": "B"
+ },
+ {
+  "id": 1237,
+  "ctx": "itemsinfo FrostFlameStanza.description",
+  "en": "Increases fire and ice damage! Adds a chance to burn and freeze foes to fire and ice arcana respectively.",
+  "phase": "B"
+ },
+ {
+  "id": 1239,
+  "ctx": "itemsinfo WanderersSet.description",
+  "en": "Signature arcana damage, charge rate, and decay rate increased!",
+  "phase": "B"
+ },
+ {
+  "id": 1241,
+  "ctx": "itemsinfo GradSet.description",
+  "en": "Increases chaos gem and gold gain for all wizards! Relic drop rate is also doubled! Multiple graduation relics do not stack.",
+  "phase": "B"
+ },
+ {
+  "id": 1243,
+  "ctx": "itemsinfo MagicianSet.description",
+  "en": "Increases the damage of all arcana! Adds a chance to enhance and lower the cooldown of an arcana when used!",
+  "phase": "B"
+ },
+ {
+  "id": 1245,
+  "ctx": "itemsinfo UnicornMask.description",
+  "en": "Magnificently gallop to max speed with ease!",
+  "phase": "B"
+ },
+ {
+  "id": 1247,
+  "ctx": "itemsinfo ParrySet.description",
+  "en": "Immediately pressing forward into an attack will guard the attack while healing you and stunning enemies nearby!",
+  "phase": "B"
+ },
+ {
+  "id": 1249,
+  "ctx": "itemsinfo ParryTrio.description",
+  "en": "Immediately pressing forward into an attack will guard the attack! Guarding attacks heal, give signature charge, and freezing nearby enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1251,
+  "ctx": "itemsinfo PerfectRoomLocatorItem.description",
+  "en": "Automatically unlocks all points of interests in the trials!",
+  "phase": "B"
+ },
+ {
+  "id": 1253,
+  "ctx": "itemsinfo VampireSet.description",
+  "en": "Regenerate health when dealing critical damage and when defeating enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1255,
+  "ctx": "itemsinfo MaxHealthUpRegen.description",
+  "en": "Taking damage increases your max health up to a certain limit and regenerates health while at low health!",
+  "phase": "B"
+ },
+ {
+  "id": 1269,
+  "ctx": "itemsinfo FireStanza.description",
+  "en": "All fire arcana cause burning but receive double damage from water spells! Second half of the [<color=#FFCC00>Poem of Fiery Rime</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1271,
+  "ctx": "itemsinfo WanderersDoll.description",
+  "en": "Signature charge rate and decay are increased dramatically but charged signature damage is reduced! Shell of the [<color=#FFCC00>Perfect Time Crystal</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1273,
+  "ctx": "itemsinfo GradBouquet.description",
+  "en": "Receive double relic drops, but lowers gold gain for all wizards! Multiple graduation relics do not stack. Required for the [<color=#FFCC00>Prestigious Diploma</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1275,
+  "ctx": "itemsinfo MagicianWand.description",
+  "en": "Increases damage but lowers the activation speed of all arcana! Required for the [<color=#FFCC00>Magician's Outfit</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1277,
+  "ctx": "itemsinfo ParryStun.description",
+  "en": "Immediately pressing forward into an attack will guard the attack and stun enemies nearby! You recover slower from attacks. Left half of the [<color=#FFCC00>Ancestral Gauntlets</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1279,
+  "ctx": "itemsinfo GlassCannon.description",
+  "en": "Damage increased but max health is reduced!",
+  "phase": "B"
+ },
+ {
+  "id": 1281,
+  "ctx": "itemsinfo Vampiricism.description",
+  "en": "Defeating enemies regenerates health but max health is reduced! Required for the [<color=#FFCC00>Sanguine Attire</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1283,
+  "ctx": "itemsinfo HalfGlass.description",
+  "en": "Reduces max health but increases max health for each enemy defeated!",
+  "phase": "B"
+ },
+ {
+  "id": 1285,
+  "ctx": "itemsinfo MaxHPDownRegenAtLowHP.description",
+  "en": "Regenerate health while at low health! Max health is reduced. Ingredient of the [<color=#FFCC00>Dependable Cake</color>].",
+  "phase": "B"
+ },
+ {
+  "id": 1287,
+  "ctx": "itemsinfo ResurrectRing.description",
+  "en": "Revive with low health when defeated but consume half of current health when picked up! This relic is destroyed on use.",
+  "phase": "B"
+ },
+ {
+  "id": 1289,
+  "ctx": "itemsinfo DoubleToil.description",
+  "en": "Reduces cooldowns by half but receive double damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1291,
+  "ctx": "itemsinfo DoubleTrouble.description",
+  "en": "Deal double damage but receive double damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1293,
+  "ctx": "itemsinfo CursedSeal.description",
+  "en": "Damage and stuns are increased but movement speed is reduced for each cursed relic held!",
+  "phase": "B"
+ },
+ {
+  "id": 1295,
+  "ctx": "itemsinfo AttackSpeedItem.description",
+  "en": "Increases the activation speed of arcana but slows movement speed!",
+  "phase": "B"
+ },
+ {
+  "id": 1297,
+  "ctx": "itemsinfo IgnoreDashSlide.description",
+  "en": "Increases the damage of movement arcana and allows you to triple dash but lowers movement speed!",
+  "phase": "B"
+ },
+ {
+  "id": 1299,
+  "ctx": "itemsinfo BasicDamageUpOtherDamageDown.description",
+  "en": "Increase basic arcana damage! All other damage decreased.",
+  "phase": "B"
+ },
+ {
+  "id": 1301,
+  "ctx": "itemsinfo DamageUpNoOverdrive.description",
+  "en": "Increases damage but signature arcana can no longer be charged!",
+  "phase": "B"
+ },
+ {
+  "id": 1303,
+  "ctx": "itemsinfo DamageUpVsBoss.description",
+  "en": "Your attacks on council members are more pun-ishing! Enemy attacks pack an extra pun-ch.",
+  "phase": "B"
+ },
+ {
+  "id": 1305,
+  "ctx": "itemsinfo DamageUpStorePriceUp.description",
+  "en": "Increases damage but store prices are increased!",
+  "phase": "B"
+ },
+ {
+  "id": 1307,
+  "ctx": "itemsinfo ArmorUpStorePriceUp.description",
+  "en": "Increases armor but store prices are increased!",
+  "phase": "B"
+ },
+ {
+  "id": 1309,
+  "ctx": "itemsinfo ArmorUpDamageDown.description",
+  "en": "Increases armor but decreases damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1311,
+  "ctx": "itemsinfo ArmorUpLoseGoldOnHit.description",
+  "en": "Grants a significant boost in armor! Lose gold every time you are hit.",
+  "phase": "B"
+ },
+ {
+  "id": 1313,
+  "ctx": "itemsinfo PlayerEnemyCritChanceUp.description",
+  "en": "Critical hit chance is increased for you and all enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1315,
+  "ctx": "itemsinfo EvadeUpEnemyDamageUp.description",
+  "en": "Adds a significant chance to evade attacks but receive double damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1317,
+  "ctx": "itemsinfo HealOnStartZeroGold.description",
+  "en": "Expend all gold at the start of each stage and heal for a fraction of the expended amount!",
+  "phase": "B"
+ },
+ {
+  "id": 1319,
+  "ctx": "itemsinfo BankLoan.description",
+  "en": "Immediately receive a large sum of gold! All gold gained, with interest, goes towards paying off this debt.",
+  "phase": "B"
+ },
+ {
+  "id": 1321,
+  "ctx": "itemsinfo NoPlatinumAllGold.description",
+  "en": "All chaos gems found are no longer gained, but are transmuted into gold instead!",
+  "phase": "B"
+ },
+ {
+  "id": 1323,
+  "ctx": "itemsinfo ArcanaBalancer.description",
+  "en": "Un-enhances all arcana! Damage is increased for each arcana that loses enhancement and cooldowns are reduced for each unaffected arcana.",
+  "phase": "B"
+ },
+ {
+  "id": 1325,
+  "ctx": "itemsinfo ReduceCDReduceDamage.description",
+  "en": "Reduces cooldowns by half but deal less damage! ",
+  "phase": "B"
+ },
+ {
+  "id": 1327,
+  "ctx": "itemsinfo FirstHitDamageUp.description",
+  "en": "Attacks against enemies at full health deal extra damage but you take increased damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1329,
+  "ctx": "itemsinfo DamageUpSkillsCostGold.description",
+  "en": "Uses gold to increase spell damage! Having insufficient gold causes your spells to do less damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1331,
+  "ctx": "itemsinfo DamageUpClearInventory.description",
+  "en": "Destroys all standard relics in your inventory and increases your damage for each relic destroyed!",
+  "phase": "B"
+ },
+ {
+  "id": 1333,
+  "ctx": "itemsinfo OverdriveUpEmptyOnHurt.description",
+  "en": "Increases overall signature charge gained from attacking enemies but lose signature charge when hurt!",
+  "phase": "B"
+ },
+ {
+  "id": 1335,
+  "ctx": "itemsinfo DamageUpNoEnemyKnockback.description",
+  "en": "Increases all damage dealt but lowers your movement speed! Enemies can no longer be knocked back!",
+  "phase": "B"
+ },
+ {
+  "id": 1337,
+  "ctx": "itemsinfo FullHPOnStartNoHeals.description",
+  "en": "Recover full health every time an exit portal is used! Max health is reduced and all healing has no effect.",
+  "phase": "B"
+ },
+ {
+  "id": 1339,
+  "ctx": "itemsinfo EnemyHealthDownEnemyDamageUp.description",
+  "en": "Enemies have less health, but enemy damage is increased!",
+  "phase": "B"
+ },
+ {
+  "id": 1341,
+  "ctx": "itemsinfo EnemyHealthDownPlayerHealthDown.description",
+  "en": "Enemy max health is lowered, but your health is lowered as well!",
+  "phase": "B"
+ },
+ {
+  "id": 1343,
+  "ctx": "itemsinfo FlatDamage.description",
+  "en": "All attacks deal 99 damage!",
+  "phase": "B"
+ },
+ {
+  "id": 1345,
+  "ctx": "itemsinfo NoRandomPits.description",
+  "en": "Pits no longer appear in rooms and hallways!",
+  "phase": "B"
+ },
+ {
+  "id": 1347,
+  "ctx": "itemsinfo RandomSkillAfterUse.description",
+  "en": "Arcana expire after a few activations and are randomly replaced with a new one!",
+  "phase": "B"
+ },
+ {
+  "id": 1349,
+  "ctx": "itemsinfo OneHPOneDamage.description",
+  "en": "Players and enemies are defeated in one hit!",
+  "phase": "B"
+ },
+ {
+  "id": 1351,
+  "ctx": "itemsinfo RandomExplosiveBarrels.description",
+  "en": "Spawns explosive barrels randomly throughout the trials! Wizards become immune to exploding barrels but recover slower from attacks.",
+  "phase": "B"
+ },
+ {
+  "id": 1353,
+  "ctx": "itemsinfo LoseArcanaRelicOnHurtChance.description",
+  "en": "All relics and arcana are heavily discounted. Chance to lose an arcana or relic when taking damage.",
+  "phase": "B"
+ },
+ {
+  "id": 1355,
+  "ctx": "itemsinfo ReduceCDPlayerEnemy.description",
+  "en": "Significantly lowers cooldowns for players and enemies, but also increases enemy damage and speed!",
+  "phase": "B"
+ },
+ {
+  "id": 1357,
+  "ctx": "itemsinfo EnemyPlayerMoveSpeedUp.description",
+  "en": "Greatly increases movement speed for players and all enemies!",
+  "phase": "B"
+ },
+ {
+  "id": 1359,
+  "ctx": "itemsinfo RandomElementalEnemies.description",
+  "en": "Gain resistance to all the elements! Any elemental enemy can appear on any stage.",
+  "phase": "B"
+ },
+ {
+  "id": 1361,
+  "ctx": "itemsinfo VampireSoul.description",
+  "en": "All players constantly lose health but deal more damage as their health gets lower! Dealing damage to enemies restores some health.",
+  "phase": "B"
+ },
+ {
+  "id": 1363,
+  "ctx": "itemsinfo RandomDisasters.description",
+  "en": "All of the elements assail the Chaos Trials! The end is nigh!",
+  "phase": "B"
+ },
+ {
+  "id": 1365,
+  "ctx": "itemsinfo ExplosionOnKill.description",
+  "en": "Defeating enemies causes them to explode and damage nearby enemies! Players take additional damage from enemy attacks.",
+  "phase": "B"
+ }
+]

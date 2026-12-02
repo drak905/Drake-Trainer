@@ -1,0 +1,76 @@
+{
+ "uiTexts": [
+  {
+   "uiTextID": "Hope",
+   "displayText": "Hy Vọng"
+  },
+  {
+   "uiTextID": "Patience",
+   "displayText": "Kiên Nhẫn"
+  },
+  {
+   "uiTextID": "Vigor",
+   "displayText": "Sinh Lực"
+  },
+  {
+   "uiTextID": "Pace",
+   "displayText": "Nhịp Bước"
+  },
+  {
+   "uiTextID": "Grit",
+   "displayText": "Gan Dạ"
+  },
+  {
+   "uiTextID": "Switch",
+   "displayText": "Chuyển Đổi"
+  },
+  {
+   "uiTextID": "Tempo",
+   "displayText": "Nhịp Độ"
+  },
+  {
+   "uiTextID": "Awe",
+   "displayText": "Kinh Ngạc"
+  },
+  {
+   "uiTextID": "Rule",
+   "displayText": "Thống Trị"
+  },
+  {
+   "uiTextID": "Venture",
+   "displayText": "Mạo Hiểm"
+  },
+  {
+   "uiTextID": "Pride",
+   "displayText": "Kiêu Hãnh"
+  },
+  {
+   "uiTextID": "Fall",
+   "displayText": "Sa Ngã"
+  },
+  {
+   "uiTextID": "Fury",
+   "displayText": "Thịnh Nộ"
+  },
+  {
+   "uiTextID": "Pink",
+   "displayText": "Tinh Thần"
+  },
+  {
+   "uiTextID": "Savile",
+   "displayText": "Savile"
+  },
+  {
+   "uiTextID": "Greed",
+   "displayText": "Tham Lam"
+  },
+  {
+   "uiTextID": "Level",
+   "displayText": "Tầng"
+  },
+  {
+   "uiTextID": "Chaos",
+   "displayText": "Bóng Tối"
+  }
+ ]
+}

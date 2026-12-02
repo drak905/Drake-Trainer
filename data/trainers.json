@@ -1,1368 +1,1801 @@
-﻿[
-    {
-        "id":  "afterimage",
-        "title":  "Afterimage",
-        "thumbnail":  "assets/thumbnails/afterimage.jpg",
-        "version":  "v1.4.0",
-        "engine":  "Unreal Engine 4",
-        "injection":  "UE4SS Lua Mod (dwmapi.dll)",
-        "tags":  [
-                     "Metroidvania",
-                     "Action",
-                     "Unreal Engine",
-                     "UE4SS",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v3.1.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Afterimage-Trainer-v1.4.0.zip",
-        "repoFolder":  "trainers/01.Afterimage",
-        "description":  "High-tier Unreal Engine 4 trainer with custom draggable HUD panel, item injection, and interactive minimap scanner.",
-        "features":  [
-                         "In-Game HUD Menu (Home)",
-                         "God Mode (Survives Traps \u0026 Spikes)",
-                         "Add +100 to All Bag Items (F2)",
-                         "Unlimited Air Jumps (F3)",
-                         "Unlimited Weapon Skills / MP (F4)",
-                         "2x Movement Speed (F5)",
-                         "Interactive Minimap Item Radar (PgUp)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Home",
-                            "effect":  "Toggle In-Game Trainer HUD"
-                        },
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (Invincible against hazards, traps, bosses)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add +100 of every item in inventory bag (up to 999)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Infinite Weapon Skills \u0026 MP"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "2x Character Movement Speed"
-                        },
-                        {
-                            "key":  "PgUp",
-                            "effect":  "Map Item Markers (shows chests, pickups, NPCs on minimap)"
-                        }
-                    ]
-    },
-    {
-        "id":  "astral-ascent",
-        "title":  "Astral Ascent",
-        "thumbnail":  "assets/thumbnails/astral-ascent.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Chowdren (C++)",
-        "injection":  "Native Proxy DLL (winmm.dll)",
-        "tags":  [
-                     "Roguelite",
-                     "Action",
-                     "Chowdren",
-                     "Native C++"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/AstralAscent-Trainer-v1.zip",
-        "repoFolder":  "trainers/02.Astral-Ascent",
-        "description":  "Native proxy DLL injection unlocking the hidden internal developer debug/cheat menu and memory aura hooks.",
-        "features":  [
-                         "In-Game Debug/Cheat Menu (F1 / [ ])",
-                         "God Mode (Infinite HP \u0026 Mana)",
-                         "Unlimited Air Jumps",
-                         "One-Hit Kill",
-                         "Currency Modifiers (Quartz, Sun, Stars)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1 or [ / ]",
-                            "effect":  "Open In-Game Developer Debug/Cheat Menu"
-                        },
-                        {
-                            "key":  "1",
-                            "effect":  "Infinite HP"
-                        },
-                        {
-                            "key":  "2",
-                            "effect":  "Auto Kill Enemies (One-Hit Kill)"
-                        },
-                        {
-                            "key":  "3",
-                            "effect":  "Infinite Mana Lock"
-                        },
-                        {
-                            "key":  "4",
-                            "effect":  "Add 9,999 Quartz \u0026 Sun Crystals"
-                        }
-                    ]
-    },
-    {
-        "id":  "bo-path-of-the-teal-lotus",
-        "title":  "Bō: Path of the Teal Lotus",
-        "thumbnail":  "assets/thumbnails/bo-path-of-the-teal-lotus.jpg",
-        "version":  "v1.1.0",
-        "engine":  "Unity Mono",
-        "injection":  "BepInEx 5 + Harmony (winhttp.dll)",
-        "tags":  [
-                     "Metroidvania",
-                     "Platformer",
-                     "Unity",
-                     "BepInEx",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v1.0.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Bo-Trainer-v1.zip",
-        "repoFolder":  "trainers/03.Bo-Path-of-the-Teal-Lotus",
-        "description":  "Seamless Harmony plugin offering spike-safe invulnerability, Daruma air-reset, and live collectible map overlay.",
-        "features":  [
-                         "God Mode (Hazard/Spike/Freeze Immune)",
-                         "Unlimited Air Jump \u0026 Daruma Reset",
-                         "One-Hit Kill (Tengu Duo Safe)",
-                         "Infinite Tea / Kettle Healing",
-                         "Add Fox Fire Currency",
-                         "Kodama \u0026 Collectible Map Overlay (F2)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (Immune to damage, spikes, falls, ice)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Toggle Kodama \u0026 Collectible Map Overlay"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Add +5,000 Fox Fire Currency"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Jump / Infinite Daruma Reset"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill (Boss-safe)"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "Infinite Tea Kettle Healing"
-                        }
-                    ]
-    },
-    {
-        "id":  "creature-in-the-well",
-        "title":  "Creature in the Well",
-        "thumbnail":  "assets/thumbnails/creature-in-the-well.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Unreal Engine 4 (x64)",
-        "injection":  "Native Proxy DLL (xinput1_3.dll)",
-        "tags":  [
-                     "Action",
-                     "Pinball-Hack-and-Slash",
-                     "Unreal Engine",
-                     "Native C++"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/CITW-Trainer-v1.zip",
-        "repoFolder":  "trainers/04.Creature-in-the-Well",
-        "description":  "Direct XInput proxy DLL providing energy locking, instant weapon charging, and core overload mechanics.",
-        "features":  [
-                         "God Mode / Invincibility",
-                         "Unlimited Energy",
-                         "Instant Weapon Charge",
-                         "One-Hit Core Overload",
-                         "Add Energy \u0026 Orbs",
-                         "Configurable INI Hotkeys"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (No damage from lasers or environmental turrets)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Unlimited Energy Lock"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Instant Max Weapon Charge"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "One-Hit Core Overload"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "Add 50,000 Power Energy"
-                        }
-                    ]
-    },
-    {
-        "id":  "dead-cells",
-        "title":  "Dead Cells",
-        "thumbnail":  "assets/thumbnails/dead-cells.jpg",
-        "version":  "v1.0.0",
-        "engine":  "HashLink / Heaps",
-        "injection":  "HashLink Bytecode Patcher",
-        "tags":  [
-                     "Roguelite",
-                     "Metroidvania",
-                     "HashLink",
-                     "Bytecode Patch",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v1.0.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/DeadCells-Trainer-v1.zip",
-        "repoFolder":  "trainers/05.Dead-Cells",
-        "description":  "Direct bytecode patcher for the HashLink VM bytecode structure, guaranteeing clean cell \u0026 gold locking.",
-        "features":  [
-                         "God Mode (No-Damage Lock)",
-                         "Infinite Gold \u0026 Cells",
-                         "Unlimited Jumps",
-                         "One-Hit Kill",
-                         "Instant Skill \u0026 Mutation Cooldowns"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "Toggle God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Infinite Gold (+100,000)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Infinite Cells (+1,000)"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill"
-                        }
-                    ]
-    },
-    {
-        "id":  "deaths-gambit-afterlife",
-        "title":  "Death\u0027s Gambit: Afterlife",
-        "thumbnail":  "assets/thumbnails/deaths-gambit-afterlife.jpg",
-        "version":  "v4.0.0",
-        "engine":  "GameMaker Studio 2 (VM)",
-        "injection":  "UTMT Hook + xdelta3 Delta Patch",
-        "tags":  [
-                     "Souls-like",
-                     "Metroidvania",
-                     "GameMaker",
-                     "Bytecode Delta"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/DG-Afterlife-Trainer-v4-portable.zip",
-        "repoFolder":  "trainers/06.Deaths-Gambit-Afterlife",
-        "description":  "Compact 1MB xdelta binary patch modifying GMS2 VM bytecode for infinite jumps, feather locks, and instant essence.",
-        "features":  [
-                         "God Mode + Infinite Feathers (F1)",
-                         "Infinite Endurance + Soul Energy + Ammo (F2)",
-                         "Essence Pickup Bonus +999 (F3)",
-                         "Unlimited Air Jump (F4)",
-                         "One-Hit Kill (F5)",
-                         "Instant +99,999 Ultra Essence (G)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode + Infinite Healing Feathers"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Infinite Endurance + Soul Energy + Ammo"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Essence Pickup Bonus (+999 per pickup)"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill (Safe against merchants/NPCs)"
-                        },
-                        {
-                            "key":  "G",
-                            "effect":  "Instant +99,999 Ultra Essence \u0026 Auto-Save"
-                        }
-                    ]
-    },
-    {
-        "id":  "ghost-song",
-        "title":  "Ghost Song",
-        "thumbnail":  "assets/thumbnails/ghost-song.jpg",
-        "version":  "v2.0.0",
-        "engine":  "Unity IL2CPP (DX11)",
-        "injection":  "Native Proxy (version.dll) + ImGui DX11",
-        "tags":  [
-                     "Metroidvania",
-                     "Atmospheric",
-                     "Unity IL2CPP",
-                     "ImGui Overlay",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v1.0.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/GhostSong-Trainer-v2.zip",
-        "repoFolder":  "trainers/07.Ghost-Song",
-        "description":  "Native version.dll proxy with MinHook and DX11 Present hook rendering a full Dear ImGui in-game menu.",
-        "features":  [
-                         "In-Game Dear ImGui Menu (Insert / F10)",
-                         "God Mode",
-                         "Infinite Nanites \u0026 Consumables",
-                         "Unlimited Air Jumps",
-                         "2x Move Speed",
-                         "One-Hit Kill",
-                         "Infinite Stamina \u0026 Spirit",
-                         "Full Map \u0026 Icon Reveal"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Insert or F10",
-                            "effect":  "Toggle In-Game Dear ImGui Overlay Menu"
-                        },
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (No damage, cannot die)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Nanites (+10,000)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Infinite Nanites \u0026 Consumables Lock"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "2x Movement Speed"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "One-Hit Kill"
-                        },
-                        {
-                            "key":  "F8",
-                            "effect":  "Infinite Stamina \u0026 Spirit"
-                        },
-                        {
-                            "key":  "F9",
-                            "effect":  "Reveal Entire Map with All Items \u0026 Save Stations"
-                        }
-                    ]
-    },
-    {
-        "id":  "guacamelee-stce",
-        "title":  "Guacamelee! STCE",
-        "thumbnail":  "assets/thumbnails/guacamelee-stce.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Custom 2D C++ Engine",
-        "injection":  "Native Proxy DLL (dinput8.dll)",
-        "tags":  [
-                     "Metroidvania",
-                     "Brawler",
-                     "Native C++",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v1.0.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Guacamelee-STCE-Trainer-v1.zip",
-        "repoFolder":  "trainers/08.Guacamelee-STCE",
-        "description":  "High-performance dinput8 proxy DLL hooking internal Luchador movement and currency routines.",
-        "features":  [
-                         "God Mode / Invincible Luchador",
-                         "Infinite Stamina",
-                         "Unlimited Special Moves",
-                         "Unlimited Air Jumps",
-                         "Add Silver / Coins",
-                         "One-Hit Kill"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Coins (+10,000)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Infinite Stamina \u0026 Special Moves"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill"
-                        }
-                    ]
-    },
-    {
-        "id":  "gunslugs",
-        "title":  "Gunslugs",
-        "thumbnail":  "assets/thumbnails/gunslugs.png",
-        "version":  "v1.0.0",
-        "engine":  "Java 8 / LWJGL 2 (Packr)",
-        "injection":  "URLClassLoader Classpath Override",
-        "tags":  [
-                     "Run-and-Gun",
-                     "Retro",
-                     "Java / LWJGL",
-                     "Pixel HUD"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Gunslugs-Trainer-v1.zip",
-        "repoFolder":  "trainers/09.Gunslugs",
-        "description":  "Packr ClassLoader prepend adding a pixel-art HUD, level radar ESP, and fixing legacy Win10/11 fullscreen crashes.",
-        "features":  [
-                         "Native Pixel HUD \u0026 Toasts",
-                         "God Mode (F1)",
-                         "Add Money (F2)",
-                         "Unlimited Money \u0026 Items (F3)",
-                         "Unlimited Jump (F4)",
-                         "2x Speed (F5)",
-                         "Full Level Radar / ESP (F6)",
-                         "One-Hit Kill (F7)",
-                         "Weapon Cycle (F8)",
-                         "Windows 11 Fullscreen Crash Fix"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Money (+500)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Unlimited Money \u0026 Ammo Lock"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Jump"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "2x Movement Speed"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "Full-Level Radar Bar \u0026 Objective ESP"
-                        },
-                        {
-                            "key":  "F7",
-                            "effect":  "One-Hit Kill"
-                        },
-                        {
-                            "key":  "F8",
-                            "effect":  "Cycle Next Weapon"
-                        }
-                    ]
-    },
-    {
-        "id":  "gunslugs-2",
-        "title":  "Gunslugs 2",
-        "thumbnail":  "assets/thumbnails/gunslugs-2.png",
-        "version":  "v1.0.0",
-        "engine":  "Java 8 / LWJGL 2 (Packr)",
-        "injection":  "URLClassLoader Classpath Override",
-        "tags":  [
-                     "Run-and-Gun",
-                     "Retro",
-                     "Java / LWJGL",
-                     "Pixel HUD"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Gunslugs2-Trainer-v1.zip",
-        "repoFolder":  "trainers/10.Gunslugs-2",
-        "description":  "Zero-binary-modification Packr classpath injection with arcade HUD and full objective tracking radar.",
-        "features":  [
-                         "In-Game Pixel HUD",
-                         "God Mode (F1)",
-                         "Add Coins (F2)",
-                         "Unlimited Money \u0026 Ammo (F3)",
-                         "Unlimited Jump (F4)",
-                         "2x Speed (F5)",
-                         "Map Radar / Objective ESP (F6)",
-                         "One-Hit Kill (F7)",
-                         "Weapon Cycle (F8)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Coins (+500)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Unlimited Coins \u0026 Ammo Lock"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jump"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "2x Movement Speed"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "Map Radar / Objective ESP"
-                        },
-                        {
-                            "key":  "F7",
-                            "effect":  "One-Hit Kill"
-                        },
-                        {
-                            "key":  "F8",
-                            "effect":  "Cycle Weapon"
-                        }
-                    ]
-    },
-    {
-        "id":  "gunslugs-3-rogue-tactics",
-        "title":  "Gunslugs 3: Rogue Tactics",
-        "thumbnail":  "assets/thumbnails/gunslugs-3.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Java 8 / LWJGL (Packr)",
-        "injection":  "URLClassLoader Classpath Override",
-        "tags":  [
-                     "Stealth-Action",
-                     "Roguelike",
-                     "Java / LWJGL",
-                     "Pixel HUD"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Gunslugs3-Trainer-v1.zip",
-        "repoFolder":  "trainers/11.Gunslugs-3-Rogue-Tactics",
-        "description":  "Injected directly ahead of encrypted game dat files, featuring full stealth item tracking and instant mission clears.",
-        "features":  [
-                         "Retro HUD \u0026 Menus",
-                         "God Mode (F1)",
-                         "Add Money (F2)",
-                         "Unlimited Items \u0026 Ammo (F3)",
-                         "Unlimited Jump (F4)",
-                         "2x Speed (F5)",
-                         "Full Level Map ESP (F6)",
-                         "One-Hit Kill (F7)",
-                         "Weapon Cycle (F8)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Money (+500)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Unlimited Money \u0026 Items Lock"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Jump"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "2x Movement Speed"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "Full Level Map ESP"
-                        },
-                        {
-                            "key":  "F7",
-                            "effect":  "One-Hit Kill"
-                        },
-                        {
-                            "key":  "F8",
-                            "effect":  "Weapon Cycle"
-                        }
-                    ]
-    },
-    {
-        "id":  "nine-years-of-shadows",
-        "title":  "9 Years of Shadows",
-        "thumbnail":  "assets/thumbnails/nine-years-of-shadows.jpg",
-        "version":  "v1.2.2",
-        "engine":  "Unity Mono",
-        "injection":  "BepInEx 5 + Harmony (winhttp.dll)",
-        "tags":  [
-                     "Metroidvania",
-                     "Pixel Art",
-                     "Unity",
-                     "BepInEx",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v1.0.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/NineYearsOfShadows-Trainer-v1.zip",
-        "repoFolder":  "trainers/12.Nine-Years-of-Shadows",
-        "description":  "Harmony patches surviving darkness zones, curse traps, and element gates with instant light crystal boosting.",
-        "features":  [
-                         "God Mode (Darkness/Hazard Immune)",
-                         "Infinite Armor \u0026 Shadow Gauge",
-                         "Unlimited Jumps",
-                         "Infinite Halberd Energy",
-                         "Add Light Crystals (+10k)",
-                         "One-Hit Kill"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (Immune to all hazards and curses)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Light Crystals (+10,000)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Infinite Armor \u0026 Halberd Energy"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill"
-                        }
-                    ]
-    },
-    {
-        "id":  "ogu-and-the-secret-forest",
-        "title":  "Ogu \u0026 the Secret Forest",
-        "thumbnail":  "assets/thumbnails/ogu-and-the-secret-forest.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Unity Mono",
-        "injection":  "BepInEx 5 + Harmony (winhttp.dll)",
-        "tags":  [
-                     "Adventure",
-                     "Puzzle",
-                     "Unity",
-                     "BepInEx"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Ogu-Trainer-v1.zip",
-        "repoFolder":  "trainers/13.Ogu-and-the-Secret-Forest",
-        "description":  "Lightweight Unity Mono BepInEx plugin unlocking infinite stamina rolls, heart locks, and insect currency injection.",
-        "features":  [
-                         "God Mode (Infinite Hearts)",
-                         "Infinite Stamina / Unlimited Roll",
-                         "Unlimited Sprint \u0026 Jump",
-                         "Add Bugs \u0026 Coins",
-                         "One-Hit Kill"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (Infinite Hearts)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Bugs \u0026 Currency (+5,000)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Infinite Stamina Lock"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Jump / Sprint"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill"
-                        }
-                    ]
-    },
-    {
-        "id":  "shogun-showdown",
-        "title":  "Shogun Showdown",
-        "thumbnail":  "assets/thumbnails/shogun-showdown.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Unity 2021 Mono",
-        "injection":  "BepInEx 5.4.23 + HarmonyX",
-        "tags":  [
-                     "Turn-Based",
-                     "Deckbuilder",
-                     "Roguelike",
-                     "Unity",
-                     "BepInEx"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/ShogunShowdown-Trainer-v1.zip",
-        "repoFolder":  "trainers/14.Shogun-Showdown",
-        "description":  "Comprehensive HarmonyX plugin with tile cooldown zeroing, infinite potion uses, and instant full sector map reveal.",
-        "features":  [
-                         "God Mode (F1)",
-                         "Infinite Money \u0026 Meta (F2)",
-                         "Special Move Cooldown Lock (F3)",
-                         "2x Character Move Distance (F4)",
-                         "2x Game Speed (F5)",
-                         "Infinite Consumable Potions (F6)",
-                         "No Tile Cooldown (F7)",
-                         "One-Hit Kill (F8)",
-                         "Reveal Full Sector Map (F9)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Infinite Coins \u0026 Meta Currency"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Unlimited Special Move (Dash/Jump)"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "2x Character Move Distance"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "2x Game Speed"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "Infinite Consumable Potions"
-                        },
-                        {
-                            "key":  "F7",
-                            "effect":  "No Tile Cooldown"
-                        },
-                        {
-                            "key":  "F8",
-                            "effect":  "One-Hit Kill"
-                        },
-                        {
-                            "key":  "F9",
-                            "effect":  "Reveal Entire Sector Map"
-                        }
-                    ]
-    },
-    {
-        "id":  "voidwrought",
-        "title":  "Voidwrought",
-        "thumbnail":  "assets/thumbnails/voidwrought.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Unity Mono",
-        "injection":  "BepInEx 5 + Harmony (winhttp.dll)",
-        "tags":  [
-                     "Metroidvania",
-                     "Cosmic Horror",
-                     "Unity",
-                     "BepInEx",
-                     "Has Translation"
-                 ],
-        "hasTranslation":  true,
-        "translationName":  "Vietnamese v1.0.0",
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Voidwrought-Trainer-v1.zip",
-        "repoFolder":  "trainers/15.Voidwrought",
-        "description":  "Harmony runtime hook for seamless ichor healing, unlimited air dashes, and void soul multiplication.",
-        "features":  [
-                         "God Mode",
-                         "Infinite Void Souls / Currency",
-                         "Unlimited Air Jumps \u0026 Dash",
-                         "Infinite Healing / Ichor",
-                         "One-Hit Kill"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Add Void Souls (+10,000)"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Infinite Ichor \u0026 Healing"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Unlimited Air Jumps \u0026 Dash"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "One-Hit Kill"
-                        }
-                    ]
-    },
-    {
-        "id":  "wizard-of-legend",
-        "title":  "Wizard of Legend",
-        "thumbnail":  "assets/thumbnails/wizard-of-legend.jpg",
-        "version":  "v1.0.0",
-        "engine":  "Unity Mono",
-        "injection":  "Mono.Cecil IL Injector",
-        "tags":  [
-                     "Roguelike",
-                     "Spellcasting",
-                     "Unity",
-                     "IL Injector"
-                 ],
-        "hasTranslation":  false,
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/WizardofLegend-Trainer-v1.zip",
-        "repoFolder":  "trainers/16.Wizard-of-Legend",
-        "description":  "Non-destructive IL injection calling InitDebugOptions directly on game update, unlocking full developer tools.",
-        "features":  [
-                         "Unlocks Native Developer Debug Menu (Backspace)",
-                         "God Mode (2)",
-                         "Max Difficulty (1)",
-                         "Slow-Motion Speeds (3)",
-                         "Fullscreen Minimap (4)",
-                         "+9999 Gold \u0026 +999 Chaos Gems",
-                         "Wrath of Developer (Kill All)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Backspace",
-                            "effect":  "Toggle Developer Debug Menu UI"
-                        },
-                        {
-                            "key":  "1",
-                            "effect":  "Toggle Max Difficulty"
-                        },
-                        {
-                            "key":  "2",
-                            "effect":  "Toggle God Mode (Invincibility)"
-                        },
-                        {
-                            "key":  "3",
-                            "effect":  "Cycle Slow-Motion Speeds (0.25x, 0.5x, 1x)"
-                        },
-                        {
-                            "key":  "4",
-                            "effect":  "Toggle Fullscreen Minimap"
-                        },
-                        {
-                            "key":  "- / =",
-                            "effect":  "Camera Zoom Out / In"
-                        },
-                        {
-                            "key":  "Menu Action",
-                            "effect":  "+9999 Gold \u0026 +999 Chaos Gems"
-                        },
-                        {
-                            "key":  "Menu Action",
-                            "effect":  "Wrath of Developer (Instant kill all screen enemies)"
-                        },
-                        {
-                            "key":  "Menu Action",
-                            "effect":  "Unlock All Spells, Relics, and Robes"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Mono Metadata Reflection (ee_resolve.lua)",
-        "id":  "eastern-exorcist",
-        "thumbnail":  "assets/thumbnails/eastern-exorcist.jpg",
-        "repoFolder":  "trainers/17.Eastern-Exorcist",
-        "title":  "Eastern Exorcist",
-        "tags":  [
-                     "Action",
-                     "2D Soulslike",
-                     "Unity",
-                     "Mono Reflection",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/EasternExorcist-Trainer-v1.zip",
-        "description":  "Mono metadata resolver enumerating CapacityProp and PlayerProperties directly without value scanning.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Unity Mono",
-        "features":  [
-                         "Damage Immunity (TakeDamageFactor = 0)",
-                         "Attack Power Multiplier 10x",
-                         "Soul Reward Multiplier 10x",
-                         "2x Movement Speed",
-                         "Free Level-Ups (Zero EXP)",
-                         "Free Skill Tree Node Unlocks"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "ee_resolve.lua",
-                            "effect":  "Auto-resolves state, applies multipliers, and builds live cheat table"
-                        },
-                        {
-                            "key":  "TakeDamageFactor",
-                            "effect":  "0 = Immune to all damage"
-                        },
-                        {
-                            "key":  "AttackFactor",
-                            "effect":  "10x attack damage"
-                        },
-                        {
-                            "key":  "SoulRewardFactor",
-                            "effect":  "10x soul gain"
-                        },
-                        {
-                            "key":  "MoveSpeedFactor",
-                            "effect":  "2x character movement speed"
-                        },
-                        {
-                            "key":  "FreeLevelUps",
-                            "effect":  "Level up at zero exp cost"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Static Singleton Root Keeper (Figment.CT)",
-        "id":  "figment",
-        "thumbnail":  "assets/thumbnails/figment.jpg",
-        "repoFolder":  "trainers/18.Figment",
-        "title":  "Figment",
-        "tags":  [
-                     "Action-Adventure",
-                     "Surreal",
-                     "Unity",
-                     "Singleton Keeper",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Figment-Trainer-v1.zip",
-        "description":  "Plug-and-play cheat table following PlayerManager and CameraManager singleton roots with a 3000ms scene-keeper.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Unity Mono",
-        "features":  [
-                         "No Damage (isInvulnerable = 1)",
-                         "Character Movement Speed 2.0x",
-                         "Camera Zoom-Out Expansion (2.66x)",
-                         "Scene-Transition Proof Auto-Keeper"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Trainer Activate",
-                            "effect":  "Automatically attaches and tracks singleton roots"
-                        },
-                        {
-                            "key":  "No Damage",
-                            "effect":  "Enabled (invulnerable to all enemy damage)"
-                        },
-                        {
-                            "key":  "Character Speed",
-                            "effect":  "2.0x walking/running speed"
-                        },
-                        {
-                            "key":  "Camera Zoom-Out",
-                            "effect":  "Widens field of view"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Mono Metadata Hook + Root-Motion Animator (f2_resolve.lua)",
-        "id":  "figment-2-creed-valley",
-        "thumbnail":  "assets/thumbnails/figment-2-creed-valley.jpg",
-        "repoFolder":  "trainers/19.Figment-2-Creed-Valley",
-        "title":  "Figment 2: Creed Valley",
-        "tags":  [
-                     "Action-Adventure",
-                     "Musical",
-                     "Unity",
-                     "Animator Hook",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Figment2-Trainer-v1.zip",
-        "description":  "Custom resolver traversing non-standard \u0027Figment\u0027 assembly definitions, scaling root-motion Animator.speed.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Unity Mono (Figment Assembly)",
-        "features":  [
-                         "God Mode (isInvulnerable = 1)",
-                         "Animation \u0026 Run Speed 3.0x",
-                         "Max Health Expansion",
-                         "Instant Shard Collector",
-                         "Camera Zoom-Out Addition",
-                         "Emergency Stop Script (f2_stop.lua)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "f2_resolve.lua",
-                            "effect":  "Executes full resolver and applies settings"
-                        },
-                        {
-                            "key":  "Invulnerable",
-                            "effect":  "True (freeze isInvulnerable = 1)"
-                        },
-                        {
-                            "key":  "Anim Speed",
-                            "effect":  "3.0x (tunes movement and combat animation rate)"
-                        },
-                        {
-                            "key":  "Camera Zoom",
-                            "effect":  "5.0 (expands orthographic view)"
-                        },
-                        {
-                            "key":  "f2_stop.lua",
-                            "effect":  "Emergency stop / restore stock values"
-                        }
-                    ]
-    },
-    {
-        "injection":  "PlayerHealthBar._pawn Reflection (jotun_resolve.lua)",
-        "id":  "jotun-valhalla-edition",
-        "thumbnail":  "assets/thumbnails/jotun-valhalla-edition.jpg",
-        "repoFolder":  "trainers/20.Jotun-Valhalla-Edition",
-        "title":  "Jotun: Valhalla Edition",
-        "tags":  [
-                     "Action",
-                     "Mythology",
-                     "Unity",
-                     "Pawn Reflection",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Jotun-Trainer-v1.zip",
-        "description":  "Direct reflection through PlayerHealthBar._pawn, giving unlimited god power charges and 10x attack multipliers.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Unity Mono",
-        "features":  [
-                         "God Power Charges 99 (Never Deplete)",
-                         "Move Speed Multiplier 4.0x",
-                         "Normal Attack Damage 100 (10x stock)",
-                         "Charged Attack Damage 100",
-                         "Invulnerability Freeze"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "jotun_resolve.lua",
-                            "effect":  "Single-run full pawn resolution"
-                        },
-                        {
-                            "key":  "God Powers",
-                            "effect":  "99 charges (Thor, Freya, Heimdall, etc. never deplete)"
-                        },
-                        {
-                            "key":  "Speed Multiplier",
-                            "effect":  "4.0x sprint/run speed"
-                        },
-                        {
-                            "key":  "Normal Attack",
-                            "effect":  "100 damage (was 10)"
-                        },
-                        {
-                            "key":  "Charged Attack",
-                            "effect":  "100 damage (was 55)"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Guarded VTable Health-Write Hook (Redacted.CT)",
-        "id":  "redacted",
-        "thumbnail":  "assets/thumbnails/redacted.jpg",
-        "repoFolder":  "trainers/21.Redacted",
-        "title":  "[REDACTED]",
-        "tags":  [
-                     "Roguelike",
-                     "Action",
-                     "Unreal Engine",
-                     "VTable Hook",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/Redacted-Trainer-v1.zip",
-        "description":  "Unreal Engine 4 shipping binary hook blocking player health decrements with player-vtable validation.",
-        "version":  "v1.2.1",
-        "hasTranslation":  false,
-        "engine":  "Unreal Engine 4 (64-bit)",
-        "features":  [
-                         "No Damage (Player-VTable Guarded)",
-                         "100x Collected Item Multiplier",
-                         "Currency Wallet Resolver (Tracks 7 In-Game Currencies)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Trainer Activate",
-                            "effect":  "Attaches to Redacted-Win64-Shipping.exe"
-                        },
-                        {
-                            "key":  "No Damage",
-                            "effect":  "Enabled (Blocks damage, healing functions normally)"
-                        },
-                        {
-                            "key":  "Collected Items",
-                            "effect":  "100x multiplier on progression rewards"
-                        },
-                        {
-                            "key":  "Wallet Resolver",
-                            "effect":  "Monitors active currency balances"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Persistent Mono Root Keeper (RiverCityGirls.CT)",
-        "id":  "river-city-girls",
-        "thumbnail":  "assets/thumbnails/river-city-girls.jpg",
-        "repoFolder":  "trainers/22.River-City-Girls",
-        "title":  "River City Girls",
-        "tags":  [
-                     "Beat \u0027em up",
-                     "Action",
-                     "Unity",
-                     "Singleton Keeper",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/RiverCityGirls-Trainer-v1.zip",
-        "description":  "Tracks PlayerManager.s_instance and PlayerAttributes with persistent scene hooks and stat caps.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Unity Mono",
-        "features":  [
-                         "No Damage (Invincibility Lock)",
-                         "One-Hit Kill (100,000x Damage Multiplier)",
-                         "Money \u0026 XP Multiplier 10x",
-                         "Movement Speed 2.0x",
-                         "Max All Character Stats (Caps Stamina, Special, Agility, Weapons, Attack, Luck)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Trainer Activate",
-                            "effect":  "Initializes hooks \u0026 3000ms keeper"
-                        },
-                        {
-                            "key":  "No Damage",
-                            "effect":  "Enabled (Uses debug-invincibility + player invincibility)"
-                        },
-                        {
-                            "key":  "One-Hit Kill",
-                            "effect":  "Enabled (100,000x player \u0026 weapon damage)"
-                        },
-                        {
-                            "key":  "Money + XP Multiplier",
-                            "effect":  "10x gain multiplier"
-                        },
-                        {
-                            "key":  "Character Speed",
-                            "effect":  "2.0x walk/run speed"
-                        },
-                        {
-                            "key":  "Max All Stats",
-                            "effect":  "Caps all 4 character profile attributes"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Static Module-Anchored Pointer Path (ScourgeBringer.CT)",
-        "id":  "scourgebringer",
-        "thumbnail":  "assets/thumbnails/scourgebringer.jpg",
-        "repoFolder":  "trainers/23.ScourgeBringer",
-        "title":  "ScourgeBringer",
-        "tags":  [
-                     "Roguelite",
-                     "Platformer",
-                     "Native AOT",
-                     "Pointer Path",
-                     "Cheat Engine"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/ScourgeBringer-Trainer-v1.zip",
-        "description":  "Direct module pointer path [[ScourgeBringer.exe+1F57F98]+8] anchored to player object; zero scripts needed.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Native AOT (64-bit)",
-        "features":  [
-                         "Infinite HP / Max HP Lock",
-                         "Infinite Blood Shards",
-                         "Infinite Skill Points",
-                         "Unlimited Buff Stacks (Reload +500%, Sword Damage +500%, Gun Damage +500%, Critical Rate +500%)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Load Table",
-                            "effect":  "Instant resolution on table load"
-                        },
-                        {
-                            "key":  "HP / Max HP",
-                            "effect":  "Freeze at desired health"
-                        },
-                        {
-                            "key":  "Blood Shards",
-                            "effect":  "Set custom currency quantity"
-                        },
-                        {
-                            "key":  "Skill Points",
-                            "effect":  "Unlocks all tree progression"
-                        },
-                        {
-                            "key":  "Buff Stacks",
-                            "effect":  "Uncapped stack injection (+5% per stack)"
-                        }
-                    ]
-    },
-    {
-        "injection":  "Chrome DevTools Protocol (CDP) WebSocket Injector",
-        "id":  "sol-cesto",
-        "thumbnail":  "assets/thumbnails/sol-cesto.jpg",
-        "repoFolder":  "trainers/24.Sol-Cesto",
-        "title":  "Sol Cesto",
-        "tags":  [
-                     "Roguelike",
-                     "Dungeon Crawler",
-                     "Construct 3",
-                     "WebView2",
-                     "CDP Python"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.1.0/SolCesto-Trainer-v1.zip",
-        "description":  "Direct WebSocket CDP bridge connecting to msedgewebview2.exe Web Worker runtime (workermain.js).",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Construct 3 (HTML5 / WebView2)",
-        "features":  [
-                         "Dual Launcher (PlaySolCesto.bat / StartTrainer.bat)",
-                         "God Mode (Infinite Lives \u0026 Shields)",
-                         "Infinite Gold \u0026 Keys",
-                         "Instant Room Clear",
-                         "Unlock All Character Stars \u0026 Perks",
-                         "Real-Time CDP Worker Memory Injection"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "PlaySolCesto.bat",
-                            "effect":  "Launches game with remote debugging \u0026 starts trainer"
-                        },
-                        {
-                            "key":  "StartTrainer.bat",
-                            "effect":  "Attaches to already-running game on port 9222"
-                        },
-                        {
-                            "key":  "God Mode",
-                            "effect":  "Infinite health \u0026 shield recharge"
-                        },
-                        {
-                            "key":  "Currencies",
-                            "effect":  "Max gold, keys, stars"
-                        },
-                        {
-                            "key":  "Auto-Clear",
-                            "effect":  "Instant room win"
-                        }
-                    ]
-    },
-    {
-        "injection":  "BepInEx 5.4.23 + HarmonyX (winhttp.dll)",
-        "id":  "speedbrawl",
-        "thumbnail":  "assets/thumbnails/speedbrawl.jpg",
-        "repoFolder":  "trainers/25.SpeedBrawl",
-        "title":  "SpeedBrawl",
-        "tags":  [
-                     "Beat \u0027em up",
-                     "Racing-Combat",
-                     "Unity",
-                     "BepInEx",
-                     "In-Game Menu"
-                 ],
-        "downloadUrl":  "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/SpeedBrawl-Trainer-v1.zip",
-        "description":  "Comprehensive BepInEx \u0026 HarmonyX in-game overlay trainer with God Mode, unlimited jumps, stamina lock, infinite coins \u0026 items, and full-screen item ESP.",
-        "version":  "v1.0.0",
-        "hasTranslation":  false,
-        "engine":  "Unity 2019 Mono",
-        "features":  [
-                         "In-Game Overlay Menu (Insert, Mouse-Operable)",
-                         "God Mode (F1 - Player Heroes Ignore Damage)",
-                         "Unlimited Air Jumps (F2)",
-                         "Character Move Speed x2 (F3)",
-                         "Infinite Stamina / Special (F4)",
-                         "Infinite Coins (F5 - Lock at 9,999,999)",
-                         "Add 100,000 Coins (F6)",
-                         "Infinite Items / No Item Loss (F7)",
-                         "Unlock All Gear Items (F8)",
-                         "Show All Items / World ESP (F9)",
-                         "One-Hit Kill on Enemies (F10)",
-                         "Unlock All Championships (F11)",
-                         "Force Save (Home)"
-                     ],
-        "hotkeys":  [
-                        {
-                            "key":  "Insert",
-                            "effect":  "Toggle In-Game Trainer Overlay Menu"
-                        },
-                        {
-                            "key":  "F1",
-                            "effect":  "God Mode (Player heroes ignore non-helpful damage)"
-                        },
-                        {
-                            "key":  "F2",
-                            "effect":  "Unlimited Air Jumps"
-                        },
-                        {
-                            "key":  "F3",
-                            "effect":  "Character Move Speed 2x"
-                        },
-                        {
-                            "key":  "F4",
-                            "effect":  "Infinite Stamina / Special Energy"
-                        },
-                        {
-                            "key":  "F5",
-                            "effect":  "Infinite Coins (Locks balance at 9,999,999)"
-                        },
-                        {
-                            "key":  "F6",
-                            "effect":  "Add +100,000 Coins (Clamps at 999,999,999)"
-                        },
-                        {
-                            "key":  "F7",
-                            "effect":  "Infinite Items (Prevents item stack count decreases)"
-                        },
-                        {
-                            "key":  "F8",
-                            "effect":  "Unlock All Gear Items in Database"
-                        },
-                        {
-                            "key":  "F9",
-                            "effect":  "Show All Items ESP (Markers for items, crates, barrels, targets)"
-                        },
-                        {
-                            "key":  "F10",
-                            "effect":  "One-Hit Kill on Enemies"
-                        },
-                        {
-                            "key":  "F11",
-                            "effect":  "Unlock All Championships"
-                        },
-                        {
-                            "key":  "Home",
-                            "effect":  "Force Save via Game SaveSystem"
-                        }
-                    ]
-    }
+[
+  {
+    "id": "afterimage",
+    "title": "Afterimage",
+    "thumbnail": "assets/thumbnails/afterimage.jpg",
+    "version": "v1.4.0",
+    "engine": "Unreal Engine 4",
+    "injection": "UE4SS Lua Mod (dwmapi.dll)",
+    "tags": [
+      "Metroidvania",
+      "Action",
+      "Unreal Engine",
+      "UE4SS",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v3.1.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Afterimage-Trainer-v1.4.0.zip",
+    "repoFolder": "trainers/01.Afterimage",
+    "description": "High-tier Unreal Engine 4 trainer with custom draggable HUD panel, item injection, and interactive minimap scanner.",
+    "description_vi": "Trainer Unreal Engine 4 cao cấp với bảng HUD kéo thả được, chèn vật phẩm và bộ quét bản đồ thu nhỏ tương tác.",
+    "features": [
+      "In-Game HUD Menu (Home)",
+      "God Mode (Survives Traps & Spikes)",
+      "Add +100 to All Bag Items (F2)",
+      "Unlimited Air Jumps (F3)",
+      "Unlimited Weapon Skills / MP (F4)",
+      "2x Movement Speed (F5)",
+      "Interactive Minimap Item Radar (PgUp)"
+    ],
+    "features_vi": [
+      "Menu HUD trong game (Home)",
+      "Bất tử (sống sót qua bẫy và gai)",
+      "Cộng +100 cho mọi vật phẩm trong túi (F2)",
+      "Nhảy trên không không giới hạn (F3)",
+      "Kỹ năng vũ khí / MP vô hạn (F4)",
+      "Tốc độ di chuyển x2 (F5)",
+      "Radar vật phẩm trên bản đồ thu nhỏ (PgUp)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Home",
+        "effect": "Toggle In-Game Trainer HUD",
+        "effect_vi": "Bật/tắt HUD trainer trong game"
+      },
+      {
+        "key": "F1",
+        "effect": "God Mode (Invincible against hazards, traps, bosses)",
+        "effect_vi": "Bất tử (miễn nhiễm vật cản nguy hiểm, bẫy và trùm)"
+      },
+      {
+        "key": "F2",
+        "effect": "Add +100 of every item in inventory bag (up to 999)",
+        "effect_vi": "Cộng +100 cho mọi vật phẩm trong túi đồ (tối đa 999)"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Infinite Weapon Skills & MP",
+        "effect_vi": "Kỹ năng vũ khí và MP vô hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Character Movement Speed",
+        "effect_vi": "Tốc độ di chuyển nhân vật x2"
+      },
+      {
+        "key": "PgUp",
+        "effect": "Map Item Markers (shows chests, pickups, NPCs on minimap)",
+        "effect_vi": "Đánh dấu vật phẩm trên bản đồ (hiện rương, vật phẩm nhặt và NPC trên bản đồ thu nhỏ)"
+      }
+    ]
+  },
+  {
+    "id": "astral-ascent",
+    "title": "Astral Ascent",
+    "thumbnail": "assets/thumbnails/astral-ascent.jpg",
+    "version": "v1.0.0",
+    "engine": "Chowdren (C++)",
+    "injection": "Native Proxy DLL (winmm.dll)",
+    "tags": [
+      "Roguelite",
+      "Action",
+      "Chowdren",
+      "Native C++",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/AstralAscent-Trainer-v1.zip",
+    "repoFolder": "trainers/02.Astral-Ascent",
+    "description": "Native proxy DLL injection unlocking the hidden internal developer debug/cheat menu and memory aura hooks. Supports game version 2.7.6 (and 2.7.1); the installer finds the game on any drive, including F:\\EpicGames.",
+    "description_vi": "Chèn DLL proxy gốc để mở menu debug/cheat ẩn của nhà phát triển và các hook vùng nhớ. Hỗ trợ game phiên bản 2.7.6 (vẫn chạy với 2.7.1); trình cài đặt tự tìm game trên mọi ổ đĩa, kể cả F:\\EpicGames.",
+    "features": [
+      "In-Game Debug/Cheat Menu (F1 / [ ])",
+      "God Mode (Infinite HP & Mana)",
+      "Unlimited Air Jumps",
+      "One-Hit Kill",
+      "Currency Modifiers (Quartz, Sun, Stars)"
+    ],
+    "features_vi": [
+      "Menu Debug/Cheat trong game (F1 / [ ])",
+      "Bất tử (HP và Mana vô hạn)",
+      "Nhảy trên không không giới hạn",
+      "Hạ gục chỉ với một đòn",
+      "Chỉnh tiền tệ (Quartz, Sun, Stars)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1 or [ / ]",
+        "effect": "Open In-Game Developer Debug/Cheat Menu",
+        "effect_vi": "Mở menu Debug/Cheat của nhà phát triển trong game"
+      },
+      {
+        "key": "1",
+        "effect": "Infinite HP",
+        "effect_vi": "HP vô hạn"
+      },
+      {
+        "key": "2",
+        "effect": "Auto Kill Enemies (One-Hit Kill)",
+        "effect_vi": "Tự động hạ gục kẻ địch (một đòn)"
+      },
+      {
+        "key": "3",
+        "effect": "Infinite Mana Lock",
+        "effect_vi": "Khóa Mana vô hạn"
+      },
+      {
+        "key": "4",
+        "effect": "Add 9,999 Quartz & Sun Crystals",
+        "effect_vi": "Cộng 9.999 Quartz và Sun Crystal"
+      }
+    ],
+    "translationName": "Vietnamese v1.0.0"
+  },
+  {
+    "id": "bo-path-of-the-teal-lotus",
+    "title": "Bō: Path of the Teal Lotus",
+    "thumbnail": "assets/thumbnails/bo-path-of-the-teal-lotus.jpg",
+    "version": "v1.1.0",
+    "engine": "Unity Mono",
+    "injection": "BepInEx 5 + Harmony (winhttp.dll)",
+    "tags": [
+      "Metroidvania",
+      "Platformer",
+      "Unity",
+      "BepInEx",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Bo-Trainer-v1.zip",
+    "repoFolder": "trainers/03.Bo-Path-of-the-Teal-Lotus",
+    "description": "Seamless Harmony plugin offering spike-safe invulnerability, Daruma air-reset, and live collectible map overlay.",
+    "description_vi": "Plugin Harmony mượt mà giúp miễn nhiễm gai nhọn, hồi Daruma khi ở trên không và hiện lớp phủ bản đồ vật phẩm thu thập theo thời gian thực.",
+    "features": [
+      "God Mode (Hazard/Spike/Freeze Immune)",
+      "Unlimited Air Jump & Daruma Reset",
+      "One-Hit Kill (Tengu Duo Safe)",
+      "Infinite Tea / Kettle Healing",
+      "Add Fox Fire Currency",
+      "Kodama & Collectible Map Overlay (F2)"
+    ],
+    "features_vi": [
+      "Bất tử (miễn nhiễm nguy hiểm/gai/đóng băng)",
+      "Nhảy trên không không giới hạn và hồi Daruma",
+      "Hạ gục một đòn (an toàn với Tengu Duo)",
+      "Hồi máu bằng trà / ấm trà vô hạn",
+      "Cộng tiền Fox Fire",
+      "Lớp phủ bản đồ Kodama và vật phẩm thu thập (F2)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode (Immune to damage, spikes, falls, ice)",
+        "effect_vi": "Bất tử (miễn nhiễm sát thương, gai, rơi, băng)"
+      },
+      {
+        "key": "F2",
+        "effect": "Toggle Kodama & Collectible Map Overlay",
+        "effect_vi": "Bật/tắt lớp phủ bản đồ Kodama và vật phẩm thu thập"
+      },
+      {
+        "key": "F3",
+        "effect": "Add +5,000 Fox Fire Currency",
+        "effect_vi": "Cộng +5.000 tiền Fox Fire"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Jump / Infinite Daruma Reset",
+        "effect_vi": "Nhảy không giới hạn / hồi Daruma vô hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill (Boss-safe)",
+        "effect_vi": "Hạ gục một đòn (an toàn với trùm)"
+      },
+      {
+        "key": "F6",
+        "effect": "Infinite Tea Kettle Healing",
+        "effect_vi": "Hồi máu bằng ấm trà vô hạn"
+      }
+    ]
+  },
+  {
+    "id": "creature-in-the-well",
+    "title": "Creature in the Well",
+    "thumbnail": "assets/thumbnails/creature-in-the-well.jpg",
+    "version": "v1.0.0",
+    "engine": "Unreal Engine 4 (x64)",
+    "injection": "Native Proxy DLL (xinput1_3.dll)",
+    "tags": [
+      "Action",
+      "Pinball-Hack-and-Slash",
+      "Unreal Engine",
+      "Native C++"
+    ],
+    "hasTranslation": false,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/CITW-Trainer-v1.zip",
+    "repoFolder": "trainers/04.Creature-in-the-Well",
+    "description": "Direct XInput proxy DLL providing energy locking, instant weapon charging, and core overload mechanics.",
+    "description_vi": "DLL proxy XInput trực tiếp, khóa năng lượng, nạp vũ khí tức thì và cơ chế quá tải lõi.",
+    "features": [
+      "God Mode / Invincibility",
+      "Unlimited Energy",
+      "Instant Weapon Charge",
+      "One-Hit Core Overload",
+      "Add Energy & Orbs",
+      "Configurable INI Hotkeys"
+    ],
+    "features_vi": [
+      "Bất tử / Vô địch",
+      "Năng lượng vô hạn",
+      "Nạp vũ khí tức thì",
+      "Quá tải lõi chỉ với một đòn",
+      "Cộng năng lượng và quả cầu",
+      "Phím tắt cấu hình qua file INI"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode (No damage from lasers or environmental turrets)",
+        "effect_vi": "Bất tử (không bị tia laser hay súng tháp trong môi trường gây sát thương)"
+      },
+      {
+        "key": "F2",
+        "effect": "Unlimited Energy Lock",
+        "effect_vi": "Khóa năng lượng vô hạn"
+      },
+      {
+        "key": "F3",
+        "effect": "Instant Max Weapon Charge",
+        "effect_vi": "Nạp đầy vũ khí tức thì"
+      },
+      {
+        "key": "F4",
+        "effect": "One-Hit Core Overload",
+        "effect_vi": "Quá tải lõi chỉ với một đòn"
+      },
+      {
+        "key": "F5",
+        "effect": "Add 50,000 Power Energy",
+        "effect_vi": "Cộng 50.000 năng lượng"
+      }
+    ]
+  },
+  {
+    "id": "dead-cells",
+    "title": "Dead Cells",
+    "thumbnail": "assets/thumbnails/dead-cells.jpg",
+    "version": "v1.0.0",
+    "engine": "HashLink / Heaps",
+    "injection": "HashLink Bytecode Patcher",
+    "tags": [
+      "Roguelite",
+      "Metroidvania",
+      "HashLink",
+      "Bytecode Patch",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/DeadCells-Trainer-v1.zip",
+    "repoFolder": "trainers/05.Dead-Cells",
+    "description": "Direct bytecode patcher for the HashLink VM bytecode structure, guaranteeing clean cell & gold locking.",
+    "description_vi": "Trình vá bytecode trực tiếp cho cấu trúc bytecode của máy ảo HashLink, đảm bảo khóa Cells và vàng ổn định.",
+    "features": [
+      "God Mode (No-Damage Lock)",
+      "Infinite Gold & Cells",
+      "Unlimited Jumps",
+      "One-Hit Kill",
+      "Instant Skill & Mutation Cooldowns"
+    ],
+    "features_vi": [
+      "Bất tử (khóa không nhận sát thương)",
+      "Vàng và Cells vô hạn",
+      "Nhảy không giới hạn",
+      "Hạ gục một đòn",
+      "Hồi chiêu kỹ năng và đột biến tức thì"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "Toggle God Mode",
+        "effect_vi": "Bật/tắt Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Infinite Gold (+100,000)",
+        "effect_vi": "Vàng vô hạn (+100.000)"
+      },
+      {
+        "key": "F3",
+        "effect": "Infinite Cells (+1,000)",
+        "effect_vi": "Cells vô hạn (+1.000)"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      }
+    ]
+  },
+  {
+    "id": "deaths-gambit-afterlife",
+    "title": "Death's Gambit: Afterlife",
+    "thumbnail": "assets/thumbnails/deaths-gambit-afterlife.jpg",
+    "version": "v4.1.0",
+    "engine": "GameMaker Studio 2 (VM)",
+    "injection": "UTMT Hook + xdelta3 Delta Patch",
+    "tags": [
+      "Souls-like",
+      "Metroidvania",
+      "GameMaker",
+      "Bytecode Delta",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DG-Afterlife-Trainer-v4-portable.zip",
+    "repoFolder": "trainers/06.Deaths-Gambit-Afterlife",
+    "description": "Compact 1MB xdelta binary patch modifying GMS2 VM bytecode for infinite jumps, feather locks, and instant essence. Trainer v4.1 also recognises the Vietnamese build, finds the game on any drive and can be combined with the Vietnamese pack.",
+    "description_vi": "Bản vá nhị phân xdelta nhỏ gọn khoảng 1 MB sửa bytecode máy ảo GMS2: nhảy vô hạn, khóa lông vũ hồi máu và essence tức thì. Bản v4.1 nhận ra cả bản Việt hóa, tự tìm game trên mọi ổ đĩa và có thể dùng chung với gói Việt hóa.",
+    "features": [
+      "God Mode + Infinite Feathers (F1)",
+      "Infinite Endurance + Soul Energy + Ammo (F2)",
+      "Essence Pickup Bonus +999 (F3)",
+      "Unlimited Air Jump (F4)",
+      "One-Hit Kill (F5)",
+      "Instant +99,999 Ultra Essence (G)"
+    ],
+    "features_vi": [
+      "Bất tử + Lông vũ vô hạn (F1)",
+      "Sức bền + năng lượng linh hồn + đạn vô hạn (F2)",
+      "Thưởng nhặt essence +999 (F3)",
+      "Nhảy trên không không giới hạn (F4)",
+      "Hạ gục một đòn (F5)",
+      "Tức thì +99.999 Ultra Essence (G)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode + Infinite Healing Feathers",
+        "effect_vi": "Bất tử + Lông vũ hồi máu vô hạn"
+      },
+      {
+        "key": "F2",
+        "effect": "Infinite Endurance + Soul Energy + Ammo",
+        "effect_vi": "Sức bền + năng lượng linh hồn + đạn vô hạn"
+      },
+      {
+        "key": "F3",
+        "effect": "Essence Pickup Bonus (+999 per pickup)",
+        "effect_vi": "Thưởng nhặt essence (+999 mỗi lần nhặt)"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill (Safe against merchants/NPCs)",
+        "effect_vi": "Hạ gục một đòn (an toàn với thương nhân/NPC)"
+      },
+      {
+        "key": "G",
+        "effect": "Instant +99,999 Ultra Essence & Auto-Save",
+        "effect_vi": "Tức thì +99.999 Ultra Essence và tự động lưu"
+      }
+    ],
+    "translationName": "Vietnamese v1.0.0"
+  },
+  {
+    "id": "ghost-song",
+    "title": "Ghost Song",
+    "thumbnail": "assets/thumbnails/ghost-song.jpg",
+    "version": "v2.0.0",
+    "engine": "Unity IL2CPP (DX11)",
+    "injection": "Native Proxy (version.dll) + ImGui DX11",
+    "tags": [
+      "Metroidvania",
+      "Atmospheric",
+      "Unity IL2CPP",
+      "ImGui Overlay",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/GhostSong-Trainer-v2.zip",
+    "repoFolder": "trainers/07.Ghost-Song",
+    "description": "Native version.dll proxy with MinHook and DX11 Present hook rendering a full Dear ImGui in-game menu.",
+    "description_vi": "DLL proxy version.dll dùng MinHook và hook Present của DX11 để vẽ menu Dear ImGui đầy đủ trong game.",
+    "features": [
+      "In-Game Dear ImGui Menu (Insert / F10)",
+      "God Mode",
+      "Infinite Nanites & Consumables",
+      "Unlimited Air Jumps",
+      "2x Move Speed",
+      "One-Hit Kill",
+      "Infinite Stamina & Spirit",
+      "Full Map & Icon Reveal"
+    ],
+    "features_vi": [
+      "Menu Dear ImGui trong game (Insert / F10)",
+      "Bất tử",
+      "Nanite và vật tiêu hao vô hạn",
+      "Nhảy trên không không giới hạn",
+      "Tốc độ di chuyển x2",
+      "Hạ gục một đòn",
+      "Thể lực và Tinh thần vô hạn",
+      "Hiện toàn bộ bản đồ và biểu tượng"
+    ],
+    "hotkeys": [
+      {
+        "key": "Insert or F10",
+        "effect": "Toggle In-Game Dear ImGui Overlay Menu",
+        "effect_vi": "Bật/tắt menu overlay Dear ImGui trong game"
+      },
+      {
+        "key": "F1",
+        "effect": "God Mode (No damage, cannot die)",
+        "effect_vi": "Bất tử (không nhận sát thương, không thể chết)"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Nanites (+10,000)",
+        "effect_vi": "Cộng Nanite (+10.000)"
+      },
+      {
+        "key": "F3",
+        "effect": "Infinite Nanites & Consumables Lock",
+        "effect_vi": "Khóa Nanite và vật tiêu hao vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Movement Speed",
+        "effect_vi": "Tốc độ di chuyển x2"
+      },
+      {
+        "key": "F6",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      },
+      {
+        "key": "F8",
+        "effect": "Infinite Stamina & Spirit",
+        "effect_vi": "Thể lực và Tinh thần vô hạn"
+      },
+      {
+        "key": "F9",
+        "effect": "Reveal Entire Map with All Items & Save Stations",
+        "effect_vi": "Hiện toàn bộ bản đồ cùng mọi vật phẩm và điểm lưu"
+      }
+    ]
+  },
+  {
+    "id": "guacamelee-stce",
+    "title": "Guacamelee! STCE",
+    "thumbnail": "assets/thumbnails/guacamelee-stce.jpg",
+    "version": "v1.0.0",
+    "engine": "Custom 2D C++ Engine",
+    "injection": "Native Proxy DLL (dinput8.dll)",
+    "tags": [
+      "Metroidvania",
+      "Brawler",
+      "Native C++",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Guacamelee-STCE-Trainer-v1.zip",
+    "repoFolder": "trainers/08.Guacamelee-STCE",
+    "description": "High-performance dinput8 proxy DLL hooking internal Luchador movement and currency routines. The uninstaller now also scans every drive to find the game.",
+    "description_vi": "DLL proxy dinput8 hiệu năng cao, hook các hàm di chuyển của Luchador và hàm xử lý tiền tệ bên trong game. Trình gỡ cài đặt giờ cũng tự quét mọi ổ đĩa để tìm game.",
+    "features": [
+      "God Mode / Invincible Luchador",
+      "Infinite Stamina",
+      "Unlimited Special Moves",
+      "Unlimited Air Jumps",
+      "Add Silver / Coins",
+      "One-Hit Kill"
+    ],
+    "features_vi": [
+      "Bất tử / Luchador vô địch",
+      "Thể lực vô hạn",
+      "Chiêu đặc biệt không giới hạn",
+      "Nhảy trên không không giới hạn",
+      "Cộng bạc / xu",
+      "Hạ gục một đòn"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Coins (+10,000)",
+        "effect_vi": "Cộng xu (+10.000)"
+      },
+      {
+        "key": "F3",
+        "effect": "Infinite Stamina & Special Moves",
+        "effect_vi": "Thể lực và chiêu đặc biệt vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      }
+    ]
+  },
+  {
+    "id": "gunslugs",
+    "title": "Gunslugs",
+    "thumbnail": "assets/thumbnails/gunslugs.jpg",
+    "version": "v1.0.0",
+    "engine": "Java 8 / LWJGL 2 (Packr)",
+    "injection": "URLClassLoader Classpath Override",
+    "tags": [
+      "Run-and-Gun",
+      "Retro",
+      "Java / LWJGL",
+      "Pixel HUD"
+    ],
+    "hasTranslation": false,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Gunslugs-Trainer-v1.zip",
+    "repoFolder": "trainers/09.Gunslugs",
+    "description": "Packr ClassLoader prepend adding a pixel-art HUD, level radar ESP, and fixing legacy Win10/11 fullscreen crashes.",
+    "description_vi": "Chèn ClassLoader của Packr thêm HUD pixel art, radar ESP toàn màn và sửa lỗi crash toàn màn hình trên Windows 10/11.",
+    "features": [
+      "Native Pixel HUD & Toasts",
+      "God Mode (F1)",
+      "Add Money (F2)",
+      "Unlimited Money & Items (F3)",
+      "Unlimited Jump (F4)",
+      "2x Speed (F5)",
+      "Full Level Radar / ESP (F6)",
+      "One-Hit Kill (F7)",
+      "Weapon Cycle (F8)",
+      "Windows 11 Fullscreen Crash Fix"
+    ],
+    "features_vi": [
+      "HUD pixel và thông báo gốc",
+      "Bất tử (F1)",
+      "Cộng tiền (F2)",
+      "Tiền và vật phẩm vô hạn (F3)",
+      "Nhảy không giới hạn (F4)",
+      "Tốc độ x2 (F5)",
+      "Radar / ESP toàn màn (F6)",
+      "Hạ gục một đòn (F7)",
+      "Đổi vũ khí (F8)",
+      "Sửa lỗi crash toàn màn hình trên Windows 11"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Money (+500)",
+        "effect_vi": "Cộng tiền (+500)"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Money & Ammo Lock",
+        "effect_vi": "Khóa tiền và đạn vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Jump",
+        "effect_vi": "Nhảy không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Movement Speed",
+        "effect_vi": "Tốc độ di chuyển x2"
+      },
+      {
+        "key": "F6",
+        "effect": "Full-Level Radar Bar & Objective ESP",
+        "effect_vi": "Thanh radar toàn màn và ESP mục tiêu"
+      },
+      {
+        "key": "F7",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      },
+      {
+        "key": "F8",
+        "effect": "Cycle Next Weapon",
+        "effect_vi": "Đổi sang vũ khí kế tiếp"
+      }
+    ]
+  },
+  {
+    "id": "gunslugs-2",
+    "title": "Gunslugs 2",
+    "thumbnail": "assets/thumbnails/gunslugs-2.jpg",
+    "version": "v1.0.0",
+    "engine": "Java 8 / LWJGL 2 (Packr)",
+    "injection": "URLClassLoader Classpath Override",
+    "tags": [
+      "Run-and-Gun",
+      "Retro",
+      "Java / LWJGL",
+      "Pixel HUD"
+    ],
+    "hasTranslation": false,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Gunslugs2-Trainer-v1.zip",
+    "repoFolder": "trainers/10.Gunslugs-2",
+    "description": "Zero-binary-modification Packr classpath injection with arcade HUD and full objective tracking radar.",
+    "description_vi": "Chèn classpath Packr mà không sửa file nhị phân, kèm HUD kiểu máy arcade và radar theo dõi toàn bộ mục tiêu.",
+    "features": [
+      "In-Game Pixel HUD",
+      "God Mode (F1)",
+      "Add Coins (F2)",
+      "Unlimited Money & Ammo (F3)",
+      "Unlimited Jump (F4)",
+      "2x Speed (F5)",
+      "Map Radar / Objective ESP (F6)",
+      "One-Hit Kill (F7)",
+      "Weapon Cycle (F8)"
+    ],
+    "features_vi": [
+      "HUD pixel trong game",
+      "Bất tử (F1)",
+      "Cộng xu (F2)",
+      "Tiền và đạn vô hạn (F3)",
+      "Nhảy không giới hạn (F4)",
+      "Tốc độ x2 (F5)",
+      "Radar bản đồ / ESP mục tiêu (F6)",
+      "Hạ gục một đòn (F7)",
+      "Đổi vũ khí (F8)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Coins (+500)",
+        "effect_vi": "Cộng xu (+500)"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Coins & Ammo Lock",
+        "effect_vi": "Khóa xu và đạn vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jump",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Movement Speed",
+        "effect_vi": "Tốc độ di chuyển x2"
+      },
+      {
+        "key": "F6",
+        "effect": "Map Radar / Objective ESP",
+        "effect_vi": "Radar bản đồ / ESP mục tiêu"
+      },
+      {
+        "key": "F7",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      },
+      {
+        "key": "F8",
+        "effect": "Cycle Weapon",
+        "effect_vi": "Đổi vũ khí"
+      }
+    ]
+  },
+  {
+    "id": "gunslugs-3-rogue-tactics",
+    "title": "Gunslugs 3: Rogue Tactics",
+    "thumbnail": "assets/thumbnails/gunslugs-3.jpg",
+    "version": "v1.0.0",
+    "engine": "Java 8 / LWJGL (Packr)",
+    "injection": "URLClassLoader Classpath Override",
+    "tags": [
+      "Stealth-Action",
+      "Roguelike",
+      "Java / LWJGL",
+      "Pixel HUD"
+    ],
+    "hasTranslation": false,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Gunslugs3-Trainer-v1.zip",
+    "repoFolder": "trainers/11.Gunslugs-3-Rogue-Tactics",
+    "description": "Injected directly ahead of encrypted game dat files, featuring full stealth item tracking and instant mission clears.",
+    "description_vi": "Chèn trực tiếp trước các file dat được mã hóa của game, có theo dõi vật phẩm ẩn và hoàn thành nhiệm vụ tức thì.",
+    "features": [
+      "Retro HUD & Menus",
+      "God Mode (F1)",
+      "Add Money (F2)",
+      "Unlimited Items & Ammo (F3)",
+      "Unlimited Jump (F4)",
+      "2x Speed (F5)",
+      "Full Level Map ESP (F6)",
+      "One-Hit Kill (F7)",
+      "Weapon Cycle (F8)"
+    ],
+    "features_vi": [
+      "HUD và menu phong cách retro",
+      "Bất tử (F1)",
+      "Cộng tiền (F2)",
+      "Vật phẩm và đạn vô hạn (F3)",
+      "Nhảy không giới hạn (F4)",
+      "Tốc độ x2 (F5)",
+      "ESP bản đồ toàn màn (F6)",
+      "Hạ gục một đòn (F7)",
+      "Đổi vũ khí (F8)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Money (+500)",
+        "effect_vi": "Cộng tiền (+500)"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Money & Items Lock",
+        "effect_vi": "Khóa tiền và vật phẩm vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Jump",
+        "effect_vi": "Nhảy không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Movement Speed",
+        "effect_vi": "Tốc độ di chuyển x2"
+      },
+      {
+        "key": "F6",
+        "effect": "Full Level Map ESP",
+        "effect_vi": "ESP bản đồ toàn màn"
+      },
+      {
+        "key": "F7",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      },
+      {
+        "key": "F8",
+        "effect": "Weapon Cycle",
+        "effect_vi": "Đổi vũ khí"
+      }
+    ]
+  },
+  {
+    "id": "nine-years-of-shadows",
+    "title": "9 Years of Shadows",
+    "thumbnail": "assets/thumbnails/nine-years-of-shadows.jpg",
+    "version": "v1.2.2",
+    "engine": "Unity Mono",
+    "injection": "BepInEx 5 + Harmony (winhttp.dll)",
+    "tags": [
+      "Metroidvania",
+      "Pixel Art",
+      "Unity",
+      "BepInEx",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/NineYearsOfShadows-Trainer-v1.zip",
+    "repoFolder": "trainers/12.Nine-Years-of-Shadows",
+    "description": "Harmony patches surviving darkness zones, curse traps, and element gates with instant light crystal boosting.",
+    "description_vi": "Các bản vá Harmony giúp vượt qua vùng bóng tối, bẫy nguyền rủa và cổng nguyên tố, kèm tăng tinh thể ánh sáng tức thì.",
+    "features": [
+      "God Mode (Darkness/Hazard Immune)",
+      "Infinite Armor & Shadow Gauge",
+      "Unlimited Jumps",
+      "Infinite Halberd Energy",
+      "Add Light Crystals (+10k)",
+      "One-Hit Kill"
+    ],
+    "features_vi": [
+      "Bất tử (miễn nhiễm bóng tối/nguy hiểm)",
+      "Giáp và thanh Bóng tối vô hạn",
+      "Nhảy không giới hạn",
+      "Năng lượng Halberd vô hạn",
+      "Cộng Tinh thể ánh sáng (+10k)",
+      "Hạ gục một đòn"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode (Immune to all hazards and curses)",
+        "effect_vi": "Bất tử (miễn nhiễm mọi nguy hiểm và lời nguyền)"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Light Crystals (+10,000)",
+        "effect_vi": "Cộng Tinh thể ánh sáng (+10.000)"
+      },
+      {
+        "key": "F3",
+        "effect": "Infinite Armor & Halberd Energy",
+        "effect_vi": "Giáp và năng lượng Halberd vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      }
+    ]
+  },
+  {
+    "id": "ogu-and-the-secret-forest",
+    "title": "Ogu & the Secret Forest",
+    "thumbnail": "assets/thumbnails/ogu-and-the-secret-forest.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity Mono",
+    "injection": "BepInEx 5 + Harmony (winhttp.dll)",
+    "tags": [
+      "Adventure",
+      "Puzzle",
+      "Unity",
+      "BepInEx"
+    ],
+    "hasTranslation": false,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Ogu-Trainer-v1.zip",
+    "repoFolder": "trainers/13.Ogu-and-the-Secret-Forest",
+    "description": "Lightweight Unity Mono BepInEx plugin unlocking infinite stamina rolls, heart locks, and insect currency injection.",
+    "description_vi": "Plugin BepInEx nhẹ cho Unity Mono: lăn không tốn thể lực, khóa tim và thêm tiền tệ côn trùng.",
+    "features": [
+      "God Mode (Infinite Hearts)",
+      "Infinite Stamina / Unlimited Roll",
+      "Unlimited Sprint & Jump",
+      "Add Bugs & Coins",
+      "One-Hit Kill"
+    ],
+    "features_vi": [
+      "Bất tử (tim vô hạn)",
+      "Thể lực vô hạn / lăn không giới hạn",
+      "Chạy nước rút và nhảy không giới hạn",
+      "Cộng côn trùng và xu",
+      "Hạ gục một đòn"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode (Infinite Hearts)",
+        "effect_vi": "Bất tử (tim vô hạn)"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Bugs & Currency (+5,000)",
+        "effect_vi": "Cộng côn trùng và tiền tệ (+5.000)"
+      },
+      {
+        "key": "F3",
+        "effect": "Infinite Stamina Lock",
+        "effect_vi": "Khóa thể lực vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Jump / Sprint",
+        "effect_vi": "Nhảy / chạy nước rút không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      }
+    ]
+  },
+  {
+    "id": "shogun-showdown",
+    "title": "Shogun Showdown",
+    "thumbnail": "assets/thumbnails/shogun-showdown.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity 2021 Mono",
+    "injection": "BepInEx 5.4.23 + HarmonyX",
+    "tags": [
+      "Turn-Based",
+      "Deckbuilder",
+      "Roguelike",
+      "Unity",
+      "BepInEx"
+    ],
+    "hasTranslation": false,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/ShogunShowdown-Trainer-v1.zip",
+    "repoFolder": "trainers/14.Shogun-Showdown",
+    "description": "Comprehensive HarmonyX plugin with tile cooldown zeroing, infinite potion uses, and instant full sector map reveal.",
+    "description_vi": "Plugin HarmonyX toàn diện: đưa hồi chiêu ô về 0, dùng thuốc vô hạn và hiện toàn bộ bản đồ khu vực ngay lập tức.",
+    "features": [
+      "God Mode (F1)",
+      "Infinite Money & Meta (F2)",
+      "Special Move Cooldown Lock (F3)",
+      "2x Character Move Distance (F4)",
+      "2x Game Speed (F5)",
+      "Infinite Consumable Potions (F6)",
+      "No Tile Cooldown (F7)",
+      "One-Hit Kill (F8)",
+      "Reveal Full Sector Map (F9)"
+    ],
+    "features_vi": [
+      "Bất tử (F1)",
+      "Tiền và Meta vô hạn (F2)",
+      "Khóa hồi chiêu chiêu đặc biệt (F3)",
+      "Khoảng cách di chuyển nhân vật x2 (F4)",
+      "Tốc độ game x2 (F5)",
+      "Thuốc tiêu hao vô hạn (F6)",
+      "Không hồi chiêu ô (F7)",
+      "Hạ gục một đòn (F8)",
+      "Hiện toàn bộ bản đồ khu vực (F9)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Infinite Coins & Meta Currency",
+        "effect_vi": "Xu và tiền Meta vô hạn"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Special Move (Dash/Jump)",
+        "effect_vi": "Chiêu đặc biệt không giới hạn (Lướt/Nhảy)"
+      },
+      {
+        "key": "F4",
+        "effect": "2x Character Move Distance",
+        "effect_vi": "Khoảng cách di chuyển nhân vật x2"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Game Speed",
+        "effect_vi": "Tốc độ game x2"
+      },
+      {
+        "key": "F6",
+        "effect": "Infinite Consumable Potions",
+        "effect_vi": "Thuốc tiêu hao vô hạn"
+      },
+      {
+        "key": "F7",
+        "effect": "No Tile Cooldown",
+        "effect_vi": "Không hồi chiêu ô"
+      },
+      {
+        "key": "F8",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      },
+      {
+        "key": "F9",
+        "effect": "Reveal Entire Sector Map",
+        "effect_vi": "Hiện toàn bộ bản đồ khu vực"
+      }
+    ]
+  },
+  {
+    "id": "voidwrought",
+    "title": "Voidwrought",
+    "thumbnail": "assets/thumbnails/voidwrought.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity Mono",
+    "injection": "BepInEx 5 + Harmony (winhttp.dll)",
+    "tags": [
+      "Metroidvania",
+      "Cosmic Horror",
+      "Unity",
+      "BepInEx",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Voidwrought-Trainer-v1.zip",
+    "repoFolder": "trainers/15.Voidwrought",
+    "description": "Harmony runtime hook for seamless ichor healing, unlimited air dashes, and void soul multiplication.",
+    "description_vi": "Hook Harmony lúc chạy cho phép hồi máu bằng ichor liền mạch, lướt trên không không giới hạn và nhân đôi linh hồn hư không.",
+    "features": [
+      "God Mode",
+      "Infinite Void Souls / Currency",
+      "Unlimited Air Jumps & Dash",
+      "Infinite Healing / Ichor",
+      "One-Hit Kill"
+    ],
+    "features_vi": [
+      "Bất tử",
+      "Linh hồn hư không / tiền tệ vô hạn",
+      "Nhảy và lướt trên không không giới hạn",
+      "Hồi máu / Ichor vô hạn",
+      "Hạ gục một đòn"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Add Void Souls (+10,000)",
+        "effect_vi": "Cộng Linh hồn hư không (+10.000)"
+      },
+      {
+        "key": "F3",
+        "effect": "Infinite Ichor & Healing",
+        "effect_vi": "Ichor và hồi máu vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Air Jumps & Dash",
+        "effect_vi": "Nhảy và lướt trên không không giới hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "One-Hit Kill",
+        "effect_vi": "Hạ gục một đòn"
+      }
+    ]
+  },
+  {
+    "id": "wizard-of-legend",
+    "title": "Wizard of Legend",
+    "thumbnail": "assets/thumbnails/wizard-of-legend.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity Mono",
+    "injection": "Mono.Cecil IL Injector",
+    "tags": [
+      "Roguelike",
+      "Spellcasting",
+      "Unity",
+      "IL Injector",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/WizardofLegend-Trainer-v1.zip",
+    "repoFolder": "trainers/16.Wizard-of-Legend",
+    "description": "Non-destructive IL injection calling InitDebugOptions directly on game update, unlocking full developer tools. The installer now also finds the game in F:\\EpicGames.",
+    "description_vi": "Chèn IL không phá hủy, gọi trực tiếp InitDebugOptions mỗi lần game cập nhật để mở toàn bộ công cụ nhà phát triển. Trình cài đặt giờ cũng tìm game trong F:\\EpicGames.",
+    "features": [
+      "Unlocks Native Developer Debug Menu (Backspace)",
+      "God Mode (2)",
+      "Max Difficulty (1)",
+      "Slow-Motion Speeds (3)",
+      "Fullscreen Minimap (4)",
+      "+9999 Gold & +999 Chaos Gems",
+      "Wrath of Developer (Kill All)"
+    ],
+    "features_vi": [
+      "Mở menu Debug gốc của nhà phát triển (Backspace)",
+      "Bất tử (2)",
+      "Độ khó tối đa (1)",
+      "Các mức quay chậm (3)",
+      "Bản đồ thu nhỏ toàn màn hình (4)",
+      "+9999 vàng và +999 Chaos Gem",
+      "Cơn thịnh nộ của nhà phát triển (diệt tất cả)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Backspace",
+        "effect": "Toggle Developer Debug Menu UI",
+        "effect_vi": "Bật/tắt giao diện menu Debug của nhà phát triển"
+      },
+      {
+        "key": "1",
+        "effect": "Toggle Max Difficulty",
+        "effect_vi": "Bật/tắt độ khó tối đa"
+      },
+      {
+        "key": "2",
+        "effect": "Toggle God Mode (Invincibility)",
+        "effect_vi": "Bật/tắt Bất tử (vô địch)"
+      },
+      {
+        "key": "3",
+        "effect": "Cycle Slow-Motion Speeds (0.25x, 0.5x, 1x)",
+        "effect_vi": "Đổi mức quay chậm (0,25x, 0,5x, 1x)"
+      },
+      {
+        "key": "4",
+        "effect": "Toggle Fullscreen Minimap",
+        "effect_vi": "Bật/tắt bản đồ thu nhỏ toàn màn hình"
+      },
+      {
+        "key": "- / =",
+        "key_vi": "- / =",
+        "effect": "Camera Zoom Out / In",
+        "effect_vi": "Thu nhỏ / phóng to camera"
+      },
+      {
+        "key": "Menu Action",
+        "key_vi": "Thao tác trong menu",
+        "effect": "+9999 Gold & +999 Chaos Gems",
+        "effect_vi": "+9999 vàng và +999 Chaos Gem"
+      },
+      {
+        "key": "Menu Action",
+        "key_vi": "Thao tác trong menu",
+        "effect": "Wrath of Developer (Instant kill all screen enemies)",
+        "effect_vi": "Cơn thịnh nộ của nhà phát triển (diệt ngay mọi kẻ địch trên màn hình)"
+      },
+      {
+        "key": "Menu Action",
+        "key_vi": "Thao tác trong menu",
+        "effect": "Unlock All Spells, Relics, and Robes",
+        "effect_vi": "Mở khóa mọi phép thuật, di vật và áo choàng"
+      }
+    ],
+    "translationName": "Vietnamese v1.0.0"
+  },
+  {
+    "injection": "Mono Metadata Reflection (ee_resolve.lua)",
+    "id": "eastern-exorcist",
+    "thumbnail": "assets/thumbnails/eastern-exorcist.jpg",
+    "repoFolder": "trainers/17.Eastern-Exorcist",
+    "title": "Eastern Exorcist",
+    "tags": [
+      "Action",
+      "2D Soulslike",
+      "Unity",
+      "Mono Reflection",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/EasternExorcist-Trainer-v1.zip",
+    "description": "Mono metadata resolver enumerating CapacityProp and PlayerProperties directly without value scanning.",
+    "description_vi": "Bộ phân giải metadata Mono liệt kê trực tiếp CapacityProp và PlayerProperties mà không cần quét giá trị.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Unity Mono",
+    "features": [
+      "Damage Immunity (TakeDamageFactor = 0)",
+      "Attack Power Multiplier 10x",
+      "Soul Reward Multiplier 10x",
+      "2x Movement Speed",
+      "Free Level-Ups (Zero EXP)",
+      "Free Skill Tree Node Unlocks"
+    ],
+    "features_vi": [
+      "Miễn nhiễm sát thương (TakeDamageFactor = 0)",
+      "Hệ số sức tấn công x10",
+      "Hệ số điểm linh hồn x10",
+      "Tốc độ di chuyển x2",
+      "Lên cấp miễn phí (0 EXP)",
+      "Mở nút cây kỹ năng miễn phí"
+    ],
+    "hotkeys": [
+      {
+        "key": "ee_resolve.lua",
+        "effect": "Auto-resolves state, applies multipliers, and builds live cheat table",
+        "effect_vi": "Tự phân giải trạng thái, áp hệ số và dựng bảng cheat trực tiếp"
+      },
+      {
+        "key": "TakeDamageFactor",
+        "effect": "0 = Immune to all damage",
+        "effect_vi": "0 = miễn nhiễm mọi sát thương"
+      },
+      {
+        "key": "AttackFactor",
+        "effect": "10x attack damage",
+        "effect_vi": "Sát thương tấn công x10"
+      },
+      {
+        "key": "SoulRewardFactor",
+        "effect": "10x soul gain",
+        "effect_vi": "Điểm linh hồn nhận được x10"
+      },
+      {
+        "key": "MoveSpeedFactor",
+        "effect": "2x character movement speed",
+        "effect_vi": "Tốc độ di chuyển nhân vật x2"
+      },
+      {
+        "key": "FreeLevelUps",
+        "effect": "Level up at zero exp cost",
+        "effect_vi": "Lên cấp mà không tốn EXP"
+      }
+    ]
+  },
+  {
+    "injection": "Static Singleton Root Keeper (Figment.CT)",
+    "id": "figment",
+    "thumbnail": "assets/thumbnails/figment.jpg",
+    "repoFolder": "trainers/18.Figment",
+    "title": "Figment",
+    "tags": [
+      "Action-Adventure",
+      "Surreal",
+      "Unity",
+      "Singleton Keeper",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Figment-Trainer-v1.zip",
+    "description": "Plug-and-play cheat table following PlayerManager and CameraManager singleton roots with a 3000ms scene-keeper.",
+    "description_vi": "Bảng cheat cắm là chạy, bám theo gốc singleton của PlayerManager và CameraManager với bộ giữ cảnh 3000ms.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Unity Mono",
+    "features": [
+      "No Damage (isInvulnerable = 1)",
+      "Character Movement Speed 2.0x",
+      "Camera Zoom-Out Expansion (2.66x)",
+      "Scene-Transition Proof Auto-Keeper"
+    ],
+    "features_vi": [
+      "Không nhận sát thương (isInvulnerable = 1)",
+      "Tốc độ di chuyển nhân vật 2,0x",
+      "Mở rộng thu nhỏ camera (2,66x)",
+      "Tự giữ khi chuyển cảnh"
+    ],
+    "hotkeys": [
+      {
+        "key": "Trainer Activate",
+        "key_vi": "Kích hoạt trainer",
+        "effect": "Automatically attaches and tracks singleton roots",
+        "effect_vi": "Tự động gắn vào và theo dõi gốc singleton"
+      },
+      {
+        "key": "No Damage",
+        "key_vi": "Không nhận sát thương",
+        "effect": "Enabled (invulnerable to all enemy damage)",
+        "effect_vi": "Bật (miễn nhiễm mọi sát thương từ kẻ địch)"
+      },
+      {
+        "key": "Character Speed",
+        "key_vi": "Tốc độ nhân vật",
+        "effect": "2.0x walking/running speed",
+        "effect_vi": "Tốc độ đi/chạy 2,0x"
+      },
+      {
+        "key": "Camera Zoom-Out",
+        "key_vi": "Thu nhỏ camera",
+        "effect": "Widens field of view",
+        "effect_vi": "Mở rộng tầm nhìn"
+      }
+    ]
+  },
+  {
+    "injection": "Mono Metadata Hook + Root-Motion Animator (f2_resolve.lua)",
+    "id": "figment-2-creed-valley",
+    "thumbnail": "assets/thumbnails/figment-2-creed-valley.jpg",
+    "repoFolder": "trainers/19.Figment-2-Creed-Valley",
+    "title": "Figment 2: Creed Valley",
+    "tags": [
+      "Action-Adventure",
+      "Musical",
+      "Unity",
+      "Animator Hook",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Figment2-Trainer-v1.zip",
+    "description": "Custom resolver traversing non-standard 'Figment' assembly definitions, scaling root-motion Animator.speed.",
+    "description_vi": "Bộ phân giải tùy chỉnh duyệt các định nghĩa assembly 'Figment' không chuẩn và nhân tốc độ Animator.speed của root-motion.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Unity Mono (Figment Assembly)",
+    "features": [
+      "God Mode (isInvulnerable = 1)",
+      "Animation & Run Speed 3.0x",
+      "Max Health Expansion",
+      "Instant Shard Collector",
+      "Camera Zoom-Out Addition",
+      "Emergency Stop Script (f2_stop.lua)"
+    ],
+    "features_vi": [
+      "Bất tử (isInvulnerable = 1)",
+      "Tốc độ hoạt ảnh và chạy 3,0x",
+      "Mở rộng máu tối đa",
+      "Thu thập mảnh ngay lập tức",
+      "Thêm thu nhỏ camera",
+      "Script dừng khẩn cấp (f2_stop.lua)"
+    ],
+    "hotkeys": [
+      {
+        "key": "f2_resolve.lua",
+        "effect": "Executes full resolver and applies settings",
+        "effect_vi": "Chạy bộ phân giải đầy đủ và áp dụng cài đặt"
+      },
+      {
+        "key": "Invulnerable",
+        "key_vi": "Bất tử",
+        "effect": "True (freeze isInvulnerable = 1)",
+        "effect_vi": "Đúng (khóa isInvulnerable = 1)"
+      },
+      {
+        "key": "Anim Speed",
+        "key_vi": "Tốc độ hoạt ảnh",
+        "effect": "3.0x (tunes movement and combat animation rate)",
+        "effect_vi": "3,0x (tinh chỉnh tốc độ hoạt ảnh di chuyển và chiến đấu)"
+      },
+      {
+        "key": "Camera Zoom",
+        "key_vi": "Zoom camera",
+        "effect": "5.0 (expands orthographic view)",
+        "effect_vi": "5,0 (mở rộng góc nhìn orthographic)"
+      },
+      {
+        "key": "f2_stop.lua",
+        "effect": "Emergency stop / restore stock values",
+        "effect_vi": "Dừng khẩn cấp / khôi phục giá trị gốc"
+      }
+    ]
+  },
+  {
+    "injection": "PlayerHealthBar._pawn Reflection (jotun_resolve.lua)",
+    "id": "jotun-valhalla-edition",
+    "thumbnail": "assets/thumbnails/jotun-valhalla-edition.jpg",
+    "repoFolder": "trainers/20.Jotun-Valhalla-Edition",
+    "title": "Jotun: Valhalla Edition",
+    "tags": [
+      "Action",
+      "Mythology",
+      "Unity",
+      "Pawn Reflection",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Jotun-Trainer-v1.zip",
+    "description": "Direct reflection through PlayerHealthBar._pawn, giving unlimited god power charges and 10x attack multipliers.",
+    "description_vi": "Reflection trực tiếp qua PlayerHealthBar._pawn, cho vô hạn lượt sức mạnh thần và hệ số tấn công x10.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Unity Mono",
+    "features": [
+      "God Power Charges 99 (Never Deplete)",
+      "Move Speed Multiplier 4.0x",
+      "Normal Attack Damage 100 (10x stock)",
+      "Charged Attack Damage 100",
+      "Invulnerability Freeze"
+    ],
+    "features_vi": [
+      "Sức mạnh thần 99 lượt (không bao giờ cạn)",
+      "Hệ số tốc độ di chuyển 4,0x",
+      "Sát thương đòn thường 100 (gấp 10 lần gốc)",
+      "Sát thương đòn tụ lực 100",
+      "Khóa bất tử"
+    ],
+    "hotkeys": [
+      {
+        "key": "jotun_resolve.lua",
+        "effect": "Single-run full pawn resolution",
+        "effect_vi": "Phân giải pawn đầy đủ trong một lần chạy"
+      },
+      {
+        "key": "God Powers",
+        "key_vi": "Sức mạnh thần",
+        "effect": "99 charges (Thor, Freya, Heimdall, etc. never deplete)",
+        "effect_vi": "99 lượt (Thor, Freya, Heimdall... không bao giờ cạn)"
+      },
+      {
+        "key": "Speed Multiplier",
+        "key_vi": "Hệ số tốc độ",
+        "effect": "4.0x sprint/run speed",
+        "effect_vi": "Tốc độ chạy nước rút/chạy 4,0x"
+      },
+      {
+        "key": "Normal Attack",
+        "key_vi": "Đòn thường",
+        "effect": "100 damage (was 10)",
+        "effect_vi": "100 sát thương (gốc là 10)"
+      },
+      {
+        "key": "Charged Attack",
+        "key_vi": "Đòn tụ lực",
+        "effect": "100 damage (was 55)",
+        "effect_vi": "100 sát thương (gốc là 55)"
+      }
+    ]
+  },
+  {
+    "injection": "Guarded VTable Health-Write Hook (Redacted.CT)",
+    "id": "redacted",
+    "thumbnail": "assets/thumbnails/redacted.jpg",
+    "repoFolder": "trainers/21.Redacted",
+    "title": "[REDACTED]",
+    "tags": [
+      "Roguelike",
+      "Action",
+      "Unreal Engine",
+      "VTable Hook",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Redacted-Trainer-v1.zip",
+    "description": "Unreal Engine 4 shipping binary hook blocking player health decrements with player-vtable validation.",
+    "description_vi": "Hook file thực thi shipping của Unreal Engine 4 chặn việc giảm máu của người chơi, có kiểm tra vtable của người chơi.",
+    "version": "v1.2.1",
+    "hasTranslation": false,
+    "engine": "Unreal Engine 4 (64-bit)",
+    "features": [
+      "No Damage (Player-VTable Guarded)",
+      "100x Collected Item Multiplier",
+      "Currency Wallet Resolver (Tracks 7 In-Game Currencies)"
+    ],
+    "features_vi": [
+      "Không nhận sát thương (bảo vệ vtable người chơi)",
+      "Hệ số vật phẩm thu thập x100",
+      "Bộ phân giải ví tiền tệ (theo dõi 7 loại tiền trong game)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Trainer Activate",
+        "key_vi": "Kích hoạt trainer",
+        "effect": "Attaches to Redacted-Win64-Shipping.exe",
+        "effect_vi": "Gắn vào Redacted-Win64-Shipping.exe"
+      },
+      {
+        "key": "No Damage",
+        "key_vi": "Không nhận sát thương",
+        "effect": "Enabled (Blocks damage, healing functions normally)",
+        "effect_vi": "Bật (chặn sát thương, hồi máu vẫn bình thường)"
+      },
+      {
+        "key": "Collected Items",
+        "key_vi": "Vật phẩm thu thập",
+        "effect": "100x multiplier on progression rewards",
+        "effect_vi": "Hệ số x100 cho phần thưởng tiến trình"
+      },
+      {
+        "key": "Wallet Resolver",
+        "key_vi": "Bộ phân giải ví",
+        "effect": "Monitors active currency balances",
+        "effect_vi": "Theo dõi số dư các loại tiền đang dùng"
+      }
+    ]
+  },
+  {
+    "injection": "Persistent Mono Root Keeper (RiverCityGirls.CT)",
+    "id": "river-city-girls",
+    "thumbnail": "assets/thumbnails/river-city-girls.jpg",
+    "repoFolder": "trainers/22.River-City-Girls",
+    "title": "River City Girls",
+    "tags": [
+      "Beat 'em up",
+      "Action",
+      "Unity",
+      "Singleton Keeper",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/RiverCityGirls-Trainer-v1.zip",
+    "description": "Tracks PlayerManager.s_instance and PlayerAttributes with persistent scene hooks and stat caps.",
+    "description_vi": "Theo dõi PlayerManager.s_instance và PlayerAttributes bằng hook cảnh bền vững và giới hạn chỉ số.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Unity Mono",
+    "features": [
+      "No Damage (Invincibility Lock)",
+      "One-Hit Kill (100,000x Damage Multiplier)",
+      "Money & XP Multiplier 10x",
+      "Movement Speed 2.0x",
+      "Max All Character Stats (Caps Stamina, Special, Agility, Weapons, Attack, Luck)"
+    ],
+    "features_vi": [
+      "Không nhận sát thương (khóa vô địch)",
+      "Hạ gục một đòn (hệ số sát thương 100.000x)",
+      "Hệ số tiền và XP x10",
+      "Tốc độ di chuyển 2,0x",
+      "Tối đa mọi chỉ số nhân vật (Thể lực, Đặc biệt, Nhanh nhẹn, Vũ khí, Tấn công, May mắn)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Trainer Activate",
+        "key_vi": "Kích hoạt trainer",
+        "effect": "Initializes hooks & 3000ms keeper",
+        "effect_vi": "Khởi tạo hook và bộ giữ 3000ms"
+      },
+      {
+        "key": "No Damage",
+        "key_vi": "Không nhận sát thương",
+        "effect": "Enabled (Uses debug-invincibility + player invincibility)",
+        "effect_vi": "Bật (dùng debug-invincibility và player invincibility)"
+      },
+      {
+        "key": "One-Hit Kill",
+        "key_vi": "Hạ gục một đòn",
+        "effect": "Enabled (100,000x player & weapon damage)",
+        "effect_vi": "Bật (sát thương người chơi và vũ khí 100.000x)"
+      },
+      {
+        "key": "Money + XP Multiplier",
+        "key_vi": "Tiền + XP",
+        "effect": "10x gain multiplier",
+        "effect_vi": "Hệ số nhận tiền và XP x10"
+      },
+      {
+        "key": "Character Speed",
+        "key_vi": "Tốc độ nhân vật",
+        "effect": "2.0x walk/run speed",
+        "effect_vi": "Tốc độ đi/chạy 2,0x"
+      },
+      {
+        "key": "Max All Stats",
+        "key_vi": "Tối đa mọi chỉ số",
+        "effect": "Caps all 4 character profile attributes",
+        "effect_vi": "Tối đa cả 4 thuộc tính hồ sơ nhân vật"
+      }
+    ]
+  },
+  {
+    "injection": "Static Module-Anchored Pointer Path (ScourgeBringer.CT)",
+    "id": "scourgebringer",
+    "thumbnail": "assets/thumbnails/scourgebringer.jpg",
+    "repoFolder": "trainers/23.ScourgeBringer",
+    "title": "ScourgeBringer",
+    "tags": [
+      "Roguelite",
+      "Platformer",
+      "Native AOT",
+      "Pointer Path",
+      "Cheat Engine"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/ScourgeBringer-Trainer-v1.zip",
+    "description": "Direct module pointer path [[ScourgeBringer.exe+1F57F98]+8] anchored to player object; zero scripts needed.",
+    "description_vi": "Đường dẫn con trỏ module trực tiếp [[ScourgeBringer.exe+1F57F98]+8] neo vào đối tượng người chơi, không cần script.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Native AOT (64-bit)",
+    "features": [
+      "Infinite HP / Max HP Lock",
+      "Infinite Blood Shards",
+      "Infinite Skill Points",
+      "Unlimited Buff Stacks (Reload +500%, Sword Damage +500%, Gun Damage +500%, Critical Rate +500%)"
+    ],
+    "features_vi": [
+      "Khóa HP / HP tối đa vô hạn",
+      "Mảnh máu vô hạn",
+      "Điểm kỹ năng vô hạn",
+      "Chồng buff không giới hạn (Nạp đạn +500%, Sát thương kiếm +500%, Sát thương súng +500%, Tỉ lệ chí mạng +500%)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Load Table",
+        "key_vi": "Nạp bảng",
+        "effect": "Instant resolution on table load",
+        "effect_vi": "Phân giải ngay khi nạp bảng"
+      },
+      {
+        "key": "HP / Max HP",
+        "key_vi": "HP / HP tối đa",
+        "effect": "Freeze at desired health",
+        "effect_vi": "Đóng băng ở mức máu mong muốn"
+      },
+      {
+        "key": "Blood Shards",
+        "key_vi": "Mảnh máu",
+        "effect": "Set custom currency quantity",
+        "effect_vi": "Đặt số lượng tiền tệ tùy ý"
+      },
+      {
+        "key": "Skill Points",
+        "key_vi": "Điểm kỹ năng",
+        "effect": "Unlocks all tree progression",
+        "effect_vi": "Mở khóa toàn bộ tiến trình cây kỹ năng"
+      },
+      {
+        "key": "Buff Stacks",
+        "key_vi": "Chồng buff",
+        "effect": "Uncapped stack injection (+5% per stack)",
+        "effect_vi": "Chèn chồng buff không giới hạn (+5% mỗi chồng)"
+      }
+    ]
+  },
+  {
+    "injection": "Chrome DevTools Protocol (CDP) WebSocket Injector",
+    "id": "sol-cesto",
+    "thumbnail": "assets/thumbnails/sol-cesto.jpg",
+    "repoFolder": "trainers/24.Sol-Cesto",
+    "title": "Sol Cesto",
+    "tags": [
+      "Roguelike",
+      "Dungeon Crawler",
+      "Construct 3",
+      "WebView2",
+      "CDP Python"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SolCesto-Trainer-v1.zip",
+    "description": "Direct WebSocket CDP bridge connecting to msedgewebview2.exe Web Worker runtime (workermain.js).",
+    "description_vi": "Cầu nối WebSocket CDP trực tiếp tới runtime Web Worker (workermain.js) của msedgewebview2.exe.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Construct 3 (HTML5 / WebView2)",
+    "features": [
+      "Dual Launcher (PlaySolCesto.bat / StartTrainer.bat)",
+      "God Mode (Infinite Lives & Shields)",
+      "Infinite Gold & Keys",
+      "Instant Room Clear",
+      "Unlock All Character Stars & Perks",
+      "Real-Time CDP Worker Memory Injection"
+    ],
+    "features_vi": [
+      "Hai trình khởi chạy (PlaySolCesto.bat / StartTrainer.bat)",
+      "Bất tử (mạng và khiên vô hạn)",
+      "Vàng và chìa khóa vô hạn",
+      "Dọn phòng tức thì",
+      "Mở khóa mọi sao và đặc quyền nhân vật",
+      "Chèn bộ nhớ Worker CDP theo thời gian thực"
+    ],
+    "hotkeys": [
+      {
+        "key": "PlaySolCesto.bat",
+        "effect": "Launches game with remote debugging & starts trainer",
+        "effect_vi": "Chạy game với chế độ gỡ lỗi từ xa và khởi động trainer"
+      },
+      {
+        "key": "StartTrainer.bat",
+        "effect": "Attaches to already-running game on port 9222",
+        "effect_vi": "Gắn vào game đang chạy qua cổng 9222"
+      },
+      {
+        "key": "God Mode",
+        "key_vi": "Bất tử",
+        "effect": "Infinite health & shield recharge",
+        "effect_vi": "Máu và khiên hồi vô hạn"
+      },
+      {
+        "key": "Currencies",
+        "key_vi": "Tiền tệ",
+        "effect": "Max gold, keys, stars",
+        "effect_vi": "Vàng, chìa khóa và sao ở mức tối đa"
+      },
+      {
+        "key": "Auto-Clear",
+        "key_vi": "Tự động dọn phòng",
+        "effect": "Instant room win",
+        "effect_vi": "Thắng phòng ngay lập tức"
+      }
+    ]
+  },
+  {
+    "injection": "BepInEx 5.4.23 + HarmonyX (winhttp.dll)",
+    "id": "speedbrawl",
+    "thumbnail": "assets/thumbnails/speedbrawl.jpg",
+    "repoFolder": "trainers/25.SpeedBrawl",
+    "title": "SpeedBrawl",
+    "tags": [
+      "Beat 'em up",
+      "Racing-Combat",
+      "Unity",
+      "BepInEx",
+      "In-Game Menu"
+    ],
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/SpeedBrawl-Trainer-v1.zip",
+    "description": "Comprehensive BepInEx & HarmonyX in-game overlay trainer with God Mode, unlimited jumps, stamina lock, infinite coins & items, and full-screen item ESP.",
+    "description_vi": "Trainer overlay toàn diện dùng BepInEx và HarmonyX: bất tử, nhảy không giới hạn, khóa thể lực, xu và vật phẩm vô hạn, cùng ESP vật phẩm toàn màn hình.",
+    "version": "v1.0.0",
+    "hasTranslation": false,
+    "engine": "Unity 2019 Mono",
+    "features": [
+      "In-Game Overlay Menu (Insert, Mouse-Operable)",
+      "God Mode (F1 - Player Heroes Ignore Damage)",
+      "Unlimited Air Jumps (F2)",
+      "Character Move Speed x2 (F3)",
+      "Infinite Stamina / Special (F4)",
+      "Infinite Coins (F5 - Lock at 9,999,999)",
+      "Add 100,000 Coins (F6)",
+      "Infinite Items / No Item Loss (F7)",
+      "Unlock All Gear Items (F8)",
+      "Show All Items / World ESP (F9)",
+      "One-Hit Kill on Enemies (F10)",
+      "Unlock All Championships (F11)",
+      "Force Save (Home)"
+    ],
+    "features_vi": [
+      "Menu overlay trong game (Insert, dùng được chuột)",
+      "Bất tử (F1 - anh hùng người chơi bỏ qua sát thương)",
+      "Nhảy trên không không giới hạn (F2)",
+      "Tốc độ di chuyển nhân vật x2 (F3)",
+      "Thể lực / Đặc biệt vô hạn (F4)",
+      "Xu vô hạn (F5 - khóa ở 9.999.999)",
+      "Cộng 100.000 xu (F6)",
+      "Vật phẩm vô hạn / không mất vật phẩm (F7)",
+      "Mở khóa toàn bộ trang bị (F8)",
+      "Hiện mọi vật phẩm / ESP thế giới (F9)",
+      "Hạ gục kẻ địch một đòn (F10)",
+      "Mở khóa mọi chức vô địch (F11)",
+      "Lưu game cưỡng bức (Home)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Insert",
+        "effect": "Toggle In-Game Trainer Overlay Menu",
+        "effect_vi": "Bật/tắt menu overlay trainer trong game"
+      },
+      {
+        "key": "F1",
+        "effect": "God Mode (Player heroes ignore non-helpful damage)",
+        "effect_vi": "Bất tử (anh hùng người chơi bỏ qua sát thương không có lợi)"
+      },
+      {
+        "key": "F2",
+        "effect": "Unlimited Air Jumps",
+        "effect_vi": "Nhảy trên không không giới hạn"
+      },
+      {
+        "key": "F3",
+        "effect": "Character Move Speed 2x",
+        "effect_vi": "Tốc độ di chuyển nhân vật x2"
+      },
+      {
+        "key": "F4",
+        "effect": "Infinite Stamina / Special Energy",
+        "effect_vi": "Thể lực / năng lượng đặc biệt vô hạn"
+      },
+      {
+        "key": "F5",
+        "effect": "Infinite Coins (Locks balance at 9,999,999)",
+        "effect_vi": "Xu vô hạn (khóa số dư ở 9.999.999)"
+      },
+      {
+        "key": "F6",
+        "effect": "Add +100,000 Coins (Clamps at 999,999,999)",
+        "effect_vi": "Cộng +100.000 xu (giới hạn ở 999.999.999)"
+      },
+      {
+        "key": "F7",
+        "effect": "Infinite Items (Prevents item stack count decreases)",
+        "effect_vi": "Vật phẩm vô hạn (không cho số lượng chồng vật phẩm giảm)"
+      },
+      {
+        "key": "F8",
+        "effect": "Unlock All Gear Items in Database",
+        "effect_vi": "Mở khóa toàn bộ trang bị trong cơ sở dữ liệu"
+      },
+      {
+        "key": "F9",
+        "effect": "Show All Items ESP (Markers for items, crates, barrels, targets)",
+        "effect_vi": "Hiện ESP mọi vật phẩm (đánh dấu vật phẩm, thùng, thùng phuy, mục tiêu)"
+      },
+      {
+        "key": "F10",
+        "effect": "One-Hit Kill on Enemies",
+        "effect_vi": "Hạ gục kẻ địch một đòn"
+      },
+      {
+        "key": "F11",
+        "effect": "Unlock All Championships",
+        "effect_vi": "Mở khóa mọi chức vô địch"
+      },
+      {
+        "key": "Home",
+        "effect": "Force Save via Game SaveSystem",
+        "effect_vi": "Lưu game cưỡng bức qua SaveSystem của game"
+      }
+    ]
+  }
 ]

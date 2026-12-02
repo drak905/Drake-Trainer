@@ -1,0 +1,842 @@
+[
+ {
+  "id": 1234,
+  "vi": "Thuốc Tiên Sức Mạnh"
+ },
+ {
+  "id": 1236,
+  "vi": "Thi Khúc Băng Lửa"
+ },
+ {
+  "id": 1238,
+  "vi": "Tinh Thể Thời Gian Hoàn Hảo"
+ },
+ {
+  "id": 1240,
+  "vi": "Bằng Tốt Nghiệp Danh Giá"
+ },
+ {
+  "id": 1242,
+  "vi": "Trang Phục Ảo Thuật Gia"
+ },
+ {
+  "id": 1244,
+  "vi": "Trang Phục Kỳ Lân"
+ },
+ {
+  "id": 1246,
+  "vi": "Găng Tay Tổ Tiên"
+ },
+ {
+  "id": 1248,
+  "vi": "Cơn Thịnh Nộ Của Cerberus"
+ },
+ {
+  "id": 1250,
+  "vi": "Chìa Khóa Vạn Năng"
+ },
+ {
+  "id": 1252,
+  "vi": "Y Phục Huyết Sắc"
+ },
+ {
+  "id": 1254,
+  "vi": "Bánh Đáng Tin Cậy"
+ },
+ {
+  "id": 1256,
+  "vi": "Túi Đeo Của Thợ Săn"
+ },
+ {
+  "id": 1257,
+  "vi": "Hộp Kẹo Của Cabi"
+ },
+ {
+  "id": 1258,
+  "vi": "Bó Hoa Tinh Linh"
+ },
+ {
+  "id": 1259,
+  "vi": "Vali Xách Tay Sắc Màu"
+ },
+ {
+  "id": 1260,
+  "vi": "Vali Bốn Mùa"
+ },
+ {
+  "id": 1261,
+  "vi": "Túi Đá Sức Mạnh"
+ },
+ {
+  "id": 1262,
+  "vi": "Thẻ Thành Viên VIP"
+ },
+ {
+  "id": 1263,
+  "vi": "Bọc Của Kẻ Ăn Lời Nguyền"
+ },
+ {
+  "id": 1264,
+  "vi": "Móc Khóa Vũ Trụ"
+ },
+ {
+  "id": 1265,
+  "vi": "Kho Báu Midas"
+ },
+ {
+  "id": 1266,
+  "vi": "Túi Vải Của Họa Sĩ"
+ },
+ {
+  "id": 1267,
+  "vi": "Thư Viện Huyền Thoại"
+ },
+ {
+  "id": 1268,
+  "vi": "Khổ Thơ Lửa"
+ },
+ {
+  "id": 1270,
+  "vi": "Ngọc Bất Ổn"
+ },
+ {
+  "id": 1272,
+  "vi": "Bó Hoa Tốt Nghiệp"
+ },
+ {
+  "id": 1274,
+  "vi": "Đũa Phép Của Ảo Thuật Gia"
+ },
+ {
+  "id": 1276,
+  "vi": "Găng Tay Của Con Út"
+ },
+ {
+  "id": 1278,
+  "vi": "Pháo Thủy Tinh"
+ },
+ {
+  "id": 1280,
+  "vi": "Nanh Ma Cà Rồng"
+ },
+ {
+  "id": 1282,
+  "vi": "Tim Cá Sấu Tí Hon"
+ },
+ {
+  "id": 1284,
+  "vi": "Hộp Cứu Cấp Gai Nhọn"
+ },
+ {
+  "id": 1286,
+  "vi": "Vầng Hào Quang Có Sừng"
+ },
+ {
+  "id": 1288,
+  "vi": "Gấp Đôi Vất Vả"
+ },
+ {
+  "id": 1290,
+  "vi": "Gấp Đôi Rắc Rối"
+ },
+ {
+  "id": 1292,
+  "vi": "Neo Gánh Nặng"
+ },
+ {
+  "id": 1294,
+  "vi": "Con Quay Bạc"
+ },
+ {
+  "id": 1296,
+  "vi": "Giày Lòe Loẹt"
+ },
+ {
+  "id": 1298,
+  "vi": "Găng Cestus Hai Lưỡi"
+ },
+ {
+  "id": 1300,
+  "vi": "Bút Stylus Mài Sắc"
+ },
+ {
+  "id": 1302,
+  "vi": "Sách Chơi Chữ"
+ },
+ {
+  "id": 1304,
+  "vi": "Kiếm Vàng Của Lòng Đố Kỵ"
+ },
+ {
+  "id": 1306,
+  "vi": "Giáp Vàng Của Lòng Đố Kỵ"
+ },
+ {
+  "id": 1308,
+  "vi": "Khiên Rùa"
+ },
+ {
+  "id": 1310,
+  "vi": "Giáp Tham Lam"
+ },
+ {
+  "id": 1312,
+  "vi": "Cỏ Ba Lá Đỏ Thẫm"
+ },
+ {
+  "id": 1314,
+  "vi": "Giày Thiên Giới Của Nog"
+ },
+ {
+  "id": 1316,
+  "vi": "Bảo Hiểm Giá Cắt Cổ"
+ },
+ {
+  "id": 1318,
+  "vi": "Giấy Vay Nợ Đáng Ngại"
+ },
+ {
+  "id": 1320,
+  "vi": "Đá Của Nhà Giả Kim"
+ },
+ {
+  "id": 1322,
+  "vi": "Cân Bằng Của Titan"
+ },
+ {
+  "id": 1324,
+  "vi": "Đồng Hồ Cờ Tàn Nhẫn"
+ },
+ {
+  "id": 1326,
+  "vi": "Haladie Lén Lút"
+ },
+ {
+  "id": 1328,
+  "vi": "Dao Găm Lính Đánh Thuê"
+ },
+ {
+  "id": 1330,
+  "vi": "Mimic Đáng Yêu"
+ },
+ {
+  "id": 1332,
+  "vi": "Cuộn Giấy Rách Nát"
+ },
+ {
+  "id": 1334,
+  "vi": "Keo Mê Hoặc"
+ },
+ {
+  "id": 1336,
+  "vi": "Nút Đỏ Lớn"
+ },
+ {
+  "id": 1338,
+  "vi": "Nước Hoa Ghê Tởm"
+ },
+ {
+  "id": 1340,
+  "vi": "Bình Dịch Bệnh Vỡ"
+ },
+ {
+  "id": 1342,
+  "vi": "Quy Luật Ngẫu Nhiên"
+ },
+ {
+  "id": 1344,
+  "vi": "Cầu Tạm Bợ"
+ },
+ {
+  "id": 1346,
+  "vi": "Bộ Bài Dị Thường"
+ },
+ {
+  "id": 1348,
+  "vi": "Hài Kịch Hỗn Loạn"
+ },
+ {
+  "id": 1350,
+  "vi": "Bộ Trống Conga"
+ },
+ {
+  "id": 1352,
+  "vi": "Sách Luật Của Trộm"
+ },
+ {
+  "id": 1354,
+  "vi": "Quả Lắc Hỗn Loạn"
+ },
+ {
+  "id": 1356,
+  "vi": "Tụ Điện Lượng Tử"
+ },
+ {
+  "id": 1358,
+  "vi": "Nồi Nấu Chảy"
+ },
+ {
+  "id": 1360,
+  "vi": "Lưỡi Hái Tử Thần"
+ },
+ {
+  "id": 1362,
+  "vi": "Cổ Thư Thảm Họa"
+ },
+ {
+  "id": 1364,
+  "vi": "Pháo Chết Chóc"
+ },
+ {
+  "id": 1366,
+  "vi": "Búa Của Lực Sĩ"
+ },
+ {
+  "id": 1368,
+  "vi": "Kiếm Gladius Say Xỉn"
+ },
+ {
+  "id": 1370,
+  "vi": "Sơ Đồ Tầng Cổ Điển"
+ },
+ {
+  "id": 1372,
+  "vi": "Chìa Khóa Sapphire Nứt"
+ },
+ {
+  "id": 1374,
+  "vi": "Khế Ước Vàng"
+ },
+ {
+  "id": 1376,
+  "vi": "Bánh Ngũ Quả"
+ },
+ {
+  "id": 1378,
+  "vi": "Găng Kiên Nhẫn"
+ },
+ {
+  "id": 1380,
+  "vi": "Bùa Xé Tim"
+ },
+ {
+  "id": 1382,
+  "vi": "Hồi Ký Hiền Triết Huyền Bí"
+ },
+ {
+  "id": 1384,
+  "vi": "Kim Khổng Lồ"
+ },
+ {
+  "id": 1386,
+  "vi": "Vòng Tay Thiếc"
+ },
+ {
+  "id": 1388,
+  "vi": "Ví Lộng Lẫy"
+ },
+ {
+  "id": 1390,
+  "vi": "Đồng Hồ Bấm Giờ Của Kugo"
+ },
+ {
+  "id": 1392,
+  "vi": "Ocarina Của Jak"
+ },
+ {
+  "id": 1394,
+  "vi": "Ống Nhòm Chói Mắt"
+ },
+ {
+  "id": 1396,
+  "vi": "Túi Xách Hạng Sang"
+ },
+ {
+  "id": 1398,
+  "vi": "Áo Choàng Của Nox"
+ },
+ {
+  "id": 1400,
+  "vi": "Kim Của Jeremiah"
+ },
+ {
+  "id": 1402,
+  "vi": "Lời Nguyền Kẻ Hái Lượm"
+ },
+ {
+  "id": 1404,
+  "vi": "Hy Vọng"
+ },
+ {
+  "id": 1405,
+  "vi": "Kiên Nhẫn"
+ },
+ {
+  "id": 1406,
+  "vi": "Sinh Lực"
+ },
+ {
+  "id": 1407,
+  "vi": "Nhịp Bước"
+ },
+ {
+  "id": 1408,
+  "vi": "Gan Dạ"
+ },
+ {
+  "id": 1409,
+  "vi": "Chuyển Đổi"
+ },
+ {
+  "id": 1410,
+  "vi": "Nhịp Độ"
+ },
+ {
+  "id": 1411,
+  "vi": "Kinh Ngạc"
+ },
+ {
+  "id": 1412,
+  "vi": "Thống Trị"
+ },
+ {
+  "id": 1413,
+  "vi": "Mạo Hiểm"
+ },
+ {
+  "id": 1414,
+  "vi": "Kiêu Hãnh"
+ },
+ {
+  "id": 1415,
+  "vi": "Sa Ngã"
+ },
+ {
+  "id": 1416,
+  "vi": "Thịnh Nộ"
+ },
+ {
+  "id": 1417,
+  "vi": "Tinh Thần"
+ },
+ {
+  "id": 1418,
+  "vi": "Savile"
+ },
+ {
+  "id": 1419,
+  "vi": "Tham Lam"
+ },
+ {
+  "id": 1420,
+  "vi": "Bóng Tối"
+ },
+ {
+  "id": 1421,
+  "vi": "Anna"
+ },
+ {
+  "id": 1422,
+  "vi": "Corey"
+ },
+ {
+  "id": 1423,
+  "vi": "Diana"
+ },
+ {
+  "id": 1424,
+  "vi": "Harry"
+ },
+ {
+  "id": 1425,
+  "vi": "Genie"
+ },
+ {
+  "id": 1426,
+  "vi": "Isaac"
+ },
+ {
+  "id": 1427,
+  "vi": "Jessie"
+ },
+ {
+  "id": 1428,
+  "vi": "Zack"
+ },
+ {
+  "id": 1429,
+  "vi": "Taylor"
+ },
+ {
+  "id": 1430,
+  "vi": "Remi"
+ },
+ {
+  "id": 1431,
+  "vi": "Thông Tin"
+ },
+ {
+  "id": 1432,
+  "vi": "Alex"
+ },
+ {
+  "id": 1433,
+  "vi": "Matt"
+ },
+ {
+  "id": 1434,
+  "vi": "Jacob"
+ },
+ {
+  "id": 1435,
+  "vi": "Melissa"
+ },
+ {
+  "id": 1436,
+  "vi": "Spike"
+ },
+ {
+  "id": 1437,
+  "vi": "Maya"
+ },
+ {
+  "id": 1438,
+  "vi": "Sam"
+ },
+ {
+  "id": 1439,
+  "vi": "Hanna"
+ },
+ {
+  "id": 1440,
+  "vi": "Mary"
+ },
+ {
+  "id": 1441,
+  "vi": "Anders"
+ },
+ {
+  "id": 1442,
+  "vi": "Kara"
+ },
+ {
+  "id": 1443,
+  "vi": "Betty"
+ },
+ {
+  "id": 1444,
+  "vi": "Kimberly"
+ },
+ {
+  "id": 1445,
+  "vi": "Mike"
+ },
+ {
+  "id": 1446,
+  "vi": "Jean"
+ },
+ {
+  "id": 1447,
+  "vi": "Buster"
+ },
+ {
+  "id": 1448,
+  "vi": "Ray"
+ },
+ {
+  "id": 1449,
+  "vi": "Lara"
+ },
+ {
+  "id": 1450,
+  "vi": "Winston"
+ },
+ {
+  "id": 1451,
+  "vi": "Fred"
+ },
+ {
+  "id": 1452,
+  "vi": "Sean"
+ },
+ {
+  "id": 1453,
+  "vi": "Alice"
+ },
+ {
+  "id": 1454,
+  "vi": "Hamilton"
+ },
+ {
+  "id": 1455,
+  "vi": "Don"
+ },
+ {
+  "id": 1456,
+  "vi": "Stacy"
+ },
+ {
+  "id": 1457,
+  "vi": "Chris"
+ },
+ {
+  "id": 1458,
+  "vi": "David"
+ },
+ {
+  "id": 1459,
+  "vi": "Carol"
+ },
+ {
+  "id": 1460,
+  "vi": "Nathan"
+ },
+ {
+  "id": 1461,
+  "vi": "Liam"
+ },
+ {
+  "id": 1462,
+  "vi": "Song"
+ },
+ {
+  "id": 1463,
+  "vi": "Claire"
+ },
+ {
+  "id": 1464,
+  "vi": "Marie"
+ },
+ {
+  "id": 1465,
+  "vi": "Seth"
+ },
+ {
+  "id": 1466,
+  "vi": "Lenny"
+ },
+ {
+  "id": 1467,
+  "vi": "Finn"
+ },
+ {
+  "id": 1468,
+  "vi": "Karen"
+ },
+ {
+  "id": 1469,
+  "vi": "Gary"
+ },
+ {
+  "id": 1470,
+  "vi": "Grant"
+ },
+ {
+  "id": 1471,
+  "vi": "Jones"
+ },
+ {
+  "id": 1472,
+  "vi": "Ellie"
+ },
+ {
+  "id": 1473,
+  "vi": "Ren"
+ },
+ {
+  "id": 1474,
+  "vi": "Lance"
+ },
+ {
+  "id": 1475,
+  "vi": "Erin"
+ },
+ {
+  "id": 1476,
+  "vi": "Lisa"
+ },
+ {
+  "id": 1477,
+  "vi": "Jenny"
+ },
+ {
+  "id": 1478,
+  "vi": "Lauren"
+ },
+ {
+  "id": 1479,
+  "vi": "Morgan"
+ },
+ {
+  "id": 1480,
+  "vi": "Arthur"
+ },
+ {
+  "id": 1481,
+  "vi": "Joy"
+ },
+ {
+  "id": 1482,
+  "vi": "Friday"
+ },
+ {
+  "id": 1483,
+  "vi": "Ciel"
+ },
+ {
+  "id": 1484,
+  "vi": "Julia"
+ },
+ {
+  "id": 1485,
+  "vi": "Jin"
+ },
+ {
+  "id": 1486,
+  "vi": "Tomi"
+ },
+ {
+  "id": 1487,
+  "vi": "Ward"
+ },
+ {
+  "id": 1488,
+  "vi": "Mimi"
+ },
+ {
+  "id": 1489,
+  "vi": "Veres"
+ },
+ {
+  "id": 1490,
+  "vi": "Fenris"
+ },
+ {
+  "id": 1491,
+  "vi": "Cedric"
+ },
+ {
+  "id": 1492,
+  "vi": "Sibyl"
+ },
+ {
+  "id": 1493,
+  "vi": "Kane"
+ },
+ {
+  "id": 1494,
+  "vi": "Varik"
+ },
+ {
+  "id": 1495,
+  "vi": "Lynn"
+ },
+ {
+  "id": 1496,
+  "vi": "Hiệp Sĩ Lanova"
+ },
+ {
+  "id": 1497,
+  "vi": "Nghệ Nhân Andres"
+ },
+ {
+  "id": 1498,
+  "vi": "Nghệ Sĩ Iris"
+ },
+ {
+  "id": 1499,
+  "vi": "Mah-lind"
+ },
+ {
+  "id": 1500,
+  "vi": "Jade"
+ },
+ {
+  "id": 1501,
+  "vi": "Chuyên Gia Sét Juno"
+ },
+ {
+  "id": 1502,
+  "vi": "Cao Thủ Sấm Suman"
+ },
+ {
+  "id": 1503,
+  "vi": "Nox Kém May"
+ },
+ {
+  "id": 1504,
+  "vi": "Taffy"
+ },
+ {
+  "id": 1505,
+  "vi": "Bác Sĩ Song"
+ },
+ {
+  "id": 1506,
+  "vi": "Cremire Nhà Sưu Tầm"
+ },
+ {
+  "id": 1507,
+  "vi": "Nocturne Bậc Thầy Bài"
+ },
+ {
+  "id": 1508,
+  "vi": "Bundy"
+ },
+ {
+  "id": 1509,
+  "vi": "Robin"
+ },
+ {
+  "id": 1510,
+  "vi": "Doki Chủ Ngân Hàng"
+ },
+ {
+  "id": 1511,
+  "vi": "Người Giữ Thời Gian Kỳ Lạ"
+ },
+ {
+  "id": 1512,
+  "vi": "Ngài Goodspeed"
+ },
+ {
+  "id": 1513,
+  "vi": "Mah-linda"
+ },
+ {
+  "id": 1514,
+  "vi": "Đấu Trường Giải Đấu"
+ },
+ {
+  "id": 1515,
+  "vi": "Đấu Trường Thịnh Nộ"
+ },
+ {
+  "id": 1516,
+  "vi": "Đấu Trường Hủy Diệt"
+ },
+ {
+  "id": 1517,
+  "vi": "Đấu Trường Thần Tốc"
+ },
+ {
+  "id": 1518,
+  "vi": "Đấu Trường Ổn Định"
+ },
+ {
+  "id": 1519,
+  "vi": "Đấu Trường Cường Hóa"
+ },
+ {
+  "id": 1520,
+  "vi": "Đấu Trường Hỗn Mang"
+ },
+ {
+  "id": 1521,
+  "vi": "Cammy"
+ },
+ {
+  "id": 1522,
+  "vi": "Melody"
+ }
+]

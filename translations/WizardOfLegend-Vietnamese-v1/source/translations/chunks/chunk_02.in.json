@@ -1,0 +1,1244 @@
+[
+ {
+  "id": 822,
+  "ctx": "itemsinfo BaseJumpSkillDamageUp.displayName",
+  "en": "Vicious Bunny Ears",
+  "phase": "A"
+ },
+ {
+  "id": 824,
+  "ctx": "itemsinfo DamageUpWithCC.displayName",
+  "en": "Hunter's Stiletto",
+  "phase": "A"
+ },
+ {
+  "id": 826,
+  "ctx": "itemsinfo DamageCritUpWithCursedRelics.displayName",
+  "en": "Curse Eater's Mask",
+  "phase": "A"
+ },
+ {
+  "id": 828,
+  "ctx": "itemsinfo EmpowerAllArcanaAtMaxHealth.displayName",
+  "en": "Idealist's Mirror",
+  "phase": "A"
+ },
+ {
+  "id": 830,
+  "ctx": "itemsinfo EmpowerBasicItem.displayName",
+  "en": "Claws of Tomo",
+  "phase": "A"
+ },
+ {
+  "id": 832,
+  "ctx": "itemsinfo EmpowerArcanaOnStageLoad.displayName",
+  "en": "Fortune Cookie",
+  "phase": "A"
+ },
+ {
+  "id": 834,
+  "ctx": "itemsinfo MagicianHat.displayName",
+  "en": "Magician's Top Hat",
+  "phase": "A"
+ },
+ {
+  "id": 836,
+  "ctx": "itemsinfo EnemyHPBars.displayName",
+  "en": "Chaos Scanner",
+  "phase": "A"
+ },
+ {
+  "id": 838,
+  "ctx": "itemsinfo BlackWolfCoat.displayName",
+  "en": "Ebon Wolf's Cloak",
+  "phase": "A"
+ },
+ {
+  "id": 840,
+  "ctx": "itemsinfo FireDamageUp.displayName",
+  "en": "Ifrit's Matchstick",
+  "phase": "A"
+ },
+ {
+  "id": 842,
+  "ctx": "itemsinfo AirDamageUp.displayName",
+  "en": "Rudra's Pinwheel",
+  "phase": "A"
+ },
+ {
+  "id": 844,
+  "ctx": "itemsinfo EarthDamageUp.displayName",
+  "en": "Gaia's Shovel",
+  "phase": "A"
+ },
+ {
+  "id": 846,
+  "ctx": "itemsinfo LightningDamageUp.displayName",
+  "en": "Battery of Taranis",
+  "phase": "A"
+ },
+ {
+  "id": 848,
+  "ctx": "itemsinfo WaterDamageUp.displayName",
+  "en": "Shiva's Water Bottle",
+  "phase": "A"
+ },
+ {
+  "id": 850,
+  "ctx": "itemsinfo IceStanza.displayName",
+  "en": "Stanza of Frost",
+  "phase": "A"
+ },
+ {
+  "id": 852,
+  "ctx": "itemsinfo BurnChanceUp.displayName",
+  "en": "Phoenix Talon",
+  "phase": "A"
+ },
+ {
+  "id": 854,
+  "ctx": "itemsinfo SlowChanceUp.displayName",
+  "en": "Nerite Shell",
+  "phase": "A"
+ },
+ {
+  "id": 856,
+  "ctx": "itemsinfo PoisonChanceUp.displayName",
+  "en": "Noxious Dappercap",
+  "phase": "A"
+ },
+ {
+  "id": 858,
+  "ctx": "itemsinfo ShockChanceUp.displayName",
+  "en": "Tesla Coil",
+  "phase": "A"
+ },
+ {
+  "id": 860,
+  "ctx": "itemsinfo FreezeChanceUp.displayName",
+  "en": "Permafrost Cube",
+  "phase": "A"
+ },
+ {
+  "id": 862,
+  "ctx": "itemsinfo AoEStatusEffects.displayName",
+  "en": "Pandemic Pouch",
+  "phase": "A"
+ },
+ {
+  "id": 864,
+  "ctx": "itemsinfo BurnLevelUp.displayName",
+  "en": "Agni's Sparkler",
+  "phase": "A"
+ },
+ {
+  "id": 866,
+  "ctx": "itemsinfo ShockLevelUp.displayName",
+  "en": "Indra's Copper Pipe",
+  "phase": "A"
+ },
+ {
+  "id": 868,
+  "ctx": "itemsinfo PoisonLevelUp.displayName",
+  "en": "Devi's Bug Spray",
+  "phase": "A"
+ },
+ {
+  "id": 870,
+  "ctx": "itemsinfo CritChanceUp.displayName",
+  "en": "Analytical Monocle",
+  "phase": "A"
+ },
+ {
+  "id": 872,
+  "ctx": "itemsinfo CritDamageUp.displayName",
+  "en": "Assassin's Blade",
+  "phase": "A"
+ },
+ {
+  "id": 874,
+  "ctx": "itemsinfo LaserSightItem.displayName",
+  "en": "Chaos Visor",
+  "phase": "A"
+ },
+ {
+  "id": 876,
+  "ctx": "itemsinfo MeleeCritChanceUp.displayName",
+  "en": "Dark Katana",
+  "phase": "A"
+ },
+ {
+  "id": 878,
+  "ctx": "itemsinfo BasicCancelIncreasesCrit.displayName",
+  "en": "Tapping Gloves",
+  "phase": "A"
+ },
+ {
+  "id": 880,
+  "ctx": "itemsinfo CritAfterEvade.displayName",
+  "en": "Covert Ops Mask",
+  "phase": "A"
+ },
+ {
+  "id": 882,
+  "ctx": "itemsinfo CritUpAtLowHealth.displayName",
+  "en": "Auditor's Talisman",
+  "phase": "A"
+ },
+ {
+  "id": 884,
+  "ctx": "itemsinfo OutOfCombatCrit.displayName",
+  "en": "Singing Bowl",
+  "phase": "A"
+ },
+ {
+  "id": 886,
+  "ctx": "itemsinfo SuperCritChance.displayName",
+  "en": "Dice of the Nemesis",
+  "phase": "A"
+ },
+ {
+  "id": 888,
+  "ctx": "itemsinfo WanderersFigurine.displayName",
+  "en": "Wanderer's Mechanism",
+  "phase": "A"
+ },
+ {
+  "id": 890,
+  "ctx": "itemsinfo ODIncreaseOnUse.displayName",
+  "en": "Ancient Fountain Pen",
+  "phase": "A"
+ },
+ {
+  "id": 892,
+  "ctx": "itemsinfo IncreaseWaveSize.displayName",
+  "en": "Shark Mask",
+  "phase": "A"
+ },
+ {
+  "id": 894,
+  "ctx": "itemsinfo WaveDamageUp.displayName",
+  "en": "Megalodon Tooth",
+  "phase": "A"
+ },
+ {
+  "id": 896,
+  "ctx": "itemsinfo OverdriveDoubler.displayName",
+  "en": "Secret Wild Card",
+  "phase": "A"
+ },
+ {
+  "id": 898,
+  "ctx": "itemsinfo BuffWithOverdrive.displayName",
+  "en": "Autograph Pad",
+  "phase": "A"
+ },
+ {
+  "id": 900,
+  "ctx": "itemsinfo OnBasicFireArcItem.displayName",
+  "en": "Cabi's Cinnamon Hots",
+  "phase": "A"
+ },
+ {
+  "id": 902,
+  "ctx": "itemsinfo OnBasicAirTwisterItem.displayName",
+  "en": "Cabi's Cotton Candy",
+  "phase": "A"
+ },
+ {
+  "id": 904,
+  "ctx": "itemsinfo OnBasicEarthDrillItem.displayName",
+  "en": "Cabi's Raw Chocolate",
+  "phase": "A"
+ },
+ {
+  "id": 906,
+  "ctx": "itemsinfo OnBasicLightningStrikeItem.displayName",
+  "en": "Cabi's Citrus Sweets",
+  "phase": "A"
+ },
+ {
+  "id": 908,
+  "ctx": "itemsinfo OnBasicWaterShotItem.displayName",
+  "en": "Cabi's Bubble Gum",
+  "phase": "A"
+ },
+ {
+  "id": 910,
+  "ctx": "itemsinfo DoubleAttackChance.displayName",
+  "en": "Sidewinder's Badge",
+  "phase": "A"
+ },
+ {
+  "id": 912,
+  "ctx": "itemsinfo FireAura.displayName",
+  "en": "Cobalt Firestone",
+  "phase": "A"
+ },
+ {
+  "id": 914,
+  "ctx": "itemsinfo WindAuraItem.displayName",
+  "en": "Sparrow Windstone",
+  "phase": "A"
+ },
+ {
+  "id": 916,
+  "ctx": "itemsinfo PoisonAura.displayName",
+  "en": "Paralytic Venomstone",
+  "phase": "A"
+ },
+ {
+  "id": 918,
+  "ctx": "itemsinfo LightningAura.displayName",
+  "en": "Sleepy Thunderstone",
+  "phase": "A"
+ },
+ {
+  "id": 920,
+  "ctx": "itemsinfo FrostAura.displayName",
+  "en": "Lotus Froststone",
+  "phase": "A"
+ },
+ {
+  "id": 922,
+  "ctx": "itemsinfo BuffWithFriendship.displayName",
+  "en": "Friendship Bracelet",
+  "phase": "A"
+ },
+ {
+  "id": 924,
+  "ctx": "itemsinfo ExplosionOnKillChance.displayName",
+  "en": "Whimsical Explodium",
+  "phase": "A"
+ },
+ {
+  "id": 926,
+  "ctx": "itemsinfo FreezeOnKillChance.displayName",
+  "en": "Special Snowflake",
+  "phase": "A"
+ },
+ {
+  "id": 928,
+  "ctx": "itemsinfo FireArcanaCountItem.displayName",
+  "en": "Fiery Paintbrush",
+  "phase": "A"
+ },
+ {
+  "id": 930,
+  "ctx": "itemsinfo LightningArcanaCountItem.displayName",
+  "en": "Electrifying Smock",
+  "phase": "A"
+ },
+ {
+  "id": 932,
+  "ctx": "itemsinfo SevenFlushFire.displayName",
+  "en": "Neve's Ruby",
+  "phase": "A"
+ },
+ {
+  "id": 934,
+  "ctx": "itemsinfo SevenFlushLightning.displayName",
+  "en": "Neve's Citrine",
+  "phase": "A"
+ },
+ {
+  "id": 936,
+  "ctx": "itemsinfo HealthUp.displayName",
+  "en": "Giant's Heart",
+  "phase": "A"
+ },
+ {
+  "id": 938,
+  "ctx": "itemsinfo MaxHealthUpOnHeal.displayName",
+  "en": "Tea of Mercy",
+  "phase": "A"
+ },
+ {
+  "id": 940,
+  "ctx": "itemsinfo MaxHealthUpOnTakeDamage.displayName",
+  "en": "Super Carrot Cake",
+  "phase": "A"
+ },
+ {
+  "id": 942,
+  "ctx": "itemsinfo HealthUpWithEmpowered.displayName",
+  "en": "Ironclad Cardholder",
+  "phase": "A"
+ },
+ {
+  "id": 944,
+  "ctx": "itemsinfo HealthUpWithMoveArcana.displayName",
+  "en": "Sturdy Shoebox",
+  "phase": "A"
+ },
+ {
+  "id": 946,
+  "ctx": "itemsinfo HealthUpWithDefRelics.displayName",
+  "en": "Reliable Backpack",
+  "phase": "A"
+ },
+ {
+  "id": 948,
+  "ctx": "itemsinfo HealOnPlatPickup.displayName",
+  "en": "Jewelry Box",
+  "phase": "A"
+ },
+ {
+  "id": 950,
+  "ctx": "itemsinfo HealOnCrit.displayName",
+  "en": "Vampire's Eyeglasses",
+  "phase": "A"
+ },
+ {
+  "id": 952,
+  "ctx": "itemsinfo HealWithPitKill.displayName",
+  "en": "Wings of Icarus",
+  "phase": "A"
+ },
+ {
+  "id": 954,
+  "ctx": "itemsinfo HealWithMapReveal.displayName",
+  "en": "Pathfinder's Knapsack",
+  "phase": "A"
+ },
+ {
+  "id": 956,
+  "ctx": "itemsinfo OverdriveToHealth.displayName",
+  "en": "Regenerative Inkwell",
+  "phase": "A"
+ },
+ {
+  "id": 958,
+  "ctx": "itemsinfo ArmorHPUpWithCursedRelics.displayName",
+  "en": "Curse Eater's Vest",
+  "phase": "A"
+ },
+ {
+  "id": 960,
+  "ctx": "itemsinfo ArmorUp.displayName",
+  "en": "Euphie's Shawl",
+  "phase": "A"
+ },
+ {
+  "id": 962,
+  "ctx": "itemsinfo ArmorUpAtLowHealth.displayName",
+  "en": "Armor of Resolve",
+  "phase": "A"
+ },
+ {
+  "id": 964,
+  "ctx": "itemsinfo DefenseUpOnTakeDamage.displayName",
+  "en": "Calcifying Bonemail",
+  "phase": "A"
+ },
+ {
+  "id": 966,
+  "ctx": "itemsinfo ArmorUpWithGold.displayName",
+  "en": "Helm of Midas",
+  "phase": "A"
+ },
+ {
+  "id": 968,
+  "ctx": "itemsinfo ArmorUpWithInventoryCount.displayName",
+  "en": "Heavy Travel Jacket",
+  "phase": "A"
+ },
+ {
+  "id": 970,
+  "ctx": "itemsinfo ArmorUpWithPlatCount.displayName",
+  "en": "Jade's Chakra Locket",
+  "phase": "A"
+ },
+ {
+  "id": 972,
+  "ctx": "itemsinfo MoveSpeedUp.displayName",
+  "en": "Mercury's Sandals",
+  "phase": "A"
+ },
+ {
+  "id": 974,
+  "ctx": "itemsinfo MoveSpeedUpPerCD.displayName",
+  "en": "Spell Thief's Socks",
+  "phase": "A"
+ },
+ {
+  "id": 976,
+  "ctx": "itemsinfo HorseMaskItem.displayName",
+  "en": "Equestricap",
+  "phase": "A"
+ },
+ {
+  "id": 978,
+  "ctx": "itemsinfo EnhanceDash.displayName",
+  "en": "Greased Boots",
+  "phase": "A"
+ },
+ {
+  "id": 980,
+  "ctx": "itemsinfo IgnorePits.displayName",
+  "en": "Hummingbird Feather",
+  "phase": "A"
+ },
+ {
+  "id": 982,
+  "ctx": "itemsinfo DashInvulnerability.displayName",
+  "en": "Leemo's Leaf",
+  "phase": "A"
+ },
+ {
+  "id": 984,
+  "ctx": "itemsinfo EvadeUp.displayName",
+  "en": "Antiquated Tabi",
+  "phase": "A"
+ },
+ {
+  "id": 986,
+  "ctx": "itemsinfo EvadeCrit.displayName",
+  "en": "Puffy Parka",
+  "phase": "A"
+ },
+ {
+  "id": 988,
+  "ctx": "itemsinfo EvadeUpAtLowHealth.displayName",
+  "en": "Calvin's Sandy Shoes",
+  "phase": "A"
+ },
+ {
+  "id": 990,
+  "ctx": "itemsinfo EvadeUpOnHurt.displayName",
+  "en": "Cassim's Airy Cloak",
+  "phase": "A"
+ },
+ {
+  "id": 992,
+  "ctx": "itemsinfo InvulnerableOnMultiHurt.displayName",
+  "en": "Stygian Turtle Shell",
+  "phase": "A"
+ },
+ {
+  "id": 994,
+  "ctx": "itemsinfo IgnoreHurtDuringCast.displayName",
+  "en": "Sano's Headband",
+  "phase": "A"
+ },
+ {
+  "id": 996,
+  "ctx": "itemsinfo OverdriveDefense.displayName",
+  "en": "Cushioned Flip-flops",
+  "phase": "A"
+ },
+ {
+  "id": 998,
+  "ctx": "itemsinfo OverhealGrantsShield.displayName",
+  "en": "Takeout Box",
+  "phase": "A"
+ },
+ {
+  "id": 1000,
+  "ctx": "itemsinfo ShieldWithOverdriveTimeOut.displayName",
+  "en": "Ring of Recycling",
+  "phase": "A"
+ },
+ {
+  "id": 1002,
+  "ctx": "itemsinfo ProjectileNegateShield.displayName",
+  "en": "Water Cushion",
+  "phase": "A"
+ },
+ {
+  "id": 1004,
+  "ctx": "itemsinfo ReflectProjectileShield.displayName",
+  "en": "Mirror Shield",
+  "phase": "A"
+ },
+ {
+  "id": 1006,
+  "ctx": "itemsinfo ElementalResistanceUpOnHurt.displayName",
+  "en": "Prismatic Vambrace",
+  "phase": "A"
+ },
+ {
+  "id": 1008,
+  "ctx": "itemsinfo FireResistanceUp.displayName",
+  "en": "Resolute Svalinn",
+  "phase": "A"
+ },
+ {
+  "id": 1010,
+  "ctx": "itemsinfo AirResistanceUp.displayName",
+  "en": "Starchy Parachute",
+  "phase": "A"
+ },
+ {
+  "id": 1012,
+  "ctx": "itemsinfo EarthResistanceUp.displayName",
+  "en": "Auger of Poetry",
+  "phase": "A"
+ },
+ {
+  "id": 1014,
+  "ctx": "itemsinfo LightningResistanceUp.displayName",
+  "en": "Insulated Vest",
+  "phase": "A"
+ },
+ {
+  "id": 1016,
+  "ctx": "itemsinfo WaterResistanceUp.displayName",
+  "en": "Three Gorges Bulwark",
+  "phase": "A"
+ },
+ {
+  "id": 1018,
+  "ctx": "itemsinfo ElementalResistanceWithArcana.displayName",
+  "en": "Tracking Suit",
+  "phase": "A"
+ },
+ {
+  "id": 1020,
+  "ctx": "itemsinfo BurnImmune.displayName",
+  "en": "Super Sunscreen",
+  "phase": "A"
+ },
+ {
+  "id": 1022,
+  "ctx": "itemsinfo SlowImmune.displayName",
+  "en": "Flashy Windbreaker",
+  "phase": "A"
+ },
+ {
+  "id": 1024,
+  "ctx": "itemsinfo PoisonImmune.displayName",
+  "en": "Gummy Vitamins",
+  "phase": "A"
+ },
+ {
+  "id": 1026,
+  "ctx": "itemsinfo ShockImmune.displayName",
+  "en": "Rubber Raincoat",
+  "phase": "A"
+ },
+ {
+  "id": 1028,
+  "ctx": "itemsinfo FreezeImmune.displayName",
+  "en": "Fuzzy Handwarmers",
+  "phase": "A"
+ },
+ {
+  "id": 1030,
+  "ctx": "itemsinfo StatueCamo.displayName",
+  "en": "Elven Ears",
+  "phase": "A"
+ },
+ {
+  "id": 1032,
+  "ctx": "itemsinfo PreventHealDecrease.displayName",
+  "en": "Royal Jelly",
+  "phase": "A"
+ },
+ {
+  "id": 1034,
+  "ctx": "itemsinfo HealDropBoostItem.displayName",
+  "en": "Raspberry Cookie Box",
+  "phase": "A"
+ },
+ {
+  "id": 1036,
+  "ctx": "itemsinfo CritHealChanceUpLow.displayName",
+  "en": "Catalytic Vial",
+  "phase": "A"
+ },
+ {
+  "id": 1038,
+  "ctx": "itemsinfo RetributionHeal.displayName",
+  "en": "Blades of Sympathy",
+  "phase": "A"
+ },
+ {
+  "id": 1040,
+  "ctx": "itemsinfo SequenceDefense.displayName",
+  "en": "Memory Chainmail",
+  "phase": "A"
+ },
+ {
+  "id": 1042,
+  "ctx": "itemsinfo PaperDefense.displayName",
+  "en": "Thesis on Defense",
+  "phase": "A"
+ },
+ {
+  "id": 1044,
+  "ctx": "itemsinfo MindControlOnHurt.displayName",
+  "en": "Charming Teddy Bear",
+  "phase": "A"
+ },
+ {
+  "id": 1046,
+  "ctx": "itemsinfo StunShield.displayName",
+  "en": "Brilliant Balloon",
+  "phase": "A"
+ },
+ {
+  "id": 1048,
+  "ctx": "itemsinfo RootShield.displayName",
+  "en": "Reactive Vinemail",
+  "phase": "A"
+ },
+ {
+  "id": 1050,
+  "ctx": "itemsinfo ShockShield.displayName",
+  "en": "Lei's Drum",
+  "phase": "A"
+ },
+ {
+  "id": 1052,
+  "ctx": "itemsinfo DestroyEnemyProjectilesOnHit.displayName",
+  "en": "Deafening Cymbals",
+  "phase": "A"
+ },
+ {
+  "id": 1054,
+  "ctx": "itemsinfo BurstOnDotItem.displayName",
+  "en": "Prismatic Windchime",
+  "phase": "A"
+ },
+ {
+  "id": 1056,
+  "ctx": "itemsinfo PotionPack.displayName",
+  "en": "Pazu's Favorite Hat",
+  "phase": "A"
+ },
+ {
+  "id": 1058,
+  "ctx": "itemsinfo ResurrectArcanaLoss.displayName",
+  "en": "Scissors of Vitality",
+  "phase": "A"
+ },
+ {
+  "id": 1060,
+  "ctx": "itemsinfo DeathProofCrown.displayName",
+  "en": "Kali's Flower Diadem",
+  "phase": "A"
+ },
+ {
+  "id": 1062,
+  "ctx": "itemsinfo IgnoreDeathChance.displayName",
+  "en": "Bach's Escape Key",
+  "phase": "A"
+ },
+ {
+  "id": 1064,
+  "ctx": "itemsinfo ParryHeal.displayName",
+  "en": "Firstborn's Gauntlet",
+  "phase": "A"
+ },
+ {
+  "id": 1066,
+  "ctx": "itemsinfo ParrySidestep.displayName",
+  "en": "Bracers of the Beast",
+  "phase": "A"
+ },
+ {
+  "id": 1068,
+  "ctx": "itemsinfo CapDamageItem.displayName",
+  "en": "Limited Edition Robe",
+  "phase": "A"
+ },
+ {
+  "id": 1070,
+  "ctx": "itemsinfo LimitedGuard.displayName",
+  "en": "Ella's Glass Kite",
+  "phase": "A"
+ },
+ {
+  "id": 1072,
+  "ctx": "itemsinfo AirArcanaCountItem.displayName",
+  "en": "Breezy Gray Canvas",
+  "phase": "A"
+ },
+ {
+  "id": 1074,
+  "ctx": "itemsinfo EarthArcanaCountItem.displayName",
+  "en": "Sturdy Wooden Easel",
+  "phase": "A"
+ },
+ {
+  "id": 1076,
+  "ctx": "itemsinfo SevenFlushAir.displayName",
+  "en": "Neve's Quartz",
+  "phase": "A"
+ },
+ {
+  "id": 1078,
+  "ctx": "itemsinfo SevenFlushEarth.displayName",
+  "en": "Neve's Emerald",
+  "phase": "A"
+ },
+ {
+  "id": 1080,
+  "ctx": "itemsinfo PlayerStart.displayName",
+  "en": "Museum Ticket",
+  "phase": "A"
+ },
+ {
+  "id": 1082,
+  "ctx": "itemsinfo ReduceCooldown.displayName",
+  "en": "Roxel's Pendulum",
+  "phase": "A"
+ },
+ {
+  "id": 1084,
+  "ctx": "itemsinfo TozysPocketWatch.displayName",
+  "en": "Tozy's Pocket Watch",
+  "phase": "A"
+ },
+ {
+  "id": 1086,
+  "ctx": "itemsinfo SpeedBoostOnSurvivalClear.displayName",
+  "en": "Jumper Cables",
+  "phase": "A"
+ },
+ {
+  "id": 1088,
+  "ctx": "itemsinfo DashCancelLowersCD.displayName",
+  "en": "Elemental Pointes",
+  "phase": "A"
+ },
+ {
+  "id": 1090,
+  "ctx": "itemsinfo AltElementLowersCD.displayName",
+  "en": "Spice Rack",
+  "phase": "A"
+ },
+ {
+  "id": 1092,
+  "ctx": "itemsinfo ResetCDChance.displayName",
+  "en": "Nocturnal Sundial",
+  "phase": "A"
+ },
+ {
+  "id": 1094,
+  "ctx": "itemsinfo FreeCooldownsAtLowHealth.displayName",
+  "en": "Phyyrnx's Hourglass",
+  "phase": "A"
+ },
+ {
+  "id": 1096,
+  "ctx": "itemsinfo OverdriveToResetCDs.displayName",
+  "en": "Mobius Quill",
+  "phase": "A"
+ },
+ {
+  "id": 1098,
+  "ctx": "itemsinfo KillsLowerCDs.displayName",
+  "en": "Destructive Abacus",
+  "phase": "A"
+ },
+ {
+  "id": 1100,
+  "ctx": "itemsinfo FreeDashChargesOnKillChance.displayName",
+  "en": "Boots of Frenzy",
+  "phase": "A"
+ },
+ {
+  "id": 1102,
+  "ctx": "itemsinfo ReduceCDWithCursedRelics.displayName",
+  "en": "Curse Eater's Watch",
+  "phase": "A"
+ },
+ {
+  "id": 1104,
+  "ctx": "itemsinfo OverdriveGainUp.displayName",
+  "en": "Family Seal",
+  "phase": "A"
+ },
+ {
+  "id": 1106,
+  "ctx": "itemsinfo OverdriveMaxAtLowHealth.displayName",
+  "en": "Hyperbolic Train",
+  "phase": "A"
+ },
+ {
+  "id": 1108,
+  "ctx": "itemsinfo KeepSigOnDash.displayName",
+  "en": "Gyroscopic Inkwell",
+  "phase": "A"
+ },
+ {
+  "id": 1110,
+  "ctx": "itemsinfo HealOverdriveItem.displayName",
+  "en": "Albert's Formula",
+  "phase": "A"
+ },
+ {
+  "id": 1112,
+  "ctx": "itemsinfo OverdriveOnTakeDamage.displayName",
+  "en": "Absorption Coil",
+  "phase": "A"
+ },
+ {
+  "id": 1114,
+  "ctx": "itemsinfo BuffOnProjectileNegate.displayName",
+  "en": "Bladed Buckler",
+  "phase": "A"
+ },
+ {
+  "id": 1116,
+  "ctx": "itemsinfo OverdriveBuildDecayDown.displayName",
+  "en": "Surefire Rocket",
+  "phase": "A"
+ },
+ {
+  "id": 1118,
+  "ctx": "itemsinfo OverdriveDurationUp.displayName",
+  "en": "Infinity Marble",
+  "phase": "A"
+ },
+ {
+  "id": 1120,
+  "ctx": "itemsinfo ExtraSkillCharge.displayName",
+  "en": "Ring of Reserves",
+  "phase": "A"
+ },
+ {
+  "id": 1122,
+  "ctx": "itemsinfo IncreaseBuffDuration.displayName",
+  "en": "Demi's Teapot",
+  "phase": "A"
+ },
+ {
+  "id": 1124,
+  "ctx": "itemsinfo KnockbackUp.displayName",
+  "en": "Mystic Monopole",
+  "phase": "A"
+ },
+ {
+  "id": 1126,
+  "ctx": "itemsinfo StageMap.displayName",
+  "en": "Pathfinder's Map",
+  "phase": "A"
+ },
+ {
+  "id": 1128,
+  "ctx": "itemsinfo ExtraBasicCombo.displayName",
+  "en": "Combo Gloves",
+  "phase": "A"
+ },
+ {
+  "id": 1130,
+  "ctx": "itemsinfo AutoBasicCombo.displayName",
+  "en": "Evening Gloves",
+  "phase": "A"
+ },
+ {
+  "id": 1132,
+  "ctx": "itemsinfo ReduceBasicChargeTime.displayName",
+  "en": "Chrono Glove",
+  "phase": "A"
+ },
+ {
+  "id": 1134,
+  "ctx": "itemsinfo MeleeBasicNegatesProjectiles.displayName",
+  "en": "Flak Gauntlet",
+  "phase": "A"
+ },
+ {
+  "id": 1136,
+  "ctx": "itemsinfo AlwaysWinProjectiles.displayName",
+  "en": "Reinforced Bracers",
+  "phase": "A"
+ },
+ {
+  "id": 1138,
+  "ctx": "itemsinfo SlowEnemyProjectiles.displayName",
+  "en": "Dated Sunglasses",
+  "phase": "A"
+ },
+ {
+  "id": 1140,
+  "ctx": "itemsinfo SummonDamageItem.displayName",
+  "en": "Grimoire of Ruin",
+  "phase": "A"
+ },
+ {
+  "id": 1142,
+  "ctx": "itemsinfo SummonHealthItem.displayName",
+  "en": "Hardcover Textbook",
+  "phase": "A"
+ },
+ {
+  "id": 1144,
+  "ctx": "itemsinfo SummonCDItem.displayName",
+  "en": "Archaic Cheat Sheet",
+  "phase": "A"
+ },
+ {
+  "id": 1146,
+  "ctx": "itemsinfo SummonDurationItem.displayName",
+  "en": "Yuna's Storybook",
+  "phase": "A"
+ },
+ {
+  "id": 1148,
+  "ctx": "itemsinfo SummonCountItem.displayName",
+  "en": "Pop-up Primer",
+  "phase": "A"
+ },
+ {
+  "id": 1150,
+  "ctx": "itemsinfo SummonVampiricItem.displayName",
+  "en": "Vampire's Cookbook",
+  "phase": "A"
+ },
+ {
+  "id": 1152,
+  "ctx": "itemsinfo FireChargeFamiliarItem.displayName",
+  "en": "Igniting Sprite Vesa",
+  "phase": "A"
+ },
+ {
+  "id": 1154,
+  "ctx": "itemsinfo AirChargeFamiliarItem.displayName",
+  "en": "Blasting Sprite Aura",
+  "phase": "A"
+ },
+ {
+  "id": 1156,
+  "ctx": "itemsinfo EarthChargeFamiliarItem.displayName",
+  "en": "Plaguing Sprite Dria",
+  "phase": "A"
+ },
+ {
+  "id": 1158,
+  "ctx": "itemsinfo LightningChargeFamiliarItem.displayName",
+  "en": "Sparking Sprite Etra",
+  "phase": "A"
+ },
+ {
+  "id": 1160,
+  "ctx": "itemsinfo WaterChargeFamiliarItem.displayName",
+  "en": "Freezing Sprite Naya",
+  "phase": "A"
+ },
+ {
+  "id": 1162,
+  "ctx": "itemsinfo RainbowTrail.displayName",
+  "en": "Unicorn Tail",
+  "phase": "A"
+ },
+ {
+  "id": 1164,
+  "ctx": "itemsinfo GoldUp.displayName",
+  "en": "Glove of Midas",
+  "phase": "A"
+ },
+ {
+  "id": 1166,
+  "ctx": "itemsinfo GoldOnTakeDamage.displayName",
+  "en": "Tears of Midas",
+  "phase": "A"
+ },
+ {
+  "id": 1168,
+  "ctx": "itemsinfo GoldOnKillStreak.displayName",
+  "en": "Journal of Midas",
+  "phase": "A"
+ },
+ {
+  "id": 1170,
+  "ctx": "itemsinfo GoldOnBossKillWithWeakness.displayName",
+  "en": "Bounty Hunter's Seal",
+  "phase": "A"
+ },
+ {
+  "id": 1172,
+  "ctx": "itemsinfo BuyWithHP.displayName",
+  "en": "Wallet of Vigor",
+  "phase": "A"
+ },
+ {
+  "id": 1174,
+  "ctx": "itemsinfo StoreRestock.displayName",
+  "en": "Supply Crate",
+  "phase": "A"
+ },
+ {
+  "id": 1176,
+  "ctx": "itemsinfo RelicDiscount.displayName",
+  "en": "Relic Rewards Card",
+  "phase": "A"
+ },
+ {
+  "id": 1178,
+  "ctx": "itemsinfo SpellDiscount.displayName",
+  "en": "Arcana Rewards Card",
+  "phase": "A"
+ },
+ {
+  "id": 1180,
+  "ctx": "itemsinfo FreePurchaseChance.displayName",
+  "en": "Raffle Ticket",
+  "phase": "A"
+ },
+ {
+  "id": 1182,
+  "ctx": "itemsinfo RandomRelicChest.displayName",
+  "en": "Curious Relic Cube",
+  "phase": "A"
+ },
+ {
+  "id": 1184,
+  "ctx": "itemsinfo RandomArcanaChest.displayName",
+  "en": "Arcana Booster Pack",
+  "phase": "A"
+ },
+ {
+  "id": 1185,
+  "ctx": "itemsinfo PortableTreasure.displayName",
+  "en": "C-99 Piggy Bank",
+  "phase": "A"
+ },
+ {
+  "id": 1186,
+  "ctx": "itemsinfo ItemStoreLocatorItem.displayName",
+  "en": "Emerald Key",
+  "phase": "A"
+ },
+ {
+  "id": 1188,
+  "ctx": "itemsinfo SkillStoreLocatorItem.displayName",
+  "en": "Amethyst Key",
+  "phase": "A"
+ },
+ {
+  "id": 1190,
+  "ctx": "itemsinfo MiscRoomLocatorItem.displayName",
+  "en": "Ruby Key",
+  "phase": "A"
+ },
+ {
+  "id": 1192,
+  "ctx": "itemsinfo PlatFinderItem.displayName",
+  "en": "Jade's Gem Locator",
+  "phase": "A"
+ },
+ {
+  "id": 1194,
+  "ctx": "itemsinfo GradCap.displayName",
+  "en": "Graduation Cap",
+  "phase": "A"
+ },
+ {
+  "id": 1196,
+  "ctx": "itemsinfo TokenCursed.displayName",
+  "en": "Token of Doom",
+  "phase": "A"
+ },
+ {
+  "id": 1198,
+  "ctx": "itemsinfo TokenShuffler.displayName",
+  "en": "Token of Luck",
+  "phase": "A"
+ },
+ {
+  "id": 1200,
+  "ctx": "itemsinfo TokenDoctor.displayName",
+  "en": "Token of Health",
+  "phase": "A"
+ },
+ {
+  "id": 1202,
+  "ctx": "itemsinfo TokenTailor.displayName",
+  "en": "Token of Elegance",
+  "phase": "A"
+ },
+ {
+  "id": 1204,
+  "ctx": "itemsinfo TokenCollector.displayName",
+  "en": "Token of Commerce",
+  "phase": "A"
+ },
+ {
+  "id": 1206,
+  "ctx": "itemsinfo TokenBanker.displayName",
+  "en": "Token of Wealth",
+  "phase": "A"
+ },
+ {
+  "id": 1208,
+  "ctx": "itemsinfo TokenPinata.displayName",
+  "en": "Token of Triumph",
+  "phase": "A"
+ },
+ {
+  "id": 1210,
+  "ctx": "itemsinfo PlateEnemyPreventSkills.displayName",
+  "en": "Conqueror's Helmet",
+  "phase": "A"
+ },
+ {
+  "id": 1212,
+  "ctx": "itemsinfo LeatherEnemyPreventSkills.displayName",
+  "en": "Conqueror's Belt",
+  "phase": "A"
+ },
+ {
+  "id": 1214,
+  "ctx": "itemsinfo ClothEnemyPreventSkills.displayName",
+  "en": "Conqueror's Cloak",
+  "phase": "A"
+ },
+ {
+  "id": 1216,
+  "ctx": "itemsinfo WaterArcanaCountItem.displayName",
+  "en": "Watercolor Palette",
+  "phase": "A"
+ },
+ {
+  "id": 1218,
+  "ctx": "itemsinfo SevenFlushWater.displayName",
+  "en": "Neve's Sapphire",
+  "phase": "A"
+ },
+ {
+  "id": 1220,
+  "ctx": "itemsinfo PlayerWin.displayName",
+  "en": "Insignia of Legend",
+  "phase": "A"
+ },
+ {
+  "id": 1222,
+  "ctx": "itemsinfo DoctorPrescription.displayName",
+  "en": "Messy Prescription",
+  "phase": "A"
+ },
+ {
+  "id": 1224,
+  "ctx": "itemsinfo DoctorPlacebo.displayName",
+  "en": "Critical Placebos",
+  "phase": "A"
+ },
+ {
+  "id": 1226,
+  "ctx": "itemsinfo DoctorDiscount.displayName",
+  "en": "Health Care Card",
+  "phase": "A"
+ },
+ {
+  "id": 1228,
+  "ctx": "itemsinfo DoctorVial.displayName",
+  "en": "Renewing Potion Vial",
+  "phase": "A"
+ },
+ {
+  "id": 1230,
+  "ctx": "itemsinfo CritHealChanceUp.displayName",
+  "en": "Catalytic Tonic",
+  "phase": "A"
+ },
+ {
+  "id": 1232,
+  "ctx": "itemsinfo HealRestock.displayName",
+  "en": "Prescription Bottle",
+  "phase": "A"
+ }
+]

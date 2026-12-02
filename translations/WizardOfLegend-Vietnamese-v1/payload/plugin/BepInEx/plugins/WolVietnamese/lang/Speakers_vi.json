@@ -1,0 +1,512 @@
+{
+ "speakers": [
+  {
+   "speakerID": "Default"
+  },
+  {
+   "speakerID": "Player"
+  },
+  {
+   "speakerID": "MuseumWorker-Lobby",
+   "displayName": "Anna"
+  },
+  {
+   "speakerID": "MuseumWorker-Arcana",
+   "displayName": "Corey"
+  },
+  {
+   "speakerID": "MuseumWorker-Signature",
+   "displayName": "Diana"
+  },
+  {
+   "speakerID": "MuseumWorker-Boss",
+   "displayName": "Harry"
+  },
+  {
+   "speakerID": "MuseumWorker-Enemy",
+   "displayName": "Genie"
+  },
+  {
+   "speakerID": "MuseumWorker-Chaos",
+   "displayName": "Isaac"
+  },
+  {
+   "speakerID": "MuseumWorker-Course",
+   "displayName": "Jessie"
+  },
+  {
+   "speakerID": "MuseumWorker-Block",
+   "displayName": "Zack"
+  },
+  {
+   "speakerID": "MuseumWorkerEpilogue-StartRoom",
+   "displayName": "Taylor"
+  },
+  {
+   "speakerID": "MuseumWorkerEpilogue-ExtraSpellsRoom",
+   "displayName": "Remi"
+  },
+  {
+   "speakerID": "MuseumPlacard",
+   "displayName": "Thông Tin"
+  },
+  {
+   "speakerID": "MuseumExtra-Entrance0",
+   "displayName": "Alex"
+  },
+  {
+   "speakerID": "MuseumExtra-Lobby0",
+   "displayName": "Matt"
+  },
+  {
+   "speakerID": "MuseumExtra-Lobby1",
+   "displayName": "Jacob"
+  },
+  {
+   "speakerID": "MuseumExtra-Lobby1a",
+   "displayName": "Melissa"
+  },
+  {
+   "speakerID": "MuseumExtra-Lobby2",
+   "displayName": "Spike"
+  },
+  {
+   "speakerID": "MuseumExtra-Lobby2a",
+   "displayName": "Maya"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaDisplay0",
+   "displayName": "Sam"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaDisplay0a",
+   "displayName": "Hanna"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaDisplay1",
+   "displayName": "Mary"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaPractice0",
+   "displayName": "Anders"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaPractice1",
+   "displayName": "Kara"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaPractice2",
+   "displayName": "Betty"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaSignature0",
+   "displayName": "Kimberly"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaSignature0a",
+   "displayName": "Mike"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaSignature1",
+   "displayName": "Jean"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaOverdrive0",
+   "displayName": "Buster"
+  },
+  {
+   "speakerID": "MuseumExtra-ArcanaOverdrive0a",
+   "displayName": "Ray"
+  },
+  {
+   "speakerID": "MuseumExtra-Boss0",
+   "displayName": "Lara"
+  },
+  {
+   "speakerID": "MuseumExtra-Boss0a",
+   "displayName": "Winston"
+  },
+  {
+   "speakerID": "MuseumExtra-Boss1",
+   "displayName": "Fred"
+  },
+  {
+   "speakerID": "MuseumExtra-Enemy0",
+   "displayName": "Sean"
+  },
+  {
+   "speakerID": "MuseumExtra-Enemy1",
+   "displayName": "Alice"
+  },
+  {
+   "speakerID": "MuseumExtra-Enemy2",
+   "displayName": "Hamilton"
+  },
+  {
+   "speakerID": "MuseumExtra-Chaos0",
+   "displayName": "Don"
+  },
+  {
+   "speakerID": "MuseumExtra-Chaos0a",
+   "displayName": "Stacy"
+  },
+  {
+   "speakerID": "MuseumExtra-CourseStart0",
+   "displayName": "Chris"
+  },
+  {
+   "speakerID": "MuseumExtra-CourseEnd0",
+   "displayName": "David"
+  },
+  {
+   "speakerID": "MuseumExtra-CourseEnd0a",
+   "displayName": "Carol"
+  },
+  {
+   "speakerID": "MuseumExtra-CourseEnd1",
+   "displayName": "Nathan"
+  },
+  {
+   "speakerID": "MuseumExtra-Legend0",
+   "displayName": "Liam"
+  },
+  {
+   "speakerID": "MuseumExtra-Legend1",
+   "displayName": "Song"
+  },
+  {
+   "speakerID": "MuseumExtra-Legend2",
+   "displayName": "Claire"
+  },
+  {
+   "speakerID": "MuseumExtra-Legend3",
+   "displayName": "Marie"
+  },
+  {
+   "speakerID": "MuseumExtra-Legend3a",
+   "displayName": "Seth"
+  },
+  {
+   "speakerID": "MuseumExtra-Legend4",
+   "displayName": "Lenny"
+  },
+  {
+   "speakerID": "EpilogueExtra-Start0",
+   "displayName": "Finn"
+  },
+  {
+   "speakerID": "EpilogueExtra-Start1",
+   "displayName": "Karen"
+  },
+  {
+   "speakerID": "EpilogueExtra-Start1a",
+   "displayName": "Gary"
+  },
+  {
+   "speakerID": "EpilogueExtra-Paintings0",
+   "displayName": "Grant"
+  },
+  {
+   "speakerID": "EpilogueExtra-Paintings0a",
+   "displayName": "Jones"
+  },
+  {
+   "speakerID": "EpilogueExtra-Spells0",
+   "displayName": "Ellie"
+  },
+  {
+   "speakerID": "EpilogueExtra-Spells0a",
+   "displayName": "Ren"
+  },
+  {
+   "speakerID": "EpilogueExtra-Relics0",
+   "displayName": "Lance"
+  },
+  {
+   "speakerID": "EpilogueExtra-Relics1",
+   "displayName": "Erin"
+  },
+  {
+   "speakerID": "EpilogueExtra-Other0",
+   "displayName": "Lisa"
+  },
+  {
+   "speakerID": "EpilogueExtra-End0",
+   "displayName": "Jenny"
+  },
+  {
+   "speakerID": "EpilogueExtra-End0a",
+   "displayName": "Lauren"
+  },
+  {
+   "speakerID": "EpilogueExtra-End1",
+   "displayName": "Morgan"
+  },
+  {
+   "speakerID": "EpilogueExtra-End2",
+   "displayName": "Arthur"
+  },
+  {
+   "speakerID": "EpilogueExtra-End2a",
+   "displayName": "Joy"
+  },
+  {
+   "speakerID": "EpilogueExtra-End2b",
+   "displayName": "Friday"
+  },
+  {
+   "speakerID": "EpilogueExtra-End3",
+   "displayName": "Ciel"
+  },
+  {
+   "speakerID": "EpilogueExtra-End3a",
+   "displayName": "Julia"
+  },
+  {
+   "speakerID": "EpilogueExtra-End3b",
+   "displayName": "Jin"
+  },
+  {
+   "speakerID": "SpellBook",
+   "displayName": "Tomi",
+   "portraitSpriteID": "SpellBook",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Wardrobe",
+   "displayName": "Ward",
+   "portraitSpriteID": "Wardrobe",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Mimic",
+   "displayName": "Mimi",
+   "portraitSpriteID": "Mimic",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Mirror",
+   "displayName": "Veres",
+   "portraitSpriteID": "MirrorPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "WizardNPC0",
+   "displayName": "Fenris"
+  },
+  {
+   "speakerID": "WizardNPC1",
+   "displayName": "Cedric"
+  },
+  {
+   "speakerID": "WizardNPC2",
+   "displayName": "Sibyl"
+  },
+  {
+   "speakerID": "TownNPC0",
+   "displayName": "Kane"
+  },
+  {
+   "speakerID": "TownNPC1",
+   "displayName": "Varik"
+  },
+  {
+   "speakerID": "TownNPC2",
+   "displayName": "Lynn"
+  },
+  {
+   "speakerID": "HumanKnight",
+   "displayName": "Hiệp Sĩ Lanova",
+   "portraitSpriteID": "HumanKnightPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "ItemMerchant",
+   "displayName": "Nghệ Nhân Andres",
+   "portraitSpriteID": "Merchant",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "SpellMerchant",
+   "displayName": "Nghệ Sĩ Iris",
+   "portraitSpriteID": "SpellMerchant",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "OutfitMerchant",
+   "displayName": "Savile",
+   "portraitSpriteID": "OutfitMerchantPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "EpicBeardWizard",
+   "displayName": "Mah-lind",
+   "portraitSpriteID": "EpicBeardWizardPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Jeweler",
+   "displayName": "Jade",
+   "portraitSpriteID": "JewelerPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "IceBoss",
+   "displayName": "Nữ Hoàng Băng Freiya",
+   "nameColorHex": "#00E1D7",
+   "portraitSpriteID": "IceQueen",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "EarthBoss",
+   "displayName": "Lãnh Chúa Đất Atlas",
+   "nameColorHex": "#b8d678",
+   "portraitSpriteID": "EarthLord",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "FireBoss",
+   "displayName": "Nữ Hoàng Lửa Zeal",
+   "nameColorHex": "#AA0000",
+   "portraitSpriteID": "FireBoss",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "AirBoss",
+   "displayName": "Quân Vương Gió Shuu",
+   "nameColorHex": "#DFFFFE",
+   "portraitSpriteID": "AirBossPortrait",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "LightningBossA",
+   "displayName": "Chuyên Gia Sét Juno",
+   "nameColorHex": "#FFFA62",
+   "portraitSpriteID": "LightningGirlPortrait",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "LightningBossB",
+   "displayName": "Cao Thủ Sấm Suman",
+   "nameColorHex": "#D2D2D2",
+   "portraitSpriteID": "LightningBossPortrait",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "FinalBoss",
+   "displayName": "Bậc Thầy Sura",
+   "nameColorHex": "#FEFEFE",
+   "portraitSpriteID": "FinalBoss",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "FinalBossHoodless",
+   "displayName": "Bậc Thầy Sura",
+   "nameColorHex": "#FEFEFE",
+   "portraitSpriteID": "FinalBossHoodless",
+   "borderSprite": "GoldPanelUnfilled"
+  },
+  {
+   "speakerID": "CursedMerchant",
+   "displayName": "Nox Kém May",
+   "portraitSpriteID": "CursedMerchant",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Pinata",
+   "displayName": "Taffy",
+   "portraitSpriteID": "PinataPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Doctor",
+   "displayName": "Bác Sĩ Song",
+   "portraitSpriteID": "DoctorPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "RelicCollector",
+   "displayName": "Cremire Nhà Sưu Tầm",
+   "portraitSpriteID": "Collector",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "CardShuffler",
+   "displayName": "Nocturne Bậc Thầy Bài",
+   "portraitSpriteID": "Shuffler",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Bundy",
+   "displayName": "Bundy"
+  },
+  {
+   "speakerID": "Robin",
+   "displayName": "Robin"
+  },
+  {
+   "speakerID": "Banker",
+   "displayName": "Doki Chủ Ngân Hàng",
+   "portraitSpriteID": "BankerPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "Looper",
+   "displayName": "Người Giữ Thời Gian Kỳ Lạ",
+   "portraitSpriteID": "LooperPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "BossRushNpc",
+   "displayName": "Ngài Goodspeed",
+   "portraitSpriteID": "BossRushPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "DifficultyNpc",
+   "displayName": "Mah-linda",
+   "portraitSpriteID": "DifficultyNpcPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "PvPStageDefault",
+   "displayName": "Đấu Trường Giải Đấu"
+  },
+  {
+   "speakerID": "PvPStageFire",
+   "displayName": "Đấu Trường Thịnh Nộ"
+  },
+  {
+   "speakerID": "PvPStageIce",
+   "displayName": "Đấu Trường Hủy Diệt"
+  },
+  {
+   "speakerID": "PvPStageAir",
+   "displayName": "Đấu Trường Thần Tốc"
+  },
+  {
+   "speakerID": "PvPStageEarth",
+   "displayName": "Đấu Trường Ổn Định"
+  },
+  {
+   "speakerID": "PvPStageLightning",
+   "displayName": "Đấu Trường Cường Hóa"
+  },
+  {
+   "speakerID": "PvPStageChaos",
+   "displayName": "Đấu Trường Hỗn Mang"
+  },
+  {
+   "speakerID": "LoadoutNpc",
+   "displayName": "Cammy",
+   "portraitSpriteID": "LoadoutNpcPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  },
+  {
+   "speakerID": "JukeboxNpc",
+   "displayName": "Melody",
+   "portraitSpriteID": "JukeboxNpcPortrait",
+   "borderSprite": "GrayPanelUnfilled"
+  }
+ ]
+}

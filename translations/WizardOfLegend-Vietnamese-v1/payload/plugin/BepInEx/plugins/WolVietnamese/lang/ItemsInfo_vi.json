@@ -1,0 +1,1562 @@
+{
+ "itemInfos": [
+  {
+   "itemID": "HealingPotion",
+   "displayName": "Thuốc Hồi Máu",
+   "description": "Hồi một ít máu!"
+  },
+  {
+   "itemID": "DamageUp",
+   "displayName": "Bùa Chia Cắt",
+   "description": "Tăng mọi sát thương gây ra!"
+  },
+  {
+   "itemID": "DamageUpAtMaxHealth",
+   "displayName": "Áo Vest Người Lý Tưởng",
+   "description": "Hồi đầy máu khi nhặt! Tăng mọi sát thương gây ra khi đầy máu! Di vật này bị hủy khi vứt bỏ."
+  },
+  {
+   "itemID": "DamageUpAtLowHealth",
+   "displayName": "Mũ Chiến Binh Cuồng Nộ",
+   "description": "Tăng sát thương khi máu thấp!"
+  },
+  {
+   "itemID": "DamageUpWhenHurt",
+   "displayName": "Rìu Chiến Binh Cuồng Nộ",
+   "description": "Tăng sát thương gây ra trong một lúc sau khi bị thương!"
+  },
+  {
+   "itemID": "DamageUpWithMapReveal",
+   "displayName": "Bút Lông Nhà Bản Đồ",
+   "description": "Tăng sát thương theo mức bản đồ bạn đã khám phá! Sát thương tăng kéo dài suốt Thử Thách."
+  },
+  {
+   "itemID": "DamageUpWithGold",
+   "displayName": "Dao Găm Midas",
+   "description": "Tăng sát thương theo lượng vàng bạn đang có!"
+  },
+  {
+   "itemID": "DamageUpWithSameElement",
+   "displayName": "Thùng Phá Sảnh",
+   "description": "Trang bị arcana cùng nguyên tố sẽ tăng sát thương!"
+  },
+  {
+   "itemID": "DamageUpWithDiffElement",
+   "displayName": "Nhẫn Thuyền Trưởng",
+   "description": "Trang bị arcana khác nguyên tố sẽ tăng sát thương!"
+  },
+  {
+   "itemID": "DamageUpWithInventoryCount",
+   "displayName": "Xe Thương Nhân",
+   "description": "Tăng sát thương theo số di vật trong túi đồ!"
+  },
+  {
+   "itemID": "DamageUpWithPlatCount",
+   "displayName": "Vương Miện Ngọc Của Jade",
+   "description": "Nhận một lần tích Tuyệt Chiêu mỗi khi nhặt ngọc hỗn loạn, và tăng sát thương theo số ngọc hỗn loạn đang giữ!"
+  },
+  {
+   "itemID": "DamageUpWithKills",
+   "displayName": "Sổ Cái Hiểm Ác",
+   "description": "Do Nghệ Nhân Steven Wu thiết kế, di vật này tăng mọi sát thương với mỗi kẻ địch bị hạ, nhưng mất hiệu lực khi bị thương!"
+  },
+  {
+   "itemID": "DamageUpWithBossPerfect",
+   "displayName": "Bảng Điểm Người Lý Tưởng",
+   "description": "Hồi đầy máu khi nhặt! Tăng sát thương mỗi khi hạ một thành viên Hội Đồng mà không bị thương! Di vật này bị hủy khi vứt bỏ."
+  },
+  {
+   "itemID": "ProjectileDamageUp",
+   "displayName": "Găng Tay Canh Bạc",
+   "description": "Tăng sát thương cho mọi arcana phóng đạn!"
+  },
+  {
+   "itemID": "DamageUpWithDash",
+   "displayName": "Giày Thần Tốc",
+   "description": "Dùng arcana lướt sẽ tăng sát thương cho arcana kế tiếp! Hiệu ứng cộng dồn tối đa ba lần!"
+  },
+  {
+   "itemID": "MovementSkillDamageUp",
+   "displayName": "Giày Đá Bóng",
+   "description": "Tăng sát thương cho mọi arcana di chuyển!"
+  },
+  {
+   "itemID": "BaseJumpSkillDamageUp",
+   "displayName": "Tai Thỏ Hung Dữ",
+   "description": "Tăng sát thương cho mọi arcana nhảy! Mỗi arcana nhảy dùng liên tiếp trong thời gian ngắn lại tăng thêm sát thương!"
+  },
+  {
+   "itemID": "DamageUpWithCC",
+   "displayName": "Dao Găm Thợ Săn",
+   "description": "Tăng sát thương lên kẻ địch đang dính trạng thái bất lợi!"
+  },
+  {
+   "itemID": "DamageCritUpWithCursedRelics",
+   "displayName": "Mặt Nạ Kẻ Ăn Lời Nguyền",
+   "description": "Mỗi di vật bị nguyền trong túi đồ tăng sát thương và tỉ lệ chí mạng của bạn!"
+  },
+  {
+   "itemID": "EmpowerAllArcanaAtMaxHealth",
+   "displayName": "Gương Của Kẻ Lý Tưởng",
+   "description": "Hồi đầy máu khi nhặt! Cường hóa mọi arcana khi đầy máu! Di vật này bị hủy khi vứt bỏ."
+  },
+  {
+   "itemID": "EmpowerBasicItem",
+   "displayName": "Vuốt Của Tomo",
+   "description": "Cường hóa arcana cơ bản và tăng tỉ lệ chí mạng của nó!"
+  },
+  {
+   "itemID": "EmpowerArcanaOnStageLoad",
+   "displayName": "Bánh Quy May Mắn",
+   "description": "Cường hóa ngẫu nhiên một arcana ở đầu mỗi màn!"
+  },
+  {
+   "itemID": "MagicianHat",
+   "displayName": "Mũ Chóp Ảo Thuật Gia",
+   "description": "Thêm cơ hội cường hóa arcana đã dùng và giảm thời gian hồi của nó! Cần cho [<color=#FFCC00>Trang Phục Ảo Thuật Gia</color>]."
+  },
+  {
+   "itemID": "EnemyHPBars",
+   "displayName": "Máy Quét Hỗn Loạn",
+   "description": "Hiện thanh máu của mọi kẻ địch trong Thử Thách Hỗn Loạn! Tăng nhẹ mọi sát thương gây ra!"
+  },
+  {
+   "itemID": "BlackWolfCoat",
+   "displayName": "Áo Choàng Sói Đen",
+   "description": "Tăng sát thương arcana lửa và sét, nhưng giảm sát thương các nguyên tố khác!"
+  },
+  {
+   "itemID": "FireDamageUp",
+   "displayName": "Que Diêm Của Ifrit",
+   "description": "Tăng sát thương lửa!"
+  },
+  {
+   "itemID": "AirDamageUp",
+   "displayName": "Chong Chóng Của Rudra",
+   "description": "Tăng sát thương gió!"
+  },
+  {
+   "itemID": "EarthDamageUp",
+   "displayName": "Xẻng Của Gaia",
+   "description": "Tăng sát thương đất!"
+  },
+  {
+   "itemID": "LightningDamageUp",
+   "displayName": "Pin Của Taranis",
+   "description": "Tăng sát thương sét!"
+  },
+  {
+   "itemID": "WaterDamageUp",
+   "displayName": "Bình Nước Của Shiva",
+   "description": "Tăng sát thương nước!"
+  },
+  {
+   "itemID": "IceStanza",
+   "displayName": "Khúc Thơ Băng Giá",
+   "description": "Tăng sát thương băng! Nửa đầu của [<color=#FFCC00>Thi Khúc Băng Lửa</color>]."
+  },
+  {
+   "itemID": "BurnChanceUp",
+   "displayName": "Móng Vuốt Phượng Hoàng",
+   "description": "Thêm cơ hội thiêu cháy kẻ địch!"
+  },
+  {
+   "itemID": "SlowChanceUp",
+   "displayName": "Vỏ Ốc Nerite",
+   "description": "Thêm cơ hội làm chậm kẻ địch!"
+  },
+  {
+   "itemID": "PoisonChanceUp",
+   "displayName": "Nấm Độc Bảnh Bao",
+   "description": "Thêm cơ hội đầu độc kẻ địch!"
+  },
+  {
+   "itemID": "ShockChanceUp",
+   "displayName": "Cuộn Tesla",
+   "description": "Thêm cơ hội làm kẻ địch bị giật điện!"
+  },
+  {
+   "itemID": "FreezeChanceUp",
+   "displayName": "Khối Băng Vĩnh Cửu",
+   "description": "Thêm tỷ lệ đóng băng kẻ địch!"
+  },
+  {
+   "itemID": "AoEStatusEffects",
+   "displayName": "Túi Đại Dịch",
+   "description": "Mọi hiệu ứng nguyên tố có tỷ lệ gây một vụ nổ lan rộng hiệu ứng của chúng!"
+  },
+  {
+   "itemID": "BurnLevelUp",
+   "displayName": "Pháo Que Của Agni",
+   "description": "Tăng độ dữ dội của hiệu ứng bỏng của bạn!"
+  },
+  {
+   "itemID": "ShockLevelUp",
+   "displayName": "Ống Đồng Của Indra",
+   "description": "Tăng thời gian của hiệu ứng giật điện của bạn!"
+  },
+  {
+   "itemID": "PoisonLevelUp",
+   "displayName": "Bình Xịt Côn Trùng Của Devi",
+   "description": "Tăng độ mạnh của hiệu ứng nhiễm độc của bạn!"
+  },
+  {
+   "itemID": "CritChanceUp",
+   "displayName": "Kính Một Tròng Phân Tích",
+   "description": "Tăng tỷ lệ chí mạng!"
+  },
+  {
+   "itemID": "CritDamageUp",
+   "displayName": "Lưỡi Dao Sát Thủ",
+   "description": "Tăng sát thương chí mạng!"
+  },
+  {
+   "itemID": "LaserSightItem",
+   "displayName": "Kính Chắn Hỗn Loạn",
+   "description": "Nhìn trước đường bay của arcana! Tăng tỷ lệ chí mạng của arcana đạn bay!"
+  },
+  {
+   "itemID": "MeleeCritChanceUp",
+   "displayName": "Katana Bóng Tối",
+   "description": "Do Nghệ Nhân Mathosse Feadur thiết kế, di vật này nhân ba tỷ lệ chí mạng của mọi arcana cận chiến!"
+  },
+  {
+   "itemID": "BasicCancelIncreasesCrit",
+   "displayName": "Găng Tay Gõ Nhịp",
+   "description": "Nối arcana cơ bản bằng một arcana khác sẽ tăng tỷ lệ chí mạng của nó!"
+  },
+  {
+   "itemID": "CritAfterEvade",
+   "displayName": "Mặt Nạ Đặc Nhiệm",
+   "description": "Sau khi né một đòn, mọi đòn đánh của bạn đều chí mạng trong một lúc ngắn!"
+  },
+  {
+   "itemID": "CritUpAtLowHealth",
+   "displayName": "Bùa Của Kiểm Toán Viên",
+   "description": "Tăng tỷ lệ chí mạng khi máu thấp!"
+  },
+  {
+   "itemID": "OutOfCombatCrit",
+   "displayName": "Chuông Bát Hát",
+   "description": "Không dùng arcana một lúc sẽ khiến phép tiếp theo của bạn chí mạng!"
+  },
+  {
+   "itemID": "SuperCritChance",
+   "displayName": "Xúc Xắc Kẻ Đối Đầu",
+   "description": "Thêm một chút cơ hội gây sát thương khổng lồ với đòn chí mạng!"
+  },
+  {
+   "itemID": "WanderersFigurine",
+   "displayName": "Cơ Cấu Của Kẻ Lang Thang",
+   "description": "Tăng sát thương của arcana tuyệt chiêu! Lõi của [<color=#FFCC00>Tinh Thể Thời Gian Hoàn Hảo</color>]."
+  },
+  {
+   "itemID": "ODIncreaseOnUse",
+   "displayName": "Bút Máy Cổ Xưa",
+   "description": "Arcana tuyệt chiêu đã nạp đầy gây thêm sát thương mỗi lần bạn dùng!"
+  },
+  {
+   "itemID": "IncreaseWaveSize",
+   "displayName": "Mặt Nạ Cá Mập",
+   "description": "Arcana tuyệt chiêu nạp lâu hơn, nhưng luôn chí mạng!"
+  },
+  {
+   "itemID": "WaveDamageUp",
+   "displayName": "Răng Megalodon",
+   "description": "Thêm tỷ lệ tung arcana tuyệt chiêu đã nạp mà không tốn năng lượng nạp!"
+  },
+  {
+   "itemID": "OverdriveDoubler",
+   "displayName": "Lá Bài Joker Bí Mật",
+   "description": "Arcana tuyệt chiêu nạp lâu hơn, nhưng dùng được hai lần cho một lần nạp!"
+  },
+  {
+   "itemID": "BuffWithOverdrive",
+   "displayName": "Sổ Chữ Ký",
+   "description": "Tăng sát thương và tốc độ di chuyển khi arcana tuyệt chiêu nạp đầy! Năng lượng nạp cũng kéo dài hơn!"
+  },
+  {
+   "itemID": "OnBasicFireArcItem",
+   "displayName": "Kẹo Quế Cay Của Cabi",
+   "description": "Thêm tỷ lệ bắn ra một cặp Cung Rồng khi dùng arcana cơ bản!"
+  },
+  {
+   "itemID": "OnBasicAirTwisterItem",
+   "displayName": "Kẹo Bông Của Cabi",
+   "description": "Thêm tỷ lệ tung Lốc Xoáy Phá Vỡ khi dùng arcana cơ bản!"
+  },
+  {
+   "itemID": "OnBasicEarthDrillItem",
+   "displayName": "Sô Cô La Nguyên Chất Của Cabi",
+   "description": "Thêm tỷ lệ tung Mũi Khoan Đất khi dùng arcana cơ bản!"
+  },
+  {
+   "itemID": "OnBasicLightningStrikeItem",
+   "displayName": "Kẹo Cam Chanh Của Cabi",
+   "description": "Thêm tỷ lệ ném ra Sét Cầu khi dùng arcana cơ bản!"
+  },
+  {
+   "itemID": "OnBasicWaterShotItem",
+   "displayName": "Kẹo Cao Su Bong Bóng Của Cabi",
+   "description": "Thêm tỷ lệ bắn ra Bong Bóng Nảy khi dùng arcana cơ bản!"
+  },
+  {
+   "itemID": "DoubleAttackChance",
+   "displayName": "Huy Hiệu Rắn Sừng",
+   "description": "Mọi arcana cơ bản có thêm một đòn thứ hai gây ít sát thương hơn!"
+  },
+  {
+   "itemID": "FireAura",
+   "displayName": "Đá Lửa Coban",
+   "description": "Triệu hồi vầng hào quang gây sát thương kẻ địch gần đó!"
+  },
+  {
+   "itemID": "WindAuraItem",
+   "displayName": "Đá Gió Chim Sẻ",
+   "description": "Triệu hồi vầng hào quang đẩy lùi kẻ địch gần đó!"
+  },
+  {
+   "itemID": "PoisonAura",
+   "displayName": "Đá Độc Tê Liệt",
+   "description": "Triệu hồi vầng hào quang đầu độc và trói chân kẻ địch gần đó!"
+  },
+  {
+   "itemID": "LightningAura",
+   "displayName": "Đá Sấm Ngái Ngủ",
+   "description": "Triệu hồi vầng hào quang giáng sét xuống kẻ địch gần đó!"
+  },
+  {
+   "itemID": "FrostAura",
+   "displayName": "Đá Băng Hoa Sen",
+   "description": "Triệu hồi vầng hào quang đóng băng kẻ địch gần đó!"
+  },
+  {
+   "itemID": "BuffWithFriendship",
+   "displayName": "Vòng Tay Tình Bạn",
+   "description": "Tăng sát thương và tốc độ di chuyển! Hiệu ứng mạnh hơn khi có bạn thân bên cạnh!"
+  },
+  {
+   "itemID": "ExplosionOnKillChance",
+   "displayName": "Chất Nổ Kỳ Quặc",
+   "description": "Thêm tỷ lệ kẻ địch phát nổ khi bị hạ!"
+  },
+  {
+   "itemID": "FreezeOnKillChance",
+   "displayName": "Bông Tuyết Đặc Biệt",
+   "description": "Kẻ địch bị hạ có tỷ lệ phát nổ và đóng băng kẻ địch gần đó!"
+  },
+  {
+   "itemID": "FireArcanaCountItem",
+   "displayName": "Cọ Vẽ Rực Lửa",
+   "description": "Mỗi arcana Lửa đã mở khóa tăng tỷ lệ gây gấp đôi sát thương khi dùng arcana!"
+  },
+  {
+   "itemID": "LightningArcanaCountItem",
+   "displayName": "Áo Họa Sĩ Điện Giật",
+   "description": "Mỗi arcana Sét đã mở khóa tăng tỷ lệ kéo dài thời gian choáng và tăng năng lượng nạp tuyệt chiêu khi dùng arcana!"
+  },
+  {
+   "itemID": "SevenFlushFire",
+   "displayName": "Ruby Của Neve",
+   "description": "Giữ bảy arcana Lửa sẽ tăng sát thương! Mọi arcana đều thiêu đốt kẻ địch!"
+  },
+  {
+   "itemID": "SevenFlushLightning",
+   "displayName": "Thạch Anh Vàng Của Neve",
+   "description": "Giữ bảy arcana Sét sẽ tăng tỷ lệ chí mạng! Mọi arcana đều giật điện kẻ địch!"
+  },
+  {
+   "itemID": "HealthUp",
+   "displayName": "Trái Tim Người Khổng Lồ",
+   "description": "Tăng máu tối đa!"
+  },
+  {
+   "itemID": "MaxHealthUpOnHeal",
+   "displayName": "Trà Khoan Dung",
+   "description": "Mọi lần hồi máu đều tăng máu tối đa của bạn, tới một giới hạn nhất định!"
+  },
+  {
+   "itemID": "MaxHealthUpOnTakeDamage",
+   "displayName": "Bánh Cà Rốt Siêu Cấp",
+   "description": "Chịu sát thương sẽ tăng máu tối đa của bạn, tới một giới hạn nhất định! Nguyên liệu của [<color=#FFCC00>Bánh Đáng Tin Cậy</color>]."
+  },
+  {
+   "itemID": "HealthUpWithEmpowered",
+   "displayName": "Ví Thẻ Bọc Thép",
+   "description": "Tăng máu cho mỗi arcana cường hóa đang giữ!"
+  },
+  {
+   "itemID": "HealthUpWithMoveArcana",
+   "displayName": "Hộp Giày Chắc Chắn",
+   "description": "Tăng máu tối đa cho mỗi arcana di chuyển đang trang bị!"
+  },
+  {
+   "itemID": "HealthUpWithDefRelics",
+   "displayName": "Ba Lô Đáng Tin",
+   "description": "Tăng máu tối đa cho mỗi di vật phòng thủ đang giữ!"
+  },
+  {
+   "itemID": "HealOnPlatPickup",
+   "displayName": "Hộp Trang Sức",
+   "description": "Hồi máu khi nhặt ngọc hỗn loạn!"
+  },
+  {
+   "itemID": "HealOnCrit",
+   "displayName": "Kính Của Ma Cà Rồng",
+   "description": "Hồi máu mỗi khi tung đòn chí mạng! Cần cho [<color=#FFCC00>Y Phục Huyết Sắc</color>]"
+  },
+  {
+   "itemID": "HealWithPitKill",
+   "displayName": "Đôi Cánh Icarus",
+   "description": "Hồi máu khi đẩy kẻ địch xuống hố!"
+  },
+  {
+   "itemID": "HealWithMapReveal",
+   "displayName": "Túi Của Người Dẫn Đường",
+   "description": "Khi qua màn, hồi máu theo tỷ lệ bản đồ đã khám phá!"
+  },
+  {
+   "itemID": "OverdriveToHealth",
+   "displayName": "Lọ Mực Hồi Sinh",
+   "description": "Dùng arcana tuyệt chiêu đã nạp sẽ hồi máu cho bạn thay vì tung phép tuyệt chiêu!"
+  },
+  {
+   "itemID": "ArmorHPUpWithCursedRelics",
+   "displayName": "Áo Vest Kẻ Ăn Lời Nguyền",
+   "description": "Mỗi di vật bị nguyền trong túi đồ tăng giáp và máu tối đa của bạn!"
+  },
+  {
+   "itemID": "ArmorUp",
+   "displayName": "Khăn Choàng Của Euphie",
+   "description": "Tăng giáp!"
+  },
+  {
+   "itemID": "ArmorUpAtLowHealth",
+   "displayName": "Giáp Quyết Tâm",
+   "description": "Tăng giáp khi máu thấp!"
+  },
+  {
+   "itemID": "DefenseUpOnTakeDamage",
+   "displayName": "Giáp Xương Hóa Cứng",
+   "description": "Tăng giáp trong một lúc ngắn sau khi chịu sát thương!"
+  },
+  {
+   "itemID": "ArmorUpWithGold",
+   "displayName": "Mũ Giáp Của Midas",
+   "description": "Tăng giáp theo số vàng bạn đang có!"
+  },
+  {
+   "itemID": "ArmorUpWithInventoryCount",
+   "displayName": "Áo Khoác Du Lịch Nặng",
+   "description": "Tăng giáp cho mỗi di vật đang giữ!"
+  },
+  {
+   "itemID": "ArmorUpWithPlatCount",
+   "displayName": "Mặt Dây Chakra Của Jade",
+   "description": "Hồi máu mỗi khi nhặt ngọc hỗn loạn và tăng giáp theo số ngọc hỗn loạn đang giữ!"
+  },
+  {
+   "itemID": "MoveSpeedUp",
+   "displayName": "Dép Của Mercury",
+   "description": "Tăng tốc độ di chuyển!"
+  },
+  {
+   "itemID": "MoveSpeedUpPerCD",
+   "displayName": "Vớ Của Kẻ Trộm Phép",
+   "description": "Tăng tốc độ di chuyển mỗi khi dùng arcana! Tốc độ tăng theo số arcana đang hồi!"
+  },
+  {
+   "itemID": "HorseMaskItem",
+   "displayName": "Mũ Đầu Ngựa",
+   "description": "Do Nghệ Nhân Tacobowl8 thiết kế, di vật này giúp bạn trông thật bảnh khi phi nước đại đạt tốc độ tối đa một cách nhẹ nhàng!"
+  },
+  {
+   "itemID": "EnhanceDash",
+   "displayName": "Ủng Bôi Mỡ",
+   "description": "Cường hóa arcana lướt và giảm thời gian hồi của nó!"
+  },
+  {
+   "itemID": "IgnorePits",
+   "displayName": "Lông Chim Ruồi",
+   "description": "Lơ lửng qua hố trong chốc lát!"
+  },
+  {
+   "itemID": "DashInvulnerability",
+   "displayName": "Chiếc Lá Của Leemo",
+   "description": "Né mọi đòn khi đang lướt! Né như vậy sẽ cho năng lượng nạp tuyệt chiêu!"
+  },
+  {
+   "itemID": "EvadeUp",
+   "displayName": "Tabi Cổ Lỗ",
+   "description": "Thêm tỷ lệ né đòn!"
+  },
+  {
+   "itemID": "EvadeCrit",
+   "displayName": "Áo Parka Phồng",
+   "description": "Né mọi đòn chí mạng!"
+  },
+  {
+   "itemID": "EvadeUpAtLowHealth",
+   "displayName": "Giày Cát Của Calvin",
+   "description": "Thêm tỷ lệ né khi máu thấp!"
+  },
+  {
+   "itemID": "EvadeUpOnHurt",
+   "displayName": "Áo Choàng Nhẹ Tênh Của Cassim",
+   "description": "Né mọi đòn trong một lúc ngắn sau khi chịu sát thương!"
+  },
+  {
+   "itemID": "InvulnerableOnMultiHurt",
+   "displayName": "Mai Rùa Địa Ngục",
+   "description": "Tạm thời bất khả xâm phạm sau khi chịu sát thương liên tiếp!"
+  },
+  {
+   "itemID": "IgnoreHurtDuringCast",
+   "displayName": "Băng Đô Của Sano",
+   "description": "Bạn không còn bị ngắt khi đang tung arcana!"
+  },
+  {
+   "itemID": "OverdriveDefense",
+   "displayName": "Dép Xỏ Ngón Êm Ái",
+   "description": "Sát thương nhận vào bị trừ từ thanh tuyệt chiêu khi bạn còn đủ năng lượng nạp để đỡ đòn!"
+  },
+  {
+   "itemID": "OverhealGrantsShield",
+   "displayName": "Hộp Mang Đi",
+   "description": "Khi được hồi vượt quá máu tối đa, nhận khiên bằng một nửa lượng hồi dư!"
+  },
+  {
+   "itemID": "ShieldWithOverdriveTimeOut",
+   "displayName": "Nhẫn Tái Chế",
+   "description": "Nhận khiên mỗi khi tuyệt chiêu đã nạp không được dùng và hết thời gian!"
+  },
+  {
+   "itemID": "ProjectileNegateShield",
+   "displayName": "Đệm Nước",
+   "description": "Triệu hồi khiên phòng thủ xoay quanh bạn và vô hiệu hóa đạn bay!"
+  },
+  {
+   "itemID": "ReflectProjectileShield",
+   "displayName": "Khiên Gương",
+   "description": "Triệu hồi khiên phản lại một viên đạn! Khiên vỡ sau khi phản và tự hồi lại theo thời gian."
+  },
+  {
+   "itemID": "ElementalResistanceUpOnHurt",
+   "displayName": "Giáp Tay Lăng Kính",
+   "description": "Tăng mọi kháng nguyên tố, tới một giới hạn, khi chịu sát thương từ đòn nguyên tố!"
+  },
+  {
+   "itemID": "FireResistanceUp",
+   "displayName": "Svalinn Kiên Định",
+   "description": "Tăng kháng đòn hệ Lửa!"
+  },
+  {
+   "itemID": "AirResistanceUp",
+   "displayName": "Dù Hồ Bột",
+   "description": "Tăng kháng đòn hệ Gió!"
+  },
+  {
+   "itemID": "EarthResistanceUp",
+   "displayName": "Mũi Khoan Thi Ca",
+   "description": "Tăng kháng đòn hệ Đất!"
+  },
+  {
+   "itemID": "LightningResistanceUp",
+   "displayName": "Áo Vest Cách Điện",
+   "description": "Tăng kháng đòn hệ Sét!"
+  },
+  {
+   "itemID": "WaterResistanceUp",
+   "displayName": "Thành Lũy Tam Hiệp",
+   "description": "Tăng kháng đòn hệ Nước!"
+  },
+  {
+   "itemID": "ElementalResistanceWithArcana",
+   "displayName": "Bộ Đồ Thể Thao",
+   "description": "Giữ arcana cùng nguyên tố sẽ tăng kháng nguyên tố đó! Cần hai arcana trở lên cùng nguyên tố."
+  },
+  {
+   "itemID": "BurnImmune",
+   "displayName": "Kem Chống Nắng Siêu Cấp",
+   "description": "Chặn hiệu ứng bỏng!"
+  },
+  {
+   "itemID": "SlowImmune",
+   "displayName": "Áo Gió Lòe Loẹt",
+   "description": "Chặn hiệu ứng làm chậm!"
+  },
+  {
+   "itemID": "PoisonImmune",
+   "displayName": "Vitamin Dẻo",
+   "description": "Chặn hiệu ứng nhiễm độc!"
+  },
+  {
+   "itemID": "ShockImmune",
+   "displayName": "Áo Mưa Cao Su",
+   "description": "Chặn hiệu ứng giật điện!"
+  },
+  {
+   "itemID": "FreezeImmune",
+   "displayName": "Túi Sưởi Tay Lông Xù",
+   "description": "Chặn hiệu ứng đóng băng!"
+  },
+  {
+   "itemID": "StatueCamo",
+   "displayName": "Tai Tiên Tộc",
+   "description": "Tăng lượng máu hồi từ mọi nguồn!"
+  },
+  {
+   "itemID": "PreventHealDecrease",
+   "displayName": "Sữa Ong Chúa",
+   "description": "Thuốc hồi máu không còn giảm hiệu quả sau mỗi lần dùng!"
+  },
+  {
+   "itemID": "HealDropBoostItem",
+   "displayName": "Hộp Bánh Quy Mâm Xôi",
+   "description": "Cầu máu rơi ra thường xuyên hơn!"
+  },
+  {
+   "itemID": "CritHealChanceUpLow",
+   "displayName": "Lọ Xúc Tác",
+   "description": "Tăng tỷ lệ hồi máu chí mạng!"
+  },
+  {
+   "itemID": "RetributionHeal",
+   "displayName": "Lưỡi Kiếm Đồng Cảm",
+   "description": "Hồi máu sau khi chịu sát thương nếu nhanh chóng đánh trả kẻ địch!"
+  },
+  {
+   "itemID": "SequenceDefense",
+   "displayName": "Áo Giáp Xích Ký Ức",
+   "description": "Ghi nhớ ba đòn gần nhất đã chịu và giảm sát thương từ đòn cùng loại!"
+  },
+  {
+   "itemID": "PaperDefense",
+   "displayName": "Luận Văn Phòng Thủ",
+   "description": "Mỗi điểm sát thương nhận vào thêm một trang cho luận văn này! Mỗi trang thêm vào tăng giáp! (Tối đa 1000 trang)"
+  },
+  {
+   "itemID": "MindControlOnHurt",
+   "displayName": "Gấu Bông Quyến Rũ",
+   "description": "Thêm tỷ lệ mê hoặc kẻ địch khi chịu sát thương!"
+  },
+  {
+   "itemID": "StunShield",
+   "displayName": "Bóng Bay Rực Rỡ",
+   "description": "Tung một luồng gió khi chịu sát thương, làm choáng và đẩy lùi kẻ địch gần đó!"
+  },
+  {
+   "itemID": "RootShield",
+   "displayName": "Giáp Dây Leo Phản Ứng",
+   "description": "Tung một bụi dây leo độc trói chân khi chịu sát thương!"
+  },
+  {
+   "itemID": "ShockShield",
+   "displayName": "Trống Của Lei",
+   "description": "Tung một vụ nổ sét khi chịu sát thương!"
+  },
+  {
+   "itemID": "DestroyEnemyProjectilesOnHit",
+   "displayName": "Chũm Chọe Điếc Tai",
+   "description": "Phá hủy mọi đạn bay trong khu vực khi bị đạn bay trúng!"
+  },
+  {
+   "itemID": "BurstOnDotItem",
+   "displayName": "Chuông Gió Lăng Kính",
+   "description": "Tạo vụ nổ nguyên tố phòng thủ mỗi khi bạn dính hiệu ứng trạng thái!"
+  },
+  {
+   "itemID": "PotionPack",
+   "displayName": "Mũ Yêu Thích Của Pazu",
+   "description": "Hồi sinh với ít máu khi bị hạ! Di vật này tạo cầu máu khi vứt bỏ và bị phá hủy sau khi dùng."
+  },
+  {
+   "itemID": "ResurrectArcanaLoss",
+   "displayName": "Kéo Sinh Lực",
+   "description": "Hy sinh mọi arcana tiêu chuẩn đang giữ để hồi sinh khi bị hạ!"
+  },
+  {
+   "itemID": "DeathProofCrown",
+   "displayName": "Vòng Hoa Của Kali",
+   "description": "Khi chịu sát thương đủ để hạ bạn, nhận đầy năng lượng nạp tuyệt chiêu và tạm thời miễn nhiễm bị hạ!"
+  },
+  {
+   "itemID": "IgnoreDeathChance",
+   "displayName": "Chìa Khóa Thoát Thân Của Bach",
+   "description": "Thêm tỷ lệ chống lại cái chết, nhưng yếu dần sau mỗi lần kích hoạt! Di vật này bị phá hủy khi vứt bỏ."
+  },
+  {
+   "itemID": "ParryHeal",
+   "displayName": "Găng Sắt Của Trưởng Tử",
+   "description": "Nhấn tiến lên ngay khi bị đánh sẽ đỡ đòn và hồi máu khi máu thấp! Nửa phải của [<color=#FFCC00>Găng Tay Tổ Tiên</color>]."
+  },
+  {
+   "itemID": "ParrySidestep",
+   "displayName": "Giáp Tay Của Dã Thú",
+   "description": "Nhấn tiến lên ngay khi bị đánh sẽ đỡ đòn và cho năng lượng nạp tuyệt chiêu!"
+  },
+  {
+   "itemID": "CapDamageItem",
+   "displayName": "Áo Choàng Phiên Bản Giới Hạn",
+   "description": "Giới hạn sát thương nhận vào tối đa 10% máu tối đa!"
+  },
+  {
+   "itemID": "LimitedGuard",
+   "displayName": "Diều Thủy Tinh Của Ella",
+   "description": "Đỡ hoàn toàn đòn đánh và giúp bạn bất khả xâm phạm trong chốc lát sau đó! Di vật này vỡ sau một số đòn và bị phá hủy khi vứt bỏ."
+  },
+  {
+   "itemID": "AirArcanaCountItem",
+   "displayName": "Tấm Vải Xám Gió Nhẹ",
+   "description": "Mỗi arcana Gió đã mở khóa tăng tỷ lệ hồi một lượt lướt và né mọi đòn khi đang lướt!"
+  },
+  {
+   "itemID": "EarthArcanaCountItem",
+   "displayName": "Giá Vẽ Gỗ Chắc",
+   "description": "Mỗi arcana Đất đã mở khóa tăng tỷ lệ tự động gạt đòn!"
+  },
+  {
+   "itemID": "SevenFlushAir",
+   "displayName": "Thạch Anh Của Neve",
+   "description": "Giữ bảy arcana Gió sẽ tăng tốc độ di chuyển và tỷ lệ né! Mọi arcana còn làm chậm kẻ địch!"
+  },
+  {
+   "itemID": "SevenFlushEarth",
+   "displayName": "Ngọc Lục Bảo Của Neve",
+   "description": "Giữ bảy arcana Đất sẽ tăng máu và giáp! Bạn cũng bỏ qua choáng và bị đẩy lùi khi chịu sát thương!"
+  },
+  {
+   "itemID": "PlayerStart",
+   "displayName": "Vé Bảo Tàng",
+   "description": "Vé vào triển lãm Thử Thách Hỗn Loạn mới mở của Bảo Tàng Lanova!"
+  },
+  {
+   "itemID": "ReduceCooldown",
+   "displayName": "Con Lắc Của Roxel",
+   "description": "Giảm mọi thời gian hồi!"
+  },
+  {
+   "itemID": "TozysPocketWatch",
+   "displayName": "Đồng Hồ Bỏ Túi Của Tozy",
+   "description": "Do Nghệ Nhân Curt 'Tozy' Toczydlowski thiết kế, di vật này giảm thời gian hồi nhưng cũng giảm tốc độ nạp tuyệt chiêu!"
+  },
+  {
+   "itemID": "SpeedBoostOnSurvivalClear",
+   "displayName": "Dây Câu Điện",
+   "description": "Giảm thời gian hồi của mọi arcana di chuyển!"
+  },
+  {
+   "itemID": "DashCancelLowersCD",
+   "displayName": "Giày Múa Nguyên Tố",
+   "description": "Dùng arcana lướt ngay sau arcana khác sẽ giảm thời gian hồi của mọi arcana cùng nguyên tố với arcana lướt của bạn!"
+  },
+  {
+   "itemID": "AltElementLowersCD",
+   "displayName": "Kệ Gia Vị",
+   "description": "Dùng arcana khác nguyên tố sẽ giảm thời gian hồi của arcana vừa dùng trước đó!"
+  },
+  {
+   "itemID": "ResetCDChance",
+   "displayName": "Đồng Hồ Mặt Trời Đêm",
+   "description": "Thêm tỷ lệ arcana không phải hồi sau khi dùng!"
+  },
+  {
+   "itemID": "FreeCooldownsAtLowHealth",
+   "displayName": "Đồng Hồ Cát Của Phyyrnx",
+   "description": "Do Nghệ Nhân PerdyDarnSavvy thiết kế, di vật này kích hoạt khi chịu sát thương lúc máu thấp và tạm thời xóa thời gian hồi của mọi arcana!"
+  },
+  {
+   "itemID": "OverdriveToResetCDs",
+   "displayName": "Bút Lông Mobius",
+   "description": "Dùng arcana tuyệt chiêu đã nạp sẽ đặt lại thời gian hồi của mọi arcana!"
+  },
+  {
+   "itemID": "KillsLowerCDs",
+   "displayName": "Bàn Tính Hủy Diệt",
+   "description": "Hạ kẻ địch sẽ giảm thời gian hồi đang chạy!"
+  },
+  {
+   "itemID": "FreeDashChargesOnKillChance",
+   "displayName": "Ủng Cuồng Nộ",
+   "description": "Hạ kẻ địch có tỷ lệ tạm thời thêm lượt lướt không giới hạn cho arcana lướt của bạn!"
+  },
+  {
+   "itemID": "ReduceCDWithCursedRelics",
+   "displayName": "Đồng Hồ Kẻ Ăn Lời Nguyền",
+   "description": "Mỗi di vật bị nguyền trong túi đồ giảm thời gian hồi và tăng tốc độ nạp tuyệt chiêu của bạn!"
+  },
+  {
+   "itemID": "OverdriveGainUp",
+   "displayName": "Ấn Gia Tộc",
+   "description": "Tăng tổng năng lượng nạp tuyệt chiêu nhận được khi đánh kẻ địch!"
+  },
+  {
+   "itemID": "OverdriveMaxAtLowHealth",
+   "displayName": "Tàu Hypebol",
+   "description": "Tuyệt chiêu nạp nhanh hơn khi máu thấp!"
+  },
+  {
+   "itemID": "KeepSigOnDash",
+   "displayName": "Lọ Mực Con Quay",
+   "description": "Dùng arcana lướt giúp năng lượng nạp tuyệt chiêu không bị tụt!"
+  },
+  {
+   "itemID": "HealOverdriveItem",
+   "displayName": "Công Thức Của Albert",
+   "description": "Nhận năng lượng nạp tuyệt chiêu khi được hồi máu!"
+  },
+  {
+   "itemID": "OverdriveOnTakeDamage",
+   "displayName": "Cuộn Hấp Thụ",
+   "description": "Nhận năng lượng nạp tuyệt chiêu khi chịu sát thương!"
+  },
+  {
+   "itemID": "BuffOnProjectileNegate",
+   "displayName": "Khiên Nhỏ Có Lưỡi",
+   "description": "Phá hủy đạn của kẻ địch sẽ nhận năng lượng Tuyệt Chiêu!"
+  },
+  {
+   "itemID": "OverdriveBuildDecayDown",
+   "displayName": "Tên Lửa Chắc Ăn",
+   "description": "Năng lượng Tuyệt Chiêu không còn hao hụt khi đang tích lũy!"
+  },
+  {
+   "itemID": "OverdriveDurationUp",
+   "displayName": "Viên Bi Vô Cực",
+   "description": "Năng lượng Tuyệt Chiêu duy trì đến khi được dùng!"
+  },
+  {
+   "itemID": "ExtraSkillCharge",
+   "displayName": "Nhẫn Dự Trữ",
+   "description": "Thêm lượt dùng cho mọi arcana nhiều lần dùng!"
+  },
+  {
+   "itemID": "IncreaseBuffDuration",
+   "displayName": "Ấm Trà Của Demi",
+   "description": "Tăng thời gian tác dụng của arcana tăng cường!"
+  },
+  {
+   "itemID": "KnockbackUp",
+   "displayName": "Đơn Cực Huyền Bí",
+   "description": "Giảm mạnh lực đẩy lùi của mọi arcana!"
+  },
+  {
+   "itemID": "StageMap",
+   "displayName": "Bản Đồ Người Dẫn Đường",
+   "description": "Hé lộ bố cục và các điểm đáng chú ý chính của Thử Thách Hỗn Loạn!"
+  },
+  {
+   "itemID": "ExtraBasicCombo",
+   "displayName": "Găng Tay Combo",
+   "description": "Arcana Cơ Bản có thêm một đòn combo!"
+  },
+  {
+   "itemID": "AutoBasicCombo",
+   "displayName": "Găng Tay Dạ Hội",
+   "description": "Arcana Cơ Bản kích hoạt nhanh hơn và có thể giữ nút để combo đủ chuỗi!"
+  },
+  {
+   "itemID": "ReduceBasicChargeTime",
+   "displayName": "Găng Tay Thời Gian",
+   "description": "Giảm thời gian nạp đầy mọi arcana Cơ Bản có đòn cuối nạp lực!"
+  },
+  {
+   "itemID": "MeleeBasicNegatesProjectiles",
+   "displayName": "Găng Sắt Phòng Không",
+   "description": "Cho phép phá hủy đạn của kẻ địch bằng arcana Cơ Bản cận chiến!"
+  },
+  {
+   "itemID": "AlwaysWinProjectiles",
+   "displayName": "Giáp Tay Gia Cố",
+   "description": "Đạn của bạn phá hủy mọi loại đạn khác mà chúng va phải!"
+  },
+  {
+   "itemID": "SlowEnemyProjectiles",
+   "displayName": "Kính Râm Lỗi Thời",
+   "description": "Đạn của kẻ địch bay chậm hơn, cho bạn thêm thời gian phản ứng!"
+  },
+  {
+   "itemID": "SummonDamageItem",
+   "displayName": "Sách Phép Hủy Diệt",
+   "description": "Tăng sát thương của mọi arcana triệu hồi!"
+  },
+  {
+   "itemID": "SummonHealthItem",
+   "displayName": "Sách Giáo Khoa Bìa Cứng",
+   "description": "Tăng số đặc vụ tối đa cùng hoạt động của mọi arcana đặc vụ!"
+  },
+  {
+   "itemID": "SummonCDItem",
+   "displayName": "Phao Thi Cổ Xưa",
+   "description": "Giảm thời gian hồi của mọi arcana triệu hồi!"
+  },
+  {
+   "itemID": "SummonDurationItem",
+   "displayName": "Sách Truyện Của Yuna",
+   "description": "Tăng thời gian tồn tại của mọi arcana triệu hồi!"
+  },
+  {
+   "itemID": "SummonCountItem",
+   "displayName": "Sách Nhập Môn Pop-up",
+   "description": "Tăng số lượng triệu hồi mỗi lần kích hoạt của mọi arcana triệu hồi!"
+  },
+  {
+   "itemID": "SummonVampiricItem",
+   "displayName": "Sách Nấu Ăn Ma Cà Rồng",
+   "description": "Hồi máu mỗi khi một con triệu hồi của bạn hạ gục kẻ địch!"
+  },
+  {
+   "itemID": "FireChargeFamiliarItem",
+   "displayName": "Tinh Linh Đốt Lửa Vesa",
+   "description": "Triệu hồi một tinh linh thiêu đốt kẻ địch!"
+  },
+  {
+   "itemID": "AirChargeFamiliarItem",
+   "displayName": "Tinh Linh Thổi Bay Aura",
+   "description": "Triệu hồi một tinh linh làm chậm kẻ địch!"
+  },
+  {
+   "itemID": "EarthChargeFamiliarItem",
+   "displayName": "Tinh Linh Dịch Bệnh Dria",
+   "description": "Triệu hồi một tinh linh làm kẻ địch nhiễm độc!"
+  },
+  {
+   "itemID": "LightningChargeFamiliarItem",
+   "displayName": "Tinh Linh Phóng Điện Etra",
+   "description": "Triệu hồi một tinh linh giật điện kẻ địch!"
+  },
+  {
+   "itemID": "WaterChargeFamiliarItem",
+   "displayName": "Tinh Linh Đóng Băng Naya",
+   "description": "Triệu hồi một tinh linh đóng băng kẻ địch!"
+  },
+  {
+   "itemID": "RainbowTrail",
+   "displayName": "Đuôi Kỳ Lân",
+   "description": "Cầu vồng!"
+  },
+  {
+   "itemID": "GoldUp",
+   "displayName": "Găng Tay Của Midas",
+   "description": "Tăng lượng vàng nhận được cho mọi pháp sư! Nhiều găng tay không cộng dồn."
+  },
+  {
+   "itemID": "GoldOnTakeDamage",
+   "displayName": "Nước Mắt Của Midas",
+   "description": "Nhận vàng khi bị mất máu!"
+  },
+  {
+   "itemID": "GoldOnKillStreak",
+   "displayName": "Nhật Ký Của Midas",
+   "description": "Nhận thêm vàng khi hạ liên tiếp kẻ địch mà không mất máu!"
+  },
+  {
+   "itemID": "GoldOnBossKillWithWeakness",
+   "displayName": "Ấn Thợ Săn Tiền Thưởng",
+   "description": "Nhận vàng khi hạ thành viên Hội Đồng bằng arcana hợp với nguyên tố yếu điểm của họ!"
+  },
+  {
+   "itemID": "BuyWithHP",
+   "displayName": "Ví Sinh Lực",
+   "description": "Cho phép mua đồ bằng máu khi bạn không đủ vàng!"
+  },
+  {
+   "itemID": "StoreRestock",
+   "displayName": "Thùng Tiếp Tế",
+   "description": "Cửa hàng di vật và arcana nhập hàng lại ngay sau mỗi lần mua! Thuốc hồi máu khan hiếm nên không nhập lại."
+  },
+  {
+   "itemID": "RelicDiscount",
+   "displayName": "Thẻ Thưởng Di Vật",
+   "description": "Giảm giá vàng cho mọi di vật!"
+  },
+  {
+   "itemID": "SpellDiscount",
+   "displayName": "Thẻ Thưởng Arcana",
+   "description": "Giảm giá vàng cho mọi arcana!"
+  },
+  {
+   "itemID": "FreePurchaseChance",
+   "displayName": "Vé Rút Thăm",
+   "description": "Có cơ hội được miễn phí mọi món đồ mua trong Thử Thách Hỗn Loạn!"
+  },
+  {
+   "itemID": "RandomRelicChest",
+   "displayName": "Khối Di Vật Kỳ Lạ",
+   "description": "Càng đi sâu trong thử thách càng nặng! Thả khỏi túi đồ để mở."
+  },
+  {
+   "itemID": "RandomArcanaChest",
+   "displayName": "Gói Arcana Tăng Cường",
+   "description": "Càng đi sâu trong thử thách càng nặng! Thả khỏi túi đồ để mở."
+  },
+  {
+   "itemID": "PortableTreasure",
+   "displayName": "Heo Đất C-99",
+   "description": "Càng đi sâu trong thử thách càng nặng! Thả khỏi túi đồ để mở."
+  },
+  {
+   "itemID": "ItemStoreLocatorItem",
+   "displayName": "Chìa Khóa Ngọc Lục Bảo",
+   "description": "Dịch chuyển ngay đến cửa hàng di vật khi vào màn mới!"
+  },
+  {
+   "itemID": "SkillStoreLocatorItem",
+   "displayName": "Chìa Khóa Thạch Anh Tím",
+   "description": "Dịch chuyển ngay đến cửa hàng arcana khi vào màn mới!"
+  },
+  {
+   "itemID": "MiscRoomLocatorItem",
+   "displayName": "Chìa Khóa Ruby",
+   "description": "Dịch chuyển ngay đến phòng bí ẩn khi vào màn mới!"
+  },
+  {
+   "itemID": "PlatFinderItem",
+   "displayName": "Máy Dò Ngọc Của Jade",
+   "description": "Có cơ hội tìm thấy ngọc hỗn loạn khi khám phá Thử Thách Hỗn Loạn!"
+  },
+  {
+   "itemID": "GradCap",
+   "displayName": "Mũ Tốt Nghiệp",
+   "description": "Tăng lượng ngọc hỗn loạn nhận được cho mọi pháp sư! Nhiều di vật tốt nghiệp không cộng dồn. Cần cho [<color=#FFCC00>Bằng Tốt Nghiệp Danh Giá</color>]."
+  },
+  {
+   "itemID": "TokenCursed",
+   "displayName": "Huy Hiệu Diệt Vong",
+   "description": "Dụ Nox Xui Xẻo xuất hiện trong Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "TokenShuffler",
+   "displayName": "Huy Hiệu May Mắn",
+   "description": "Mời Nocturne Người Chơi Bài đến Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "TokenDoctor",
+   "displayName": "Huy Hiệu Sức Khỏe",
+   "description": "Gọi Bác Sĩ Song đến Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "TokenTailor",
+   "displayName": "Huy Hiệu Thanh Lịch",
+   "description": "Hẹn Savile Thợ May ghé Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "TokenCollector",
+   "displayName": "Huy Hiệu Thương Mại",
+   "description": "Kêu Cremire Nhà Sưu Tầm đến dò xét Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "TokenBanker",
+   "displayName": "Huy Hiệu Giàu Có",
+   "description": "Nài Doki Chủ Ngân Hàng xuất hiện trong Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "TokenPinata",
+   "displayName": "Huy Hiệu Chiến Thắng",
+   "description": "Triệu hồi Taffy Pinata đến Thử Thách Hỗn Loạn! Mỗi lần chỉ giữ và dùng được một huy hiệu."
+  },
+  {
+   "itemID": "PlateEnemyPreventSkills",
+   "displayName": "Mũ Giáp Kẻ Chinh Phục",
+   "description": "Mọi Hiệp Sĩ và Kỵ Binh Giáo bị hạn chế phép! Mỗi lần chỉ có một di vật Kẻ Chinh Phục có tác dụng."
+  },
+  {
+   "itemID": "LeatherEnemyPreventSkills",
+   "displayName": "Đai Kẻ Chinh Phục",
+   "description": "Mọi Đạo Tặc và Cung Thủ bị hạn chế phép! Mỗi lần chỉ có một di vật Kẻ Chinh Phục có tác dụng."
+  },
+  {
+   "itemID": "ClothEnemyPreventSkills",
+   "displayName": "Áo Choàng Kẻ Chinh Phục",
+   "description": "Mọi Pháp Sư và Triệu Hồi Sư bị hạn chế phép! Mỗi lần chỉ có một di vật Kẻ Chinh Phục có tác dụng."
+  },
+  {
+   "itemID": "WaterArcanaCountItem",
+   "displayName": "Bảng Màu Nước",
+   "description": "Mỗi arcana Nước đã mở khóa tăng cơ hội giảm một nửa thời gian hồi khi dùng arcana!"
+  },
+  {
+   "itemID": "SevenFlushWater",
+   "displayName": "Sapphire Của Neve",
+   "description": "Giữ bảy arcana Nước sẽ giảm mọi thời gian hồi và tăng hồi máu!"
+  },
+  {
+   "itemID": "PlayerWin",
+   "displayName": "Phù Hiệu Huyền Thoại",
+   "description": "Huy hiệu chỉ trao cho người đã vượt Thử Thách Hỗn Loạn! Tăng sát thương chí mạng của arcana Hỗn Loạn theo số arcana Hỗn Loạn đang giữ!"
+  },
+  {
+   "itemID": "DoctorPrescription",
+   "displayName": "Đơn Thuốc Nguệch Ngoạc",
+   "description": "Tăng mạnh lượng máu hồi từ mọi nguồn!"
+  },
+  {
+   "itemID": "DoctorPlacebo",
+   "displayName": "Giả Dược Chí Mạng",
+   "description": "Khiến bạn tin rằng mọi đòn đánh đều chí mạng!"
+  },
+  {
+   "itemID": "DoctorDiscount",
+   "displayName": "Thẻ Chăm Sóc Sức Khỏe",
+   "description": "Được giảm giá mỗi khi mua thuốc ở cửa hàng!"
+  },
+  {
+   "itemID": "DoctorVial",
+   "displayName": "Lọ Thuốc Hồi Phục",
+   "description": "Hồi máu khi dịch chuyển đến khu tiếp theo!"
+  },
+  {
+   "itemID": "CritHealChanceUp",
+   "displayName": "Thuốc Bổ Xúc Tác",
+   "description": "Tăng mạnh cơ hội hồi máu chí mạng!"
+  },
+  {
+   "itemID": "HealRestock",
+   "displayName": "Lọ Thuốc Kê Đơn",
+   "description": "Cửa hàng di vật sẽ bán hai thuốc hồi máu!"
+  },
+  {
+   "itemID": "DoctorHpDamage",
+   "displayName": "Thuốc Tiên Sức Mạnh",
+   "description": "Tăng mọi sát thương theo mức máu hiện có của bạn!"
+  },
+  {
+   "itemID": "FrostFlameStanza",
+   "displayName": "Thi Khúc Băng Lửa",
+   "description": "Tăng sát thương Lửa và băng! Arcana Lửa và băng có thêm cơ hội thiêu đốt và đóng băng kẻ địch."
+  },
+  {
+   "itemID": "WanderersSet",
+   "displayName": "Tinh Thể Thời Gian Hoàn Hảo",
+   "description": "Tăng sát thương, tốc độ nạp và tốc độ hao hụt của arcana Tuyệt Chiêu!"
+  },
+  {
+   "itemID": "GradSet",
+   "displayName": "Bằng Tốt Nghiệp Danh Giá",
+   "description": "Tăng ngọc hỗn loạn và vàng nhận được cho mọi pháp sư! Tỉ lệ rơi di vật cũng gấp đôi! Nhiều di vật tốt nghiệp không cộng dồn."
+  },
+  {
+   "itemID": "MagicianSet",
+   "displayName": "Trang Phục Ảo Thuật Gia",
+   "description": "Tăng sát thương của mọi arcana! Có cơ hội cường hóa và giảm thời gian hồi của arcana khi dùng!"
+  },
+  {
+   "itemID": "UnicornMask",
+   "displayName": "Trang Phục Kỳ Lân",
+   "description": "Phi nước đại oai phong đến tốc độ tối đa thật dễ dàng!"
+  },
+  {
+   "itemID": "ParrySet",
+   "displayName": "Găng Tay Tổ Tiên",
+   "description": "Nhấn tiến ngay vào đòn đánh sẽ đỡ được đòn đó, đồng thời hồi máu cho bạn và làm choáng kẻ địch gần đó!"
+  },
+  {
+   "itemID": "ParryTrio",
+   "displayName": "Cơn Thịnh Nộ Của Cerberus",
+   "description": "Nhấn tiến ngay vào đòn đánh sẽ đỡ được đòn đó! Đỡ đòn sẽ hồi máu, nhận năng lượng Tuyệt Chiêu và đóng băng kẻ địch gần đó!"
+  },
+  {
+   "itemID": "PerfectRoomLocatorItem",
+   "displayName": "Chìa Khóa Vạn Năng",
+   "description": "Tự động mở khóa mọi điểm đáng chú ý trong thử thách!"
+  },
+  {
+   "itemID": "VampireSet",
+   "displayName": "Y Phục Huyết Sắc",
+   "description": "Hồi máu khi gây sát thương chí mạng và khi hạ gục kẻ địch!"
+  },
+  {
+   "itemID": "MaxHealthUpRegen",
+   "displayName": "Bánh Đáng Tin Cậy",
+   "description": "Bị mất máu sẽ tăng máu tối đa đến một giới hạn và hồi máu khi máu thấp!"
+  },
+  {
+   "itemID": "StatusChanceUpGroupItem",
+   "displayName": "Túi Đeo Của Thợ Săn"
+  },
+  {
+   "itemID": "OnBasicUseGroupItem",
+   "displayName": "Hộp Kẹo Của Cabi"
+  },
+  {
+   "itemID": "ChargeFamiliarGroupItem",
+   "displayName": "Bó Hoa Tinh Linh"
+  },
+  {
+   "itemID": "ResistanceUpGroupItem",
+   "displayName": "Vali Xách Tay Sắc Màu"
+  },
+  {
+   "itemID": "ImmuneGroupItem",
+   "displayName": "Vali Bốn Mùa"
+  },
+  {
+   "itemID": "AuraGroupItem",
+   "displayName": "Túi Đá Sức Mạnh"
+  },
+  {
+   "itemID": "DiscountGroupItem",
+   "displayName": "Thẻ Thành Viên VIP"
+  },
+  {
+   "itemID": "WithCursedRelicsGroupItem",
+   "displayName": "Bọc Của Kẻ Ăn Lời Nguyền"
+  },
+  {
+   "itemID": "RoomLocatorGroupItem",
+   "displayName": "Móc Khóa Vũ Trụ"
+  },
+  {
+   "itemID": "GoldGroupItem",
+   "displayName": "Kho Báu Midas"
+  },
+  {
+   "itemID": "ArcanaCountGroupItem",
+   "displayName": "Túi Vải Của Họa Sĩ"
+  },
+  {
+   "itemID": "SummonGroupItem",
+   "displayName": "Thư Viện Huyền Thoại"
+  },
+  {
+   "itemID": "FireStanza",
+   "displayName": "Khổ Thơ Lửa",
+   "description": "Mọi arcana Lửa gây thiêu đốt nhưng nhận gấp đôi sát thương từ phép Nước! Nửa sau của [<color=#FFCC00>Thi Khúc Băng Lửa</color>]."
+  },
+  {
+   "itemID": "WanderersDoll",
+   "displayName": "Ngọc Bất Ổn",
+   "description": "Tốc độ nạp và hao hụt Tuyệt Chiêu tăng vọt nhưng sát thương Tuyệt Chiêu nạp lực bị giảm! Vỏ của [<color=#FFCC00>Tinh Thể Thời Gian Hoàn Hảo</color>]."
+  },
+  {
+   "itemID": "GradBouquet",
+   "displayName": "Bó Hoa Tốt Nghiệp",
+   "description": "Nhận di vật rơi gấp đôi, nhưng giảm lượng vàng nhận được của mọi pháp sư! Nhiều di vật tốt nghiệp không cộng dồn. Cần cho [<color=#FFCC00>Bằng Tốt Nghiệp Danh Giá</color>]."
+  },
+  {
+   "itemID": "MagicianWand",
+   "displayName": "Đũa Phép Của Ảo Thuật Gia",
+   "description": "Tăng sát thương nhưng giảm tốc độ kích hoạt của mọi arcana! Cần cho [<color=#FFCC00>Trang Phục Ảo Thuật Gia</color>]."
+  },
+  {
+   "itemID": "ParryStun",
+   "displayName": "Găng Tay Của Con Út",
+   "description": "Nhấn tiến ngay vào đòn đánh sẽ đỡ được đòn đó và làm choáng kẻ địch gần đó! Bạn hồi phục chậm hơn sau đòn đánh. Nửa trái của [<color=#FFCC00>Găng Tay Tổ Tiên</color>]."
+  },
+  {
+   "itemID": "GlassCannon",
+   "displayName": "Pháo Thủy Tinh",
+   "description": "Tăng sát thương nhưng giảm máu tối đa!"
+  },
+  {
+   "itemID": "Vampiricism",
+   "displayName": "Nanh Ma Cà Rồng",
+   "description": "Hạ gục kẻ địch sẽ hồi máu nhưng giảm máu tối đa! Cần cho [<color=#FFCC00>Y Phục Huyết Sắc</color>]."
+  },
+  {
+   "itemID": "HalfGlass",
+   "displayName": "Tim Cá Sấu Tí Hon",
+   "description": "Giảm máu tối đa nhưng mỗi kẻ địch bị hạ sẽ tăng máu tối đa!"
+  },
+  {
+   "itemID": "MaxHPDownRegenAtLowHP",
+   "displayName": "Hộp Cứu Cấp Gai Nhọn",
+   "description": "Hồi máu khi máu thấp! Máu tối đa bị giảm. Nguyên liệu của [<color=#FFCC00>Bánh Đáng Tin Cậy</color>]."
+  },
+  {
+   "itemID": "ResurrectRing",
+   "displayName": "Vầng Hào Quang Có Sừng",
+   "description": "Hồi sinh với ít máu khi bị hạ gục, nhưng mất nửa máu hiện có khi nhặt! Di vật này bị hủy sau khi dùng."
+  },
+  {
+   "itemID": "DoubleToil",
+   "displayName": "Gấp Đôi Vất Vả",
+   "description": "Giảm một nửa thời gian hồi nhưng nhận gấp đôi sát thương!"
+  },
+  {
+   "itemID": "DoubleTrouble",
+   "displayName": "Gấp Đôi Rắc Rối",
+   "description": "Gây gấp đôi sát thương nhưng nhận gấp đôi sát thương!"
+  },
+  {
+   "itemID": "CursedSeal",
+   "displayName": "Neo Gánh Nặng",
+   "description": "Tăng sát thương và độ choáng, nhưng giảm tốc độ di chuyển theo mỗi di vật bị nguyền đang giữ!"
+  },
+  {
+   "itemID": "AttackSpeedItem",
+   "displayName": "Con Quay Bạc",
+   "description": "Tăng tốc độ kích hoạt arcana nhưng làm chậm tốc độ di chuyển!"
+  },
+  {
+   "itemID": "IgnoreDashSlide",
+   "displayName": "Giày Lòe Loẹt",
+   "description": "Tăng sát thương arcana di chuyển và cho phép lướt ba lần, nhưng giảm tốc độ di chuyển!"
+  },
+  {
+   "itemID": "BasicDamageUpOtherDamageDown",
+   "displayName": "Găng Cestus Hai Lưỡi",
+   "description": "Tăng sát thương arcana Cơ Bản! Mọi sát thương khác bị giảm."
+  },
+  {
+   "itemID": "DamageUpNoOverdrive",
+   "displayName": "Bút Stylus Mài Sắc",
+   "description": "Tăng sát thương nhưng arcana Tuyệt Chiêu không thể nạp lực nữa!"
+  },
+  {
+   "itemID": "DamageUpVsBoss",
+   "displayName": "Sách Chơi Chữ",
+   "description": "Đòn đánh lên thành viên Hội Đồng thêm đau điếng, chơi chữ cũng đau! Đòn của kẻ địch cũng mang thêm một cú đấm chữ."
+  },
+  {
+   "itemID": "DamageUpStorePriceUp",
+   "displayName": "Kiếm Vàng Của Lòng Đố Kỵ",
+   "description": "Tăng sát thương nhưng giá cửa hàng tăng!"
+  },
+  {
+   "itemID": "ArmorUpStorePriceUp",
+   "displayName": "Giáp Vàng Của Lòng Đố Kỵ",
+   "description": "Tăng giáp nhưng giá cửa hàng tăng!"
+  },
+  {
+   "itemID": "ArmorUpDamageDown",
+   "displayName": "Khiên Rùa",
+   "description": "Tăng giáp nhưng giảm sát thương!"
+  },
+  {
+   "itemID": "ArmorUpLoseGoldOnHit",
+   "displayName": "Giáp Tham Lam",
+   "description": "Tăng giáp đáng kể! Mất vàng mỗi lần bị đánh trúng."
+  },
+  {
+   "itemID": "PlayerEnemyCritChanceUp",
+   "displayName": "Cỏ Ba Lá Đỏ Thẫm",
+   "description": "Tăng tỉ lệ đòn chí mạng cho bạn và mọi kẻ địch!"
+  },
+  {
+   "itemID": "EvadeUpEnemyDamageUp",
+   "displayName": "Giày Thiên Giới Của Nog",
+   "description": "Có cơ hội né đòn rất cao nhưng nhận gấp đôi sát thương!"
+  },
+  {
+   "itemID": "HealOnStartZeroGold",
+   "displayName": "Bảo Hiểm Giá Cắt Cổ",
+   "description": "Tiêu hết vàng đầu mỗi màn và hồi máu bằng một phần số vàng đã tiêu!"
+  },
+  {
+   "itemID": "BankLoan",
+   "displayName": "Giấy Vay Nợ Đáng Ngại",
+   "description": "Nhận ngay một khoản vàng lớn! Mọi vàng kiếm được, kèm lãi, sẽ dùng để trả khoản nợ này."
+  },
+  {
+   "itemID": "NoPlatinumAllGold",
+   "displayName": "Đá Của Nhà Giả Kim",
+   "description": "Không còn nhận ngọc hỗn loạn tìm được, thay vào đó chúng biến thành vàng!"
+  },
+  {
+   "itemID": "ArcanaBalancer",
+   "displayName": "Cân Bằng Của Titan",
+   "description": "Hủy cường hóa mọi arcana! Mỗi arcana mất cường hóa sẽ tăng sát thương, mỗi arcana không bị ảnh hưởng sẽ giảm thời gian hồi."
+  },
+  {
+   "itemID": "ReduceCDReduceDamage",
+   "displayName": "Đồng Hồ Cờ Tàn Nhẫn",
+   "description": "Giảm một nửa thời gian hồi nhưng gây ít sát thương hơn! "
+  },
+  {
+   "itemID": "FirstHitDamageUp",
+   "displayName": "Haladie Lén Lút",
+   "description": "Đòn đánh vào kẻ địch đầy máu gây thêm sát thương nhưng bạn nhận thêm sát thương!"
+  },
+  {
+   "itemID": "DamageUpSkillsCostGold",
+   "displayName": "Dao Găm Lính Đánh Thuê",
+   "description": "Dùng vàng để tăng sát thương phép! Không đủ vàng thì phép gây ít sát thương hơn!"
+  },
+  {
+   "itemID": "DamageUpClearInventory",
+   "displayName": "Mimic Đáng Yêu",
+   "description": "Hủy mọi di vật thường trong túi đồ và tăng sát thương theo mỗi di vật bị hủy!"
+  },
+  {
+   "itemID": "OverdriveUpEmptyOnHurt",
+   "displayName": "Cuộn Giấy Rách Nát",
+   "description": "Tăng tổng năng lượng Tuyệt Chiêu nhận từ việc tấn công kẻ địch, nhưng mất năng lượng Tuyệt Chiêu khi bị thương!"
+  },
+  {
+   "itemID": "DamageUpNoEnemyKnockback",
+   "displayName": "Keo Mê Hoặc",
+   "description": "Tăng mọi sát thương gây ra nhưng giảm tốc độ di chuyển! Kẻ địch không thể bị đẩy lùi nữa!"
+  },
+  {
+   "itemID": "FullHPOnStartNoHeals",
+   "displayName": "Nút Đỏ Lớn",
+   "description": "Hồi đầy máu mỗi lần dùng cổng thoát! Máu tối đa bị giảm và mọi hồi máu đều vô tác dụng."
+  },
+  {
+   "itemID": "EnemyHealthDownEnemyDamageUp",
+   "displayName": "Nước Hoa Ghê Tởm",
+   "description": "Kẻ địch ít máu hơn, nhưng sát thương của chúng tăng!"
+  },
+  {
+   "itemID": "EnemyHealthDownPlayerHealthDown",
+   "displayName": "Bình Dịch Bệnh Vỡ",
+   "description": "Máu tối đa của kẻ địch giảm, nhưng máu của bạn cũng giảm theo!"
+  },
+  {
+   "itemID": "FlatDamage",
+   "displayName": "Quy Luật Ngẫu Nhiên",
+   "description": "Mọi đòn đánh đều gây 99 sát thương!"
+  },
+  {
+   "itemID": "NoRandomPits",
+   "displayName": "Cầu Tạm Bợ",
+   "description": "Hố không còn xuất hiện trong phòng và hành lang!"
+  },
+  {
+   "itemID": "RandomSkillAfterUse",
+   "displayName": "Bộ Bài Dị Thường",
+   "description": "Arcana hết hạn sau vài lần kích hoạt và được thay ngẫu nhiên bằng arcana mới!"
+  },
+  {
+   "itemID": "OneHPOneDamage",
+   "displayName": "Hài Kịch Hỗn Loạn",
+   "description": "Người chơi và kẻ địch đều gục sau một đòn!"
+  },
+  {
+   "itemID": "RandomExplosiveBarrels",
+   "displayName": "Bộ Trống Conga",
+   "description": "Thùng nổ xuất hiện ngẫu nhiên khắp thử thách! Pháp sư miễn nhiễm với thùng nổ nhưng hồi phục chậm hơn sau đòn đánh."
+  },
+  {
+   "itemID": "LoseArcanaRelicOnHurtChance",
+   "displayName": "Sách Luật Của Trộm",
+   "description": "Mọi di vật và arcana được giảm giá mạnh. Có cơ hội mất một arcana hoặc di vật khi bị mất máu."
+  },
+  {
+   "itemID": "ReduceCDPlayerEnemy",
+   "displayName": "Quả Lắc Hỗn Loạn",
+   "description": "Giảm mạnh thời gian hồi cho người chơi và kẻ địch, nhưng cũng tăng sát thương và tốc độ của kẻ địch!"
+  },
+  {
+   "itemID": "EnemyPlayerMoveSpeedUp",
+   "displayName": "Tụ Điện Lượng Tử",
+   "description": "Tăng mạnh tốc độ di chuyển cho người chơi và mọi kẻ địch!"
+  },
+  {
+   "itemID": "RandomElementalEnemies",
+   "displayName": "Nồi Nấu Chảy",
+   "description": "Kháng mọi nguyên tố! Kẻ địch nguyên tố nào cũng có thể xuất hiện ở bất kỳ màn nào."
+  },
+  {
+   "itemID": "VampireSoul",
+   "displayName": "Lưỡi Hái Tử Thần",
+   "description": "Mọi người chơi liên tục mất máu nhưng gây nhiều sát thương hơn khi máu thấp dần! Gây sát thương cho kẻ địch sẽ hồi một ít máu."
+  },
+  {
+   "itemID": "RandomDisasters",
+   "displayName": "Cổ Thư Thảm Họa",
+   "description": "Mọi nguyên tố giáng xuống Thử Thách Hỗn Loạn! Tận thế đã gần kề!"
+  },
+  {
+   "itemID": "ExplosionOnKill",
+   "displayName": "Pháo Chết Chóc",
+   "description": "Kẻ địch bị hạ gục sẽ nổ và gây sát thương cho kẻ địch gần đó! Người chơi nhận thêm sát thương từ đòn đánh của kẻ địch."
+  },
+  {
+   "itemID": "HalfHammer",
+   "displayName": "Búa Của Lực Sĩ",
+   "description": "Tăng sát thương và thời gian hồi sau mỗi kẻ địch bị hạ!"
+  },
+  {
+   "itemID": "EvadeUpCritDown",
+   "displayName": "Kiếm Gladius Say Xỉn",
+   "description": "Tăng tỉ lệ né nhưng giảm một nửa tỉ lệ chí mạng của bạn!"
+  },
+  {
+   "itemID": "EnemyCountUp",
+   "displayName": "Sơ Đồ Tầng Cổ Điển",
+   "description": "Nhân đôi số kẻ địch nhưng giảm máu của chúng!"
+  },
+  {
+   "itemID": "ExitRoomLocatorItem",
+   "displayName": "Chìa Khóa Sapphire Nứt",
+   "description": "Dịch chuyển bạn tới lối ra ngay khi vào màn mới, nhưng trận đấu khó hơn nhiều! Hấp thụ các chìa khóa khác."
+  },
+  {
+   "itemID": "HealthToGold",
+   "displayName": "Khế Ước Vàng",
+   "description": "Đổi một phần máu hiện tại thành vàng ở mỗi tầng! Hiệu ứng có ngay khi nhặt."
+  },
+  {
+   "itemID": "PlayerEnemyStatusImmune",
+   "displayName": "Bánh Ngũ Quả",
+   "description": "Mọi người chơi và kẻ địch đều miễn nhiễm hiệu ứng trạng thái nguyên tố và gây thêm sát thương!"
+  },
+  {
+   "itemID": "BasicChargeTimeUp",
+   "displayName": "Găng Kiên Nhẫn",
+   "description": "Tăng sát thương arcana cơ bản và giảm thời gian tụ lực của arcana cơ bản có đòn cuối tụ lực! Tăng thời gian hồi của mọi arcana!"
+  },
+  {
+   "itemID": "MaxHPDownDamageUpPercent",
+   "displayName": "Bùa Xé Tim",
+   "description": "Máu tối đa bị giảm nhưng máu càng thấp, sát thương càng cao!"
+  },
+  {
+   "itemID": "SummonDamageDurationUpCooldownUp",
+   "displayName": "Hồi Ký Hiền Triết Huyền Bí",
+   "description": "Tăng sát thương, thời lượng và thời gian hồi của mọi arcana triệu hồi!"
+  },
+  {
+   "itemID": "CritDamageUpDamageDown",
+   "displayName": "Kim Khổng Lồ",
+   "description": "Giảm mọi sát thương gây ra nhưng sát thương chí mạng tăng mạnh!"
+  },
+  {
+   "itemID": "NoPlatinumDamageUp",
+   "displayName": "Vòng Tay Thiếc",
+   "description": "Không nhận ngọc hỗn loạn nữa, nhưng mỗi viên nhặt được sẽ tăng sát thương!"
+  },
+  {
+   "itemID": "BuyWithPlat",
+   "displayName": "Ví Lộng Lẫy",
+   "description": "Cho phép mua đồ bằng ngọc hỗn loạn khi bạn không đủ vàng!"
+  },
+  {
+   "itemID": "DamageOnStageLoad",
+   "displayName": "Đồng Hồ Bấm Giờ Của Kugo",
+   "description": "Tăng sát thương khi vừa tới một màn nhưng giảm sát thương sau một lúc! Không có tác dụng ở màn của thành viên Hội Đồng."
+  },
+  {
+   "itemID": "SignatureOnStageLoad",
+   "displayName": "Ocarina Của Jak",
+   "description": "Vào màn mới với tuyệt chiêu đã đầy năng lượng! Tốc độ nạp và tiêu hao tuyệt chiêu bị giảm!"
+  },
+  {
+   "itemID": "ProjDamageUpMeleeDamageDown",
+   "displayName": "Ống Nhòm Chói Mắt",
+   "description": "Mọi arcana phóng đạn gây thêm sát thương, nhưng sát thương arcana cận chiến bị giảm!"
+  },
+  {
+   "itemID": "EmpoweredDamageUp",
+   "displayName": "Túi Xách Hạng Sang",
+   "description": "Tăng sát thương của mọi arcana cường hóa! Giảm sát thương của mọi arcana chưa cường hóa."
+  },
+  {
+   "itemID": "ReplaceNonCursedRelics",
+   "displayName": "Áo Choàng Của Nox",
+   "description": "Thay mọi di vật không bị nguyền trong túi đồ bằng một di vật bị nguyền ngẫu nhiên! Tăng máu và tốc độ di chuyển cho mỗi di vật bị nguyền bạn có!"
+  },
+  {
+   "itemID": "CritChanceDownDamageUp",
+   "displayName": "Kim Của Jeremiah",
+   "description": "Tăng sát thương chí mạng nhưng giảm tỉ lệ chí mạng!"
+  },
+  {
+   "itemID": "CurseEveryFloor",
+   "displayName": "Lời Nguyền Kẻ Hái Lượm",
+   "description": "Nhận một di vật bị nguyền ở đầu mỗi màn! Không có tác dụng nếu túi đồ đã đầy di vật bị nguyền."
+  }
+ ]
+}
