@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
@@ -29,12 +29,13 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 ## 2. In-Depth Injection Methodologies
 
 ### 2.1 BepInEx 5 + HarmonyX (`winhttp.dll` Doorstop)
-* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*.
+* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*, *Neon Abyss*.
 * **Mechanism**:
   - The game executable loads Windows `winhttp.dll` dynamically on startup.
   - Placing a custom `winhttp.dll` (Unity Doorstop) in the game root diverts execution to BepInEx before the Mono runtime finishes initialization.
   - HarmonyX applies non-destructive runtime IL detours (Prefixes, Postfixes, and Transpilers) in memory.
   - **Zero modified game files**: uninstalling simply requires removing `winhttp.dll` and `BepInEx/`.
+  - *Neon Abyss* (Unity 2018.4.21, Epic build) ships stripped `mscorlib` and `UnityEngine` modules, so BepInEx 5.4.23.3 loads no plugin until `unstripped_corlib\` (14 full corlib files and the 29 Unity modules the game ships, from `unity.bepinex.dev`) is added and `doorstop_config.ini` sets `dll_search_path_override = unstripped_corlib`. The trainer and the Vietnamese pack (a Harmony patch that adds an I2 `vi` language and a run-time TMP font) share this core through install manifests: it is removed only with the last plugin. The game quits when not started by the Epic Games Launcher.
 
 ### 2.2 Native Proxy DLLs + MinHook + DirectX 11 ImGui
 * **Target Games**: *Ghost Song*, *Astral Ascent*, *Creature in the Well*, *Guacamelee! STCE*.

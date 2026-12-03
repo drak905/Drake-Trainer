@@ -1,0 +1,2632 @@
+# Neon Abyss Vietnamese: term<TAB>text (\n \t \\ escaped). Terms missing here fall back to English.
+UI/ACTIVATE	KÍCH HOẠT
+UI/BACK	QUAY LẠI
+UI/BACK TO BAR	VỀ QUÁN BAR
+UI/banner_sign	Bạn nghe thấy một âm thanh lạ từ phía xa.
+UI/BeginDance	NHẢY MÚA
+UI/BeginZen	THIỀN
+UI/BONUS	THƯỞNG
+UI/BRIGHTNESS	ĐỘ SÁNG
+UI/btn_home_community	btn_group_en
+UI/BUY	MUA
+UI/CANCEL	HỦY
+UI/CANCEL UPGRADING	HỦY NÂNG CẤP
+UI/CHOOSE DIFFICULTY	ĐỘ KHÓ
+UI/CLEAR	XÓA SẠCH
+UI/CLOSE	ĐÓNG
+UI/CONFIRM	XÁC NHẬN
+UI/CONTINUE	TIẾP TỤC
+UI/CONTROLLER	BỐ CỤC TAY CẦM[i2s_PC]BỐ CỤC TAY CẦM[i2s_XBox]BỐ CỤC TAY CẦM[i2s_PS4]Điều khiển
+UI/CONTROLS	ĐIỀU KHIỂN
+UI/CREDITS	GHI CÔNG
+UI/crystal	PHA LÊ
+UI/crystals	PHA LÊ
+UI/DEFEATED	ĐÃ HẠ
+UI/DELETE	XÓA
+UI/DeleteSaveDataConfirm	Dữ liệu đã xóa không thể khôi phục. Bạn có muốn tiếp tục không?
+UI/DEMO	DEMO
+UI/demoEnd_title	CẢM ƠN ĐÃ CHƠI!
+UI/DevelopmentBuild	v{[Version]}
+UI/DevMark	v{[Version]}
+UI/DLG_BonusDesc	Bạn sẽ nhận miễn phí các vật phẩm này ở lượt chơi sau.
+UI/DLG_BonusTitle	DÙNG THỬ MIỄN PHÍ
+UI/Empty	TRỐNG
+UI/ENTER	VÀO
+UI/ENTER THE BAR	VÀO QUÁN BAR
+UI/FOLLOW_TWITTER	Theo dõi Twitter của chúng tôi
+UI/FREE TRIAL	DÙNG THỬ MIỄN PHÍ
+UI/FULLSCREEN	TOÀN MÀN HÌNH
+UI/Game over	THẤT BẠI
+UI/GameblePrompt	THỬ VẬN MAY
+UI/GAMEPLAY	LỐI CHƠI
+UI/GEMS	NGỌC TÍN NGƯỠNG
+UI/GOODIES	QUÀ VẶT
+UI/GoToNextLevel	VÀO
+UI/heart container	Ô TIM
+UI/HOLD	GIỮ
+UI/Hours	giờ
+UI/InputASeed	NHẬP SEED
+UI/InputSeedCantGetRewards	Dùng seed thì không thể mở khóa Thành tựu và nhận Ngọc tín ngưỡng.[i2s_PC]Dùng seed thì không thể mở khóa Thành tựu.[i2s_XBox]Dùng seed thì không thể mở khóa Thành tựu.[i2s_PS4]Dùng seed thì không thể mở khóa Cúp.
+UI/InputSeedRemoveRewards	Nhập seed sẽ xóa các phần thưởng bạn đã nhận nhờ mở khóa.
+UI/INSERTMANA	BỎ ĐÁ MANA VÀO
+UI/INVENTORY	TÚI ĐỒ
+UI/ITEM	VẬT PHẨM
+UI/JOIN_DISCORD	VÀO DISCORD CỦA CHÚNG TÔI
+UI/Key	CHÌA KHÓA
+UI/KEY1	PHÍM 1
+UI/KEY2	PHÍM 2
+UI/KEYBOARD/MOUSE	BÀN PHÍM / CHUỘT
+UI/LANGUAGE	NGÔN NGỮ
+UI/LEVEL	CẤP
+UI/LEVEL UP	LÊN CẤP
+UI/LOADING	ĐANG TẢI
+UI/LOCKED	ĐÃ KHÓA
+UI/MAIN MENU	MENU CHÍNH
+UI/MAIN VOLUME	ÂM LƯỢNG CHÍNH
+UI/MENU_Option	TÙY CHỌN
+UI/MENU_Quit	THOÁT
+UI/MINION	THÚ CƯNG
+UI/Mins	phút
+UI/MoreToUnlock	Tiêu thêm {[UnlockCost]} ngọc tín ngưỡng để mở khóa trang này
+UI/MOUSE	CHUỘT
+UI/MUSIC	NHẠC
+UI/MUTE	TẮT TIẾNG
+UI/NEED CD	KỸ NĂNG CHƯA SẴN SÀNG
+UI/Need Key	CẦN CHÌA KHÓA
+UI/NEED MORE BOMBS	CẦN THÊM BOM
+UI/NEED MORE COINS	CẦN THÊM XU
+UI/NEED MORE CRYSTALS	CẦN THÊM PHA LÊ
+UI/NEED MORE EGGS	CẦN THÊM TRỨNG
+UI/NEED MORE GEMS	CẦN THÊM NGỌC
+UI/NEED MORE HEART CONTAINERS	CẦN THÊM Ô TIM
+UI/NEED MORE HEARTS	CẦN THÊM TIM
+UI/NEED MORE KEYS	CẦN THÊM CHÌA KHÓA
+UI/NEED MORE PETS	CẦN THÊM THÚ CƯNG
+UI/NEED MORE SHIELDS	CẦN THÊM PHA LÊ GIÁP
+UI/NEED PORTAL STONE	CẦN THÊM MỘT ĐÁ CỔNG ĐANG HOẠT ĐỘNG
+UI/NEED FIX	TƯỢNG ĐÃ HỎNG
+UI/NeedCoin	CẦN THÊM XU
+UI/NEW GAME	GAME MỚI
+UI/NoGoingBack	CHẾT LÀ LỐI THOÁT DUY NHẤT
+UI/NOTICE	THÔNG BÁO
+UI/OFF	TẮT
+UI/ON	BẬT
+UI/OPEN	MỞ
+UI/PauseJoystick	layout_xbox_en
+UI/PauseKeyboard	layout_keyboard_en
+UI/PET	THÚ CƯNG
+UI/PlayTimeFormat	Đã chơi {0}\nChết {1} lần
+UI/PRAY	CẦU NGUYỆN
+UI/Press any key	NHẤN PHÍM BẤT KỲ ĐỂ TIẾP TỤC[i2s_PC]NHẤN PHÍM BẤT KỲ ĐỂ TIẾP TỤC[i2s_PS4]NHẤN PHÍM BẤT KỲ ĐỂ TIẾP TỤC[i2s_XBox]NHẤN PHÍM BẤT KỲ ĐỂ TIẾP TỤC
+UI/PressAToQuit	THOÁT RA MÀN HÌNH CHÍNH
+UI/QUICK RESTART	CHƠI LẠI NHANH
+UI/QUIT	THOÁT GAME
+UI/REMAP CONTROLS	GÁN LẠI PHÍM
+UI/RESET DEFAULTS	MẶC ĐỊNH LẠI
+UI/RESOLUTION	ĐỘ PHÂN GIẢI
+UI/RESUME	CHƠI TIẾP
+UI/REVEALED	ĐÃ LỘ DIỆN
+UI/RUMBLE	RUNG[i2s_PS4]RUNG[i2s_XBox]RUNG[i2s_PC]RUNG
+UI/SACRIFICE	HIẾN TẾ
+UI/SAVE SLOTS	Ô LƯU
+UI/SaveSlotFormat	LƯU: Ô {0}
+UI/SAVING	ĐANG LƯU...
+UI/SCREEN SHAKE	RUNG MÀN HÌNH
+UI/Secs	giây
+UI/SEED DISPLAY	HIỆN SEED
+UI/Select Teleport	CHỌN DỊCH CHUYỂN
+UI/ShopBuy	MUA
+UI/ShopNearPrompt	XEM THỬ ĐI
+UI/ShowCoin	XU
+UI/SKILL	KỸ NĂNG
+UI/SLOT 1	Ô 1
+UI/SLOT 2	Ô 2
+UI/SLOT 3	Ô 3
+UI/SOUND	ÂM THANH
+UI/SYSTEM	HỆ THỐNG
+UI/TALK	NÓI CHUYỆN
+UI/Teleport	DỊCH CHUYỂN
+UI/THE BAR	QUÁN BAR
+UI/TRADE	TRAO ĐỔI
+UI/tut_ACTIVE_des	Vật phẩm chủ động ban cho bạn sức mạnh đặc biệt. Hầu hết cần pha lê để dùng.
+UI/tut_BOMB_des	Bạn cần luyện thêm để thành thạo ném bom. Dùng chúng để phá mấy tảng đá này! Bạn có thể bật quỹ đạo lựu đạn trong tùy chọn.
+UI/tut_claw	BẮT ĐẦU / GẮP
+UI/tut_claw_des	Coi chừng mấy quả bom!
+UI/tut_JUMP_des	Nhấn càng lâu, nhảy càng cao.
+UI/tut_JUMPDOWN_des	Nhảy xuống qua bệ nhảy.
+UI/tut_egg	TRỨNG
+UI/tut_egg_des	Những quả trứng này sẽ nở thành các thú cưng khác nhau khi cuộc phiêu lưu tiếp diễn, dù không phải lần nào cũng thành công.
+UI/tut_key	GÁN LẠI PHÍM
+UI/tut_key_des	Bạn có thể gán lại phím trong trang cài đặt.
+UI/UNLOCK	MỞ KHÓA
+UI/UNLOCKED	ĐÃ MỞ KHÓA
+UI/UP	LÊN
+UI/UPGRADE	NÂNG CẤP
+UI/VIDEO	HÌNH ẢNH
+UI/VSYNC	V SYNC
+UI/WEAPON	VŨ KHÍ
+UI/WhatDoYouNeed	Bạn cần gì?
+UI/WhatSeed	Mỗi lần bắt đầu lượt chơi mới, bạn sẽ nhận một seed riêng, ghi lại mọi yếu tố ngẫu nhiên của lượt đó (gồm vật phẩm rơi, bố cục phòng, v.v.) và hiển thị ở cuối trang tạm dừng. Bạn có thể dùng nó để chơi lại đúng lượt đó hoặc chia sẻ cuộc phiêu lưu độc nhất của mình với bạn bè.
+UI/ui_Credits	en
+UI/enter_seed	VÀO
+UI/save_close	LƯU VÀ ĐÓNG
+UI/item_pack_remove	Bạn chắc chứ? Nếu tiếp tục, bạn sẽ mất gói vật phẩm.
+UI/YES	CÓ
+UI/NO	KHÔNG
+UI/HP	HP
+UI/CHANGE KEY	NHẤN PHÍM BẤT KỲ[i2s_XBox]NHẤN PHÍM BẤT KỲ[i2s_PC]NHẤN PHÍM BẤT KỲ[i2s_PS4]NHẤN PHÍM BẤT KỲ
+UI/CHANGE	SỬA
+UI/DLC CONTENT	NỘI DUNG DLC
+UI/extra_jump_con	NHẢY BẰNG CÁCH GẠT CẦN TRÁI LÊN[i2s_PC]NHẢY BẰNG CÁCH GẠT CẦN TRÁI LÊN:[i2s_XBox]NHẢY BẰNG CÁCH GẠT CẦN TRÁI LÊN:[i2s_PS4]NHẢY BẰNG CÁCH GẠT CẦN TRÁI LÊN:
+UI/extra_jump_down_XB1	NHẢY XUỐNG BẰNG MỘT NÚT:
+UI/extra_jump_down	NHẢY XUỐNG BẰNG MỘT PHÍM:
+UI/USE	DÙNG
+UI/OUT OF SERVICE	NGỪNG HOẠT ĐỘNG
+UI/win_title	MỚI CHỈ LÀ KHỞI ĐẦU
+UI/win_text	Tuyệt vời! Bạn đã hạ Quản lý đầu tiên, mở khóa các cấp độ và Quản lý mới! Nhưng còn nhiều thử thách đang chờ bạn!
+UI/legal_info	Neon Abyss © 2020 Veewo Games, được Team17 Digital Limited phát hành theo giấy phép. Team17 là nhãn hiệu hoặc nhãn hiệu đã đăng ký của Team17 Digital Limited. Mọi nhãn hiệu, bản quyền và logo khác là tài sản của chủ sở hữu tương ứng.
+UI/smallFont_nopixel	Fonts & Materials/CHS_24px_NoPixel
+UI/CanNotSetKey	Không thể gán vào phím này.[i2s_PC]Không thể gán vào phím này[i2s_XBox]Không thể gán vào phím này[i2s_PS4]Không thể gán vào phím này
+UI/mode_easy	DỄ
+UI/mode_normal	THƯỜNG
+UI/mode_hard	KHÓ
+UI/mode_abyssal	VỰC THẲM
+UI/aim_assist	HỖ TRỢ NGẮM:
+UI/aim_assist_amount	MỨC HỖ TRỢ NGẮM:
+UI/MOVE_LEFT	SANG TRÁI
+UI/MOVE_RIGHT	SANG PHẢI
+UI/language_display	TIẾNG VIỆT
+UI/English	TIẾNG VIỆT
+UI/back and apply	QUAY LẠI VÀ ÁP DỤNG
+UI/demo_wishlist_switch	Nintendo eShop
+UI/JumpDown	NHẢY XUỐNG:
+UI/AIM ASSIST	HỖ TRỢ NGẮM
+UI/continuegame	TIẾP TỤC
+UI/tryitem	DÙNG THỬ
+UI/floor_0	TẦNG HẦM
+UI/floor_1	QUÁN BAR
+UI/floor_2	VĂN PHÒNG
+UI/floor_02	PHÒNG LAB
+UI/check	KIỂM TRA
+UI/check_basement	Nhấn {[k:Interact]} để xem trước vật phẩm.
+UI/check_ban	Bạn có thể vô hiệu hóa các vật phẩm mình không thích! Nhưng nếu cấm quá nhiều vật phẩm, bạn sẽ không nhận được thành tựu.
+UI/check_ban_PS4	Bạn có thể vô hiệu hóa các vật phẩm mình không thích! Nhưng nếu cấm quá nhiều vật phẩm, bạn sẽ không nhận được Cúp.
+UI/return	TRỞ VỀ
+UI/bomb_aim	QUỸ ĐẠO LỰU ĐẠN
+UI/ban	CẤM
+UI/allow	CHO PHÉP
+UI/warn_quit_bar	Bạn sẽ mất toàn bộ tiến trình của lượt này, bạn chắc chứ?
+UI/warn_quit_game	Game đã lưu ở đầu tầng này. Bạn chắc muốn thoát chứ?
+UI/hero_skill	KỸ NĂNG NHÂN VẬT
+UI/reset	ĐẶT LẠI
+UI/warn_reset	Thao tác này sẽ bật lại mọi vật phẩm, bạn chắc chứ?
+UI/warn_reset_skill	Thao tác này sẽ đặt lại toàn bộ tiến trình mở khóa và hoàn lại ngọc tín ngưỡng của bạn. Bạn chắc muốn làm vậy chứ? Sẽ tốn 20 ngọc tín ngưỡng.
+UI/warn_reset_skill_no	Cần 20 ngọc tín ngưỡng để đặt lại toàn bộ tiến trình mở khóa, hãy tích thêm ngọc nhé!
+UI/read more	Làm sao vào nhánh thử nghiệm?
+UI/extra_jump_key	NHẢY BẰNG PHÍM LÊN:
+UI/challenge	thử thách
+UI/steam_boot_tip	Vui lòng không chạm vào cần điều khiển khi đang ở màn hình khởi động.
+UI/lab_reset	ĐẶT LẠI
+UI/lab_ban	Bạn có thể thay những quái vật mình không thích bằng quái vật khác! Nhưng nếu cấm quá nhiều vật phẩm, bạn sẽ không nhận được thành tựu.
+UI/lab_last	TRƯỚC
+UI/lab_next	SAU
+UI/gameroom_tip_color	Bắn đi! Biến chúng thành cùng một màu!
+UI/pick	NHẶT
+UI/lift	NÂNG
+UI/chest	RƯƠNG BÁU
+UI/aim_cursor	ẨN CON TRỎ:
+UI/switch	ĐỔI
+UI/limit_egg	GIỚI HẠN SỐ TRỨNG
+UI/rule_on	BẬT
+UI/rule_off	TẮT
+UI/office_entry	VÀO
+UI/cheat_code	MÃ GIAN LẬN
+UI/check_library	Nhấn {[k:Interact]} để xem các thẻ bạn đã thu thập.
+UI/library	THƯ VIỆN
+UI/lucky_coin	XU NEON
+UI/admin_needcoin	Cần 20 ngọc Vực Thẳm. Bạn có thể nhận từ các quản trị viên của Vực Thẳm.
+UI/lucky_coin_vending	1 XU NEON
+UI/consel	(GIỮ) CONSOLE
+UI/ui_hades_unlock_title	CHÚC MỪNG
+UI/ui_hades_unlock_des	Bạn đã mở khóa máy bán hàng tự động ở quán bar, phòng nhà phát triển và thư viện!
+UI/intro_diff_easy	Tôi mới làm quen thể loại roguelike, và/hoặc tôi không giỏi game hành động, và/hoặc không muốn quản lý tài nguyên phức tạp. Tôi chỉ muốn một trải nghiệm vừa chạy vừa bắn thoải mái.
+UI/intro_diff_normal	Tôi đã chơi vài game roguelike. Tôi biết cách quản lý tài nguyên hợp lý. Tôi biết cách tránh nguy hiểm, tôi muốn có chút thử thách, nhưng không muốn bị phạt quá nặng khi mắc lỗi.
+UI/intro_diff_hard	Tôi là game thủ roguelike giàu kinh nghiệm, tôi biết cách quản lý tài nguyên hợp lý, tôi có phản xạ siêu đẳng chỉ có thể thỏa sức trong những thử thách tàn khốc nhất.
+UI/intro_diff_tip_1	CHỌN ĐỘ KHÓ
+UI/intro_diff_tip_2	(Bạn có thể đổi sau ở quán bar.)
+UI/hades_waiting	Hades đang đợi bạn trong văn phòng của ông ấy.
+UI/cheat_code_sign	Để dùng mã gian lận, bạn cần tiêu số ngọc tín ngưỡng nhận được trong lượt này.<br>Dùng mã gian lận BACK để quay về phòng đầu.<br>Dùng mã gian lận OPENDOOR để mở cửa khi đang chiến đấu.
+UI/cheat_code_no	CẦN THÊM NGỌC
+UI/input_error	LỖI NHẬP
+UI/cheat_code_locked	MÃ GIAN LẬN BỊ KHÓA
+UI/bullet_damage_up	Tăng sát thương
+UI/bullet_damage_down	Giảm sát thương
+UI/bullet_RPM_up	Tăng tốc độ bắn
+UI/bullet_RPM_down	Giảm tốc độ bắn
+UI/bullet_count_up	Thêm đạn mỗi phát
+UI/bullet_count_down	Bớt đạn mỗi phát
+UI/chaosLevel_signBoard	Hỗn loạn khiến bạn mất tất cả, nhưng giờ bạn có cơ hội giành lại mọi thứ
+UI/hades_waiting_newMission	Thư ký có nhiệm vụ mới cho bạn
+UI/hades_waiting_unlockTips	Tìm Thư ký ở văn phòng
+UI/ui_hades_unlock_seedMachine	Bạn đã mở khóa phiên bản nâng cấp của máy seed!
+UI/ui_hades_unlock_clothingStore	Bạn đã mở khóa Tiệm quần áo!
+UI/customMachine_save	{[k:Interact]} Lưu ngoại hình
+UI/customMachine_restore	{[k:Bomb]} Khôi phục ngoại hình
+UI/GodNess_Random_Item	Ngẫu nhiên
+CheatCode/cheat_000_Desc	Thả 1 xu
+CheatCode/cheat_001_Desc	Thả 5 xu
+CheatCode/cheat_002_Desc	Thả 10 xu
+CheatCode/cheat_003_Desc	Thả 50 xu
+CheatCode/cheat_004_Desc	Thả nửa trái tim
+CheatCode/cheat_005_Desc	Thả một trái tim
+CheatCode/cheat_006_Desc	Thả nửa pha lê giáp
+CheatCode/cheat_007_Desc	Thả một pha lê giáp
+CheatCode/cheat_008_Desc	Thả TICKET-1
+CheatCode/cheat_009_Desc	Thả TICKET-2
+CheatCode/cheat_010_Desc	Tim đầy tối đa
+CheatCode/cheat_011_Desc	Pha lê giáp đầy tối đa
+CheatCode/cheat_012_Desc	Nhận 1 bom
+CheatCode/cheat_013_Desc	Nhận 2 bom
+CheatCode/cheat_014_Desc	Thả 1 chìa khóa
+CheatCode/cheat_015_Desc	Thả 2 chìa khóa
+CheatCode/cheat_016_Desc	Thả 1 pha lê
+CheatCode/cheat_017_Desc	Thả 2 pha lê
+CheatCode/cheat_018_Desc	Thả 1 gói pha lê
+CheatCode/cheat_019_Desc	Thả 1 trứng
+CheatCode/cheat_020_Desc	Tăng nhẹ tốc độ di chuyển.
+CheatCode/cheat_021_Desc	Tăng mạnh tốc độ di chuyển.
+CheatCode/cheat_022_Desc	Bạn nhảy cao hơn.
+CheatCode/cheat_023_Desc	Đi bộ trên mặt trăng?
+CheatCode/cheat_024_Desc	Tăng nhẹ sát thương súng.
+CheatCode/cheat_025_Desc	Tăng mạnh sát thương súng.
+CheatCode/cheat_026_Desc	Bạn bắn thêm một viên đạn.
+CheatCode/cheat_027_Desc	Mưa đạn! Bạn có thể bắn thêm thật nhiều đạn.
+CheatCode/cheat_028_Desc	Tăng nhẹ tốc độ bắn.
+CheatCode/cheat_029_Desc	Tăng mạnh tốc độ bắn.
+CheatCode/cheat_030_Desc	Thêm một lần nhảy.
+CheatCode/cheat_031_Desc	Hôm nay bạn quá may mắn!
+CheatCode/cheat_032_Desc	Quay về phòng đầu của tầng này.
+CheatCode/cheat_10302_Desc	Thả vũ khí KẺ DẪN HỒN
+CheatCode/cheat_10501_Desc	Thả vũ khí KHÚC RU
+CheatCode/cheat_10602_Desc	Thả vũ khí SÚNG NHỰA
+CheatCode/cheat_10702_Desc	Thả vũ khí NẠN ĐÓI
+CheatCode/cheat_10802_Desc	Thả vũ khí LỬA BĂNG
+CheatCode/cheat_10805_Desc	Thả vũ khí RỒNG ĐỎ
+CheatCode/cheat_11001_Desc	Thả vũ khí SÚNG CHÌA KHÓA
+CheatCode/cheat_11305_Desc	Thả vũ khí SÚNG HƠI
+CheatCode/cheat_11407_Desc	Thả vũ khí BÀI CA NIỀM VUI
+CheatCode/cheat_30001_Desc	Thả MẶT NẠ CẤM
+CheatCode/cheat_30003_Desc	Thả HỆ THẦN KINH 6.0
+CheatCode/cheat_30010_Desc	Thả MŨ NHÀ SƯ
+CheatCode/cheat_30011_Desc	Thả KHĂN LIỆM
+CheatCode/cheat_30012_Desc	Thả CÁI MUỖNG CONG
+CheatCode/cheat_30013_Desc	Thả KHĂN XẾP BA TƯ
+CheatCode/cheat_30023_Desc	Thả SÚP TIÊU
+CheatCode/cheat_30024_Desc	Thả SODA VŨ TRỤ
+CheatCode/cheat_30025_Desc	Thả TIỆC NƯỚNG KHỔNG LỒ
+CheatCode/cheat_40001_Desc	Thả KÍNH VỆ SĨ
+CheatCode/cheat_40002_Desc	Thả BÙA THÚ DỮ
+CheatCode/cheat_40004_Desc	Thả MÔ-ĐUN STARK
+CheatCode/cheat_40101_Desc	Thả BĂNG ĐẠN GARAND
+CheatCode/cheat_40104_Desc	Thả NÁ CAO SU
+CheatCode/cheat_40301_Desc	Thả MẶT NẠ ĐIÊN
+CheatCode/cheat_40304_Desc	Thả MÁY SẤY TÓC
+CheatCode/cheat_40401_Desc	Thả GIAO THỨC XANH
+CheatCode/cheat_40402_Desc	Thả CÔNG NGHỆ WADE
+CheatCode/cheat_40403_Desc	Thả LƯỢT THÍCH CỦA VUA
+CheatCode/cheat_40404_Desc	Thả SIÊU LOGO
+CheatCode/cheat_40405_Desc	Thả HUY HIỆU HẢI CẨU
+CheatCode/cheat_40406_Desc	Thả BÚA THỢ RÈN
+CheatCode/cheat_40407_Desc	Thả TÁO VÀNG
+CheatCode/cheat_40408_Desc	Thả KIM CƯƠNG SỨC MẠNH
+CheatCode/cheat_50101_Desc	Thả CUỘN TESLA
+CheatCode/cheat_50102_Desc	Thả CÁNH QUỶ
+CheatCode/cheat_50103_Desc	Thả THÁNH TÍNH
+CheatCode/cheat_50106_Desc	Thả NÓN LƯỠI TRAI XANH
+CheatCode/cheat_50107_Desc	Thả BÁNH SINH NHẬT
+CheatCode/cheat_50108_Desc	Thả MŨ ĐỎ
+CheatCode/cheat_50109_Desc	Thả MÌN NGUY HIỂM
+CheatCode/cheat_50110_Desc	Thả ĐIỆU NHẢY CHẾT CHÓC
+CheatCode/cheat_50111_Desc	Thả ĐUỐC VÀNG
+CheatCode/cheat_50112_Desc	Thả MẮT KHÔNG MI
+CheatCode/cheat_50117_Desc	Thả TRÁI TIM BẤT TỬ
+CheatCode/cheat_50122_Desc	Thả MẮT TRONG
+CheatCode/cheat_50123_Desc	Thả THUỐC TIÊN SA MẠC
+CheatCode/cheat_50201_Desc	Thả BOM XU
+CheatCode/cheat_50202_Desc	Thả CHÚA LÍNH ĐÁNH THUÊ
+CheatCode/cheat_50204_Desc	Thả THẺ CHIẾN DỊCH
+CheatCode/cheat_50205_Desc	Thả CHIM VÀNG
+CheatCode/cheat_50211_Desc	Thả DÒNG DÕI SPARTA
+CheatCode/cheat_50212_Desc	Thả MÁU CUỒNG CHIẾN
+CheatCode/cheat_50213_Desc	Thả LÒ PHẢN ỨNG HOWARD
+CheatCode/cheat_50223_Desc	Thả XOÁY PHÉP THUẬT
+CheatCode/cheat_50224_Desc	Thả HUY CHƯƠNG MÈO
+CheatCode/cheat_50227_Desc	Thả TRÂM BẠC
+CheatCode/cheat_50228_Desc	Thả VÒNG CỔ THẠCH ANH TÍM
+CheatCode/cheat_50238_Desc	Thả MÈO THẦN TÀI
+CheatCode/cheat_50241_Desc	Thả CÔNG CỤ HACK
+CheatCode/cheat_50242_Desc	Thả THỨ SÁU ĐEN
+CheatCode/cheat_50243_Desc	Thả SON MÔI
+CheatCode/cheat_50305_Desc	Thả MŨ BẢO HỘ
+CheatCode/cheat_50316_Desc	Thả ĐẦU BÍ NGÔ
+CheatCode/cheat_50324_Desc	Thả TRƯỜNG V.O.
+CheatCode/cheat_50325_Desc	Thả KHĂN TẮM
+CheatCode/cheat_50326_Desc	Thả GIAO KÈO QUỶ
+CheatCode/cheat_50327_Desc	Thả BIG DADDY
+CheatCode/cheat_50328_Desc	Thả MẶT NẠ CUỒNG TÍN
+CheatCode/cheat_50404_Desc	Thả MẶT NẠ CỔ ĐẠI
+CheatCode/cheat_50409_Desc	Thả QUÀ LƯU NIỆM RỪNG MƯA
+CheatCode/cheat_50414_Desc	Thả MẶT NẠ DỊCH HẠCH
+CheatCode/cheat_50416_Desc	Thả DIỆT QUỶ
+CheatCode/cheat_50420_Desc	Thả HUÂN CHƯƠNG KHÔNG QUÂN
+CheatCode/cheat_50504_Desc	Thả BẮP RANG
+CheatCode/cheat_50505_Desc	Thả VƯƠNG MIỆN SẶC SỠ
+CheatCode/cheat_50510_Desc	Thả GEL ĐÀN HỒI
+CheatCode/cheat_50511_Desc	Thả BONG BÓNG ATLANTIS
+CheatCode/cheat_50512_Desc	Thả BIỂN BÁO NGUY HIỂM
+CheatCode/cheat_50513_Desc	Thả ỚT CAY
+CheatCode/cheat_50514_Desc	Thả HỆ THỐNG LÀM MÁT
+CheatCode/cheat_50515_Desc	Thả TÁO THỐI
+CheatCode/cheat_50517_Desc	Thả TIA GAMMA
+CheatCode/cheat_50529_Desc	Thả KẸO ĐẬU
+CheatCode/cheat_50601_Desc	Thả ĐƯỜNG DÂY NÓNG QUỶ
+CheatCode/cheat_50602_Desc	Thả NẮM ĐẤM VÀNG
+CheatCode/cheat_50605_Desc	Thả NỮ HOÀNG THỢ SĂN
+CheatCode/cheat_50610_Desc	Thả MJOLNIR
+CheatCode/cheat_50620_Desc	Thả BĂNG ĐÔ
+CheatCode/cheat_50622_Desc	Thả GĂNG TAY THƯỜNG
+CheatCode/cheat_50702_Desc	Thả ĐỒ CHƠI NGƯỜI NGOÀI HÀNH TINH
+CheatCode/cheat_50703_Desc	Thả PHÁO GIẤY
+CheatCode/cheat_50706_Desc	Thả PHÁO TÉP
+CheatCode/cheat_50707_Desc	Thả KÍP NỔ 5000
+CheatCode/cheat_50711_Desc	Thả BA LÔ CÔNG BINH
+CheatCode/cheat_50712_Desc	Thả CÔNG NGHỆ NANO
+CheatCode/cheat_50713_Desc	Thả PHƯƠNG ÁN B
+CheatCode/cheat_50805_Desc	Thả HẠT DẺ
+CheatCode/cheat_50806_Desc	Thả TRỨNG HAI LÒNG ĐỎ
+CheatCode/cheat_50808_Desc	Thả RƯỢU RUM ĐEN
+CheatCode/cheat_50813_Desc	Thả BÁNH VÒNG
+CheatCode/cheat_50814_Desc	Thả THẠCH CHANH
+CheatCode/cheat_50815_Desc	Thả NGƯỜI BÁNH GỪNG
+CheatCode/cheat_50818_Desc	Thả HỘP ĐỒ ĂN VẶT
+CheatCode/cheat_50901_Desc	Thả GẤU DẺO
+CheatCode/cheat_50903_Desc	Thả KẸO XỐP
+CheatCode/cheat_51004_Desc	Thả TRANG PHỤC NINJA
+CheatCode/cheat_51006_Desc	Thả MŨ LỮ KHÁCH
+CheatCode/cheat_51007_Desc	Thả MŨ CÁNH
+CheatCode/cheat_51008_Desc	Thả GIẢI KHOA HỌC
+CheatCode/cheat_51011_Desc	Thả GIÀY TIA CHỚP
+CheatCode/cheat_51012_Desc	Thả LÔNG HỒNG HẠC
+CheatCode/cheat_51013_Desc	Thả ĐÈN DISCO
+CheatCode/cheat_51014_Desc	Thả MŨ CÚ MÈO
+CheatCode/cheat_51017_Desc	Thả MICRO
+CheatCode/cheat_033_Desc	Mở các cửa khóa phòng khi bạn không thể rời khỏi phòng.
+CheatCode/cheat_30002_Desc	Thả NGƯỜI MÁY
+CheatCode/cheat_30004_Desc	Thả TRÁI TIM ĐẠI DƯƠNG
+CheatCode/cheat_30005_Desc	Thả CÔNG NGHỆ TƯƠNG LAI
+CheatCode/cheat_30006_Desc	Thả KHIÊN VỮNG CHẮC
+CheatCode/cheat_30007_Desc	Thả KHỐI NĂNG LƯỢNG
+CheatCode/cheat_30008_Desc	Thả HY VỌNG CUỐI
+CheatCode/cheat_30009_Desc	Thả LÕI LƯỢNG TỬ
+CheatCode/cheat_30014_Desc	Thả MẶT NẠ NGHI LỄ
+CheatCode/cheat_30015_Desc	Thả MẶT NẠ BÍ ẨN
+CheatCode/cheat_30016_Desc	Thả LỊCH TAN CHẢY
+CheatCode/cheat_30017_Desc	Thả CAM ĐỘT BIẾN
+CheatCode/cheat_30018_Desc	Thả SỪNG HOÀNG GIA
+CheatCode/cheat_30019_Desc	Thả BÁNH MÌ TIÊN
+CheatCode/cheat_30020_Desc	Thả GIÀY CHẠY BỘ
+CheatCode/cheat_30021_Desc	Thả MŨ BẢO HIỂM XE MÁY
+CheatCode/cheat_30022_Desc	Thả BÔNG CẢI XANH
+CheatCode/cheat_51101_Desc	Thả HỘP HỎA TÁNG
+CheatCode/cheat_51102_Desc	Thả CÂY THÔNG CỐNG
+CheatCode/cheat_51103_Desc	Thả DỤNG CỤ MỞ CHAI
+CheatCode/cheat_51104_Desc	Thả DIỀU RÁCH
+CheatCode/cheat_51105_Desc	Thả BÙA ĐANG CHÁY
+CheatCode/cheat_51107_Desc	Thả BĂNG CÁ NHÂN ĐÃ DÙNG
+CheatCode/cheat_51108_Desc	Thả MÁY ĐO HUYẾT ÁP
+CheatCode/cheat_51110_Desc	Thả DI CHÚC LẬP CẬP
+CheatCode/cheat_51111_Desc	Thả HỘP NHỆN
+CheatCode/cheat_51113_Desc	Thả NƯỚC NGỌT SỦI BỌT
+CheatCode/cheat_51114_Desc	Thả TAY CẦM ĐỎ
+CheatCode/cheat_51115_Desc	Thả SỮA BỘT KÉM CHẤT LƯỢNG
+CheatCode/cheat_51116_Desc	Thả BẾP NƯỚNG BBQ
+CheatCode/cheat_51117_Desc	Thả KẸO NỔ
+CheatCode/cheat_51118_Desc	Thả PATÊ MÈO TỨ XUYÊN
+CheatCode/cheat_51119_Desc	Thả KẸO CAY
+CheatCode/cheat_51120_Desc	Thả ĐƯỜNG TÀN NHẪN
+CheatCode/cheat_51121_Desc	Thả NANH BẤT TỬ
+CheatCode/cheat_51122_Desc	Thả ĐẬU HOANG DÃ
+CheatCode/cheat_51123_Desc	Thả MẶT NẠ XƯƠNG GẤU
+CheatCode/cheat_51124_Desc	Thả TRƯỢNG RẮN
+CheatCode/cheat_51125_Desc	Thả BẢO HIỂM GIÁ RẺ
+CheatCode/cheat_51126_Desc	Thả NẤM GIẬN DỮ
+CheatCode/cheat_51127_Desc	Thả LON SƠN ĐỎ
+CheatCode/cheat_51128_Desc	Thả PHỤ TÙNG QUỶ DỮ
+CheatCode/cheat_51129_Desc	Thả RÌU ÂM U
+CheatCode/cheat_040_Desc	Thả HUY HIỆU SINH MỆNH
+CheatCode/cheat_041_Desc	Thả HUY HIỆU VŨ KHÍ
+CheatCode/cheat_042_Desc	Thả HUY HIỆU SỨC MẠNH
+CheatCode/cheat_043_Desc	Thả HUY HIỆU PHÂN HẠCH
+CheatCode/cheat_044_Desc	Thả HUY HIỆU HỎA LỰC
+CheatCode/cheat_50339_Desc	Thả SỪNG THIÊN THẦN
+CheatCode/cheat_50331_Desc	Thả THỨC ĂN CHÓ HẾT HẠN
+CheatCode/cheat_50332_Desc	Thả ĐỒNG HỒ CÁT ĐỎ THẪM
+CheatCode/cheat_50333_Desc	Thả ĐỒNG HỒ CÁT XANH LAM
+CheatCode/cheat_50334_Desc	Thả ANTEN GỈ SÉT
+CheatCode/cheat_50335_Desc	Thả CUỘN PHÉP PHÒNG THỦ
+CheatCode/cheat_50336_Desc	Thả HÀNG TIẾP TẾ THẢ DÙ
+CheatCode/cheat_50337_Desc	Thả MEN TÌNH YÊU
+CheatCode/cheat_50338_Desc	Thả MÁY KHỬ RUNG
+Tips/Tips_BAT_Ares_001_Desc	Gai của nó đau thật! Bạn nhận 25 Cuồng nộ!
+Tips/Tips_BAT_Ares_001_Title	BẪY GAI
+Tips/Tips_BAT_Ares_002_Desc	"GRAAHH! Cháy rồi!" Bạn chạm vào Bẫy gai đang cháy, nhận gấp đôi Cuồng nộ.
+Tips/Tips_BAT_Ares_002_Title	CHÁY RỒI!
+Tips/Tips_BAT_Ares_003_Desc	Nó sẽ làm bạn đau nhưng đổi lại cho bạn thứ gì đó. Có chịu đau mới có thành quả.
+Tips/Tips_BAT_Ares_003_Title	RƯƠNG GAI
+Tips/Tips_BAT_Ares_004_Desc	Bạn nhận 15 Cuồng nộ. Không hào phóng bằng Bẫy gai nhưng bạn có được một vật phẩm nên đỡ giận hơn.
+Tips/Tips_BAT_Ares_004_Title	RƯƠNG GAI
+Tips/Tips_BAT_Ares_005_Desc	Bạn có thể vào Kho báu của Ares khi thanh Cuồng nộ đầy, nhưng muốn lấy gì từ ông ấy thì phải trả giá.
+Tips/Tips_BAT_Ares_005_Title	KHO BÁU CỦA ARES
+Tips/Tips_BAT_Athena_001_Desc	Bạn nhận được, ừm, khoảng 25 Trí tuệ.
+Tips/Tips_BAT_Athena_001_Title	BẪY PHA LÊ
+Tips/Tips_BAT_Athena_002_Desc	Đừng tấn công nó kẻo hối hận.
+Tips/Tips_BAT_Athena_002_Title	BẪY PHA LÊ
+Tips/Tips_BAT_Athena_003_Desc	Nếu quái vật tấn công nó thì cũng có chuyện xấu xảy ra. Tôi thấy huyết áp mình đang tăng!
+Tips/Tips_BAT_Athena_003_Title	BẪY PHA LÊ
+Tips/Tips_BAT_Athena_004_Desc	Dùng pha lê để lấy thứ gì đó từ nó. Còn kèm cả Trí tuệ. (Chắc khoảng 15.)
+Tips/Tips_BAT_Athena_004_Title	RƯƠNG PHA LÊ
+Tips/Tips_BAT_Athena_005_Desc	Nghe nói bạn có thể kiếm pha lê dễ dàng từ Rương pha lê. Hy vọng đó không phải trò lừa.
+Tips/Tips_BAT_Athena_005_Title	RƯƠNG PHA LÊ
+Tips/Tips_BAT_Athena_006_Desc	Nếu không có pha lê mà vẫn muốn vào trong, thử đánh nó một trận xem.
+Tips/Tips_BAT_Athena_006_Title	CỬA PHA LÊ
+Tips/Tips_BAT_Athena_007_Desc	Bẫy pha lê sẽ nổi giận khi bị tấn công và biến thành Bẫy gai.
+Tips/Tips_BAT_Athena_007_Title	ĐÃ GIẬN CHƯA?
+Tips/Tips_BAT_Athena_009_Desc	Bạn có thể vào Kho báu của Athena khi Trí tuệ đầy. Nghe nói bên trong có nhiều đồ xịn.
+Tips/Tips_BAT_Athena_009_Title	KHO BÁU CỦA ATHENA
+Tips/Tips_BAT_Athena_010_Desc	Càng vào Kho báu của Athena hoặc Ares nhiều, bạn càng dễ nhận được xu.
+Tips/Tips_BAT_Athena_010_Title	XU TÍN NGƯỠNG
+Tips/Tips_BAT_Athena_011_Desc	Bạn chỉ có thể giữ một xu cùng lúc.
+Tips/Tips_BAT_Athena_011_Title	XU TÍN NGƯỠNG
+Tips/Tips_BAT_Athena_012_Desc	Bạn cần vé xin chữ ký—ý tôi là—có Xu tín ngưỡng để gặp Athena hoặc Ares.
+Tips/Tips_BAT_Athena_012_Title	NGƯỜI SĂN TƯỢNG
+Tips/Tips_BAT_Athena_013_Desc	Đừng bắn pha lê bừa bãi khi đã có Trí tuệ. Bạn sẽ nổi cơn thịnh nộ đấy.
+Tips/Tips_BAT_Athena_013_Title	TÔI ĐANG GIẬN
+Tips/Tips_BAT_Athena_014_Desc	Kích hoạt pha lê khi đang có Cuồng nộ sẽ giúp bạn bình tĩnh lại.
+Tips/Tips_BAT_Athena_014_Title	HẾT GIẬN RỒI
+Tips/Tips_BAT_Athena_015_Desc	Khi có Trí tuệ, vượt qua một phòng mà không bị thương để thông minh hơn một chút.
+Tips/Tips_BAT_Athena_015_Title	TRÍ TUỆ
+Tips/Tips_BAT_Athena_016_Desc	Khi có Cuồng nộ, bị thương trong phòng sẽ khiến bạn giận hơn.
+Tips/Tips_BAT_Athena_016_Title	CUỒNG NỘ
+Tips/Tips_BAT_Athena_017_Desc	Một số vật phẩm đặc biệt chỉ xuất hiện trong Kho báu của Athena và Ares. Bạn nên ghé qua.
+Tips/Tips_BAT_Athena_017_Title	BÁU VẬT ĐẶC BIỆT
+Tips/Tips_BAT_Athena_018_Desc	Nghe nói có những cách để lấy vật phẩm đặc biệt như xúc xắc ngoài kho báu.
+Tips/Tips_BAT_Athena_018_Title	BÁU VẬT ĐẶC BIỆT
+Tips/Tips_BAT_Athena_019_Desc	Phòng bí mật chỉ xuất hiện trong phòng có đá cổng.
+Tips/Tips_BAT_Athena_019_Title	PHÒNG ẨN
+Tips/Tips_BAT_Weapon_001_Desc	Với vũ khí cần nạp đạn hoặc sạc, tốc độ bắn nhanh hơn giúp nạp và sạc nhanh hơn.
+Tips/Tips_BAT_Weapon_001_Title	TỐC ĐỘ BẮN
+Tips/Tips_BAT_Weapon_002_Desc	Mỗi vật phẩm và vũ khí chỉ xuất hiện một lần trong hầm ngục. Bỏ lỡ là mất vĩnh viễn, trừ vài trường hợp đặc biệt.
+Tips/Tips_BAT_Weapon_002_Title	TẠO VẬT PHẨM
+Tips/Tips_BAT_Weapon_003_Desc	Có giới hạn số vật phẩm. Bạn phải thật cẩn thận khi có Lời thì thầm hỗn loạn. Bạn sẽ hiểu ý tôi.
+Tips/Tips_BAT_Weapon_003_Title	TẠO VẬT PHẨM
+Tips/Tips_BAT_Weapon_004_Desc	Súng nhựa + Lời thì thầm hỗn loạn mang lại niềm vui tăng trưởng theo cấp số nhân, nhưng cẩn thận. Bạn có thể mất tất cả!
+Tips/Tips_BAT_Weapon_004_Title	MÁY ĐỘNG CƠ VĨNH CỬU HOÀN HẢO
+Tips/Tips_BAT_Weapon_005_Desc	Patê mèo ban cho bạn 1 chìa khóa, 1 bom và 10 xu.
+Tips/Tips_BAT_Weapon_005_Title	BẠN CÓ BIẾT: PATÊ MÈO
+Tips/Tips_BAT_Weapon_006_Desc	Khó tin nhưng may mắn có thật trong hầm ngục. Biết đâu một ngày bạn tìm được vật phẩm như vậy.
+Tips/Tips_BAT_Weapon_006_Title	BẠN CÓ BIẾT: MAY MẮN
+Tips/Tips_BAT_Weapon_007_Desc	Bạn có tỷ lệ rơi đồ cao hơn nếu hạ kẻ địch bằng bom hoặc đòn cận chiến. Nghe quá mạo hiểm với tôi.
+Tips/Tips_BAT_Weapon_007_Title	BẠN CÓ BIẾT: ĐÁNH CẬN CHIẾN
+Tips/Tips_BAT_Weapon_008_Desc	Khi có Vòng gai, bạn không còn nhận xu khi giẫm lên sâu nữa. Thật vô lý.
+Tips/Tips_BAT_Weapon_008_Title	BẠN CÓ BIẾT: VÒNG GAI
+Tips/Tips_BAT_Weapon_009_Desc	Gel đàn hồi không có tác dụng khi bạn có Tia gamma hoặc dùng Súng laser. Tôi muốn được hoàn tiền!
+Tips/Tips_BAT_Weapon_009_Title	BẠN CÓ BIẾT: GEL ĐÀN HỒI
+Tips/Tips_BAT_Weapon_010_Desc	Gel đàn hồi không có tác dụng khi bạn có Tia gamma hoặc dùng Súng laser. Tôi muốn được hoàn tiền!
+Tips/Tips_BAT_Weapon_010_Title	BẠN CÓ BIẾT: GEL ĐÀN HỒI
+Tips/Tips_BAT_Weapon_011_Desc	Tinh linh giận dữ sẽ tự tấn công kẻ địch nhưng chúng cũng có máu riêng.
+Tips/Tips_BAT_Weapon_011_Title	BẠN CÓ BIẾT: TINH LINH GIẬN DỮ
+Tips/Tips_BAT_Weapon_012_Desc	Tinh linh hộ vệ sẽ chặn sát thương từ đạn, nhưng có thể biến mất sau khi bị thương.
+Tips/Tips_BAT_Weapon_012_Title	BẠN CÓ BIẾT: TINH LINH HỘ VỆ
+Tips/Tips_BAT_crane_001_Desc	Tôi tiết lộ bí mật nhé. Kỹ năng bí mật của Khúc ru cho phép bạn lấy vật phẩm từ Máy gắp.
+Tips/Tips_BAT_crane_001_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_crane_002_Desc	Cú nháy của Tia tử thần cho phép bạn chui vào Máy gắp. Bán chạy lắm đấy!
+Tips/Tips_BAT_crane_002_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_crane_003_Desc	Kẻ gom không bỏ lỡ cơ hội gom xu nào, kể cả xu trong Máy gắp.
+Tips/Tips_BAT_crane_003_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_crane_004_Desc	Càng gắp sẽ dừng khi chạm đáy. Ít nhất hãy thử gắp thứ gì đó!
+Tips/Tips_BAT_crane_004_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_goldrush_001_Desc	Nhớ mang đủ gói hồi máu cho phòng này.
+Tips/Tips_BAT_goldrush_001_Title	PHÒNG ĐAU ĐỚN
+Tips/Tips_BAT_goldrush_002_Desc	Bạn chỉ có thể đổi vật phẩm bên trong khi tất cả đèn phía trên đã sáng.
+Tips/Tips_BAT_goldrush_002_Title	PHÒNG ĐAU ĐỚN
+Tips/Tips_BAT_item_001_Desc	Mọi vật phẩm nhấc được đều có thể mang xuống tầng sau.
+Tips/Tips_BAT_item_001_Title	NHẸ TÊNH
+Tips/Tips_BAT_item_002_Desc	Nghe nói tấn công HAL từ góc dưới bên trái sẽ an toàn hơn. (Chúng tôi không chịu trách nhiệm cho bất kỳ chấn thương nào khi bạn thử.)
+Tips/Tips_BAT_item_002_Title	HIỂU CHƯA?
+Tips/Tips_BAT_item_003_Desc	Nghe nói bạn chỉ có thể nhảy nhiều lần tối đa 11 lần. Ai quyết định con số 11 vậy?
+Tips/Tips_BAT_item_003_Title	VỤNG VỀ
+Tips/Tips_BAT_item_004_Desc	Bạn không thể đổi xu duy nhất đó. Đừng thử nữa.
+Tips/Tips_BAT_item_004_Title	MẸO MỖI NGÀY
+Tips/Tips_BAT_item_005_Desc	Đạn điện và Cuộn Tesla có thể kích hoạt Rương con bạc.
+Tips/Tips_BAT_item_005_Title	MÁNH KHÓE RẺ TIỀN
+Tips/Tips_BAT_item_006_Desc	Đôi khi sát thương từ đạn điện đủ lớn để kích hoạt máy game.
+Tips/Tips_BAT_item_006_Title	MÁNH KHÓE RẺ TIỀN
+Tips/Tips_BAT_item_007_Desc	Mỗi lần chỉ có thể có một đặc tính. Khi nhặt đặc tính mới, đặc tính cũ sẽ bị thay thế.
+Tips/Tips_BAT_item_007_Title	ĐẶC TÍNH ĐẠN
+Tips/Tips_BAT_item_008_Desc	Cùng một vật phẩm sẽ không xuất hiện hai lần trong hầm ngục, trừ trường hợp đặc biệt.
+Tips/Tips_BAT_item_008_Title	ĐỔI VẬT PHẨM
+Tips/Tips_BAT_item_009_Desc	Bạn không thể bay trong Giờ tiệc, nhưng dùng Ba lô phản lực không tính là bay.
+Tips/Tips_BAT_item_009_Title	BA LÔ PHẢN LỰC
+Tips/Tips_BAT_item_010_Desc	Hộp và thùng phá được lại chứa vật phẩm? Tôi chưa từng thấy chuyện đó.
+Tips/Tips_BAT_item_010_Title	VẬT THỂ PHÁ HỦY ĐƯỢC
+Tips/Tips_BAT_item_011_Desc	Nghiên cứu cho thấy đây có thể là thiết kế ban đầu của Máy động cơ vĩnh cửu.
+Tips/Tips_BAT_item_011_Title	MÁY ĐỘNG CƠ VĨNH CỬU
+Tips/Tips_BAT_item_012_Desc	Nghiên cứu cho thấy đây có thể là thiết kế ban đầu của Máy động cơ vĩnh cửu.
+Tips/Tips_BAT_item_012_Title	MÁY ĐỘNG CƠ VĨNH CỬU
+Tips/Tips_BAT_item_bettery_001_Desc	Anh bạn nhỏ này ăn súng và nhả ra đạn.
+Tips/Tips_BAT_item_bettery_001_Title	PANG PANG
+Tips/Tips_BAT_item_bettery_002_Desc	Pang Pang là sinh vật thích giao du(?) và thích sống cùng nhau.
+Tips/Tips_BAT_item_bettery_002_Title	PANG PANG
+Tips/Tips_BAT_item_dice_001_Desc	Nó có thể đổi vật phẩm trong phòng hoặc triệu hồi quái vật đáng sợ.
+Tips/Tips_BAT_item_dice_001_Title	XÚC XẮC ĐỔI LẠI
+Tips/Tips_BAT_item_dice_002_Desc	Dùng càng nhiều, quái vật càng mạnh và càng đông.
+Tips/Tips_BAT_item_dice_002_Title	XÚC XẮC ĐỔI LẠI
+Tips/Tips_BAT_mario_001_Desc	Nghe nói chủ cửa hàng là fan lâu năm của một hãng thẻ bài nào đó. Vì thế trong số vật phẩm có rất nhiều Nón xanh và Nón đỏ.
+Tips/Tips_BAT_mario_001_Title	NHÂN VIÊN ẨN DANH Ở TIỆM GAME
+Tips/Tips_BAT_mario_002_Desc	Bắn trúng thẳng khối vuông sẽ có hiệu ứng âm thanh như ném xu. Không cần xu thật.
+Tips/Tips_BAT_mario_002_Title	NHÂN VIÊN ẨN DANH Ở TIỆM GAME
+Tips/Tips_BAT_mario_003_Desc	Bạn không thể bay trong Phòng piano nhưng có thể nhảy. Dùng nhảy nhiều lần để giảm sai sót!
+Tips/Tips_BAT_mario_003_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_mario_004_Desc	Phòng nhảy chỉ cần 10 xu. Số phận của vật phẩm lỗi thời là vậy, tôi đoán thế.
+Tips/Tips_BAT_mario_004_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_mario_005_Desc	Bạn có thể dễ dàng có Vé số bằng cách câu cá. Cố lên!
+Tips/Tips_BAT_mario_005_Title	NHÀ THÁM HIỂM MÊ CÂU CÁ
+Tips/Tips_BAT_mario_006_Desc	Với Bom xu, tôi có thể câu cá cả ngày!
+Tips/Tips_BAT_mario_006_Title	NHÀ THÁM HIỂM MÊ CÂU CÁ
+Tips/Tips_BAT_shooting_001_Desc	Bóng đỏ và Bóng xanh chứa các loại vật phẩm khác nhau, nhưng tôi biết bạn chỉ bắn bừa.
+Tips/Tips_BAT_shooting_001_Title	NHÂN VIÊN ẨN DANH Ở TIỆM GAME
+Tips/Tips_BAT_shooting_002_Desc	Xanh là vũ khí, đỏ là vật phẩm. Đây là kiến thức nội bộ cơ bản.
+Tips/Tips_BAT_shooting_002_Title	NHÂN VIÊN ẨN DANH Ở TIỆM GAME
+Tips/Tips_BAT_shooting_003_Desc	Một số người chơi nói Pang Pang có thể rơi ra khi bạn rút vũ khí. Tôi không nhớ đã thêm cái đó vào.
+Tips/Tips_BAT_shooting_003_Title	NHÂN VIÊN ẨN DANH Ở TIỆM GAME
+Tips/Tips_BAT_speciallevel_001_Desc	Nghe nói bạn sẽ nhận được vật phẩm đặc biệt nếu dùng Súng chìa khóa để hạ Thần Bittercoin. Nhưng không phải card đồ họa đâu!
+Tips/Tips_BAT_speciallevel_001_Title	RƯƠNG BÍ MẬT
+Tips/Tips_BAT_zen_001_Desc	Ngôi đền sẽ lấy một ít máu của bạn trước khi cho chơi. Đừng hòng kết thúc mạng sống trong đó! Tôi phải dọn dẹp cho bạn đấy!
+Tips/Tips_BAT_zen_001_Title	NHÂN VIÊN ẨN DANH Ở TIỆM GAME
+Tips/Tips_CHAR_Ares_001_Desc	Ares không quan tâm mình ở đâu miễn là được đánh nhau.
+Tips/Tips_CHAR_Ares_001_Title	ARES
+Tips/Tips_CHAR_Athena_001_Desc	Athena từng là hiện thân của Trí tuệ, nhưng cô ấy nhận ra loài người ngày càng ngốc hơn kể từ khi có internet.
+Tips/Tips_CHAR_Athena_001_Title	ATHENA
+Tips/Tips_CHAR_Athena_002_Desc	Cô ấy từ bỏ danh hiệu Nữ thần Trí tuệ và nhận lấy vai trò Nữ thần Ảo Ảnh. Giờ không còn nhiều người đủ khôn ngoan để cung cấp niềm tin cô cần.
+Tips/Tips_CHAR_Athena_002_Title	ATHENA
+Tips/Tips_CHAR_Athena_003_Desc	Athena có hàng triệu người hâm mộ trên mạng xã hội, nơi cô thích chụp ảnh tự sướng và cà khịa đồng nghiệp.
+Tips/Tips_CHAR_Athena_003_Title	ATHENA
+Tips/Tips_CHAR_Bartender_001_Desc	Cô ấy trông như một nhân viên pha chế bình thường, nhưng vẻ ngoài có thể đánh lừa.
+Tips/Tips_CHAR_Bartender_001_Title	NHÂN VIÊN PHA CHẾ
+Tips/Tips_CHAR_Bartender_002_Desc	Cocktail của cô ấy ban cho người uống sức mạnh kỳ lạ.
+Tips/Tips_CHAR_Bartender_002_Title	NHÂN VIÊN PHA CHẾ
+Tips/Tips_CHAR_Bartender_003_Desc	Có thể cô ấy sẽ không tính tiền đồ uống nếu bạn thân với cô ấy. Dù sao sếp cô ấy cũng là Hades.
+Tips/Tips_CHAR_Bartender_003_Title	NHÂN VIÊN PHA CHẾ
+Tips/Tips_CHAR_Hades_001_Desc	Hades thích uống rượu và điều hành quán bar ở tầng dưới, nhưng nghe nói thật ra ông ấy uống rất tệ.
+Tips/Tips_CHAR_Hades_001_Title	HADES
+Tips/Tips_CHAR_Hades_002_Desc	Ông ấy tự tay chọn toàn bộ rượu trong quán. Đôi khi chán, ông còn tự pha cho mình một ly.
+Tips/Tips_CHAR_Hades_002_Title	HADES
+Tips/Tips_CHAR_Hades_003_Desc	Hades yêu chú chó săn Cerberus của mình. Quán bar được đặt theo tên nó.
+Tips/Tips_CHAR_Hades_003_Title	HADES
+Tips/Tips_CHAR_Hades_004_Desc	Hades thích nhạc cổ điển. Văn phòng ông có một cây piano rất đắt tiền, nhưng nghe nói ông thật ra không biết chơi.
+Tips/Tips_CHAR_Hades_004_Title	HADES
+Tips/Tips_CHAR_Prometheus_001_Desc	Khi Hades lần đầu mời Prometheus vào vai phản diện, Prometheus từ chối.
+Tips/Tips_CHAR_Prometheus_001_Title	PROMETHEUS
+Tips/Tips_CHAR_Prometheus_002_Desc	Prometheus cho biết trong một buổi phỏng vấn rằng đóng vai phản diện sẽ ảnh hưởng xấu đến hình ảnh vị thần thân thiện nhất với loài người của ông.
+Tips/Tips_CHAR_Prometheus_002_Title	PROMETHEUS
+Tips/Tips_CHAR_Prometheus_003_Desc	Nhưng cuối cùng ông cũng nhận vai. Trong buổi phỏng vấn, ông giải thích rằng mình cảm động trước những lần Hades kiên trì và nhiệt thành thuyết phục.
+Tips/Tips_CHAR_Prometheus_003_Title	PROMETHEUS
+Tips/Tips_CHAR_Prometheus_004_Desc	Tuy nhiên, một người trong cuộc ở đài này tiết lộ rằng Prometheus từng thốt lên—sau khi uống quá chén ở quán bar—rằng Hades trả ông quá nhiều.
+Tips/Tips_CHAR_Prometheus_004_Title	PROMETHEUS
+Tips/Tips_CHAR_Zeus_001_Desc	Zeus là một doanh nhân tài ba. Ông ấy tận dụng cơ hội kinh doanh để kiếm bộn tiền và chuyển nghề thành Thần Điện để tập trung làm giàu.
+Tips/Tips_CHAR_Zeus_001_Title	ZEUS
+Tips/Tips_CHAR_Zeus_002_Desc	Ông ấy có thể là ông trùm thành đạt trong ngành điện lực, nhưng lại khao khát được diễn trên sân khấu và muốn bước vào showbiz.
+Tips/Tips_CHAR_Zeus_002_Title	ZEUS
+Tips/Tips_CHAR_Zeus_003_Desc	Tin đồn rằng Zeus không đòi bất kỳ khoản bồi thường nào khi gia nhập đoàn. Yêu cầu duy nhất của ông là được đóng vai quan trọng trong buổi diễn.
+Tips/Tips_CHAR_Zeus_003_Title	ZEUS
+Tips/Tips_CHAR_Zeus_004_Desc	Hades đồng ý và giao cho Zeus một vai quan trọng mà người chơi không thể tránh khỏi.
+Tips/Tips_CHAR_Zeus_004_Title	ZEUS
+Tips/Tips_CHAR_Zeus_005_Desc	Tuy nhiên, Zeus cũng than phiền riêng: "Người chơi quá mạnh. Chúng tôi thường phải kết thúc buổi diễn ngay sau khi họ vào cảnh."
+Tips/Tips_CHAR_Zeus_005_Title	ZEUS
+Tips/Tips_Story_001_Desc	Neon Abyss là câu chuyện xoay quanh các Titan, các vị thần Olympus, loài người và các Tân Thần.
+Tips/Tips_Story_001_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_002_Desc	Việc Tập đoàn Titan và các vị thần là động lực bí mật đứng sau thế giới loài người là điều không nhiều người biết. Những người biết đến Tập đoàn Titan thường bị săn đuổi và thủ tiêu.
+Tips/Tips_Story_002_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_003_Desc	Trước khi loài người ra đời, thế giới do các Titan cai trị. Họ sở hữu thần lực to lớn lấy từ chính mặt đất. Tuy nhiên, sự cai trị của các Titan bắt đầu lung lay khi hậu duệ của họ trỗi dậy.
+Tips/Tips_Story_003_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_004_Desc	Ngay trước trận chiến cuối cùng, Prometheus dùng khả năng tiên tri để thấy trước thất bại sắp đến của tộc mình.
+Tips/Tips_Story_004_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_005_Desc	Những kẻ cướp quyền tự xưng là các vị thần Olympus, và họ đang chiến tranh kéo dài với nhóm Titan. 
+Tips/Tips_Story_005_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_006_Desc	Ngay trước trận chiến cuối cùng, Prometheus dùng khả năng tiên tri để thấy trước thất bại sắp đến của tộc mình.
+Tips/Tips_Story_006_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_007_Desc	Để giữ lại hy vọng cuối cùng của các Titan, Prometheus chọn liên minh với Zeus và tự cứu mình, trong khi các Titan khác bị giam trong Vực Thẳm.
+Tips/Tips_Story_007_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_008_Desc	Từ đó, Prometheus âm thầm toan tính hồi sinh các Titan dưới sự cai trị của Zeus. Nhờ khả năng tiên tri, ông tìm ra cách làm suy yếu các thần Olympus.
+Tips/Tips_Story_008_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_009_Desc	Để tương lai đó thành hiện thực, ông phải tạo ra một loài mới—những quân cờ thiết yếu giúp hồi sinh các Titan—loài người.
+Tips/Tips_Story_009_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_010_Desc	Prometheus tạo ra loài người theo hình ảnh của mình nhưng không ban cho họ thể chất mạnh mẽ hay sự sống vĩnh hằng. Các thần Olympus, đặc biệt là Zeus, không nghĩ phải cảnh giác với những sinh vật yếu ớt như vậy.
+Tips/Tips_Story_010_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_011_Desc	Các thần bảo đảm sự sống còn cho loài người yếu đuối với điều kiện họ phải thờ phụng các thần. Số lượng con người bắt đầu sinh sôi nảy nở, và họ dựng đền thờ để tôn vinh các thần Olympus.
+Tips/Tips_Story_011_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_012_Desc	Nhờ đó, các thần Olympus lên đến đỉnh cao sức mạnh nhờ vào đức tin thuần khiết của loài người.
+Tips/Tips_Story_012_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_013_Desc	Nhận ra việc mạnh lên nhờ đức tin của loài người dễ dàng thế nào, các thần Olympus dần quên nguồn gốc của sức mạnh ban đầu: thiên nhiên.
+Tips/Tips_Story_013_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_014_Desc	Prometheus không tiếc sức giúp đỡ loài người. Ông cho họ thấy lửa và âm thầm thúc đẩy văn minh nhân loại tiến bộ, giúp họ phát triển từ xã hội nông nghiệp sang công nghiệp cho đến khi bước vào thời đại thông tin.
+Tips/Tips_Story_014_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_015_Desc	Các Titan cũng là sự trợ giúp không thể thiếu. Là những sinh vật của đất, họ cung cấp cho loài người nguồn năng lượng cần thiết để cách mạng hóa nền văn minh: than đá, dầu mỏ và kim loại đất hiếm.
+Tips/Tips_Story_015_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_016_Desc	Đức tin của loài người dần thay đổi theo thời đại, thay việc thờ thần bằng khoa học.
+Tips/Tips_Story_016_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_017_Desc	Việc mất dần đức tin làm suy yếu sức mạnh mà các thần vẫn dựa vào, nhưng họ quá mải mê theo đuổi dục vọng và xa hoa nên không nhận ra.
+Tips/Tips_Story_017_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_018_Desc	Con người hiện đại không còn tin tuyệt đối vào thiên nhiên. Đức tin của họ đã trở nên đa dạng hơn.
+Tips/Tips_Story_018_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_019_Desc	Các Tân Thần như Thần Video Di Động, Thần Thuốc Viên, Nữ thần Trang Điểm, Thần Đồ Ăn Nhanh và nhiều vị khác xuất hiện cùng đức tin mới của loài người hiện đại.
+Tips/Tips_Story_019_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_020_Desc	Các Titan chứng kiến sự ra đời của Tân Thần và lợi dụng nỗi bất mãn của họ dưới sự cai trị của các thần Olympus. Cùng nhau, họ âm mưu lật đổ các thần.
+Tips/Tips_Story_020_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_021_Desc	Cuộc Chiến Thần Thánh Lần Thứ Ba kết thúc với chiến thắng thuộc về các Titan và Tân Thần. Các Titan dùng đức tin của loài người để khống chế Tân Thần, đồng thời dùng Tân Thần để điều khiển cuộc sống con người. Nói Tập đoàn Titan kiểm soát mọi mặt của thế giới loài người cũng không ngoa.
+Tips/Tips_Story_021_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_022_Desc	Các Titan thay các quản trị viên hiện tại của Vực Thẳm bằng Tân Thần. Tầng sâu của Vực Thẳm—nơi Zeus từng phán là nhà tù của các Titan—nay do các Titan quản lý.
+Tips/Tips_Story_022_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_023_Desc	Nhiều thần Olympus bại trận đã nhận vai trò mới do Tập đoàn Titan giao và nay làm việc cho họ.
+Tips/Tips_Story_023_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_024_Desc	Còn Hades vẫn giữ vị trí cũ nhờ sự giúp đỡ ông dành cho các Titan trong cuộc nổi dậy, và nay quản lý Quán bar Cerberus trên đỉnh Vực Thẳm.
+Tips/Tips_Story_024_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_025_Desc	Tuy nhiên, Hades không cam lòng làm kẻ dưới quyền trong Tập đoàn Titan. Ông đã tập hợp một nhóm anh hùng từng bị các Titan truy bức và lập nên Biệt đội Tử thần để phản công Tập đoàn Titan.
+Tips/Tips_Story_025_Title	CÂU CHUYỆN NỀN
+Tips/Tips_Story_026_Desc	Thế nhưng, có vẻ Hades xảo quyệt đang giấu những kế hoạch thuộc dạng khác.
+Tips/Tips_Story_026_Title	CÂU CHUYỆN NỀN
+Tips/Tips_BAT_speciallevel_002_Title	NGƯỜI CHƠI HARDCORE
+Tips/Tips_BAT_speciallevel_002_Desc	Mỗi khi Máy xu nổ trong Phòng game, nó có thể rơi ra thứ gì đó hay ho
+Seed/Seed_001_Name_AllZombies	Xác sống trỗi dậy
+Seed/Seed_001_Desc_AllZombies	Mọi quái vật đều là zombie. Dù chúng tôi không cung cấp cưa máy, nhưng bạn có những thứ mạnh hơn nhiều để dùng!
+Seed/Seed_002_Name_GoldBulingMax	Trái Snitch vàng
+Seed/Seed_002_Desc_GoldBulingMax	Bạn có thể thấy những Trái Snitch vàng trong hầm ngục, nhưng vấn đề là bạn có bắt được chúng không?
+Seed/Seed_003_Name_Pumpkin	Cho kẹo hay bị ghẹo
+Seed/Seed_003_Desc_Pumpkin	Đâu đâu cũng là bí ngô! Tuyệt! Là Halloween! Halloween!
+Seed/Seed_004_Name_AllEnemyWeak	Trời ơi, lại một tân binh à?
+Seed/Seed_004_Desc_AllEnemyWeak	Mọi quái vật bị làm yếu đi bởi vị thần bé nhỏ của sự gà mờ
+Seed/Seed_005_Name_AthenaMeleeOnly	Pha lê bảo hộ
+Seed/Seed_005_Desc_AthenaMeleeOnly	Tin vui: đạn không còn phá được pha lê nữa
+Seed/Seed_000_Name_Customized	Tùy chỉnh
+Seed/Seed_000_Desc_Customized	Nhập seed bạn muốn
+Seed/Seed_006_Name_MachineNeverBroke	Bom đã bị gỡ bỏ
+Seed/Seed_006_Desc_MachineNeverBroke	Nhân viên hầm ngục đã nhanh chóng gỡ hết bom gắn trong máy game qua đêm
+Seed/Seed_007_Name_Double11	Giảm giá! Giảm giá! Giảm giá!
+Seed/Seed_007_Desc_Double11	Hôm nay là ngày mua sắm thả ga
+Seed/Seed_008_Name_Snowman	Giáng sinh vui vẻ
+Seed/Seed_008_Desc_Snowman	Bạn có muốn xây người tuyết không?
+Seed/Seed_009_Name_InnerEyePowerUp	Thấu tỏ mọi điều
+Seed/Seed_009_Desc_InnerEyePowerUp	Bạn biết rất nhiều điều mà tôi không biết.
+Seed/Seed_010_Name_SpringFestivalLantern	Chúc mừng năm mới!
+Seed/Seed_010_Desc_SpringFestivalLantern	Năm mới vui vẻ bắt đầu bằng một tiếng nổ
+Seed/Seed_011_Name_TutorialSeed	Nơi giấc mơ thành hiện thực
+Seed/Seed_011_Desc_TutorialSeed	Trải nghiệm lại phần hướng dẫn tân thủ, nhưng có cần thiết không nhỉ?
+Seed/Seed_012_Name_AprilFools	Lễ hội đồ ngon
+Seed/Seed_012_Desc_AprilFools	Đồ ngon khắp nơi, thật điên rồ
+Seed/Seed_013_Name_GameLevel	Miễn phí cho trẻ em
+Seed/Seed_013_Desc_GameLevel	Hôm nay Phòng game miễn phí cho trẻ em, khoan, bạn có phải trẻ em không?
+Seed/Seed_014_Name_LuckyCoin	Wow! Huyền thoại vàng!
+Seed/Seed_014_Desc_LuckyCoin	Đôi khi, May mắn cũng là một kỹ năng
+Seed/Seed_200_Name_GameJamTrain	Ngày bình thường
+Seed/Seed_200_Desc_GameJamTrain	Chỉ là một ngày bình thường của nhân viên dưới đáy Quán bar Cerberus
+Seed/Seed_300_Name_Xiaojie	Đợi đã, tôi sắp chơi với chúng đây
+Seed/Seed_300_Desc_Xiaojie	Seed chủ đề streamer: ChaoJiXiaoJie\n<In this seed you can jump like a Plumber>
+Seed/Seed_301_Name_Ganwumiao	PiPiDaDaDa
+Seed/Seed_301_Desc_Ganwumiao	Seed chủ đề streamer: GanWuMiao
+Seed/Seed_302_Name_Zhuda	Heo to heo
+Seed/Seed_302_Desc_Zhuda	Seed chủ đề streamer: ZhuDa
+Seed/Seed_303_Name_TianXinZhanShi	SGNB
+Seed/Seed_303_Desc_TianXinZhanShi	Seed chủ đề streamer: Sweetheart Warrior\n<There is an exclusive item in this seed>
+Seed/Seed_304_Name_ShenYin	Thần
+Seed/Seed_304_Desc_ShenYin	Seed chủ đề streamer: ShenYin
+Seed/Seed_305_Name_LPP	Chào! Goblin
+Seed/Seed_305_Desc_LPP	Seed chủ đề streamer: LPP\n<There is a special goblin device in this seed>
+Seed/Seed_306_Name_LaoE	Ngỗng Ngỗng Ngỗng
+Seed/Seed_306_Desc_LaoE	Seed chủ đề streamer: EdmundDZhang\n<There is a cute goose in this seed>
+Seed/Seed_307_Name_YinZi	Con khỉ này có bán không?
+Seed/Seed_307_Desc_YinZi	Seed chủ đề streamer: YinZi\n<This seed is full of monkeys!>
+Seed/Seed_308_Name_MangC	Xoài CCC
+Seed/Seed_308_Desc_MangC	Seed chủ đề streamer: MangC\n
+Seed/Seed_309_Name_LengZhaiZhu	Sức mạnh bí ẩn từ phương Đông
+Seed/Seed_309_Desc_LengZhaiZhu	Seed chủ đề streamer: LengZhaiZhu\n
+Seed/Seed_310_Name_MaoShen	Bạn đang phung phí vận may.
+Seed/Seed_310_Desc_MaoShen	Seed chủ đề streamer: MaoShen\n<There is a lazy cat in this seed>\n
+Seed/Seed_311_Name_MaoNuo	Meo?
+Seed/Seed_311_Desc_MaoNuo	Seed chủ đề streamer: MaoNuo\n
+Seed/Seed_312_Name_HuaShaoBei	Ai đo được tình mẹ
+Seed/Seed_312_Desc_HuaShaoBei	Seed chủ đề streamer: HuaShaoBei\n<A group of special babies in this seed>
+Seed/Seed_015_Name_HidePlayer	Mọi người ơi, tôi tìm thấy lỗi!
+Seed/Seed_015_Desc_HidePlayer	Tôi là ai? Tôi ở đâu?
+Seed/Seed_016_Name_ClothShop	Tiệm quần áo Halloween
+Seed/Seed_016_Desc_ClothShop	Halloween vui vẻ
+Seed/Seed_endless_Desc	Chào mừng đến Chrono Trap! Ở đây, thời gian và không gian bị nén cực mạnh. Càng thám hiểm sâu, tình thế của bạn càng nguy hiểm!
+Dialogue/Dialogue1001_0_Lans	Trước hết, tôi cần biết. Khi nào anh ra mắt cốt truyện mới? Người chơi đang giục lắm rồi.
+Dialogue/Dialogue1001_1_Hades	Cốt truyện? Ngân sách của chúng ta đâu có bàn chuyện đó.
+Dialogue/Dialogue1001_2_Lans	Anh đừng bắt đầu nữa. Anh đã làm gì với toàn bộ số tiền?
+Dialogue/Dialogue1001_3_Hades	Sếp biết quán bar này lúc nào cũng thâm hụt mà.
+Dialogue/Dialogue1001_4_Hades	Bọn ăn bám đó ngày nào cũng say khướt ở quán rồi nhảy vào hầm ngục mà không trả tiền.
+Dialogue/Dialogue1001_5_Lans	Đừng đánh trống lảng. Anh biết tôi có thể thay anh bất cứ lúc nào chứ? Chúng ta đâu đặt tên game là Hades.
+Dialogue/Dialogue1001_6_Hades	...Nhưng tôi không nghĩ nhân vật chính của Hades là Hades đâu.
+Dialogue/Dialogue1001_8_Hades	Được rồi, được rồi, tôi hiểu ý rồi. Sáng mai việc đầu tiên tôi sẽ lên văn phòng.
+Dialogue/Dialogue1001_9_Lans	Tốt. Đã đến lúc giới thiệu vài con bug mới cho người chơi rồi.
+Dialogue/Dialogue1002_0_Hades	Gần đây tôi đi công tác và tình cờ bước vào phim trường của Hades ở ngay bên cạnh.
+Dialogue/Dialogue1002_1_Hades	Họ có hạ tầng rất tốt và tôi nghĩ chúng ta cũng làm được gì đó, nên tôi đã kiếm cho chúng ta một trợ lý mới.
+Dialogue/Dialogue1002_2_Hades	Đây là thư ký mới của chúng ta. Nói chuyện với cô ấy để biết thêm nhé.
+Dialogue/Dialogue1002_3_Secretary	Xin chào, tôi là thư ký mới. Có gì về dự án mới cứ hỏi tôi nhé.
+Dialogue/Dialogue1003_0_Secretary	Chúng tôi vẫn đang bàn để chốt dự án mới. Lát nữa quay lại nói chuyện với tôi nhé.
+Dialogue/Dialogue1004_0_Hades	Tên nhà đầu tư ngốc đó lại đòi việc nữa rồi. Ngân sách bé tí thế này thì hắn mong được gì chứ?
+Dialogue/Dialogue1004_1_Secretary	Có lẽ ta nên làm một dự án rẻ mà hấp dẫn để trông như đang làm việc.
+Dialogue/Dialogue1004_2_Hades	Cô có ý tưởng gì không? Làm cốt truyện mới thì đắt quá, khỏi bàn.
+Dialogue/Dialogue1004_3_Secretary	Hừm, theo dữ liệu của tôi, nhiều người chơi đang tiêu tiền cho mod bên ngoài. Doanh thu ước tính là...
+Dialogue/Dialogue1004_4_Hades	Cái gì?! Ta đâu có xây hầm ngục này để bọn họ ăn theo công sức của ta! Số tiền đó phải vào túi chúng ta!
+Dialogue/Dialogue1004_5_Secretary	Dĩ nhiên rồi. Chúng ta chỉ cần một lập trình viên cho dự án.
+Dialogue/Dialogue1004_6_Hades	Kiếm người nào rẻ rẻ. Nghe nói dân code bây giờ nhiều như lá mùa thu. Không khó đâu.
+Dialogue/Dialogue1004_7_Secretary	Tôi tìm hiểu rồi. Người bán mì xào ở hẻm sau từng viết code. Anh ta sẽ làm cho chúng ta để đổi lấy chỗ ở. Sếp thấy sao?
+Dialogue/Dialogue1004_8_Hades	Thuê hắn! Dọn kho trên lầu ra, và nhớ là chúng ta không trả tiền làm thêm giờ!
+Dialogue/Dialogue1005_0_Secretary	Chúng tôi đã chốt kế hoạch cho dự án mới. Chỉ cần bạn giúp một tay.
+Dialogue/Dialogue1005_2_Hades	Ở đây không phải tổ chức từ thiện đâu. Vả lại, dự án này là vì lợi ích của chính các người.
+Dialogue/Dialogue1006_0_Secretary	Cảm ơn bạn đã ủng hộ Hạ tầng Vực Thẳm. Dự án mới sẽ sớm sẵn sàng.
+Dialogue/Dialogue1006_1_Hades	Chúng ta tìm được một gã thực sự tài năng để mang đến cho các người lối chơi hay nhất từ trước đến nay!
+Dialogue/Dialogue1007_0_Programmer	Xin chào, tôi là, ờ, kỹ sư trưởng mới.
+Dialogue/Dialogue1007_1_Programmer	Tôi hoàn toàn không phải vừa bịa ra chức danh đó đâu nhé.
+Dialogue/Dialogue1007_2_Programmer	Dù sao thì, để tôi giới thiệu phát minh thiên tài của tôi!
+Dialogue/Dialogue1007_3_Programmer	Xem này! Với cỗ máy này, bạn có thể dùng xu neon để nhận mã gian lận hoặc vài lá bài.
+Dialogue/Dialogue1007_4_Programmer	Bài thì xem ở Thư viện dưới lầu, còn mã gian lận thì dùng ngay trong game.
+Dialogue/Dialogue1007_5_Programmer	Ở Quán bar Cerberus, chúng tôi chuộng sự kết nối giữa người với người. Mấy mod từ nguồn ngoài không so được đâu.
+Dialogue/Dialogue1007_6_Programmer	Từ giờ tôi sẽ ở phòng máy tính trên lầu. Muốn xem mình có mã gian lận nào thì ghé qua nhé.
+Dialogue/Dialogue1007_7_Programmer	À, suýt quên nói. Xu neon có thể tìm thấy trong Vực Thẳm.
+Dialogue/Dialogue1008_0_Programmer	Xem phát minh thời đại của tôi này! Bạn có thể dùng nó để gian lận công khai trong Vực Thẳm!
+Dialogue/Dialogue1008_1_Programmer	Ở Quán bar Cerberus, chúng tôi chuộng sự kết nối giữa người với người. Mấy mod từ nguồn ngoài không so được đâu.
+Dialogue/Dialogue1008_2_Programmer	Có điều bạn phải trả một khoản phí nhỏ để gian lận. Ý đó không phải của tôi đâu. Hades đòi đấy.
+Dialogue/Dialogue1008_4_Programmer	Từ giờ tôi sẽ ở phòng máy tính trên lầu. Muốn xem mình có mã gian lận nào thì ghé qua nhé.
+Dialogue/Dialogue1007_8_Programmer	Bạn chỉ cần giữ {[k:Console]} trong vực thẳm để mở hệ thống gian lận.
+Dialogue/Dialogue1009_0_Secretary	Nhân viên số 233! Cậu đi trễ 13 giây!
+Dialogue/Dialogue1009_1_Secretary	Tháng này cậu không được trễ nữa, nếu không tôi sẽ phải trừ lương cậu 
+Dialogue/Dialogue1009_2_Secretary	Nói đến lương, nhiệm vụ hôm nay của cậu là tiếp tế đồ tiêu hao cho các hầm ngục
+Dialogue/Dialogue1009_3_Secretary	Cậu phải giao hàng tới các phòng này trước 8 giờ
+Dialogue/Dialogue1009_4_Secretary	Nếu lỗi của cậu gây ra BUG hay bị người chơi phàn nàn, tôi sẽ đích thân trừ thưởng của cậu, hiểu chưa?
+Dialogue/Dialogue1009_5_Secretary	Công ty không phải tổ chức từ thiện, cậu cũng phải tự bù khoản lỗ qua vận chuyển
+Dialogue/Dialogue1009_6_Secretary	Giờ nhanh lên làm cho xong, còn chờ gì nữa? Ra đứng trước tàu và kéo cái đó đi ngay!
+Dialogue/Dialogue1010_0_Secretary	Tôi không có thời gian cho chuyện này, đi làm việc đi!
+Dialogue/Dialogue1011_0_Secretary	Trước khi vào khu vực tiếp theo, tôi cần nhắc cậu.
+Dialogue/Dialogue1011_1_Secretary	Ánh sáng trong hư không rất chói, nhớ đeo kính bảo hộ
+Dialogue/Dialogue1011_2_Secretary	Công ty không chịu trách nhiệm cho bất kỳ tổn thất nào do vấn đề an toàn
+Dialogue/Dialogue1011_3_Secretary	Ngược lại, cậu phải chịu trách nhiệm cho tổn thất của công ty.
+Dialogue/Dialogue1012_0_Secretary	Hôm nay cậu làm việc thật đáng thất vọng
+Dialogue/Dialogue1012_1_Secretary	Công ty rất tốt với cậu, nếu không cậu đã bị đuổi ngay tại chỗ như ở các công ty khác
+Dialogue/Dialogue1012_2_Secretary	Nhưng kiên nhẫn và tử tế là châm ngôn của Công ty
+Dialogue/Dialogue1012_3_Secretary	Cậu nên biết ơn Công ty
+Dialogue/Dialogue1012_4_Secretary	Ngày mai cậu phải đúng giờ, đừng trễ nữa
+Dialogue/Dialogue1013_0_Secretary	Ngày mai cậu phải đúng giờ, đừng trễ nữa
+Dialogue/UI_Dialogue_Secretary_01	Việc đơn giản thế này mà cũng không làm nổi thì về nhà với mẹ đi
+Dialogue/UI_Dialogue_Secretary_02	Ahhh máy gắp thú, tôi lúc nào cũng chơi một hai ván sau giờ làm
+Dialogue/UI_Dialogue_Secretary_03	Nhanh sang phòng tiếp theo, Thời gian là Tiền bạc, không có thời gian lười biếng
+Dialogue/UI_Dialogue_Secretary_04	Phải nói là quái vật chúng ta bố trí ở đây hơi yếu
+Dialogue/UI_Dialogue_Secretary_05	Câu cá là một trong những hoạt động được ưa chuộng nhất, chúng ta luôn phải tiếp tế nhiều lần mỗi ngày
+Dialogue/UI_Dialogue_Secretary_06	Nhân viên số 233, tháng này tôi sẽ phải trừ 10% lương của cậu
+Dialogue/Dialogue1014_0_Programmer	Chào các bạn lạ, giúp tôi được không?
+Dialogue/Dialogue1014_1_Programmer	Ngại quá, tôi đói mà lười đứng dậy
+Dialogue/Dialogue1014_2_Programmer	Nếu bạn mang cho tôi cái gì ăn, tôi sẽ đổi lấy thứ mà bạn không thể từ chối
+Dialogue/Dialogue1014_3_Programmer	Nhân tiện, biệt danh của tôi là Ngài Ăn-nhiều, tôi sẽ rất ấn tượng nếu bạn mang được thật nhiều đồ ăn cho tôi trong một chuyến
+Dialogue/Dialogue1015_0_Programmer	Nhân tiện, biệt danh của tôi là Ngài Ăn-nhiều, tôi sẽ rất ấn tượng nếu bạn mang được thật nhiều đồ ăn cho tôi trong một chuyến
+Dialogue/Dialogue1016_0_Secretary	Chúng tôi có dự án mới cho bạn
+Dialogue/Dialogue1016_1_Secretary	Bạn biết quy trình rồi đấy, cần ủng hộ một chút
+Dialogue/Dialogue1016_2_Secretary	Khi nào sẵn sàng, quay lại tìm tôi
+Dialogue/Dialogue1017_0_Secretary	Cảm ơn bạn đã ủng hộ Hạ tầng Vực Thẳm. Dự án mới sẽ sớm sẵn sàng.
+Dialogue/Dialogue1017_0_Hades	Ta hy vọng cơ sở mới này sẽ làm các người hài lòng
+Dialogue/Dialogue1017_1_Hades	Tận hưởng nhé!
+Dialogue/Dialogue1018_0_programmer	Bạn đã thấy cái máy seed này chưa?
+Dialogue/Dialogue1018_1_programmer	Thấy khác biệt nào không?
+Dialogue/Dialogue1018_2_programmer	Nhờ nỗ lực thiên tài của tôi, tôi đã nâng cấp Máy Seed này
+Dialogue/Dialogue1018_3_programmer	Không cần tôi chỉ cách dùng đâu, tự xem đi
+Dialogue/Dialogue1018_4_programmer	Tôi để lại một món quà cho bạn, bạn có thể lấy các lá bài còn lại từ cái máy ở quán bar
+Dialogue/Dialogue1019_0_Lans	Gần đây tôi lướt diễn đàn và thấy một yêu cầu rất phổ biến của người chơi.
+Dialogue/Dialogue1019_1_Lans	Họ không muốn nhân vật xinh đẹp của mình bị che mất. Tâm lý này đặc biệt phổ biến ở người chơi Saya.
+Dialogue/Dialogue1019_2_Lans	Bạn hiểu tôi nói gì chứ?
+Dialogue/Dialogue1019_3_Hades	...Nghe có vẻ nhiều việc đây.
+Dialogue/Dialogue1019_4_Lans	Vì thế mới có anh ở đây! Làm cho xong đi!
+Dialogue/Dialogue1019_5_Hades	Vậy... Về khoản ngân sách...
+Dialogue/Dialogue1019_6_Lans	Làm xong chuyện này thì ta bàn về ngân sách.
+Dialogue/Dialogue1019_7_Lans	Tôi hết muốn phí thời gian rồi. Game của tôi đang chờ.
+Dialogue/Dialogue1020_0_Hades	Tên khốn đó cứ ném hết rắc rối này đến rắc rối khác cho ta. Ta vừa xong dự án trước mà.
+Dialogue/Dialogue1020_1_Secretary	Lần này ông ta muốn gì nữa?
+Dialogue/Dialogue1020_2_Hades	Người chơi muốn ngoại hình nhân vật yêu thích của họ giữ nguyên.
+Dialogue/Dialogue1020_3_Secretary	Ý sếp là tính năng đổi ngoại hình khi nhặt vật phẩm à? Dễ thôi.
+Dialogue/Dialogue1020_4_Secretary	Từ lúc thuê lập trình viên đó, tôi nhận được vài bộ hồ sơ xin việc.
+Dialogue/Dialogue1020_5_Secretary	Một trong số đó là họa sĩ của một game nổi tiếng và cô ấy rất giỏi máy tính.
+Dialogue/Dialogue1020_6_Hades	Hm? Cho ta xem. Neon Abyss? Game này khá nổi tiếng đấy.
+Dialogue/Dialogue1020_7_Secretary	Vâng. Hồi đó ai cũng có một bản. Nó còn nổi hơn cả League of Heroes!
+Dialogue/Dialogue1020_8_Hades	Ta không hiểu sao cô ta lại muốn làm cho chúng ta nhưng thuê luôn. Đi làm giấy tờ đi.
+Dialogue/Dialogue1020_9_Secretary	Xong ngay.
+Dialogue/Dialogue1021_0_Secretary	Cảm ơn bạn đã đóng góp cho hạ tầng của chúng tôi.
+Dialogue/Dialogue1021_0_Hades	Xuống tầng hầm xem thử đi. Ta nghĩ các người sẽ thích dự án mới này.
+Dialogue/Dialogue1022_0_Stylist	Xin chào, tôi là nhà tạo mẫu mới ở đây.
+Dialogue/Dialogue1022_1_Stylist	Như bạn đoán, việc của tôi là mang đến cho bạn ngoại hình bạn muốn.
+Dialogue/Dialogue1022_3_Stylist	Thử đồ xong thì vào cái máy này, tôi sẽ giúp bạn lưu ngoại hình.
+Dialogue/Dialogue1022_4_Stylist	Bạn cũng có thể dùng máy này để khôi phục ngoại hình.
+Dialogue/Dialogue1022_5_Stylist	Tôi có nhiều kinh nghiệm trong ngành. Bạn có thể khó tin nhưng tôi từng là nhà thiết kế đồ họa cho một game nổi tiếng thế giới.
+Dialogue/Dialogue1022_6_Stylist	Đừng lo. Dịch vụ này hoàn toàn miễn phí.
+Tree/end_boss_chronos	CHRONOS
+Tree/end_boss_chronosD	-- THẦN THỜI GIAN --\nDLC Chrono Trap\n(Bạn phải hạ Zeus bị nguyền.) Là Thần Thời Gian, Chronos tin rằng "thời gian là sức mạnh". Ông dùng triết lý này khi làm CEO của Tập đoàn Titan để giúp họ tích lũy khối tài sản khổng lồ như ngày nay. Trong mắt Chronos, mỗi nhân viên chỉ là một bánh răng trong chiếc đồng hồ chính xác của tâm trí ông, còn ông là người giữ cho kim đồng hồ không ngừng chạy tới.
+Tree/end_boss_prome	PROMETHEUS
+Tree/end_boss_promeD	-- TITAN --\n (Bạn cần hạ Ares hoặc Athena bị nguyền)\n Là Thần Tiên Tri, ông thấy trước sự sụp đổ của các Titan nên đã theo phe Olympus. Sau đó ông tạo ra loài người và tự xưng là người bảo hộ nhân loại. Nhưng thực ra loài người chỉ là con rối của ông. Trong khi các thần Olympus mải mê hưởng quyền năng từ đức tin của loài người, họ nào hay ngày tàn của mình đã được điểm...
+Tree/end_boss_ares	ARES
+Tree/end_boss_aresD	-- THẦN BẠO LỰC --\nỞ mọi giai đoạn của văn minh, cơn giận và bạo lực luôn ăn sâu trong trái tim con người. Bản năng nguyên thủy này không phai nhạt. (Khi tìm thấy Xu Bạo Lực trong Đền của Ngài, bạn sẽ tìm được đường đến với Ngài.)
+Tree/end_boss_ares1	ARES BỊ NGUYỀN
+Tree/end_boss_ares1D	-- THẦN BẠO LỰC -- Ở mọi giai đoạn của văn minh, cơn giận và bạo lực luôn ăn sâu trong trái tim con người. Bản năng nguyên thủy này không phai nhạt. (Bạn cần vào Đền Bạo Lực ở màn Ares để gặp Ngài!)
+Tree/end_boss_athena	ATHENA
+Tree/end_boss_athenaD	-- NỮ THẦN ẢO ẢNH --\nKhi trí tuệ chân chính bị che giấu, loài người đắm chìm trong ảo ảnh và đánh mất linh hồn. (Khi tìm thấy Xu Ảo Ảnh trong Đền của Nàng, bạn sẽ tìm được đường đến với Nàng.)
+Tree/end_boss_athena1	ATHENA BỊ NGUYỀN
+Tree/end_boss_athena1D	-- NỮ THẦN ẢO ẢNH --\n Khi trí tuệ chân chính bị che giấu, loài người đắm chìm trong ảo ảnh và đánh mất linh hồn. (Bạn cần vào Đền Ảo Ảnh ở màn Athena để gặp Nàng.)
+Tree/end_boss_darknet	ARGUS
+Tree/end_boss_darknetD	-- THẦN DARKNET --\nTrên internet không có bí mật nào cả! Hắn ẩn trong những góc tối để quan sát và điều khiển thiết bị lẫn cuộc sống của bạn.
+Tree/end_boss_tech	HAL
+Tree/end_boss_techD	-- THẦN CƠ KHÍ --\nCon người tạo ra máy móc để phục vụ mình, nhưng khi máy móc thông minh hơn, chúng bắt đầu thay thiết kế của người tạo ra bằng thiết kế của riêng chúng. Ai là tương lai?
+Tree/end_boss_zeus	ZEUS
+Tree/end_boss_zeusD	-- THẦN ĐIỆN --\nLà nguồn năng lượng cốt lõi của thế giới hiện đại, điện vận hành xã hội và nền văn minh như ta biết. Nếu bằng cách nào đó mất điện, thế giới sẽ chìm vào bóng tối.
+Tree/end_boss_zeus1	ZEUS BỊ NGUYỀN
+Tree/end_boss_zeus1D	-- THẦN ĐIỆN --\nĐiện vận hành mọi hoạt động hằng ngày của thế giới hiện đại và là nguồn năng lượng cốt lõi của nó. Không có điện, nhân loại sẽ rơi vào bóng tối. (Nếu hạ Hal mà không có Xu Ares hay Xu Athena và không có chút Tín ngưỡng nào, bạn sẽ gặp Zeus Thật!)
+Tree/end_defeated	ĐÃ HẠ
+Tree/end_lock	KHÔNG RÕ
+Tree/end_lockD	Hạ thêm quản lý để lộ mục tiêu mới.
+Tree/end_new	MỤC TIÊU MỚI
+Tree/end_newD	Làm tốt lắm! Bạn đã mở khóa một quản lý mới và một màn hoàn toàn mới! 
+Tree/end_target	MỤC TIÊU HIỆN TẠI
+Tree/room_branch_road	PHÒNG NGÃ BA
+Tree/room_branch_roadD	Đến lúc quyết định. Nghe theo người khác... hay nghe theo trái tim?
+Tree/room_claw	PHÒNG MÁY GẮP
+Tree/room_clawD	Bạn có đủ giỏi để giành giải không?
+Tree/room_dance	PHÒNG NHẢY
+Tree/room_danceD	Nào nhảy đi! Nhảy lên nào!
+Tree/room_fishing	PHÒNG CÂU CÁ
+Tree/room_fishingD	Đến lúc thư giãn với minigame câu cá.
+Tree/room_game	PHÒNG GAME
+Tree/room_gameD	Một đối thủ mới đã xuất hiện.
+Tree/room_gift	PHÒNG QUÀ
+Tree/room_giftD	Nghe nói gần đây là sinh nhật bạn... Đây là nơi đầy quà và bất ngờ!
+Tree/room_mario	PHÒNG GẠCH
+Tree/room_marioD	Giữa phòng này có một viên gạch đơn độc. Ai thấy nó cũng bỗng muốn đập thử.
+Tree/room_piano	PHÒNG PIANO
+Tree/room_pianoD	Đi quanh phòng này có thể tạo ra âm nhạc tuyệt đẹp...
+Tree/room_sacrifice	PHÒNG HIẾN TẾ
+Tree/room_sacrificeD	Nơi bạn có thể hiến tế ô tim để đổi lấy vật phẩm.
+Tree/room_zen	PHÒNG THIỀN
+Tree/room_zenD	Đến lúc cân bằng luân xa và tìm sự bình yên trong tâm hồn.
+Tree/rule_ares_item	MÓN QUÀ MÁU
+Tree/rule_ares_itemD	Tăng số vật phẩm xuất hiện sau khi bạn hiến tế trong Đền Ares.
+Tree/rule_barrel_bomb	THÙNG BOM
+Tree/rule_barrel_bombD	Một thùng đặc biệt chứa đầy bom sẽ xuất hiện trong hầm ngục.
+Tree/rule_barrel_coin	THÙNG VÀNG
+Tree/rule_barrel_coinD	Một thùng đặc biệt chứa đầy xu sẽ xuất hiện trong hầm ngục.
+Tree/rule_barrel_heart	THÙNG TIM
+Tree/rule_barrel_heartD	Một thùng đặc biệt chứa đầy tim sẽ xuất hiện trong hầm ngục.
+Tree/rule_barrel_key	THÙNG CHÌA KHÓA
+Tree/rule_barrel_keyD	Một thùng đặc biệt chứa chìa khóa sẽ xuất hiện trong hầm ngục.
+Tree/rule_barrel_shield	THÙNG PHA LÊ
+Tree/rule_barrel_shieldD	Một thùng đặc biệt chứa pha lê giáp sẽ xuất hiện trong hầm ngục.
+Tree/rule_color_stone	ĐÁ ĐÁNH DẤU
+Tree/rule_color_stoneD	Tìm các hòn đá có dấu màu và cho nổ tung để nhận giải.
+Tree/rule_dying_switch	CÔNG TẮC TỬ THẦN
+Tree/rule_dying_switchD	Nếu bạn còn nửa trái tim, bạn có thể thấy một công tắc đặc biệt dịch chuyển bạn tới một căn phòng bí ẩn...
+Tree/rule_gift	HỘP HỀ
+Tree/rule_giftD	Hộp bí ẩn sẽ xuất hiện trong hầm ngục.
+Tree/rule_healthy_switch	CÔNG TẮC SỨC KHỎE
+Tree/rule_healthy_switchD	Nếu bạn đầy tim, bạn có thể thấy một công tắc đặc biệt dịch chuyển bạn tới một căn phòng bí ẩn...
+Tree/rule_hidden_light	ÁNH SÁNG TIẾT LỘ
+Tree/rule_hidden_lightD	Sẽ có gợi ý rõ ràng về phòng ẩn ở màn thứ hai.
+Tree/rule_hidden_room	PHÒNG ẨN
+Tree/rule_hidden_roomD	Mỗi màn của hầm ngục sẽ có ít nhất một phòng ẩn.
+Tree/rule_mac_blindbox	MÁY BÁN HÀNG TỰ ĐỘNG
+Tree/rule_mac_blindboxD	Bạn không bao giờ biết mình sẽ nhận được gì.
+Tree/rule_mac_gashapon	MÁY GASHAPON
+Tree/rule_mac_gashaponD	Cần thêm trứng? Có một cái máy chứa đầy trứng luôn. Tuyệt không?
+Tree/rule_mac_roulette	VÒNG QUAY
+Tree/rule_mac_rouletteD	Thử vận may đi! Lần này bạn có thắng không?
+Tree/rule_moldy_heart	TIM MỐC
+Tree/rule_moldy_heartD	Có cái có ích, có cái thì không. Nhưng bạn có thể nhận thêm một ô tim khi nhặt nó!
+Tree/rule_roulette_combo	CON BẠC CHUYÊN NGHIỆP
+Tree/rule_roulette_comboD	Luật của vòng quay đã trở nên hoang dã và hồi hộp hơn!
+Tree/rule_roulette_free	THỬ MIỄN PHÍ
+Tree/rule_roulette_freeD	Ván vòng quay đầu tiên luôn miễn phí!
+Tree/rule_safe_switch	CÔNG TẮC AN TOÀN
+Tree/rule_safe_switchD	Nếu bạn chưa bị thương ở màn này, bạn có thể thấy công tắc này. Gạt nó và nó sẽ đưa bạn tới một nơi đặc biệt.
+Tree/rule_shop_more	NGHIỆN MUA SẮM
+Tree/rule_shop_moreD	Thêm một vật phẩm trong Cửa hàng.
+Tree/rule_shop_vip	THẺ VIP
+Tree/rule_shop_vipD	Chủ cửa hàng sẽ tặng bạn thẻ thành viên nếu hàng của ông ấy bán hết sạch.
+Tree/rule_slot_box	RƯƠNG QUAY SỐ
+Tree/rule_slot_boxD	Rương có thể mở bằng xu hoặc điện. Nhưng còn tùy vận may của bạn.
+Tree/rule_smileco_bomb	BỘ ĐẾM BOM
+Tree/rule_smileco_bombD	Dịch vụ tiện lợi của Smirk Co., cho phép bạn đổi bom lấy vật phẩm khác khi gặp nhân viên mặt cười của họ.
+Tree/rule_smileco_coin	BỘ ĐẾM XU
+Tree/rule_smileco_coinD	Dịch vụ tiện lợi của Smirk Co., cho phép bạn đổi xu lấy vật phẩm khác khi gặp nhân viên mặt cười của họ.
+Tree/rule_smileco_heart	BỘ ĐẾM TIM
+Tree/rule_smileco_heartD	Dịch vụ tiện lợi của Smirk Co., cho phép bạn đổi tim lấy vật phẩm khác khi gặp nhân viên mặt cười của họ.
+Tree/rule_smileco_key	BỘ ĐẾM CHÌA KHÓA
+Tree/rule_smileco_keyD	Dịch vụ tiện lợi của Smirk Co., cho phép bạn đổi chìa khóa lấy vật phẩm khác khi gặp nhân viên mặt cười của họ.
+Tree/rule_smileco_egg	BỘ ĐẾM TRỨNG
+Tree/rule_smileco_eggD	Dịch vụ tiện lợi của Smirk Co., cho phép bạn đổi trứng lấy vật phẩm khác khi gặp nhân viên mặt cười của họ.
+Tree/rule_statue	TƯỢNG CỔ
+Tree/rule_statueD	Bạn có thể cầu nguyện tại bức tượng đã phục hồi và dùng ngọc tín ngưỡng để nhận vật phẩm ngẫu nhiên.
+Tree/rule_moldy_safe	TÌNH YÊU MỐC
+Tree/rule_moldy_safeD	Bạn sẽ không bị thương khi nhặt tim mốc lúc đang thoi thóp.
+Tree/rule_badegg	TRỨNG NGHỊCH NGỢM
+Tree/rule_badeggD	Một quả trứng chắc chắn sẽ nở! Nhưng coi chừng vài con thú cưng MẠNH nhưng NGHỊCH NGỢM có thể nở ra từ quả trứng này.
+Tree/rule_cube_chaos	XÚC XẮC ĐỔI LẠI
+Tree/rule_cube_chaosD	Có thể có một khối lập phương mang được xuất hiện trong cửa hàng, với nhiều hiệu ứng thần kỳ! Nâng nó lên và ném đi!
+Tree/rule_golden_one	BÍ MẬT VÀNG
+Tree/rule_golden_oneD	Có khả năng bạn sẽ gặp sinh vật vàng.
+Tree/rule_blood_money	PHÒNG ĐAU ĐỚN
+Tree/rule_blood_moneyD	Căn phòng sống nhờ nỗi đau dường như giấu vài bí mật.
+Tree/rule_statue_lose	TƯỢNG CHIẾN BINH - HỘ VỆ
+Tree/rule_statue_loseD	Kiên trì! Khi thua ba lần liên tiếp, bạn có thể nhận một phước lành ngẫu nhiên.
+Tree/rule_chaosportal	BẪY PHA LÊ/GAI
+Tree/rule_chaosportalD	Một Bẫy Pha Lê xuất hiện trong một phòng ngẫu nhiên ở mỗi tầng.
+Tree/rule_bettery	PANG PANG
+Tree/rule_betteryD	Một sinh vật kỳ lạ có vẻ đặc biệt mê vũ khí.
+Character/Bar_pers_chat_0	Đừng quên đổi ngọc lấy nâng cấp nhé!
+Character/Bar_pers_chat_2	Hôm nay thế nào?
+Character/Bar_pers_chat_3	Đừng quên lời hứa nhé.
+Character/Bar_pers_chat_4	Thong thả thôi.
+Character/Bar_pers_chat_5	Săn vui nhé!
+Character/Bar_pers_chat_6	Bạn có viên ngọc nào không?
+Character/Change_Skin_Far	NHÂN VẬT
+Character/Change_Skin_Near	NHÂN VẬT
+Character/player_anna	ANNA
+Character/player_annaD	Là đặc vụ giỏi nhất của SPARK, cô được giao nhiệm vụ quan trọng nhất của họ.
+Character/player_david	AMIR
+Character/player_davidD	Một đối tượng thử nghiệm từ các thí nghiệm bí mật của Titan. Anh có những năng lực tinh thần kỳ lạ nhưng mạnh mẽ...
+Character/player_james	JAMES
+Character/player_jamesD	Một sát thủ ít nói, thành thạo mọi loại vũ khí.
+Character/player_kanon	SAYA
+Character/player_kanonD	Một đối tượng thử nghiệm từ một trong các thí nghiệm bí mật của Titan. Cô là bậc thầy katana.
+Character/player_lucas	LUCAS
+Character/player_lucasD	Một cựu chiến binh. Anh đặc biệt thích thuốc nổ.
+Character/player_matt	MATT
+Character/player_mattD	Một diễn viên đóng thế tài năng. Anh làm được vài động tác khó.
+Character/player_ming	MING
+Character/player_mingD	Một game thủ hướng ngoại, bạn của mọi loài vật.
+Character/player_ray	R-6
+Character/player_rayD	Một robot cực kỳ thông minh vẫn đang trong giai đoạn nghiên cứu.
+Character/player_wade	WADE
+Character/player_wadeD	Một phóng viên chiến trường từng đoạt giải, có nhiều kỹ năng chiến đấu.
+Character/player_zack	ZACK
+Character/player_zackD	Hậu duệ kiêu hãnh của hoàng tộc. Trong lúc du hành, anh tình cờ gặp một kiếm thuật thất truyền và học hết những gì có thể.
+Character/player_randomD	Chọn ngẫu nhiên một nhân vật đã mở khóa, kèm một vật phẩm thêm.
+Character/seed_zombie	Mọi quái vật ở các tầng dưới biến thành quái da xanh lá.
+Character/seed_pumpkin	Một quả Bí ngô ném được xuất hiện trong mọi phòng chiến đấu.
+Character/seed_enemy_weak	Mọi quái vật giờ yếu hơn.
+Character/seed_athena_melee	Bẫy Pha Lê không nổi giận khi bị đạn bắn trúng.
+Character/seed_double_faith	Nhân đôi tín ngưỡng nhận được từ các bẫy pha lê.
+Character/seed_golden_fly	Khả năng cao sinh vật vàng xuất hiện trong phòng chiến đấu.
+Character/seed_mac_safe	Máy tốn xu sẽ không bao giờ hỏng và phát nổ.
+Character/seed_1111	Đến giờ mua sắm rồi!
+Character/seed_blackfriday	Đến giờ mua sắm rồi!
+Character/seed_extraloot	Dọn sạch phòng ở tầng một mà không bị thương, bạn sẽ nhận thêm một vật phẩm.
+Character/seed_innereye	Bạn có thể xem trước mô tả vật phẩm mà không cần nhặt.
+Character/seed_aprilfools	Bất ngờ chưa! Mọi vật nhặt đều trông như vật phẩm. Ở phòng đầu mỗi màn, bạn chọn một trong ba xu hoặc vật phẩm.
+Character/seed_snowman	Một phần người tuyết sẽ xuất hiện trong mỗi phòng chiến đấu. Ghép chúng lại nào!
+Character/seed_springfestival	Chúc mừng năm mới Tết Nguyên Đán! Cùng đốt pháo nào!
+Character/seed_lpp	Anh hùng hay con số không, hãy chốt giao kèo với Goblin!
+Character/seed_laoe	Bạn đồng hành của bạn là một con Ngỗng. Tiến lên Ngỗng ơi!
+Character/seed_yinzi	Đại chiến với một đàn Goku!
+Character/seed_maoshen	Mèo thích đuổi theo thứ lấp lánh, như đạn.
+Character/seed_tianxin	Một chiếc Bình Thủy Tinh để nhét bất kỳ vật phẩm nào vào và mang theo mọi nơi.
+Character/seed_laoe2	Mọi vật phẩm đã biến thành ngôi sao! Bạn đồng hành của bạn là một con Ngỗng. Tiến lên Ngỗng ơi!
+PuName/0_coin_ares	XU ARES
+PuName/0_coin_aresD	Bạn thấy GIẬN DỮ!
+PuName/0_coin_athena	XU ATHENA
+PuName/0_coin_athenaD	Bạn thấy bình tĩnh.
+PuName/0_egg_fail	ẤP THẤT BẠI
+PuName/0_egg_failD	Trống rỗng.
+PuName/0_egg_goodies	HỘP GIẤY
+PuName/0_egg_goodiesD	Bạn nhận được ít đồ ngon.
+PuName/0_pickup_gears	BỘ PHẬN BÍ ẨN
+PuName/0_pickup_gearsD	Bộ phận mỏng manh này là món ăn vặt yêu thích của vài sinh vật gốc silicon.
+PuName/0_pickup_abyss_gem	NGỌC VỰC THẲM
+PuName/0_pickup_lucky_coin	XU NEON
+PuName/0_pickup_egg	TRỨNG HUYỀN BÍ
+PuName/0_pickup_eggD	Bên trong có gì?
+PuName/0_pickup_key_infinity	CHÌA KHÓA VÔ HẠN
+PuName/0_pickup_key_infinityD	Khi có chìa khóa này, bạn mở được mọi thứ miễn phí. Hết hạn khi kết thúc màn hiện tại.
+PuName/0_gear_dmg	BÁNH RĂNG CÔNG NGHỆ - 1
+PuName/0_gear_dmgD	Tăng nhẹ sát thương súng.
+PuName/0_gear_range	BÁNH RĂNG CÔNG NGHỆ - 2
+PuName/0_gear_rangeD	Tăng nhẹ tầm bắn của súng.
+PuName/0_gear_rpm	BÁNH RĂNG CÔNG NGHỆ - 3
+PuName/0_gear_rpmD	Tăng nhẹ tốc độ bắn của súng.
+PuName/0_gear_level	BÁNH RĂNG CÔNG NGHỆ - 4
+PuName/0_gear_levelD	Tăng nhẹ cấp độ súng.
+PuName/0_ticket_chaos	VÉ HỖN LOẠN
+PuName/0_ticket_chaosD	Tôi thích thức dậy vào buổi sáng mà không biết điều gì sẽ xảy ra, mình sẽ gặp ai, rồi sẽ trôi dạt đến đâu.
+PuName/0_ticket_chest	VÉ-1
+PuName/0_ticket_chestD	Đừng sợ mơ lớn hơn một chút.
+PuName/0_ticket_game	VÉ-2
+PuName/0_ticket_gameD	Chỉ làm không chơi khiến Jack thành cậu bé nhàm chán.
+PuName/0_ticket_trade	VÉ-3
+PuName/0_ticket_tradeD	Đầu óc tôi hơn hẳn mọi người!
+PuName/0_ticket_egg	VÉ-4
+PuName/0_ticket_eggD	Chính thời gian bạn dành cho bông hồng của mình làm nó trở nên quan trọng.
+PuName/0_ticket_choice	VÉ-5
+PuName/0_ticket_choiceD	Con đường này đã được đặt trước mặt bạn. Lựa chọn là của riêng bạn.
+PuName/0_ticket_bettery	VÉ-6
+PuName/0_ticket_betteryD	Tôi đã chiếm được vị trí cao!
+PuName/1_weapon_0_anna	HẢI ÂU
+PuName/1_weapon_0_annaD	Chờ khoảnh khắc của bạn để bùng ra khỏi những đám mây.
+PuName/1_weapon_0_david	ỐNG THÉP
+PuName/1_weapon_0_davidD	Mạnh, cứng, là thép.
+PuName/1_weapon_0_james1	BỌ CẠP ĐỎ
+PuName/1_weapon_0_james1D	Tung một đòn chí mạng ở cự ly gần.
+PuName/1_weapon_0_james2	ƯNG ĐEN
+PuName/1_weapon_0_james2D	Đòn chính xác từ xa.
+PuName/1_weapon_0_james3	SƯ TỬ THÉP
+PuName/1_weapon_0_james3D	Tiếng gầm dữ dội từ sâu trong Rừng Thép.
+PuName/1_weapon_0_kanon	LỬA HỒNG
+PuName/1_weapon_0_kanonD	Một linh hồn cháy trong xao động.
+PuName/1_weapon_0_lucas	GẤU XÁM
+PuName/1_weapon_0_lucasD	Người bạn chân thật nhất mãi mãi.
+PuName/1_weapon_0_matt	GIAI ĐIỆU
+PuName/1_weapon_0_mattD	Trông bình thường, nhưng giấu một bí mật.
+PuName/1_weapon_0_ming	TÊ GIÁC
+PuName/1_weapon_0_mingD	Quà của Serena.
+PuName/1_weapon_0_ray	ORION
+PuName/1_weapon_0_rayD	Tất cả những khoảnh khắc ấy sẽ lạc mất theo thời gian...
+PuName/1_weapon_0_wade	BÓNG TỐI
+PuName/1_weapon_0_wadeD	Những chữ nhỏ khắc trên đó viết: Thứ Tư.
+PuName/1_weapon_0_zack	CHIM HOÀNG YẾN
+PuName/1_weapon_0_zackD	Món đồ cổ chế tác tinh xảo với những ký tự khắc đẹp đẽ.
+PuName/1_weapon_bomb_1	PHÁN XÉT
+PuName/1_weapon_bomb_1D	Công lý sẽ giáng xuống sau 3...2... 
+PuName/1_weapon_coin_1	GỢN SÓNG VÀNG
+PuName/1_weapon_coin_1D	Một lời nói dối vô hại. [Bị động] Khi đạn trúng xu, xu có thể nhân đôi hoặc biến mất. [Chủ động] Thả xu ngẫu nhiên.
+PuName/1_weapon_coin_1_1	JIMMY
+PuName/1_weapon_coin_1_1D	Xương cá vương vãi khắp nơi. [Bị động] Khi đạn trúng xu, xu có thể nhân đôi hoặc biến mất. [Chủ động] Thả xu ngẫu nhiên.
+PuName/1_weapon_coin_2	TINH VÂN
+PuName/1_weapon_coin_2D	Có thể bạn sẽ bắn ra tia laser. [Chủ động] Thả vật nhặt ngẫu nhiên. Tốn một ít xu.
+PuName/1_weapon_coin_2_1	CẦU VỒNG
+PuName/1_weapon_coin_2_1D	Tô màu thế giới! [Chủ động] Thả vật nhặt ngẫu nhiên. Tốn một ít xu.
+PuName/1_weapon_coin_3	ĐỊNH MỆNH
+PuName/1_weapon_coin_3D	Tùy bạn... hoặc tùy số phận. [Chủ động] Đổi lại các thông số của súng.
+PuName/1_weapon_defense_1	VŨ CÔNG ÁNH SÁNG
+PuName/1_weapon_defense_1D	Nhảy múa trên chiến trường. [Bị động] Vũ khí này gây sát thương cận chiến. [Chủ động] Bất tử trong thời gian ngắn.
+PuName/1_weapon_defense_2	KẺ MANG LINH HỒN
+PuName/1_weapon_defense_2D	Giải phóng tiềm năng của bạn! [Bị động] Vũ khí này gây sát thương cận chiến. [Chủ động] Bất tử trong thời gian ngắn.
+PuName/1_weapon_defense_4	SẤM SÉT
+PuName/1_weapon_defense_4D	ROCK AND ROLL! [Bị động] Vũ khí này gây sát thương cận chiến lên kẻ địch!
+PuName/1_weapon_defense_5	TIA TỬ THẦN
+PuName/1_weapon_defense_5D	Ánh nhìn từ Vực Thẳm… [Chủ động] Dùng một quả bom để xóa mọi viên đạn.
+PuName/1_weapon_dmg_1_1	HÀNH KHÁCH
+PuName/1_weapon_dmg_1_1D	Chúc vui vẻ! [Chủ động] Gây sát thương cho mọi kẻ địch trong phòng.
+PuName/1_weapon_drop_1	KHÚC RU
+PuName/1_weapon_drop_1D	Ngủ ngon, ngủ say. [Bị động] Đạn của bạn nhặt được mọi thứ trừ vũ khí.
+PuName/1_weapon_drop_2	SẮC MÀU THỨ 8
+PuName/1_weapon_drop_2D	Vũ khí bí mật của pháp sư. [Chủ động] Thả một vật nhặt ngẫu nhiên.
+PuName/1_weapon_drop_3	CÁ CÒ
+PuName/1_weapon_drop_3D	Nó có một giấc mơ…. [Chủ động] Bạn có thể câu cá ở các vũng nước.
+PuName/1_weapon_drop_re_1	SÚNG NHỰA
+PuName/1_weapon_drop_re_1D	Chúc vui vẻ! [Chủ động] Làm mới mọi rương đang đóng.
+PuName/1_weapon_drop_re_2	SÚNG NHỰA
+PuName/1_weapon_drop_re_2D	Chúc vui vẻ! [Chủ động] Làm mới mọi vật phẩm và vật nhặt.
+PuName/1_weapon_drop_re_3	SÚNG NHỰA
+PuName/1_weapon_drop_re_3D	Chúc vui vẻ! [Chủ động] Làm mới mọi vật phẩm thành vật nhặt.
+PuName/1_weapon_egg_1	KHÚC RU
+PuName/1_weapon_egg_1D	Ngủ ngon, ngủ say. [Chủ động] Nhận một quả trứng bạc.
+PuName/1_weapon_egg_1_1	NẠN ĐÓI
+PuName/1_weapon_egg_1_1D	Đối mặt nỗi sợ của bạn! [Chủ động] Nhận một quả trứng bạc.
+PuName/1_weapon_egg_2	CÁ CÒ
+PuName/1_weapon_egg_2D	Nó có một giấc mơ….[Chủ động] Nhận một quả trứng.
+PuName/1_weapon_egg_2_1	TIẾNG ỒN
+PuName/1_weapon_egg_2_1D	Lý tưởng của ngày xưa. [Chủ động] Nhận một quả trứng.
+PuName/1_weapon_egg_3	CẦU VỒNG
+PuName/1_weapon_egg_3D	Tô màu thế giới! [Bị động] Trứng sẽ không bao giờ nở.
+PuName/1_weapon_explo_1	QUÁI THÚ KHỔNG LỒ
+PuName/1_weapon_explo_1D	Chắc bạn sẽ thích món này! Nhưng dùng... cẩn thận nhé.
+PuName/1_weapon_explo_2	LỬA BĂNG
+PuName/1_weapon_explo_2D	Sợ hãi và run rẩy! Nạp lực và ném một quả bom băng.
+PuName/1_weapon_explo_3	MẮT DIỀU HÂU
+PuName/1_weapon_explo_3D	Tôi đang theo dõi bạn! [Bị động+Chủ động] Kẻ địch trúng súng này sẽ bị đánh dấu. Bạn có thể kích nổ chúng.
+PuName/1_weapon_explo_4	QUẠ ĐEN
+PuName/1_weapon_explo_4D	Tiếng thì thầm trong bóng tối… [Chủ động] Tự kích nổ chính mình!
+PuName/1_weapon_explo_5	RỒNG ĐỎ
+PuName/1_weapon_explo_5D	Vũ khí tối thượng… Hủy diệt tất cả!!
+PuName/1_weapon_heart_1	LÍNH GÁC
+PuName/1_weapon_heart_1D	Hy sinh hiệu năng để thêm module bám đuổi. [Bị động+Chủ động] Tim có thể được cất giữ và ném ra.
+PuName/1_weapon_heart_2	CHIM YẾN
+PuName/1_weapon_heart_2D	Nhắm mắt lại. [Chủ động] Tốn tim để nhận xu.
+PuName/1_weapon_heart_2_1	XOÁY LỐC
+PuName/1_weapon_heart_2_1D	Vì danh dự, vì Atlantis! [Chủ động] Tốn tim để nhận xu.
+PuName/1_weapon_heart_3	NỤ HÔN LỬA
+PuName/1_weapon_heart_3D	Bạn chẳng biết gì cả. [Bị động] Càng nhiều tim, bạn càng bắn được nhiều đạn.
+PuName/1_weapon_key_1	SÚNG CHÌA KHÓA
+PuName/1_weapon_key_1D	Sau khi nạp lại, bắn ra một chiếc chìa khóa vàng. Nó mở được mọi ổ khóa.
+PuName/1_weapon_key_2	PHÁN XÉT
+PuName/1_weapon_key_2D	Công lý sẽ giáng xuống sau 3...2... [Chủ động] Thả một chìa khóa.
+PuName/1_weapon_key_3	TRĂNG BẠC
+PuName/1_weapon_key_3D	Một vũ khí bí ẩn không thể tả nổi. [Chủ động] Mở mọi ổ khóa.
+PuName/1_weapon_key_3_1	VŨ CÔNG ÁNH SÁNG
+PuName/1_weapon_key_3_1D	Nhảy múa trên chiến trường. [Bị động] Vũ khí này gây sát thương cận chiến. [Chủ động] Mở mọi ổ khóa.
+PuName/1_weapon_key_4	SAO BĂNG
+PuName/1_weapon_key_4D	Nước mắt từ thiên đường. [Chủ động] Bạn có thể mở khóa bằng vụ nổ.
+PuName/1_weapon_kill_1	SÓI HOANG
+PuName/1_weapon_kill_1D	Thêm máu nữa! [Bị động] Mỗi lần hạ một kẻ địch, sát thương của vũ khí này tăng lên. Khi bạn bị thương, nó trở về trạng thái ban đầu.
+PuName/1_weapon_kill_2	SAM VÀNG
+PuName/1_weapon_kill_2D	Sức mạnh quan trọng hơn độ chính xác. [Chủ động] Thả xu ngẫu nhiên.
+PuName/1_weapon_kill_4	NGƯỜI HỘ VỆ
+PuName/1_weapon_kill_4D	Ngủ ngon, ngủ say. [Bị động] Mỗi lần hạ một kẻ địch, bạn có cơ hội nhận tinh linh hộ vệ.
+PuName/1_weapon_kill_5	KẺ HỦY DIỆT
+PuName/1_weapon_kill_5D	Tiếng thét từ địa ngục. [Bị động] Mỗi lần hạ một kẻ địch, bạn có cơ hội nhận tinh linh giận dữ.
+PuName/1_weapon_mana_1	CÁO TRẮNG
+PuName/1_weapon_mana_1D	Quyến rũ và nguy hiểm. [Chủ động] Bắn ra một quả cầu năng lượng.
+PuName/1_weapon_mana_2	SẮC MÀU THỨ 8
+PuName/1_weapon_mana_2D	Vũ khí bí mật của pháp sư. [Bị động] Thêm một ô pha lê khi vũ khí được nâng cấp.
+PuName/1_weapon_mana_3	BỤI SAO
+PuName/1_weapon_mana_3D	Một ánh sáng ấm áp lóe lên.
+PuName/1_weapon_mana_4	SỨ GIẢ
+PuName/1_weapon_mana_4D	Gửi trao lãng mạn vĩnh cửu. [Bị động] Khi đạn trúng pha lê, pha lê sẽ phát nổ. [Chủ động] Thả một pha lê.
+PuName/1_weapon_mana_5	SẤM SÉT
+PuName/1_weapon_mana_5D	ROCK AND ROLL! [Bị động] Âm nhạc của bạn gây sát thương cận chiến lên kẻ địch! [Chủ động] Nâng cấp vĩnh viễn cấp súng.
+PuName/1_weapon_num_1	SAO BĂNG
+PuName/1_weapon_num_1D	Nước mắt từ thiên đường.
+PuName/1_weapon_num_5	SÚNG HƠI
+PuName/1_weapon_num_5D	Nhẹ đến mức như không tồn tại. [Chủ động] Giảm tốc độ rơi của bạn.
+PuName/1_weapon_op_1	TIA TỬ THẦN
+PuName/1_weapon_op_1D	Ánh nhìn từ Vực Thẳm… [Chủ động] Chớp nhoáng một đoạn ngắn về phía trước.
+PuName/1_weapon_op_2	VŨ CÔNG ÁNH SÁNG
+PuName/1_weapon_op_2D	Giải phóng tiềm năng của bạn. [Bị động] Vũ khí này gây sát thương cận chiến. [Chủ động] Bay tự do.
+PuName/1_weapon_op_3	BÓNG MA
+PuName/1_weapon_op_3D	Mọi thứ đang... chậm... lạiiii… [Chủ động] Làm chậm thời gian.
+PuName/1_weapon_op_5	LÒ RÈN
+PuName/1_weapon_op_5D	Kiên nhẫn cũng là một vũ khí. [Chủ động] Bạn có thể nâng một cái hộp hoặc thùng!
+PuName/1_weapon_op_6	TRĂNG BẠC
+PuName/1_weapon_op_6D	Vũ khí bí ẩn từ chiều không gian khác. [Chủ động] Rơi xuống đất, làm vỡ mọi hòn đá bên dưới bạn.
+PuName/1_weapon_op_7	BÀI CA NIỀM VUI
+PuName/1_weapon_op_7D	Điều quan trọng nhất đời người là được vui. [Chủ động] Bay tự do.
+PuName/1_weapon_pet_1	THẦN CHẾT
+PuName/1_weapon_pet_2	AN HỒN CA
+PuName/1_weapon_pet_3	MA TRẬN
+PuName/1_weapon_pet_4	BÀI CA NIỀM VUI
+PuName/1_weapon_pet_4D	Điều quan trọng nhất đời là được vui. [Chủ động] Ấp trứng ngay lập tức.
+PuName/1_weapon_room_1	SONG SINH
+PuName/1_weapon_room_1D	Kỹ thuật vướng víu lượng tử. [Chủ động] Tăng sát thương vũ khí trong phòng hiện tại.
+PuName/1_weapon_room_1_1	CHIM YẾN
+PuName/1_weapon_room_1_1D	Nhắm mắt lại. [Chủ động] Tăng sát thương vũ khí trong phòng hiện tại.
+PuName/1_weapon_room_2	LÍNH GÁC
+PuName/1_weapon_room_2D	Hy sinh hiệu suất để gắn mô-đun bám mục tiêu. [Chủ động] Tăng tốc độ bắn trong phòng hiện tại.
+PuName/1_weapon_room_2_1	NẠN ĐÓI
+PuName/1_weapon_room_2_1D	Đối mặt với nỗi sợ. [Chủ động] Tăng tốc độ bắn trong phòng hiện tại.
+PuName/1_weapon_room_3	KẺ NỔI LOẠN
+PuName/1_weapon_room_3D	Lắng nghe tiếng gọi của con tim. [Chủ động] Nâng cấp vũ khí trong phòng hiện tại.
+PuName/1_weapon_room_3_1	SỨ GIẢ
+PuName/1_weapon_room_3_1D	Trao gửi mối tình vĩnh cửu. [Chủ động] Nâng cấp vũ khí trong phòng hiện tại.
+PuName/1_weapon_rpm_1	SAO BÙNG NỔ
+PuName/1_weapon_rpm_1D	Kết tinh của công nghệ tương lai
+PuName/1_weapon_rpm_2	GÓA PHỤ ĐEN
+PuName/1_weapon_rpm_2D	Nín thở. [Chủ động] Lăn về phía trước một đoạn ngắn.
+PuName/1_weapon_rpm_3	KHẨU BLASTER
+PuName/1_weapon_rpm_3D	Kiên nhẫn nào, tiểu tử... Nạp trước khi bắn để có một phát bắn đáng chờ đợi.
+PuName/1_weapon_terr_2	NẠN ĐÓI
+PuName/1_weapon_terr_2D	Đối mặt với nỗi sợ. [Chủ động] Triệu hồi một thùng gỗ.
+PuName/1_weapon_terr_3	MÙA HÈ
+PuName/1_weapon_terr_3D	Lại thêm một kẻ ngã xuống. [Chủ động] Triệu hồi một hộp gỗ.
+PuName/1_weapon_terr_4	TIẾNG ỒN
+PuName/1_weapon_terr_4D	Lý tưởng của quá khứ. [Chủ động] Triệu hồi một cái thang.
+PuName/1_weapon_terr_5	BÀI CA NIỀM VUI
+PuName/1_weapon_terr_5D	Điều quan trọng nhất đời là được vui. [Chủ động] Bạn có thể bay trong phòng hiện tại.
+PuName/1_weapon_terr_5_1	TERRY
+PuName/1_weapon_terr_5_1D	Xương cá vương vãi khắp nơi. [Chủ động] Bạn có thể bay trong phòng hiện tại.
+PuName/2_power_a_back	XÀ PHÒNG VUI VẺ
+PuName/2_power_a_backD	[VẬT PHẨM CHỦ ĐỘNG] Lùi về sau một đoạn ngắn. Miễn phí.
+PuName/2_power_a_blink	LƯỠNG TÍNH SÓNG-HẠT
+PuName/2_power_a_blinkD	[Vật phẩm chủ động] Chớp nhoáng về phía trước một đoạn ngắn. Miễn phí.
+PuName/2_power_a_buy_egg	TRỨNG TRÀ
+PuName/2_power_a_buy_eggD	[Vật phẩm chủ động] Tốn 25 xu để nhận một quả trứng.
+PuName/2_power_a_doublegun	BẬT LỬA
+PuName/2_power_a_doublegunD	[Vật phẩm chủ động] Cho phép mang hai khẩu súng và đổi qua lại giữa chúng. Miễn phí.
+PuName/2_power_a_eggtodamage	BỮA SÁNG YÊU THƯƠNG
+PuName/2_power_a_eggtodamageD	[VẬT PHẨM CHỦ ĐỘNG] Hiến tế một quả trứng để gây sát thương cho mọi kẻ địch trong phòng.
+PuName/2_power_a_glide	DẤU SÁCH LÔNG VŨ
+PuName/2_power_a_glideD	[Vật phẩm chủ động] Giảm tốc độ rơi. Miễn phí.
+PuName/2_power_a_jetpack	BÌNH CHỮA CHÁY
+PuName/2_power_a_jetpackD	[Vật phẩm chủ động] Khiêu vũ giữa không trung. Miễn phí.
+PuName/2_power_a_lift	RAU MUỐNG HỘP
+PuName/2_power_a_liftD	[Vật phẩm chủ động] Bạn đủ khỏe để nhấc hộp hoặc thùng! Miễn phí.
+PuName/2_power_a_melee	DAO CHIẾN ĐẤU
+PuName/2_power_a_meleeD	[Vật phẩm chủ động] Tung đòn cận chiến. Miễn phí.
+PuName/2_power_a_roll	CUỘN LEN
+PuName/2_power_a_rollD	[Vật phẩm chủ động] Lăn về phía trước một đoạn ngắn. Miễn phí.
+PuName/2_power_a_smash	NƯỚC TĂNG LỰC
+PuName/2_power_a_smashD	[Vật phẩm chủ động] Đổ sụp xuống đất, gây sát thương va chạm. Miễn phí.
+PuName/2_power_a_unlock	CHÌA GOBLIN
+PuName/2_power_a_unlockD	[Vật phẩm chủ động] Bạn có thể dùng công cụ này thay chìa khóa, nhưng nó sẽ phát nổ. Miễn phí.
+PuName/2_power_blank_bomb	BÚA PHÁN XỬ
+PuName/2_power_blank_bombD	[Vật phẩm chủ động] Trật tự! Xóa mọi viên đạn và gây sát thương cho mọi kẻ địch trong phòng. Tốn 1 bom và 1 pha lê.
+PuName/2_power_damage	THƠ DỞ TỆ
+PuName/2_power_damageD	[Vật phẩm chủ động] Gây sát thương cho mọi kẻ địch trong phòng. Tốn 2 pha lê. (Cấp vũ khí càng cao, sát thương càng lớn.)
+PuName/2_power_dmg_invinci	SILMARIL
+PuName/2_power_dmg_invinciD	[Vật phẩm chủ động] Ánh sáng thuần khiết bao quanh bạn! Miễn nhiễm sát thương trong thời gian ngắn. Tốn 2 pha lê.
+PuName/2_power_drop_bomb	TIẾP TẾ DỰ PHÒNG
+PuName/2_power_drop_bombD	[Vật phẩm chủ động] Nhận một quả bom ngẫu nhiên. Tốn 3 pha lê.
+PuName/2_power_drop_coin	CUỘN GIẢ KIM
+PuName/2_power_drop_coinD	[Vật phẩm chủ động] Thả vài đồng xu ngẫu nhiên. Tốn 2 pha lê.
+PuName/2_power_drop_key	CHƯƠNG TRÌNH VIRUS
+PuName/2_power_drop_keyD	[Vật phẩm chủ động] Nhận một chìa khóa. Tốn 3 pha lê.
+PuName/2_power_drop_random_item	HỘP SÔ CÔ LA
+PuName/2_power_drop_random_itemD	[Vật phẩm chủ động] Nhận một vật nhặt ngẫu nhiên. Tốn 2 pha lê.
+PuName/2_power_egg_born	BÓNG ĐÈN
+PuName/2_power_egg_bornD	[Vật phẩm chủ động] Ấp trứng ngay lập tức. Tốn 2 pha lê.
+PuName/2_power_egg_damage	SỪNG LỚN
+PuName/2_power_egg_damageD	[Vật phẩm chủ động] Hiến tế trứng để gây sát thương cho mọi kẻ địch trong phòng. Càng nhiều trứng, sát thương càng lớn. Tốn 5 pha lê.
+PuName/2_power_fireball_mana	SÁCH HUYỀN BÍ
+PuName/2_power_fireball_manaD	[Vật phẩm chủ động] Bắn một quả cầu năng lượng mạnh. Nếu kẻ địch bị cầu năng lượng tiêu diệt, nó sẽ rơi pha lê. Tốn 1 pha lê.
+PuName/2_power_fishing	CẦN CÂU
+PuName/2_power_fishingD	[Vật phẩm chủ động] Tìm một cái ao, ngả lưng và thư giãn. Lưu ý: Bạn phải tìm được một cái ao.
+PuName/2_power_gain_heart	PIZZA GIAO TẬN NƠI
+PuName/2_power_gain_heartD	[Vật phẩm chủ động] Nhận nửa trái tim. Tốn 3 pha lê.
+PuName/2_power_gain_shield	SẠC DỰ PHÒNG
+PuName/2_power_gain_shieldD	[Vật phẩm chủ động] Nhận nửa pha lê giáp. Tốn 3 pha lê.
+PuName/2_power_gamble	THẺ CÀO
+PuName/2_power_gambleD	[Vật phẩm chủ động] Thả vài vật nhặt ngẫu nhiên. Tốn 1 pha lê và 20 xu.
+PuName/2_power_get_barrel	NGỰA GỖ
+PuName/2_power_get_barrelD	[Vật phẩm chủ động] Triệu hồi một thùng gỗ. Tốn 2 pha lê.
+PuName/2_power_get_box	CỪU GỖ
+PuName/2_power_get_boxD	[Vật phẩm chủ động] Triệu hồi một hộp gỗ. Tốn 1 pha lê.
+PuName/2_power_get_ladder	BÒ GỖ
+PuName/2_power_get_ladderD	[Vật phẩm chủ động] Triệu hồi một cái thang. Tốn 2 pha lê.
+PuName/2_power_golden_egg	THÚ ẢO
+PuName/2_power_golden_eggD	[Vật phẩm chủ động] Nhận một quả trứng bạc không bao giờ nở. Số tối đa bằng cấp súng của bạn. Tốn 3 pha lê.
+PuName/2_power_gun_reroll	CHIP VÀNG
+PuName/2_power_gun_rerollD	[Vật phẩm chủ động] Thử vận may! Đổi ngẫu nhiên thuộc tính của vũ khí này. Tốn 1 pha lê và 10 xu.
+PuName/2_power_gun_up	HỘP ĐỒ NGHỀ QUÂN SỰ
+PuName/2_power_gun_upD	[Vật phẩm chủ động] Nâng cấp vĩnh viễn cấp vũ khí của bạn. Tốn 5 pha lê và 50 xu.
+PuName/2_power_heart2coin	SỔ CÁI QUỶ
+PuName/2_power_heart2coinD	[Vật phẩm chủ động] Thả xu ngẫu nhiên. Tốn 2 pha lê và nửa trái tim.
+PuName/2_power_invinci	KIM CƯƠNG ÁNH SÁNG
+PuName/2_power_invinciD	[Vật phẩm chủ động] Ánh sáng thuần khiết bao quanh bạn! Miễn nhiễm sát thương trong thời gian ngắn. Tốn 2 pha lê.
+PuName/2_power_mark_mana_explo	BÚP BÊ VOODOO
+PuName/2_power_mark_mana_exploD	[Vật phẩm chủ động] Kích nổ mọi kẻ địch bị đánh dấu. Tốn 1 pha lê.
+PuName/2_power_pet_evolve	BÌNH SỮA EM BÉ
+PuName/2_power_pet_evolveD	[Vật phẩm chủ động] Nâng cấp ngay một thú cưng ngẫu nhiên. Tốn 3 pha lê.
+PuName/2_power_pet_kill	CÒI TẬN THẾ
+PuName/2_power_pet_killD	[Vật phẩm chủ động] Hiến tế thú cưng cuối cùng để gây sát thương cho mọi kẻ địch trong phòng và hồi nửa trái tim.
+PuName/2_power_place_mana	BÔNG TAI PHÙ THỦY
+PuName/2_power_place_manaD	[Vật phẩm chủ động] Thả một viên pha lê. Tốn 2 pha lê.
+PuName/2_power_refesh_chest	XÚC XẮC GỖ
+PuName/2_power_refesh_chestD	[Vật phẩm chủ động] Làm mới mọi rương đang đóng trong phòng hiện tại. Tốn 2 pha lê.
+PuName/2_power_refesh_drop	XÚC XẮC NHỰA
+PuName/2_power_refesh_dropD	[Vật phẩm chủ động] Làm mới mọi vật nhặt trong phòng hiện tại. Tốn 2 pha lê.
+PuName/2_power_refesh_item	XÚC XẮC VÀNG
+PuName/2_power_refesh_itemD	[VẬT PHẨM CHỦ ĐỘNG] Làm mới mọi vật phẩm và vật nhặt trong phòng hiện tại. Tốn 5 pha lê.
+PuName/2_power_refesh_itemtocoin	KHỐI VÀNG
+PuName/2_power_refesh_itemtocoinD	[VẬT PHẨM CHỦ ĐỘNG] Đổi mọi vật phẩm trong phòng hiện tại thành xu. Tốn 2 pha lê.
+PuName/2_power_refesh_itemtodrop	MẠT CHƯỢC
+PuName/2_power_refesh_itemtodropD	[Vật phẩm chủ động] Đổi mọi vật phẩm trong phòng hiện tại thành vật nhặt ngẫu nhiên. Tốn 3 pha lê.
+PuName/2_power_room_damageUP	CỜ CHIẾN TRẬN
+PuName/2_power_room_damageUPD	[Vật phẩm chủ động] Tăng sát thương súng trong phòng hiện tại. Tốn 2 pha lê.
+PuName/2_power_room_fly	BÓNG BAY SINH NHẬT
+PuName/2_power_room_flyD	[Vật phẩm chủ động] Nhận một quả bóng bay giúp bạn bay trong phòng hiện tại. Tốn 3 pha lê.
+PuName/2_power_room_gunUP	ĐÒN VÀNG
+PuName/2_power_room_gunUPD	[Vật phẩm chủ động] Nâng cấp súng khi bạn ở trong phòng này. Tốn 2 pha lê.
+PuName/2_power_room_rpmUP	ADRENALINE
+PuName/2_power_room_rpmUPD	[Vật phẩm chủ động] Tăng tốc độ bắn trong phòng hiện tại. Tốn 2 pha lê.
+PuName/2_power_self_explo	CÔNG THỨC SAI
+PuName/2_power_self_exploD	[Vật phẩm chủ động] Tự kích nổ! Tốn nửa trái tim và 1 pha lê.
+PuName/2_power_show_icon	QUẢ CẦU PHA LÊ
+PuName/2_power_show_iconD	[Vật phẩm chủ động] Đánh dấu mọi bí mật của tầng này lên bản đồ. Tốn 2 pha lê.
+PuName/2_power_show_map	BẢN THIẾT KẾ
+PuName/2_power_show_mapD	[Vật phẩm chủ động] Hiện mọi phòng của tầng này trên bản đồ. Tốn 2 pha lê.
+PuName/2_power_stack_coin	LÌ XÌ
+PuName/2_power_stack_coinD	[Vật phẩm chủ động]  Khi quái vật chết, bạn nhận một phong bì, dùng để đổi lấy xu theo số phong bì đang có. (Cấp vũ khí càng cao, càng nhận được nhiều phong bì.) Tốn 1 pha lê.
+PuName/2_power_store_a_sprite	BÌNH ĐỎ THẪM
+PuName/2_power_store_a_spriteD	[Vật phẩm chủ động] Chứa các tinh linh giận dữ và thả ra sau khi dùng. (Cấp vũ khí càng cao, sức chứa càng lớn.) 
+PuName/2_power_store_g_sprite	BÌNH NHẠT
+PuName/2_power_store_g_spriteD	[Vật phẩm chủ động] Chứa các tinh linh hộ vệ và thả ra sau khi dùng. (Cấp vũ khí càng cao, sức chứa càng lớn.) 
+PuName/2_power_store_heart	HỘP CƠM TRƯA
+PuName/2_power_store_heartD	[Vật phẩm chủ động] Chứa tim và thả ra sau khi dùng. Tốn 1 pha lê. (Cấp vũ khí càng cao, sức chứa càng lớn.)
+PuName/2_power_timeslow	ĐỒNG HỒ BẤM GIỜ
+PuName/2_power_timeslowD	[Vật phẩm chủ động] Làm chậm thời gian. Miễn phí.
+PuName/2_power_unlock	ĐÈN THẦN KỲ DIỆU
+PuName/2_power_unlockD	[Vật phẩm chủ động] Mở mọi rương và cửa bị khóa trong phòng này. Tốn 3 pha lê.
+PuName/3_item_all_01	MẶT NẠ CẤM
+PuName/3_item_all_01D	Bạn được thăng chức! Tăng chỉ số ở mọi mặt.
+PuName/3_item_blue_01	NGƯỜI MÁY
+PuName/3_item_blue_01D	Giảm ô tim và thêm pha lê giáp. Đồng thời tăng sát thương vũ khí.
+PuName/3_item_blue_02	HỆ THẦN KINH 6.0
+PuName/3_item_blue_02D	Tăng sát thương vũ khí và tốc độ di chuyển. Quên cừu đi, bạn cứ mơ về kỳ lân... 
+PuName/3_item_blue_03	TRÁI TIM ĐẠI DƯƠNG
+PuName/3_item_blue_03D	Sức mạnh của tình yêu! Thêm pha lê giáp. Tăng sát thương vũ khí.
+PuName/3_item_blue_04	CÔNG NGHỆ TƯƠNG LAI
+PuName/3_item_blue_04D	Kính bảo vệ mắt thời trang, kèm nhiều lợi ích. Thêm pha lê giáp và tăng tốc độ bắn.
+PuName/3_item_blue_05	KHIÊN VỮNG CHẮC
+PuName/3_item_blue_05D	Bạn chưa bao giờ thấy mạnh hơn. Hay ưa nhìn hơn. Thêm pha lê giáp. Một số đòn tấn công sẽ không gây sát thương cho bạn.
+PuName/3_item_blue_06	KHỐI NĂNG LƯỢNG
+PuName/3_item_blue_06D	Mỗi lần kích hoạt Đá Cổng, có cơ hội nhận một pha lê giáp.
+PuName/3_item_blue_07	HY VỌNG CUỐI CÙNG
+PuName/3_item_blue_07D	Bạn chiến đấu vì nhân loại! Sau mỗi trận, bạn có thể nhận thêm pha lê giáp.
+PuName/3_item_blue_08	LÕI LƯỢNG TỬ
+PuName/3_item_blue_08D	Tăng sát thương súng và thêm pha lê giáp. Một nguồn sức mạnh phi thường. Bạn không biết nó vận hành thế nào. Dây giật chăng?
+PuName/3_item_mana_01	MŨ TĂNG NHÂN
+PuName/3_item_mana_01D	Thêm một ô tim và một ô pha lê. Che nắng mưa khỏi mặt để bạn tập trung thiền.
+PuName/3_item_mana_02	TẤM LIỆM
+PuName/3_item_mana_02D	Thêm một ô pha lê. Bạn có thể nhận pha lê sau khi hạ kẻ địch.
+PuName/3_item_mana_03	MUỖNG CONG
+PuName/3_item_mana_03D	98%...99%... Thêm một ô pha lê và tăng sát thương súng.
+PuName/3_item_mana_04	KHĂN XẾP PERSIA
+PuName/3_item_mana_04D	Viên ngọc đẹp trên chiếc khăn xếp này có tác dụng như nhiều ô pha lê.
+PuName/3_item_mana_05	MẶT NẠ NGHI LỄ
+PuName/3_item_mana_05D	Thêm một ô pha lê. Bạn có thể hồi tim khi dùng một lượng pha lê nhất định.
+PuName/3_item_mana_06	MẶT NẠ BÍ ẨN
+PuName/3_item_mana_06D	Chiếc mặt nạ pha lê xa hoa. Dùng được như một ô pha lê và thêm pha lê giáp, vì chẳng ai muốn đánh nó.
+PuName/3_item_move_01	LỊCH TAN CHẢY
+PuName/3_item_move_01D	Thời gian chỉ là khái niệm vô nghĩa của người phàm. Giờ bạn đã hiểu, và tốc độ di chuyển tăng lên.
+PuName/3_item_move_02	CAM ĐỘT BIẾN
+PuName/3_item_move_02D	Quả cam này sẽ khiến bạn SIÊU mạnh. Tăng tốc độ di chuyển và sát thương vũ khí.
+PuName/3_item_move_03	SỪNG HOÀNG GIA
+PuName/3_item_move_03D	Tăng tốc độ di chuyển. Bạn sẽ thả thêm xu khi dùng chìa khóa.
+PuName/3_item_move_04	BÁNH MÌ TIÊN
+PuName/3_item_move_04D	Một miếng cắn đủ giúp bạn đi cả ngày. Tăng tốc độ di chuyển và hồi một trái tim.
+PuName/3_item_move_05	GIÀY CHẠY BỘ
+PuName/3_item_move_05D	Đôi giày thể thao xịn sẽ tăng tốc độ di chuyển. Phải chạy thật nhanh.
+PuName/3_item_move_06	MŨ BẢO HIỂM XE MÁY
+PuName/3_item_move_06D	Tăng tốc độ di chuyển, sát thương vũ khí và sát thương cận chiến.
+PuName/3_item_red_01	BÔNG CẢI XANH
+PuName/3_item_red_01D	Đồ ăn lành mạnh! Chứa nhiều loại vitamin! Thêm một ô tim.
+PuName/3_item_red_02	SÚP TIÊU
+PuName/3_item_red_02D	Cay xè mắt luôn! ...Sao ư, vì nó ngon quá chứ sao! Thêm một ô tim.
+PuName/3_item_red_03	SODA VŨ TRỤ
+PuName/3_item_red_03D	Cola nguyên tử, thức uống của thời đại vũ trụ! Thêm một ô tim và tăng nhẹ sát thương vũ khí.
+PuName/3_item_red_04	BBQ KHỔNG LỒ
+PuName/3_item_red_04D	Đổi IQ lấy SỨC MẠNH! Thêm một ô tim. Tăng sát thương vũ khí, nhưng giảm tốc độ bắn.
+PuName/3_item_red_05	KEM QUE TRÁI CÂY
+PuName/3_item_red_05D	Ăn kem que thì lúc nào cũng là mùa hè. Thêm một ô tim.
+PuName/3_item_red_06	SUSHI SASHIMI
+PuName/3_item_red_06D	Xin lỗi, tôi không nói tiếng Sushi. Thêm một ô tim.
+PuName/3_item_red_07	BIA KEM
+PuName/3_item_red_07D	Một loại bia chắc chắn không phải sinh tố sữa. Thêm một ô tim và một ô pha lê.
+PuName/3_item_red_08	BÁNH QUY DŨNG CẢM
+PuName/3_item_red_08D	B.A.D. (Dũng cảm và Ngon lành). Thêm pha lê giáp và một ô tim.
+PuName/3_item_red_09	PATÊ MÈO
+PuName/3_item_red_09D	Bạn nhận được vài món quà từ mèo. Đồng thời thêm một ô tim.
+PuName/3_item_red_10	BÒ TOBE
+PuName/3_item_red_10D	Món bò ngon nhất TỪ TRƯỚC TỚI NAY! Thêm một ô tim.
+PuName/3_item_red_11	BÌNH LINH HỒN
+PuName/3_item_red_11D	Bạn nghe thấy tiếng thì thầm trong chai... Thêm một ô tim và hồi một ít tim.
+PuName/3_item_red_12	BÁNH MÌ TRÁI ĐẤT
+PuName/3_item_red_12D	Một loại củ ăn được mà chỉ người Lùn biết. Thêm một ô tim.
+PuName/3_item_red_13	KẸO HỒ LÔ
+PuName/3_item_red_13D	Một xiên sơn tra bọc đường. Thêm một ô tim.
+PuName/4_item_damage_01	KÍNH VỆ SĨ
+PuName/4_item_damage_01D	Ngắm dễ hơn khi mắt không bị chói... Tăng sát thương vũ khí.
+PuName/4_item_damage_02	BÙA THÚ DỮ
+PuName/4_item_damage_02D	Sức mạnh và đam mê thuần túy, nhưng khó kiểm soát. Giảm tốc độ bắn nhưng tăng mạnh sát thương vũ khí.
+PuName/4_item_damage_03	SỪNG QUỶ
+PuName/4_item_damage_03D	Chúng giúp tăng sát thương vũ khí và sát thương cận chiến. Đừng lo về cơn thèm thịt bất chợt.
+PuName/4_item_damage_04	MÔ-ĐUN STARK
+PuName/4_item_damage_04D	Tăng sát thương vũ khí và tốc độ đạn. Stark Brilliance(TM). (Stark không chịu trách nhiệm nếu bạn mất tay chân)
+PuName/4_item_damage_05	HUÂN CHƯƠNG DANH DỰ
+PuName/4_item_damage_05D	Quan trọng là kỷ luật. Tăng tốc độ di chuyển và sát thương vũ khí.
+PuName/4_item_damage_06	XU HƯ VÔ
+PuName/4_item_damage_06D	Có một lỗ hổng trên thế giới... trong tâm hồn bạn. Tăng sát thương vũ khí và tốc độ bắn.
+PuName/4_item_damage_07	GIỌT ĐAU ĐỚN
+PuName/4_item_damage_07D	Vượt qua nỗi đau. Hãy để nó cho bạn sức mạnh. Tăng sát thương vũ khí và tốc độ bắn.
+PuName/4_item_damage_08	BÌNH RƯỢU DẸT
+PuName/4_item_damage_08D	Bắn một phát. Bắn phát nữa. Cứ thế lặp đi lặp lại. Tăng mạnh sát thương vũ khí.
+PuName/4_item_multibullet_01	BĂNG ĐẠN GARAND
+PuName/4_item_multibullet_01D	Quét sạch chúng. Thêm đạn mỗi phát bắn và tăng sát thương vũ khí.
+PuName/4_item_multibullet_02	HUY HIỆU CẢNH SÁT
+PuName/4_item_multibullet_02D	Họ có quyền giữ im lặng... Thêm đạn mỗi phát bắn và tăng tốc độ đạn.
+PuName/4_item_multibullet_03	BÀN CỜ VÂY
+PuName/4_item_multibullet_03D	Thắng là nhờ vị trí, thời điểm... và là người sống sót cuối cùng. Thêm đạn mỗi phát bắn và tăng tốc độ di chuyển.
+PuName/4_item_multibullet_04	NÁ CAO SU
+PuName/4_item_multibullet_04D	Kéo dây... Thở ra từ từ... Buông! BẬT! Thêm đạn mỗi phát bắn và tăng tầm bắn của vũ khí.\r\n
+PuName/4_item_multibullet_05	BĂNG PHIM
+PuName/4_item_multibullet_05D	Giờ bạn đã biết Gun Fu. Thêm đạn mỗi phát bắn và tăng tầm bắn của vũ khí.
+PuName/4_item_multibullet_06	MẶT NẠ LẠ
+PuName/4_item_multibullet_06D	Ai đó cản tôi lại với! Thêm đạn mỗi phát bắn và một pha lê giáp.
+PuName/4_item_range_01	PHI TIÊU HỒNG
+PuName/4_item_range_01D	Để đầu lông vũ đưa bạn tới chiến thắng. Tăng tầm bắn và tốc độ bắn.
+PuName/4_item_range_02	MÁY BAY GIẤY
+PuName/4_item_range_02D	Để nó đón gió... Tăng tầm bắn và sát thương vũ khí.
+PuName/4_item_range_03	CHIẾN DỊCH BÓNG TỐI
+PuName/4_item_range_03D	Chúng sẽ không bao giờ thấy bạn tới. Tăng tầm bắn và tốc độ di chuyển.
+PuName/4_item_range_04	ỐNG NGẮM
+PuName/4_item_range_04D	Tăng tầm bắn của vũ khí. Đồng thời tăng độ cao khi nhảy.
+PuName/4_item_rate_01	MẶT NẠ ĐIÊN
+PuName/4_item_rate_01D	Đây ĐÚNG là thứ điên rồ nhất bạn từng thấy. Tăng mạnh tốc độ bắn.
+PuName/4_item_rate_02	TAI NGHE E-SPORTS
+PuName/4_item_rate_02D	Cày cho giỏi vào. Tăng tốc độ bắn và tốc độ di chuyển.
+PuName/4_item_rate_03	CHONG CHÓNG GIẤY
+PuName/4_item_rate_03D	Thở ra khi bóp cò để đạn thêm lực. Tăng tốc độ bắn và sát thương vũ khí.
+PuName/4_item_rate_04	MÁY SẤY TÓC
+PuName/4_item_rate_04D	Để nó thổi đạn bay xa hơn, nhanh hơn. Tăng tầm bắn và tốc độ bắn.
+PuName/4_item_rate_05	ĐẦU ĐẠN KHOAN
+PuName/4_item_rate_05D	Cái này sẽ đau đấy... Tăng tốc độ bắn và sát thương vũ khí.
+PuName/4_item_rate_06	ESPRESSO
+PuName/4_item_rate_06D	Cảm nhận caffeine ngấm chưa? Đây là BULLET TIME. Tăng tốc độ bắn.
+PuName/4_item_upgrade_01	GIAO THỨC XANH
+PuName/4_item_upgrade_01D	Hãy để nó dẫn đường... Thêm pha lê giáp. Nâng cấp vũ khí.
+PuName/4_item_upgrade_02	CÔNG NGHỆ WADE
+PuName/4_item_upgrade_02D	Trông lắp khá dễ... Nâng cấp vũ khí. Tăng tốc độ bắn.
+PuName/4_item_upgrade_03	LƯỢT THÍCH CỦA VUA
+PuName/4_item_upgrade_03D	Bạn được Nhà Vua tán thành. Nâng cấp vũ khí. Tăng tốc độ đạn.
+PuName/4_item_upgrade_04	SIÊU LOGO
+PuName/4_item_upgrade_04D	Bạn đang ở đỉnh cao phong độ. Nâng cấp vũ khí. Tăng nhẹ độ cao khi nhảy và tốc độ di chuyển.
+PuName/4_item_upgrade_05	MIẾNG VÁ SEAL
+PuName/4_item_upgrade_05D	Bạn đã nỗ lực vì nó. Nâng cấp vũ khí. Tăng tốc độ di chuyển.
+PuName/4_item_upgrade_06	BÚA THỢ RÈN
+PuName/4_item_upgrade_06D	Keng. Keng. Keng. Nâng cấp vũ khí. Tăng sát thương vũ khí.
+PuName/4_item_upgrade_07	TÁO VÀNG
+PuName/4_item_upgrade_07D	Thánh vật của nền văn minh đầu tiên. Nâng cấp vũ khí. Tăng nhẹ tốc độ di chuyển.
+PuName/4_item_upgrade_08	KIM CƯƠNG SỨC MẠNH
+PuName/4_item_upgrade_08D	QUYỀN LỰC TUYỆT ĐỐI! Nâng cấp vũ khí, tăng cả sát thương cận chiến lẫn sát thương vũ khí.
+PuName/5_01_item_aura_elec	CUỘN TESLA
+PuName/5_01_item_aura_elecD	Một vòng sét sẽ bao quanh bạn và gây sát thương cho kẻ địch ở gần.
+PuName/5_01_item_fly_athena	CÁNH TRÍ TUỆ
+PuName/5_01_item_fly_athenaD	Giờ bạn bay được rồi! Tăng tốc độ di chuyển.
+PuName/5_01_item_fly_devil	CÁNH QUỶ
+PuName/5_01_item_fly_devilD	Hy sinh một chút, được nhiều thứ... Đổi một ô tim lấy khả năng bay.
+PuName/5_01_item_fly_god	THẦN TÍNH
+PuName/5_01_item_fly_godD	Linh hồn bạn căng tràn và chân bạn rời khỏi mặt đất... Tăng tốc độ di chuyển.
+PuName/5_01_item_fly_pega	NGỰA PEGASUS
+PuName/5_01_item_fly_pegaD	Bạn cảm thấy đôi cánh lông vũ mạnh mẽ sau lưng. Vỗ cánh và bay lên không!
+PuName/5_01_item_hero_sizeDOWN	NÓN XANH
+PuName/5_01_item_hero_sizeDOWND	Chiếc nón xanh này sẽ làm bạn nhỏ đi... Tức là bạn sẽ bé lại. Ngắm thế giới từ góc nhìn mới!
+PuName/5_01_item_hero_size_down	THUỐC TIÊN SA MẠC
+PuName/5_01_item_hero_size_downD	Một lọ thuốc lạ có ghi "Đừng Uống Tôi".
+PuName/5_01_item_hero_sizeUP	BÁNH SINH NHẬT
+PuName/5_01_item_hero_sizeUPD	Một chiếc bánh có ghi "CHÚC MỪNG SINH NHẬT". Bạn to hơn rồi! Đồng thời thêm hai ô tim.
+PuName/5_01_item_jump_attack	NÓN ĐỎ
+PuName/5_01_item_jump_attackD	Cú nhảy của bạn gây sát thương cho kẻ địch. Công chúa đâu rồi?
+PuName/5_01_item_jump_bomb	MÌN NGUY HIỂM
+PuName/5_01_item_jump_bombD	Mỗi lần nhảy, bạn để lại một quả mìn phía sau. Nghe điên rồ hay điên rồ TUYỆT VỜI?
+PuName/5_01_item_jump_shootdown	ĐIỆU NHẢY CHẾT CHÓC
+PuName/5_01_item_jump_shootdownD	Bạn sẽ bắn thêm đạn xuống phía dưới khi đang ở trên không.
+PuName/5_01_item_map_extra_golden	ĐUỐC VÀNG
+PuName/5_01_item_map_extra_goldenD	Ánh sáng thật ấm áp. Nhận thêm một phòng kho báu ở mỗi tầng mới. 
+PuName/5_01_item_map_eye	MẮT KHÔNG MI
+PuName/5_01_item_map_eyeD	Nó thấy ...... MỌI THỨ! Kể cả khát khao và nỗi sợ sâu thẳm của bạn.
+PuName/5_01_item_map_full	LA BÀN BẠC
+PuName/5_01_item_map_fullD	Hé lộ sự thật. Hiện mọi phòng trên bản đồ.
+PuName/5_01_item_map_icon_hidden	BẢN ĐỒ KHO BÁU
+PuName/5_01_item_map_icon_hiddenD	Đánh dấu mọi phòng ẩn trên bản đồ. Bạn thấy chữ ký mờ ở mặt sau - Thuyền trưởng Jack S....?
+PuName/5_01_item_map_icon_sp	RA-ĐA MINI
+PuName/5_01_item_map_icon_spD	BÍP. BÍP. BÍP. Đánh dấu mọi bí mật trên bản đồ.
+PuName/5_01_item_map_reveal	CUỐC CHIM NHỎ
+PuName/5_01_item_map_revealD	Một công cụ rất hữu ích. Hé lộ mọi phòng ẩn ở gần.
+PuName/5_01_item_revive_aegis	TIM BẤT TỬ
+PuName/5_01_item_revive_aegisD	Đây là chiếc cúp huyền thoại. Bạn có thể hồi sinh sau khi chết. (Chỉ dùng được một lần.)
+PuName/5_01_item_revive_coin	XU MẶT TRỜI
+PuName/5_01_item_revive_coinD	Bạn có thể hồi sinh sau khi chết, nhưng thấy hơi... khác lạ. (Chỉ dùng được một lần.)
+PuName/5_01_item_revive_fire	TIM LỬA
+PuName/5_01_item_revive_fireD	Bạn có thể hồi sinh sau khi chết, nhưng thấy... mệt mỏi. (Chỉ dùng được một lần.)
+PuName/5_01_item_revive_gamble	CƯỢC CỦA SCHRÖDINGER
+PuName/5_01_item_revive_gambleD	Bạn chết hay còn sống? Bạn sẽ không biết cho tới khi chết rồi tỉnh dậy... và có khả năng bạn sẽ tỉnh.
+PuName/5_01_item_wiki	MẮT TÂM
+PuName/5_01_item_wikiD	Bạn có thể xem trước mô tả vật phẩm mà không cần nhặt.
+PuName/5_02_item_hurt_doubleHeart	MEN TÌNH YÊU
+PuName/5_02_item_hurt_doubleHeartD	Tim sẽ biến thành hai tim mốc 3 giây sau khi rơi.
+PuName/5_03_item_hurt_defibrillator	MÁY SỐC TIM
+PuName/5_03_item_hurt_defibrillatorD	Hồi sinh người chơi nếu nhảy múa thành công sau khi chết.
+PuName/5_02_item_coin_bomb	BOM XU
+PuName/5_02_item_coin_bombD	Bạn nhận gấp ba số xu, nhưng xu sẽ phát nổ sau 3 giây nếu chưa nhặt. Thời gian là tiền bạc, đúng không?
+PuName/5_02_item_coin_damage	CHÚA TỂ LÍNH ĐÁNH THUÊ
+PuName/5_02_item_coin_damageD	Càng nhiều xu, vũ khí càng gây nhiều sát thương.
+PuName/5_02_item_coin_gs	TƯỢNG VÀNG
+PuName/5_02_item_coin_gsD	Bạn có cơ hội nhận một tinh linh hộ vệ khi dùng xu. Bạn không muốn hôn nó sao?
+PuName/5_02_item_coin_gun	BATTLE PASS
+PuName/5_02_item_coin_gunD	Nạp tiền để thắng! Càng nhiều xu, bạn càng bắn được nhiều đạn.
+PuName/5_02_item_coin_rpm	CHIM VÀNG
+PuName/5_02_item_coin_rpmD	Càng nhiều xu, bạn bắn càng nhanh.
+PuName/5_02_item_egg_instead_bomb	MỒI CÁ MẬP
+PuName/5_02_item_egg_instead_bombD	Bạn có thể dùng trứng thay bom khi hết bom.
+PuName/5_02_item_egg_instead_key	LON RỖNG
+PuName/5_02_item_egg_instead_keyD	Nếu không có chìa khóa, bạn có thể dùng trứng thay thế.
+PuName/5_02_item_heart_doublecure	ÁO CHOÀNG TỪ BI
+PuName/5_02_item_heart_doublecureD	Cầu cho tình yêu ở bên bạn. Gấp đôi lượng tim hồi phục.
+PuName/5_02_item_heart_full_damageUP	VƯƠNG MIỆN
+PuName/5_02_item_heart_full_damageUPD	Vũ khí gây nhiều sát thương hơn khi bạn đầy tim.
+PuName/5_02_item_heart_full_recover	ĐẬU THẦN
+PuName/5_02_item_heart_full_recoverD	Hạt đậu khó tin này sẽ hồi đầy tim và tăng tầm bắn của vũ khí.
+PuName/5_02_item_heart_less_damageUP	DÒNG DÕI SPARTA
+PuName/5_02_item_heart_less_damageUPD	Càng ít tim, vũ khí càng gây nhiều sát thương. SPARTA!!!
+PuName/5_02_item_heart_less_gunlevelUP	MÁU ĐIÊN CUỒNG
+PuName/5_02_item_heart_less_gunlevelUPD	Cơn thịnh nộ điều khiển cơ thể bạn. Càng ít tim, bạn bắn được càng nhiều đạn.
+PuName/5_02_item_heart_to_shield	LÒ PHẢN ỨNG HOWARD
+PuName/5_02_item_heart_to_shieldD	Tim sẽ bị thay bằng pha lê giáp khi rơi. Đấng tạo hóa đã chỉnh nhẹ quy luật của vũ trụ.
+PuName/5_02_item_key_dmg_up	ĐỒNG HỒ ĐẶC VỤ
+PuName/5_02_item_key_dmg_upD	Mỗi lần nhặt chìa khóa, sát thương vũ khí tăng lên. Mỗi lần dùng chìa khóa, sát thương vũ khí giảm xuống.
+PuName/5_02_item_key_instead_bomb	BÚT NO.7
+PuName/5_02_item_key_instead_bombD	Bạn có thể dùng chìa khóa thay bom khi hết bom.
+PuName/5_02_item_key_rpm_up	BÁNH RĂNG THÉP
+PuName/5_02_item_key_rpm_upD	Càng nhiều chìa khóa, vũ khí bắn càng nhanh.
+PuName/5_02_item_key_use_bomb	CHÌA KHÓA GỈ
+PuName/5_02_item_key_use_bombD	Mỗi lần dùng chìa khóa, có cơ hội bạn thả thêm một quả bom hoặc một quả bom tức thì.
+PuName/5_02_item_key_use_egg	MÓC GẤU
+PuName/5_02_item_key_use_eggD	Mỗi lần dùng chìa khóa, có cơ hội bạn thả thêm trứng.
+PuName/5_02_item_key_use_fs	VÒNG TAY QUỶ
+PuName/5_02_item_key_use_fsD	Mỗi lần dùng chìa khóa, bạn nhận một tinh linh giận dữ.
+PuName/5_02_item_key_use_heart	DÂY CHUYỀN TIM
+PuName/5_02_item_key_use_heartD	Mỗi lần dùng chìa khóa, có cơ hội bạn thả thêm tim.
+PuName/5_02_item_key_use_shell	HỘP TRANG SỨC
+PuName/5_02_item_key_use_shellD	Mỗi lần dùng chìa khóa, bạn nhận một lớp vỏ bảo vệ.
+PuName/5_02_item_key_use_shield	HỘP ĐEN
+PuName/5_02_item_key_use_shieldD	Mỗi lần dùng chìa khóa, có cơ hội bạn thả thêm pha lê giáp.
+PuName/5_02_item_mana_full_damageUP	XOÁY MA THUẬT
+PuName/5_02_item_mana_full_damageUPD	Vũ khí gây nhiều sát thương hơn khi các ô pha lê đầy. Bạn có một kế hoạch lớn.
+PuName/5_02_item_mana_less_damageUP	HUY CHƯƠNG MÈO
+PuName/5_02_item_mana_less_damageUPD	Bùa mặt mèo này rung nhẹ khi ở gần phép thuật. Càng ít pha lê, vũ khí càng gây nhiều sát thương.
+PuName/5_02_item_pick_coin_dropBomb	VÒNG TAY NGỌC LỤC BẢO
+PuName/5_02_item_pick_coin_dropBombD	Mỗi lần nhặt một đồng xu, có cơ hội bạn nhận thêm bom.
+PuName/5_02_item_pick_coin_dropHeart	BÔNG TAI RUBY
+PuName/5_02_item_pick_coin_dropHeartD	Mỗi lần nhặt một đồng xu, có cơ hội bạn nhận thêm tim.
+PuName/5_02_item_pick_coin_dropKey	GHIM CÀI BẠC
+PuName/5_02_item_pick_coin_dropKeyD	Mỗi lần nhặt một đồng xu, có cơ hội bạn nhận thêm chìa khóa.
+PuName/5_02_item_pick_coin_dropMana	DÂY CHUYỀN THẠCH ANH TÍM
+PuName/5_02_item_pick_coin_dropManaD	Mỗi lần nhặt một đồng xu, có cơ hội bạn nhận thêm pha lê.
+PuName/5_02_item_pick_coin_dropShield	NHẪN SAPPHIRE
+PuName/5_02_item_pick_coin_dropShieldD	Mỗi lần nhặt một đồng xu, có cơ hội bạn nhận thêm pha lê giáp.
+PuName/5_02_item_pick_damageUP	THẺ ĂN XIN
+PuName/5_02_item_pick_damageUPD	Khi ở trong phòng này, mỗi lần nhặt đồ, sát thương vũ khí của bạn tăng lên.
+PuName/5_02_item_pick_speedUP	HUY HIỆU ĐẠO TẶC
+PuName/5_02_item_pick_speedUPD	Khi ở trong phòng này, mỗi lần nhặt đồ, tốc độ di chuyển và độ cao khi nhảy của bạn tăng lên.
+PuName/5_02_item_res_99bomb	QUÀ CỦA YÊU TINH
+PuName/5_02_item_res_99bombD	Bạn nhận 99 bom!
+PuName/5_02_item_res_bomb	HÓA ĐƠN NGUY HIỂM
+PuName/5_02_item_res_bombD	Bạn nhận được một lô bom giao tận nơi.
+PuName/5_02_item_res_chest_to_curse	XU NGUYỀN RỦA
+PuName/5_02_item_res_chest_to_curseD	Biến mọi rương gỗ thành rương bị nguyền.
+PuName/5_02_item_res_coin_instead_key	THỢ KHÓA
+PuName/5_02_item_res_coin_instead_keyD	Nếu không có chìa khóa, bạn có thể dùng xu thay thế.
+PuName/5_02_item_res_coin250	PHÁT TÀI BẤT NGỜ
+PuName/5_02_item_res_coin250D	Nhận 250 xu. Đây là thứ bạn cần.
+PuName/5_02_item_res_coin999	VÉ SỐ
+PuName/5_02_item_res_coin999D	777 xu! Bạn thấy cực kỳ may mắn... và cô đơn.
+PuName/5_02_item_res_double_bomb	ÂM MƯU THUỐC SÚNG
+PuName/5_02_item_res_double_bombD	Mỗi lần nhặt một quả bom, bạn nhận thêm một quả.
+PuName/5_02_item_res_extra_coin	MÈO THẦN TÀI
+PuName/5_02_item_res_extra_coinD	Meo... Bạn nhận thêm tiền thưởng khi nhặt xu.
+PuName/5_02_item_res_extra_key	NÓN ẢO THUẬT GIA
+PuName/5_02_item_res_extra_keyD	Mỗi lần nhặt một chìa khóa, bạn nhận thêm một chiếc.
+PuName/5_02_item_res_heart_instead_key	CHÌA KHÓA TIM
+PuName/5_02_item_res_heart_instead_keyD	Nếu không có chìa khóa, bạn có thể dùng nửa trái tim thay thế.
+PuName/5_02_item_res_key99	CÔNG CỤ HACK
+PuName/5_02_item_res_key99D	Tôi lo được! Chìa khóa không còn là vấn đề.
+PuName/5_02_item_res_shop_halfprice	BLACK FRIDAY
+PuName/5_02_item_res_shop_halfpriceD	Đến giờ mua sắm rồi! Mọi thứ trong cửa hàng giảm nửa giá!
+PuName/5_02_item_res_shop_refesh	SON MÔI
+PuName/5_02_item_res_shop_refeshD	Đừng để dính vào răng nhé. Cửa hàng giờ sẽ được nhập hàng lại.
+PuName/5_02_item_shield_damageUPD	Đây là tương lai, và bạn là người mơ mộng lớn. Càng nhiều pha lê giáp, vũ khí càng gây nhiều sát thương.
+PuName/5_02_item_shield_frist	TIM SẮT
+PuName/5_02_item_shield_fristD	Bạn sẽ mất tim trước dù đang có pha lê giáp. Bạn dần chấp nhận sự thật này.
+PuName/5_02_item_shield_levelup	MŨ CHIẾN ĐẤU
+PuName/5_02_item_shield_levelupD	Càng nhiều pha lê giáp, vũ khí bắn càng nhiều đạn.
+PuName/5_02_item_shield_melee_dmgup	DAO CAO CẤP
+PuName/5_02_item_shield_melee_dmgupD	Càng nhiều pha lê giáp, bạn gây càng nhiều sát thương cận chiến.
+PuName/5_02_item_shield_rpmup	ĐỘNG CƠ SẤM SÉT
+PuName/5_02_item_shield_rpmupD	Càng nhiều pha lê giáp, bạn bắn càng nhanh.
+PuName/5_02_item_shield_to_coins	BỘ ĐỔI NĂNG LƯỢNG
+PuName/5_02_item_shield_to_coinsD	Mọi pha lê giáp bạn nhận sẽ biến thành xu.
+PuName/5_02_item_shield_zero_defend	TRỢ LÝ ẢO
+PuName/5_02_item_shield_zero_defendD	Khi mất một pha lê giáp, có cơ hội bạn nhận một tinh linh hộ vệ.
+PuName/5_02_item_shield_zero_jump	CỪU ĐIỆN
+PuName/5_02_item_shield_zero_jumpD	Android có mơ không? Khi có pha lê giáp, bạn có thể nhảy thêm một lần.
+PuName/5_03_item_defend_back	NÓN RÙA
+PuName/5_03_item_defend_backD	Có cơ hội bạn chặn được sát thương nhận từ phía sau.
+PuName/5_03_item_defend_bullet	CHẢO RÁN
+PuName/5_03_item_defend_bulletD	Có cơ hội bạn chặn được đạn bắn vào mình.
+PuName/5_03_item_defend_melee	MẶT NẠ KENDO
+PuName/5_03_item_defend_meleeD	Có cơ hội bạn chặn được sát thương cận chiến từ kẻ địch.
+PuName/5_03_item_defend_once_room	MŨ HÀNH TÂY
+PuName/5_03_item_defend_once_roomD	Mỗi phòng bạn nhận một lớp vỏ bảo vệ tạm thời.
+PuName/5_03_item_defend_trap	MŨ BẢO HỘ
+PuName/5_03_item_defend_trapD	Bạn không nhận sát thương từ môi trường.
+PuName/5_03_item_hurt_attack_gunlevel_up	MẶT NẠ VŨ ĐIỆU
+PuName/5_03_item_hurt_attack_gunlevel_upD	Nâng cấp súng nếu bạn bị thương khi ở trong phòng này.
+PuName/5_03_item_hurt_attack_speed_up	TRUYỆN ĐỎ THẪM
+PuName/5_03_item_hurt_attack_speed_upD	Tăng tốc độ bắn nếu bạn bị thương khi ở trong phòng này.
+PuName/5_03_item_hurt_damageUP	MẶT NẠ NỬA ĐÊM
+PuName/5_03_item_hurt_damageUPD	Thứ Sáu rồi! Tăng sát thương vũ khí khi bạn bị thương.
+PuName/5_03_item_hurt_drop_bomb	QUẦN LÓT KIM LOẠI
+PuName/5_03_item_hurt_drop_bombD	Cho chúng hối hận vì đã chạm vào bạn. Thả 6 quả bom an toàn khi bạn bị thương.
+PuName/5_03_item_hurt_drop_coin	RĂNG VÀNG
+PuName/5_03_item_hurt_drop_coinD	Ối. Hy vọng bạn thích ăn cháo. Thả xu khi bạn bị thương.
+PuName/5_03_item_hurt_drop_crystal	NÓN PHIỀN PHỨC
+PuName/5_03_item_hurt_drop_crystalD	Có cơ hội bạn thả thêm pha lê khi bị thương.
+PuName/5_03_item_hurt_drop_random_pickup	TÚI CHIỀU KHÔNG GIAN
+PuName/5_03_item_hurt_drop_random_pickupD	Có cơ hội bạn nhận đồ ngon ngẫu nhiên khi bị thương.
+PuName/5_03_item_hurt_drop_shield	GIÁP ROBOT
+PuName/5_03_item_hurt_drop_shieldD	Có cơ hội bạn thả thêm pha lê giáp khi bị thương.
+PuName/5_03_item_hurt_elec_ring	MŨ NĂNG LƯỢNG
+PuName/5_03_item_hurt_elec_ringD	Nếu bạn bị thương trong phòng này, một vòng sét sẽ bao quanh bạn và gây sát thương cho kẻ địch ở gần.
+PuName/5_03_item_hurt_explo_key	MẶT NẠ HÀN
+PuName/5_03_item_hurt_explo_keyD	Có cơ hội bạn thả thêm chìa khóa khi bị thương do vụ nổ.
+PuName/5_03_item_hurt_explosion	ĐẦU BÍ NGÔ
+PuName/5_03_item_hurt_explosionD	Khi bị thương, bạn sẽ phát nổ. Ai sống sót có thể rút ra bài học.
+PuName/5_03_item_hurt_fs	MẶT NẠ ÁC MỘNG
+PuName/5_03_item_hurt_fsD	Bạn sẽ nhận một tinh linh giận dữ khi bị thương.
+PuName/5_03_item_hurt_gain_mana	ĐŨA PHÉP
+PuName/5_03_item_hurt_gain_manaD	Bạn sẽ nhận pha lê khi bị thương.
+PuName/5_03_item_hurt_gain_shield	VỎ MA
+PuName/5_03_item_hurt_gain_shieldD	Có cơ hội bạn nhận pha lê giáp khi bị thương. Có những câu hỏi bạn không thể né tránh.
+PuName/5_03_item_hurt_get_item	NẤC CỤT
+PuName/5_03_item_hurt_get_itemD	Bạn sẽ nhận một vật phẩm ngẫu nhiên nếu bị thương 6 lần trong cùng một phòng.
+PuName/5_03_item_hurt_gs	ĐÈN KHỔNG MINH
+PuName/5_03_item_hurt_gsD	Bạn sẽ nhận một tinh linh hộ vệ khi bị thương.
+PuName/5_03_item_hurt_last_attack	MẶT TỐI
+PuName/5_03_item_hurt_last_attackD	Nếu chỉ còn nửa trái tim, bạn sẽ lập tức gây sát thương cho mọi kẻ địch.
+PuName/5_03_item_hurt_last_fly	CHUỒN CHUỒN TRE
+PuName/5_03_item_hurt_last_flyD	Nếu chỉ còn nửa trái tim, bạn sẽ có khả năng bay.
+PuName/5_03_item_hurt_last_stand	TRƯỜNG V.O.
+PuName/5_03_item_hurt_last_standD	Nếu chỉ còn nửa trái tim, bạn sẽ lập tức thả một pha lê giáp.
+PuName/5_03_item_hurt_only_half	CÁI KHĂN
+PuName/5_03_item_hurt_only_halfD	ĐỪNG HOẢNG! Bạn chỉ mất tối đa nửa pha lê giáp khi bị thương.
+PuName/5_03_item_hurt_only_half_1	ÁO BÓNG RỔ
+PuName/5_03_item_hurt_only_half_1D	MAMBA MÃI MÃI! Bạn chỉ mất tối đa nửa trái tim khi bị thương.
+PuName/5_03_item_hurt_zero_or_double	GIAO KÈO QUỶ
+PuName/5_03_item_hurt_zero_or_doubleD	Mỗi lần bị thương, có cơ hội bạn chịu gấp đôi sát thương... hoặc không chịu chút sát thương nào.
+PuName/5_03_item_immu_explo_0	BIG DADDY
+PuName/5_03_item_immu_explo_0D	Bạn miễn nhiễm với sát thương nổ do chính mình gây ra.
+PuName/5_03_item_immu_explo_get_heart	MẶT NẠ CUỒNG TÍN
+PuName/5_03_item_immu_explo_get_heartD	Có cơ hội bạn hồi tim khi bị thương do vụ nổ.
+PuName/5_03_item_touch_melee	VÒNG GAI
+PuName/5_03_item_touch_meleeD	Gây sát thương cận chiến cho kẻ địch chạm vào bạn.
+PuName/5_03_item_hurt_drop_fly	KÈN THIÊN THẦN
+PuName/5_03_item_hurt_drop_flyD	Vẫn còn cơ hội! Thả một Tim Bay và một Pha lê giáp Bay khi bạn bị thương.
+PuName/5_03_item_hurt_Sensates	ĐỒ ĂN CHÓ HẾT HẠN
+PuName/5_03_item_hurt_SensatesD	Chủ sao thú vậy. Kích hoạt hiệu ứng bị thương của người chơi khi thú cưng bị thương.
+PuName/5_03_item_hurt_genAngry	ĐỒNG HỒ CÁT ĐỎ
+PuName/5_03_item_hurt_genAngryD	Tạo một tinh linh giận dữ khi gần chết giữa trận.
+PuName/5_03_item_hurt_genGuard	ĐỒNG HỒ CÁT LAM
+PuName/5_03_item_hurt_genGuardD	Tạo một tinh linh hộ vệ khi gần chết giữa trận.
+PuName/5_03_item_hurt_thunder	ANTEN GỈ
+PuName/5_03_item_hurt_thunderD	Khi bước vào trận mà chưa đầy HP, tạo Sấm Sét bên cạnh bạn.
+PuName/5_03_item_hurt_crystal	CUỘN PHÉP PHÒNG THỦ
+PuName/5_03_item_hurt_crystalD	Pha lê sẽ xoay quanh bạn khi gần chết để chặn một viên đạn.
+PuName/5_03_item_hurt_Contra	TIẾP TẾ THẢ DÙ
+PuName/5_03_item_hurt_ContraD	Đôi khi có tiếp tế thả dù sau trận.
+PuName/5_04_item_attack_back_damageUP	LƯỠI BÓNG TỐI
+PuName/5_04_item_attack_back_damageUPD	Không gì là thật. Mọi thứ đều được phép. Gây thêm sát thương vũ khí khi tấn công từ phía sau.
+PuName/5_04_item_attack_continue_damageUP	NGƯỜI CHƠI SỐ KHÔNG SẴN SÀNG
+PuName/5_04_item_attack_continue_damageUPD	Đừng dừng lại! Càng đánh trúng nhiều kẻ địch liên tục, bạn gây càng nhiều sát thương vũ khí.
+PuName/5_04_item_jump_dmgUP	BĂNG GAME
+PuName/5_04_item_jump_dmgUPD	Càng nhảy nhiều, vũ khí của bạn gây càng nhiều sát thương.
+PuName/5_04_item_kill_bomb_bee	SÁCH QUỶ
+PuName/5_04_item_kill_bomb_beeD	Bạn sẽ nhận 1 tinh linh giận dữ mỗi lần hạ một kẻ địch bằng vụ nổ.
+PuName/5_04_item_kill_bomb_heart	MẶT NẠ CỔ ĐẠI
+PuName/5_04_item_kill_bomb_heartD	Có cơ hội bạn hồi tim mỗi lần hạ một kẻ địch bằng bom.
+PuName/5_04_item_kill_bomb_shield	MOD VÔ CƠ
+PuName/5_04_item_kill_bomb_shieldD	Mỗi lần hạ một kẻ địch, bạn có cơ hội rớt thêm pha lê giáp.
+PuName/5_04_item_kill_damgeUP	MŨ TỬ THẦN
+PuName/5_04_item_kill_damgeUPD	Mỗi lần hạ một kẻ địch trong phòng này, sát thương vũ khí của bạn tăng lên.
+PuName/5_04_item_kill_double_coin	DANH SÁCH TRUY NÃ
+PuName/5_04_item_kill_double_coinD	Hạ kẻ địch sẽ nhận gấp đôi xu.
+PuName/5_04_item_kill_get_bomb_count	GĂNG TAY BÙM
+PuName/5_04_item_kill_get_bomb_countD	Hạ đủ kẻ địch, bạn sẽ rớt thêm bom.
+PuName/5_04_item_kill_get_eggs_count	QUÀ LƯU NIỆM RỪNG MƯA
+PuName/5_04_item_kill_get_eggs_countD	Hạ đủ kẻ địch, bạn sẽ rớt thêm trứng.
+PuName/5_04_item_kill_get_key_count	TUA VÍT
+PuName/5_04_item_kill_get_key_countD	Hạ đủ kẻ địch, bạn sẽ rớt thêm chìa khóa.
+PuName/5_04_item_kill_get_shield_count	CHIP TIÊN TRI
+PuName/5_04_item_kill_get_shield_countD	Hạ đủ kẻ địch, bạn sẽ rớt thêm pha lê giáp.
+PuName/5_04_item_kill_player_explo	BÚP BÊ ĐẤT SÉT
+PuName/5_04_item_kill_player_exploD	Nghệ thuật là một vụ nổ! Hạ kẻ địch có cơ hội tạo ra một vụ nổ từ người bạn. 
+PuName/5_04_item_kill_player_shell	NƯỚC MẮT THIÊNG
+PuName/5_04_item_kill_player_shellD	Mỗi lần hạ một kẻ địch, bạn có cơ hội nhận một lớp vỏ bảo vệ.
+PuName/5_04_item_kill_recover_heart_chance	MẶT NẠ DỊCH HẠCH
+PuName/5_04_item_kill_recover_heart_chanceD	Mỗi lần hạ một kẻ địch, bạn có cơ hội hồi nửa tim.
+PuName/5_04_item_kill_recover_heart_count	TÍN ĐỒ CÁI CHẾT
+PuName/5_04_item_kill_recover_heart_countD	Hạ đủ kẻ địch, bạn sẽ rớt thêm tim.
+PuName/5_04_item_kill_recover_mana_count	DIỆT QUỶ
+PuName/5_04_item_kill_recover_mana_countD	Hạ đủ kẻ địch, bạn sẽ nhận được pha lê.
+PuName/5_04_item_kill_rpmUP	MẮT SẴN SÀNG NGẮM
+PuName/5_04_item_kill_rpmUPD	Mỗi lần hạ một kẻ địch trong phòng này, mắt bạn tinh hơn, tăng tốc độ bắn của vũ khí.
+PuName/5_04_item_kill_to_explo	VIRUS B
+PuName/5_04_item_kill_to_exploD	Mỗi lần hạ một kẻ địch, nó có cơ hội phát nổ.
+PuName/5_04_item_kill_weaponUP	VƯƠNG MIỆN ĐẠN
+PuName/5_04_item_kill_weaponUPD	Mỗi lần hạ một kẻ địch trong phòng này, số đạn của vũ khí tăng lên.
+PuName/5_04_item_weapon_air_damUP	HUÂN CHƯƠNG KHÔNG QUÂN
+PuName/5_04_item_weapon_air_damUPD	Tăng sát thương vũ khí khi bạn ở trên không.
+PuName/5_05_item_bullet_bighit_1of10	NHÌN ĐÊM
+PuName/5_05_item_bullet_bighit_1of10D	Cứ mười phát lại bắn một viên đạn đặc biệt, gây nhiều sát thương hơn cho kẻ địch.
+PuName/5_05_item_bullet_bighit_chance	HỒN SAMURAI
+PuName/5_05_item_bullet_bighit_chanceD	Bạn có cơ hội bắn ra một viên đạn lớn.
+PuName/5_05_item_bullet_chase	MẶT NẠ LÍNH
+PuName/5_05_item_bullet_chaseD	Ú òa! Thấy cưng rồi! Đạn của bạn có cơ hội bám theo kẻ địch.
+PuName/5_05_item_bullet_dis_explo	BẮP RANG
+PuName/5_05_item_bullet_dis_exploD	Mọi viên đạn của bạn sẽ nổ khi va chạm hoặc sau khi bay một đoạn. Thưởng thức màn trình diễn nhé.
+PuName/5_05_item_bullet_dis_fireworks	VƯƠNG MIỆN SẮC MÀU
+PuName/5_05_item_bullet_dis_fireworksD	Đạn của bạn có cơ hội tạo ra một chùm pháo hoa tuyệt đẹp.
+PuName/5_05_item_bullet_dis_platform	HẠT GIỐNG ĐÁ
+PuName/5_05_item_bullet_dis_platformD	Đạn của bạn sẽ tạo ra một bệ đứng trên tường.
+PuName/5_05_item_bullet_dis_spread_1	CHẬU HOA
+PuName/5_05_item_bullet_dis_spread_1D	Đạn của bạn có cơ hội tách thành nhiều viên. Màn trình diễn chết chóc tuyệt đẹp.
+PuName/5_05_item_bullet_dis_spread_2	BỘ PHÂN HẠCH
+PuName/5_05_item_bullet_dis_spread_2D	Đạn của bạn có cơ hội tách thành nhiều viên. Tránh xa vùng nguy hiểm.
+PuName/5_05_item_bullet_dis_spread_3	VỊ ANH ĐÀO
+PuName/5_05_item_bullet_dis_spread_3D	Đạn của bạn có cơ hội tách thành nhiều viên. Biết là hấp dẫn, nhưng đừng liếm viên nào nhé.
+PuName/5_05_item_bullet_reflect	GEL ĐÀN HỒI
+PuName/5_05_item_bullet_reflectD	Chiến thắng của khoa học! Đạn của bạn sẽ nảy ngẫu nhiên khi chạm tường.
+PuName/5_05_item_bullet_shield	BONG BÓNG ATLANTIS
+PuName/5_05_item_bullet_shieldD	Một số viên đạn của bạn có khiên để chặn đạn của kẻ địch.
+PuName/5_05_item_bullet_tag_electric	BIỂN BÁO NGUY HIỂM
+PuName/5_05_item_bullet_tag_electricD	Súng của bạn đầy điện! Mọi viên đạn giờ gây sát thương điện.
+PuName/5_05_item_bullet_tag_fire	ỚT CAY
+PuName/5_05_item_bullet_tag_fireD	Cho súng bốc cháy! Mọi viên đạn giờ gây sát thương lửa.
+PuName/5_05_item_bullet_tag_ice	HỆ THỐNG LÀM MÁT
+PuName/5_05_item_bullet_tag_iceD	Làm lạnh súng nào! Mọi viên đạn giờ gây sát thương băng.
+PuName/5_05_item_bullet_tag_poison	TÁO THỐI
+PuName/5_05_item_bullet_tag_poisonD	Độc của bạn chạy trong huyết quản chúng. Mọi viên đạn giờ gây sát thương độc.
+PuName/5_05_item_bullet_through_monster	TIA X
+PuName/5_05_item_bullet_through_monsterD	Đạn của bạn xuyên qua kẻ địch.
+PuName/5_05_item_bullet_through_wall	TIA GAMMA
+PuName/5_05_item_bullet_through_wallD	Giờ chẳng gì cản nổi bạn! Đạn của bạn xuyên được tường.
+PuName/5_05_item_sub_bouncy	BÓNG BÀN
+PuName/5_05_item_sub_bouncyD	Bạn có cơ hội bắn ra một viên đạn nảy.
+PuName/5_05_item_sub_chase	CÔNG NGHỆ ALIEN
+PuName/5_05_item_sub_chaseD	Bạn có cơ hội bắn ra một viên đạn tầm nhiệt.
+PuName/5_05_item_sub_laser_fast	LỰC LƯỢNG ĐẾ QUỐC
+PuName/5_05_item_sub_laser_fastD	Bạn có cơ hội bắn ra tia laser. Trúng hay không thì tính sau...
+PuName/5_05_item_sub_mouse	NÓN HỀ
+PuName/5_05_item_sub_mouseD	Bạn có cơ hội bắn ra một con chuột giả. Ai mà không sợ chứ?
+PuName/5_05_item_sub_reflect	GƯƠNG CẦM TAY
+PuName/5_05_item_sub_reflectD	Bạn có cơ hội bắn ra một viên đạn nảy ngược.
+PuName/5_05_item_sub_rocket	MOD TÊN LỬA
+PuName/5_05_item_sub_rocketD	Bạn có cơ hội bắn ra một quả tên lửa tầm nhiệt.
+PuName/5_05_item_sub_shotgun	TỔ ONG
+PuName/5_05_item_sub_shotgunD	Bạn có cơ hội bắn ra nhiều viên đạn.
+PuName/5_05_item_sub_tag_electric	PIN LITHIUM
+PuName/5_05_item_sub_tag_electricD	Bạn có cơ hội bắn ra một viên đạn điện.
+PuName/5_05_item_sub_tag_fire	SỐT TỨ XUYÊN
+PuName/5_05_item_sub_tag_fireD	Bạn có cơ hội bắn ra một viên đạn lửa.
+PuName/5_05_item_sub_tag_ice	QUẢ CẦU TUYẾT
+PuName/5_05_item_sub_tag_iceD	Bạn có cơ hội bắn ra một viên đạn băng.
+PuName/5_05_item_sub_tag_poison	MẶT NẠ PHÒNG ĐỘC
+PuName/5_05_item_sub_tag_poisonD	Bạn có cơ hội bắn ra một viên đạn độc.
+PuName/5_05_item_sub_tag_random	KẸO ĐẬU DẺO
+PuName/5_05_item_sub_tag_randomD	Bạn có cơ hội bắn ra đạn nguyên tố ngẫu nhiên.
+PuName/5_05_item_sub_through	ĐINH MA
+PuName/5_05_item_sub_throughD	Bạn có cơ hội bắn ra một viên đạn xuyên.
+PuName/5_06_item_melee_air_dmgUP	ĐƯỜNG DÂY NÓNG QUỶ
+PuName/5_06_item_melee_air_dmgUPD	Nhân đôi sát thương cận chiến khi bạn ở trên không.
+PuName/5_06_item_melee_box_coin	NẮM ĐẤM VÀNG
+PuName/5_06_item_melee_box_coinD	Mỗi lần dùng đòn cận chiến phá một cái hộp gỗ, bạn nhận 1 xu.
+PuName/5_06_item_melee_coin_dmgUP	SỌ VÀNG
+PuName/5_06_item_melee_coin_dmgUPD	Càng nhiều xu, sát thương cận chiến càng cao.
+PuName/5_06_item_melee_count_dmgUP	ĐÁ MÀI
+PuName/5_06_item_melee_count_dmgUPD	Khi ở trong phòng này, càng đánh cận chiến nhiều lần, sát thương càng cao.
+PuName/5_06_item_melee_death_explo	NỮ HOÀNG THỢ SĂN
+PuName/5_06_item_melee_death_exploD	Đòn cận chiến của bạn khiến kẻ địch phát nổ khi chết.
+PuName/5_06_item_melee_dmgUP	CÂY XÀ BENG
+PuName/5_06_item_melee_dmgUPD	Vũ khí yêu thích của bạn! Tăng sát thương cận chiến.
+PuName/5_06_item_melee_drop_instantbomb	BÚA CHIẾN
+PuName/5_06_item_melee_drop_instantbombD	Mỗi lần hạ kẻ địch bằng đòn cận chiến, có cơ hội rớt một quả mìn.
+PuName/5_06_item_melee_egg_dmgUP	GÀ NỔI ĐIÊN
+PuName/5_06_item_melee_egg_dmgUPD	Càng nhiều trứng, sát thương cận chiến càng cao.
+PuName/5_06_item_melee_egg_rangeUP	GẬY HOME RUN ĐỒ CHƠI
+PuName/5_06_item_melee_egg_rangeUPD	Càng nhiều trứng, tầm cận chiến càng xa.
+PuName/5_06_item_melee_elec	MJOLNIR
+PuName/5_06_item_melee_elecD	Đòn cận chiến gây sát thương điện.
+PuName/5_06_item_melee_fire	NẾN CỦA ERIC
+PuName/5_06_item_melee_fireD	Đòn cận chiến gây sát thương lửa.
+PuName/5_06_item_melee_gain_heart	BÙA ĐÓI
+PuName/5_06_item_melee_gain_heartD	Hạ đủ kẻ địch bằng cận chiến, bạn sẽ hồi nửa tim.
+PuName/5_06_item_melee_get_bomb	KHOAN ĐIỆN
+PuName/5_06_item_melee_get_bombD	Mỗi lần hạ kẻ địch bằng đòn cận chiến, bạn có cơ hội nhận một quả bom.
+PuName/5_06_item_melee_get_egg	DAO VÀ NĨA
+PuName/5_06_item_melee_get_eggD	Mỗi lần hạ kẻ địch bằng đòn cận chiến, có cơ hội nhận một quả trứng.
+PuName/5_06_item_melee_get_key	CỜ LÊ VŨ TRỤ
+PuName/5_06_item_melee_get_keyD	Mỗi lần hạ kẻ địch bằng đòn cận chiến, có cơ hội nhận một chìa khóa.
+PuName/5_06_item_melee_get_mana	KIẾM PHÁP SƯ
+PuName/5_06_item_melee_get_manaD	Mỗi lần hạ kẻ địch bằng đòn cận chiến, bạn có cơ hội nhận thêm pha lê.
+PuName/5_06_item_melee_get_moreCoin	CHUÔNG VÀNG
+PuName/5_06_item_melee_get_moreCoinD	Mỗi lần hạ kẻ địch bằng đòn cận chiến, bạn có cơ hội nhận thêm xu.
+PuName/5_06_item_melee_get_shield	LƯỠI ĐỘNG NĂNG
+PuName/5_06_item_melee_get_shieldD	Nhận pha lê giáp sau khi hạ kẻ địch bằng đòn cận chiến.
+PuName/5_06_item_melee_hurt_dmgUP	MŨ ĐẤU SĨ
+PuName/5_06_item_melee_hurt_dmgUPD	Tăng sát thương cận chiến mỗi lần bạn bị thương trong phòng hiện tại.
+PuName/5_06_item_melee_jump_dmgUP	BĂNG ĐÔ
+PuName/5_06_item_melee_jump_dmgUPD	Càng nhảy nhiều lần, sát thương cận chiến càng cao.
+PuName/5_06_item_melee_meleeRadius	THƯƠNG ĐỊNH MỆNH
+PuName/5_06_item_melee_meleeRadiusD	Đôi khi Số Phận chỉ muốn ai đó phải chết. Tăng tầm cận chiến.
+PuName/5_06_item_melee_onepunch	GĂNG TAY THƯỜNG
+PuName/5_06_item_melee_onepunchD	100 cái hít đất, 100 cái gập bụng, 10km mỗi ngày... sát thương cận chiến của bạn vọt lên trời!
+PuName/5_06_item_melee_triger	LƯỠI LÊ CƯA XÍCH
+PuName/5_06_item_melee_trigerD	Mỗi lần bắt đầu bắn, tự động tung một đòn cận chiến.
+PuName/5_07_item_bomb_bullet_bouncy	ẾCH SẮT
+PuName/5_07_item_bomb_bullet_bouncyD	Bắn ra 10 viên đạn nảy sau khi bom của bạn nổ.
+PuName/5_07_item_bomb_bullet_chase	ĐỒ CHƠI ALIEN
+PuName/5_07_item_bomb_bullet_chaseD	Bắn ra 10 viên đạn tầm nhiệt sau khi bom của bạn nổ.
+PuName/5_07_item_bomb_bullet_player	PHÁO GIẤY
+PuName/5_07_item_bomb_bullet_playerD	Bắn ra những viên đạn đầy màu sắc sau khi bom của bạn nổ.
+PuName/5_07_item_bomb_bullet_through	CHAI MA
+PuName/5_07_item_bomb_bullet_throughD	Bắn ra những viên đạn xuyên sau khi bom của bạn nổ.
+PuName/5_07_item_bomb_clear	BOM MẶT CƯỜI
+PuName/5_07_item_bomb_clearD	Bom của bạn sẽ xóa sạch đạn trong một vùng nhất định.
+PuName/5_07_item_bomb_drop	PHÁO
+PuName/5_07_item_bomb_dropD	Bom của bạn có cơ hội rớt vật phẩm nhặt sau khi nổ trong trận chiến.
+PuName/5_07_item_bomb_expand_cross	KÍP NỔ 5000
+PuName/5_07_item_bomb_expand_crossD	Vụ nổ của bạn tạo ra một cú nổ hình chữ X.
+PuName/5_07_item_bomb_expand_plus	KÍP NỔ 101
+PuName/5_07_item_bomb_expand_plusD	Vụ nổ của bạn tạo ra một cú nổ hình chữ thập.
+PuName/5_07_item_bomb_flame	BỎNG HÓA CHẤT
+PuName/5_07_item_bomb_flameD	Vụ nổ của bạn để lại một đợt lửa bùng cháy.
+PuName/5_07_item_bomb_flash	BOM CHỚP
+PuName/5_07_item_bomb_flashD	Sát thương của bom giảm, nhưng nó ảnh hưởng cả màn hình.
+PuName/5_07_item_bomb_mine	CỜ ĐỎ
+PuName/5_07_item_bomb_mineD	Thay vì ném bom, hãy đặt một quả mìn xuống đất.
+PuName/5_07_item_bomb_rangeUP	BA LÔ CÔNG BINH
+PuName/5_07_item_bomb_rangeUPD	Mọi vụ nổ của bạn đều to hơn, sáng hơn và đã hơn.
+PuName/5_07_item_bomb_spwan	CÔNG NGHỆ NANO
+PuName/5_07_item_bomb_spwanD	Sau khi nổ, bom sẽ tách thành nhiều quả bom nhỏ.
+PuName/5_07_item_bomb_unlock	KẾ HOẠCH B
+PuName/5_07_item_bomb_unlockD	Chìa khóa không phải đáp án duy nhất! Bạn có cơ hội mở rương hoặc cửa bằng vụ nổ.
+PuName/5_08_item_egg_allstone	MẶT NẠ PHÙ THỦY
+PuName/5_08_item_egg_allstoneD	Sau khi kích hoạt hết Đá Cổng, bạn sẽ nhận được một ít trứng.
+PuName/5_08_item_egg_break	HỘP DIÊM
+PuName/5_08_item_egg_breakD	Nếu trứng chạm vào đá, như cửa hoặc rương, cả hai sẽ nổ tung và biến mất.
+PuName/5_08_item_egg_cancel	ĐÁ VĨNH CỬU
+PuName/5_08_item_egg_cancelD	Bạn có thể tự hủy quá trình ấp trứng bằng cách nhấn [Phím Hủy].
+PuName/5_08_item_egg_damageUP	KEM VANI
+PuName/5_08_item_egg_damageUPD	Càng nhiều trứng, đạn của bạn càng gây nhiều sát thương.
+PuName/5_08_item_egg_defend	HẠT DẺ
+PuName/5_08_item_egg_defendD	Trứng của bạn có thể chặn đạn của kẻ địch.
+PuName/5_08_item_egg_double	TRỨNG HAI LÒNG ĐỎ
+PuName/5_08_item_egg_doubleD	Mỗi lần hai quả, yeah! Nhân đôi số trứng của bạn.
+PuName/5_08_item_egg_empty_bomb	LẬT ĐẬT
+PuName/5_08_item_egg_empty_bombD	Bạn sẽ rớt thêm một quả bom nếu ấp ra trứng rỗng.
+PuName/5_08_item_egg_empty_explo	RUM ĐEN
+PuName/5_08_item_egg_empty_exploD	Khi bạn dùng bom, trứng của bạn sẽ phát nổ.
+PuName/5_08_item_egg_empty_heart	BURGER GÀ
+PuName/5_08_item_egg_empty_heartD	Bạn sẽ rớt thêm tim nếu ấp ra trứng rỗng.
+PuName/5_08_item_egg_empty_key	KÍNH MỘT GỌNG
+PuName/5_08_item_egg_empty_keyD	Bạn sẽ rớt thêm một chìa khóa nếu ấp ra trứng rỗng.
+PuName/5_08_item_egg_empty_mana	KẸO NHO
+PuName/5_08_item_egg_empty_manaD	Bạn sẽ rớt thêm một pha lê nếu ấp ra trứng rỗng.
+PuName/5_08_item_egg_empty_shield	BÁNH VIỆT QUẤT
+PuName/5_08_item_egg_empty_shieldD	Bạn có cơ hội rớt thêm pha lê giáp nếu ấp ra trứng rỗng.
+PuName/5_08_item_egg_gunUP	DONUT
+PuName/5_08_item_egg_gunUPD	Càng nhiều trứng, bạn bắn ra càng nhiều đạn.
+PuName/5_08_item_egg_jumpMore	THẠCH CHANH
+PuName/5_08_item_egg_jumpMoreD	Càng nhiều trứng, bạn nhảy được càng nhiều lần.
+PuName/5_08_item_egg_nodeath	NGƯỜI BÁNH GỪNG
+PuName/5_08_item_egg_nodeathD	Nếu một đòn tấn công hạ gục bạn, bạn sẽ đổi một quả trứng lấy nửa tim.
+PuName/5_08_item_egg_rangeUP	BỘT PROTEIN
+PuName/5_08_item_egg_rangeUPD	Càng nhiều trứng, bạn bắn càng xa.
+PuName/5_08_item_egg_RPMUP	KẸO MÚT THỔ TINH
+PuName/5_08_item_egg_RPMUPD	Càng nhiều trứng, bạn bắn càng nhanh.
+PuName/5_08_item_egg_sp_random	HỘP SNACK
+PuName/5_08_item_egg_sp_randomD	Trứng sẽ ấp ra vật phẩm nhặt ngẫu nhiên thay vì thú cưng.
+PuName/5_08_item_egg_spike	PHÂN MÙ TẠT
+PuName/5_08_item_egg_spikeD	Trứng có thể gây sát thương chạm cho kẻ địch.
+PuName/5_09_item_pet_allUP	GẤU DẺO
+PuName/5_09_item_pet_allUPD	Yeah! Tăng sát thương từ mọi thú cưng của bạn.
+PuName/5_09_item_pet_damageUP	MŨ SƯ TỬ
+PuName/5_09_item_pet_damageUPD	Càng nhiều thú cưng, súng của bạn càng gây nhiều sát thương.
+PuName/5_09_item_pet_fullegg	KẸO BÔNG GÒN
+PuName/5_09_item_pet_fulleggD	Khi bạn đầy máu, trứng của bạn luôn ấp thành công.
+PuName/5_09_item_pet_gunUP	KẸO DÂU
+PuName/5_09_item_pet_gunUPD	Càng nhiều thú cưng, bạn bắn ra càng nhiều đạn.
+PuName/5_09_item_pet_jumpMore	KẸO CAO SU THỔI TỆ NHẤT
+PuName/5_09_item_pet_jumpMoreD	Càng nhiều thú cưng, bạn nhảy được càng nhiều lần.
+PuName/5_09_item_pet_rangeUP	KẸO BẮP
+PuName/5_09_item_pet_rangeUPD	Càng nhiều thú cưng, bạn bắn càng xa.
+PuName/5_09_item_pet_RPMUP	KẸO GẬY
+PuName/5_09_item_pet_RPMUPD	Càng nhiều thú cưng, bạn bắn càng nhanh.
+PuName/5_09_item_pet_upgrade_bomb	BÁNH QUY SÔ-CÔ-LA
+PuName/5_09_item_pet_upgrade_bombD	Mỗi lần thú cưng tiến hóa, bạn sẽ rớt một quả bom.
+PuName/5_09_item_pet_upgrade_coin	XU SÔ-CÔ-LA
+PuName/5_09_item_pet_upgrade_coinD	Mỗi lần thú cưng tiến hóa, bạn sẽ rớt xu.
+PuName/5_09_item_pet_upgrade_gazinMana	KẸO CỨNG PHA LÊ
+PuName/5_09_item_pet_upgrade_gazinManaD	Mỗi lần thú cưng tiến hóa, bạn sẽ rớt 2 pha lê.
+PuName/5_09_item_pet_upgrade_gift	KẸO CẦU VỒNG
+PuName/5_09_item_pet_upgrade_giftD	Mỗi lần thú cưng tiến hóa, bạn sẽ nhận một món quà.
+PuName/5_09_item_pet_upgrade_heart	TÁO BỌC ĐƯỜNG
+PuName/5_09_item_pet_upgrade_heartD	Mỗi lần thú cưng tiến hóa, bạn sẽ rớt nửa tim.
+PuName/5_09_item_pet_upgrade_key	KẸO NOUGAT
+PuName/5_09_item_pet_upgrade_keyD	Mỗi lần thú cưng tiến hóa, bạn sẽ rớt một chìa khóa.
+PuName/5_09_item_pet_upgrade_shield	KẸO BẠC HÀ CỨNG
+PuName/5_09_item_pet_upgrade_shieldD	Mỗi lần thú cưng tiến hóa, bạn có thể rớt nửa pha lê giáp.
+PuName/5_10_item_jump_defend	ĐẦU TRĂNG
+PuName/5_10_item_jump_defendD	Bạn miễn nhiễm sát thương chạm khi đang ở trên không.
+PuName/5_10_item_jump_dmgUP	BĂNG GAME
+PuName/5_10_item_jump_dmgUPD	Càng nhiều Dấu Nhảy, súng của bạn càng gây nhiều sát thương.
+PuName/5_10_item_jump_dropbomb	GIẢI KHOA HỌC
+PuName/5_10_item_jump_dropbombD	Kẻ địch sẽ phát nổ khi chạm vào bất kỳ Dấu Nhảy nào.
+PuName/5_10_item_jump_elc_ball	GIÀY SẤM CHỚP
+PuName/5_10_item_jump_elc_ballD	Dấu Nhảy sẽ tạo ra một vòng sét.
+PuName/5_10_item_jump_ghost	THUỐC TIÊN BÓNG TỐI
+PuName/5_10_item_jump_ghostD	Bạn miễn nhiễm sát thương chạm khi đang ở trên không.
+PuName/5_10_item_jump_music	ĐÈN DISCO
+PuName/5_10_item_jump_musicD	Dấu Nhảy sẽ triệu hồi nốt nhạc mỗi lần bạn tiếp đất.
+PuName/5_10_item_jump_pet_defend	MŨ CÚ MÈO
+PuName/5_10_item_jump_pet_defendD	Nhận thêm một quả trứng cho mỗi Dấu Nhảy, nhưng chúng biến mất khi bạn tiếp đất.
+PuName/5_10_item_jump_plat	WALKMAN
+PuName/5_10_item_jump_platD	Cố tiếp đất lên bàn đạp phép thuật mỗi lần nhảy. Combo càng cao, bạn càng thấy nhiều đạn hình nốt nhạc.
+PuName/5_10_item_jump_wave_block	LOA PHÓNG THANH
+PuName/5_10_item_jump_wave_blockD	Nhảy liên tục trên không, bạn có thể tạo ra một vụ nổ âm thanh, chặn đạn ngay giữa không trung.
+PuName/5_10_item_jump_wave_reflec	MICRO
+PuName/5_10_item_jump_wave_reflecD	Dấu Nhảy sẽ tạo ra một làn sóng dội ngược đạn của kẻ địch.
+PuName/5_10_item_jump_fireball	LÔNG HỒNG HẠC
+PuName/5_10_item_jump_fireballD	Dấu Nhảy sẽ bắn ra một quả cầu lửa khi trứng của bạn chạm vào.
+PuName/5_10_item_jumphigh_01	MẶT NẠ ANH HÙNG
+PuName/5_10_item_jumphigh_01D	Đây chính là sứ mệnh của bạn. Tăng độ cao nhảy và tốc độ di chuyển.
+PuName/5_10_item_jumphigh_02	MŨ PHI HÀNH GIA
+PuName/5_10_item_jumphigh_02D	Vươn tới vô cực... Tăng độ cao khi nhảy.
+PuName/5_10_item_jumptwice_01	ẾCH NGỐC
+PuName/5_10_item_jumptwice_01D	Không có ích thì bạn đã chẳng đeo chúng, và chúng cho bạn thêm một lần nhảy.
+PuName/5_10_item_jumptwice_02	TRANG PHỤC NINJA
+PuName/5_10_item_jumptwice_02D	Không ai kịp thấy bạn đến. Bạn có thêm một lần nhảy. Tăng sát thương cận chiến.
+PuName/5_10_item_jumptwice_03	CỜ CÁ CHÉP
+PuName/5_10_item_jumptwice_03D	Nó đón gió, giống hệt bạn! Bạn có thêm một lần nhảy.
+PuName/5_10_item_jumptwice_04	MŨ LỮ KHÁCH
+PuName/5_10_item_jumptwice_04D	Đi xa hơn bao giờ hết. Bạn có thêm một lần nhảy.
+PuName/5_10_item_jumptwice_05	NÓN CÓ CÁNH
+PuName/5_10_item_jumptwice_05D	Đôi cánh nhỏ dễ thương quá trời. Và chúng cho bạn thêm một lần nhảy.
+PuName/6_egg_normal	TRỨNG HUYỀN BÍ
+PuName/6_egg_normalD	Bên trong có gì?
+PuName/6_guard_billiards_1	BI TÁM
+PuName/6_guard_billiards_1D	Quả bi nhỏ này chặn đạn của kẻ địch.
+PuName/6_guard_dart_1	CHONG CHÓNG SẮT
+PuName/6_guard_dart_1D	Chong chóng nhỏ này gây sát thương cận chiến khi chạm kẻ địch. Khi chết: bạn nhận 3 tinh linh giận dữ.
+PuName/6_guard_lego_1	GẠCH XANH
+PuName/6_guard_lego_1D	Viên gạch nhỏ này chặn đạn của kẻ địch. Khi chết: bạn có cơ hội nhận thêm một Gạch Xanh.
+PuName/6_guard_seaweed_1	QUÁI VẬT BIỂN
+PuName/6_guard_seaweed_1D	Con quái nhỏ này gây sát thương cho kẻ địch chạm vào nó.
+PuName/6_guard_steelball_1	BI RUNG
+PuName/6_guard_steelball_1D	Quả cầu nhỏ này chặn được mọi loại đạn, và sẽ nổ sau khi chịu một số đòn nhất định. Khi chết: nó sẽ phát nổ.
+PuName/6_pet_adam_1	ADAM
+PuName/6_pet_adam_1D	Cậu ấy tự động bắn kẻ địch.
+PuName/6_pet_adam_2	ADAM II
+PuName/6_pet_adam_2D	Cậu ấy tự động bắn đạn đôi vào kẻ địch.
+PuName/6_pet_adam_3	ADAM III
+PuName/6_pet_adam_3D	Cậu ấy tự động bắn đạn ba vào kẻ địch. Khi chết: bắn 3 viên đạn lớn.
+PuName/6_pet_aline_1	BÉ ALIEN
+PuName/6_pet_aline_1D	Cậu ấy tự động bắn một viên đạn tầm nhiệt vào kẻ địch.
+PuName/6_pet_aline_2	BÉ ALIEN X
+PuName/6_pet_aline_2D	Cậu ấy tự động bắn hai viên đạn tầm nhiệt vào kẻ địch.
+PuName/6_pet_bear_1	GẤU CON
+PuName/6_pet_bear_1D	Cậu ấy tự động bắn một viên đạn nảy vào kẻ địch.
+PuName/6_pet_bear_2	PANDA CON
+PuName/6_pet_bear_2D	Cậu ấy tự động bắn hai viên đạn nảy vào kẻ địch.
+PuName/6_pet_cactus_1	BÉ XƯƠNG RỒNG
+PuName/6_pet_cactus_1D	Cô ấy gây sát thương cho bất kỳ ai cô chạm vào.
+PuName/6_pet_cactus_2	BÉ XƯƠNG RỒNG II
+PuName/6_pet_cactus_2D	Cô ấy gây sát thương cho bất kỳ ai cô chạm vào, và bắn đạn xuyên ngẫu nhiên.
+PuName/6_pet_cactus_3	BÉ XƯƠNG RỒNG III
+PuName/6_pet_cactus_3D	Cô ấy gây sát thương cho bất kỳ ai cô chạm vào, và bắn nhiều đạn xuyên hơn một cách ngẫu nhiên. Khi chết: bắn ra cực nhiều đạn xuyên.
+PuName/6_pet_firedevil_1	QUỶ LỬA
+PuName/6_pet_firedevil_1D	Cậu ấy bắn cầu lửa vào kẻ địch.
+PuName/6_pet_firedevil_2	QUỶ HỎA DIỆM
+PuName/6_pet_firedevil_2D	Cậu ấy bắn hai quả cầu lửa vào kẻ địch. Khi chết: bắn ra cực nhiều cầu lửa.
+PuName/6_pet_flower_1	HOA
+PuName/6_pet_flower_1D	Cô ấy tự động bắn đạn phân tách vào kẻ địch. Khi chết: gây sát thương cho mọi kẻ địch trong phòng.
+PuName/6_pet_ghost_1	BÉ MA
+PuName/6_pet_ghost_1D	Cô ấy tự động bắn đạn xuyên vào kẻ địch. Khi chết: bảo vệ bạn khỏi sát thương trong một lúc ngắn.
+PuName/6_pet_joker_1	JACK
+PuName/6_pet_joker_1D	Cậu ấy bắn đạn theo hướng ngẫu nhiên.
+PuName/6_pet_joker_2	JACK II
+PuName/6_pet_joker_2D	Cậu ấy ném bom theo hướng ngẫu nhiên.
+PuName/6_pet_joker_3	JACK III
+PuName/6_pet_joker_3D	Cậu ấy ném bom theo hướng ngẫu nhiên. Khi chết: ném 5 quả bom cùng lúc.
+PuName/6_pet_lpp	PETER
+PuName/6_pet_lppD	Một chú mèo tinh nghịch. Cậu ấy nhặt tim và mang cho bạn tim mốc. Khi chết: rớt số tim mốc ngẫu nhiên.
+PuName/6_pet_mummy_1	XÁC ƯỚP NHỎ
+PuName/6_pet_mummy_1D	Cậu ấy chặn được đạn của kẻ địch, và có thể bắn hai viên đạn khi bị tấn công.
+PuName/6_pet_mummy_2	XÁC ƯỚP NHỎ II
+PuName/6_pet_mummy_2D	Cậu ấy chặn được đạn của kẻ địch, và có thể bắn bốn viên đạn khi bị tấn công. Khi chết: rớt nửa tim.
+PuName/6_pet_mummy_3	XÁC ƯỚP NHỎ III
+PuName/6_pet_mummy_3D	Cậu ấy chặn được đạn của kẻ địch, và có thể bắn tám viên đạn khi bị tấn công. Khi chết: rớt một tim.
+PuName/6_pet_pick_coin_random_1	KẺ GOM
+PuName/6_pet_pick_coin_random_1D	Cậu ấy nhặt xu và có cơ hội cho bạn vật phẩm nhặt ngẫu nhiên. Khi chết: rớt xu ngẫu nhiên.
+PuName/6_pet_pick_heart_1	BÁC SĨ XANH
+PuName/6_pet_pick_heart_1D	Cậu ấy nhặt tim và có cơ hội cho bạn pha lê giáp. Khi chết: rớt pha lê giáp ngẫu nhiên.
+PuName/6_pet_snowboy_1	BÉ TUYẾT
+PuName/6_pet_snowboy_1D	Cậu ấy có thể ném một quả cầu tuyết làm đóng băng kẻ địch.
+PuName/6_pet_snowboy_2	ANH TUYẾT
+PuName/6_pet_snowboy_2D	Cậu ấy có thể ném hai quả cầu tuyết làm đóng băng kẻ địch. Khi chết: bắn ra cực nhiều cầu tuyết.
+PuName/6_pet_wukong_1	HÒN ĐÁ
+PuName/6_pet_wukong_1D	Tảng đá kỳ lạ này chặn được đạn của kẻ địch.
+PuName/6_pet_wukong_2	KHỈ HOANG
+PuName/6_pet_wukong_2D	Chú khỉ nhỏ này có thể bắn đạn vào kẻ địch.
+PuName/6_pet_wukong_3	NGỘ KHÔNG
+PuName/6_pet_wukong_3D	Hầu Vương trở lại rồi! Cậu ấy có thể tấn công kẻ địch bằng cây gậy huyền thoại.
+PuName/6_pet_zombie_1	EM GÁI ZOMBIE
+PuName/6_pet_zombie_1D	Cô ấy bắn đạn độc vào kẻ địch. Cô tách thành hai chị em zombie sau khi bị thương.
+PuName/6_pet_zombie_2	CHỊ GÁI ZOMBIE
+PuName/6_pet_zombie_HP1	EM GÁI ZOMBIE
+PuName/6_pet_zombie_HP1D	Cô ấy bắn đạn độc vào kẻ địch. Cô tách thành hai chị em zombie sau khi bị thương.
+PuName/6_pet_zombie_HP2	EM GÁI ZOMBIE
+PuName/6_pet_zombie_HP2D	Cô ấy bắn đạn độc vào kẻ địch. Cô tách thành hai chị em zombie sau khi bị thương.
+PuName/6_pet_zombie_HP3	EM GÁI ZOMBIE
+PuName/6_pet_zombie_HP3D	Cô ấy bắn đạn độc vào kẻ địch. Cô tách thành hai chị em zombie sau khi bị thương.
+PuName/6_pet_zombie_HP4	EM GÁI ZOMBIE
+PuName/6_pet_zombie_HP4D	Cô ấy bắn đạn độc vào kẻ địch. Cô tách thành hai chị em zombie sau khi bị thương.
+PuName/6_pet_idol_1	AARON
+PuName/6_pet_idol_1D	Cậu ấy bắn đạn âm nhạc vào kẻ địch. Khi chết: bắn ra 5 viên đạn âm nhạc.
+PuName/6_pet_stone_1	BROWN
+PuName/6_pet_stone_1D	Cậu ấy triệu hồi đá từ trên trời xuống tấn công kẻ địch.
+PuName/6_pet_chicken_1	NEYO
+PuName/6_pet_chicken_1D	Cậu ấy sẽ ấp một trong các quả trứng của bạn sau mỗi trận chiến, nhưng sẽ mất máu.
+PuName/6_pet_boxing_1	BATU
+PuName/6_pet_boxing_1D	Đầy tự tin! Cậu ấy chủ động tấn công những kẻ địch ở gần bạn.
+PuName/6_pet_emoji_1	MIKA
+PuName/6_pet_emoji_1D	Cậu ấy sẽ vui vẻ nếu không bị kẻ địch đánh trúng. Có cơ hội cậu ấy rớt vài món quà sau mỗi trận chiến.
+PuName/6_pet_rate_1	ẤM TRÀ GIẬN DỮ
+PuName/6_pet_rate_1D	Tăng tốc độ bắn của bạn khi cậu ấy đi theo bạn. Khi chết: tạm thời tăng mạnh tốc độ bắn.
+PuName/6_pet_range_1	KENDAMA VUI VẺ
+PuName/6_pet_range_1D	Tăng tầm bắn vũ khí của bạn khi cậu ấy đi theo bạn. Khi chết: tạm thời tăng mạnh tầm bắn vũ khí của bạn.
+PuName/6_pet_damage_1	NƯỚC HOA CHÍ MẠNG
+PuName/6_pet_damage_1D	Tăng sát thương vũ khí của bạn khi cô ấy đi theo bạn. Khi chết: tạm thời tăng mạnh sát thương vũ khí của bạn.
+PuName/6_pet_jumphigh_1	NẤM NHÁT
+PuName/6_pet_jumphigh_1D	Tăng độ cao nhảy của bạn khi cậu ấy đi theo bạn. Khi chết: tạm thời tăng mạnh độ cao nhảy của bạn.
+PuName/6_pet_upgrade_1	ĐẠN NO.7
+PuName/6_pet_upgrade_1D	Nâng cấp vũ khí của bạn khi cậu ấy đi theo bạn. Khi chết: tạm thời nâng cấp mạnh vũ khí của bạn.
+PuName/6_pet_heart_1	LY ẤM
+PuName/6_pet_heart_1D	Thêm một ô tim khi cô ấy đi theo bạn. Khi chết: rớt một tim.
+PuName/6_pet_bomber_1	KARSA
+PuName/6_pet_bomber_1D	Một cô nàng điên rồ chuyên ném bom lên đầu kẻ địch.
+PuName/6_pet_lance_1	YANO
+PuName/6_pet_lance_1D	Cô ấy ném giáo để tấn công kẻ địch.
+PuName/6_pet_laser_1	GES
+PuName/6_pet_laser_1D	Cậu ấy bắn tia laser để tấn công kẻ địch.
+PuName/6_pet_missile_1	NOD-8
+PuName/6_pet_missile_1D	Cậu ấy bắn tên lửa để bám theo kẻ địch.
+PuName/6_pet_pick_heart_baby	BÉ BÁC SĨ XANH
+PuName/6_pet_pick_heart_babyD	Khi chết: rơi pha lê ngẫu nhiên.
+PuName/6_pet_pick_coin_random_baby	BÉ KẺ GOM
+PuName/6_pet_pick_coin_random_babyD	Khi chết: rơi xu ngẫu nhiên.
+PuName/6_pet_lpp_baby	BÉ PETER
+PuName/6_pet_lpp_babyD	Khi chết: rớt số tim mốc ngẫu nhiên.
+PuName/6_pet_mixthreebaby	PHOTON
+PuName/6_pet_mixthreebabyD	Cậu ấy sẽ vui vẻ nếu không bị kẻ địch đánh trúng, và có một xác suất nhất định rớt vài món quà sau mỗi trận chiến.
+PuName/7_skill_david	CÁNH HOA TRẮNG
+PuName/7_skill_davidD	[Đặc tính] Amir có thể xem trước mô tả vật phẩm mà không cần nhặt. Cậu ấy sẽ mất một ô tim mỗi tầng, và sẽ bay khi hết ô tim.
+PuName/7_skill_david_1	THUỐC AN THẦN
+PuName/7_skill_david_1D	[Đặc tính] Amir có thể xem trước mô tả vật phẩm, nhưng mất một ô tim mỗi tầng. Khi hết ô tim, Amir có khả năng đổi lại vật phẩm và vũ khí. Cẩn thận, bạn sẽ bị thương. Dùng {[k:Passive]} để kích hoạt.
+PuName/7_skill_james	LÁ BÀI ĐA NĂNG
+PuName/7_skill_jamesD	[Đặc tính] James có thể mang hai khẩu súng và đổi qua lại bằng cách nhấn {[k:Passive]}.
+PuName/7_skill_james_1	THÙNG PHÁ SẢNH
+PuName/7_skill_james_1D	[Đặc tính] James có thể chỉnh sửa và kết hợp vũ khí, nhưng mỗi lần kết hợp, anh ấy sẽ chịu thêm sát thương khi trúng đòn. Dùng {[k:Passive]} để kết hợp vũ khí.
+PuName/7_skill_kanon	BÚP BÊ THỎ
+PuName/7_skill_kanonD	[Đặc tính] Saya có hai dạng chiến đấu khác nhau cho tấn công tầm xa và cận chiến. Dùng {[k:Passive]} để đổi vũ khí giữa súng và katana.
+PuName/7_skill_kanon_1	BÚP BÊ GẤU
+PuName/7_skill_kanon_1D	[Đặc tính] Saya có hai dạng chiến đấu khác nhau cho tấn công tầm xa và cận chiến. Sau khi chém trúng kẻ địch bằng katana, cô ấy có thể chém tiếp ngay trên không.
+PuName/7_skill_lucas	BẬT LỬA
+PuName/7_skill_lucasD	[Đặc tính] Lucas có thể đặt một quả mìn bất ổn, có cơ hội nổ ngay lập tức. Dùng {[k:Passive]} để đặt mìn.
+PuName/7_skill_lucas_1	THẺ BÀI QUÂN NHÂN
+PuName/7_skill_lucas_1D	[Đặc tính] Mỗi khi Lucas hạ kẻ địch bằng bom, anh ấy sẽ nhận lại 1~2 quả bom. Càng mang nhiều bom, sát thương vụ nổ càng cao.
+PuName/7_skill_matt	BĂNG GẠC
+PuName/7_skill_mattD	[Đặc tính] Matt có thể lăn về phía trước một đoạn ngắn. Dùng {[k:Passive]} để lăn.
+PuName/7_skill_matt_1	NHẬT THỰC
+PuName/7_skill_matt_1D	[Đặc tính] Matt có thể biến thành bóng neon. Nhấn {[k:Passive]} để dùng.
+PuName/7_skill_ming	QUÂN CỜ
+PuName/7_skill_mingD	[Đặc tính] Ming có thể xem trước kết quả ấp của quả trứng tiếp theo. Ngoài ra, bạn có thể dùng {[k:Cancel]} để tự hủy việc ấp trứng.
+PuName/7_skill_ming_1	SƠ CỨU
+PuName/7_skill_ming_1D	[Đặc tính] Ming có thể tiêu một tim để hồi sinh con thú cưng đã chết gần nhất. Nhấn {[k:Passive]} để dùng.
+PuName/7_skill_ray	HẠC GIẤY
+PuName/7_skill_rayD	[Đặc tính] R-6 chỉ dùng được pha lê giáp, vì anh ấy không thể có ô tim. Ngoài ra, anh ấy có thể xem trước mô tả vật phẩm mà không cần nhặt.
+PuName/7_skill_ray_1	CON QUAY
+PuName/7_skill_ray_1D	[Đặc tính] R-6 chỉ dùng được pha lê giáp. Khi sắp chết, nếu dọn sạch phòng chiến đấu mà không bị thương, anh ấy sẽ hồi một nửa pha lê giáp và nhận thêm một vật phẩm.
+PuName/7_skill_wade	MÁY ẢNH CŨ
+PuName/7_skill_wadeD	[Đặc tính] Dù ở đâu, Wade cũng luôn mang theo chiếc máy ảnh này, dù có vẻ nó đã hỏng.
+PuName/7_skill_wade_1	BÒ HỘP
+PuName/7_skill_wade_1D	[Đặc tính] Wade có thể nhấc một số vật thể lên. Nhấn {[k:Passive]} để dùng.
+PuName/7_skill_zack	MẶT DÂY AQUAMARINE
+PuName/7_skill_zackD	[Đặc tính] Zack có thể lao tới sau khi dồn sức, gây sát thương cận chiến cho kẻ địch cản đường. Giữ {[k:Passive]} để lao.
+PuName/7_skill_zack_1	MẶT DÂY QUỶ
+PuName/7_skill_zack_1D	[Đặc tính] Cú Lao Kiếm càng mạnh khi bạn đánh trúng kẻ địch liên tiếp, theo Bộ đếm Combo. Giữ {[k:Passive]} đúng lúc để tung Cú Lao Kiếm.
+PuName/7_skill_anna	DAO CHIẾN ĐẤU
+PuName/7_skill_annaD	[Đặc tính] Tung một đòn cận chiến. Không tốn gì.
+PuName/7_skill_anna_1	SỔ TAY
+PuName/7_skill_anna_1D	[Đặc tính] Sau khi Anna hạ Boss, sẽ rớt hai vật phẩm, nhưng cô ấy chỉ nhặt được một.
+PuName/7_item_badge_heart	HUY HIỆU SINH MỆNH
+PuName/7_item_badge_heartD	Tăng ô tim.
+PuName/7_item_badge_weapon	HUY HIỆU VŨ KHÍ
+PuName/7_item_badge_weaponD	Tăng cấp súng.
+PuName/7_item_badge_power	HUY HIỆU SỨC MẠNH
+PuName/7_item_badge_powerD	Tăng sát thương súng.
+PuName/7_item_badge_split	HUY HIỆU PHÂN HẠCH
+PuName/7_item_badge_splitD	Tăng số đạn.
+PuName/7_item_badge_firerate	HUY HIỆU HỎA LỰC
+PuName/7_item_badge_firerateD	Tăng tốc độ bắn.
+PuName/8_suit_bomb	- Ý CHÍ THÉP -
+PuName/8_suit_bombD	Bạn miễn nhiễm mọi sát thương nổ.
+PuName/8_suit_mana	- LỜI THÌ THẦM HỖN LOẠN -
+PuName/8_suit_manaD	Mọi vật phẩm chủ động tốn pha lê sẽ kích hoạt hai lần khi dùng.
+PuName/8_suit_jump	- GIỜ TIỆC -
+PuName/8_suit_jumpD	Bạn không bay được nữa. Càng nhảy nhiều lần trên không, Dấu Nhảy càng mạnh.
+PuName/8_suit_meele	- TRANG BỊ CẬN CHIẾN -
+PuName/8_suit_meeleD	Không có gì xảy ra.
+PuName/8_suit_threebaby	- BẠN NEON -
+PuName/8_suit_threebabyD	Bạn đã gom đủ những thú cưng xịn nhất Vực Thẳm!
+PuName/8_suit_huluwa	- ĐỘI BÉ CON -
+PuName/8_suit_huluwaD	Các bé nắm tay nhau, đoàn kết là sức mạnh.
+PuName/8_suit_AngrySprite	- CHÚA TỂ PHẪN NỘ -
+PuName/8_suit_AngrySpriteD	Hiệu ứng bộ: Tinh Linh Giận Dữ mạnh hơn và chỉ tấn công khi bạn bóp cò.
+PuName/8_suit_HurtSuit	- LINH HỒN BẤT TỬ -
+PuName/8_suit_HurtSuitD	Đổi ô tim thành lượt hồi sinh. Mỗi lần hồi sinh rớt thêm một vật phẩm.
+PuName/	BELUGA
+PuName/1_weapon_num_2	BỤI SAO
+PuName/1_weapon_num_2D	Một ánh sáng ấm áp lóe lên.
+PuName/1_weapon_op_4	MA TRẬN
+PuName/1_weapon_op_4D	Rốt cuộc thực tại là gì? [Chủ động + Bị động] Nạp và bắn một pháo hiệu rồi đưa bạn tới vị trí của nó.
+PuName/1_weapon_op_8	MỘNG NGÀY
+PuName/1_weapon_op_8D	zzzzZZZZZ. [Chủ động] ĐỒNG HỒ BẤM GIỜ
+PuName/1_weapon_op_9	MỘNG NGÀY
+PuName/1_weapon_op_9D	zzzzZZZZZ. [Chủ động] Nước tăng lực
+PuName/2_power_signal	THẺ SIM
+PuName/2_power_signalD	[Vật phẩm chủ động] Dịch chuyển bạn tới một vị trí chỉ định.
+PuName/3_item_luck_01	XU VÀNG MAY MẮN
+PuName/3_item_luck_01D	Cảm giác mình may mắn lên thật sự không phải ảo giác sao?
+PuName/5_01_item_useless	VẬT PHẨM VÔ DỤNG
+PuName/5_01_item_uselessD	Vật phẩm này vô dụng. Có cách nào làm nó có ích không nhỉ?
+PuName/5_11_item_sprite_angry_drop	HỘP TRO CỐT
+PuName/5_11_item_sprite_angry_dropD	Tinh Linh Giận Dữ có cơ hội rớt một món quà nhỏ khi chết.
+PuName/5_11_item_sprite_angry_pickup	CÂY THÔNG CỐNG
+PuName/5_11_item_sprite_angry_pickupD	Khi nhặt vật phẩm, có cơ hội nhận một Tinh Linh Giận Dữ.
+PuName/5_11_item_sprite_angry_usekey	DỤNG CỤ MỞ CHAI
+PuName/5_11_item_sprite_angry_usekeyD	Triệu hồi một vòng Tinh Linh Giận Dữ khi bạn dùng chìa khóa.
+PuName/5_11_item_sprite_angry_fly	DIỀU RÁCH
+PuName/5_11_item_sprite_angry_flyD	Bạn bay được khi có đủ số Tinh Linh Giận Dữ tối đa.
+PuName/5_11_item_sprite_angry_fire	BÙA CHÁY
+PuName/5_11_item_sprite_angry_fireD	Tinh Linh Giận Dữ để lại ngọn lửa cháy khi chết.
+PuName/5_11_item_sprite_angry_hurt_get	BĂNG CÁ NHÂN ĐÃ DÙNG
+PuName/5_11_item_sprite_angry_hurt_getD	Triệu hồi Tinh Linh Giận Dữ khi bạn bị thương (theo số tim đã mất).
+PuName/5_11_item_sprite_angry_hurt_sizeUP	MÁY ĐO HUYẾT ÁP
+PuName/5_11_item_sprite_angry_hurt_sizeUPD	Tinh Linh Giận Dữ phình to khi bạn hết tim.
+PuName/5_11_item_sprite_angry_die_explode	DI CHÚC LẬP CẬP
+PuName/5_11_item_sprite_angry_die_explodeD	Sprite Giận Dữ phát nổ khi chết.
+PuName/5_11_item_sprite_angry_die_flyheart	HỘP NHỆN
+PuName/5_11_item_sprite_angry_die_flyheartD	Khi Tinh Linh Giận Dữ chết, có cơ hội rớt một trái tim bay hoặc pha lê giáp bay.
+PuName/5_11_item_sprite_angry_explode_get	SODA GÀO THÉT
+PuName/5_11_item_sprite_angry_explode_getD	Có cơ hội triệu hồi một Tinh Linh Giận Dữ kèm một vụ nổ.
+PuName/5_11_item_sprite_angry_attact_sametime	TAY CẦM ĐỎ
+PuName/5_11_item_sprite_angry_attact_sametimeD	Tinh Linh Giận Dữ bất tử khi vào trận, rồi biến mất khi trận kết thúc.
+PuName/5_11_item_sprite_angry_amountDOWN_sizeUP	SỮA BỘT KÉM
+PuName/5_11_item_sprite_angry_amountDOWN_sizeUPD	Càng ít tim, Tinh Linh Giận Dữ càng to.
+PuName/5_11_item_sprite_angry_bomb_fire	VỈ NƯỚNG BBQ
+PuName/5_11_item_sprite_angry_bomb_fireD	Mọi quả bom thường trong lượt chơi này thành bom lửa.
+PuName/5_11_item_sprite_angry_full_jump	KẸO NỔ
+PuName/5_11_item_sprite_angry_full_jumpD	Khi có đủ số Tinh Linh Giận Dữ tối đa, bạn có thêm một lần nhảy.
+PuName/5_11_item_sprite_angry_egg_empty	PATÊ MÈO TỨ XUYÊN
+PuName/5_11_item_sprite_angry_egg_emptyD	Khi ấp thất bại, triệu hồi một Tinh Linh Giận Dữ.
+PuName/5_11_item_sprite_angry_pet_upgrade	KẸO CAY
+PuName/5_11_item_sprite_angry_pet_upgradeD	Triệu hồi một vòng Tinh Linh Giận Dữ khi thú cưng của bạn lên cấp.
+PuName/5_11_item_sprite_angry_pet_number	ĐƯỜNG ĐỘC ÁC
+PuName/5_11_item_sprite_angry_pet_numberD	Tăng giới hạn Tinh Linh Giận Dữ thêm 1 cho mỗi thú cưng của bạn.
+PuName/5_11_item_sprite_angry_golden	NANH BẤT TỬ
+PuName/5_11_item_sprite_angry_goldenD	Triệu hồi 3 Tiểu Quỷ Giận Dữ vàng .
+PuName/5_11_item_sprite_angry_defend_bullet	ĐẬU HUNG TỢN
+PuName/5_11_item_sprite_angry_defend_bulletD	Tinh Linh Giận Dữ to hơn và chậm hơn, nhưng chặn được đạn.
+PuName/5_11_item_sprite_angry_empty_heart	MẶT NẠ XƯƠNG GẤU
+PuName/5_11_item_sprite_angry_empty_heartD	Càng nhiều ô tim trống, giới hạn Tinh Linh Giận Dữ càng cao.
+PuName/5_11_item_sprite_angry_mana_use	TRƯỢNG RẮN
+PuName/5_11_item_sprite_angry_mana_useD	Khi bạn dùng pha lê, số Tinh Linh Giận Dữ tương ứng sẽ được triệu hồi.
+PuName/5_11_item_sprite_angry_die_coin	BẢO HIỂM GIÁ RẺ
+PuName/5_11_item_sprite_angry_die_coinD	Nhận một xu khi bất kỳ Tinh Linh Giận Dữ nào của bạn chết.
+PuName/5_11_item_sprite_angry_jump_get	NẤM GIẬN DỮ
+PuName/5_11_item_sprite_angry_jump_getD	Triệu hồi một Tinh Linh Giận Dữ mỗi lần bạn nhảy.
+PuName/5_11_item_sprite_angry_clay_pot_red	LON SƠN ĐỎ
+PuName/5_11_item_sprite_angry_clay_pot_redD	Mọi chiếc bình giờ đều là bình đỏ.
+PuName/5_11_item_sprite_angry_machine_failed	LINH KIỆN XẤU XA
+PuName/5_11_item_sprite_angry_machine_failedD	Triệu hồi số Tinh Linh Giận Dữ tối đa khi máy thất bại (máy đánh bạc, cửa đánh bạc, hộp đánh bạc).
+PuName/5_11_item_sprite_angry_melee_kill	RÌU QUÁI DỊ
+PuName/5_11_item_sprite_angry_melee_killD	Triệu hồi một Tinh Linh Giận Dữ khi bạn hạ kẻ địch bằng cận chiến.
+PuName/1_weapon_sprite_1	OÁN HẬN
+PuName/1_weapon_sprite_1D	Nạp để bắn Tinh Linh Giận Dữ. [Chủ động] Bất khả xâm phạm trong thời gian ngắn.
+PuName/1_weapon_sprite_2	OÁN HẬN
+PuName/1_weapon_sprite_2D	Nạp để bắn Tinh Linh Giận Dữ. [Chủ động] Nâng cấp vũ khí của bạn.
+PuName/5_03_item_worker	MẶT NẠ DÀY VÒ
+PuName/5_03_item_workerD	Chúng tôi là giai cấp lao động. Cả ngày cày như trâu. Ai cũng lên chức sếp.
+PuName/6_pet_hulu_egg_001	ĐẬU PHỘNG ĐỎ 
+PuName/6_pet_hulu_egg_001D	Một hạt đậu đỏ bí ẩn.
+PuName/6_pet_hulu_egg_002	ĐẬU PHỘNG CAM 
+PuName/6_pet_hulu_egg_002D	Một hạt đậu cam bí ẩn.
+PuName/6_pet_hulu_egg_003	ĐẬU PHỘNG VÀNG
+PuName/6_pet_hulu_egg_003D	Một hạt đậu vàng bí ẩn.
+PuName/6_pet_hulu_egg_004	ĐẬU PHỘNG LỤC
+PuName/6_pet_hulu_egg_004D	Một hạt đậu lục bí ẩn.
+PuName/6_pet_hulu_egg_005	ĐẬU PHỘNG XANH LƠ
+PuName/6_pet_hulu_egg_005D	Một hạt đậu xanh lơ bí ẩn.
+PuName/6_pet_hulu_egg_006	ĐẬU PHỘNG LAM
+PuName/6_pet_hulu_egg_006D	Một hạt đậu lam bí ẩn.
+PuName/6_pet_hulu_egg_007	ĐẬU PHỘNG TÍM
+PuName/6_pet_hulu_egg_007D	Một hạt đậu hồng bí ẩn.
+PuName/6_pet_hulu_001	BÉ ĐỎ
+PuName/6_pet_hulu_001D	Bé Đỏ to lên khi bị thương.
+PuName/6_pet_hulu_002	BÉ CAM
+PuName/6_pet_hulu_002D	Bé Cam nhìn thấu mọi thứ.
+PuName/6_pet_hulu_003	BÉ VÀNG
+PuName/6_pet_hulu_003D	Bé Vàng miễn nhiễm với đạn.
+PuName/6_pet_hulu_004	BÉ LỤC
+PuName/6_pet_hulu_004D	Bé Lục đốt cháy mọi thứ.
+PuName/6_pet_hulu_005	BÉ XANH LƠ
+PuName/6_pet_hulu_005D	Bé Xanh Lơ tưới nước lên mọi thứ.
+PuName/6_pet_hulu_006	BÉ LAM
+PuName/6_pet_hulu_006D	Đội Bé Con lúc ẩn lúc hiện giữa thực tại.
+PuName/6_pet_hulu_007	BÉ TÍM
+PuName/6_pet_hulu_007D	Hồi sinh các Bé khác trong nhóm.
+PuName/6_pet_hulu_egg_008	ĐẬU PHỘNG TRẮNG
+PuName/6_pet_hulu_egg_008D	Một hạt đậu trắng bí ẩn.
+PuName/6_pet_hulu_008	BÉ BẤT BẠI
+PuName/6_pet_hulu_008D	Các bé nắm tay nhau, đoàn kết là sức mạnh.
+PuName/6_pet_manc	BÉ XOÀI
+PuName/6_pet_mancD	Một em bé đang chăm chỉ luyện kiếm.
+PuName/9_01_item_happy_halloween_girl	CÔ GÁI PHÉP THUẬT
+PuName/9_01_item_happy_halloween_girlD	[Hóa trang Halloween] Cô gái phép thuật
+PuName/9_01_item_happy_halloween_flw	PHARAOH
+PuName/9_01_item_happy_halloween_flwD	[Hóa trang Halloween] Pharaoh
+PuName/9_01_item_happy_halloween_nanguatou	ĐẦU BÍ NGÔ
+PuName/9_01_item_happy_halloween_nanguatouD	[Hóa trang Halloween] Đầu bí ngô
+PuName/9_01_item_happy_halloween_musk_man	ANH HÙNG ĐEO MẶT NẠ
+PuName/9_01_item_happy_halloween_musk_manD	[Hóa trang Halloween] Anh hùng đeo mặt nạ
+PuName/9_01_item_happy_halloween_wolf	SÓI XÁM XẤU XA
+PuName/9_01_item_happy_halloween_wolfD	[Hóa trang Halloween] Sói xám xấu xa
+PuName/9_01_item_happy_halloween_women	CÔ DÂU
+PuName/9_01_item_happy_halloween_womenD	[Hóa trang Halloween] Cô dâu
+PuName/9_01_item_happy_halloween_JS	ZOMBIE
+PuName/9_01_item_happy_halloween_JSD	[Hóa trang Halloween] Zombie
+PuName/9_01_item_happy_halloween_SS	TỬ THẦN
+PuName/9_01_item_happy_halloween_SSD	[Hóa trang Halloween] Tử thần
+PuName/9_01_item_happy_halloween_KXGR	QUÁI VẬT FRANKENSTEIN
+PuName/9_01_item_happy_halloween_KXGRD	[Hóa trang Halloween] Quái vật Frankenstein
+PuName/9_01_item_happy_halloween_stardog	CHIẾN BINH SAO
+PuName/9_01_item_happy_halloween_stardogD	[Hóa trang Halloween] Chiến binh sao
+PuName/9_01_item_happy_halloween_spoky	KUNG FU
+PuName/9_01_item_happy_halloween_spokyD	[Hóa trang Halloween] Kung Fu
+PuName/9_01_item_happy_halloween_rookies	GÀ MẸ
+PuName/9_01_item_happy_halloween_rookiesD	[Hóa trang Halloween] Gà mẹ
+PuName/9_01_item_happy_halloween_ray	PHI CÔNG ÁT CHỦ BÀI
+PuName/9_01_item_happy_halloween_rayD	[Hóa trang Halloween] Phi công át chủ bài
+PuName/9_01_item_happy_halloween_kesulu	BẠCH TUỘC DỄ THƯƠNG
+PuName/9_01_item_happy_halloween_kesuluD	[Hóa trang Halloween] Bạch tuộc dễ thương
+PuName/1_weapon_melee_punch	LINH HỒN VÀNG
+PuName/1_weapon_melee_punchD	Bài ca nhân loại là bài ca dũng cảm! [Bị động] Vũ khí này gây sát thương cận chiến. [Chủ động] OLA! OLA! OLA!
+PuName/2_power_ola	OLA! OLA! OLA!
+PuName/2_power_olaD	[Vật phẩm chủ động] Không thể di chuyển nhưng tung ra sức mạnh không gì cản nổi
+PuName/1_weapon_melee_butterfly	LƯỠI DAO BƯỚM
+PuName/1_weapon_melee_butterflyD	Một sự tàn phai lộng lẫy, đáng chào đón. [Bị động] Vũ khí này gây sát thương cận chiến.  [Chủ động] Nhận một lớp khiên dùng một lần kéo dài vài giây.
+PuName/1_weapon_melee_circular	THỢ SĂN GIÀ
+PuName/1_weapon_melee_circularD	Xóa sổ mọi thứ! [Bị động] Vũ khí này gây sát thương cận chiến.  [Chủ động] Để lại một lưỡi cưa xoay. Tốn 3 pha lê.
+PuName/2_power_EnergyShield	ÁNH SÁNG HỘ VỆ
+PuName/2_power_EnergyShieldD	[Vật phẩm chủ động] Tích lũy năng lượng khi hạ quái hoặc bị thương. Tiêu năng lượng để nhận một lá chắn bảo vệ.
+PuName/2_power_BackDash	VỤ NỔ CHIẾN THUẬT
+PuName/2_power_BackDashD	[Vật phẩm chủ động] Lùi một bước chiến thuật và gây ra một vụ nổ. Tốn 1 pha lê.
+PuName/1_weapon_op_newType	KIỂU MỚI
+PuName/1_weapon_op_newTypeD	Dàn đạn bên cánh trái chưa đủ! Các người đang làm gì vậy!
+PuName/2_power_Funnel	VÂY PHÓNG ĐẠN
+PuName/2_power_FunnelD	[Vật phẩm chủ động] thả ra một bộ Vây Phóng Đạn
+PuName/2_power_DeadTool	LƯỠI CƯA
+PuName/2_power_DeadToolD	[Vật phẩm chủ động] Để lại một lưỡi cưa xoay. Tốn 3 pha lê.
+UnlockSubTitle/Boss	BOSS
+UnlockSubTitle/Character	NHÂN VẬT
+UnlockSubTitle/Ending	KẾT THÚC
+UnlockSubTitle/Interaction	TƯƠNG TÁC
+UnlockSubTitle/ItemPack	VẬT PHẨM DÙNG THỬ
+UnlockSubTitle/Quest	QUẢN LÝ
+UnlockSubTitle/Rule	LUẬT
+UnlockSubTitle/SpecialRoom	PHÒNG ĐẶC BIỆT
+UnlockSubTitle/DLC	DLC
+Dead/IsAnotherBeginning	LÀ MỘT KHỞI ĐẦU MỚI
+Dead/ending_demo	Khi dần mất ý thức, bạn được bao quanh bởi một luồng sáng ấm áp...
+Dead/intro_chat_1_0	Ta là Hades.
+Dead/intro_chat_1_1	Bạn tôi à, kẻ thù của kẻ thù của tôi.
+Dead/intro_chat_1_2	Tập đoàn Titan đã lấy đi phần lớn sức mạnh của tôi và hủy diệt gia đình bạn.
+Dead/intro_chat_1_3	Tôi cần những chiến binh như bạn để chấm dứt triều đại của Titan.
+Dead/intro_chat_1_4	Nếu muốn báo thù, HÃY UỐNG NÓ.
+Dead/intro_drink	UỐNG
+Dead/tip_001	Chọn độ khó hợp với lối chơi của bạn là cách tốt nhất để thắng.
+Dead/tip_002	Tập trung tránh đòn. Nhớ kiểu tấn công của quái là một cách để đi xa hơn.
+Dead/tip_003	Chìa khóa rất quý. Hãy cố giữ lại ít nhất một chiếc cho phòng vật phẩm.
+Dead/tip_004	Ném bom chuẩn cần luyện tập một chút. Cố lên!
+Dead/tip_005	Muốn dễ tìm đồ hơn, hãy cố dọn sạch cả tầng.
+Dead/tip_006	Đừng ngại đâm vào quái, phần lớn đều êm như nệm. Lưu ý: PHẦN LỚN thôi...
+Dead/tip_007	Giá trị Tín ngưỡng hiện ở góc dưới bên phải. Đỏ là Bạo Lực, tím là Trí Tuệ.
+Dead/tip_008	Bỏ pha lê vào thiết bị màu tím để nhận Trí Tuệ. Tăng Bạo Lực bằng cách tấn công các thiết bị và chạm vào gai.
+Dead/tip_009	Có những chỗ bạn không thể tự tới được. Hãy dùng nhảy nhiều lần hoặc vật phẩm bay khi cần trợ giúp.
+Dead/tip_010	Từ tầng thứ năm trở đi, bạn sẽ mất nguyên một tim mỗi lần bị thương.
+Dead/tip_011	Bom có thể làm nổ tung mọi vật bằng đá, kể cả rương đá.
+Dead/tip_012	Khi thanh Trí Tuệ hoặc Bạo Lực đầy, một phòng ẩn sẽ mở ra. Bạn có thể tới đó bằng Đá Cổng.
+Dead/tip_013	Chọn con đường Bạo Lực hoặc Trí Tuệ theo lối chơi của bạn. Vật phẩm Trí Tuệ khó lấy hơn, nhưng phòng Bạo Lực sẽ trừ tim của bạn.
+Dead/tip_014	Bạn sẽ nhận Trí Tuệ nếu dọn sạch phòng mà không bị thương. Nếu không, bạn sẽ nhận Bạo Lực.
+Dead/tip_015	Nếu chọn chơi theo Trí Tuệ, đừng đánh vào thiết bị pha lê. Đánh vào thiết bị pha lê sẽ khiến bạn mất hết điểm Trí Tuệ.
+Dead/tip_016	Mỗi lần thử cửa máy đánh bạc, bạn càng dễ thành công hơn.
+Dead/tip_017	Cửa hàng luôn có vũ khí mới để bán.
+Dead/tip_018	Giữ bình tĩnh khi đánh Boss. Hoàn toàn có thể né hết đòn của chúng!
+Dead/tip_019	Giẫm lên mấy con sâu dưới đất! Lần nào bạn cũng được một xu.
+Dead/tip_020	Phá đá sơn! Trúng giải xịn!
+Dead/tip_021	Quái dạng tế bào sẽ không làm hại bạn trừ khi bạn tấn công trước... nhưng khi đó chúng sẽ tung hết sức. Hãy cố bình tĩnh khi chúng nhảy vào mặt bạn.
+Dead/tip_022	Thú cưng có nhiều chức năng, nhưng rất dễ tổn thương trước một số loại sát thương.
+Dead/tip_023	Hầm ngục đầy bẫy ẩn và bất ngờ. Đừng xem thường... hay bỏ cuộc dễ dàng.
+Dead/tip_024	Phòng ẩn chỉ xuất hiện ở phòng có nhiều lối ra nhất.
+Dead/tip_025	Có những phòng thử thách tung từng đợt quái vào bạn, nhưng luôn có phần thưởng... nếu bạn sống sót.
+Dead/tip_026	Đôi khi thú cưng bảo vệ bạn, đôi khi bạn phải bảo vệ chúng.
+Dead/tip_027	Chọn độ khó hợp với lối chơi của bạn là cách tốt nhất để thắng.
+Dead/tip_028	Hầu hết vũ khí đều có kỹ năng chủ động hoặc bị động, đừng quên dùng chúng!
+Dead/tip_029	Có món nhìn qua tưởng vô dụng, nhưng món nào cũng có công dụng. Quy tắc đơn giản: nhiều hơn LUÔN tốt hơn.
+Dead/tip_030	Đừng phá hết mọi thùng bạn thấy! Bạn có thể cần chúng để leo lên chỗ cao hơn
+Dead/tip_031	Từ tầng thứ năm trở đi, bạn sẽ mất nguyên một tim mỗi lần bị thương.
+Dead/tip_032	Tìm Neon Abyss trên mạng xã hội và khám phá một thế giới hoàn toàn mới.
+Dead/tip_033	Mô tả vật phẩm có trong menu tạm dừng. Xem thử đi nhé!
+Dead/tip_034	Chỉnh độ khó chỉ ảnh hưởng đến sức mạnh kẻ địch bạn gặp. Nó không ảnh hưởng đến vật phẩm rớt.
+Demo/DemoWishList	MUA GAME
+Demo/UNLOCK_LIMIT	BỊ KHÓA TRONG BẢN DEMO
+Demo/demoEnd_text	Mua game ngay!
+Demo/demoEnd_title	CẢM ƠN ĐÃ CHƠI BẢN DEMO!
+Demo/demoMore	Bản đầy đủ của Neon Abyss sẽ có:
+Demo/demoMore2	* Boss mới và nhiều màn hơn!\n* Hơn 400 vật phẩm và nâng cấp\n* 8 nhân vật khác nhau\n* Hầm ngục độc đáo và mở rộng được
+Demo/demo_wishlist_switch	Nintendo eShop
+Demo/level_limit	DEMO
+Demo/time_limit	CHẾ ĐỘ THỬ THÁCH
+Achieve/achi_a_01	Đổ Máu Đầu Tiên
+Achieve/achi_a_01D	Cái chết là một khởi đầu mới.
+Achieve/achi_a_02	Đừng Hoảng
+Achieve/achi_a_02D	Bị chính bom của mình giết chết.
+Achieve/achi_a_03	Nhào Lộn
+Achieve/achi_a_03D	Bị chính quả bom của mình hạ gục khi đang ở trên không.
+Achieve/achi_b_01	Quân Vương Của Trứng
+Achieve/achi_b_01D	Có 50 trứng trong một lượt chơi.
+Achieve/achi_b_02	Tình Mẹ
+Achieve/achi_b_02D	Ấp trứng thành công 5 lần liên tiếp.
+Achieve/achi_b_03	Trứng Buồn
+Achieve/achi_b_03D	Ấp trứng thất bại 5 lần liên tiếp.
+Achieve/achi_c_01	Coi Chừng Bước Chân
+Achieve/achi_c_01D	Bị hạ gục bởi sát thương môi trường 9 lần.
+Achieve/achi_c_02	Biệt Đội Tử Thần
+Achieve/achi_c_02D	Mở khóa 6 nhân vật.
+Achieve/achi_c_03	Chào Thần Chết!
+Achieve/achi_c_03D	Chết trong Vực Thẳm 99 lần.
+Achieve/achi_c_05	Chuyên Gia Phá Dỡ
+Achieve/achi_c_05D	Tìm thấy 99 phòng bí mật.
+Achieve/achi_c_06	Nghệ Sĩ Piano
+Achieve/achi_c_06D	Hoàn thành thử thách Piano 10 lần.
+Achieve/achi_c_07	Thú Câu Cá
+Achieve/achi_c_07D	Câu cá 10 lần trong phòng câu cá.
+Achieve/achi_c_09	Bàn Tay Giúp Đỡ
+Achieve/achi_c_09D	Quả cầu Vibranium chặn đạn của chính bạn 99 lần.
+Achieve/achi_c_10	Giao Dịch Đen
+Achieve/achi_c_10D	Giao dịch với Smirk Co. 99 lần.
+Achieve/achi_c_11	Bậc Thầy Chìa Khóa
+Achieve/achi_c_11D	Mở 999 rương khóa.
+Achieve/achi_c_12	Đất Cháy
+Achieve/achi_c_12D	Nhảy 9999 lần.
+Achieve/achi_c_13	Cựu Binh Vực Thẳm
+Achieve/achi_c_13D	Vào Vực Thẳm lần thứ 999.
+Achieve/achi_c_14	Kẻ Diệt Sâu Bọ
+Achieve/achi_c_14D	Giẫm bẹp sâu 999 lần.
+Achieve/achi_c_15	Cao Thủ Kung Fu
+Achieve/achi_c_15D	Dùng đòn cận chiến hạ 999 kẻ địch.
+Achieve/achi_d_01	Con Bạc Bẩm Sinh
+Achieve/achi_d_01D	Chơi máy Roulette 99 lần.
+Achieve/achi_d_02	Niềm Vui Đổ Mồ Hôi
+Achieve/achi_d_02D	Xem hết phần credit.
+Achieve/achi_d_03	Tôi Tin Mình Biết Bay
+Achieve/achi_d_03D	Nhảy 10 lần trên không trước khi tiếp đất.
+Achieve/achi_d_04	Kiên Cường Bất Khuất
+Achieve/achi_d_04D	Có 8 ô tim trong một lượt chơi.
+Achieve/achi_d_05	Khiên Lên!
+Achieve/achi_d_05D	Có 8 pha lê giáp trong một lượt chơi.
+Achieve/achi_d_06	Sherlock
+Achieve/achi_d_06D	Tìm thấy 5 phòng bí mật liên tiếp.
+Achieve/achi_d_07	Game Thủ Chuyên Nghiệp
+Achieve/achi_d_07D	Đánh bại Thần Cơ Khí mà không bị thương.
+Achieve/achi_d_08	An Toàn Là Trên Hết
+Achieve/achi_d_08D	Hoàn thành một lượt chơi mà không bị thương.
+Achieve/achi_d_09	Thử Thách Tối Thượng
+Achieve/achi_d_09D	Hạ Athena ở độ khó Vực Thẳm.
+Achieve/	Thu thập tất cả Cúp.
+Achieve/achi_d_12	Tôi Ổn
+Achieve/achi_d_12D	Hoàn thành một lượt chơi mà không hồi tim lần nào.
+Achieve/achi_d_14	Game Thực Thụ
+Achieve/achi_d_14D	Mở khóa độ khó Vực Thẳm.
+Achieve/achi_d_15	Cuồng Mua Sắm
+Achieve/achi_d_15D	Vét sạch 4 cửa hàng trong một lượt chơi.
+Achieve/achi_d_16	Tối Thượng Hành Động
+Achieve/achi_d_16D	Đánh bại Argus mà không nhặt vật phẩm nào.
+Achieve/achi_e_02	Sốt Đêm Thứ Bảy
+Achieve/achi_e_02D	Nhảy múa trong quán bar suốt 30 phút.
+Achieve/achi_e_03	Tia Sáng Đầu Tiên
+Achieve/achi_e_03D	Đánh bại Thần Darknet.
+Achieve/achi_e_04	Sản Phẩm Tự Nhiên
+Achieve/achi_e_04D	Đánh bại Thần Cơ Khí.
+Achieve/achi_e_05	Giữ Bình Tĩnh
+Achieve/achi_e_05D	Đánh bại Thần Bạo Lực.
+Achieve/achi_e_06	Tìm Kiếm Sự Thật
+Achieve/achi_e_06D	Đánh bại Nữ thần Ảo Ảnh.
+Achieve/achi_f_01	Tắt Máy
+Achieve/achi_f_01D	Đánh bại Thần Điện.
+Boss/boss_0_darknet_1	ARGUS
+Boss/boss_0_darknet_1D	THẦN DARKNET
+Boss/boss_0_tech	HAL
+Boss/boss_0_techD	THẦN CƠ KHÍ
+Boss/boss_0_zeus_real	ZEUS BỊ NGUYỀN
+Boss/boss_0_zeus	ZEUS
+Boss/boss_0_zeusD	THẦN ĐIỆN
+Boss/boss_0_ares	ARES
+Boss/boss_0_aresD	THẦN BẠO LỰC
+Boss/boss_0_athena	ATHENA
+Boss/boss_0_athenaD	NỮ THẦN ẢO ẢNH
+Boss/boss_0_ares_1	ARES BỊ NGUYỀN
+Boss/boss_0_ares_1D	THẦN BẠO LỰC
+Boss/boss_0_athena_1	ATHENA BỊ NGUYỀN
+Boss/boss_0_athena_1D	NỮ THẦN ẢO ẢNH
+Boss/boss_0_prome	PROMETHEUS
+Boss/boss_0_promeD	TITAN
+Boss/boss_0_chronos	CHRONOS
+Boss/boss_0_chronosD	THẦN THỜI GIAN
+Boss/boss_bitcoin_1	CHUỖI
+Boss/boss_bitcoin_1D	THẦN BITTERCOIN
+Boss/boss_bitcoin_2	KHỐI
+Boss/boss_bitcoin_2D	THẦN BITTERCOIN
+Boss/boss_bitcoin_3	META
+Boss/boss_bitcoin_3D	THẦN BITTERCOIN
+Boss/boss_troll_1	PEWDIE
+Boss/boss_troll_1D	THẦN TROLL
+Boss/boss_troll_2	PIEDIE
+Boss/boss_troll_2D	THẦN TROLL
+Boss/boss_drug_1	GEORGE
+Boss/boss_drug_1D	THẦN THUỐC VIÊN
+Boss/boss_drug_2	CHARLIE
+Boss/boss_drug_2D	THẦN THUỐC VIÊN
+Boss/boss_fastfood_1	MCTUCKY
+Boss/boss_fastfood_1D	THẦN ĐỒ ĂN NHANH
+Boss/boss_fastfood_2	MCFAMILY
+Boss/boss_fastfood_2D	THẦN ĐỒ ĂN NHANH
+Boss/boss_gun_1	REMINGTON
+Boss/boss_gun_1D	THẦN SÚNG
+Boss/boss_gun_2	COLT
+Boss/boss_gun_2D	THẦN SÚNG
+Boss/boss_idol_1	KIMMY
+Boss/boss_idol_1D	THẦN IDOL
+Boss/boss_idol_2	JOHNNY
+Boss/boss_idol_2D	THẦN IDOL
+Boss/boss_racing_1	NICK
+Boss/boss_racing_1D	THẦN ĐUA XE
+Boss/boss_racing_2	HUNT
+Boss/boss_racing_2D	THẦN ĐUA XE
+Boss/boss_screen_1	SAM
+Boss/boss_screen_1D	THẦN MÀN HÌNH
+Boss/boss_screen_2	SUNG
+Boss/boss_screen_2D	THẦN MÀN HÌNH
+Boss/boss_toy_1	TOMMY
+Boss/boss_toy_1D	THẦN THÚ BÔNG
+Boss/boss_toy_2	FREDDY
+Boss/boss_toy_2D	THẦN THÚ BÔNG
+Boss/boss_video_1	TIK
+Boss/boss_video_1D	THẦN VIDEO DI ĐỘNG
+Boss/boss_video_2	TOK
+Boss/boss_video_2D	THẦN VIDEO DI ĐỘNG
+Boss/boss_poker_1	DANIEL
+Boss/boss_poker_1D	THẦN CỜ BẠC
+Boss/boss_poker_2	PHIL
+Boss/boss_poker_2D	THẦN CỜ BẠC
+Boss/boss_makeup_1	ARDEN
+Boss/boss_makeup_1D	NỮ THẦN TRANG ĐIỂM
+Boss/boss_makeup_2	LAERO
+Boss/boss_makeup_2D	NỮ THẦN TRANG ĐIỂM
+Boss/elite_title_huge	KHỔNG LỒ
+Boss/elite_title_tiny	TÍ HON
+Boss/elite_title_faintlyVisible	NHÚT NHÁT
+Boss/elite_title_reborn	TÁI SINH
+Boss/elite_title_vibranium	KINH NGẠC
+Boss/elite_title_likingBurst	DANH DỰ
+Boss/elite_title_throwingBurst	DŨNG CẢM
+Boss/elite_title_aboutToBurst	HOẢNG LOẠN
+Boss/elite_title_fickle	THẤT THƯỜNG
+Boss/elite_title_bouncyBullet	SÔI NỔI
+Boss/elite_title_highBullet	NGẨNG ĐẦU
+Boss/elite_title_scatteredBullet	PHÂN TÁN
+Boss/elite_title_hugeBullet	CẦN CÙ
+Boss/elite_title_circularBullet	TỨC GIẬN
+Boss/elite_title_thorny	GAI GÓC
+Boss/elite_title_flashing	CHỚP NHOÁNG
+Boss/elite_title_mutiple	NHIỀU LỚP
+Boss/elite_name_01	LUCY
+Boss/elite_name_02	LILI
+Boss/elite_name_03	HELEN
+Boss/elite_name_04	BOB
+Boss/elite_name_05	MIKE
+Boss/elite_name_06	TOMMY
+Boss/elite_name_07	TOM
+Boss/elite_name_08	JOHNNY
+Boss/elite_name_09	JOHN
+Boss/elite_name_10	CHERRY
+Boss/elite_name_11	TIFFANY
+Boss/elite_name_12	SUGAR
+Boss/elite_name_13	CANDY
+Boss/elite_name_14	APPLE
+Boss/elite_name_15	CHANEL
+Boss/elite_name_16	JACK
+Boss/elite_name_17	TONY
+Boss/elite_name_18	JIM
+Boss/elite_name_19	SELINA
+Boss/elite_name_20	AIMEE
+Boss/elite_name_21	HELLEN
+Boss/elite_name_22	DANIEL
+Boss/elite_name_23	KEVIN
+Boss/elite_name_24	ROB
+Boss/elite_name_25	ROBIN
+Boss/elite_name_26	AARON
+Boss/elite_name_27	ANDY
+Boss/elite_name_28	PETER
+Boss/elite_name_29	KAREN
+Boss/elite_name_30	KYLE
+Boss/elite_name_31	EMMA
+Boss/elite_name_32	AVA
+Boss/elite_name_33	ISABELLA
+Boss/elite_name_34	MIA
+Boss/elite_name_35	ARIA
+Boss/elite_name_36	ZOE
+Boss/elite_name_37	AMELIA
+Boss/elite_name_38	LIAM
+Boss/elite_name_39	NOAH
+Boss/elite_name_40	ZAC
+Boss/elite_name_41	AIDEN
+Boss/elite_name_42	LUKE
+Boss/elite_name_43	CADEN
+Boss/elite_name_44	GARY
+Boss/elite_name_45	JORDAN
+Boss/elite_name_46	SHAUNA
+Boss/elite_name_47	LAUREN
+Boss/elite_name_48	GEMMA
+Boss/elite_name_49	JODIE
+Boss/elite_name_50	JADE
+Boss/elite_name_51	ROSS
+Boss/elite_name_52	BRANDON
+Boss/elite_name_53	BEN
+Boss/elite_name_54	CALLUM
+Boss/elite_name_55	DICK
+Boss/elite_name_56	DICKY
+Boss/elite_name_57	DAVID
+Boss/elite_name_58	AMY
+Boss/elite_name_59	MICHAEL
+Boss/elite_name_60	ANDY
+Boss/elite_name_61	LISA
+Boss/elite_name_62	ALEX
+Boss/elite_name_63	ALLEN
+Boss/elite_name_64	VIVIAN
+Boss/elite_name_65	VIVI
+Boss/elite_name_66	JENNIFER
+Boss/elite_name_67	TAYLOR
+Boss/elite_name_68	COCO
+Boss/elite_name_69	HAPPY
+Boss/elite_name_70	SUNNY
+Boss/elite_name_71	PINK
+Boss/elite_name_72	DADDY
+Boss/elite_name_73	SHITY
+Boss/elite_name_74	JUDE
+Boss/elite_name_75	KAKA
+RewiredActions/Ability1	VẬT PHẨM CHỦ ĐỘNG
+RewiredActions/AimShoot	NGẮM + BẮN
+RewiredActions/Bomb	DÙNG BOM
+RewiredActions/Cancel	HỦY
+RewiredActions/Confirm	XÁC NHẬN
+RewiredActions/Down	XUỐNG
+RewiredActions/Empty	(TRỐNG)
+RewiredActions/Interact	TƯƠNG TÁC
+RewiredActions/Jump	NHẢY
+RewiredActions/JumpDown	NHẢY XUỐNG
+RewiredActions/JumpThrough	NHẢY XUYÊN (GIỮ)
+RewiredActions/Left	TRÁI
+RewiredActions/Menu	MENU
+RewiredActions/Move	DI CHUYỂN
+RewiredActions/Right	PHẢI
+RewiredActions/Shoot	BẮN
+RewiredActions/ShowMap	BẢN ĐỒ
+RewiredActions/SwitchItem	ĐỔI VẬT PHẨM
+RewiredActions/UP	LÊN
+XboxOne/xb1_change_profile	ĐỔI HỒ SƠ
+XboxOne/xb1_controller_disconnected_body	Vui lòng kết nối lại tay cầm[i2s_PS4]Tay cầm không dây đã ngắt kết nối
+XboxOne/xb1_controller_disconnected_title	Tay cầm đã ngắt kết nối[i2s_PS4]Vui lòng kết nối lại tay cầm
+XboxOne/xb1_engage_checking_save	Đang kiểm tra dữ liệu lưu
+XboxOne/xb1_engage_press_button	Nhấn phím bất kỳ
+XboxOne/xb1_profile_display	Hồ sơ: {0}
