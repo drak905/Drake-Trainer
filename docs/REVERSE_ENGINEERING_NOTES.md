@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
@@ -29,7 +29,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 ## 2. In-Depth Injection Methodologies
 
 ### 2.1 BepInEx 5 + HarmonyX (`winhttp.dll` Doorstop)
-* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*, *Neon Abyss*, *Cris Tales*.
+* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*, *Neon Abyss*, *Cris Tales*, *Enter the Gungeon*.
 * **Mechanism**:
   - The game executable loads Windows `winhttp.dll` dynamically on startup.
   - Placing a custom `winhttp.dll` (Unity Doorstop) in the game root diverts execution to BepInEx before the Mono runtime finishes initialization.
@@ -98,6 +98,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 * **Mechanism**:
   - The trainer hooks 22 managed methods across `RPGUnit`, `StatsManager`, `SyncroValueManager`, `InventoryManager`, `Item`, `PlayerUnitMovement`, `MatiasMovement`, `DragonController`, `RTEManager`, `RTEStandard`, `BattleTrigger`, and `EndBattleStatsScreen`, plus renders a world-space ESP (`InteractibleChest`, `InteractibleObject`, `ExplorationSceneChanger`) and `OnGUI` window (`Insert`/`Home`). Because Cris Tales is a 2.5D NavMesh JRPG with no jump mechanic (`PlayerPhysics` is unused), exploration acceleration relies on NavMesh speed (`F5`) and encounter skip (`F9`).
   - Cris Tales has no in-game Language tab in Options and loads `ArticyLocalizationPackage` (`loc_all objects_en`) at boot. Rather than rebuilding `resources.assets`, the Vietnamese plugin (`CrisTalesVietnamese.dll`) intercepts `ArticyLocalizationManager` (`SwitchLanguage`, `PackageLoaded`, `LocalizeInternal`) and `SubtitlesController.StartSubtitles`, overlays 13,000 player-facing Articy entries and 5 cinematic `.srt` subtitles cleanly in memory, generates 4 dynamic Noto Sans SDF fonts (`CtVi_{Regular,Bold,SemiBold,BoldItalic}`, 229 glyphs each), guards them from `LocalizationManager.CleanFonts()`, and supports live `F10` Tiếng Việt ↔ English switching. Both packages share BepInEx 5.4.23.3 via coexistence install manifests.
+
+### 2.11 Unity 2017 Mono & Language Slot (Enter the Gungeon)
+* **Target Games**: *Enter the Gungeon* (Epic build 2.1.9, Unity `2017.4.27f1` Mono x64).
+* **Mechanism**:
+  - Stock BepInEx 5.4.23.3 x64 loads a net35 plugin with no unstripped libraries and no `dll_search_path_override`. The game starts without the Epic launcher. The installers check `EtG.exe` and `Assembly-CSharp.dll` by SHA-256 and refuse any other version.
+  - The trainer (`EtGTrainer.dll`) patches the game's own damage, currency, ammo, dodge-roll and stat code with Harmony. The game has no jump, so F4 lets a new dodge roll start in the middle of a roll instead. F10 uses the same stat call as the game's own Hegemony Credit pickup, so the credits stay in the save.
+  - The Vietnamese plugin (`EtGVietnamese.dll`) adds `TIẾNG VIỆT` as a 12th language on the unused `RUBEL_TEST` slot (saves stay valid) with Harmony patches on the `StringTableManager` loaders and the language option list. Text comes from files in the plugin folder. One Noto Sans SemiBold font is baked offline into a bitmap atlas for the `dfGUI` labels and for the `tk2d` dialogue boxes.
+  - Both packs share one BepInEx core through install manifests (`EtG_core_manifest.txt`): it is installed only when missing and removed only with the last plugin.
 
 ---
 

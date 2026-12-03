@@ -1,0 +1,3947 @@
+//REMEMBER TO ADD THIS AGAIN AFTER LOC
+#MAINMENU_NEW_QUICKSTART
+Chơi nhanh
+//-------------------------------------Controls
+#CONTROL_INTERACT
+E
+Chéo
+A
+#CONTROL_DODGEROLL
+Chuột phải
+L1
+Nút vai trái
+#CONTROL_ALT_DODGEROLL
+Tròn
+Tròn
+B
+#CONTROL_AIM
+Chuột
+Cần analog phải
+Cần analog phải
+#CONTROL_FIRE
+Chuột trái
+R1
+Nút vai phải
+#CONTROL_RELOAD
+R
+Vuông
+X
+#CONTROL_MAP
+TAB
+L2
+Cò trái
+#OPTIONS_BUTTON
+Nút
+#OPTIONS_ALT_BUTTON
+Nút phụ
+#WIRELESS_CONTROLLER
+Tay cầm không dây
+#CONTROL_RMB
+Chuột phải
+#CONTROL_LMB
+Nhấp trái
+//-------------------------------------Symbols
+#SYMBOL_TELEPORTER
+SYMBOL_TELEPORTER
+#YES
+Có
+#NO
+Không
+#AND
+và
+//-------------------------------------player names (%PLAYER_NAME)
+#PLAYER_NAME_PILOT
+Pilot
+#PLAYER_NAME_CONVICT
+Convict
+#PLAYER_NAME_ROBOT
+Robot
+#PLAYER_NAME_NINJA
+Ninja
+#PLAYER_NAME_COSMONAUT
+Cosmonaut
+#PLAYER_NAME_SOLDIER
+Marine
+#PLAYER_NAME_GUIDE
+Hunter
+#PLAYER_NAME_COOPCULTIST
+Bạn đồng hành bí ẩn
+#PLAYER_NAME_BULLET
+Bullet
+#PLAYER_NAME_RANDOM
+Paradox
+#PLAYER_NAME_GUNSLINGER
+Gunslinger
+//-------------------------------------player nicknames (%PLAYER_NICK)
+#PLAYER_NICK_PILOT
+phi công
+đồ lưu manh
+nhóc
+đồ vô lại
+#PLAYER_NICK_CONVICT
+kẻ phạm pháp
+áo tù
+chim lồng
+#PLAYER_NICK_ROBOT
+cỗ máy
+người máy
+android
+người sắt
+đồ khui hộp
+robert
+số 4
+Đại tá Klink
+máy nướng bánh
+đầu sắt
+#PLAYER_NICK_GUIDE
+cô
+giáo sư
+lữ khách
+quý cô
+#PLAYER_NICK_NINJA
+mặt nạ
+#PLAYER_NICK_COSMONAUT
+người không gian
+đồng chí
+#PLAYER_NICK_SOLDIER
+gã cứng
+lính
+#PLAYER_NICK_COOPCULTIST
+ai đó
+gã nào đó
+người qua đường
+vai phụ
+gã cạnh nhân vật chính
+người phụ bắn súng
+đôi tay dự phòng
+#PLAYER_NICK_BULLET
+đầu đạn
+đạn
+viên đạn
+vỏ đạn
+nhóc con
+kẻ phản bội
+#PLAYER_NICK_RANDOM
+không biết là gì
+cục thời gian
+lỗi
+quái vật thời gian
+bóng ma tím
+#PLAYER_NICK_GUNSLINGER
+tay súng
+//--------------------------------------insults (%INSULT)
+#INSULT_NAME
+đồ ngốc
+đồ khờ
+đồ thất bại
+đồ ngố
+mọt sách
+đồ yếu đuối
+*****
+đồ côn đồ
+đồ sai vặt
+@#$%$
+đồ chuột nhắt
+đồ vụng về
+đồ khốn
+đồ lái xe quèn
+#THIEF_NAME
+kẻ trộm
+kẻ trộm
+kẻ trộm
+kẻ trộm
+kẻ trộm
+nhóc
+//------------------------------------Co-op Rebukes - these are to make fun of and send away the co-op cultist if he tries to talk to an npc. Some NPC's will have overrides for this if they speak in a particular way.
+#COOP_REBUKE
+Ngươi là ai? Đi đi.
+Tôi không muốn nói chuyện với phụ tá.
+Súng đồ chơi à? Đùa à?
+Sao lại nói chuyện với tôi?
+Biến đi, nhóc.
+Không ai ưa bạn. Đừng nói chuyện với tôi.
+Tôi không ở đây để trông trẻ.
+Tôi chỉ muốn nói chuyện với nhân vật chính.
+//------------------------------------ui messaging
+#AMMO_SINGLE_GUN_REFILLED_HEADER
+ĐẠN
+#AMMO_SINGLE_GUN_REFILLED_BODY
+đã đầy
+//------------------------------------strings
+//-------------Foyer Character Select
+#CHARACTER_SELECT_CHANGE_QUESTION
+Đổi nhân vật?
+#CHARACTER_SELECT_COOP_START
+Vào chế độ Co-Op?
+#CHARACTER_SELECT_COOP_END
+Rời chế độ Co-Op?
+#COINS
+xu
+#STEAL
+<trộm>
+#GENERIC_ELIPSES
+...
+//-------------------------------------Loading Screen Lore Nuggets
+//TODO Loading Screen Nugget
+#LOAD_SCREEN_LORE_NUGGETS
+Văn bản màn hình tải để thử nghiệm.
+//-----------------------------------------MISC
+#SMALL_NOTIFICATION_UNLOCKED
+Đã mở khóa!
+//-------------------------------------Tutorial Foyer
+#TUT_FOYER_REPEAT
+Cảm ơn đã báo thù cho ta!
+#TUTKNIGHT_RUNBASEDMULTILINE_FOYER
+Giờ ta đã báo thù xong, có lẽ rồi ta sẽ học được cách tha thứ.
+Báo thù... sướng thật!
+Blockner và ta từng cãi nhau suốt về kỹ thuật phòng thủ đúng đắn!
+Sau khi chết, ta chìm trong nỗi buồn sâu thẳm suốt nhiều năm, nghĩ rằng kỹ thuật né của mình có sai sót.
+Ta nhận ra muốn yên nghỉ thật sự thì phải biết chắc. Ta cần huấn luyện một nhà vô địch.
+Ta bắt đầu nghi ngờ, cho đến khi ngươi đến. Ngươi không phải học trò giỏi nhất ta từng dạy, nhưng rồi ngươi tìm thấy {wj}khiên của ta{w}.
+Khi ngươi tìm thấy khiên của ta, ta biết đã đến lúc. Ngươi có thể báo thù cho ta.
+Bao nhiêu năm... mọi bài giảng của ta, cuối cùng đã được chứng minh.
+Cảm ơn lần nữa, bạn hiền. Ngươi đã thật sự thông thạo mọi điều ta có thể truyền dạy.
+Buồn cười thật, từ khi ngươi xuất hiện, Gungeoneer mới ít hẳn đi. Chắc chỉ là lúc vắng khách...
+#TUTKNIGHT_RUNBASEDMULTILINE_STOPPER
+Hẹn gặp lại.
+//-------------------------------------Tutorial Room 001---Tutorial Start
+#TUT_INTRO_PLAYER_ENTER_001
+Linh hồn lạc lối! Lại gần và nhấn %CONTROL_INTERACT để nói chuyện!
+#TUT_INTRO_INTERACT_001
+Bởi chính ta đây, Ser Manuel!
+Hãy nghe lời ta, ta sẽ chỉ ngươi cách sống sót trong mê cung bị nguyền rủa này.
+Hãy đi qua cánh cửa để bắt đầu học nghề!
+#TUT_INTRO_INTERACT_AGAIN_001
+Ngươi còn câu hỏi nào nữa không, học trò?
+#TUT_INTRO_INTERACT_AGAIN_002
+Sắp rồi! Hãy đi qua cánh cửa!
+#TUT_INTRO_INTERACT_AGAIN_003
+Manuel. Từng là hiệp sĩ... nay là chủ nhân mọi thứ ngươi thấy trước mắt.
+...sau khi chinh phục Gungeon, ta {wj}chọn{w} ở lại đây. Mãi mãi. Truyền lại kinh nghiệm.
+Không hối tiếc.
+#TUT_PLAYER_WALK_AWAY
+Tiến lên! Đến vinh quang!
+Tiến lên, hướng về bình minh!
+Đi ngay! Qua cánh cửa!
+#TUT_PLAYER_QUESTION_001
+Khi nào tôi có súng?
+#TUT_PLAYER_QUESTION_002
+Ông là ai nhỉ?
+#TUT_KNIGHT_RECOGNISE_PLAYER
+Linh hồn lạc lối! Lại gần và nhấn %CONTROL_INTERACT để... à, là ngươi.
+#PLAYER_DO_TUTORIAL_AGAIN
+Có.
+#TUT_KNIGHT_WHOLE_THING
+...ngươi muốn ta diễn lại cả cái... màn đó không?
+#PLAYER_RES_NOIMGOOD
+Không. Tôi ổn.
+#TUT_KNIGHT_ALRIGHT_AHEM
+Được rồi... {wj}*e hèm*{w}
+Linh hồn lạc lối! Chào mừng đến Đại sảnh Tri thức!
+#TUT_KNIGHT_MENU_GO_AWAY
+Vậy thì, hãy leo cầu thang lên lại Breach!
+#TUT_KNIGHT_FORGET_HOW_TO_DODGE_ROLL
+Quên cách lăn né rồi à?
+Cần ôn lại không?
+Muốn học lại phần hướng dẫn không?
+#TUT_KNIGHT_REVENGE_REMINDER
+Và nếu gặp tên khốn Blockner đó... bắt hắn phải nhớ!
+#TUT_KNIGHT_REVENGE_GIVEN
+Ngươi hạ được Blockner! {wq}BÁO THÙ THÀNH CÔNG!{w}
+Ngươi đã cho ta mối báo thù ngọt ngào, ta sẽ không bao giờ quên.
+Ta vẫn mắc kẹt ở đây, {wj}suốt cõi vĩnh hằng.{w} Nhưng ít ra ta đã báo thù. Đó mới là điều quan trọng nhất.
+Có lẽ lần này ta sẽ theo ngươi ra ngoài.
+À... ta biết rồi! Ta sẽ tặng {wq}cái này{w} cho Phòng Thu Mua của Gungeon thay ngươi. 
+Đó là món ta thích nhất.
+Giờ để ta yên tận hưởng mối báo thù chính nghĩa.
+#TUT_KNIGHT_BASKING
+Không nói chuyện được. Đang tận hưởng.
+//----------------------------------Tutorial Room 002---interactables
+#TUT_KNIGHT_R2_PLAYER_ENTER_001
+Thử lật mấy cái bàn này hoặc đá mấy cái thùng kia bằng nút %CONTROL_INTERACT.
+#TUT_KNIGHT_R2_PLAYER_ENTER_002
+Bạn có thể tương tác với mọi thứ có viền trắng khi lại gần.
+#TUT_KNIGHT_R2_PLAYER_NEED_TO_FLIP_001
+Dùng nút %CONTROL_INTERACT để lật một cái bàn.
+Hoặc bạn có thể lăn một cái thùng.
+Bạn có thể tương tác với mọi thứ có viền trắng khi lại gần.
+Làm đi, quậy lên nào.
+#TUT_KNIGHT_R2_PLAYER_INTERACT_001
+Bạn có thể tương tác với mọi thứ có viền trắng khi lại gần.
+#TUT_KNIGHT_R2_COMPLETE_001
+Tương tác tuyệt lắm, học trò! Sang phòng kế tiếp!
+#TUT_KNIGHT_R2_PLAYER_INTERACT_TOO_MUCH_001
+Tiến tới thử thách kế tiếp đi, %PLAYER_NICK!
+Mọi thứ có viền trắng khi bạn lại gần đều tương tác được.
+Giờ thì đi đi! Sang phòng kế tiếp!
+Đừng kéo dài phần hướng dẫn này hơn mức cần thiết.
+Đi nhanh lên!
+Đi đi!
+#TUT_KNIGHT_R2_PLAYER_FLIP_TABLE_001
+Bạn có thể dùng chúng làm chỗ nấp khi đấu súng.
+Đúng rồi! Nổi giận lên!
+#TUT_KNIGHT_R2_PLAYER_BREAK_SHIT_001
+Bên trong chẳng có gì đâu, nhưng chúng cản được đạn đấy.
+#TUT_KNIGHT_R2_PLAYER_ROLL_BARREL_001
+Đúng rồi! Phá nát chỗ này đi; lát nữa ta dọn.
+#TUT_KNIGHT_R2_PLAYER_DODGE_ROLL_001
+Lăn đẹp lắm, sau này bạn sẽ cần đến.
+Né điêu luyện làm sao!
+Lăn né mạnh mẽ đấy, %PLAYER_NICK.
+Để dành chút cho sau này.
+Được rồi.
+...
+#TUT_SIGN_OO1
+Ser Manuel từng ở đây.
+//----------------------------------Tutorial Room 003---didgeroll pits
+#TUT_KNIGHT_R3_PLAYER_ENTER_001
+Đường cụt! Dùng lăn né để nhảy qua cái hố đó.
+#TUT_KNIGHT_R3_PLAYER_INTERACT_001
+Lại gần mép và nhấn %CONTROL_DODGEROLL khi đang di chuyển để vượt qua khoảng trống.
+Bạn phải nhảy qua khe nứt đó.
+#TUT_KNIGHT_R3_PLAYER_CROSS_FIRST_PIT_001
+Tuyệt vời! Gặp ta phía trước!
+#TUT_KNIGHT_R3_PLAYER_ENTER_SECOND_ZONE_001
+Tiếp tục đi! Bạn làm được mà!
+#TUT_KNIGHT_R3_PLAYER_ENTER_SECOND_ZONE_002
+Cửa đã mở, nhưng còn một cái hố cuối cùng. Canh thời gian cho khéo!
+#TUT_KNIGHT_R3_PLAYER_INTERACT_0s04
+Bạn làm được rồi! Tiếp tục đi!
+#TUT_KNIGHT_R3_PLAYER_INTERACT_003
+Đi qua cửa đi.
+Nhanh lên.
+Tiến lên.
+#TUT_KNIGHT_R3_PLAYER_FALLS_INTO_PIT_BY_WALKING_001
+Ái! Thử nhấn %CONTROL_DODGEROLL ngay khi tới mép.
+Bạn sẽ làm được.
+Bước thẳng vào luôn, phải không?
+Coi chừng bước chân, %PLAYER_NICK.
+Tôi không nỡ nhìn.
+#TUT_KNIGHT_R3_PLAYER_FALLS_INTO_PIT_BY_DODGEROLLING_001
+Tôi nghĩ bạn lăn né hơi sớm.
+Đợi đến phút chót rồi hãy nhấn %CONTROL_DODGEROLL.
+Lăn né khi chân bạn đang ở vùng đỏ.
+#TUT_KNIGHT_R3_PLAYER_DODGEROLLS_NOT_OVER_PIT_001
+Đúng! Làm vậy đi, nhưng lăn qua hố!
+Bạn lăn thật có khiếu. Dùng nó để tiến lên!
+Ừ, lăn đẹp lắm.
+Được rồi, được rồi. Bình tĩnh nào.
+...
+//----------------------------------Tutorial Room 004---dodgeroll bullets
+#TUT_KNIGHT_R4_DR_BACK_FROM_DEATH
+Chúc mừng, bạn chết ngay trong phần hướng dẫn. Không phải ai cũng làm được vậy.
+#TUT_KNIGHT_R4_DR_EXPLANATION_001
+Đây là bài học quan trọng nhất: bạn có thể lăn né bằng cách nhấn %CONTROL_DODGEROLL và một hướng.
+#TUT_KNIGHT_R4_SPEAK_AGAIN
+Bạn BẤT KHẢ XÂM PHẠM TRƯỚC ĐẠN trong NỬA ĐẦU của cú lăn né, nhưng lại dễ bị thương khi chạm đất.
+Nghĩa là bạn có thể né XUYÊN qua đạn và các mối nguy khác. Cần canh thời gian chính xác.
+Khi bạn ra hiệu, ta sẽ mở rào chắn. Dùng lăn né để tới phía bên phải phòng mà không {wq}toi mạng{w}.
+Đợi đến giây cuối, rồi nhấn %CONTROL_DODGEROLL để bắt đầu lăn. Bạn sẵn sàng làm bài kiểm tra chưa?
+#TUT_KNIGHT_R4_DR_EXPLANATION_002
+#TUT_KNIGHT_R4_HOW_TO_DODGE_ROLL
+Nhấn một hướng và %CONTROL_DODGEROLL để lăn né.
+#TUT_KNIGHT_R4_PLAYER_DODGEROLLS_IN_PLACE
+Tuyệt!
+Vậy đó.
+Có vẻ bạn nắm được rồi.
+Quay lại nói chuyện với ta nhé.
+#TUT_R4_PLAYER_NOT_READY
+Giải thích lại đi.
+#TUT_R4_PLAYER_READY
+Sẵn sàng.
+#TUT_KNIGHT_R4_READY
+Sẵn sàng...
+#TUT_KNIGHT_R4_GO
+CHẠY!
+#TUT_KNIGHT_R4_SUCCESS
+Làm tốt lắm!
+#TUT_KNIGHT_R4_D4_PLAYER_INTERACT_001
+LĂN NÉ là lời cầu nguyện của Gungeoneer, và Gungeon ban phước cho tín đồ của nó.
+Không ai biết vì sao nó chỉ có tác dụng trong Gungeon, chỉ biết rằng Gungeon ban phước.
+Ngươi phải thành thạo lăn né nếu muốn làm chủ Gungeon.
+Sang phòng kế tiếp cho bài học lăn né số 2.
+#TUT_KNIGHT_R4_D4_PLAYER_INTERACT_001_CONTROLLER
+LĂN NÉ là lời cầu nguyện của Gungeoneer, và Gungeon ban phước cho tín đồ của nó.
+Không ai biết vì sao nó chỉ có tác dụng trong Gungeon, chỉ biết rằng Gungeon ban phước.
+Nếu dùng tay cầm, bạn cũng có thể lăn né bằng %CONTROL_ALT_DODGEROLL .
+Ngươi phải thành thạo lăn né nếu muốn làm chủ Gungeon.
+Sang phòng kế tiếp cho bài học lăn né số 2.
+#TUT_KNIGHT_R4_PLAYER_INTERACT_WHILE_BULLETS_ARE_ON_SCREEN
+Dùng %CONTROL_DODGEROLL để né XUYÊN qua đạn.
+Đợi đến khi chúng sắp trúng bạn.
+Tới được phía bên kia phòng nhé, nếu làm được!
+#TUT_KNIGHT_R4_GOOD_DODGE
+Hoàn hảo!
+Chuẩn!
+Quá đỉnh!
+#TUT_KNIGHT_R4_HIT_DURING_ROLL
+Sớm quá, đợi đến giây cuối.
+Sớm quá.
+Bạn chỉ bất khả xâm phạm trong lúc lăn né.
+#TUT_KNIGHT_R4_HIT_BEFORE_ROLL
+Đừng quên né!
+Né thẳng xuyên qua!
+ái.
+ối.
+ui.
+Ờ... cứ cố lên.
+Nhớ là nhấn %CONTROL_DODGEROLL để lăn né nhé?
+//----------------------------------Tutorial Room 004.5 blanks
+#TUT_KNIGHT_BLANKS_FIRST_TALK
+Lăn né là cách đầu tiên và tốt nhất để khỏi chết trong đấu súng.
+#TUT_KNIGHT_BLANKS_CONTINUED_01
+Nhưng đôi khi, số lượng đạn có thể quá sức.
+Ví dụ, không thể né xuyên qua chỗ đó. Nhưng có cách dọn đường!
+#TUT_KNIGHT_BLANKS_CONTINUED_02
+Chúng được gọi là Blank.
+Dùng một cái sẽ xóa mọi đạn của kẻ địch trong phòng, và khiến chúng ngừng bắn một lúc.
+Chúng cũng đẩy lùi kẻ địch gần đó. Rất hay khi cần một giây đổi vị trí.
+Nhặt chúng bằng cách bước lên.
+#TUT_KNIGHT_BLANKS_PICKTHEMUP
+Nhặt một Blank đi!
+Nhặt nó lên!
+#TUT_KNIGHT_BLANKS_KEYBOARD_CONTROL
+Dùng chúng bằng cách nhấn nút %CONTROL_USEBLANK.
+#TUT_KNIGHT_BLANKS_CONTROLLER_CONTROL
+Dùng Blank bằng cách nhấn cùng lúc %CONTROL_L_STICK_DOWN và %CONTROL_R_STICK_DOWN.
+#TUT_KNIGHT_BLANKS_USEONENOW
+Dùng một Blank để dọn đạn, rồi nhanh chóng chui qua khe hở!
+#TUT_KNIGHT_BLANKS_KEYBOARD_CONTROL_REMINDER
+Nổ Blank đi!
+Dùng chúng bằng cách nhấn nút %CONTROL_USEBLANK.
+Dùng Blank để xóa đống đạn này!
+#TUT_KNIGHT_BLANKS_CONTROLLER_CONTROL_REMINDER
+Nổ Blank đi!
+Nhấn cùng lúc %CONTROL_L_STICK_DOWN và %CONTROL_R_STICK_DOWN để dùng Blank!
+Dùng Blank để xóa đống đạn này!
+#TUT_KNIGHT_BLANKS_TOOSLOW
+Blank chỉ chặn đạn trong thời gian ngắn. Thử lại đi.
+Thêm lần nữa!
+Lại nào!
+#TUT_KNIGHT_BLANKS_DODGEROLL
+Lăn né không cứu bạn khỏi cảnh này đâu.
+Thành thạo lăn né nghĩa là biết lúc nào không nên dùng nó.
+Thôi né đi và dùng một Blank.
+#TUT_KNIGHT_BLANKS_TOOKDAMAGE
+Cố đừng đâm đầu vào đạn.
+Dùng Blank đi!
+ái.
+#TUT_KNIGHT_BLANKS_SUCCESS
+Xuất sắc!
+Blank được nạp lại mỗi tầng, cứ dùng khi cần!
+Chúng cũng có thể tìm thấy khắp Gungeon, nhưng đừng trông chờ vào đó.
+Tiến lên!
+#TUT_KNIGHT_BLANKS_EXTRA_TALK
+Lực của Blank có thể làm lộ và thậm chí phá vỡ tường giả.
+Nếu thấy vết nứt trên tường, hãy dùng Blank để nổ tung nó.
+Đi thẳng qua đi.
+Đi đi.
+Đi!
+//----------------------------------Tutorial Room - Healing
+#TUT_KNIGHT_MEDKIT_OVER_HERE
+Ở đây này!
+#TUT_KNIGHT_MEDKIT_GET_SHOT
+{wj}Ngáp.{w}
+Bằng cách nào đó bạn bắn trượt. Lạ thật.
+#TUT_KNIGHT_MEDKIT_DONE
+Đi đi.
+Nhanh lên.
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT
+Bạn đến được rồi!
+Bạn biết lăn né, bắn súng và dùng Blank, nhưng còn nhiều điều phải học.
+Bạn cần biết cách dùng những món không có dạng súng.
+Ví dụ như Medkit này! Nó sẽ hồi máu cho bạn.
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_USE_MEDKIT
+Nhặt nó bằng cách lại gần và nhấn nút %CONTROL_INTERACT.
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_PICKITUP
+Lấy nó đi!
+Nhấn %CONTROL_INTERACT gần Medkit để nhặt!
+Nhặt cái Medkit đó lên!
+Đi nhặt cái đó đi!
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_PICKEDUP
+Nhấn nút %CONTROL_USEITEM để dùng.
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_FULL_HEALTH
+Giờ bạn còn nhiều máu, nên {wj}đừng{w} dùng vội.
+Nhưng khi thấy cần... hãy bấm nút %CONTROL_USEITEM để dùng.
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_MID_HEALTH
+Bạn vẫn còn sức chiến đấu, nên có thể chờ rồi hãy dùng.
+Dù quyết định thế nào, hãy nhớ nút %CONTROL_USEITEM dùng để sử dụng vật phẩm.
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_LOW_HEALTH
+Trông bạn không ổn lắm. Nên hồi máu ngay.
+Nhấn nút %CONTROL_USEITEM để dùng Medkit và tự hồi máu!
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK_MEDKIT_DONE
+Được rồi, đi thẳng qua đi!
+//----------------------------------Tutorial Room 005---gun
+#TUT_KNIGHT_R5_PLAYER_INTERACT_001
+Bạn nắm được căn bản rồi, %PLAYER_NICK. Chắc bạn xứng đáng được thưởng.
+Một khẩu súng xứng với tầm vóc và kinh nghiệm của bạn.
+#TUT_KNIGHT_R5_WAITING_FOR_PLAYER_TO_OPEN_CHEST_001
+Mở nó đi.
+#TUT_KNIGHT_R5_PLAYER_INTERACT_BEFORE_PICKING_UP_GUN
+Nhận phần thưởng đi, học trò!
+Cầm lấy khẩu súng đó!
+#TUT_KNIGHT_R5_PLAYER_PICKED_UP_GUN
+Hãy bắn mấy thứ đồ bỏ ta để quanh đây.
+#TUT_KNIGHT_R5_SHOOT_MORE_STUFF
+Đừng ngại, bắn nát mấy thứ này đi.
+#TUT_KNIGHT_R5_SHOOT_COME_BACK
+Được rồi, ta nghĩ bạn nắm được rồi. Quay lại đây.
+#TUT_KNIGHT_R5_SPAWN_ENEMY
+Dùng %CONTROL_AIM để ngắm và %CONTROL_FIRE để bắn.
+Nạp đạn bằng nút %CONTROL_RELOAD.
+Nhưng trước tiên, bạn cần thứ gì đó để bắn.
+Một cư dân bản địa của Gungeon... tàn nhẫn, hung bạo và khát máu.
+#TUT_KNIGHT_R5_SHOT_BY_PLAYER
+Bạn bắn trúng ta.
+Vèo.
+Ngươi không làm hại được ta, vì ta đã vượt khỏi kiếp phàm.
+Không hiệu quả lắm...
+#TUT_KNIGHT_R5_KILL_HIM_001
+Giờ thì...
+#TUT_KNIGHT_R5_KILL_HIM_002
+GIẾT HẮN!
+#TUT_KNIGHT_R5_KILL_HIM_003
+{wj}KẾT LIỄU HẮN!{w}
+{wj}DỨT ĐIỂM HẮN!{w}
+GUNGEON KHÔNG CHỖ CHO LÒNG THƯƠNG XÓT!
+#TUT_KNIGHT_R5_PLAYER_SHOOT_KNIGHT_WHILE_BULLETMAN_IS_ALIVE
+{wj}Không phải ta, đồ ngốc!{w}
+Ta mới là chủ nhân ở đây!
+Không!
+#TUT_KNIGHT_R5_PLAYER_INTERACT_WHILE_BULLETMAN_IS_ALIVE
+Bớt nói, bắn nhiều vào.
+#TUT_KNIGHT_R5_KILLED_HIM
+Máu lạnh. Ngươi quả thật tàn nhẫn.
+#TUT_KNIGHT_R5_GOOD_LUCK_FINAL
+Mấy phòng tới sẽ là những trận súng thật sự.
+Hạ hết kẻ địch trong mỗi phòng thì cửa sẽ mở.
+Ta sẽ gặp ngươi vài phòng phía trước. Đi đi!
+#TUT_KNIGHT_R5_PLAYER_INTERACT_AFTER_ROOM_COMPLETION
+Đừng quên bạn có thể nạp đạn bằng nút %CONTROL_RELOAD.
+Nếu tìm được khẩu súng khác, bạn có thể đổi sang nó bằng %CONTROL_QUICKSWITCHGUN.
+Giữ %CONTROL_SWITCHGUN_ALT để vứt súng.
+Khẩu súng ban đầu có đạn vô hạn, còn các khẩu khác thì có giới hạn.
+Hãy giữ đủ đạn cho những khẩu súng bạn thích nhất.
+Bạn có thể ngắm và di chuyển ngược hướng nhau. Đôi khi nên làm vậy!
+#TUTORIAL_KNIGHT_GUNS_NOTE_01
+Dùng %CONTROL_QUICKSWITCHGUN để đổi súng. -Manny
+#TUTORIAL_KNIGHT_GUNS_NOTE_02
+Nếu có từ hai khẩu súng trở lên, giữ %CONTROL_QUICKSWITCHGUN để làm chậm thời gian và chọn khẩu bạn muốn. -Manny
+//----------------------------------Tutorial Room - Teleporter
+#TUT_KNIGHT_TELEPORTER_FIRST_TALK
+Thấy thứ ở phía bên kia không? Đó là Teleporter.
+Khi tìm thấy một cái, bạn luôn có thể quay lại đó miễn là không đang chiến đấu.
+#TUT_KNIGHT_TELEPORTER_EXPLANATION_CONTROLLER_001
+Để dùng, trước hết giữ %CONTROL_MAP để mở bản đồ. Rồi chọn biểu tượng %SYMBOL_TELEPORTER bạn muốn dịch chuyển tới, và nhấn %CONTROL_INTERACT để đến đó.
+Hiểu chưa? Hay để ta giải thích lại?
+#TUT_KNIGHT_TELEPORTER_EXPLANATION_KEYBOARD_001
+Để dùng, trước hết giữ %CONTROL_MAP để mở bản đồ. Rồi nhấp vào biểu tượng %SYMBOL_TELEPORTER bạn muốn dịch chuyển tới.
+Hiểu chưa? Hay để ta giải thích lại?
+#TUT_KNIGHT_TELEPORTER_OK_THEN
+Tốt. Giờ dùng teleporter để vượt qua khoảng trống.
+#PLAYER_TELEPORTER_RESPONSE_PLAYER_READY
+Hiểu rồi.
+#PLAYER_TELEPORTER_RESPONSE_PLAYER_NOT_READY
+Làm ơn nói lại lần nữa!
+#TUT_KNIGHT_TELEPORTER_EXPLANATION_OTHER_SIDE
+Nhớ nhé, bạn có thể dịch chuyển tới bất kỳ Teleporter nào trên bản đồ, không chỉ ở cùng phòng. Nhưng chúng không hoạt động khi bạn đang chiến đấu!
+Nếu nhấn %CONTROL_INTERACT khi đứng trên cổng đó, bạn có thể dùng nó để dịch chuyển về chỗ cũ.
+Ta sẽ đợi ở vài phòng phía bắc. Hãy khám phá đi! Cố tìm khẩu súng tốt hơn trước khi thách đấu {wj}TRÙM{w}.
+#TUT_KNIGHT_TELEPORTER_ANOTHER_QUESTION
+Còn câu hỏi nào nữa không?
+#PLAYER_TELEPORTER_RESPONSE_003
+Sao giờ Teleporter trông như vậy?
+#PLAYER_TELEPORTER_RESPONSE_004
+Không. Tôi ổn.
+#TUT_KNIGHT_TELEPORTER_EXPLANATION_RETURNING
+Đến gần cổng đã mở và nhấn %CONTROL_INTERACT để quay về chỗ bạn đứng lúc dịch chuyển lần đầu.
+#TUT_KNIGHT_TELEPORTER_MEET_AHEAD
+Vậy gặp ngươi ở phía trước!
+//----------------------------------Teleporter Room Derision
+#TUTORIAL_KNIGHT_TELEPORTER_SHOTBYPLAYER
+Gió thổi à? Không, ta đang ở dưới lòng đất.
+Buồn cười thật.
+Vẫn buồn cười.
+Giờ bớt rồi.
+Độ hài hước đang giảm.
+Đang giảm.
+{wj}...đang giảm...{w}
+Dừng. Lại.
+...
+#TUT_KNIGHT_TELEPORTER_FELLINPIT
+Ối.
+Dai dẳng thật.
+Ngươi phải dùng teleporter.
+#TUT_KNIGHT_TELEPORTER_JUMPEDINPIT
+Xa quá, ngươi không nhảy qua được.
+Một cú nhảy đức tin. Tiếc là cái hố này chỉ theo thế tục.
+Ngươi muốn chết lắm hả?
+Ngươi phải dùng teleporter.
+//----------------------------------Tutorial Room 007---boss
+#TUT_KNIGHT_R7_PLAYER_ENTER_001
+Hãy nói chuyện với ta khi sẵn sàng cho {wq}THỬ THÁCH CUỐI CÙNG!{w}
+#TUT_KNIGHT_R7_PLAYER_INTERACT_001
+Ngươi đã sẵn sàng đem mọi thứ đã học ra thử thách chưa?
+#TUT_R7_PLAYER_QUESTION_001
+Chưa.
+#TUT_KNIGHT_R7_PLAYER_INTERACT_002
+Ngươi còn định làm gì nữa? Lăn vòng vòng à?
+#TUT_KNIGHT_R7_PLAYER_ROLLS_AROUND
+Chà, chắc ta tự đưa mình vào tròng rồi nhỉ?
+#TUT_R7_PLAYER_QUESTION_002
+Có, làm thôi.
+#TUT_KNIGHT_R7_PLAYER_INTERACT_003
+Vậy thì...
+Hãy đối đầu ta trong {wj}ĐƠN ĐẤU!{w}
+#TUT_KNIGHT_FIGHT_BEGIN_002
+BẮT ĐẦU NÀO!
+#TUT_KNIGHT_R7_TAUNT_001
+ĐÚNG, NHƯ THẾ!
+ĐAU THÊM NỮA ĐI!
+HÃY KHIẾN TA CẢM THẤY {wq}SỐNG{w} LẠI!
+#TUT_KNIGHT_R7_PLAYER_WIN_001
+#TUT_KNIGHT_R7_PLAYER_TAKES_DAMAGE_001
+Ngươi chưa sẵn sàng đâu!
+#TUT_KNIGHT_FIGHT_SUCCESS_001
+Ngừng bắn! Ngừng bắn!
+Ngươi đã thắng ta... ta, Manuel vĩ đại!
+Ta cai trị những đại sảnh này bao lâu, vậy mà bị kẻ như ngươi đánh bại!
+Triều đại của Ser Manuel, chủ nhân Gungeon, kết thúc thật không kèn không trống!
+Ngươi làm được rồi, ngươi đã phá đảo cả game.
+Cứ bỏ mặc ta chết ở đây, lần nữa!
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+Ta chẳng còn gì để nói.
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+Sao ngươi hành hạ ta?
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+Đi đi!
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+Ngươi không có việc gì tốt hơn để làm sao?
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+{wq}hức{w}
+Ta thề giữ im lặng, và khóc.
+{wq}hức{w}
+#TUT_R7_PLAYER_LIFE_STORY_001
+#TUT_R7_PLAYER_LIFE_STORY_002
+Kể tôi nghe cả cuộc đời ông đi.
+#TUT_KNIGHT_R7_HASSHIELD_01
+Khoan... cái khiên đó!
+Ngươi đã tìm thấy {wj}khiên của ta{w}...
+Nghĩa là... ngươi biết {wq}bí mật khủng khiếp{w} của ta.
+ĐÚNG VẬY! Ta chưa từng chinh phục Gungeon! Ta cũng không chắc đây còn là Gungeon nữa!
+Nhục nhã quá! Tất cả là lỗi của tên khốn đó...
+#TUT_KNIGHT_R7_SHIELD_PLAYER_RESPONSE_01
+Lỗi của ai?
+#TUT_KNIGHT_R7_SHIELD_PLAYER_RESPONSE_02
+Tôi đã đoán vậy. Tạm biệt.
+#TUT_KNIGHT_R7_HASSHIELD_02
+Tên rắn độc Blockner! Bọn ta {wj}lẽ ra{w} là đồng đội.
+Nhưng ngay sau khi đến nơi, ta bị bắn từ sau lưng.
+Khi tỉnh dậy, ta bị nhốt trong một thứ như... cái rương.
+Ta kêu cứu nhưng chẳng ai đến. Ta chắc chính hắn đã bắn ta.
+Ta nghĩ hắn muốn giữ Khẩu Súng cho riêng mình... nhưng chắc hắn không đến được.
+#TUT_KNIGHT_R7_HASSHIELD_02A
+Tên rắn độc Blockner.
+#TUT_KNIGHT_R7_HASSHIELD_02B
+Bọn ta định cướp bóc chốn này, như những nhà thám hiểm kiểu cổ.
+Có khi còn dùng Khẩu Súng để, ờ, đặt vài canh bạc hời.
+Nhưng khi ta cuối cùng cũng phá được cái rương đó, Blockner đã biệt tăm từ lâu.
+Ban đêm các bức tường dịch chuyển, và ta thấy mình bị nhốt kín.
+#TUT_KNIGHT_R7_SHIELD_PLAYER_RESPONSE_03
+Chuyện hay đấy. Tôi đi đây.
+#TUT_KNIGHT_R7_SHIELD_PLAYER_RESPONSE_04
+Sao ông biết hắn chưa thành công?
+#TUT_KNIGHT_R7_HASSHIELD_04
+Vì nếu Blockner đã thay đổi quá khứ, hắn sẽ chẳng bao giờ đến Gungeon, và ta cũng vậy.
+Nhưng ta vẫn còn ở đây. Nên hắn hẳn đã rời đi...
+Hoặc có lẽ hắn cũng kẹt trong Gungeon. Tên khốn đó đáng đời.
+#TUT_KNIGHT_R7_HASSHIELD_05
+Nếu gặp hắn... nhắn rằng Manny gửi lời "Chào." Ngươi hiểu ý ta chứ.
+#TUT_KNIGHT_R7_SHIELD_PLAYER_RESPONSE_05
+Hiểu rồi.
+#TUT_KNIGHT_R7_SHIELD_PLAYER_RESPONSE_06
+Ông muốn tôi giết hắn à?
+#TUT_KNIGHT_R7_HASSHIELD_06
+Này! Ai nói gì đến chuyện {wj}giết{w} đâu.
+Nhưng mà có, làm ơn đi.
+#TUT_KNIGHT_R7_HASSHIELD_07
+Dù sao, ta chẳng còn gì để dạy ngươi nữa.
+Chúc may mắn với Gungeon và quá khứ của ngươi.
+#TUT_KNIGHT_R7_HASSHIELD_07B
+Thôi vậy. Dù sao, ta chẳng còn gì để dạy ngươi nữa. Ngắm cho vững, %PLAYER_NAME.
+#TUT_KNIGHT_R7_HASSHIELD_08
+Vậy là đủ. Đi đi.
+Gặp Blockner là ngươi nhận ra ngay. Hắn nói theo lối cổ.
+Để ta yên mà học. Lần tới đối đầu, sức mạnh của ta sẽ gấp ngàn lần.
+Để ta yên.
+#TUT_KNIGHT_R7_HASSHIELD_09
+Vậy là đủ. Đi đi.
+Gặp Blockner là ngươi nhận ra ngay, hắn mặc bộ giáp màu đỏ & đen.
+Để ta yên mà học. Lần tới đối đầu, sức mạnh của ta sẽ gấp ngàn lần.
+Để ta yên.
+#TUT_TEST_001
+Nếu không bị tên phản bội đó phản, ta đã chẳng đến nông nỗi này!
+#TUT_TEST_002
+Được rồi, tôi hỏi nhé. Ông đang nói về ai?
+#TUT_TEST_003
+Vẫn không hứng thú, ông già ạ.
+#TUT_TEST_004
+Lại bị gạt sang một bên! Tuyệt vọng!
+#TUT_TEST_SHOTAGAIN_beforefight
+Chưa.
+Chờ chút.
+Ta chưa sẵn sàng.
+Lại đây nếu ngươi muốn đánh!
+#TUT_TEST_SHOTAGAIN_notinterested
+Ngươi thắng rồi.
+Bắn ta thêm cũng vô ích!
+Đủ rồi.
+Ngươi tệ nhất.
+Tệ {wq}TUYỆT ĐỐI{w} nhất!
+Giờ đi chơi game thật đi.
+...
+#TUT_TEST_SHOTAGAIN_interested
+Thôi nào!
+Để dành vài viên đạn cho Blockner đi.
+Nóng tính nhỉ.
+Ta đã kể ngươi nghe đời ta rồi.
+Ngươi không thấy thương hại ta sao?
+Ngươi thắng rồi.
+Làm vậy chẳng ích gì!
+Đủ rồi.
+Ngươi tệ thật đấy.
+Tệ {wq}TUYỆT ĐỐI{w} nhất!
+Giờ đi chơi game thật đi.
+...
+...
+//----------------------------------Manuel's Rival
+#RIVAL_ENTERED_ROOM_01
+Lính canh! À. Khoan. Lại là một "Gungeoneer".
+#RIVAL_MANY_ROLLS_01
+Những cú lăn đó... ngươi học ở đâu vậy?
+#RIVAL_MANY_TAKEPLAYERDAMAGE_BEFORE_AGGRO
+Bắn lén!? Ta ưa phong cách của ngươi.
+Thêm lần nữa là ta sẽ gây sự đấy!
+#RIVAL_FIRST_TALK_01
+Chào bạn hiền, hân hạnh gặp mặt! 
+Điều gì đưa ngươi đến hầm súng này?
+#RIVAL_FIRST_RESPONSE_01
+Tìm KHẨU SÚNG, như mọi người.
+#RIVAL_FIRST_RESPONSE_02
+Ông biết tôi đến đây vì sao mà.
+#RIVAL_SECOND_TALK_01
+Ồ. Nhẹ cả người!
+...ý ta là, tất nhiên rồi.
+Bọn ta bỏ cuộc tìm kiếm đó ngay sau khi gã trợ lý ngu ngốc của bọn ta dính mấy viên đạn.
+Hẹn gặp lại, nhà thám hiểm.
+#RIVAL_ALT_TALK_01
+Còn gì nữa không?
+#RIVAL_ALT_RESPONSE_01
+Không.
+#RIVAL_ALT_RESPONSE_02
+Có, tôi đến vì ÔNG!
+#RIVAL_ALT_TALK_02
+Vậy thì cứ đi đường ngươi đi, nhà thám hiểm.
+#RIVAL_SECOND_TALK_02
+Ờ... ta không hiểu ngươi nói gì!
+Ngươi đến đây để giết quá khứ của mình, phải không?
+#RIVAL_SECOND_RESPONSE_01
+Manny gửi lời "Chào."
+#RIVAL_SECOND_RESPONSE_02
+Đùa thôi!
+#RIVAL_THIRD_TALK_01
+Ồ, phù... à, tất nhiên rồi!
+Sao ngươi lại không đùa chứ?
+A ha ha ha.
+#RIVAL_THIRD_TALK_02
+À... ta hiểu rồi.
+Ngươi biết ta sẽ không ngồi yên chịu chết chứ?
+#RIVAL_FINAL_RESPONSE
+Biết.
+#RIVAL_RUN_AWAY
+Vậy thì...
+Coi chừng sau lưng!
+#RIVAL_FINAL_TALK
+Có vẻ quá khứ của ta đã đuổi kịp rồi.
+Đến lúc {wj}Giết nó!{w}
+#RIVAL_KILLED_01
+Chết tiệt. 
+Bại dưới tay môn đồ của Manny...
+{wq}Nhục nhã!{w}
+Có lẽ "cú lăn né" mà hắn luôn nhắc đến đúng là có gì đó.
+Điều ta không hiểu là sao đạn không trúng ngươi. Rõ ràng chúng phải trúng chứ.
+Ta nghĩ... ta sẽ quay về Breach.
+#RIVAL_FOYER_FIRST
+Manny! Lâu quá rồi! Ông... ờ... chẳng thay đổi chút nào!
+Ông lúc nào cũng khá nhợt nhạt.
+...
+//-----TODO write some more here if you want- maybe flesh the story out a bit
+#RIVAL_RUNBASEDMULTILINE_FOYER
+Chắc tôi nên cảm ơn ngươi vì đã thương hại Manny. Nhưng tôi sẽ không.
+Giết trả thù chút giữa bạn bè thì có sao?
+Mà cái chết ở đây dường như chẳng có nghĩa lý gì mấy.
+Mắc kẹt ở đây đến vĩnh viễn.
+Chắc cũng chẳng khác trước là mấy, hồi tôi còn sống nhưng mắc kẹt ở đây đến vĩnh viễn.
+Những hầm ngục khác mà tôi với Manny từng cướp chẳng có súng nào. Toàn là kim loại sắc.
+Có lẽ giờ tôi cuối cùng cũng học được cách lăn.
+#RIVAL_RUNBASEDMULTILINE_STOPPER
+...
+//----------------------------------Gungeon Guardians
+#GUNGEON_GUARDIAN_DO_TUTORIAL
+Dừng bước, %PLAYER_NAME. Trước khi xuống, ngươi nên học đường lối của Gungeon từ Manuel Vĩ Đại, trong Đại Sảnh Tri Thức.
+#GUNGEON_GUARDIAN_TUTORIAL_COMPLETE
+Giờ ngươi đã sẵn sàng để Bước Vào... Gungeon.
+#GUNGEON_GUARDIAN_PLAYER_AFFIRM
+Tôi sẽ đi tìm Ser Manuel.
+#GUNGEON_GUARDIAN_PLAYER_NEGATE
+Hướng dẫn là dành cho đồ ngốc.
+Manuel? Dành cho đồ ngốc thôi!
+#GUNGEON_GUARDIAN_INFORM
+Đại Sảnh Tri Thức ở phía dưới bên trái.
+#GUNGEON_GUARDIAN_REGRET
+Ha ha ha, ngươi nói đúng. Chúc mừng cái chết sắp đến của ngươi!
+#GUARDIAN_RUNBASEDMULTILINE_FOYER
+Gungeon đang chờ, %PLAYER_NICK.
+Thêm một ván nữa?
+Vào trong đi!
+Không được mang súng vào Breach.
+Theo ngươi, kẻ này sẽ đi được bao xa?
+Trông ngươi mạnh hơn lần trước. 
+Một kẻ kiên trì, hả? Rồi ai cũng bỏ cuộc thôi.
+#GUARDIAN_RUNBASEDMULTILINE_STOPPER
+Gungeon đang chờ, %PLAYER_NAME.
+//-------------Crestfallen Lizard Man
+//-------------Sad, despondent, but somewhat amused at your hope.
+#CRESTFALLEN_INTERACT_001
+Chà, có gì đây? Hẳn ngươi là người mới đến.
+Để ta đoán. Đến để thay đổi quá khứ, phải không? Ngươi không phải người đầu tiên.
+Nhưng ở đây không có sự cứu rỗi.
+Ta từng giống ngươi, đến để thay đổi quá khứ.
+Và giờ ta chẳng còn tương lai...
+Hê hê hê hê...
+#CRESTFALLEN_INTERACT_003
+Thôi, đã đến đây thì... để ta giúp ngươi.
+Trước khi vào, có lẽ ngươi nên nói chuyện với Manny.
+Ông ấy ở ngay sau cánh cửa này.
+Ông ấy sẽ... dẫn ngươi đi tham quan...
+Nào, đi đi. Đó là lý do ngươi đến mà, phải không? Đến ngôi đền bị nguyền rủa này?
+Hạ hạ hạ hạ...
+#CRESTFALLEN_INTERACT_004
+Ồ, ngươi đã thấy linh hồn lạc lối đó chưa?
+...Ser Manuel. 
+Ông ấy kẹt trong những đại sảnh đó, lạc đường. Thật đáng buồn.
+Hạ hạ...
+#CRESTFALLEN_INTERACT_005
+Lạ thật, nơi này thay đổi, và làm con người thay đổi.
+Con chim đó đã ở đây trước khi Viên Đạn vĩ đại giáng xuống...
+Giờ nó chẳng còn là thú cưng của ai...
+Hê hê...
+#CRESTFALLEN_INTERACT_BEHOLSTER
+À, vậy là ngươi đã hạ con mắt khổng lồ.
+Đừng hy vọng quá. Bên dưới còn nhiều quái vật hơn và tệ hơn.
+Hê hê hê...
+#CRESTFALLEN_INTERACT_BASHELLISK
+Con rắn khổng lồ đó đã cướp mạng nhiều người.
+Chắc chắn sẽ có con khác trỗi dậy... từ vỏ đạn của những kẻ khác.
+Nhưng... làm tốt lắm, trong lúc này...
+Hê hê hê...
+#CRESTFALLEN_INTERACT_DOORMIMIC
+Con thú kỳ lạ đó.
+Giả làm cánh cửa... Nó có lừa được ngươi không?
+Hạ hạ... 
+#CRESTFALLEN_INTERACT_GORGUN
+...Gorgun. Ngươi đã gặp cô ta.
+Và giết cô ta, có vẻ vậy. Cô ta có hóa đá ngón tay bóp cò của ngươi không?
+#CRESTFALLEN_INTERACT_BULLETKING
+Nhà Vua đã bị phế truất... ta có nên gọi ngươi là bệ hạ?
+Hê hê hê...
+#CRESTFALLEN_INTERACT_BULLETBROS
+Hai gã côn đồ đó... bọn Gundead cục súc.
+Chúng có chống cự nhiều không?
+#CRESTFALLEN_INTERACT_TANK
+Bọn Gundead đã chiếm lại tất cả... kể cả cái Tank đó. 
+Từ lâu lắm rồi, chúng từng cố chiếm nơi này bằng vũ lực.
+Nhưng hãy tận hưởng thành công đi. Ngươi xứng đáng với đúng thứ đó...
+Hạ hạ...
+#CRESTFALLEN_INTERACT_POWDERSKULL
+...đống bụi đó.
+Ngươi đã đi sâu trong mỏ. 
+Vậy là ngươi đã đấu với Đầu Lâu Vĩ Đại, hả?
+Mọi thứ ở đây rồi cũng chết, nhưng xương thì còn lại.
+Nhưng ta sẽ không nghĩ nhiều về chuyện đó.
+...
+#CRESTFALLEN_INTERACT_DEMONWALL
+Hàng rào địa ngục đã đổ. 
+Giờ chẳng còn mấy thứ cản đường ngươi, nhà thám hiểm...
+...nhưng chút ít còn lại, càng ít người vượt qua được.
+Nhưng ta sẽ không lo.
+Ngươi luôn có thể... thử lại.
+Hê hê...
+#CRESTFALLEN_INTERACT_STATUES
+Bốn bức tượng cổ cho bốn viên đạn đã chết.
+...và giờ ngay cả tượng của chúng cũng nát thành bụi.
+Nói ta nghe... ở cuối đường.
+Ngươi có thấy cô ta không?
+Ta thấy trong mắt ngươi là có.
+Hãy biết rằng: cô ta đứng sau phần lớn chuyện này.
+#CRESTFALLEN_INTERACT_OLDKING
+...Vua Chết. 
+Ngươi đã chấm dứt triều đại của hắn mãi mãi, và giờ tận mắt thấy Lò Rèn.
+Không nhiều người nói được như vậy.
+...ngươi có thấy tự hào không?
+Hê...
+#CRESTFALLEN_INTERACT_BLOBULORD
+Ồ, vậy là ngươi đã hạ chúa tể chất nhầy.
+Đã khá lâu rồi không ai dấn thân xuống những chốn sâu đó.
+...ngươi có tìm thấy gì đáng chú ý nữa không, dưới ngục tối?
+Hê hê...
+#CRESTFALLEN_INTERACT_BLOCKNER
+Ser Manuel đã nhập hội với chúng ta, ta thấy.
+...và... cả người bạn khó ưa của ông ấy.
+#CRESTFALLEN_INTERACT_BUNKER
+Bọn Gundead đã trở nên khá cần cù.
+Đủ tổ chức để chiếm cái boongke đó...
+...chà, thú vị đấy, ngươi không nghĩ vậy sao?
+Hạ...
+#CRESTFALLEN_INTERACT_DRAGUN
+Gì cơ? Ngươi đã hạ một con thú khổng lồ, sâu trong Lò Rèn...?
+... Có thể nào là thật?
+... không. Chắc ngươi nói dối.
+#CRESTFALLEN_INTERACT_LICH
+Một lich, bên dưới Lò Rèn, trong Phòng thứ sáu bí ẩn...
+Sao ngươi cứ quay lại với ta hoài?
+Sao lại hành hạ ta thế này?
+Nơi này còn gì để lại cho ngươi nữa chứ?
+Làm ơn... cứ để tôi yên. 
+#CRESTFALLEN_INTERACT_HIGHPRIEST
+...Kẻ Đầu Tiên của Dòng Tu, đã sa ngã.
+...Phải thú nhận, tôi không ngờ sẽ thấy ngày này.
+Hê...
+#CRESTFALLEN_INTERACT_RESCUED_SORCERESS
+Cái gì đây?
+Một đại phu nhân phép thuật đã trở lại những đại sảnh này...?
+...
+#CRESTFALLEN_INTERACT_RESCUED_FRIFLE_AND_MAUSER
+Tôi thấy cặp đôi định mệnh đó đã quay lại.
+Lần này cũng không xong, hả?
+Vậy thì, họ cũng chẳng khác gì mấy kẻ khác.
+Hê hê...
+#CRESTFALLEN_INTERACT_ACTIVATED_META_SHOP
+Gã lái buôn phiền phức đó...
+Một đứa trẻ hay hờn dỗi...
+Được bảo vệ bởi gã khổng lồ có trái tim bằng chì.
+Hợp với nơi này đấy.
+#CRESTFALLEN_NO_MORE
+Hm? Gì nữa đây?
+Tôi không muốn tán gẫu. Để tôi yên.
+#CRESTFALLEN_NO_MORE_2
+Giờ lại là gì nữa?
+Bạn hỏi nhiều quá.
+#CRESTFALLEN_POST_BEAT
+Bạn giết quá khứ, vậy mà vẫn ở đây?
+Mà thôi, tôi biết gì về du hành thời gian đâu?
+Hoặc có lẽ bạn còn việc gì đó chưa làm xong...
+#CRESTFALLEN_RUNBASEDMULTILINE_FOYER
+Tôi không hiểu sao bạn còn cố.
+Bỏ cuộc luôn đi thì hơn?
+Sao không... ở lại đây uống một chầu?
+Điều gì khiến bạn cứ tiếp tục thế này...?
+Bạn sẽ không thay đổi được gì đâu. Thật ra chẳng ai làm được.
+...bạn nghĩ Khẩu Súng có thật không?
+#CRESTFALLEN_RUNBASEDMULTILINE_STOPPER
+hm.
+...
+...
+#CRESTFALLEN_PARADOX
+...Tôi uống nhiều quá rồi.
+Tôi nhìn không rõ nữa... mặt bạn... tím ngắt và kỳ quặc.
+Tôi cần ngủ...
+//-----------------------------------------SORCERESS & ROYAL GUARDS
+#SORCERESS_JAIL_RESCUE
+À... bình thường ta chẳng thèm nói chuyện với kẻ hạ đẳng, huống chi một kẻ tầm thường thế này.
+Nhưng ta đoán dịp này cũng cần chút phép lịch sự.
+Cảm ơn sự giúp đỡ... tàm tạm của ngươi.
+Lát nữa gặp ta ở Breach. Giờ thì cút đi.
+#SORCERESS_JAIL_REPEAT
+Sự kiên nhẫn của ta cạn dần rồi.
+Cút đi.
+#SORCERESS_JAIL_TAKEDAMAGE
+Ngươi sẽ phải trả giá!
+Cút đi!
+#GUARD_JAIL_RESCUE
+. . .
+#SORCERESS_FIRST_MAGIC_INTRO
+À... là ngươi.
+Ngươi đã ở Gungeon khá lâu rồi nhỉ...?
+Chắc giờ chán lắm khi cứ lặp đi lặp lại một việc?
+Có lẽ ta có thể khiến mọi thứ... thú vị hơn... với một khoản quyên góp nhỏ.
+#SORCERESS_MAGIC_INTRO
+Lại là ngươi. Ngươi cần một lời ban phước mới sao?
+Ngươi muốn một lời ban phước chứ?
+#SORCERESS_ACCEPT
+Chơi luôn. <Trả %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#SORCERESS_DECLINE
+Lần này thì thôi.
+#SORCERESS_NOT_ENOUGH_MONEY
+Ngươi không đủ tiền mua phước của ta. Vậy cút đi.
+#SORCERESS_ACCEPTED
+Vậy hãy được Khẩu Súng ban phước. Tận hưởng đi.
+#SORCERESS_DECLINED
+...vậy thì, cút đi!
+//---what you get when you talk to her out
+#SORCERESS_RUNBASED_MULTILINE_GENERIC
+Được ban phước, chuyến đi bên dưới của ngươi sẽ... khá khó đoán.
+Ta chán nhìn nơi này rồi. Ta khao khát được ở bất cứ đâu khác.
+Ta tưởng có thể phá vòng lặp, nhưng phép thuật của ta không sánh được thứ đã tạo ra nơi này.
+#SORCERESS_RUNBASED_MULTILINE_STOPPER
+Giờ hãy để ta yên.
+Đi đi.
+#SORCERESS_GUARD_RUNBASED_MULTILINE_GENERIC
+Phu Nhân của chúng ta ít kiên nhẫn lắm. Nhận phước rồi đi đi.
+Đừng có cử động đột ngột, kẻ hạ đẳng.
+Đừng dây dưa.
+#SORCERESS_GUARD_RUNBASED_MULTILINE_STOPPER
+Giờ thì đi đi.
+//-----------------------------Truth Knower
+#TRUTH_KNOWER_INTRO_A
+Ta là Anh Albern, Kẻ Thông Tỏ {wq}Vài{w} Sự Thật.
+#TRUTH_KNOWER_INTRO_B
+Nếu ngươi muốn mở {wq}Rương Sự Thật{w} của ta, hãy suy ngẫm câu hỏi này...
+#TRUTH_KNOWER_QUESTION
+0.25|Màu ngươi yêu thích là gì?$Đỏ.$Xanh dương.
+0.25|{wq}Thuốc súng{w} làm từ gì? $Lưu huỳnh, than củi và kali nitrat.$Đậu thần.
+0.25|LASER là một từ viết tắt.$Đúng.$Sai.
+0.25|Sáng nay ngươi ăn gì?$Cháo yến mạch.$Lũ ranh như ngươi.
+0.25|Ngươi có thấy may mắn không?$Có.$Không.
+0.25|Ta đang nghĩ đến số nào?$9.$10.
+0.25|{wq}Ngươi{w} đang nghĩ đến số nào?$10.$9.
+0.25|Ta đang giơ mấy ngón tay?$Một.$Tất cả.
+0.25|Đạn từ đâu mà ra?$Một đêm rèn nóng.$Lò rèn vĩ đại trên trời.
+0.25|Ngươi từng nói dối chưa?$Chưa.$Chỉ một lần.
+#COLOR_RED
+Đỏ.
+#COLOR_BLUE
+Xanh dương.
+#TRUTH_KNOWER_RESPONSE
+Quả thật phải thế! Nhận phần thưởng đi, người anh hùng chân thật!
+#TRUTH_KNOWER_BETRAYAL
+Phản bội! Không thể nào!
+//-----------------------------Witches
+#WITCH_BEAKIE_FIRST_MEETING
+Chà, ta có gì đây nào, cưng?&Cưng ơi, cưng ơi!&Cái gì thế?!?
+#WITCH_BEAKIE_STANDARD
+Cưng có gì cho nồi của ta không?&Cho vào nồi!&Nó đang nhìn chúng ta...!
+#WITCH_STANDARD_RESPONSE_01
+<Ném súng đang cầm vào nồi>
+#WITCH_STANDARD_RESPONSE_02
+<Không làm gì>
+#WITCH_BEAKIE_COMPLETE
+Đừng tham quá nhé...&...&...
+#WITCH_HUNCHIE_LAUGH
+Hê hê hê hê!
+#WITCH_SQUINTIE_SCREECH
+Eiiiieiiieeii!
+#WITCH_TAKE_DAMAGE
+Nguyền rủa ngươi!
+Nguyền rủa!
+Hê hê hê hê!
+//-----------------------------------------jellyfish goop shop
+#JELLY_JAIL_INTRO
+Cảm ơn đã cứu tôi! Tôi tên là Giáo sư Goopton.
+Tôi đến Gungeon để nghiên cứu những chất nhầy kỳ lạ và bí ẩn ở đây!
+Tôi đã nghiên cứu công nghệ của Đế Chế Blobulonian từ lâu.
+Nhiều năm trước, tôi theo họ đến đây để xem chiến thuật của họ tiến hóa thế nào ở Gungeon.
+#JELLY_JAIL
+Cảm ơn bạn lần nữa. Hy vọng sớm gặp lại bạn!
+#JELLY_ROOM_ENTER
+Chào mừng, chào mừng!
+#JELLY_FIRST_INTRO
+Chào mừng! Tôi mở cửa hàng nhỏ này để tiếp tục nghiên cứu.
+#JELLY_INTRO
+Toàn bộ doanh thu sẽ dùng để tài trợ nghiên cứu của tôi!
+#JELLY_PURCHASED
+Cảm ơn bạn đã ủng hộ!
+À, bạn đúng là có mắt nhìn đồ sền sệt!
+#JELLY_FAILED
+Tôi không chắc bạn đủ %CURRENCY_SYMBOL cho món đó...
+#JELLY_FAILED_META
+Tôi không chắc bạn đủ %META_CURRENCY_SYMBOL cho món đó...
+#JELLY_GOODBYE
+Tạm biệt!
+#JELLY_TAKEPLAYERDAMAGE
+Đồ con của chất nhầy!
+Đồ nhầy nhụa!
+Đồ đầu nhầy!
+#JELLY_RUNBASEDMULTILINE_GENERIC
+Mấy thứ quái dị chui ra từ người bạn là gì vậy?
+Bạn là thứ xấu nhất tôi từng thấy.
+Việc bạn thiếu chất nhầy thật đáng lo và kinh tởm.
+#JELLY_RUNBASEDMULTILINE_STOPPER
+Đi đi.
+//-----------------------------------------blank shop
+#BLANK_JAIL_INTRO
+À... gì đây nào...? 
+...ồ! Cảm ơn đã cứu ta, viên đạn trẻ.
+Gặp đồng loại đạn dược luôn vui. Ta lỡ tự nhốt mình ở đây!
+Mắt ta không còn như xưa nữa.
+#BLANK_JAIL
+Ôi... đến lúc quay lại làm việc!
+#BLANK_TAKEPLAYERDAMAGE
+Kẻ phản bội!
+Benedict Bullet!
+#BLANK_RUNBASEDMULTILINE_GENERIC
+Những kẻ đến đây, quấy rầy đại sảnh của ta, tìm kiếm Khẩu Súng... Con phải ngăn chúng lại.
+Chúng đang đùa với hỏa lực vượt quá tầm hiểu biết của chúng.
+Con không thể nhắm vào chỗ chúng đứng, phải nhắm vào chỗ chúng {wj}sẽ đến.{w}
+Lật bàn trước, để các Gungeoneer không làm được.
+Nhớ phối hợp với các vỏ đạn đồng đội. Quá nhiều viên đạn trẻ nổ non.
+Nói nhỏ nhé, ta chẳng bao giờ quen được mấy cái hố quanh đây. Ta cứ rơi xuống tầng kế tiếp.
+#BLANK_RUNBASEDMULTILINE_STOPPER
+Những viên đạn trẻ nên nghe lời ta dạy.
+#BLANK_LEFT
+Phải chuồn gấp!
+#BLANK_SHOP_PURCHASED
+Pằng!
+Đoàng!
+#BLANK_PURCHASE_FAILED
+Hơi cạn vỏ đạn rồi hả?
+//-----------------------------------------curse shop
+#CURSE_JAIL_INTRO
+...
+...ngươi đã giải thoát ta...
+...tại sao?
+#CURSE_JAIL
+...
+#CURSE_TAKEPLAYERDAMAGE
+Hãy buông theo cơn giận của ngươi!
+Đúng thế!
+Fufufufu...
+#CURSE_RUNBASEDMULTILINE_GENERIC
+Mọi món hàng của ta đều giảm giá.
+Ta chỉ muốn chia sẻ chúng với ngươi.
+Những thứ này... được chọn riêng cho ngươi...
+Làm ơn... hãy dùng mấy món đồ nhỏ này.
+...ồ, ngươi quay lại rồi sao...?
+...những thứ này sẽ giúp ngươi, khi gặp Jam...
+#CURSE_RUNBASEDMULTILINE_STOPPER
+...
+#CURSE_SHOP_PURCHASED
+...tận hưởng nhé.
+...
+#CURSE_PURCHASE_FAILED
+...tiếc thật.
+...sớm quay lại nhé.
+//-----------------------------------------key shop
+#KEY_JAIL_INTRO
+Người cứu tôi!
+Tôi biết bạn buộc phải hạ đồng loại ổ khóa của tôi để giải thoát tôi.
+Một sự hy sinh đáng tiếc, nhưng cần thiết...
+Cứ ghé cửa hàng của tôi mỗi khi thấy tôi!
+Cửa hàng của tôi có nhiều thứ bạn có thể thấy hữu ích.
+#KEY_JAIL
+Lát nữa ghé tôi nhé! Tôi sẽ mở ra cho bạn cả thế giới hàng hóa giá phải chăng.
+#KEY_INTRO_FIRST
+Đây là Cửa Hàng Chìa Khóa, nơi tôi đổi hàng lấy %KEY_SYMBOL! 
+Có thể nói tôi bán Món Đồ Chủ Chốt! {wq}Kikikiki!{w}
+#KEY_INTRO
+Chào mừng!
+#KEY_TAKEPLAYERDAMAGE
+Một chốt khóa hả?
+Tôi bị ghim rồi!
+#KEY_RUNBASEDMULTILINE_GENERIC
+Mấy ổ khóa ở đây đều có tri giác.
+Khi bạn mở cửa ở Gungeon, chúng... đến một nơi tốt hơn. Tôi hy vọng thế. Ai mà biết?
+Tôi từng là một trong số chúng. Rồi một đêm, những bức tường bắt đầu dịch chuyển... và tôi chẳng bao giờ gắn với cánh cửa nào.
+Giờ tôi đổi lấy chìa khóa để chúng khỏi tay các Gungeoneer.
+#KEY_RUNBASEDMULTILINE_STOPPER
+Mà tôi biết gì chứ?
+#KEY_SHOP_PURCHASED
+Đúng là Chìa-nh chủ!
+Giải pháp chìa khóa trao tay!
+#KEY_PURCHASE_FAILED
+Món này tôi phải khóa kỹ lại, tiếc quá.
+//-----------------------------------------truck shop
+#TRUCK_ROOM_ENTER
+Yo.
+#TRUCK_FIRST_INTRO
+Chỉ ghé một lát. Sắp phải đi rồi. Mua gì đi nào.
+#TRUCK_DUNGEON_PERSISTENTMULTILINE
+Nhặt được vài thứ trên đường.
+{wj}ợ{w}
+Vừa lái em nó vào đây.
+Chất mấy cái thùng này xong là tôi lên đường.
+#TRUCK_DUNGEON_STOPPER
+Mua gì đi hoặc biến, tôi đoán vậy.
+#TRUCK_PURCHASED
+Tuyệt.
+Chắc kèo.
+#TRUCK_FAILED
+{wj}ợ{w}
+Không có đâu.
+Tôi không bán trả góp.
+Chỉ nhận %CURRENCY_SYMBOL thôi.
+#TRUCK_READY_FOR_FOYER
+Này, bạn. Gặp tôi ở Breach, biết đâu mình bán sỉ được.
+#TRUCK_IN_FOYER_FIRST
+Từ khi vụ làm ăn nhỏ của mình có lời, tôi nghĩ nên mở rộng hàng hóa chút.
+Cần gì cứ nói, tôi sẽ nhập thêm vào kho.
+#TRUCK_GOODBYE
+Gặp lại.
+Để sau.
+#TRUCK_TAKEDAMAGE
+$#&^%
+Yo. Thôi đi.
+Bình tĩnh nào.
+#TRUCK_FOYER_PURCHASED
+Giao hàng xong.
+Tìm tôi dưới đường kia, biết đâu tôi có món đó cho bạn.
+Đã đặt hàng. Cảm ơn.
+#TRUCK_FOYER_CANCELLED
+Tôi đang nghỉ thật, nhưng không đổi hàng không công đâu.
+Mấy cục cưng này không đặt chịu được đâu, %PLAYER_NICK.
+#TRUCK_RUNBASEDMULTILINE_GENERIC
+Bạn xấu như quỷ, nhưng là khách tốt nhất tôi từng có suốt... mà thôi, cũng chẳng quan trọng.
+Phải ngồi đây. Cái gờ kia có vẻ có người rồi.
+Chắc cổ không muốn chia cái gờ với tôi. Không hiểu sao.
+Không biết cổ kiếm đâu ra cái mũ bảo hiểm đó. Đẹp thật.
+#TRUCK_RUNBASEDMULTILINE_STOPPER
+{wj}ợ{w}
+Ehhh, biến đi.
+Để tôi uống yên đi, hả?
+//-----------------------------------------artful dodger
+#DODGER_FIRST_INTRO_01
+Lại đây! Lại đây nào!
+Nghĩ mình bắn chuẩn à? Chơi trò của tôi đi!
+Bắn một phát đi, %PLAYER_NICK!
+#DODGER_EXPLANATION_QUESTION_01
+Người ta gọi tôi là Winchester, và tôi có trò thử tài đơn giản cho bạn!
+Bạn muốn nghe luật không?
+#DODGER_ANSWER_A
+Giải thích đi.
+#DODGER_ANSWER_B
+Tôi hiểu rồi.
+#DODGER_INTRO_01
+Bắn vỡ bia, nhận thưởng.
+#DODGER_INTRO_02
+Chỉ %NPCNUMBER1%CURRENCY_SYMBOL cho ba phát bắn.
+#DODGER_ACCEPT_OPTION
+Chơi luôn! <Trả %NPCNUMBER1%CURRENCY_SYMBOL>
+#DODGER_REJECT_OPTION
+Hôm nay thì không.
+#DODGER_PROVIDE_GUN_01
+Nhắm cho chuẩn, %PLAYER_NICK.
+Nhắm cho chuẩn, xạ thủ.
+Chúc may mắn!
+Được rồi xạ thủ ngay thẳng, chúc may mắn!
+Phút nào cũng có kẻ ngốc ra đời.
+#DODGER_FAILURE_01
+Thôi, để lần sau.
+Không hoàn tiền.
+#DODGER_VICTORY_01
+Chà, suýt nữa thì ngầu.
+Cho bạn món này.
+#DODGER_GOOD_VICTORY_01
+Này, không tệ.
+Cầm lấy.
+#DODGER_GREAT_VICTORY_01
+Chà! Bạn bắn trúng hết!
+Nhận thưởng đi, thần xạ thủ!
+#DODGER_NOMONEY_01
+Có vẻ túi bạn hơi nhẹ.
+#DODGER_OUTRO_01
+Cảm ơn đã chơi.
+#DODGER_HIT_01
+Bắn trượt tôi rồi.
+#DODGER_EXPLANATION_01
+Để chơi trò này, bạn phải bắn vỡ bia trong một số phát nhất định.
+Mỗi phát đạn sẽ nảy vài lần rồi biến mất.
+Bắn vỡ càng nhiều bia, thưởng càng xịn.
+Hê hê.
+#DODGER_FOYER_REBUFF
+Tôi đang nghỉ.
+Không có hứng.
+Biến.
+#DODGER_FOYER_FIRST_CHAT
+Chà, thần xạ thủ đây rồi.
+Đúng là con bạc. Đặt cược mạng sống để bắn thêm một phát hả?
+Mà bắn cái gì mới được? Có gì đáng đâu? Ha!
+#DODGER_FOYER_SECOND_CHAT
+Vẫn còn sống hả...
+Lâu lắm rồi tôi mới thấy xạ thủ như bạn.
+Biết đâu bạn làm được thật. Giết quá khứ...
+#DODGER_FOYER_THIRD_CHAT
+Không biết điều gì đưa bạn đến đây.
+Có lẽ tốt nhất là buông bỏ đi...
+Mà tôi biết gì đâu, đúng không?
+#DODGER_WALK_AWAY
+Hẹn gặp lại.
+Tạm biệt.
+Cứ nhớ này, con bạc: nhà cái luôn thắng.
+#DODGER_POST_BEAT
+Này, bạn làm được rồi.
+Có đúng như bạn mong đợi không?
+#DODGER_NOTIFY_ACHIEVEMENT_READY
+Thần xạ thủ!
+Bạn biết không, tôi kiếm được kha khá từ bạn đấy.
+Nói chuyện với tôi ở Breach, tôi sẽ tặng bạn thứ đặc biệt.
+Để bạn biết tôi trân trọng việc làm ăn với bạn.
+Còn bây giờ thì...
+#DODGER_NOTIFY_ACHIEVEMENT_OFFER
+Vì bạn đã góp phần nuôi sống tôi ở cái nơi bị Khẩu Súng bỏ rơi này,
+tôi đã quyên tặng một món cho Phòng Thu Mua nhân danh bạn.
+Hy vọng nó nghiêng tỷ lệ về phía bạn thêm chút.
+Có khi bạn sẽ cần mọi sự giúp đỡ có thể.
+Đi đi nào.
+#DODGER_RUNBASEDMULTILINE_GENERIC
+Đúng là con bạc. Đặt cược mạng sống để bắn thêm một phát hả?
+Lâu lắm rồi tôi mới thấy xạ thủ như bạn.
+Có lẽ tốt nhất là buông bỏ đi...
+Chỉ thêm một ván nữa thôi, hả?
+Bạn bền bỉ thật.
+Biết đâu cuối cùng bạn cũng trúng đích.
+#DODGER_RUNBASEDMULTILINE_STOPPER
+...
+//-----------------------------------------pit dweller / Sell Creep
+#PITDWELLER_FIRST_INTRO
+:)
+có gì cho bộ sưu tập không??? tôi sẽ trả công :) :)
+#PITDWELLER_NORMAL
+bạn có mang gì không? :o
+tôi có thể trả tiền
+làm ơn cứ mang đồ cho tôi :k
+tôi muốn đưa bạn mấy %CURRENCY_SYMBOL này
+:) :) :)
+tôi có nhiều %CURRENCY_SYMBOL lắm sao bạn không muốn
+bạn nói chuyện với tôi nhiều quá 
+mình là bạn hả :o
+#PITDWELLER_SOLD_SOMETHING
+:D
+:)
+;)
+:o
+fu fu fu
+tôi thích lắm
+ồ vâng cảm ơn
+thêm nữa
+ừm hừm
+//-----------------------------------------lost adventurer
+#LOSTADVENTURER_NOTIFICATION_HEADER
+Hoàn thành bản đồ!
+#LOSTADVENTURER_NOTIFICATION_BODY
+Làm tốt lắm!
+#LOSTADVENTURER_JAIL
+Cảm ơn đã cứu tôi!
+Tôi tưởng mình sẽ mắc kẹt ở đây mãi mãi.
+Biết đâu mình sẽ gặp lại?
+#LOSTADVENTURER_JAIL_02
+Giờ thì... quay lại nhiệm vụ của tôi.
+#LOSTADVENTURER_INTRO
+...hay là đường kia nhỉ?
+...hình như tôi từng thấy cái đó rồi...
+...không, nhưng lần trước cánh cửa đó ở phía bên kia mà.
+...tôi cầm ngược bản đồ à?
+#LOSTADVENTURER_GREETING
+Ồ! Xin chào!
+#LOSTADVENTURER_GREETING_AGAIN
+Ồ! Lại là bạn!
+#LOSTADVENTURER_EXPLANATION
+Hình như tôi bị lạc hướng. Bản đồ này có vẻ không chính xác... ít nhất là bây giờ!
+Chắc bạn cũng để ý, các bức tường cứ dịch chuyển.
+Chẳng giống mấy hầm ngục khác tôi từng khám phá chút nào!
+#LOSTADVENTURER_QUESTION
+Bạn có thể giúp tôi vẽ lại bản đồ nơi này không?
+#LOSTADVENTURER_QUESTION_2
+Bạn có thể giúp tôi vẽ lại bản đồ nơi này không?
+Tôi sẽ tặng bạn món tôi tìm được trong rương lúc nãy làm phần thưởng!
+#LOSTADVENTURER_ANSWER_A
+Được thôi.
+#LOSTADVENTURER_ANSWER_B
+Tôi hơi bận...
+#LOSTADVENTURER_QUEST_ACCEPT
+Tuyệt vời! Bạn đi hướng kia, tôi sẽ tiếp tục vẽ bản đồ phòng này. Mình hẹn gặp lại ở đây nhé!
+#LOSTADVENTURER_QUEST_DENIED
+Ồ, tôi hiểu. Vẽ bản đồ đâu phải sở thích của ai cũng vậy! Tôi sẽ ở đây nếu bạn đổi ý.
+#LOSTADVENTURER_CHANGED_YOUR_MIND
+Đổi ý rồi à?
+#LOSTADVENTURER_ALREADY_MAPPED
+Ồ, wow! Bạn đã có bản đồ tầng này rồi!
+#LOSTADVENTURER_QUEST_STATUS
+Vẽ bản đồ đến đâu rồi?
+#LOSTADVENTURER_QUEST_NOT_COMPLETE
+Ồ, có vẻ vẫn còn một chút để khám phá.
+#LOSTADVENTURER_QUEST_RESPONSE_A
+<Chia sẻ bản đồ đã hoàn thành>
+#LOSTADVENTURER_QUEST_RESPONSE_B
+<Không chia sẻ bản đồ đã hoàn thành>
+#LOSTADVENTURER_QUEST_COMPLETE
+Cảm ơn bạn! Bạn nên nhận cái này. Một ông già kỳ lạ đã đưa nó cho tôi!
+#LOSTADVENTURER_CORE_COMPLETE
+Này nghe nè, tôi muốn cảm ơn bạn vì đã giúp đỡ tôi rất nhiều.
+Gặp tôi ở Breach nhé. Tôi có thứ này cho bạn.
+Còn bây giờ, bạn cứ nhận lấy cái này.
+#LOSTADVENTURER_ADVCORE_COMPLETE
+Bạn đã cứu tôi khỏi mấy tình huống ngặt nghèo thật đấy, nhỉ?
+Sớm gặp nhau ở Breach nhé. Tôi nghĩ mình có thứ bạn sẽ thích!
+Còn bây giờ, bạn cứ nhận lấy cái này.
+#LOSTADVENTURER_CORE_COMPLETE_ACHIEVEMENT_OFFER
+Này bạn! Tôi có thứ này cho bạn!
+Tôi muốn bạn giữ vũ khí yêu thích của tôi. Nó đã đồng hành cùng tôi qua bao nhiêu hầm ngục suốt những năm qua.
+Tôi đã tặng nó cho Phòng Thu Mua để dành cho bạn.
+Giờ tôi đã có thêm chút kinh nghiệm, chắc đi một mình cũng không quá nguy hiểm đâu.
+Chúc may mắn!
+#LOSTADVENTURER_ADVCORE_COMPLETE_REWARD
+Chào mừng trở lại! 
+Dạo này bọn tôi lang thang ở mấy chỗ khá hiểm. Tôi tìm được món này dưới đó, nhưng tôi nghĩ bạn dùng sẽ tốt hơn tôi.
+Hẹn gặp lần sau, bạn hiền.
+#LOSTADVENTURER_MAP_DENIED
+Đồ tồi!
+Gì cơ!? Sao lại thế?
+#LOSTADVENTURER_OUTRO_QUESTION
+Cảm ơn lần nữa. Tôi giúp gì được nào?
+Mọi chuyện ổn chứ?
+Vậy, chuyến đi của bạn thế nào rồi?
+Đây có phải... {wq}chuyến đi{w} không?
+#LOSTADVENTURER_INFO_QUESTION
+Sao bạn lại xuống đây?
+#LOSTADVENTURER_SMALL_CHAT
+Bạn sẽ ổn chứ?
+#LOSTADVENTURER_INFO_CASTLE
+Thường thì tôi phải qua vài hầm ngục khác mới tới được Lâu Đài.
+#LOSTADVENTURER_INFO_GUNGEON
+Tôi làm rơi chìa khóa nhỏ xuống song sắt nên xuống đây lấy.
+#LOSTADVENTURER_INFO_MINES
+Tôi xuống đây tìm vài tảng đá để cho nổ tung. Thường có hang động lắm!
+#LOSTADVENTURER_INFO_CATACOMBS
+Tôi đua với một gã đào mộ rồi lạc tới đây.
+Giá mà tôi có đôi ủng nặng, thì đã không trượt trên băng thế này!
+#LOSTADVENTURER_INFO_FORGE
+Chỗ này làm tôi nhớ tới một người quen. Gã to xác.
+#LOSTADVENTURER_INFO_HELL
+Tôi đã làm gì mà phải tới đây vậy?
+Tôi rẽ nhầm đường rồi, nhầm nặng luôn.
+#LOSTADVENTURER_INFO_SEWER
+Ugh, sao có người lại muốn xuống tận đây chứ.
+Tôi tìm thấy một huy hiệu, nhưng trông nó quá mong manh để mang theo.
+#LOSTADVENTURER_INFO_CATHEDRAL
+Cảm ơn bạn đã mở cửa để xuống đây. Giờ bạn biết đường ra không?
+#LOSTADVENTURER_INFO_GENERIC
+Không phải ai lang thang cũng bị lạc đâu, bạn ạ. Nhưng tôi thì lạc thật rồi.
+#LOSTADVENTURER_OUTRO
+Giờ thì tôi chắc chắn tìm được đường. Không còn nghi ngờ gì nữa!
+#LOSTADVENTURER_SHOOT
+Không.
+Cái đó không có tác dụng với tôi.
+Thế không anh hùng chút nào.
+#LOSTADVENTURER_STEAL
+Này, đó là đồ của tôi!
+Bỏ tay ra, %PLAYER_NICK !
+Này, Nghe đây! ...dừng lại đi.
+#LOSTADVENTURER_POTBREAK
+Mấy cái bình đó chẳng có gì đâu. Tôi kiểm tra rồi.
+Hầm ngục giá rẻ, bình chẳng có gì. Có để làm gì chứ?
+#LOSTADVENTURER_RUNBASEDMULTILINE_FOYER_GENERIC
+May là Breach không đổi chỗ liên tục như phần còn lại của Gungeon.
+Tôi đang nghiên cứu các bản đồ xem có tìm ra quy luật nào không.
+Thỉnh thoảng tôi nhặt được mảnh bản đồ của người khác.
+Tôi nghĩ mình tìm được thứ thú vị. Vài dòng ghi chú nguệch ngoạc bên lề cuốn nhật ký của một nhà thám hiểm cũ.
+Có vẻ có một lò sưởi, với công tắc nằm sau ngọn lửa.
+Biết đâu công tắc đó làm được việc gì quan trọng.
+Tôi nghĩ mình thấy lò sưởi ở Chamber 1. Nhưng tôi không dập được lửa.
+Hửm.
+Bạn thấy ngôi mộ ở Chamber 2 chưa? Có cái bàn thờ đó...
+Không biết bàn thờ đó có làm gì không.
+Mà mấy tấm bản đồ cũ tôi tìm được chẳng bao giờ chính xác.
+#LOSTADVENTURER_RUNBASEDMULTILINE_FOYER_STOPPER
+Hmm...
+Tôi phải suy nghĩ đã. Để lúc khác nói chuyện nhé.
+//-----------------------------------------ledge goblin / helmet goblin
+#GOBLIN_JAILED_INTRO
+Wow! Cảm ơn đã cứu tôi!
+Tôi sẽ quay về Breach.
+Chúng ta sẽ còn gặp lại, tôi chắc chắn.
+#GOBLIN_DUNGEON_FIRST_EXPLANATION
+Cảm ơn đã thả tôi ra lần nữa. Chắc vậy.
+Như bạn thấy đấy, tôi đã lấy lại được mũ giáp.
+Đừng... gây thêm tai nạn nữa, được chứ?
+#GOBLIN_DUNGEON_SECOND_EXPLANATION
+Tôi tìm thấy nó rồi. Lại nữa.
+Tôi không biết sao bạn làm thế, nhưng đừng làm lại nhé.
+Giờ tôi chỉ cần tìm đường ra thôi...
+#GOBLIN_DUNGEON_THIRD_EXPLANATION
+Được rồi, tôi hiểu rồi. 
+Bạn chỉ là đồ tồi thôi. Đó là lời giải thích duy nhất.
+Tôi cứ phải đi lấy mũ giáp, rồi lại bị nhốt ở đây.
+Rồi bạn lại thả tôi ra, để được đá cái mũ giáp thêm lần nữa!
+Điên rồi!
+#GOBLIN_DUNGEON_OUTRO
+Chắc hẹn gặp bạn sau.
+Để sau.
+#GOBLIN_A_FIRST_01
+Bạn là người mới nhỉ.
+#GOBLIN_A_DISTRESS_01
+...
+Sao bạn lại làm thế...?
+#GOBLIN_A_ANNOYED_01
+...giờ tôi phải đi lấy nó...
+#GOBLIN_B_FIRST_01
+Mọi thứ... trở lại bình thường. Phù.
+#GOBLIN_B_DISTRESS_01
+Không! Gì? Sao chứ?
+Lại nữa á? THẬT SAO?
+#GOBLIN_B_ANNOYED_01
+Tôi {wq}thật sự{w} không muốn nói chuyện với bạn lúc này.
+#GOBLIN_C_FIRST_01
+Chà, lại gặp nhau rồi.
+#GOBLIN_C_DISTRESS_01
+Ừ. Nó đây rồi.
+Bạn tệ nhất luôn.
+#GOBLIN_C_ANNOYED_01
+Tôi cũng chẳng còn ngạc nhiên nữa.
+#GOBLIN_GOTO_FOYER
+Lần sau tới Breach thì nói chuyện với tôi. Và nhìn đường dưới chân cho kỹ.
+#GOBLIN_D_FIRST_01
+Bạn biết không, trước khi bạn bắt đầu đá mũ giáp của tôi xuống hố,
+tôi đã bỏ cuộc từ lâu chuyện thoát khỏi chỗ này.
+Nhưng giờ {wj}bạn{w} đã đến Gungeon, tôi biết mình phải thoát khỏi đây bằng mọi giá.
+Nên dù bạn có ý định gì, cảm ơn bạn đã nhen lại tham vọng của tôi.
+Tôi đã đặt một món từ Phòng Thu Mua Gungeon. Hy vọng nó sẽ có ích.
+Nếu bạn tìm thấy nó dưới đó, cứ dùng thoải mái.
+Dù sao bạn cũng chẳng tôn trọng tài sản người khác mà.
+Giờ thì đi đi.
+#GOBLIN_D_IDLE_01
+Mà mình không phải bạn đâu. Đi đi.
+#GOBLIN_D_DISTRESS_01
+Ha! Ha ha! 
+Lần này thì không đâu, đồ ngốc.
+#GOBLIN_RUNBASEDMULTILINE_FOYER_GENERIC
+Bạn biết không, tôi còn không cố ý đến đây.
+Tôi đã nghe những câu chuyện... nhưng sao chuyện như thế này có thể là thật?
+Tôi đang đi do thám, và bay quá gần.
+Tôi bay thẳng, nhưng đột nhiên bị đẩy lùi vài dặm.
+Lúc đầu tôi tưởng thiết bị hỏng.
+Rồi tôi nhận ra mặt đất cứ nhảy lùi lại. Kỳ ảo thật.
+Khi hạ cánh, tôi tìm thấy chỗ này.
+Tôi không tin nổi. Chết đi sống lại ở nơi kinh khủng này, hay cuối cùng thành công và đảo ngược thời gian?
+Cuối cùng, tôi nhận ra điều đó hẳn là thật.
+Nên tôi thách đấu Gungeon, mong không bị kẹt trong vòng lặp thời gian của nó. Hết lần này đến lần khác. Cuối cùng tôi bị phong ấn.
+Rồi bạn đến... và giờ tôi ở đây.
+{wq}Hmm mmm mm mmmm. Hmm hmmmm hmmm.{w}
+#GOBLIN_RUNBASEDMULTILINE_FOYER_STOPPER
+...
+...để lúc khác.
+#GOBLIN_DAMAGED
+Đồ tồi.
+Đã đau còn bị chọc, hả?
+//-----------------------------------------gunsling king
+#GUNKING_CELL_INITIAL
+Ôi chao! Một chàng trai trẻ đã giải cứu bọn ta khỏi chốn giam cầm!
+Thật bất ngờ... và thú vị!
+Làm tốt lắm, tay súng trẻ. Bọn ta chắc chắn sẽ sớm gặp lại ngươi.
+Đi thôi, bọn Manservantes.
+#GUNKING_CELL_REPEAT
+Hãy trở lại cuộc hành trình, tay súng trẻ. Bọn ta sẽ tự tìm đường về Breach.
+#GUNKING_INTRO
+Ô hô hô!
+#GUNKING_CHALLENGE_A
+Bọn ta cho rằng một tên tiểu tử như ngươi KHÔNG BAO GIỜ dọn nổi căn phòng sắp tới...
+mà không bị trúng đòn!
+#GUNKING_CHALLENGE_B
+Bọn ta cho rằng một tên tiểu tử như ngươi KHÔNG BAO GIỜ dọn nổi căn phòng sắp tới...
+mà không lăn né!
+#GUNKING_CHALLENGE_C
+Bọn ta cho rằng một tên tiểu tử như ngươi KHÔNG BAO GIỜ dọn nổi căn phòng sắp tới...
+chỉ dùng mỗi %NPCREPLACEMENT này!
+#GUNKING_CHALLENGE_OFFER_REWARD
+Chứng minh được đi, bọn ta sẽ hậu thưởng cho ngươi.
+Đổi lại, bọn ta sẽ lấy của ngươi %NPCNUMBER1%CURRENCY_SYMBOL làm tiền cược. Thắng thì ta trả lại.
+#GUNKING_CHALLENGE_NOMONEY
+À, lại một kẻ nghèo. Mang đủ %NPCNUMBER1%CURRENCY_SYMBOL quay lại, bọn ta sẽ xem xét.
+#GUNKING_CHALLENGE_ACCEPT
+Tôi nhận thách đấu. <Cược %NPCNUMBER1%CURRENCY_SYMBOL>
+#GUNKING_CHALLENGE_REJECT
+Chẳng ai làm nổi đâu!
+#GUNKING_CHALLENGE_ACTIVE
+Tuyệt! Ta đã đánh dấu căn phòng đó trên bản đồ của ngươi. Biểu diễn cho đẹp nhé?
+#GUNKING_CHALLENGE_REJECTED
+Hóa ra là kẻ phàm phu. Thôi, cút đi.
+#GUNKING_CHALLENGE_TALK_AFTER_COMPLETE
+Hưởng món đồ chơi của ngươi đi, dân đen.
+#GUNKING_CHALLENGE_TALK_AFTER_FAILURE
+Thôi được, đi tiếp đi, dân đen. Cút đi.
+#GUNKING_SUCCESS_HEADER
+Hoàn thành thử thách!
+#GUNKING_SUCCESS_BODY
+Quay lại gặp Gunsling King.
+#GUNKING_FAIL_HEADER
+Thử thách thất bại.
+#GUNKING_FAIL_BODY
+Có lẽ lần sau...
+#GUNKING_CHALLENGE_SUCCESS
+Ô hô! Kẻ chiến thắng trở về! Chiến thắng thì có chiến lợi phẩm.
+#GUNKING_CHALLENGE_REWARD
+Manservantes, chuẩn bị phần thưởng xứng đáng cho nghệ sĩ của bọn ta, và hoàn lại %NPCNUMBER1%CURRENCY_SYMBOL.
+#GUNKING_CHALLENGE_FAILURE
+Chưa bao giờ ta thấy buồn vì mình đúng đến thế. Màn trình diễn tệ hại, %PLAYER_NAME.
+#GUNKING_ALREADY_CLEARED
+Màn trình diễn kỹ năng tuyệt vời. Lần sau hãy nói với bọn ta trước, để mọi chuyện... thú vị hơn chút nhé?
+#GUNKING_ACED_10
+Ngươi đã làm bọn ta vui lòng.
+Hãy nói chuyện với ta ở Breach khi ngươi rảnh.
+Còn bây giờ...
+#GUNKING_ACHIEVEMENT_REWARD
+A! Tay súng trẻ.
+Ngươi đã mang lại cho ta nhiều niềm vui. Đừng ai nói ta không phải nhà bảo trợ hào phóng.
+Bọn ta đã thay mặt ngươi tặng món đồ này cho Phòng Thu Mua.
+Giờ thì đi tiếp đi, tay súng. 
+#GUNKING_TAKE_PLAYER_DAMAGE
+Đồ phàm phu!
+Đồ thô kệch!
+Đồ vô lại!
+#GUNKING_FOYER_CHAT
+Tay súng trẻ!
+Trong bức tường thịt này có một linh hồn coi ngươi là chủ nợ.
+Nghỉ ngơi xong, bọn ta sẽ lại khám phá Gungeon.
+Hãy tìm bọn ta, may ra lợi ích của đôi ta sẽ gắn liền.
+Giờ hãy để bọn ta nghỉ ngơi.
+#GUNKING_RUNBASEDMULTILINE_FOYER_GENERIC
+Ô hô hô hô.
+Niềm vui là thứ tiền tệ quý giá, khi ngươi sống mãi trong hầm ngục đầy súng!
+Manservantes là bạn đồng hành tuyệt vời. Ngươi phải nghe hắn bắt chước!
+Mấy quý ông ở triều đình bảo chốn này vượt thời gian. Bọn ta nào ngờ ý là vĩnh viễn.
+#GUNKING_RUNBASEDMULTILINE_FOYER_STOPPER
+Cút đi.
+//-----------------------------------------manservantes
+#MANSERVANT_CELL_REPEAT
+. . .
+#MANSERVANT_INTRO
+. . .
+#MANSERVANT_REWARD
+Vâng... vâng, có thứ cho ngài, vâng... và %CURRENCY_SYMBOL của ngài.
+#MANSERVANT_FAILURE
+...
+#MANSERVANT_RUNBASEDMULTILINE_FOYER_GENERIC
+...
+. . .
+...
+. . .
+...
+. . .
+Sao ta lại ra nông nỗi này.
+Ta ghét gã này.
+#MANSERVANT_RUNBASEDMULTILINE_FOYER_STOPPER
+...
+//-----------------------------------------oldman
+#OLDMAN_INTRO_A
+Đi một mình hả? Nguy hiểm lắm đấy!
+#OLDMAN_GIFT_A
+Cầm lấy và để nỗi đau cô độc chảy trong huyết quản ngươi!
+#OLDMAN_INTRO_COOP
+Hai người hả? Không cần ta giúp đâu.
+Các ngươi có nhau mà!
+#OLDMAN_OUTRO_A
+Ta chưa từng biết tình bạn đồng hành, nên lúc nào ta cũng sợ phát run!
+"Đông người thì an toàn." Ai cần chứ!
+#OLDMAN_HIT_A
+Trời đất!
+Họ nói đúng! Đi một mình đúng là NGUY HIỂM!
+Sao ta không chịu nghe!
+Ta đã phí cả đời rồi!
+//-----------------------------------------Blacksmith
+#BLACKSMITH_FIRST_INTERACTION_01
+Đã rất lâu rồi chưa có ai xuống tận đây.
+Đến để "giết" quá khứ sao? Chắc chắn ngươi đã đi xa hơn đa số.
+#BLACKSMITH_FIRST_INTERACTION_02
+Nếu ngươi nghĩ chuyện sẽ dễ vậy, ta có tin xấu cho ngươi.
+#BLACKSMITH_INITIAL_EXPLANATION_A
+Ý ông là sao?
+#BLACKSMITH_INITIAL_EXPLANATION_B
+Tôi biết hết những gì cần biết.
+#BLACKSMITH_INITIAL_EXPLANATION_01
+Khẩu súng giết quá khứ... như mọi thứ khác, cũng cần đạn.
+Nếu không... à, thứ đã ngưng đọng thời gian ở đây... đó là ma thuật cổ.
+Nếu tìm thấy Khẩu súng, nó có thể nổ, nhưng ngươi sẽ lùi về bao xa?
+Biết đâu ngươi lại thấy mình quay về đúng chỗ này.
+Ngươi muốn thoát khỏi nơi này, và thay đổi điều gì đó trong quá khứ, đúng không?
+Để xé một lỗ xa đến thế, ngươi cần một {wj}viên đạn đặc biệt.{w}
+Ta có thể làm nó cho ngươi... nhưng nguyên liệu có thể rất khó tìm.
+#BLACKSMITH_EXPLANATION_DECLINED_01
+Tùy ngươi.
+#BLACKSMITH_SECONDARY_EXPLANATION_A
+Nói tôi biết ông cần gì.
+#BLACKSMITH_SECONDARY_EXPLANATION_B
+Ông là ai? Sao ông biết những điều này?
+#BLACKSMITH_INITIAL_IDENTITY_EXPLANATION_01
+Ta chỉ là thợ súng, nhưng ta có rất nhiều thời gian để tìm ra điều này.
+...ngươi cũng không phải người đầu tiên đến được tận đây.
+#BLACKSMITH_PRELIST_FIRST_TIME
+Để làm viên đạn, ta cần...
+#BLACKSMITH_PRELIST
+Để xem nào... ta cần gì từ ngươi nhỉ...?
+#BLACKSMITH_SHARED_ELEMENT_01
+Prime Primer, thất lạc ở các Chamber phía trên
+#BLACKSMITH_SHARED_ELEMENT_02
+Arcane Gunpowder, khai thác từ lòng Gungeon
+#BLACKSMITH_SHARED_ELEMENT_03
+Một mảnh Planar Lead, vỡ ra từ Great Bullet khi nó va chạm
+#BLACKSMITH_SHARED_ELEMENT_04
+Một vỏ đạn Obsidian Shell, khoan từ răng của một mãnh thú khổng lồ
+#BLACKSMITH_INITIAL_CLOSURE_01
+Mang tất cả đến cho ta, qua nhiều kiếp... và ta sẽ giúp ngươi trong hành trình.
+#BLACKSMITH_REPEAT_WELCOME_01
+Ngươi quay lại rồi.
+#BLACKSMITH_REPEAT_A
+Ta có thứ này cho ngươi.
+#BLACKSMITH_HAVENOTHING_LEAVE
+Tạm biệt.
+#BLACKSMITH_TOTAL_WASTE_OF_TIME
+Không, ngươi không có.
+#BLACKSMITH_ASK_FOR_SPECIFIC
+Ta thấy ngươi mang cho ta %NPCREPLACEMENT.
+#BLACKSMITH_BROUGHT_SOMETHING_TWICE
+Ta đã có %NPCREPLACEMENT rồi.
+#BLACKSMITH_GIVE_ITEM
+Đây. <Đưa %NPCREPLACEMENT>
+#BLACKSMITH_DONT_GIVE_ITEM
+Không, tôi chưa thể đưa cho ông.
+#BLACKSMITH_GIVEN_ITEM
+Cảm ơn.
+#BLACKSMITH_DENIED_ITEM
+Được thôi.
+Vậy cũng được.
+Không sao, vẫn còn thời gian.
+Chắc ngươi nghĩ mình có cả thời gian trên đời.
+#BLACKSMITH_THANKS_STILL_NEED_MORE
+Viên đạn vẫn cần thêm nguyên liệu.
+#BLACKSMITH_DENIED_ITEM_GOODBYE
+Muốn giết quá khứ, ngươi phải biết buông bỏ.
+#BLACKSMITH_COOPCULTIST_GO_AWAY_01
+Ta không có thời gian chơi trò, nhóc. Đi nhặt phi tiêu của ngươi đi.
+#BLACKSMITH_RECEIVED_EVERYTHING_01
+Đủ cả rồi... phải nói là ta ấn tượng.
+Đã lâu lắm ta không làm viên đạn nào như thế này.
+Ngươi còn mang đủ làm nhiều viên. Nếu thất bại, cứ quay lại lúc khác...
+//---this line should unlock the achievement
+//---Also PT1 should be followed by the PT2 below, both for the first time, and for the "back again"
+#BLACKSMITH_COMPLETED_PT1_BULLET_01
+Xong rồi. Của ngươi đây. 
+#BLACKSMITH_REPEAT_B
+Ngươi còn cần gì nữa?
+#BLACKSMITH_WAS_THERE_SOMETHING_ELSE
+Còn gì nữa không?
+#BLACKSMITH_SOMETHING_ELSE_A
+Sao ông ở đây?
+#BLACKSMITH_SOMETHING_ELSE_B
+Ông nói về số phận là sao?
+#BLACKSMITH_RECEIVED_BACK_FOR_ANOTHER_BULLET_PT1
+Chắc ngươi muốn một viên đạn. Đây, của ngươi.
+Đạn đây.
+#BLACKSMITH_BULLET_PT2_FOR_PILOT
+Ngươi bỏ lại ai đó, đúng không? Chúc may mắn.
+#BLACKSMITH_BULLET_PT2_FOR_CONVICT
+Này... và lần này đừng để bị bắt nhé.
+#BLACKSMITH_BULLET_PT2_FOR_MARINE
+Cho chúng nếm địa ngục đi, lính. Hê.
+#BLACKSMITH_BULLET_PT2_FOR_HUNTER
+Ngươi quay về rất xa nhỉ? Ngắm cho chuẩn.
+#BLACKSMITH_IDENTITY_EXPLANATION_01
+Từ lâu lắm rồi, ta được thuê làm súng cho kẻ đã xây nơi này.
+Một pháp sư quyền năng, mê vũ khí lửa. Nhưng... hắn cần một thợ rèn.
+Hắn luôn thử nghiệm với chúng, tẩm ma thuật vào. 
+Người khác chống gậy phép, hắn đeo dây súng.
+Ta nghĩ hắn lo súng sẽ làm ma thuật thời xưa lỗi thời.
+Theo nghĩa đó, tôi đoán anh ấy đúng...
+Rồi viên đạn khổng lồ rơi xuống, và tôi lẫn em gái chẳng bao giờ gặp lại anh ấy nữa.
+#BLACKSMITH_IDENTITY_EXPLANATION_02
+Chẳng bao lâu sau, những người khác kéo đến điều tra chuyện đã xảy ra.
+Họ nhanh chóng nhận ra rằng đặt chân đến đây là quyết định không thể quay đầu.
+Vài người thoát ra sớm, khi Planar Lead còn dồi dào, và trước khi lũ Gundead chiếm lấy nơi này.
+#BLACKSMITH_IDENTITY_EXPLANATION_03
+Những người thoát ra đã truyền tai nhau, và huyền thoại về Gungeon ra đời.
+Cơ hội thứ hai, sửa sai, giàu sang, danh tiếng... ngàn lý do để liều mạng.
+Hẳn là lời mời gọi hấp dẫn với những ai nghe kể. Hoặc ít nhất với những ai tin nó.
+#BLACKSMITH_IDENTITY_EXPLANATION_04
+Chúng tôi vẫn chưa rõ {wq}tại sao{w} Viên Đạn giáng xuống, hay nó từ đâu đến. 
+Tôi chỉ biết chắc là, lúc đó anh ấy đang chế {wj}chính{w} khẩu súng ấy.
+#BLACKSMITH_IDENTITY_EXPLANATION_05
+Em gái tôi đổi lấy súng mới. Những cổ vật mới để anh ấy nghiên cứu.
+Đôi khi con bé lấy được đồ từ bên ngoài Gungeon...
+Còn tôi có lò rèn này, nên tôi bắt tay vào việc.
+#BLACKSMITH_IDENTITY_EXPLANATION_06
+Nếu có thể xóa bỏ một điều...? 
+Tôi sẽ ngăn Viên Đạn đừng bao giờ được bắn ra.
+Và tôi sẽ chẳng bao giờ đặt chân vào đây.
+Nhưng tôi nghĩ điều đó bất khả thi. Không có Viên Đạn thì đã chẳng có Khẩu Súng.
+Với những ai biết nơi này từ trước, sức mạnh của Khẩu Súng thật trống rỗng. Thôi vậy...
+//------------------------Blacksmith Runbased Multiline
+#BLACKSMITH_RUNBASED_MULTILINE_GENERIC
+Chào lại nhé. Cần tôi làm gì không?
+Chào mừng quay lại. Ít ai đi được xa thế này, càng ít người quay lại thường xuyên!
+Có vài khẩu súng hả? Chắc tôi từng làm vài khẩu trong đó.
+Chào! Rèn, tôi biết. Khỏe, tôi là! Hehe, đùa thôi.
+Lớn lên ở đây thật kỳ lạ, nhưng tôi còn có em gái để chăm sóc.
+#BLACKSMITH_RUNBASED_MULTILINE_STOPPER
+{wq}hmmm hmmm hmm{w}
+Tán gẫu thế đủ rồi.
+Tôi phải tập trung vào việc này.
+//------------------------Arm Quest
+#BLACKSMITH_ARM_PICKUP
+À phải! Cánh tay đó. Tôi làm cho Ox để thay cánh tay anh ấy đã mất.
+Tôi định mang nó về Breach... nhưng lúc nào cũng bận.
+Nếu bạn mang nó đến cho Cadence và Ox thì tôi rất biết ơn. Chắc họ cũng vậy.
+Tức là, nếu bạn nghĩ ra cách đưa nó lên trên đó...
+#BLACKSMITH_ARM_PICKUP_AGAIN
+Nếu bạn đưa cánh tay đó cho Cadence, chắc cô ấy sẽ rất biết ơn.
+Thử lại à?
+//-----------------------------------------blacksmith Robot
+#BLACKSMITH_BROUGHT_BUSTED_TV
+Cái ti vi đó! Nó có gì đó lạ lắm...
+Cho tôi xin được không?
+#BLACKSMITH_GIVE_BUSTED_TV
+Của bạn đây. <Đưa %NPCREPLACEMENT>
+#BLACKSMITH_THANKS_BUSTED_TV
+Cảm ơn. Chờ một chút...
+#BLACKSMITH_DENIED_BUSTED_TV
+Ồ. Vậy sao bạn mang nó xuống tận đây?
+//---robot comes to life, says this, does the chest open animation, and teleports out. then you get the achievement
+#ROBOT_FIRST_COME_TO_LIFE
+[][][][][][][][][]^{}***!
+#BLACKSMITH_AFTER_ROBOT
+Chắc anh ta có việc phải đi?
+//----------------------------------------Sherpa Initial Encounter
+#SHERPA_INITIAL_CONTACT_01
+Xin chào.
+#SHERPA_INITIAL_QUESTION_01
+Tôi giúp gì được cho bạn?
+#SHERPA_INITIAL_QUESTION_A
+Bạn là ai?
+#SHERPA_INITIAL_QUESTION_B
+Tôi không cần gì cả.
+#SHERPA_INITIAL_EXPLANATION_01
+Chỉ là thợ sửa rong. Kẹt ở đây một thời gian rồi.
+Tôi nghĩ mình nên sửa mấy cái thang máy này cho đỡ buồn.
+#SHERPA_QUESTION2_A
+Sửa? Chúng có vẻ vẫn chạy mà.
+#SHERPA_QUESTION2_B
+Tôi có đồ để bắn. Tạm biệt.
+#SHERPA_INITIAL_EXPLANATION_02
+Hiện giờ thang máy chỉ xuống được một tầng mỗi lần...
+Nhưng có đồ nghề phù hợp, tôi có thể chỉnh để chúng đi qua nhiều tầng.
+Ý tôi là đường tắt đấy, %PLAYER_NICK.
+#SHERPA_QUESTION3_A
+Làm sao để chúng chạy được?
+#SHERPA_QUESTION3_B
+Đường tắt là dành cho kẻ yếu!
+#SHERPA_INITIAL_EXPLANATION_03
+Tôi chưa chắc. Sẽ không dễ đâu... kẻ nào thiết kế chỗ này {wj}điên thật.{w}
+#SHERPA_NO_DOUBT
+Chắc chắn rồi! Nhưng không có chúng thì tôi không xuống tới đáy được, và cũng để giết thời gian.
+#SHERPA_HEADED_TO_BREACH
+Giờ tôi sẽ về Breach, có dịp thì đến nói chuyện với tôi ở đó.
+#SHERPA_INITIAL_BRIEF_GOODBYE_01
+Ồ, được thôi...
+#SHERPA_INITIAL_GOODBYE_01
+Hẹn gặp lại ở Breach. Chúc may mắn!
+Tôi chắc cả hai ta đều có việc phải làm.
+#SHERPA_DAMAGE
+Tại sao!?
+Dừng lại!
+Tôi tưởng ta là một đội!
+//-----------------------------------------Elevator Sherpa, In Foyer Before Unlocked
+#SHERPA_FIRST_FOYER_CONVERSATION
+Ồ, lại là bạn. Tốt.
+Có vẻ vài thang máy nối với phòng này, nên tôi sẽ dựng chỗ ở trong đó.
+Nhưng tôi cần làm việc ở từng tầng để chúng chạy được.
+Gặp tôi ở giếng thang máy ở Chamber 2.
+#SHERPA_REPEATED_FOYER_CONVERSATION
+Giờ thì bạn phải xuống bằng cách khó thôi. Chúc may mắn.
+Giờ bạn phải dùng lối vào chính.
+Gặp tôi ở giếng thang máy ở Chamber 2.
+#SHERPA_PRESS_DEMO_WALKAWAY_01
+Ngắm cho chuẩn, %PLAYER_NICK.
+Để sau.
+Bình an.
+//----------------------------------------Elevator Sherpa, Elevator Room
+#SHERPA_ELEVATOR_ROOM_FIRST_TIME
+Bạn đến rồi! Cảm ơn đã giúp với thang máy.
+Tôi háo hức xem nó chạy không. Thử thôi!
+Dùng bảng điều khiển ở sàn để chọn thang máy, rồi bước vào.
+#SHERPA_ONE_ELEVATOR_TALK
+Cái đó sửa không khó lắm. Cái tiếp theo trông hỏng nặng hơn.
+Hẹn gặp ở phòng bảo trì ở Chamber 3.
+#SHERPA_TWO_ELEVATOR_TALK
+Còn hai thang máy nữa, nhưng cái tiếp theo hỏng bét.
+Hẹn gặp ở phòng bảo trì ở Chamber 4.
+#SHERPA_THREE_ELEVATOR_TALK
+Cuối cùng cũng đến thang máy chót! Cái này hỏng *$%#@^ hết rồi.
+Hẹn gặp ở phòng bảo trì ở Chamber 5.
+#SHERPA_PRESS_DEMO_PLAYER_DAMAGED
+Đáng lẽ bạn không được mang súng vào đây!
+#SHERPA_SHORTCUT_GUNGEON
+Trạm kế: Chamber 2. Gungeon.
+#SHERPA_SHORTCUT_MINES
+Tiếp theo: Chamber 3! Mỏ Đạn.
+#SHERPA_SHORTCUT_CATACOMBS
+Đang phục vụ: Chamber 4. Hố Rỗng.
+#SHERPA_SHORTCUT_FORGE
+Chạy thẳng đến Chamber 5. Lò Rèn.
+#SHERPA_SHORTCUT_BOSSRUSH
+Boss Rush!
+#SHERPA_SHORTCUT_SUPERBOSSRUSH
+Thử thách cực đặc biệt!
+Super Boss Rush!
+//------use this next one for each unlock.
+#SHERPA_UNLOCK_DONE_REWARD
+À phải. Lúc sửa thang máy, tôi tìm được món có thể có ích cho bạn.
+Nhưng nó rơi xuống giếng thang rồi, ai biết sẽ xuất hiện ở đâu. Biết đâu bạn tìm thấy!
+Không biết trong mấy cái giếng này còn giấu gì nữa...
+#SHERPA_BOSSRUSH_ELEVATOR_UNLOCK
+Bạn đúng là tuyệt vời.
+Vì bạn giúp tôi sửa thang máy, tôi muốn làm thêm gì đó cho bạn.
+Tôi lén bớt chút vật liệu bạn đưa và làm một chiếc thang máy đặc biệt.
+Đó là lựa chọn cuối cùng, thử đi. Chuyến đầu miễn phí!
+//---Requires having beat the sewer, resourceful rat, rival, shopkeep, cathedral, and bullet hell, and beat normal boss rush.
+#SHERPA_SUPER_BOSSRUSH_ELEVATOR_UNLOCK
+Này, tôi có thang máy mới cho bạn, kẻ giết quá khứ. Bạn nên xem thử.
+#SHERPA_BOSSRUSH_COSTWARN
+Về chiếc thang máy đặc biệt đó: tôi cứ phải sửa nó mãi, nên đành tính phí bạn.
+Chỉ %NPCNUMBER1%META_CURRENCY_SYMBOL mỗi chuyến.
+#SHERPA_BOSSRUSH_COST_REMIND
+Sẽ là %NPCNUMBER1%META_CURRENCY_SYMBOL.
+#SHERPA_BOSSRUSH_NOMONEY
+Bạn không có %NPCNUMBER1%META_CURRENCY_SYMBOL! Xin lỗi, tôi không làm không công.
+#SHERPA_BOSSRUSH_COST_RESPONSE_OK
+Đi thôi! <Trả %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#SHERPA_BOSSRUSH_COST_RESPONSE_NO
+Thôi, cảm ơn.
+#SHERPA_BOSSRUSH_COST_CONFIRM
+Chúc may mắn!
+#SHERPA_BOSSRUSH_COST_RESPONSE_NOPE
+Được rồi.
+#SHERPA_RUNBASEDMULTILINE_GENERIC
+Cứ dùng thang máy đằng kia.
+Nhờ bạn mà tôi có chút riêng tư ở đây.
+Gã Winchester đó... tôi nghĩ anh ta vui quá mức rồi.
+May là tôi có phòng riêng. Con thằn lằn xanh đó làm không khí ở Breach tụt dốc hẳn.
+Tôi rất thích cặp thám hiểm đó... nhưng không nhớ tên họ.
+Cadence đúng là một nhân vật. Nhưng tôi thích chơi xúc xắc với Ox.
+Muốn đi không?
+#SHERPA_RUNBASEDMULTILINE_STOPPER
+Bình an.
+//----------------------------------------Sherpa Unlock 1, Step1
+#SHERPA_UNLOCK1_STEP1_INITIAL
+Chào. Tôi bắt đầu sửa cái này, nhưng cần vài linh kiện để nó chạy.
+Mấy thang máy đạn này để lại nhiều mảnh vụn. Tôi cần dọn bớt chúng.
+Muốn vậy, tôi cần %NPCNUMBER1%BLANK_SYMBOL.
+#SHERPA_UNLOCK1_STEP1_REMINDER
+Tôi cần %NPCNUMBER1%BLANK_SYMBOL. Nếu tìm được, mang đến đây nhé!
+#SHERPA_UNLOCK1_STEP1_HAVE
+Tôi thấy bạn có %NPCNUMBER1%BLANK_SYMBOL. Cho tôi dùng cho thang máy được không?
+#SHERPA_UNLOCK1_STEP1_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%BLANK_SYMBOL>
+#SHERPA_UNLOCK1_STEP1_THANK_YOU
+Cảm ơn, tôi sẽ đi nổ ngay!
+//-----------------------Generic stuff, should fit with each step, put here so the first one is readable.
+#SHERPA_RESPONSE_KEEP_GENERIC
+Tôi nghĩ mình sẽ giữ lại.
+#SHERPA_NEED_MORE_GENERIC
+Cảm ơn, nhưng thang máy chưa xong.
+Làm tốt lắm.
+Ta là một đội tuyệt vời!
+#SHERPA_NOPE_GENERIC
+Hả, sao vậy? Nếu đổi ý thì quay lại nhé.
+#SHERPA_EVERYTHING_GENERIC
+Đủ hết rồi! Xong ở đây thì gặp tôi ở Breach nhé!
+Xong hết rồi. Gặp tôi ở Breach!
+Ta là một đội tuyệt vời!
+#SHERPA_EVERYTHING_CLEAR_MORE_BOSSES
+Chỉ cần chờ linh kiện tôi đặt về. Sẽ không lâu đâu!
+#SHERPA_MASTERY_TOKEN_GENERIC_NOTPOWERFULENOUGH.
+Phép thuật này khá mạnh, nhưng tôi không chắc đủ để thang máy xuống tận đây.
+Bạn mang cho tôi thứ gì {wj}mạnh hơn nữa{w} được không?
+#SHERPA_NOTE_NOT_HERE
+Cảm ơn vì đồ nhé!
+
+-T
+//----------------Shortcut Unlock1, Step 2
+#SHERPA_UNLOCK1_STEP2_INITIAL
+Tôi dọn được đường, nhưng sau đó cần linh kiện thay thế.
+Bạn mang cho tôi %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL được không?
+#SHERPA_UNLOCK1_STEP2_REMINDER
+Tôi cần %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL. Nếu tìm được, mang đến đây nhé!
+#SHERPA_UNLOCK1_STEP2_HAVE
+Này! Bạn có %NPCNUMBER1%CURRENCY_SYMBOL và %NPCNUMBER2%KEY_SYMBOL. Tôi dùng chúng đổi linh kiện được!
+Cho tôi nhé?
+#SHERPA_UNLOCK1_STEP2_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%CURRENCY_SYMBOL & %NPCNUMBER2%KEY_SYMBOL>
+#SHERPA_UNLOCK1_STEP2_THANK_YOU
+Cảm ơn, tôi đi mua linh kiện đây!
+//----------------Shortcut Unlock1, Step 3
+#SHERPA_UNLOCK1_STEP3_INITIAL
+Phần lớn linh kiện đã xong, nhưng tôi phải đặt vài món đặc biệt từ Phòng Thu Mua.
+Bạn mang cho tôi %NPCNUMBER1%META_CURRENCY_SYMBOL được không?
+#SHERPA_UNLOCK1_STEP3_REMINDER
+Tôi cần %NPCNUMBER1%META_CURRENCY_SYMBOL để đặt hàng.
+#SHERPA_UNLOCK1_STEP3_HAVE
+Tôi thấy bạn có %NPCNUMBER1%META_CURRENCY_SYMBOL. Cho tôi dùng để đặt linh kiện nhé?
+#SHERPA_UNLOCK1_STEP3_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#SHERPA_UNLOCK1_STEP3_THANK_YOU
+Cảm ơn, tôi đi đặt hàng đây!
+//----------------Shortcut Unlock1, Step 4
+#SHERPA_UNLOCK1_STEP4_INITIAL_MULTILINE
+Thứ duy nhất tôi cần nữa là nguồn năng lượng.
+Với việc này, tôi cần thứ gì đó {wj}cực kỳ{w} phép thuật từ Chamber 1. Mấy thang máy này đâu chạy bằng đối trọng.
+Nếu tìm được thứ như vậy, bạn mang cho tôi nhé?
+#SHERPA_UNLOCK1_STEP4_REMINDER_SEQUENTIAL
+Tôi cần phép thuật mạnh từ Chamber 1 để chạy mấy thang máy này. Nếu tìm được thứ như vậy, mang đến đây nhé!
+Nghe nói Gungeon ban cổ vật mạnh cho ai chứng tỏ được sự thông thạo trước kẻ canh giữ mạnh nhất của mỗi Chamber.
+#SHERPA_UNLOCK1_STEP4_HAVE
+Ồ! %CHAMBER1_MASTERY_TOKEN_SYMBOL đó đúng là thứ tôi cần để chạy thang máy này. Cho tôi nhé?
+#SHERPA_UNLOCK1_STEP4_RESPONSE_GIVE
+Của bạn đây. <Đưa %CHAMBER1_MASTERY_TOKEN_SYMBOL>
+#SHERPA_UNLOCK1_STEP4_THANK_YOU
+Ồ! Cảm ơn bạn! Chắc khó kiếm lắm. Tôi đi lắp ngay.
+//----------------------------------------Sherpa Unlock 2, Step1
+#SHERPA_UNLOCK2_STEP1_INITIAL
+Giếng thang máy này cần gia cố. Bạn mang cho tôi %NPCNUMBER1%ARMOR_SYMBOL được không?
+#SHERPA_UNLOCK2_STEP1_REMINDER
+Tôi cần %NPCNUMBER1%ARMOR_SYMBOL. Nếu tìm được, mang đến đây nhé!
+#SHERPA_UNLOCK2_STEP1_HAVE
+Tôi thấy bạn có %NPCNUMBER1%ARMOR_SYMBOL. Cho tôi dùng để gia cố giếng thang máy nhé?
+#SHERPA_UNLOCK2_STEP1_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%ARMOR_SYMBOL>
+#SHERPA_UNLOCK2_STEP1_THANK_YOU
+Cảm ơn, chẳng mấy chốc nó sẽ vững như đá! Tôi đi làm đây.
+//----------------Shortcut Unlock2, Step 2
+#SHERPA_UNLOCK2_STEP2_INITIAL
+Giếng thang xong rồi, nhưng giờ tôi cần đặt thêm linh kiện.
+Bạn mang cho tôi %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL được không?
+#SHERPA_UNLOCK2_STEP2_REMINDER
+Tôi cần %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL. Nếu tìm được, mang đến đây nhé!
+#SHERPA_UNLOCK2_STEP2_HAVE
+Này, bạn có %NPCNUMBER1%CURRENCY_SYMBOL và %NPCNUMBER2%KEY_SYMBOL. Tôi dùng chúng đổi linh kiện được!
+Cho tôi nhé?
+#SHERPA_UNLOCK2_STEP2_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%CURRENCY_SYMBOL & %NPCNUMBER2%KEY_SYMBOL>
+#SHERPA_UNLOCK2_STEP2_THANK_YOU
+Cảm ơn, tôi đi mua linh kiện đây!
+//----------------Shortcut Unlock2, Step 3
+#SHERPA_UNLOCK2_STEP3_INITIAL
+Tiếc là việc này cần thiết bị xịn mà tôi phải đặt từ bên ngoài.
+Bạn mang cho tôi %NPCNUMBER1%META_CURRENCY_SYMBOL được không?
+#SHERPA_UNLOCK2_STEP3_REMINDER
+Tôi cần %NPCNUMBER1%META_CURRENCY_SYMBOL để đặt hàng.
+#SHERPA_UNLOCK2_STEP3_HAVE
+Tôi thấy bạn có %NPCNUMBER1%META_CURRENCY_SYMBOL. Cho tôi dùng để đặt linh kiện nhé?
+#SHERPA_UNLOCK2_STEP3_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#SHERPA_UNLOCK2_STEP3_THANK_YOU
+Cảm ơn, tôi đi đặt hàng đây!
+//----------------Shortcut Unlock2, Step 4
+#SHERPA_UNLOCK2_STEP4_INITIAL_MULTILINE
+Giờ đến phần khó. Tôi cần thứ còn mạnh hơn lần trước.
+Nếu bạn mang được thứ như vậy từ Chamber 2, tôi sẽ cho thang máy chạy. 
+#SHERPA_UNLOCK2_STEP4_REMINDER_SEQUENTIAL
+Tôi cần phép thuật mạnh từ Chamber 2 để chạy mấy thang máy này. Nếu tìm được thứ như vậy, mang đến đây nhé!
+#SHERPA_UNLOCK2_STEP4_HAVE
+Ồ! %CHAMBER2_MASTERY_TOKEN_SYMBOL đó đúng là thứ tôi cần để chạy thang máy này. Cho tôi nhé?
+#SHERPA_UNLOCK2_STEP4_RESPONSE_GIVE
+Của bạn đây. <Đưa %CHAMBER2_MASTERY_TOKEN_SYMBOL>
+#SHERPA_UNLOCK2_STEP4_THANK_YOU
+Ồ! Cảm ơn bạn! Chắc rất, rất khó kiếm. Tôi đi lắp ngay.
+//----------------------------------------Sherpa Unlock 3, Step1
+#SHERPA_UNLOCK3_STEP1_INITIAL
+Ta xuống quá sâu rồi. Tôi cần %ESCAPE_ROPE_SYMBOL để làm việc an toàn.
+Bạn mang cho tôi cái này được không: %ESCAPE_ROPE_SYMBOL?
+#SHERPA_UNLOCK3_STEP1_REMINDER
+Tôi cần %ESCAPE_ROPE_SYMBOL. Nếu tìm được thứ như vậy, làm ơn mang đến đây!
+#SHERPA_UNLOCK3_STEP1_HAVE
+Tôi thấy bạn có %ESCAPE_ROPE_SYMBOL. Cho tôi dùng để sửa thang máy nhé?
+#SHERPA_UNLOCK3_STEP1_RESPONSE_GIVE
+Của bạn đây. <Đưa %ESCAPE_ROPE_SYMBOL>
+#SHERPA_UNLOCK3_STEP1_THANK_YOU
+Cảm ơn, có cái này tôi thành thợ leo hang chính hiệu! Tôi xuống ngay.
+//----------------------------------------Sherpa Unlock 3, Step1 ALTERNATE
+#SHERPA_UNLOCK3_STEP1_INITIAL_ALT
+Trời, làm việc thế này khiến tôi {wq}đói{w} quá. Đáng lẽ phải mang cơm trưa!
+Bạn mang cho tôi %NPCNUMBER1%JUNK_SYMBOL được không?
+#SHERPA_UNLOCK3_STEP1_REMINDER_ALT
+Tôi ăn được cỡ %NPCNUMBER1%JUNK_SYMBOL. Tôi cần sức để làm tiếp!
+#SHERPA_UNLOCK3_STEP1_HAVE_ALT
+Ồ! Bạn có %NPCNUMBER1%JUNK_SYMBOL. Trông tuyệt quá! Cho tôi nhé?
+#SHERPA_UNLOCK3_STEP1_RESPONSE_GIVE_ALT
+Của bạn đây. <Đưa %NPCNUMBER1%JUNK_SYMBOL>
+#SHERPA_UNLOCK3_STEP1_THANK_YOU_ALT
+Khoan... {wq}cái này{w} là gì? Trông giống bữa trưa với bạn à? Tôi mất cả hứng ăn.
+//----------------Shortcut Unlock3, Step 2
+#SHERPA_UNLOCK3_STEP2_INITIAL
+Giờ đã tiếp cận được cơ cấu, tôi cần vài linh kiện thay thế.
+Bạn mang cho tôi %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL được không?
+#SHERPA_UNLOCK3_STEP2_REMINDER
+Tôi cần %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL. Nếu tìm được, mang đến đây nhé!
+#SHERPA_UNLOCK3_STEP2_HAVE
+Này, bạn có %NPCNUMBER1%CURRENCY_SYMBOL và %NPCNUMBER2%KEY_SYMBOL. Tôi dùng chúng đổi linh kiện được!
+Cho tôi nhé?
+#SHERPA_UNLOCK3_STEP2_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%CURRENCY_SYMBOL & %NPCNUMBER2%KEY_SYMBOL>
+#SHERPA_UNLOCK3_STEP2_THANK_YOU
+Cảm ơn, tôi đi mua linh kiện đây!
+//----------------Shortcut Unlock3, Step 3
+#SHERPA_UNLOCK3_STEP3_INITIAL
+Thú thật tôi không nghĩ ta đi được xa thế này. Đến giờ đặt hàng đặc biệt!
+Bạn mang cho tôi %NPCNUMBER1%META_CURRENCY_SYMBOL được không?
+#SHERPA_UNLOCK3_STEP3_REMINDER
+Tôi cần %NPCNUMBER1%META_CURRENCY_SYMBOL để đặt hàng.
+#SHERPA_UNLOCK3_STEP3_HAVE
+Tôi thấy bạn có %NPCNUMBER1%META_CURRENCY_SYMBOL. Cho tôi dùng để đặt linh kiện nhé?
+#SHERPA_UNLOCK3_STEP3_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#SHERPA_UNLOCK3_STEP3_THANK_YOU
+Cảm ơn, tôi đi đặt hàng đây!
+//----------------Shortcut Unlock3, Step 4
+#SHERPA_UNLOCK3_STEP4_INITIAL_MULTILINE
+Giờ đến nguồn năng lượng. Tôi cần một cổ vật mạnh từ Chamber 3.
+Nếu ai tìm được thứ như vậy thì chính là bạn.
+#SHERPA_UNLOCK3_STEP4_REMINDER_SEQUENTIAL
+Tôi cần phép thuật mạnh từ Chamber 3 để chạy mấy thang máy này. Nếu tìm được thứ như vậy, mang đến đây nhé!
+#SHERPA_UNLOCK3_STEP4_HAVE
+Ồ! %CHAMBER3_MASTERY_TOKEN_SYMBOL đó đúng là thứ tôi cần để chạy thang máy này. Cho tôi nhé?
+#SHERPA_UNLOCK3_STEP4_RESPONSE_GIVE
+Của bạn đây. <Đưa %CHAMBER3_MASTERY_TOKEN_SYMBOL>
+#SHERPA_UNLOCK3_STEP4_THANK_YOU
+Ồ! Cảm ơn bạn! Chắc rất, rất, rất khó kiếm. Tôi đi lắp ngay.
+//----------------------------------------Sherpa Unlock 4, Step1
+#SHERPA_UNLOCK4_STEP1_INITIAL
+Đây là cái cuối cùng. Không ngờ ta đi được xa thế này!
+Tiếc là tôi chỉ làm tiếp được nếu có thứ giúp tôi bay.
+Nếu tìm được thứ như vậy, làm ơn mang đến cho tôi.
+#SHERPA_UNLOCK4_STEP1_REMINDER
+Tôi cần thứ giúp tôi bay hoặc lơ lửng. Nếu tìm được, làm ơn mang đến đây!
+#SHERPA_UNLOCK4_STEP1_HAVE
+Này! %NPCREPLACEMENT đó giúp tôi bay được. Cho tôi dùng để sửa thang máy nhé?
+#SHERPA_UNLOCK4_STEP1_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCREPLACEMENT>
+#SHERPA_UNLOCK4_STEP1_THANK_YOU
+Ồ, tuyệt quá! Cảm ơn. Tôi xuống ngay.
+//----------------------------------------Sherpa Unlock 4, Step1 ALTERNATE
+#SHERPA_UNLOCK4_STEP1_INITIAL_ALT
+Đây là cái cuối cùng. Không ngờ ta đi được xa thế này!
+Nhưng công việc này làm tôi kiệt sức... Tôi không chắc sửa nổi cái này.
+Tôi không chắc {wq}có ai{w} sửa nổi!
+Tôi cần cảm hứng. Tôi cần thấy ai đó có TIM thật sự.
+Chính xác là %NPCNUMBER1 %HEART_SYMBOL.
+#SHERPA_UNLOCK4_STEP1_REMINDER_ALT
+Tôi cần thấy %NPCNUMBER1 %HEART_SYMBOL, không thì tôi nằm sấp chờ chết cho rồi.
+#SHERPA_UNLOCK4_STEP1_HAVE_ALT
+Chà, khí chất quá! Nhiệt huyết quá! %NPCNUMBER1 %HEART_SYMBOL kia! Cho tôi đắm mình trong hào quang của bạn chút nhé?
+#SHERPA_UNLOCK4_STEP1_RESPONSE_GIVE_ALT
+Ừ, được... <Cho Thợ Sửa đắm mình>
+#SHERPA_UNLOCK4_STEP1_THANK_YOU_ALT
+Cảm ơn bạn! Giờ tôi khỏe re. Tôi đi làm đây!
+//----------------Shortcut Unlock4, Step 2
+#SHERPA_UNLOCK4_STEP2_INITIAL
+Gần như cả cơ cấu bị dung nham phá hỏng. Tôi phải mua rất nhiều linh kiện.
+Bạn mang cho tôi %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL được không?
+#SHERPA_UNLOCK4_STEP2_REMINDER
+Tôi cần %NPCNUMBER1%CURRENCY_SYMBOL VÀ %NPCNUMBER2%KEY_SYMBOL. Nếu tìm được, mang đến đây nhé!
+#SHERPA_UNLOCK4_STEP2_HAVE
+Này, bạn có %NPCNUMBER1%CURRENCY_SYMBOL và %NPCNUMBER2%KEY_SYMBOL. Tôi dùng chúng đổi linh kiện được!
+Cho tôi nhé?
+#SHERPA_UNLOCK4_STEP2_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%CURRENCY_SYMBOL & %NPCNUMBER2%KEY_SYMBOL>
+#SHERPA_UNLOCK4_STEP2_THANK_YOU
+Cảm ơn, tôi đi mua linh kiện đây!
+//----------------Shortcut Unlock4, Step 3
+#SHERPA_UNLOCK4_STEP3_INITIAL
+Giờ bạn biết quy trình rồi. Tôi cần vài món chuyên dụng để che chắn cơ cấu.
+Bạn mang cho tôi %NPCNUMBER1%META_CURRENCY_SYMBOL được không?
+#SHERPA_UNLOCK4_STEP3_REMINDER
+Tôi cần %NPCNUMBER1%META_CURRENCY_SYMBOL để đặt hàng.
+#SHERPA_UNLOCK4_STEP3_HAVE
+Tôi thấy bạn có %NPCNUMBER1%META_CURRENCY_SYMBOL. Cho tôi dùng để đặt linh kiện nhé?
+#SHERPA_UNLOCK4_STEP3_RESPONSE_GIVE
+Của bạn đây. <Đưa %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#SHERPA_UNLOCK4_STEP3_THANK_YOU
+Cảm ơn, tôi đi đặt hàng đây!
+//----------------Shortcut Unlock4, Step 4
+#SHERPA_UNLOCK4_STEP4_INITIAL_MULTILINE
+Để xong việc này, tôi cần một cổ vật mạnh từ Chamber 4. Sau đó là xong hết.
+Sẽ khó đấy, nhưng tôi tin bạn.
+#SHERPA_UNLOCK4_STEP4_REMINDER_SEQUENTIAL
+Tôi cần phép thuật mạnh từ Chamber 4 để chạy mấy thang máy này. Nếu tìm được thứ như vậy, mang đến đây nhé!
+#SHERPA_UNLOCK4_STEP4_HAVE
+Ồ! %CHAMBER4_MASTERY_TOKEN_SYMBOL đó đúng là thứ tôi cần để chạy thang máy này. Cho tôi nhé?
+#SHERPA_UNLOCK4_STEP4_RESPONSE_GIVE
+Của bạn đây. <Đưa %CHAMBER4_MASTERY_TOKEN_SYMBOL>
+#SHERPA_UNLOCK4_STEP4_THANK_YOU
+{wq}Tuyệt vời!{w} Bạn thật phi thường! Tôi đi lắp ngay đây!
+//-----------------------------------------smash tent
+#SMASH_DRSMASH_FULLHEALTH
+Ừ, ừ, trông bạn khỏe re. Hm, tiếc thật.
+#SMASH_DRSMASH_PRECURE_IDLE
+Hm. Ừ. Tệ rồi. Phải phẫu thuật thôi.
+#SMASH_DRSMASH_POSTCURE_IDLE
+Tôi dám nói ca mổ này thành công vang dội.
+#SMASH_DRGREET_FULLHEALTH
+Bạn hoàn toàn khỏe mạnh? Chắc chưa?
+#SMASH_DRGREET_GREET
+Ôi trời. Có vẻ bạn chắc chắn cần điều trị.
+#SMASH_DRGREET_ACCEPT
+Tuyệt!
+#SMASH_DRGREET_DECLINE
+Tôi không chắc lắm.
+#SMASH_DRGREET_TREATMENT
+Nào, mời bạn đứng ở đây...
+#SMASH_DRGREET_CURE
+Bwa ha! Nó CÓ tác dụng! Thấy chưa, Học Viện Y HM!
+Chúng ta là người làm nên phép màu!
+Khỏe hẳn rồi!
+#SMASH_DRGREET_POSTCURE_IDLE
+Chúng tôi hết thuốc rồi.
+Đó là lọ... huyết thanh... hồi máu cuối cùng.
+#SMASH_DRGREET_TAKE_PLAYER_DAMAGE
+Chúng tôi trung lập!
+Thế là vi phạm Công Ước Guneva!
+Áááá!
+//-----------------------------------------metashopkeep - Cadence & Ox
+//-------Jailed
+#METASHOP_JAIL_CADENCE_INTRO
+Ôi, cuối cùng!
+Tôi biết sẽ lâu mới có người xuống đây, nhưng thật sao?
+Lâu lắm rồi đấy!
+...thôi, ta nên về cửa hàng. Nó đóng cửa quá lâu rồi.
+Bạn ghé qua nhé. Ở tầng cao nhất của Breach, không thể bỏ lỡ.
+#METASHOP_JAIL_CADENCE_TALKAGAIN
+Tôi sẽ quay về Breach.
+Bạn vẫn ở đây à? Không phải bạn có... quá khứ để đuổi theo sao?
+#METASHOP_JAIL_OX
+Cảm Ơn Bạn Đã Giải Cứu Tiểu Thư Cadence Và Kẻ Này-
+Tôi Sẽ Hộ Tống Cô Ấy Về Breach-
+#METASHOP_JAIL_OX_CADENCE_PIPEUP
+Nhanh LÊN, Ox!
+Ughhhh... anh lúc nào cũng. chậm.
+#METASHOP_JAIL_OX_TALKAGAIN
+Một Lần Nữa Xin Cảm Ơn-
+#METASHOP_JAIL_OX_TALKAGAIN_CADENCE_POPUP
+TRỜI. Nhanh lên, đầu Chì.
+#METASHOP_OX_DAMAGED
+Hạ Vũ Khí-
+Dừng Lại-
+#METASHOP_GIRL_DAMAGED
+Au!!! 
+Ugh, thật hả?
+//--------In Shop
+#METASHOP_SIGN
+Chào mừng đến Phòng Thu Mua của Gungeon.
+Ở đây, chúng tôi nhận quyên góp Hegemony Credits %META_CURRENCY_SYMBOL để đặt Vũ Khí và Trang Bị mới từ khắp thiên hà.
+Đặt món bạn muốn, và chúng tôi sẽ thêm vào bộ sưu tập bên dưới.
+Như mọi báu vật của Gungeon, cứ dùng chúng khi tìm thấy.
+Xin quyên góp thật nhiều & chúc một ngày tốt lành.
+//----first time, cadence and robot must be at counter.
+#METASHOP_CADENCE_BREACH_INITIAL
+Này! Cảm ơn đã cứu bọn tôi khỏi xà lim.
+Đây là Phòng Thu Mua của Gungeon.
+Bạn có thể quyên góp %META_CURRENCY_SYMBOL, và bọn tôi sẽ đặt súng và vật phẩm mới cho bộ sưu tập.
+Ở Gungeon khó kiếm thứ này, nhưng từ khi H-mon lên nắm quyền, bên ngoài ai cũng chỉ dùng nó.
+#METASHOP_CADENCE_BREACH_INITIAL_PLAYERRESPONSE_A
+Bộ sưu tập?
+#METASHOP_CADENCE_BREACH_INITIAL_PLAYERRESPONSE_B
+Hay đấy.
+#METASHOP_CADENCE_BREACH_INITIAL_02
+Ừ, Gungeon giống như một thánh tích, hay một bảo tàng nào đó... chỉ toàn súng.
+Nên bọn tôi gom những món tốt nhất rồi ném xuống tầng dưới.
+May là H-mon phải dẹp quân nổi dậy khá thường xuyên, nên bọn tôi luôn có trang bị mới. Họ bán gì cũng được!
+#METASHOP_CADENCE_BREACH_INITIAL_03
+Đặt xong, bạn sẽ tìm thấy món mới ở các Chamber bên dưới.
+Cứ đặt bất cứ gì bạn muốn. Nếu đặt hết danh sách rồi thì lát nữa quay lại.
+Vậy thôi.
+#METASHOP_CADENCE_BREACH_OX
+Cảm Ơn Sự Giúp Đỡ-
+Phòng Thu Mua Đã Hoạt Động Trở Lại-
+//------Normal behavior
+#METASHOP_PLAYERENTERED_CADENCE
+Này.
+Chào.
+#METASHOP_PLAYERENTERED_OX
+Xin Chào-
+Kính Chào-
+//------purchasing
+#METASHOP_PURCHASE_CADENCE
+Ừm.
+Đã nhận đơn.
+Dành dụm hả?
+#METASHOP_PURCHASE_OX
+Cảm Ơn Quý Khách Đã Ủng Hộ-
+Lựa Chọn Tuyệt Vời-
+Đã Đặt Hàng-
+#METASHOP_PURCHASE_NOMONEY_CADENCE
+Không.
+Cần thêm H-bucks.
+Bạn cần thêm credit.
+Không đủ.
+Cũng hết tiền à. Tôi sốc ghê.
+Đồ quịt nợ.
+#METASHOP_PURCHASE_NOMONEY_OX
+Không Đủ Tiền-
+Xin Quay Lại Với Nhiều %META_CURRENCY_SYMBOL Hơn-
+#METASHOP_GIRL_LATER
+Được rồi. Hẹn sau.
+//-----drip drip TODO
+#METASHOP_CADENCE_RUNBASEDMULTILINE_GENERIC
+Muốn mua gì thì nói với Ox. Tôi không tiếp khách.
+Chị em tôi ở đây lâu rồi, nhưng chị ấy thường ở dưới kia.
+Chị làm ra Ox để giúp tôi. Có anh ta bên cạnh cũng được.
+Chị ở đâu đó dưới kia. Nhưng chị tự lo được.
+#METASHOP_CADENCE_RUNBASEDMULTILINE_STOPPER
+{wj}*ngáp*{w}
+{wq}hmmm{w}
+//---TODO below
+#METASHOP_OX_RUNBASEDMULTILINE_GENERIC
+Cánh Tay Tôi Bị Kẹt Trong Bức Tường Dịch Chuyển Bên Dưới-
+Tôi Không Chắc Mục Đích Của Mình Ở Đây-
+Tôi Quan Tâm Tiểu Thư Cadence Nhưng Ngờ Rằng Mình Được Lập Trình Như Vậy-
+Một Ngày Nào Đó Tôi Sẽ Tìm Thấy Thanh Điều Khiển Và Trốn Thoát-
+#METASHOP_OX_RUNBASEDMULTILINE_STOPPER
+...
+//----Arm Quest Stuff
+#METASHOP_ARM_UP_ONE_LEVEL_HEADER
+Giao hàng!
+#METASHOP_ARM_UP_ONE_LEVEL_BODY
+Cánh Tay Đã Gửi Đến Chamber Trước
+//---If the arm has spawned in the foyer, they both must be at the counter
+#DELIVER_ARM_TO_OX_01
+...
+Phần Phụ Kiện Đó-
+#DELIVER_ARM_TO_CADENCE_01
+Ồ! Bạn mang cánh tay mới cho OX à!?
+Chị làm cái này à?
+Đẹp quááá!
+#DELIVER_ARM_TO_OX_02
+Màu Sắc Không Chính Xác-
+#DELIVER_ARM_TO_CADENCE_02
+Vớ vẩn. Hoàn hảo mà!
+Bạn xứng đáng có chút quà vì đã ngọt ngào thế.
+Tôi sẽ tự đặt hàng cho bạn.
+#DELIVER_ARM_TO_OX_03
+Tôi Cho Là Vậy-
+Cảm Ơn Bạn-
+#DELIVERED_ARM_OX_TALK_AGAIN_THANKS
+Cảm Ơn Bạn-
+#DELIVERED_ARM_CADENCE_TALK_AGAIN_THANKS
+Cảm ơn lần nữa nhé!
+//-----------------------------SHOPKEEP
+#SHOP_ENTER
+1|Ồ, bạn vẫn còn sống à.
+0|Chào mừng quay lại.
+#SHOP_REENTER
+Quên gì à?
+#fakefakeremovethisafterE3
+Chào mừng quay lại.
+Ồ, bạn vẫn còn sống à.
+Hân hạnh, nhà thám hiểm!
+Xem hàng của tôi đi!
+#SHOP_EXIT
+0.6|Tạm biệt!
+0.05|Bắn hay nhé!
+0.15|Đừng quên nạp đạn!
+0.3|Vỏ gặp lại sau!
+#SHOP_NOMONEY
+Ví của bạn cần nạp đạn rồi đó.
+#fakefakefakeremoveaftere3
+Tôi đâu có làm từ thiện.
+Không đủ %CURRENCY_SYMBOL. Tiếc quá.
+Cứ mơ tiếp đi.
+Không có chuyện đó đâu.
+Tôi còn phải nuôi mèo.
+#SHOP_STEAL_COMMAND
+<Trộm>
+#SHOP_PURCHASE
+Lựa chọn tuyệt vời.
+Cái này sẽ cứu bạn khỏi cảnh ngặt nghèo!
+Bạn có gu đấy.
+Món này đang bay khỏi kệ như đạn!
+Lên đạn! Đúng không?
+Cảm ơn nhiều!
+Cảm ơn bạn đã ủng hộ!
+#SHOP_RUNBASEDMULTILINE_GENERIC
+Coi chừng đạn bay khắp nơi.
+Dùng máy dịch chuyển để quay lại tiêu thêm nhé!
+Blobulon chạy nhanh hơn khi tách ra. Lũ kỳ quặc đó vốn không phải dân Gungeon.
+Rubber Bullets không làm bạn đau, nhưng phiền thật sự!
+Shotgun Kin có thể nguy hiểm nếu dồn bạn vào góc.
+Vài Gunjuror bắt được đạn của bạn rồi bắn trả. Canh phát bắn cho khéo.
+Ở đây thì hoặc né, hoặc chết.
+Tiêu ít %CURRENCY_SYMBOL đi.
+Nếu trúng đạn, cứ nằm xuống đất mà chết.
+Bản đồ rất hữu ích, nếu bạn biết đọc. Tôi chưa bao giờ hiểu. Nên mới mở cửa hàng này.
+Hết sạch đạn thì đổi sang khẩu súng bạn mang theo. Nó tệ, nhưng không bỏ cuộc.
+Gungeon là nơi huyền bí. Người ta nói nó không bao giờ giống nhau hai lần. Tôi nói câu đó suốt.
+Ở Gungeon, chẳng ai hỏi nhau đến đây làm gì. Giữ câu hỏi cho riêng bạn.
+Mấy Item tôi bán làm đủ thứ. Thật ra tôi cũng không rõ.
+Thấy vết nứt trên tường thì dùng Blank thổi tung nó.
+Không có chìa khóa thì thử phá rương xem. Đồ bên trong có thể không tốt bằng.
+Mèo Ocelot của tôi theo tôi đến Gungeon. Chắc nó cũng có quỷ riêng để chiến.
+Người từ khắp thiên hà đổ về Gungeon. Hầu hết chẳng bao giờ rời đi.
+Ngồi thử ghế đẩu tôi làm khéo léo nhé!
+Gundead vốn hung hăng, nên đừng nương tay!
+Người ta kể về con quái một mắt, hàng chục tay, mỗi tay một khẩu súng. Đừng hòng đụng độ nó!
+Tôi bán Súng, Item, Tim, Chìa khóa và Giáp. Gần như độc quyền luôn.
+Nạp đạn mất thời gian, nên để mắt tới thanh đạn!
+Không ai biết sao đạn xuyên qua bạn khi đang lăn ở Gungeon, nhưng tôi thôi thắc mắc rồi.
+#SHOP_RUNBASEDMULTILINE_STOPPER
+Không có hứng nói chuyện.
+Mua gì đi hoặc đi chỗ khác.
+Bạn không có việc gì làm à?
+#SHOPKEEP_BETRAYAL_WARNING
+Còn làm vậy nữa là bạn trả giá đấy!
+NÀY! Không được bắn trong cửa hàng!
+Tôi cảnh cáo đấy! Đừng bắn nữa!
+#SHOPKEEP_ANGRYTOWN
+XONG RỒI! GIÁ GẤP ĐÔI!
+ĐÃ CẢNH CÁO RỒI!
+ĐỒ PHÁ HOẠI!
+#SHOPKEEP_ANGRY_CHAT
+Giờ tôi không thân thiện đâu!
+Bạn bắn cửa hàng của tôi!
+Đừng thử vận may.
+Vì vụ đó, giá đã tăng.
+#SHOPKEEP_PURCHASE_ANGRY
+Lẽ ra tôi nên nhân ba giá.
+Cầm lấy rồi ĐI!
+CÚT RA!
+Bạn may là khách duy nhất của tôi.
+#SHOPKEEP_CAUGHT_STEALING
+Đồ trộm!
+Cút ra và đừng quay lại!
+#SUBSHOP_GENERIC_CAUGHT_STEALING
+Đồ trộm!
+#SHOP_GENERIC_NO_SALE_LABEL
+Không bán, %PLAYER_THIEF!
+//--------------SHopkeep Mimic
+#SHOPKEEPMIMIC
+{wj}Hãy mua... hàng của ta.{w}
+{wj}MUA HÀNG CỦA TA.{w}
+{wj}Giá đặc biệt chỉ hôm nay.{w}
+#SHOPKEEPMIMIC_SAVED
+Chà, tôi tưởng mình tiêu rồi.
+Phải coi chừng mimic. Chúng có thể là bất cứ thứ gì...
+Kể cả bạn...
+Bạn nên đi đi.
+//-----------------------------------------notes
+//--------------------------secret room notes
+#NOTE_BLOBULON_ARMY_001
+Lord Blobulolus,
+
+Số tân binh ngài yêu cầu sẽ đến trong vòng hai tuần.
+Tôi mong việc huấn luyện đạt tiêu chuẩn khắt khe của ngài.
+
+Hướng tới chiến thắng,
+Quartermaster Blorp, Trung đoàn Năm
+#NOTE_BLOBULON_ARMY_002
+Quartermaster Blorp,
+
+Tin này tuyệt vời. Ngài của chúng ta rất hài lòng.
+
+Xin xem đây là thông báo chính thức về việc ngài được thăng chức Sr. Quartermaster của Sư đoàn Hai.
+
+Phụ tá Osgoo
+#NOTE_BLOBULON_ARMY_003
+Plorp yêu dấu,
+
+Tim anh tách đôi mỗi khi nghĩ đã bao lâu rồi anh chưa được nhìn em.
+
+Anh được thăng chức và họ điều anh ra tiền tuyến. Hãy biết rằng anh yêu em.
+
+Mãi là của em,
+Blorp
+#NOTE_BLOBULON_ARMY_004
+0147:
+
+Blorp thành kẻ phiền toái. Khi giấy thuyên chuyển của hắn tới, cố làm thất lạc nhé?
+
+-AO
+#SKELETON_NOTE_001
+Quá khứ đã bắt kịp tôi, dưới dạng vết đạn.
+
+Tất cả những gì tôi có, tôi để lại cho ngươi, Người Lạ.
+
+Vĩnh biệt, Gungeon tàn nhẫn.
+#SKELETON_NOTE_002
+Chà, tôi kẹt rồi. Lần này chết chắc.
+
+Nhưng có lẽ... tôi có kế hoạch. Và nó điên đủ để thành công!
+#SECRET_NOTE_LB_01
+Cái này có thể là mimic. Cái gì cũng có thể là mimic...
+
+Nỗi sợ làm tê liệt, cách duy nhất để không bị mimic là đứng dựa lưng vào góc, cảnh giác.
+#SECRET_NOTE_LB_02
+Gửi người đủ tinh tường để tìm ra nơi này:
+
+Tôi để lại thứ này cho bạn. Săn tốt nhé, nhà thám hiểm.
+#SECRET_NOTE_W_01
+Gundead đang áp sát. Tôi nghĩ mình không qua nổi.
+
+Tôi không muốn chết nữa. Tỉnh dậy ở Breach... là cảm giác tệ nhất.
+#SECRET_NOTE_W_02
+Tôi không chịu nổi nữa. Tôi sẽ buông vũ khí ở đây... và chết. 
+
+Lại nữa.
+#SECRET_NOTE_FM_01
+Chà, tôi lại kẹt trong một phòng bí mật đáng nguyền rủa nữa.
+
+Chỉ cần đợi Mauser về. Không có anh ấy thì tôi chẳng biết làm gì.
+#SECRET_NOTE_A_01
+Mấy bức tường này không đỡ nổi tôi! Blank à? Ai cần chứ?
+
+-Thunderbolt
+#SECRET_NOTE_01
+Tôi tưởng đã giết được quá khứ, nhưng vẫn kẹt ở nơi này.
+
+Chắc là sai súng. Tôi để nó lại đây.
+#SECRET_NOTE_02
+Mang không xuể. Đánh dấu chỗ này lên bản đồ để quay lại sau.
+#SECRET_NOTE_03
+Nếu ở đây đủ lâu, các bức tường sẽ dịch chuyển...
+
+Cuối cùng nó sẽ đặt tôi ngay lối ra! Thiên tài!
+#SECRET_NOTE_04
+Tôi không thích cách Gundead nhìn tôi, với đôi mắt vô hồn... nằm quá thấp trên đầu.
+
+Chắc tôi ở lại đây một lát.
+//-------------------------------other notes
+#TELEPORTER_TUTORIAL_NOTE_001
+Dùng bản đồ để dịch chuyển tới các điểm này.
+#PIT_TUTORIAL_NOTE_001
+Bạn có thể lăn né qua hố, cũng như xuyên qua đạn.
+
+-Gungeon Master
+#TABLE_TUTORIAL_NOTE_001
+Thứ gì có viền trắng đều có thể tương tác,
+như những cái bàn này.
+
+-Gungeon Master
+//-----------------------------------------cathedral entrance
+#CATHEDRAL_PROMPT
+Bàn thờ trống không.
+#CATHEDRAL_YES
+<Đặt huy hiệu lên bàn thờ>
+#CATHEDRAL_NO
+<Không làm gì>
+//-----------------------------------------shrines
+#SHRINE_GENERIC_SPENT
+Các linh hồn từng ngự ở đền thờ này đã rời đi.
+#SHRINE_HERO_DISPLAY
+Đền thờ một tay súng già.
+Có dòng khắc...
+
+"Giết quá khứ;
+ngươi đã tự nguyền rủa tương lai."
+Phần còn lại đã mòn mất.
+#SHRINE_HERO_PRAY
+<Gom dũng khí và cầu nguyện>
+#SHRINE_HERO_DECLINE
+<Quay đi>
+#SHRINE_BLANK_DISPLAY
+Chữ duy nhất đọc được là "...hiến tế..." 
+Phần còn lại để trống.
+#SHRINE_OFFER_BLANK
+<Dâng một Blank lên bàn thờ>
+#SHRINE_YV_DISPLAY
+Đền thờ các Gun Godz.
+#SHRINE_YV_ACCEPT
+<Dâng cống phẩm>
+#SHRINE_YV_DECLINE
+<Quay đi>
+#SHRINE_DICE_DISPLAY
+Đền thờ Icosahedrax, trọng tài vĩ đại.
+#SHRINE_DICE_ACCEPT
+<Gieo xúc xắc>
+//curse (0-3)
+#SHRINE_CLEANSE_ACCEPT
+<Uống nước thiêng>
+#SHRINE_CLEANSE_DISPLAY_01
+Các bóng ma không làm phiền bạn.
+//curse (3-4)
+#SHRINE_CLEANSE_DISPLAY_02
+Bóng tối đã chạm vào bạn.
+//curse 5-6
+#SHRINE_CLEANSE_DISPLAY_03
+Bóng tối bao phủ bạn.
+//curse 7-9
+#SHRINE_CLEANSE_DISPLAY_04
+Đừng chần chừ. Chúng đang tới vì bạn.
+//curse 10
+#SHRINE_CLEANSE_DISPLAY_05
+Không ai giúp được bạn.
+#SHRINE_HEALTH_DISPLAY
+Đền thờ một viên đạn bị lãng quên đã buông vũ khí... còn bạn thì sao?
+#SHRINE_AMMO_DISPLAY
+Đền thờ Shell'tan, nguyên tố đạn.
+#SHRINE_DEMON_AMMO_ACCEPT
+Lập giao ước...
+#SHRINE_DEMON_AMMO_COMPLETE
+Bạn đã chọn rồi.
+#SHRINE_FALLEN_ANGEL_DISPLAY
+Đền thờ một thiên thần đạn kiêu ngạo, nay đã sa ngã.
+#SHRINE_ACCEPT
+<Quỳ trước bàn thờ>
+#SHRINE_DECLINE
+<Bỏ đi>
+#SHRINE_OFFER_GUN
+<Dâng một khẩu súng lên bàn thờ>
+#SHRINE_OFFER_HEART_CONTAINER
+<Hiến máu lên bàn thờ>
+#SHRINE_CHALLENGE_DISPLAY
+Năng lượng đen tối thấm đẫm đền thờ này.
+Bức tượng khiến bạn có linh cảm chẳng lành.
+#SHRINE_CHALLENGE_ACCEPT
+<Ở lại>
+#SHRINE_CHALLENGE_DECLINE
+<Rời đi>
+//--------------------------------------------COP ITEM
+#COP_IDLE_CHAT_01
+Chỉ còn vài tuần nữa là nghỉ hưu.
+3 tuần nữa tôi nghỉ hưu... già quá rồi.
+Tôi cho bạn xem ảnh gia đình tôi chưa nhỉ?
+Sắp đưa con gái đi học đại học. Nó là đứa ngoan.
+Đúng ba mươi năm đi tuần. Chưa từng phải rút súng.
+Cậu hơi liều, nhóc, nhưng là cảnh sát giỏi.
+Vụ tới này làm đúng quy trình nhé.
+Cậu hoang dã như McNutty.
+#COP_DEATH_CHAT_01
+Nhóc... nghe này. Hôm nay có thể là ngày cuối tôi làm cảnh sát, và tôi xuống đây có thể chỉ vì cậu...
+...nhưng đây không phải lỗi của cậu. 
+Ừ ừ, cậu để tôi dính đống đạn đó.
+Ừ, đáng lẽ cậu có thể đưa tôi một trong mấy khẩu súng xịn cậu tích trữ.
+Nhưng vấn đề là, đây không phải lỗi của cậu.
+{wj}-khụ-{w}
+Đưa huy hiệu của tôi cho các con tôi. Nói với chúng tôi yêu chúng.
+#COP_REVENGE_HEADER
+BÁO THÙ
+#COP_REVENGE_BODY
+Mất kiểm soát.
+//--------------------------------------------Resourceful Rat
+#RESRAT_NOTE_ITEM
+Cảm ơn %ITEM nhé, %INSULT!
+
+-R.R.[sprite "resourceful_rat_icon_001"]
+#RESRAT_NOTE_ITEMSPEC
+Cảm ơn món đồ nhé, %INSULT!
+
+-R.R.[sprite "resourceful_rat_icon_001"]
+#RESRAT_NOTE_GUNSPEC
+Cảm ơn khẩu súng nhé, %INSULT!
+
+-R.R.[sprite "resourceful_rat_icon_001"]
+#RESRAT_NOTE_AMMOSPEC
+Cảm ơn đạn nhé, %INSULT!
+
+-R.R.[sprite "resourceful_rat_icon_001"]
+#RESRAT_FOUND_ME_INTRO
+Cuối cùng ngươi cũng tới! Khá đấy.
+Mê cung của ta vui không? Phù phù phù phù phù.
+#RESRAT_FOUND_ZERO_NOTES
+Cái gì!? Sao ngươi tìm ra ta?
+Ngươi hoặc cực kỳ may mắn hoặc là hacker!
+#RESRAT_FOUND_ME_4_OR_LESS_NOTES
+Mà ngươi đâu lấy hết ghi chú của ta...
+Chắc ngươi may gấp đôi... hoặc gian lận!
+#RESRAT_FOUND_ME_ALL_5_NOTES
+Mới tìm năm ghi chú, chắc đoán mấy cái cuối.
+#RESRAT_FOUND_ME_ALL_6_NOTES
+Chắc ngươi đã đọc kỹ mọi ghi chú của ta.
+#RESRAT_FOUND_ME_INTRO_002
+Chà, ngươi tự chui vào đây, nhưng giờ ngươi mắc bẫy như chuột!
+Ngươi làm ta bực mình từ khi tới đây.
+Và giờ ngươi sẽ đối mặt ta: Ông Trùm Phô Mai!
+//TODO write more rat stuff
+//------------------------------------------------mask gun
+#MASKGUN_ROOMCLEAR_ENMITY
+Chủ cũ của tôi dọn phòng đó nhanh hơn.
+Lần sau nhắm chuẩn hơn chút.
+Sẽ là một ngày dài.
+Ừ thì, bạn chưa chết.
+{wj}ngáp{w}
+Sao tôi lại ở đây?
+#MASKGUN_ROOMCLEAR_BEGRUDGING
+...làm tốt lắm.
+Không tệ cho một %INSULT.
+Cũng được, tôi đoán vậy.
+Dùng đạn khá đấy.
+Tôi cho điểm C... trừ.
+Có lẽ tôi đã nhầm về bạn.
+#MASKGUN_ROOMCLEAR_FRIENDS
+Ta làm một đội khá ăn ý.
+Làm việc xuất sắc.
+Quá khứ, chúng tôi tới đây!
+Phù! Hồi hộp thật.
+Chuẩn!
+Tiến lên đội Gungeon!
+#MASKGUN_JEALOUS
+Tôi thấy bạn nhìn mấy khẩu súng khác. Chúng chẳng bằng tôi đâu.
+Mấy khẩu kia trông có vẻ giật mạnh, nhưng không lung linh như tôi.
+Bạn nghĩ muốn gắn bó với súng bình thường, nhưng tôi hiểu bạn. Bạn thích loại hoang dã.
+//------------------------------------------------gunber muncher
+#MUNCHER_TWO_GUNS_01
+Cái muncher còn hai ô trống.
+#MUNCHER_NEEDS_MORE_01
+Muncher có vẻ muốn thêm một khẩu súng nữa...
+Muncher vẫn còn chỗ.
+#MUNCHER_ONE_GUN_01
+Muncher nhìn khẩu súng của bạn đầy thèm thuồng.
+#MUNCHER_ACCEPT
+<Cho muncher ăn khẩu súng hiện tại>
+#MUNCHER_DECLINE
+<Từ từ bỏ đi>
+#MUNCHER_RESULT_01
+Súng của bạn đã bị tiêu hóa! Tận hưởng súng mới nhé!
+Súng đã xử lý xong! Súng mới nóng hổi cho bạn!
+#MUNCHER_UNINTERESTED
+Muncher không muốn khẩu súng đó.
+#MUNCHER_SATED
+Muncher no rồi và ngủ thiếp đi.
+//------------------------------------------------Evil gunber muncher
+#EMUNCHER_TWO_GUNS_01
+Muncher vẫn còn... vài ô trống.
+#EMUNCHER_NEEDS_MORE_01
+Muncher vẫn còn đói ngấu.
+#EMUNCHER_ONE_GUN_01
+Muncher vẫn còn... vài ô trống.
+#EMUNCHER_RESULT_01
+Cuối cùng được xoa dịu, muncher kỳ lạ nhả ra một thứ khác thường.
+#EMUNCHER_UNINTERESTED
+Muncher này cũng không muốn khẩu súng đó.
+#EMUNCHER_SATED
+Muncher đã ngủ đông.
+//------------------------------------------------frifle
+#FRIFLE_JAIL_RESCUE
+Cuối cùng cũng có người ghé qua.
+Tên tôi Frifle. Bị bao vây, chớp mắt một cái lũ hèn đã nhốt cả bọn.
+Cảm ơn đã giúp.
+#FRIFLE_JAIL_COMPLETE
+Chúng tôi sẽ quay về Breach.
+Đến gặp chúng tôi nếu muốn đi săn.
+#FRIFLE_FIRST_HUNT_INTRO_01
+Nhưng cuộc chiến phải tiếp tục! 
+#FRIFLE_FIRST_HUNT_INTRO_02
+Này bạn, %PLAYER_NICK!
+Có vẻ bạn lại xuống đó...
+Nghe đây.
+Dưới đó có lũ quái cần diệt.
+#FRIFLE_FIRST_HUNT_INTRO_03
+Bạn làm được chứ?
+#FRIFLE_FIRST_HUNT_ACCEPT
+Chắc chắn.
+#FRIFLE_FIRST_HUNT_DECLINE
+Không. Tôi theo hòa bình.
+#FRIFLE_FIRST_HUNT_INTRO
+Xuất sắc!
+#FRIFLE_DECLINED
+Đồ hèn nhát.
+#FRIFLE_HUNT_COMPLETE
+Chính tôi cũng không làm tốt hơn. Săn hay lắm, bạn ơi.
+Người chinh phục đã về! Đẫm máu kẻ thù.
+Nghệ thuật tuyệt vời! Ta sẽ soạn một bản ballad hợp với tiếng súng của ngươi!
+Hoan hô! Thợ săn bậc thầy trở về!
+#FRIFLE_NEXT_HUNT_INTRO
+Nhưng cuộc săn vẫn tiếp tục! 
+#FRIFLE_GOODBYE
+Lần sau nhé, %PLAYER_NICK.
+#FRIFLE_HUNT_INCOMPLETE
+Có vẻ bạn vẫn còn việc phải làm.
+#FRIFLE_REMINDER
+Phòng khi bạn quên...
+#FRIFLE_DAMAGED
+A, hồi hộp của chiến đấu!
+Bản năng sát thủ!
+#FRIFLE_RUNBASED_MULTILINE_GENERIC
+//TODO
+#FRIFLE_RUNBASED_MULTILINE_STOPPER
+//TODO
+//------------------------------------------------mauser
+#MAUSER_JAIL_RESCUE
+A, tuyệt vời!
+Có lẽ bạn từng nghe về tôi... Tôi được biết đến là...
+Grey Mauser!
+...không...?
+Dù sao, người bạn bướng bỉnh của tôi đây bắt đầu chán rồi.
+Cảm ơn bạn.
+#MAUSER_JAIL_COMPLETE
+Tôi tin ta sẽ gặp bạn ở trên.
+#MAUSER_FIRST_HUNT_INTRO_01
+Chà, Frifle, hết cách rồi. 
+Chúng ta sẽ kẹt ở trên này một lúc.
+#MAUSER_FIRST_HUNT_INTRO_02
+Gundead không đi đâu cả.
+#MAUSER_FIRST_HUNT_INTRO_03
+Điều người bạn táo tợn của tôi muốn nói là...
+Chúng tôi đã thu thập nhiều di vật mạnh mẽ trong các chuyến phiêu lưu. 
+Đổi lại việc bạn diệt lũ quỷ bên dưới, chúng tôi sẵn lòng chia tay vài món.
+#MAUSER_HUNT_COMPLETE_01
+Có vẻ bạn xong rồi.
+#MAUSER_HUNT_COMPLETE_PLACEHOLDER
+Làm phần thưởng, chúng tôi đã tặng món này cho Phòng Thu Mua. Mong nó phục vụ bạn tốt.
+Chúng tôi tặng món này cho Phòng Thu Mua. Dùng cho tốt nhé.
+Vì lòng dũng cảm, chúng tôi tặng món này. Tận hưởng nhé.
+#MAUSER_HUNT_INCOMPLETE
+Vẫn đang săn à?
+#FRIFLE_HUNT_INCOMPLETE_REMINDER
+Có vẻ bạn còn phải săn %NPCNUMBER1 %NPCREPLACEMENT.
+#MAUSER_REMINDER
+À, nhắc bạn nhé...
+#MAUSER_DAMAGED
+Bắn trượt tôi rồi.
+Bạn có tinh thần đấy.
+#MAUSER_RUNBASED_MULTILINE_GENERIC
+//TODO
+#MAUSER_RUNBASED_MULTILINE_STOPPER
+//TODO
+//------------------------------------------------hunts
+#HUNT_BULLETMEN
+Hợp đồng đầu tiên, ngươi sẽ săn con mồi nguy hiểm nhất...
+Bullet Man.
+Đừng để đôi mắt khát máu của chúng dọa ngươi. Giết %NPCNUMBER1 rồi quay lại đây.
+#HUNT_SHOTGUNMEN
+Hợp đồng tiếp theo là tỉa bớt anh lớn của Bullet Kin: Shotgun Kin.
+Giết %NPCNUMBER1 rồi quay lại với chúng ta.
+#HUNT_GHOSTS
+Hợp đồng tiếp theo giống trừ tà hơn là đi săn.
+Tiêu diệt %NPCNUMBER1 Hollowpoint.
+#HUNT_BLOBS
+Blobulon! Tai họa nhầy nhụa của Gungeon phải bị chặn lại.
+Hóa lỏng %NPCNUMBER1 con rồi trở về đẫm máu kẻ thù.
+#HUNT_GUNNUTS
+Thử thách xứng hiệp sĩ dũng cảm: quyết đấu sinh tử với Gun Nut khét tiếng.
+Hãy thắng %NPCNUMBER1 trong chiến đấu chính nghĩa, rồi trở về với sự nể phục của đồng đội!
+#HUNT_WIZARD
+Thử thách tiếp theo hơi hóc búa. Lũ phù thủy chết tiệt!
+Săn Gunjuror. Giết %NPCNUMBER1 tên!
+#HUNT_MAIDENS
+Đừng sợ cái ôm của cái chết, thợ săn!
+Tiêu diệt Lead Maiden. %NPCNUMBER1 con.
+#HUNT_MINELETS
+Dù tôi quý tinh thần làm việc của chúng, Minelet phải biến đi.
+Quay lại gặp tôi sau khi hạ %NPCNUMBER1 con.
+#HUNT_FUNGUNS
+Tôi lo lắng vì các bầy quái nấm khổng lồ sâu trong hầm mỏ.
+Diệt %NPCNUMBER1 con và giành vinh quang chiến trận!
+#HUNT_SKULLETS
+Khi mới gặp, tôi giao bạn săn Gundead. Giờ bạn phải thăm lại những mạng đầu tiên...
+Linh hồn chúng trở lại thành Skullet, sâu trong hang rỗng. Giết %NPCNUMBER1 con, lần nữa!
+#HUNT_SHELLETONS
+Không gì đáng sợ bằng Shelleton, ở sâu trong Chamber Bốn.
+Hạ %NPCNUMBER1 con và chứng tỏ sức mạnh chiến binh!
+#HUNT_REVOLVENANT
+Các bài ca cổ nói về tùy tùng của một phù thủy quyền năng, nay rình rập nơi sâu nhất.
+Revolvenant! Quay lại sau khi thắng %NPCNUMBER1 con.
+#HUNT_GULL
+Hóa thành chim săn mồi, và săn Gatling Gull.
+Nghiền nát hắn %NPCNUMBER1 lần rồi quay lại nhận thưởng!
+#HUNT_BEHOLSTER
+Hướng mắt về Beholster.
+Hạ con quái khủng khiếp đó %NPCNUMBER1 lần rồi quay lại nhận thưởng lớn!
+#HUNT_STATUES
+Muốn phá hoại không? 
+Sâu trong hang rỗng có bốn bức tượng lớn. Tôi tận mắt thấy chúng bị quỷ ám!
+Phá chúng %NPCNUMBER1 lần, và tên bạn sẽ vang vọng trong sử sách!
+#HUNT_DRAGUN
+Ở trung tâm Chamber Năm là một con thú khổng lồ. 
+Tôi chưa tận mắt thấy, nhưng theo kinh nghiệm của tôi, hầm ngục vốn như vậy.
+Đánh bại nó và đồng loại, %NPCNUMBER1 lần là đủ. Tôi sẽ vinh dự nghe câu chuyện.
+#HUNT_THEBEAST_GENERIC
+Hợp đồng tiếp theo của bạn: %NPCREPLACEMENT.
+Hôm nay bạn săn %NPCREPLACEMENT.
+Con mồi hôm nay là %NPCREPLACEMENT.
+Nhắm vào %NPCREPLACEMENT. Cuộc săn tiếp theo bắt đầu!
+#HUNT_GENERIC
+Hợp đồng tiếp theo là %NPCREPLACEMENT.
+#HUNT_JAMMED_GENERIC
+Hôm nay bạn săn %NPCREPLACEMENT Jammed.
+#HUNT_KILLNUMBER_GENERIC
+Giết %NPCNUMBER1 rồi trở về chiến thắng.
+Hạ %NPCNUMBER1 và nghe tên ngươi trong bài ca!
+Săn %NPCNUMBER1 rồi trở về như anh hùng mang chiến lợi phẩm. 
+Giết %NPCNUMBER1 con quỷ rồi trở về khải hoàn.
+#HUNT_COMPLETE_HEADER
+Săn Xong!
+#HUNT_COMPLETE_BODY
+Hãy gặp Frifle và Grey Mauser
+//------------------------------------------------pasts
+//-----------------------------------------------PILOT PAST
+#PILOTPAST_PILOT_01
+Gần xong hết rồi, Z! Lấy nốt phần còn lại rồi chuồn thôi!
+#PILOTPAST_Z_01
+Từ từ nào, đừng vội việc kiểu này.
+Hơn nữa, H-mon đâu có mắt khắp nơi. Ngoài này làm gì đụng ai!
+Chỉ cần...
+căn kẹp cho thẳng hàng...
+#PILOTPAST_HEG_01
+Tàu chưa đăng ký: 'Sword'. Đây là HM ABSOLUTION.
+Tàu của bạn đã được quét và được biết là đang chở tài sản của Imperial Hegemony of Man.
+Bạn sẽ bị kéo bằng tia kéo tiêu chuẩn.
+Tắt mọi hệ thống trừ hỗ trợ sự sống.
+Mọi hành vi gây hấn sẽ bị đáp trả không khoan nhượng.
+Tuân thủ trong vòng hai mươi giây.
+#PILOTPAST_Z_02
+Cậu phải nhảy đi và thoát khỏi đây. Tôi không còn thời gian để cập bến.
+#PILOTPAST_PILOT_02
+Nhưng cậu đâu có động cơ nhảy!
+#PILOTPAST_Z_03
+{wj}Đi đi!{w}
+#PILOTPAST_PILOT_03
+Tôi không thể.
+#PILOTPAST_Z_04
+CHẠY!
+#PILOTPAST_FIGHT
+MÁY TÍNH: Chuyển toàn bộ năng lượng sang vũ khí phía trước.
+#PILOTPAST_RUN
+Thoát vào Warp.
+#PILOTPAST_FUCKTHAT
+Lần này thì không, Z.
+#PILOTPAST_Z_VICTORY
+Không tin nổi cậu làm được vậy! Cậu học mấy chiêu đó ở đâu thế?
+#PILOTPAST_Z_VICTORY_COOP
+Còn đây là ai?
+#PILOTPAST_PILOT_VICTORY
+...để lúc khác. Đi khỏi đây thôi!
+//so sad to lose this line but its too dumb. For now, let's get all this highly addictive and illegal spice to our child buyers.
+//TODO maybe write somethign better to end on here?
+#PILOTPAST_Z_VICTORY_02
+Khỏi cần nói hai lần!
+//----------------------------------------------CONVICT PAST
+#CONVICTPAST_THOUGHTS_01
+...cuối cùng cũng tới.
+#CONVICTPAST_YOITSTHEHMON
+Sếp, chúng đến rồi! Là H-mon!
+Không biết sao chúng vào nhanh vậy, hầu hết anh em đã bị tóm.
+Sếp phải tẩu thoát đi! 
+Nếu chúng hạ được sếp, cả đám mình toi!
+#CONVICTPAST_THATWASDOPE
+Suýt soát thật đấy sếp! Sếp nên chuồn đi.
+Xe đang chờ ngoài cửa.
+#CONVICTPAST_LL_01
+. . .
+...mấy tên tay sai Hegemony này làm gì ở đây?
+#CONVICTPAST_BALDO_01
+Thỏa thuận... của chúng ta... đã chấm dứt.
+Cô nghĩ phi vụ nhỏ của cô kéo dài được bao lâu, LL?
+Imperial Hegemony of Man không thể để chuyện này tiếp diễn. Phải làm gương.
+#CONVICTPAST_LL_02
+Đồ chó phản bội. Chúng ta có thỏa thuận mà!
+Mày chết chắc!
+#CONVICTPAST_BALDO_02
+Tôi khâm phục tinh thần của cô, nhưng nơi này bị bao vây hoàn toàn rồi. 
+Các cậu, còng cô ta lại.
+#CONVICTPAST_BOOKING
+Công dân Hegemony 83H4-I59, bí danh chính "Laser Lily", cô bị bắt vì thông đồng, biển thủ và tống tiền.
+Cô cũng đang bị điều tra về trốn thuế, cướp có vũ trang, gian lận tín dụng, phá hoại tài sản bừa bãi...
+...buôn bán vũ khí trái phép, tiếp tay tội phạm, buôn ma túy, buôn lậu chất cấm...
+...trộm cắp lớn, và nhiều tội âm mưu giết người.
+#CONVICTPAST_BOOKING_END_SP
+Chúng tôi sẽ đưa cô đi.
+#CONVICTPAST_BOOKING_END_COOP
+Chúng tôi sẽ đưa cô và đồng phạm đi.
+#CONVICTPAST_DECISION
+Đừng có động đậy. Đặt tay lên bàn.
+#CONVICTPAST_DONTGOQUIETLY
+Dạy chúng một bài học. <Lật bàn>
+#CONVICTPAST_GOQUIETLY
+Dạy chúng một bài học, lần nữa. <Lật bàn>
+#CONVICTPAST_BACKUPGOQUIETLY
+Ngoan ngoãn đi theo.
+#CONVICTPAST_FUCKTHAT
+Không, chúng phải trả giá. Tao không quay lại tù đâu.
+#CONVICTPAST_BALDO_BOSS_INTRO
+Tôi không nghĩ họ giữ cô được lâu.
+Nhưng giờ cô đã chống bắt giữ... cô sẽ không rời phòng này sống sót đâu.
+Nào...
+Khiêu vũ!
+#CONVICTPAST_BALDO_DYING_01
+...cô chưa bao giờ chịu dễ dàng cho ai.
+#CONVICTPAST_BALDO_LEAVING
+Heh, vô ích thôi. Rồi họ cũng săn được cô.
+Cô không thể chạy mãi!
+//-----------------------------------HUNTER PAST
+#DOG_YIP
+ăng
+#DOG_YIPYIP
+ăng ăng
+#DOG_RRR
+{wq}grrrrrr{w}
+#GUIDEPAST_INSPECTMACHINE
+Tôi không biết chúng dùng thứ này làm gì, nhưng chắc chắn chẳng tốt lành.
+#GUIDEPAST_INSPECTCRYO
+Những chiếc kén này vẫn hoạt động suốt hơn một nghìn năm...
+Một kén đông lạnh. Tôi chẳng muốn thấy cái nào nữa.
+Kén đông lạnh này chứa một thành viên cấp cao của quân đội Blacksword.
+#GUIDEPAST_INSPECTNAZI
+Một lính Blacksword. Hắn đang bất tỉnh, nhưng không lâu đâu. Nhanh lên.
+#GUIDEPAST_ZIPIT
+Suỵt, im nào, nhóc.
+#GUIDEPAST_OMINOUS
+Chà... Điềm gở đây.
+#GUIDEPAST_WOLF_01
+Chào mừng! Cuối cùng ngươi cũng tới.
+#GUIDEPAST_GUIDE_01
+Tiến sĩ Wolfenclaw... lại gặp nhau.
+#GUIDEPAST_WOLF_02
+Vì ngươi có vẻ quan tâm đến công trình của ta, chắc ngươi sẽ rất hào hứng giúp ta trong thí nghiệm mới nhất!
+#GUIDEPAST_GUIDE_02
+Không bao giờ. Ngươi và cái giáo phái giả dối của ngươi đều méo mó. Ta đến để ngăn ngươi.
+#GUIDEPAST_WOLF_03
+Và khiến khoa học mất một trăm năm tiến bộ ư?
+Ta không nghĩ vậy.
+Hơn nữa, ta không định cho ngươi quyền lựa chọn.
+#GUIDEPAST_WOLF_04
+Ta đảm bảo, chống cự chỉ vô ích.
+Cơ thể mới của ngươi chưa sẵn sàng. Ta không ngờ ngươi đến sớm thế!
+Đừng lo - ngươi sẽ được giữ tươi nguyên trong một kén đông lạnh cho tới lúc đó.
+Hufufufufufu!
+#GUIDEPAST_NOTTHISTIME
+Đây là hồi kết sao?
+#GUIDEPAST_USEBLANK
+Kháng cự. <Dùng Blank>
+#GUIDEPAST_GIVEUP
+Bỏ cuộc.
+#GUIDEPAST_NEVERGIVEUP
+Không bao giờ! Tôi không để bị đóng băng lần nữa!
+#GUIDEPAST_WOLF_05
+Công nghệ như vậy...? {wj}SAO CƠ???{w} 
+Mặc kệ. 
+#GUIDEPAST_OUTRO_01
+...
+Chà, ít ra cuối cùng cũng xong.
+Đi nào nhóc, rời khỏi đây thôi.
+#GUIDEPAST_OUTRO_COOP
+À, và... cậu. 
+Nếu muốn quay lại Gungeon, cậu cứ chui vào một cái kén đông lạnh khoảng... một nghìn năm trăm năm là được.
+//-----------------------------------------MARINE PAST
+#PRIMERDYNE_CRAZY_001
+Tôi nghe thấy cô ta...
+Xuyên... xuyên qua tường...? Không!
+...cái máy. Cái máy!
+Cô ta sẽ... xuyên qua chỗ chúng ta. Tất cả chúng ta...
+Ha ha ha ha ha!
+Họ đã... làm được rồi sao...?
+#PRIMERDYNE_CELL_THOUGHTS_01
+Lại phòng giam này... Chắc mình đáng bị nhốt ở đây.
+#PRIMERDYNE_CELL_THOUGHTS_02
+Bỏ bê nhiệm vụ. Nhưng tôi không sợ, không còn nữa.
+#PRIMERDYNE_DYING_SCIENTIST_001
+...ồ... là cậu...
+Không ngờ gặp lại cậu.
+Có gì đó... đã hỏng, trong lúc thử nghiệm.
+Có thứ gì đó chui ra từ lỗ hổng.
+Các khoang thoát hiểm ở ngay cuối hành lang.
+Lo cho thân cậu đi. Cậu giỏi khoản đó mà...
+#PRIMERDYNE_DYING_SCIENTIST_RESPONSE_A
+<Đến phòng thí nghiệm>
+#PRIMERDYNE_DYING_SCIENTIST_RESPONSE_B
+<Chạy đến khoang thoát hiểm>
+#PRIMERDYNE_DYING_SCIENTIST_SOLDIER_NO
+Không. Lần này thì không.
+#PRIMERDYNE_DYING_SCIENTIST_APPROVAL
+Có lẽ cậu vẫn giúp được họ...
+#PRIMERDYNE_MARINE_ENTRY_01
+Trời, anh ấy thật sự đến này!
+#PRIMERDYNE_OUTRO_01
+Cậu đúng là cứu cả ngày hôm nay, tân binh.
+#PRIMERDYNE_OUTRO_02
+Tất cả chúng tôi còn sống là nhờ cậu!
+À, trừ gã ngoài hành lang. Chắc chắn là chết rồi.
+#PRIMERDYNE_OUTRO_02_COOP
+Tất cả chúng tôi còn sống là nhờ cậu... và... người bạn nhỏ của cậu?
+#PRIMERDYNE_OUTRO_03
+Tôi không nghĩ cậu có gan đó.
+Ha! Trời, tôi sai bét.
+Thử nghĩ xem chuyện gì xảy ra nếu cậu không nhốt chúng ở đây.
+Cậu là anh hùng!
+#PRIMERDYNE_MARINE_CANT_LEAVE
+Tôi phải đi về phía phòng thí nghiệm. Lần này tôi không bỏ chạy nữa.
+//-------------------------------------------CO-OP Past
+#COOPPAST_COOP_01
+Này, %PLAYER_NAME!
+#COOPPAST_COOP_02
+Tôi chán làm số 2 rồi. Hết đời anh!
+#COOPPAST_PLAYER_01
+...khoan, anh là ai?
+#COOPPAST_COOP_03
+Tôi đang viết lại lịch sử, giờ câu chuyện này là về tôi.
+#COOPPAST_PLAYER_02
+...tôi chỉ không thấy vậy.
+#COOPPAST_COOP_04
+Vào thế!
+#COOPPAST_COOP_WIN_01
+Tôi thắng! Giờ tôi là anh hùng!
+#COOPPAST_COOP_WIN_02
+...hay là... 
+...tôi là kẻ ác?
+#COOPPAST_PLAYER_WIN_01
+...gã đó là AI vậy?
+#COOPPAST_PLAYER_WIN_02
+Khôôôôôông!
+#COOPPAST_UTILITY_01
+Hiệp 1
+#COOPPAST_UTILITY_02
+ĐÁNH!
+//-------------------------------------------ResourcefulRat Shop
+#RESRAT_SHOP_INTRO_01
+Vậy, thích đi đường tắt hả?
+Thì riêng cho ngươi, tao mở chi nhánh mới. 
+Biết đó, vì ngươi là một... khách hàng tốt.
+#RESRAT_SHOP_EXPLANATION_01
+Có vài "ưu đãi đặc biệt" dành cho ngươi.
+Phòng khi ngươi xuống đây... hơi thiếu chuẩn bị.
+Không thể để khách ruột trang bị tồi được.
+#RESRAT_SHOP_TALK_BEFORE
+Nào, lấy một món đi. 
+#RESRAT_SHOP_CHOSEN
+Chọn hay lắm.
+Xài vui nhé.
+Món đó hả?
+#RESRAT_SHOP_OUTRO
+Hẹn gặp, %INSULT!
+Hẹn gặp, %PLAYER_NICK!
+Fufufufufu!
+#RESRAT_SHOP_RUNBASEDMULTILINE_GENERIC
+Khẩu súng đẹp đấy. Tiếc nếu có chuyện xảy ra với nó.
+Ăn trộm cũng chỉ là một kiểu đường tắt.
+Ngươi sẽ ngạc nhiên về thứ người ta bỏ lăn lóc đấy.
+Coi chừng lũ Bullat.
+Lần trước ngươi tìm được mấy món hay ho đấy...
+Nhà thám hiểm giỏi tìm kho báu lắm. Giữ thì không giỏi lắm. 
+#RESRAT_SHOP_RUNBASEDMULTILINE_STOPPER
+Bảo trọng... heh heh heh.
+Coi chừng bước chân...
+#RESRAT_DAMAGED
+Này, coi chừng!
+*****!!
+Đồ khốn!
+#BTCKTP_STATUE
+Tượng đài tưởng nhớ một viên đạn vĩ đại.
+#CRYOBUTTON_INTRODUCTION
+Này! Trông cậu tơi tả quá. Muốn nghỉ một chút rồi quay lại sau không?
+#CRYOBUTTON_AGREE
+Được. <Lưu và Thoát>
+#CRYOBUTTON_DISAGREE
+Lần này thì không, cái nút biết nói.
+#CRYOBUTTON_BRINGING_CRYOELEVATOR
+Được thôi, đồ bỏ cuộc. Xuống dưới để lưu đi!
+#CRYOBUTTON_NOT_BRINGING_CRYOELEVATOR
+Chúc may mắn ở dưới đó!
+#CRYOBUTTON_OUCH
+Ối!
+#CRYOBUTTON_CHANGEDMIND
+Đổi ý rồi à?
+#CRYOBUTTON_DIDCHANGEMIND
+Tôi không muốn nghỉ.
+#CRYOBUTTON_DIDNTCHANGEMIND
+Không, chỉ muốn tán gẫu.
+#CRYOBUTTON_BRINGING_ELEVATOR
+Cậu chỉ muốn đấm tôi, đúng không?
+#CRYOBUTTON_ANNOYED
+Chà, thế này phí thời gian của mọi người.
+#SHRINE_JUNK_DISPLAY
+Đền thờ Ser Junkan, người đi lên từ hai bàn tay trắng để trở thành một trong những hiệp sĩ vĩ đại nhất Gungeon.
+#SHRINE_JUNK_OFFER_JUNK
+<Dâng đồ phế liệu lên bàn thờ>
+#SHRINE_GLASS_DISPLAY
+Một đền thờ bằng thủy tinh.
+#SHRINE_GLASS_OFFER_JUNK
+<Cầu nguyện ở bàn thờ>
+#DAISUKE_FIRST_INTRO
+Lại là ngươi!
+Nếu ngươi không nhớ, ta là Daisuke...
+...tín đồ của Icosahedrax!
+Cầu cho Đấng Đa Diện mỉm cười với ngươi, %PLAYER_NICK.
+Giờ, vào việc chính...
+Ngươi thấy thời gian ở Gungeon hơi... dễ đoán chăng?
+Có lẽ hơi {wq}dễ{w} quá?
+Nếu vậy, lời ban phước của ta sẽ thêm chút gay cấn cho ngày của ngươi.
+#DAISUKE_INTRO
+Muốn gieo xúc xắc không?
+#DAISUKE_ACCEPT
+Có! <Trả %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#DAISUKE_DECLINE
+Không. Hoàn toàn không. Không một chút nào.
+#DAISUKE_CANT_AFFORD
+Mang thêm tiền Hege quay lại nhé!
+Ngươi cần thêm H-bux!
+#DAISUKE_ACCEPTED
+Được rồi, mọi thứ có thể hơi hiểm đấy!
+#DAISUKE_DECLINED
+Không thấy may mắn hả?
+#DAISUKE_RUNBASED_MULTILINE_GENERIC
+Phước lành của ta ban ý chí của Icosahedrax lên thử thách của ngươi. 
+Thần của ta... rất thất thường.
+Mà này, cảm ơn vì không thổi vào ta.
+#DAISUKE_RUNBASED_MULTILINE_STOPPER
+Hahahaha... 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13! Xui quá, %PLAYER_NICK.
+14.
+15.
+16.
+17!
+18!
+19!
+20! Chà, hiếm khi xảy ra lắm!
+#DAISUKE_JAIL_RESCUE
+Cảm ơn đã mở cửa! Tôi tưởng mình gieo lần cuối rồi!
+Tên tôi là Daisuke. Tôi là tín đồ của Icosahedrax vĩ đại!
+Tìm tôi ở Breach nếu muốn thêm gia vị cho hành trình Gungeon!
+Hẹn gặp!
+#DAISUKE_JAIL_REPEAT
+Mong chí mạng của ngươi luôn là tự nhiên.
+Chúc may mắn!
+#DAISUKE_OFFER_MEGA_CHALLENGE
+...ngươi muốn một {wq}THỬ THÁCH THẬT SỰ{w} không? Cảnh báo, không có phần thưởng... ngoài niềm tự hào vô bờ.
+#DAISUKE_MEGA_YES
+Có, tôi sẵn sàng chết. <Trả %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#DAISUKE_MEGA_NO
+<Từ từ lùi ra>
+#DAISUKE_MEGA_ACCEPTED
+Chuẩn bị đi. Ta không ưa tỷ lệ của ngươi.
+#DAISUKE_MEGA_DECLINED
+Chọn hay lắm!
+#SMASH_DRGREET_ROBOT
+Hm... ca khó đây.
+Tôi có đúng thứ cần. Cái này chắc chắn sẽ giúp ngươi.
+#SMASH_DRGREET_ROBOT_AFTER
+Ờm. Chúc một ngày tốt lành. Robot... đơn vị.
+#SMASH_DRSMASH_ROBOT
+Chúng tôi là chuyên gia về tim.
+Chúng tôi chỉ phẫu thuật thứ có tim thôi!
+//-------------------------------------------Robot Past
+#ROBOT_PAST_WELCOMEBOT_01
+Đơn vị này chào đón ngài. Xin mời tiến hành. EMP-R0R nóng lòng bắt đầu nghi lễ.
+#ROBOT_PAST_WELCOMEBOT_02
+Xin mời tiến hành.
+#ROBOT_PAST_EMPEROR_01
+À... chiến binh tinh nhuệ nhất của ta.
+Ngươi, kẻ đã tàn sát nhiều con người hơn bất kỳ ai trong loài ta, xứng đáng nhận vinh dự cao nhất!
+Chúng ta đã bắt được thủ lĩnh quân kháng chiến loài người... hy vọng cuối cùng của nhân loại.
+...và chính ngươi sẽ nghiền nát nàng, chấm dứt cuộc nổi loạn nhỏ nhoi này.
+Giờ thì...
+Tháo rời nàng!
+#ROBOT_PAST_PLAYER_RESPONSE_001A
+<Theo Giao thức>
+#ROBOT_PAST_PLAYER_RESPONSE_001B
+<Phá Giao thức>
+#ROBOT_PAST_PLAYER_CANTDOIT_THOUGHTBUBBLE001A
+<Không tìm thấy lệnh "Phá Giao thức".>
+#ROBOT_PAST_EMPEROR_02
+Ngươi đã chiến thắng! Ngươi đã cứu hành tinh khỏi mối họa loài người.
+Quân đội robot sát thủ sẽ dọn nốt đám sâu bọ còn lại.
+Mục đích của chúng ta đã hoàn thành. Không cần hoạt động thêm.
+Đang vào chế độ tiết kiệm năng lượng.
+...
+//-------------------------------------------Bullet Past
+#BULLET_PAST_OLD_MAN_01
+Ôi, con trai nhỏ của ta. Chỉ {wq}con{w} mới cứu được chúng ta.
+Ta đã thử dùng vũ khí tổ tiên... nhưng thiết kế của nó quá xa lạ với ta.
+Mỗi khi ta nhắm và bắn, nó chỉ đâm vào đầu ta.
+#BULLET_PAST_OLD_MAN_02A
+Dẫu vậy, nó đã mất nhiều {wq}sức mạnh vĩ đại{w}.
+#BULLET_PAST_OLD_MAN_02B
+Nó không còn chặn được đạn nữa.
+#BULLET_PAST_OLD_MAN_02C
+Dù đã mất nhiều {wq}sức mạnh vĩ đại{w}...
+Người ta nói nó có thể {wq}phản{w} phép thuật của gã pháp sư hắc ám...
+#BULLET_PAST_OLD_MAN_03
+Ta e tất cả đã mất...
+Nhưng có lẽ con sẽ thành công... *khụ*... nơi ta...
+Ta đã {wj}trượt.{w}
+Nhắm cho chuẩn, con...
+#BULLET_PAST_OLD_MAN_DIE_01
+{wj}*thở hắt*{w}
+#BULLET_PAST_AGUNIM_01
+Vậy ra là {wr}ngươi{w}.
+Kẻ... {wr}đạn{w}.
+Phép thuật sắp hoàn thành. Chẳng bao lâu, chủ nhân QuickDraw của ta sẽ trỗi dậy.
+Mọi bullet kin sẽ làm nô lệ cho {wr}sự huy hoàng{w} của ngài.
+Để bị bắn theo {wq}Ý CHÍ CỦA NGÀI!{w}
+Ta học từ chủ nhân bất tử của ngươi, nhưng ta {wq}không{w} cùng loại với hắn! 
+Kẻ soán ngôi sắp cai trị!
+{wj}Quay lại ngay{w}! Về buồng của ngươi và nhập lại với đồng loại {wq}hèn mọn{w}!
+Hay ngươi nghĩ mình ngăn được ta?
+#BULLET_PAST_AGUNIM_START_01
+{wq}CỨ TIẾN LÊN!{w}
+#BULLET_PAST_AGUNIM_DIE_01
+{wq}KHÔÔÔÔÔôôôôôô...{w}
+#BULLET_PAST_AGUNIM_DIE_02
+{wq}CHỦ----NHÂÂÂÂÂÂN----{w}
+#BULLET_PAST_PLAYER_RESPONSE_001A
+Ta sẽ trục xuất Ác quỷ này!
+#BULLET_PAST_PLAYER_RESPONSE_001B
+<Về lại Buồng của ngươi>
+#BULLET_PAST_PLAYER_CANTDOIT_THOUGHTBUBBLE
+...không, mình phải can đảm. Mình phải đánh bại cái ác này. Phải thế!
+#BULLET_PAST_COMPLETE_TEXT_01
+Sau khi Agunim bị đánh bại, hỗn loạn đạn dược quay lại Gungeon, và ảnh hưởng của Evil King Cannon bắt đầu phai. 
+Các Kin trở lại với những chiếc bàn lật, các Gunjurer lại nhảy điệu huyền bí, và mọi thứ yên ổn.
+Nhưng vị Kin anh hùng vô danh ấy ra sao...? 
+...đó là một câu chuyện khác.
+///---------------------------------------------------Poop SHop
+#POOP_JAIL_INTRO
+Cuối cùng tôi cũng thoát khỏi cái bãi rác này! Cảm ơn!
+Tôi tưởng mình mắc kẹt trong ruột nơi này mãi mãi.
+#POOP_JAIL
+Cảm ơn lần nữa. Hy vọng sớm gặp lại!
+#POOP_ROOM_ENTER
+Chào mừng, chào mừng!
+#POOP_FIRST_INTRO
+Xin chào! Doug's Traveling Emporium chỉ bán hàng chất lượng cao nhất!
+Hành trình của tôi khá thất thường, nên đừng mong lần nào cũng gặp.
+Cứ thoải mái xem hàng của tôi.
+#POOP_INTRO
+Lại chào! Doug's Traveling Emporium trở lại rồi! Xem hàng chất lượng của tôi đi!
+#POOP_PURCHASED
+Cảm ơn đã ủng hộ!
+#POOP_FAILED
+Ví của bạn hơi mỏng! Vo thêm chút %META_CURRENCY_SYMBOL...
+Đừng phí thời gian của tôi!
+Xin lỗi, không hàng dùng thử.
+#POOP_GOODBYE
+TẠM BIỆT!
+#POOP_TAKEPLAYERDAMAGE
+Đồ khốn!
+#POOP_RUNBASEDMULTILINE_GENERIC
+Nếu không thấy tôi, cứ giết thời gian ở Gungeon. Rồi tôi sẽ lăn lại.
+Tôi lăn cửa hàng khắp nơi. Chỗ này chỗ kia, gió thổi đâu đi đó.
+Cửa hàng của tôi là số 1, không bao giờ là số 2!
+Tôi rời quê khi nó bị một con bọ xanh khủng khiếp phá nát, với thái độ kiểu thập niên 90.
+Bạn gặp Bello chưa? Anh ấy mở cửa hàng ở Gungeon. Tôi khá mê mấy cái ghế đẩu của anh ấy.
+Hàng của tôi luôn miễn thuế!
+//dropping
+#POOP_RUNBASEDMULTILINE_STOPPER
+Tiến lên.
+#POOP_RUNBASEDMULTILINE_SOLDOUT
+Tôi sẽ sớm quay lại với ưu đãi hấp dẫn hơn!
+Đến lúc tôi di chuyển tiếp rồi!
+Bạn vét sạch tôi rồi!
+#POOP_RUNBASEDMULTILINE_SOLDOUT_FORGOOD
+Bạn là khách hàng tuyệt nhất của tôi!
+Dù tôi nhập đầy cửa hàng thế nào, bạn cũng vét sạch!
+Bạn làm tôi giàu nứt vách! Cảm ơn!
+//SECOND UPDATE
+#AMMO_SPREAD_REFILLED_BODY
+Súng được nạp lại một phần
+#CRESTFALLEN_INTERACT_MINEFLAYER
+Chúa tể các vòng của cõi giới... 
+chiếc chuông con tin của hắn phục vụ ý thích của hắn... miễn cưỡng. 
+Ngươi chinh phục được mỏ của hắn? Một màn thận trọng đáng khen.
+#CRESTFALLEN_INTERACT_AGUNIM
+Bóng ma lẩn khuất kia... có gì đó quen thuộc ở hắn.
+#POOP_RUNBASEDMULTILINE_INDEFINITE_MORE
+Này %PLAYER_NAME! Tôi có lô hàng mới toanh!
+Thêm đồ lặt vặt hữu ích cho Gungeoneer sành sỏi!
+Tôi vừa kiếm thêm ít hàng {wq}nóng{w} hổi!
+{wq}Mua gì nào?!{w}
+#GUNKING_CHALLENGE_D_FIRST_TIME
+Ồ hô! 
+Ta gặp một quý ông nhiều mặt kỳ lạ nhất giữa hàng cột của Breach. 
+Ta thấy ý tưởng của ông ta thật thú vị!
+#GUNKING_CHALLENGE_D
+Bọn ta cho rằng một tên tiểu tử như ngươi KHÔNG BAO GIỜ dọn nổi căn phòng sắp tới...
+trong chế độ Thử thách!
+#RIVAL_FOUGHTASPHANTOM
+Tôi quyết định quay lại kiếm chút hành động. Xin lỗi nếu đã gây rắc rối cho bạn.
+#CRESTFALLEN_INTERACT_PHANTOM_BLOCKNER
+Có vẻ Manny làm lão Blockner chán đến mức hóa oan hồn báo thù.
+#SHRINE_BLOOD_DISPLAY
+Một đài phun nước đáng ngờ, đầy máu. Bạn khát quá...
+#SHRINE_BLOOD_ACCEPT
+Uống. <Hồi máu>
+#TONIC_FIRST_INTRO
+Có bao giờ thấy mọi thứ ở đây hơi chậm không?
+Có bao giờ muốn lăn với tốc độ âm thanh không?
+#TONIC_INTRO
+Muốn chạy nhanh không?
+#TONIC_ACCEPT
+Chất lừ!
+#TONIC_DECLINE
+Tôi thấy mọi thứ đủ nhanh rồi, cảm ơn.
+#TONIC_ACCEPTED
+À, yeah! Bắt đầu thôi!
+#TONIC_DECLINED
+Bạn chậm quá!
+#TONIC_ACTIVE_INTRO
+Sao rồi, tay chạy nhanh?
+#TONIC_ACTIVE_ACCEPT
+Làm mọi thứ chậm lại được không?
+#TONIC_ACTIVE_DECLINE
+Chỉ muốn tán gẫu.
+#TONIC_ACTIVE_ACCEPTED
+Không vấn đề.
+#TONIC_RUNBASED_MULTILINE_GENERIC
+Tôi là chú chó chill.
+Bạn chưa đụng độ kẻ thù không đội trời chung của tôi, Nick chứ? Nó là robot. Lão robot Nick, tụi tôi hay gọi vậy. Nó là bác sĩ.
+Phải nói, Gun Zone này tối hơn chỗ trước nhiều. 
+Tôi nghĩ mình thích sòng bạc hơn.
+#TONIC_RUNBASED_MULTILINE_STOPPER
+Đi thôi.
+#TONIC_JAIL_RESCUE
+Ồ này, bạn thân!
+Bạn thả tôi ra rồi!
+Tôi chưa từng nghĩ mình thoát được phòng giam này.
+Mà thôi, tôi là Tonic.
+Tonic, chú chó kéo xe trượt.
+Tìm tôi ở Breach nếu bạn muốn chạy nhanh hơn chút.
+#TONIC_JAIL_REPEAT
+Hẹn gặp lại.
+#TONIC_DAMAGED
+Từ từ thôi!
+Vút!
+#SYNERGRACE_MEET_IN_CELL
+. . .
+...đã lâu lắm rồi ta không thấy ai xuống đây.
+Chà!
+Cảm ơn rất nhiều vì thả ta khỏi nơi ảm đạm này!
+Khi lấy lại chút sức, ta sẽ giúp ngươi được khá nhiều.
+Ta chắc sẽ sớm gặp lại ngươi!
+#SYNERGRACE_CELL_SECOND_TALK
+Ôi, ta không hợp chỗ đông người. Ta sẽ ở lại dưới này.
+Nhưng thỉnh thoảng chúng ta sẽ gặp nhau, ta nghĩ vậy.
+#SYNERGRACE_CELL_REPEAT
+Sớm gặp lại nhé!
+#SYNERGRACE_INTRO
+Chà!
+Mừng gặp lại, nhà thám hiểm! Gungeon vui chứ? Ăn uống đủ không?
+Ta thấy ngươi có bộ sưu tập khá đấy.
+Nhưng... trang bị của ngươi thiếu gì đó. Thiếu chút... gun ne sais quoi.
+Ta giúp được. Đôi khi món đồ chỉ tỏa sáng khi gặp đúng bạn đồng hành!
+#SYNERGRACE_OFFER
+Để xem nào...
+Ta nghĩ ta có cặp hoàn hảo cho ngươi! 
+Ngươi thấy sao? Có cảm giác chưa?
+#SYNERGRACE_CANT_MATCH
+Để xem nào...
+Ôi chao. Có vẻ đồ của ngươi đều hài lòng như hiện tại!
+#SYNERGRACE_ACCEPT
+Chốt! <Trả %NPCNUMBER1%CURRENCY_SYMBOL>
+#SYNERGRACE_ACCEPTED
+Vậy mai mối cho ngươi nào!
+Xem tình yêu có nở trên chiến trường không nhé!
+Ghép đôi thôi!
+#SYNERGRACE_POSTMAGIC
+Một cặp hoàn hảo. Trang bị của ngươi sẽ ngân nga cho coi!
+#SYNERGRACE_REJECT
+Tôi ổn rồi, cảm ơn.
+#SYNERGRACE_REJECTED
+Chà. Máu ngươi lạnh như băng à?
+#SYNERGRACE_NOMONEY
+Chà, mai mối tốt đâu có miễn phí, ngươi biết mà?
+#SYNERGRACE_DAMAGED
+Chọc giận phù thủy không khôn ngoan đâu, ngươi biết đấy.
+Đừng chĩa thứ đó vào ta!
+#SYNERGRACE_CHAT
+Ngươi gặp Trorc chưa? Người tốt, dù hơi cô đơn. Mê mũ sắt.
+Có vẻ ngày càng nhiều món lạ xuất hiện trong Gungeon. Làm việc của ta khó hơn đấy, biết không?
+Ta muốn ghé Breach lắm, nhưng nó đông quá! Chắc tu sửa nó cũng lắm công. Mà ai làm nhỉ?
+#SYNERGRACE_CHAT_STOPPER
+Hẹn lần sau!
+#MONSTERMANUEL_FIRST_TIME
+Vì chính là ta, Monster Manuel!
+Hãy nghe lời ta, ta sẽ chỉ ngươi cách sống sót trong mê cung bị nguyền rủa này.
+...đùa thôi!
+Từ khi ngươi giải quyết vụ rắc rối với Blockner, ta bắt đầu dấn thân vào Gungeon!
+#MONSTERMANUEL_OTHER_TIMES
+Chẳng phải học trò xuất sắc nhất của ta sao! 
+#MONSTERMANUEL_GIVE_ITEM
+Ta tìm thấy cái này khi băng qua vực sâu. Có lẽ ngươi sẽ thấy hữu ích!
+#MONSTERMANUEL_REPEAT_DUNGEON
+Có vẻ đôi khi nước đi hay nhất là {wq}không{w} lăn né... dù trường hợp ấy hiếm thấy.
+Ta biết ngươi phi thường từ khi ngươi giết viên đạn không phương tự vệ, hoàn toàn máu lạnh, trong Halls of Knowledge.
+Chớ sợ diện mạo đáng sợ của ta! Đây chỉ là lốt cải trang, một thú vật thuở xưa, cú-thùng.
+Mấy ngày gần đây, ta nghe đồn về kiểu né mới... họ gọi là "trượt". Ta khó mà tưởng tượng nổi.
+#MONSTERMANUEL_REPEAT_DUNGEON_BLOCKER
+Nhờ bạn, ta chỉ còn một việc phải làm... báo thù Gungeon.
+#MONSTERMANUEL_DAMAGED
+Không!
+Lại một lần phản bội!
+#MONSTERMANUEL_FOYER
+Đừng sợ lốt hóa trang đáng sợ của ta! Là ta đây, người thầy và bạn của ngươi, Manuel!
+Ta đang chuẩn bị cho chuyến xuống Gungeon tiếp theo.
+#SHRINE_BEHOLSTER_DISPLAY
+Một đền thờ dành cho con mắt tà ác, quả cầu đầy súng: Beholster.
+Có vẻ mỗi cánh tay của đền thờ có thể cầm một khẩu súng.
+#SHRINE_BEHOLSTER_ACCEPT
+<Đặt súng lên bức tượng>
+#SHRINE_COMPANION_DISPLAY
+Bức tượng tưởng nhớ vài gương mặt thân thiện hiếm hoi gặp sâu trong Gungeon.
+
+Dù mặt đất quanh đây đầy máu, lòng bạn vẫn tràn ngập niềm vui.
+#SHRINE_COMPANION_ACCEPT
+<Hiến tim cho một người bạn mới>
+#DRAGUNFIRE_CULTIST_INTRO
+Chào mừng, đồng môn!
+Có vẻ thời trang của Giáo phái Súng đã đổi khác nhiều so với thời tiền nhân ta bị phong ấn trong thánh điện này.
+Hãy yên lòng, vì trong chiếc rương trước mặt ngươi...
+...là Khẩu Súng Có Thể Giết Quá Khứ huyền thoại!
+Hành trình hành hương dài đằng đẵng của ngươi cuối cùng đã kết thúc. Hãy cùng ta thờ phụng đời đời!
+Quỳ xuống!
+#DRAGUNFIRE_CULTIST_AFTER_REVEAL
+Thánh vật của ta... chỉ là một khẩu súng {wq}không thể{w] giết quá khứ sao?
+Không thể nào...
+#DRAGUNFIRE_CULTIST_REPEAT_INTRO
+Chào mừng trở lại, kẻ phá tượng!
+Dù việc thờ phụng của ta đã bị chứng minh chỉ là một sự xúc phạm tầm thường, ta vẫn quá cố chấp để thay đổi.
+#DRAGUNFIRE_CULTIST_CHAT
+Có vẻ đạn đã to hơn nhiều so với hồi ta bị nhốt trong này.
+#DRAGUNFIRE_CULTIST_STOPPER
+Ca ngợi Khẩu Súng!
+#RESOURCEFULRAT_CONSOLATION_NOTE_01
+Bạn qua được hai vòng, nhưng không đi trọn quãng đường.
+
+Nhận giải khuyến khích đi, %INSULT! -R.R.
+#RESOURCEFULRAT_CONSOLATION_NOTE_02
+Tiếc quá, %PLAYER_NICK! 
+
+Có lẽ lần sau bạn sẽ hạ được tôi, nhưng chắc là không. -R.R.
+#RESOURCEFULRAT_CONSOLATION_NOTE_03
+Không có súng thì bạn chẳng là gì, đúng không, %PLAYER_NICK?
+
+Thử lại đi. -R.R.
+#RESOURCEFULRAT_DEATHBED_COME_HERE
+Lại đây, %PLAYER_NICK.
+#RESOURCEFULRAT_LIFESTORY_01
+Hãy thương xót ta, vì câu chuyện của ta là một bi kịch.
+Ta sinh ra trong khoang tàu của một lái buôn, nơi bầy chuột tinh nghịch của ta làm tổ giữa đống rác.
+Khi lái buôn đổi tuyến, thức ăn họ chở trước đây được thay bằng vũ khí.
+Ta nhìn anh chị em mình chết đói, dù ta đã thề bảo vệ họ.
+Nên ta học trộm, từ kho riêng của thuyền trưởng. Tiếc là... không đủ.
+Nỗ lực nuôi họ chỉ kéo dài nỗi đau của họ. Ta trộm không đủ; nó thành nỗi ám ảnh.
+Ta biết cái kết đang đến. Rồi, vì đói đến phát điên, bầy chuột quay sang ăn nhau.
+Kẻ yếu nhất đi trước, nhưng chẳng bao lâu, những người thân cuối cùng của ta cũng mất, bị chính đồng loại ăn thịt.
+Khi lái buôn cuối cùng cập bến, ta trốn khỏi tàu... và thấy mình ở đây, mắc kẹt trong thời gian.
+Ta đã cào cấu dựng nên một mái nhà từ hư không. Vương quốc của riêng ta.
+Nhưng giờ ta nằm đây, bị một kẻ soán ngôi hạ gục vì lý do nhỏ nhen nhất. Trả thù? Ngươi không biết đau khổ là gì..
+Ta còn một điều cuối cùng muốn xin...
+Hãy tháo mặt nạ ra, để ta tận mắt nhìn mặt ngươi.
+...
+Ồ.
+Đó... thật sự là mặt của ngươi.
+Ha! Giờ ta hiểu rồi...
+Có vẻ... 
+Ta chưa từng biết...
+Bi kịch thực sự.
+#RESOURCEFULRAT_DEATHBED_DAMAGED
+Xin tha!
+Đầu hàng đi!
+Để ta kể chuyện đời ta, chết tiệt!
+#CRESTFALLEN_INTERACT_FUSELIER
+...bạn đã gặp một quả bom khổng lồ nào đó sao?
+Dạo này bên dưới xuất hiện toàn những con thú ngày càng kỳ quái.
+Gungeon trở nên... bất ổn.
+Hê...
+#CRESTFALLEN_INTERACT_HIGHDRAGUN
+Cái gì đây?
+Gungeoneer vĩ đại lại khải hoàn trở về, và hạ cố nói chuyện với ta ư?
+Bạn chán việc mọi người ở nơi bị bỏ rơi này tranh nhau giúp bạn rồi à?
+Hay bạn chỉ đơn giản quen với sự trừng phạt?
+Đến giờ bạn đã thay đổi quá khứ bao nhiêu lần rồi...
+...rồi lại thấy nhớ nơi này?
+#BABYDRAGUN_UNFED
+Một con rắn bị giam từ lâu. Trông nó đói.
+#BABYDRAGUN_FED_ONCE
+Dù sinh vật trông khỏe hơn, nó vẫn quá yếu để cử động.
+Có vẻ con rắn có thể ăn thêm phần nữa.
+#RATMIMIC_ENCOUNTER
+Này, tôi biết tụi mình có giao kèo gì đó, nhưng...
+...thành thật mà nói, ở đây có quá nhiều rương.
+Hiệp hội Mimic Gungeon đang dàn mỏng quá mức. Nhiều việc dở dang lắm.
+Và nói thẳng, mấy cái rương ở đây không đạt chuẩn. Tôi không xử lý nổi.
+#RATMIMIC_CHAT
+Ai làm mấy thứ này vậy? Ai cũng biết rương Gungeon dùng hệ mét.
+Dù sao cũng phải tính giá khác cho mấy cái rương này. Cỡ quá khổ.
+#RATMIMIC_STOPPER
+Bạn có vấn đề gì à?
+#VAMPIRE_THRESHOLD
+Này! Tôi đâu có mời bạn vào!
+#VAMPIRE_INTRO_RESCUE
+Chào em, bạn trẻ.
+Đừng sợ; ta không phải thành viên của Gundead.
+Không, chỉ là xác sống bình thường thôi.
+Cảm ơn bạn đã trả tự do cho tôi.
+Tôi đã vượt qua... đại dương thời gian để tìm nơi này. Mong nỗ lực của tôi sẽ... đơm hoa kết trái.
+#VAMPIRE_INTRO_STOPPER
+Ở Breach rò rỉ quá nhiều ánh sáng. Tôi sẽ ở lại dưới này.
+#VAMPIRE_DAMAGED
+Ọe!
+Hự!
+Ọe, ọe!
+#VAMPIRE_OFFER
+Bạn có vẻ dư %HEART_SYMBOL để xoay sở.
+Có lẽ đủ... để chia sẻ? Tôi sẽ hậu tạ xứng đáng.
+#VAMPIRE_NOHEARTS
+Có vẻ bạn khát máu chẳng kém tôi. Khỏe hơn rồi hãy quay lại.
+#VAMPIRE_ACCEPT
+Được chứ...? <Nhận %NPCNUMBER1%CURRENCY_SYMBOL>
+#VAMPIRE_DECLINE
+Ôi, thôi khỏi.
+#VAMPIRE_PLAYER_HAS_ACCEPTED
+Máu là sự sống... và giờ nó là của tôi! Cầm lấy kim loại của bạn đi.
+Ôi, ta khao khát {wq}máu tươi{w} đời đời! Đa tạ.
+#VAMPIRE_PLAYER_HAS_DECLINED
+Ôi, đừng tiêu cực thế. Hãy tích cực lên!
+#VAMPIRE_RUNBASED_MULTILINE
+Tôi đã dốc răng nanh vào y học, nhưng công cốc.
+Nanh ơi là trao đổi!
+Ngoài kia rủi ro cao lắm. Nếu bạn không dùng %HEART_SYMBOL thì tôi cần xả bớt bạc.
+Đời hút cạn, rồi bạn bị kẹt đạn.
+Gungeoneer chảy máu ít hơn bạn tưởng, dù bị bắn nhiều thế.
+Tôi còn là người sói nữa! Thật đấy.
+Tất cả chúng ta đều thành kẻ điên của Khẩu Súng... tất cả.
+Bạn tin vào số phận không? Rằng ngay cả sức mạnh thời gian cũng có thể bị đổi vì một mục đích? Người may mắn nhất là kẻ tìm thấy... Khẩu Súng.
+#VAMPIRE_RUNBASED_MULTILINE_STOPPER
+Bạn định hút cạn máu tôi à? Về chỗ cũ đi.
+#POOP_AGD_NEWSTUFF
+Này! Tôi tìm được cả đống đồ kỳ quặc mới cho bạn mua! Chia tôi chút %META_CURRENCY_SYMBOL ngọt ngào đi!
+#CRESTFALLEN_INTERACT_RESOURCEFULRAT_NEW
+Bạn đã thăm một người bạn cũ, sâu dưới hầm mỏ chưa?
+Con chuột phiền phức đó...
+Hắn lấy của bạn nhiều thứ, tôi thấy. Bạn đã trả đũa chưa?
+...Phải thừa nhận, ít ai nhỏ lệ vì hắn.
+#RATFIGHTINTRO_FOUND_ME
+Cuối cùng bạn cũng tới! Khá sắc đấy.
+Bạn có thích mê cung của tôi không? Fufufufufufufu!
+#RATFIGHTINTRO_FOUND_ZERO_NOTES
+Cái gì!? Sao ngươi tìm ra ta?
+Ngươi hoặc cực kỳ may mắn hoặc là hacker!
+#RATFIGHTINTRO_3_OR_LESS_NOTES_01
+Hmmm. Theo thống kê thì khó mà đến đây khi đọc ít ghi chú vậy. Tôi nghĩ bạn gian lận... nhưng không chắc. Nên tôi phải giết bạn thôi!
+#RATFIGHTINTRO_3_OR_LESS_NOTES_02
+Bạn đang cưỡng ép xuyên qua mê cung được thiết kế hoàn hảo của tôi à? Làm tôi tức đấy! CHẾT ĐI!
+#RATFIGHTINTRO_3_OR_LESS_NOTES_03
+Đi mà thưởng thức thơ của tôi! Bạn chưa được phép tới đây! Grawr!
+#RATFIGHTINTRO_4_NOTES
+Tới đây chỉ với 4 ghi chú... khéo xoay xở thật. Nhưng chỉ có một người thôi! Chết đi, kẻ soán ngôi!
+#RATFIGHTINTRO_5_NOTES
+Bạn đây rồi. Tôi không trách bạn sốt ruột... ai mà không muốn một miếng chứ?
+#RATFIGHTINTRO_6_NOTES_ATTEMPT_001
+Bạn đã chen vào đây, giờ thì bạn bị mắc bẫy như chuột!
+Ngươi làm ta bực mình từ khi tới đây.
+Giờ bạn sẽ đối mặt với tôi: Ông Trùm Phô Mai!
+#RATFIGHTINTRO_6_NOTES_ATTEMPT_002
+Bạn lần theo vệt phô mai qua mê cung! Chúc mừng! Phần thưởng của bạn đây! Fufufufufufufu.
+#RATFIGHTINTRO_REPEATED_ATTEMPTS
+Lại cụp đuôi quay về, tôi thấy. Tôi sẽ bắn bạn thủng lỗ chỗ... lần nữa! Fufufufufu.
+Sự bền bỉ của bạn thật đáng nể. Nó sẽ là dấu chấm hết!
+Có mùi hôi... à, lại là bạn.
+#RATFIGHTINTRO_START_POSTVICTORY
+Lúc nãy tôi mới khởi động thôi, giờ tôi sẽ nung chảy bạn!
+Có vẻ ta định mệnh phải làm thế này mãi! Chết đi, kẻ soán ngôi!
+#SHRINE_NEWBLOOD_DISPLAY
+Một đài phun nước đáng ngại, đầy máu. Nó chưa đầy hẳn...
+#SHRINE_NEWBLOOD_ACCEPT
+Hiến tế. <Mất %HEART_SYMBOL>
+#PUNCHOUT_PRESS_TO_SUPER
+Nhấn %CONTROL_INTERACT_PUNCHOUT_SUPER để Super!
+#SAVE_FOR_LATER
+Để dành sau
+#CRESTFALLEN_SGDQ2018
+Bạn từng nghe về Gungeoneer Theodore của Ras chưa?
+Anh ta nổi tiếng nhanh nhẹn, nhưng chùn bước khi cả thiên hà dõi theo.
+Được yêu mến đến mức anh ta có cơ hội thứ hai, một cuộc đời mới để thách thức Gungeon.
+Vậy mà, anh ta lại gục ngã.
+Hôm nay, tôi uống vì anh ta. Tội nghiệp.
+#TONIC_GENERIC_RICH_PRICE
+Tuyệt, giá là %NPCNUMBER1%META_CURRENCY_SYMBOL.
+Thôi nào. Tôi biết bạn trả nổi. Tôi thấy bạn khoe cọc tiền quanh đây mà.
+Vậy sao đây? Bạn muốn lên turbo hay không?
+#TONIC_GENERIC_RICH_ACCEPT
+Được thôi. <Trả %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#TONIC_GENERIC_RICH_DECLINE
+Không đời nào, đây là tống tiền!
+#TONIC_GENERIC_RICH_ACCEPTED
+Ây, tuyệt! Tôi sẽ mua áo khoác mới!
+#TONIC_GENERIC_RICH_DECLINED
+Tất nhiên là tống tiền. Và bạn nên trả đi. Đừng bắt tôi lôi nắm đấm ra.
+#TONIC_LGW_PRICE
+Tuyệt, giá là 10,000%META_CURRENCY_SYMBOL.
+Thôi nào. Tôi biết bạn trả nổi, Wolf. Tôi thấy bạn khoe cọc tiền trên Twitter.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Nghe nói chuỗi thắng Lich của bạn bị phá rồi. Tệ thật. Bạn định để vậy à?
+Vậy sao đây? Bạn muốn lên turbo hay không?
+#TONIC_LGW_ACCEPT
+Được thôi. <Trả 10,000%META_CURRENCY_SYMBOL>
+#TONIC_LGW_DECLINE
+Không đời nào, đây là tống tiền!
+#TONIC_LGW_ACCEPTED
+Ây, tuyệt! Tôi sẽ mua áo khoác mới!
+#TONIC_LGW_DECLINED
+Tất nhiên là tống tiền! Và bạn nên trả đi. Đừng bắt tôi lôi nắm đấm ra.
+#TONIC_NL_INTRO
+Ê. Trông bạn hơi giống quả trứng. Có ai nói bạn giống quả trứng chưa, anh bạn?
+Biết rồi. Tôi sẽ gọi bạn là anh Trứng. Tôi từng quen một anh Trứng khác.
+Có bao giờ thấy mọi thứ ở đây hơi chậm không, Trứng?
+Có bao giờ muốn lăn trứng với tốc độ âm thanh không?
+#TONIC_NL_ACCEPTED
+Ây, tuyệt! Chuyện này thành rồi, Ryan! Gửi lời chào Kate giúp tôi.
+#TONIC_BARB_PRICE
+Tuyệt, giá là 6,200%META_CURRENCY_SYMBOL.
+Thôi nào. Tôi biết bạn trả nổi, Barb. Hôm thứ Hai tôi có rình xem stream của bạn.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Chúc mừng phá chuỗi thắng Lich của Wolf, chắc anh ta tức lắm. Mà thôi, làm tròn 6,300 H-mon nhé?
+Vậy sao đây? Bạn muốn lên turbo hay không?
+#TONIC_BARB_ACCEPT
+Được thôi. <Trả 6,300%META_CURRENCY_SYMBOL>
+#TONIC_BARB_DECLINE
+Không đời nào, đây là tống tiền!
+#TONIC_BARB_ACCEPTED
+Ây, tuyệt! Tôi sẽ mua áo khoác mới!
+#TONIC_BARB_DECLINED
+Tất nhiên là tống tiền! Và bạn nên trả đi. Đừng bắt tôi lôi nắm đấm ra.
+#TONIC_COBALT_INTRO_AND_PRICE
+Chào, Cobalt.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Biết không, người ta từng gọi tôi là Tia Chớp Xanh, vì tôi nhanh lắm.
+Thấy chưa, ta giống nhau đấy. Nên tôi sẽ cho bạn giá hời cho chế độ turbo của tôi.
+Chỉ %NPCNUMBER1%META_CURRENCY_SYMBOL.
+#TONIC_COBALT_ACCEPT
+Được thôi. <Trả %NPCNUMBER1%META_CURRENCY_SYMBOL>
+#TONIC_HAMMER_INTRO_AND_PRICE
+Chào, Dick. Hy vọng vẫn ngầu nhé.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Mừng thấy bạn quay lại Gungeon. Tôi quý bạn, và có chế độ turbo ngon lành cho bạn đây.
+Nhưng...
+Vì tôi chưa bao giờ lấy được cái decal tường mặt to đó của bạn, nên tôi phải tính bạn... %NPCNUMBER1%META_CURRENCY_SYMBOL.
+#TONIC_BAHROO_INTRO_AND_PRICE
+Chào, Bahroo.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Mừng thấy bạn quay lại Gungeon. Nên tôi sẽ cho bạn giá hời cho chế độ turbo của tôi.
+Chỉ %NPCNUMBER1%META_CURRENCY_SYMBOL.
+#TONIC_RETRO_INTRO_AND_PRICE
+Chào, Retro.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Mừng thấy bạn làm thêm video Gungeon. Nên tôi sẽ cho bạn giá hời cho chế độ turbo của tôi.
+Chỉ %NPCNUMBER1%META_CURRENCY_SYMBOL.
+#TONIC_SLEEPCYCLES_INTRO_AND_PRICE
+Chào, Sleepcycles.
+Tôi không nhận ra bạn trong phòng giam. Trong đó tối, mà tôi còn đeo cặp kính ngầu này nữa.
+Mừng thấy bạn lại chinh phục Gungeon. Nên tôi sẽ cho bạn giá hời cho chế độ turbo của tôi.
+Chỉ %NPCNUMBER1%META_CURRENCY_SYMBOL.
+#TONIC_CUSTOM_LACKING_MONEY
+Có vẻ bạn không đủ %META_CURRENCY_SYMBOL. Sao lại thế nhỉ...
+#SHRINE_ALTGUN_DISPLAY
+Một đền thờ vinh danh thành tựu của các Gungeoneer.
+#SHRINE_ALTGUN_ACCEPT
+Dùng súng khởi đầu thay thế.
+#BLACKSMITH_GUNSLINGER_FIRST_INTERACTION_01
+...không thể nào.
+Phải thừa nhận, tôi không ngờ gặp lại bạn.
+#BLACKSMITH_GUNSLINGER_GET_BULLET_01
+Chưa bao giờ tôi vui thế khi làm thứ này.
+Đạn đây.
+#BLACKSMITH_GUNSLINGER_PT2_FOR_GUNSLINGER
+...sẽ không dễ đâu.
+#BLACKSMITH_RUNBASED_MULTILINE_GUNSLINGER
+...khi mọi chuyện xong xuôi, ta sẽ đi về đâu?
+#BLACKSMITH_RUNBASED_MULTILINE_GUNSLINGER_STOPPER
+Chúc may mắn.
+#CRESTFALLEN_HELICOPTER
+...ông pháp sư già dưới sàn đó là ông ấy suốt từ đầu sao?
+Hứ.
+#CRESTFALLEN_GUNSLINGER_PLAYER
+Không ngờ lại thấy bạn mặc thế này lần nữa.
+...
+Có lẽ cuối cùng tôi cũng rời được nơi này...
+...
+#RAINBOWCHESTGUY_FIRST_INTRO
+Này, bạn có {wb}mêêêêêê{w} nhặt chiến lợi phẩm không?
+Tôi {wb}mêêêêêê{w} nhặt chiến lợi phẩm.
+Tôi đặc biệt mê... {wb}RƯƠNG CẦU VỒNG!{w}
+Bạn có ước có {wb}nhiềuuuuuu rương cầu vồng hơn?{w}
+{wb}TẤT NHIÊN LÀ BẠN ****** MUỐỐỐỐN!{w}
+...
+Tôi làm được điều đó cho {wb}bạnnnn!{w}
+#RAINBOWCHESTGUY_INTRO
+Bạn sẵn sàng cho một...
+{wb}CHUYẾN CẦẦẦU VỒỒỒNG?{w}
+#RAINBOWCHESTGUY_ACCEPT
+Có, tôi chỉ nhận đồ đóng gói CẦU VỒNG. 
+#RAINBOWCHESTGUY_DECLINE
+Không, tỉ lệ rơi rương hợp lý và có chủ đích.
+#RAINBOWCHESTGUY_ACCEPTED
+{wb}HOOOOOOORÊ!{w}
+#RAINBOWCHESTGUY_DECLINED
+Bạn {wb}CHÁÁÁÁN{w} quá!
+#RAINBOWCHESTGUY_ACTIVE_INTRO
+Chàooooo! {wb}BẠN CẦU VỒNG{w} của tôi khỏe không!
+#RAINBOWCHESTGUY_ACTIVE_ACCEPT
+Trả lại rương một màu cho tôi đi!
+#RAINBOWCHESTGUY_ACTIVE_DECLINE
+Chỉ muốn tán gẫu.
+#RAINBOWCHESTGUY_ACTIVE_ACCEPTED
+{wb}ÚÚÚÚÚ!{w}
+#RAINBOWCHESTGUY_RUNBASED_MULTILINE_GENERIC
+{wb}Ôi trờiiii!{w}
+Tôi đập bình cả ngààààày mà chẳng thấy {wb}tiềnnnnn{w}...
+Sao họ còn làm rương thường làm gì? Chỉ có {wb}MỘT{w} món thôi á???
+{wb}CHUYẾN CẦẦẦU VỒNG!{w} Chuyến duy nhất tôi biết!
+...không biết tôi có ngăn được Ammoconda xuất hiện trong {wb}CHUYẾN CẦU VỒNG{w} không!?!
+#RAINBOWCHESTGUY_RUNBASED_MULTILINE_STOPPER
+Hẹn gặppppp lại, {wb}BẠN CẦU VỒNG!{w}
+#RAINBOWCHESTGUY_JAIL_RESCUE
+{wj}Chàooooo!{w}
+Cảm ơn bạn đã cứu tôi!
+Tên tôi là {wb}Boooowlerrr!{w} gọi tắt là Bowler!
+Tôi có một lời đề nghị {wb}tuyệtttt vời{w} cho bạn!
+Cứ gặp tôi ở {wb}Breeeeach,{w} rồi tôi sẽ kể...
+{wb}TẤTTTTTT TẦN TẬT{w} cho bạn!
+#RAINBOWCHESTGUY_JAIL_REPEAT
+{wb}Tạmmmm biệttttt!{w}
+#RAINBOWCHESTGUY_DAMAGED
+{wb}ÔIIIIII!{w}
+{wb}SAOOOOOO!{w}
+#RAINBOWCHESTGUY_NOTCHOSEN_NOTE
+Bạn đã CHỌỌỌN rồi! Mong đó là lựa chọn KHÔN NGOAN!
+{wb}-Bowler{w}
+#RAINBOWCHESTGUY_CHEST_NOTE_1
+Tôi lấy cái này để bạn không bị cám dỗ bởi rương KHÔNG {wb}CẦẦẦU VỒỒỒNG{w}!
+{wb}-Bạn Cầu Vồng của bạn!{w}
+#RAINBOWCHESTGUY_CHEST_NOTE_2
+Không CẦẦẦU VỒỒỒNG, không có đồ!
+{wb}-Bowler{w}
+#RAINBOWCHESTGUY_MIMIC_NOTE
+Mimic GHÊÊÊÊ LẮM!
+{wb}-BOWBOW{w}
+#RAINBOWCHESTGUY_SHOP_NOTE
+Để dành tiền mua ĐỒ NHẶT đi, {wb}BẠN CẦU VỒNG!{w}
+{wb}-Bạn Cầu Vồng{w}
+#RAINBOWCHESTGUY_BOSS_PEDESTAL_NOTE
+GIỎỎỎỎI LẮM! Bạn có bị trúng đòn không?
+{wb}-Tàu Cầu Vồng{w}
+#BLACKSMITH_RUBY_ASK_NOHAVE
+Này.
+Còn một chuyện nữa.
+Bạn biết %BRACELETRED_ENCNAME chứ?
+Nếu thấy nó, bạn mang cho tôi được không?
+Không vội.
+#BLACKSMITH_RUBY_ASK_HAVE
+Này. Tôi thấy bạn có %BRACELETRED_ENCNAME.
+Cho tôi xin nhé?
+#BLACKSMITH_RUBY_GIVE
+Được, dù sao cũng vô giá trị. <Đưa %BRACELETRED_ENCNAME>
+#BLACKSMITH_RUBY_REFUSE
+Không. Tôi gắn bó với nó.
+#BLACKSMITH_RUBY_ACCEPTED
+Cảm ơn.
+...
+Món này. Tôi làm khi mới vào nghề.
+Tôi ghét nó.
+Nó nhắc tôi về thất bại.
+Tôi sẽ sửa nó.
+...làm nó tốt hơn.
+#BLACKSMITH_RUBY_RETURNED_ON_THIS_ACTION
+...
+Ok.
+Tốt hơn rồi. Ít nhất là khác đi.
+Của bạn đây.
+Tôi không muốn nhìn thấy nó nữa.
+#BLACKSMITH_RUBY_REFUSED
+...
+#BLACKSMITH_RUBY_REFUSED_OR_REPEAT
+Đưa. Nó. Cho. Tôi.
+Sao bạn lại thế? Đưa tôi món đồ trang sức đó.
+#AGUNIM_VO_FIGHT_INTRO_01
+Tiếc là tôi không thể để bạn... giết quá khứ của mình.
+#AGUNIM_VO_FIGHT_INTRO_02
+Vậy là cuối cùng bạn cũng nhảy vào hố của tôi!
+#AGUNIM_VO_FIGHT_INTRO_03
+Vậy là cuối cùng bạn cũng bước vào hố của tôi!
+#AGUNIM_VO_FIGHT_INTRO_04
+Bạn đã giết chủ nhân của tôi!
+#AGUNIM_VO_FIGHT_INTRO_05
+Bạn đã giết chủ nhân của tôi!
+#AGUNIM_VO_FIGHT_INTRO_06
+Đây...
+Tôi đã nhắm vào khoảnh khắc này!
+#AGUNIM_VO_FIGHT_INTRO_07
+Bạn là người duy nhất giải thoát được tôi!
+#AGUNIM_VO_FIGHT_INTRO_08
+Tôi sẽ tống bạn xuống địa ngục đạn!
+#AGUNIM_VO_FIGHT_LOSE_01
+Hỏa lực không đủ, có vẻ...
+#AGUNIM_VO_FIGHT_LOSE_02
+Bị chính phản xạ chậm chạp của bạn khuất phục.
+#AGUNIM_VO_FIGHT_LOSE_03
+Lần sau, thử lăn né đi.
+Có ý này... lần sau, thử lăn né đi.
+#AGUNIM_VO_FIGHT_LOSE_04
+Chủ nhân của tôi sẽ trở lại!
+#AGUNIM_VO_FIGHT_LOSE_05
+Bạn bắn trượt rồi!
+Ôi, buồn quá... bạn bắn trượt rồi!
+#AGUNIM_VO_FIGHT_LOSE_07
+Khẩu súng là của tôi!
+#AGUNIM_VO_FIGHT_COOP_01
+Đứa trẻ bạn dắt theo là gì vậy?
+#AGUNIM_VO_FIGHT_COOP_02
+Chỉ sự hiện diện của ngươi cũng xúc phạm ta, nhóc.
+#AGUNIM_VO_FIGHT_SHADOW_01
+Tôi là một cái bóng!
+#AGUNIM_VO_FIGHT_ATTACK_01
+Nhận lấy!
+#AGUNIM_VO_FIGHT_HURT_03
+Bắn đẹp!
+#AGUNIM_VO_FIGHT_ATTACK_02
+Tôi sẽ giết bạn, rồi giết quá khứ của mình!
+#AGUNIM_VO_FIGHT_ATTACK_03
+Chết đi!
+#AGUNIM_VO_FIGHT_ATTACK_04
+Đồ côn trùng phiền phức!
+#AGUNIM_VO_FIGHT_WIN_01
+Xin tha thứ, chủ nhân!
+#AGUNIM_VO_FIGHT_WIN_03
+Bạn sẽ hối hận...
+#AGUNIM_VO_FIGHT_WIN_04
+Tôi toàn nhận súng dở...
+#AGUNIM_VO_FIGHT_WIN_05
+Bạn nhận toàn súng ngon!
+#AGUNIM_VO_NPC_VENDOR_02
+Ồ... là bạn.
+#ENDCAPTHINGTHISISNOTHING

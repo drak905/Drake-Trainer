@@ -1,0 +1,4440 @@
+#META_CURRENCY_PICKUP_HEADER
+Tiền Meta
+#META_CURRENCY_PICKUP_HEADER_02
+Hegemony Credit
+#META_CURRENCY_PICKUP_BODY
+Giờ bạn có 
+#META_CURRENCY_PICKUP_BODY_02
+Được chấp nhận toàn thiên hà
+#CURSED_NAMEMOD
+Bị nguyền
+#CURSED_DESCRIPTOR
+Bị nguyền
+#SHOOTSTYLE_SEMIAUTOMATIC
+Bán tự động
+#SHOOTSTYLE_AUTOMATIC
+Tự động
+#SHOOTSTYLE_BEAM
+Tia
+#SHOOTSTYLE_BURST
+Loạt
+#SHOOTSTYLE_CHARGE
+Tích lực
+#ITEMSTYLE_ACTIVE
+Chủ động 
+#ITEMSTYLE_PASSIVE
+Bị động
+#ITEMSTYLE_CONSUMABLE
+Vật tiêu hao
+#INFINITEAMMO_TEXT
+Đạn vô hạn. 
+#NOSECRETS_TEXT
+Không làm lộ tường bí mật.
+#38SPECIAL_ENCNAME
+38 Special
+#38SPECIAL_SHORTDESC
+Dành Cho Kẻ Tò Mò
+#38SPECIAL_LONGDESC
+Khẩu súng ngắn được chọn cho công cuộc điều tra.
+#AK47_ENCNAME
+AK-47
+#AK47_SHORTDESC
+Không Chấp Nhận Hàng Nhái
+#AK47_LONGDESC
+AK-47 về nhiều mặt là khẩu súng để mọi súng khác so sánh. Món đồ giá phải chăng, đáng tin cậy này đã chứng tỏ mình ở hầu hết địa hình và tình huống. Sa mạc, rừng rậm, tuyết và hầm ngục đều được tính đến trong thiết kế bất hủ của nó. Nó còn bắn được dưới nước.
+#AWP_ENCNAME
+A.W.P.
+#AWP_SHORTDESC
+Pháo Gà Mờ
+#AWP_LONGDESC
+Khẩu súng trường cực mạnh. Bị cấm ở vài khu vực, vì dễ dùng nên nó thành vũ khí được hàng ngàn xạ thủ non tay ưa chuộng.
+
+Chỉ bị kìm hãm bởi thời gian lên đạn lâu. Có người bảo nó bắn nhanh hơn nếu sau mỗi phát bạn cất nó vào ba lô...
+#BARETTA_ENCNAME
+Trank Gun
+#BARETTA_SHORTDESC
+Không Hề Không Gây Chết Người
+#BARETTA_LONGDESC
+Khẩu súng này thường được độ để bắn đạn gây mê. Khẩu này thì chưa.
+#BEEHIVE_ENCNAME
+Bee Hive
+#BEEHIVE_SHORTDESC
+Vo ve ve ve!
+#BEEHIVE_LONGDESC
+Bắn ong.
+
+Tổ ong là khẩu súng của tự nhiên! Lắc mạnh một cái và để đạn bay.
+#BIGIRON_ENCNAME
+Big Iron
+#BIGIRON_SHORTDESC
+Nặng
+#BIGIRON_LONGDESC
+Big Iron là khẩu ổ quay kỳ lạ, chế bằng cách gắn thêm nòng vào một khẩu magnum. Các nòng thực ra không nối với buồng đạn, nhưng vẫn bắn.
+
+Nhiều thập kỷ trước, Bullet Kin biết đến thợ súng loài người. Những năm sau đó, chúng cố bắt chước nghề chế súng với kết quả lúc được lúc không.
+#BLACKHOLEGUN_ENCNAME
+Black Hole Gun
+#BLACKHOLEGUN_SHORTDESC
+Lại Đây Nào
+#BLACKHOLEGUN_LONGDESC
+Bắn Hố Đen.
+
+Kỳ quan công nghệ do Interstice Technology sản xuất. Khi tích đầy, người dùng kể đã thấy khoảnh khắc một ngôi sao ra đời, rồi chết.
+#DECK4RD_ENCNAME
+Deck4rd
+#DECK4RD_SHORTDESC
+Kỳ Lân Của Súng Ngắn
+#DECK4RD_LONGDESC
+Bắn đạn nổ khổng lồ.
+
+Sau Cuộc Chiến Mười Ngày bi thảm, phần lớn Biệt Kích Hegemony bị giải ngũ. Một số ít robot chiến đấu trốn thoát, và bị lực lượng đặc nhiệm truy đuổi không ngừng. Khẩu pháo cầm tay nổ này thuộc về một thám tử đã lần theo con mồi đến Gungeon.
+#JOLTPISTOL_ENCNAME
+Jolter
+#JOLTPISTOL_SHORTDESC
+Cỡ .95
+#JOLTPISTOL_LONGDESC
+Vốn chế tạo để diệt dị nhân vũ trụ da dày, Jolter bắn vỏ đạn to quá mức. 
+#WOODBOW_ENCNAME
+Bow
+#WOODBOW_SHORTDESC
+Giữ Bắn Để Tích Lực
+#WOODBOW_LONGDESC
+Cây Cung kinh điển sẽ không bao giờ lỗi thời.
+#SNAKEPOOFGUN_ENCNAME
+Snakemaker
+#SNAKEPOOFGUN_SHORTDESC
+XXXXXXXXXXX
+#SNAKEPOOFGUN_LONGDESC
+Có cơ hội biến đổi kẻ địch.
+
+Snakemaker là nỗ lực dùng công nghệ tái tạo sức mạnh biến hình kỳ lạ của một số phép thuật. Dù thí nghiệm thành công, nghiên cứu thêm về vũ khí biến đổi dường như là thừa.
+#SLING_ENCNAME
+Sling
+#SLING_SHORTDESC
+Quá Đáng!
+#SLING_LONGDESC
+Đôi khi cách cũ lại là cách hay nhất. Gây thêm sát thương cho kẻ địch mạnh.
+
+Đây không phải một trong những cách cũ hay nhất đó. Chiếc ná tầm thường này hầu như chẳng phải súng, kể cả theo chuẩn Gungeon. Chỉ nên dùng khi bí quá với Gungeoneer nghiêm túc.
+#LASERRIFLE_ENCNAME
+Laser Rifle
+#LASERRIFLE_SHORTDESC
+Cất Cánh!
+#LASERRIFLE_LONGDESC
+Một vũ khí năng lượng phổ thông.
+
+Laser Rifle chính là AK-47 của tương lai! Nổi tiếng nhờ giá chế tạo rẻ và bảo trì còn rẻ hơn, nó được thợ săn lẫn kẻ bất hảo khắp thiên hà ưa dùng.
+#HEGEMONYCREDIT_ENCNAME
+Hegemony Credit
+#HEGEMONYCREDIT_SHORTDESC
+Được chấp nhận toàn thiên hà
+#HEGEMONYCREDIT_LONGDESC
+Đơn vị tiền tệ chuẩn ở mọi hệ sao do Hegemony of Man kiểm soát.
+
+Phòng Thu Mua dùng để đặt súng và vật phẩm mới cất vào Gungeon.
+#CHARMEDBOW_ENCNAME
+Charmed Bow
+#CHARMEDBOW_SHORTDESC
+<3-----<<<
+#CHARMEDBOW_LONGDESC
+Tạm thời mê hoặc kẻ địch.
+
+Cây cung ưa thích của Pride of Venus trước khi nàng sa ngã. Mũi tên gây ít sát thương vật lý, nhưng tẩm chất gây ảo giác cực mạnh. Chỉ xước nhẹ thôi cũng đủ làm bạn lẫn thù hoa mắt.
+#COMM4ND0_ENCNAME
+Com4nd0
+#COMM4ND0_SHORTDESC
+Bị Đuổi Việc
+#COMM4ND0_LONGDESC
+Tên lửa hộp tiêu chuẩn. Sức chứa: 4.
+
+Thường thấy trên xe vận tải quân sự hay robot chiến đấu. Chỉ những Gungeoneer khỏe nhất mới bắn được tên lửa hộp này bằng tay.
+#GUNBOW_ENCNAME
+Gunbow
+#GUNBOW_SHORTDESC
+Thí Nghiệm Thất Bại
+#GUNBOW_LONGDESC
+Bắn ra một viên đạn lớn nảy tường.
+
+Muốn kết hợp sức mạnh của đạn với sự lặng lẽ và khả năng thu hồi của mũi tên, các cung thủ hiện đại đã chế ra Gunbow. Ngoài đời thì vô dụng, nhưng ở Gungeon nó lại có đất sống.
+#BUNDLEOFWANDS_ENCNAME
+Bundle of Wands
+#BUNDLEOFWANDS_SHORTDESC
+Hắc Thuật
+#BUNDLEOFWANDS_LONGDESC
+Loạt phép ba tia.
+
+Ở Gungeon, ma thuật thật khó tin cậy, trừ môn Gunjuration. Hết đạn, một pháp sư tài tình đã băng dính mấy cây đũa lại thành món súng thô sơ.
+#BURNINGHAND_ENCNAME
+Flame Hand
+#BURNINGHAND_SHORTDESC
+2D6 + Int Mod
+#BURNINGHAND_LONGDESC
+Thiêu cháy kẻ địch.
+
+Alben Smallbore mê mẩn đủ loại súng ở Gungeon nên đã sáng tạo phép này. Khi niệm, bàn tay bùng cháy, ném cầu lửa như đạn.
+#CACTUS_ENCNAME
+Cactus
+#CACTUS_SHORTDESC
+1000 Cây Kim!
+#CACTUS_LONGDESC
+Sát thương thấp, tốc độ bắn cao. Gai góc!
+
+Tàn tích Gun Cacti rải rác khắp Gungeon nhưng chẳng ai biết chúng từ đâu ra. Có lẽ từ một Chamber chưa ai khám phá? Dù sao, kho kim dồi dào của nó là món hời cho mọi Gungeoneer.
+#COLT1851_ENCNAME
+Colt 1851
+#COLT1851_SHORTDESC
+Đào Được Rồi
+#COLT1851_LONGDESC
+Một tuyệt phẩm cổ xưa của nghề chế súng, Colt 1851 là khẩu súng được vô số tay súng vô danh tin dùng.
+
+Người có tay nghề từng bắn liên tiếp nhiều phát thật nhanh, nhưng kỹ thuật ấy gần như đã thất truyền.
+#CROSSBOW_ENCNAME
+Crossbow
+#CROSSBOW_SHORTDESC
+Bản Gốc
+#CROSSBOW_LONGDESC
+Một trong những ví dụ sớm nhất về đạn bắn bằng cò.
+#SHOTBOW_ENCNAME
+Shotbow
+#SHOTBOW_SHORTDESC
+Tai Nạn Dịch Chuyển
+#SHOTBOW_LONGDESC
+Shotbow bắn tên nỏ thành chùm như súng shotgun.
+
+Shotbow là kết quả của một thí nghiệm thất bại với mạng dịch chuyển của Gungeon.
+#DARTGUN_ENCNAME
+Dart Gun
+#DARTGUN_SHORTDESC
+Dính Nhớp
+#DARTGUN_LONGDESC
+Trẻ con tuy nhỏ, không có nghĩa là chúng không có quá khứ muốn sửa. Biết đâu một đứa nhóc muốn đổ tội làm đổ nước nho lên ghế cho anh chị mình. Ở Gungeon còn có nhiều lý do tầm thường hơn thế nhiều.
+#DEMONHEAD_ENCNAME
+Demon Head
+#DEMONHEAD_SHORTDESC
+Wanged
+#DEMONHEAD_LONGDESC
+Bắn tia siêu nóng có thể đốt cháy kẻ địch.
+
+Order of the True Gun kể ba câu chuyện về lũ quỷ ngụ dưới Gungeon. Tất cả đều kết thúc trong lửa.
+#DUNGEONEAGLE_ENCNAME
+Dungeon Eagle
+#DUNGEONEAGLE_SHORTDESC
+Quạc!
+#DUNGEONEAGLE_LONGDESC
+Khẩu súng ngắn mạnh mà khó kiểm soát. Có thể tích lực để tăng sức mạnh.
+
+Được ưa chuộng vì vẻ ngoài hơn là hiệu quả, Dungeon Eagle gây sát thương khủng khiếp. Không chính xác lắm, nhưng cực kỳ đáng nhớ.
+#SPACEMARSHAL_ENCNAME
+Void Marshal
+#SPACEMARSHAL_SHORTDESC
+Mua Chui Dưới Gầm Bàn
+#SPACEMARSHAL_LONGDESC
+Nhỏ gọn nhưng cực chuẩn, Void Marshal là món khoái của dân buôn lậu và kẻ giang hồ khắp thiên hà.
+#DRAGONBREATHGUN_ENCNAME
+Dragunfire
+#DRAGONBREATHGUN_SHORTDESC
+Gầm
+#DRAGONBREATHGUN_LONGDESC
+Cân bằng tốt, bắn nhanh. Có thể đốt cháy kẻ địch.
+
+Tác phẩm gốc của Edwin. Dragunfire được rèn sâu trong lòng Gungeon, mô phỏng cơn thịnh nộ của con thú mà nó mang tên.
+#DUELINGPISTOL_ENCNAME
+Dueling Pistol
+#DUELINGPISTOL_SHORTDESC
+Nảy Tường
+#DUELINGPISTOL_LONGDESC
+Bắn đạn súng hỏa mai nảy tường.
+
+Loại súng lục cổ xưa này từng giải quyết bao cuộc cãi vã tình nhân. Khẩu súng đá lửa này khá vô dụng khi đấu tay đôi, vì đạn nảy có khi hạ luôn vài người xem.
+#STDISSUELASER_ENCNAME
+Hegemony Carbine
+#STDISSUELASER_SHORTDESC
+Chuẩn Quá Đi
+#STDISSUELASER_LONGDESC
+Súng trường tiêu chuẩn của mọi binh lính Hegemony of Man. 
+
+Uy lực khá, nhưng độ chính xác thì thôi khỏi nói. Đúng chất Hegemony.
+#BULLETBLASTER_ENCNAME
+Heck Blaster
+#BULLETBLASTER_SHORTDESC
+Chà, Nelly
+#BULLETBLASTER_LONGDESC
+Tốc độ bắn cực nhanh.
+
+Một anh hùng ngoằn ngoèo từng dùng nó thuở đầu của Gungeon.
+#ENERGYCANNON_ENCNAME
+Science Cannon
+#ENERGYCANNON_SHORTDESC
+Hạt Tích Điện
+#ENERGYCANNON_LONGDESC
+Khẩu pháo tia khổng lồ này được phát triển để giành hợp đồng quân sự của Hegemony. Dòng năng lượng khoa học dữ dội, đều đặn của nó là minh chứng cho những gì vật lý và kỹ thuật làm được.
+#BARREL_ENCNAME
+Barrel
+#BARREL_SHORTDESC
+Dễ Như Ăn Kẹo
+#BARREL_LONGDESC
+Chỉ cần nhắc đến súng ở Gungeon cũng có thể gây hiệu ứng lạ. Đây là một thành ngữ cũ được hiện hình nhờ lặp đi lặp lại. Lưu ý: chữ nghĩa là ngôn ngữ thứ hai của Gungeon, nên có thể hơi sai lệch.
+#FOSSILIZEDGUN_ENCNAME
+Fossilized Gun
+#FOSSILIZEDGUN_SHORTDESC
+Bằng Chứng Súng Từng Tồn Tại
+#FOSSILIZEDGUN_LONGDESC
+Nạp đạn cho chiếc sọ này sẽ phun ra ngọn lửa có thể đốt dầu.
+
+Một mẫu vật được bảo tồn tuyệt hảo của loại súng đã tuyệt chủng vào kỷ Ballistac.
+#COMPOSITEGUN_ENCNAME
+Composite Gun
+#COMPOSITEGUN_SHORTDESC
+Vô Hình Với Máy Dò
+#COMPOSITEGUN_LONGDESC
+Khẩu súng này làm hoàn toàn từ vật liệu composite và chỉ chứa hai viên. Một đặc vụ nông nổi mang nó vào Gungeon, không nhận ra đó là sự xúc phạm đối với Gun.
+#AUGUN_ENCNAME
+AU Gun
+#AUGUN_SHORTDESC
+Cần Tự Lắp Ráp
+#AUGUN_LONGDESC
+Truyền thuyết kể về khẩu súng giết được mọi thứ chỉ bằng một phát.
+
+Khẩu súng này chưa sánh được với truyền thuyết, nhưng cũng gần rồi.
+#GOLDDOUBLEBARRELSHOTGUN_ENCNAME
+Old Goldie
+#GOLDDOUBLEBARRELSHOTGUN_SHORTDESC
+Dành Cho Người Sành Điệu
+#GOLDDOUBLEBARRELSHOTGUN_LONGDESC
+Một khẩu shotgun kiệt tác.
+
+Đáp án đúng không phải lúc nào cũng là súng bắn ong, súng nước hay bàn tay lửa. Đôi khi chỉ cần một ý tưởng đơn giản được thực hiện hoàn hảo. Khẩu shotgun hai nòng viền vàng này là tinh hoa của nghề chế súng truyền thống.
+#H4MMER_ENCNAME
+H4mmer
+#H4MMER_SHORTDESC
+Nhiều Đạn Lắm
+#H4MMER_LONGDESC
+Ban đầu do một thợ súng chuyên dùng ổ quay chế ra, nhưng ông ghen tị với vũ khí tự động của đồng nghiệp.
+
+Hình như ông ấy lỡ bỏ quên một món đồ nghề trong băng đạn...?
+#KLOBBE_ENCNAME
+Klobbe
+#KLOBBE_SHORTDESC
+Món Khoái Của Mọi Người
+#KLOBBE_LONGDESC
+Các nhà Gungeon học tranh cãi từ lâu xem khẩu nào mới thật sự tệ nhất Gungeon. 
+
+Số Gungeoneer chết khi mang Klobbe trong túi nhiều hơn bất kỳ khẩu nào khác. Trùng hợp?
+#ROGUESPECIAL_ENCNAME
+Rogue Special
+#ROGUESPECIAL_SHORTDESC
+Chơi Bẩn Mà Hiệu Quả
+#ROGUESPECIAL_LONGDESC
+Rogue Special, bạn đồng hành tặng cho Pilot. Nó chưa bao giờ làm anh thất vọng.
+
+Khẩu súng bắn từ hông này nổi tiếng hay bắn non và thường rước họa vào thân.
+#BLOOPER_ENCNAME
+Blooper
+#BLOOPER_SHORTDESC
+Câm Cái Bloop Lại
+#BLOOPER_LONGDESC
+Độ giật lùi cực cao.
+
+Một bản nhái kém của Gun That Can Kill The Past. Muốn sửa quá khứ bằng đường tắt, người du hành thời gian dùng những khẩu này để giết bản thân quá khứ và thế chỗ. Tiếc là thiếu sức mạnh của Gun thật, kết cục luôn trớ trêu.
+#M1RIFLE_ENCNAME
+M1
+#M1RIFLE_SHORTDESC
+Lên Đạn Thủ Công
+#M1RIFLE_LONGDESC
+Khẩu súng trường nổi tiếng nhất lịch sử. 
+
+Sự hữu dụng và đáng tin của khẩu súng này đã thành huyền thoại. Dù không phải đồ bản xứ của Gungeon, Gundead dường như đã chờ nó từ lâu.
+#M1911_ENCNAME
+M1911
+#M1911_SHORTDESC
+Kinh Điển
+#M1911_LONGDESC
+Thiết kế cổ xưa này bắn đạn chì đơn giản từ băng đạn cỡ vừa. Trong tay đúng người, nó là thứ không thể xem thường.
+#M79GRENADELAUNCHER_ENCNAME
+Grenade Launcher
+#M79GRENADELAUNCHER_SHORTDESC
+Phụp!
+#M79GRENADELAUNCHER_LONGDESC
+Bắn lựu đạn có thể nảy.
+
+Khó dùng cho hiệu quả, nhưng rất mạnh trong tay đúng người. Tiếng nổ đặc trưng của nó được Pinheads yêu thích.
+#MAGNUM_ENCNAME
+Magnum
+#MAGNUM_SHORTDESC
+5 Phát Hay 6?
+#MAGNUM_LONGDESC
+Khẩu súng này bẩn thỉu bất thường so với các súng ngắn ở Gungeon. Gundead dành phần lớn thời gian lau chùi tra dầu súng, nhưng lại cố tình bỏ mặc Magnum.
+#MAILBOX_ENCNAME
+Mailbox
+#MAILBOX_SHORTDESC
+Giao Hàng Đặc Biệt
+#MAILBOX_LONGDESC
+Chứa thư rác và một gói hàng đáng ngờ.
+
+Một Gungeoneer khôn ngoan và đầy hy vọng nhận ra hộp thư có hình dáng cơ bản giống súng. Khi tìm cách thay đổi quá khứ, họ tự hỏi liệu vật hình súng có hoạt động như súng trong các bức tường Gungeon không. 
+#MAKAROV_ENCNAME
+Makarov
+#MAKAROV_SHORTDESC
+Súng Của Nhân Dân
+#MAKAROV_LONGDESC
+Makarov được một phi hành gia lạc lối mang đến Gungeon. Có người nói linh hồn dũng cảm ấy vẫn còn lang thang trong Gungeon. Khẩu súng này chẳng tốt hơn hay tệ hơn súng nào khác.
+#LEMONHANDCANNON_ENCNAME
+Megahand
+#LEMONHANDCANNON_SHORTDESC
+-P-
+#LEMONHANDCANNON_LONGDESC
+Megahand là di vật của Cuộc Chiến Mười Ngày chống robot. Những robot chúa mạnh nhất sửa nó theo phong cách chiến đấu riêng. Cái này là bản cơ bản, nhưng vẫn dùng tốt.
+#VULCANCANNON_ENCNAME
+Vulcan Cannon
+#VULCANCANNON_SHORTDESC
+Tàn Sát Vô Tận
+#VULCANCANNON_LONGDESC
+Loài chim săn mồi khổng lồ làm tổ trong Gungeon rất ưa nó. Một vũ khí đáng sợ.
+#MOONSCRAPERLASER_ENCNAME
+Moonscraper
+#MOONSCRAPERLASER_SHORTDESC
+Bíííuuuu!
+#MOONSCRAPERLASER_LONGDESC
+Tia laser mạnh này được thiết kế để cắt đá mặt trăng với tốc độ cao khi cải tạo hành tinh.
+#NAILGUN_ENCNAME
+Nail Gun
+#NAILGUN_SHORTDESC
+Diệt Trừ Sâu Bọ
+#NAILGUN_LONGDESC
+Người ta đồn công cụ cổ xưa này từng dùng trong các nghi lễ ngoại đạo kỳ quái với nhện và lửa.
+#PLASMACELLGUN_ENCNAME
+Laser Lotus
+#PLASMACELLGUN_SHORTDESC
+Cấp 5
+#PLASMACELLGUN_LONGDESC
+Vũ khí xuyên thấu.
+
+Tặng cho bất kỳ ai đạt Cấp 5 trong Order of the True Gun.
+#PLASMARIFLE_ENCNAME
+Thunderclap
+#PLASMARIFLE_SHORTDESC
+Sét Trong Viên Đạn
+#PLASMARIFLE_LONGDESC
+Một trong những vũ khí năng lượng đầu tiên chế ra ở Gungeon. Khi sét đánh trúng giá súng của một thợ súng già, ông quyết mài nó thành một khẩu súng. So với vũ khí năng lượng thì còn thô, nhưng hiệu quả.
+#POLARIS_ENCNAME
+Polaris
+#POLARIS_SHORTDESC
+Đầy Huyền Thoại
+#POLARIS_LONGDESC
+Khẩu súng bí ẩn mạnh dần theo mỗi lần hạ gục. Mất đi nhiều sức mạnh mỗi khi người cầm bị thương.
+
+Người ta kể về một android nổi loạn từng dùng khẩu súng này trong cuộc chiến sâu dưới lòng đất. Báng súng có khắc hai vạch nhỏ.
+#ALIENSIDEARM_ENCNAME
+Alien Sidearm
+#ALIENSIDEARM_SHORTDESC
+Phá Khiên
+#ALIENSIDEARM_LONGDESC
+Hegemony of Man từng đánh và thắng ba cuộc chiến lớn với người ngoài hành tinh. Hàng trăm khẩu súng lục này được thu hồi sau cuộc chiến thứ hai.
+#RAYGUN_ENCNAME
+RUBE-ADYNE MK.II
+#RAYGUN_SHORTDESC
+Sản Phẩm Bóng Bẩy
+#RAYGUN_LONGDESC
+Sau khi xác nhận phần lớn cơ chế nảy đạn, người ta cải tiến thiết kế. Nhỏ hơn, nhẹ hơn, màu tím bắt mắt, RUBE-ADYNE MK. II giữ trọn lời hứa của nguyên mẫu.
+#RADIATIONLASER_ENCNAME
+Gamma Ray
+#RADIATIONLASER_SHORTDESC
+Xanh Độc Địa
+#RADIATIONLASER_LONGDESC
+Khẩu laser cổ lỗ này được nghiên cứu hàng thế kỷ. Các nhà Gungeon học chỉ kết luận được rằng người nguyên thủy dùng nó để đầu độc nhau bằng bức xạ.
+#MAXIMUMPURPLE_ENCNAME
+Raiden Coil
+#MAXIMUMPURPLE_SHORTDESC
+Bắn Sạch Chúng
+#MAXIMUMPURPLE_LONGDESC
+Gây sát thương cho mọi kẻ địch trên màn hình, bất kể thế nào.
+
+Khẩu pháo này vốn gắn trên Siêu Âm Chiến Đấu Cơ, nhưng được cải tiến cho bộ binh vác. Dòng khắc trên nòng: "Biết rõ vị trí của mình, mọi kẻ khác ắt sẽ gục ngã."
+#GUNHAND_ENCNAME
+Robot's Right Hand
+#GUNHAND_SHORTDESC
+Sinh Ra Để Giết
+#GUNHAND_LONGDESC
+Bàn tay phải của một robot tấn công đã trốn đến Gungeon. 
+
+Chỉ là hệ thống phóng đạn đơn giản. Đáng tin, nhưng nòng ngắn nên thiếu tinh xảo. Dưới sự điều khiển của AI ngắm bắn, nó trở nên thật đáng sợ.
+#RPG_ENCNAME
+RPG
+#RPG_SHORTDESC
+Lên Cấp
+#RPG_LONGDESC
+Bắn lựu đạn phóng tên lửa, tăng tốc trong quãng ngắn.
+#PLAGUEGUN_ENCNAME
+Plague Pistol
+#PLAGUEGUN_SHORTDESC
+Chiến Tranh Hóa Học
+#PLAGUEGUN_LONGDESC
+Bắn đạn độc.
+#RUSTYSIDEARM_ENCNAME
+Rusty Sidearm
+#RUSTYSIDEARM_SHORTDESC
+Vẫn Chạy. Gần như vậy.
+#RUSTYSIDEARM_LONGDESC
+Rusty Sidearm do Hunter mang đến Gungeon. 
+
+Dù thiết kế cực kỳ lỗi thời và có vết rỉ sét, khẩu súng này trông khá mới. Lạ thật...
+#BLACKREVOLVER_ENCNAME
+Black Revolver
+#BLACKREVOLVER_SHORTDESC
+Gieo Gì Gặt Nấy
+#BLACKREVOLVER_LONGDESC
+Điềm báo của những điều sắp tới. 
+
+Khẩu ổ quay này từng thuộc về kẻ mang lời nguyền khủng khiếp, và vẫn lạnh buốt khi chạm vào.
+#SAA_ENCNAME
+SAA
+#SAA_SHORTDESC
+Nạp Đạn Đầy Phấn Khích
+#SAA_LONGDESC
+Bắn đạn nảy tường.
+
+Single Action Army nạp đạn khá lâu, nhưng người dùng chẳng ai than phiền. Tài liệu thu hồi từ Order of the True Gun cho thấy đôi khi một tín đồ đạt gunvana thoáng chốc khi lên đạn.
+#HUNTERARM_ENCNAME
+Heroine
+#HUNTERARM_SHORTDESC
+Tích Tia Đã Kích Hoạt
+#HUNTERARM_LONGDESC
+Cánh tay của một thợ săn tiền thưởng lừng danh.
+
+Khẩu pháo tay này đã dùng rất nhiều, nhưng được bảo dưỡng hoàn hảo.
+#SHOTGUNAXE_ENCNAME
+Huntsman
+#SHOTGUNAXE_SHORTDESC
+Rìu Của Cái Ác
+#SHOTGUNAXE_LONGDESC
+Nạp đạn để tạm thời an toàn.
+
+Một nỗ lực lai giữa cận chiến và tầm xa, phần rìu của khẩu súng này hầu như vô dụng. Nạp đạn là vung lưỡi rìu loạn xạ, có thể cản được viên đạn lạc.
+#SHIELDMETGUN_ENCNAME
+Betrayer's Shield
+#SHIELDMETGUN_SHORTDESC
+Thật Ra Là Súng
+#SHIELDMETGUN_LONGDESC
+Tạo khiên bảo vệ khi nạp đạn.
+
+Blockner mất danh hiệu hiệp sĩ khi phản bội Ser Manuel, nhưng chưa mất khẩu súng. Mãi sau này mới mất.
+#SAWEDOFFSHOTGUN_ENCNAME
+Sawed-Off
+#SAWEDOFFSHOTGUN_SHORTDESC
+Gọn Lỏn
+#SAWEDOFFSHOTGUN_LONGDESC
+Shotgun được cải tiến để dễ giấu. Nòng ngắn làm đạn tỏa rộng hơn, nhưng ở gần thì chết chóc không kém bản nòng dài.
+#SERIOUSCANNON_ENCNAME
+Serious Cannon
+#SERIOUSCANNON_SHORTDESC
+Nghiêm Túc Phát Điên
+#SERIOUSCANNON_LONGDESC
+Một khẩu pháo uy lực nghiêm túc! Bắn ra đạn pháo chỉ có bức tường đặc mới chặn nổi.
+
+Serious Cannon do Sam "Serious" Stone mang đến Gungeon.
+#REGULARSHOTGUN_ENCNAME
+Regular Shotgun
+#REGULARSHOTGUN_SHORTDESC
+Lên Cò Và Khóa Chốt
+#REGULARSHOTGUN_LONGDESC
+Một khẩu shotgun bình thường. Chẳng có gì đặc biệt!
+
+Được Shotgun Kin lang thang trong Gungeon ưa chuộng, vì nó gợi nhớ quê nhà.
+#SHOTGUNFULLOFHATE_ENCNAME
+Shotgun Full of Hate
+#SHOTGUNFULLOFHATE_SHORTDESC
+Hận Thù Là Sức Mạnh!
+#SHOTGUNFULLOFHATE_LONGDESC
+Một biến thể shotgun tàn nhẫn, nhồi sọ người, đinh và chất độc.
+
+Sau khi Hespera sa ngã, khẩu shotgun của nàng trở nên đen tối, bị cơn giận làm biến chất.
+#ENGINE_ENCNAME
+Gungine
+#ENGINE_SHORTDESC
+12 Xi-lanh
+#ENGINE_LONGDESC
+Di chuyển nhanh hơn. Nạp đạn biến chất nhờn thành đạn.
+
+Công nghệ cũ nhưng đáng tin. Khi đã rồ máy, Gungine nhả ra nhiều gấp 40 lần số đạn định mức.
+#HMONRIFLE_ENCNAME
+Hegemony Rifle
+#HMONRIFLE_SHORTDESC
+Y Chang Nhau
+#HMONRIFLE_LONGDESC
+Súng trường cải tiến cấp cho binh lính Hegemony. Chủ yếu do lính người tinh nhuệ dùng, vì robot chiến đấu của Hegemony có vũ khí xịn hơn.
+#FLASHRAYGUN_ENCNAME
+Flash Ray
+#FLASHRAYGUN_SHORTDESC
+A Ahhh!
+#FLASHRAYGUN_LONGDESC
+Khẩu súng ngắn đáng tin của một anh hùng không gian. 
+
+Thiết kế phong cách, hiệu suất vững vàng, khẩu blaster này hầu như lúc nào cũng đáng giữ bên mình.
+#HYBRIDMAGIC_ENCNAME
+Staff of Firepower
+#HYBRIDMAGIC_SHORTDESC
+Mắt Xích Thiếu
+#HYBRIDMAGIC_LONGDESC
+Nạp đạn để biến hình.
+
+Một trong những thí nghiệm súng sớm nhất, trước khi lửa của Forge được nhóm lên. Khẩu "ổ quay phép thuật" này ra đời khi chủ nhân Gungeon thuở ấy băng dính một cây trượng quyền năng lên nòng súng. 
+#MAGICSNIPER_ENCNAME
+Hexagun
+#MAGICSNIPER_SHORTDESC
+Ánh Sáng Kỳ Diệu
+#MAGICSNIPER_LONGDESC
+Có thể biến đổi kẻ địch.
+
+Hexagun do một Gunjuror đầy thù hận tạo ra sau khi học trò của ông bị một Gungeoneer cầm Bundle of Wands khiêm tốn giết chết.
+
+Báng súng làm từ cây trượng cũ của ông, và mỗi mảnh kim loại được yểm ba lần trước khi lắp ráp. Ông trả thù nhanh chóng, từ rất xa.
+#SNIPERRIFLE_ENCNAME
+Sniper Rifle
+#SNIPERRIFLE_SHORTDESC
+Ống Ngắm Phình To
+#SNIPERRIFLE_LONGDESC
+Tốc độ bắn thấp, xuyên thấu.
+
+Do Rifle Gundead chế tay, mỗi khẩu Sniper Rifle chạy hơi khác nhau. Gungeon hiếm khi có dịp bắn xa, nhưng khẩu này vẫn thưởng cho bàn tay vững.
+#BUDGETREVOLVER_ENCNAME
+Budget Revolver
+#BUDGETREVOLVER_SHORTDESC
+Vũ Khí Giá Mềm
+#BUDGETREVOLVER_LONGDESC
+Budget Revolver do một tên đào tẩu khét tiếng mang đến Gungeon. 
+
+Do Thẩm Phán Khu Vực Hegemony cấp. Convict được chấp thuận vào Gungeon thay cho án tù chung thân: xóa tội của mình, hoặc ở lại Gungeon vĩnh viễn. Nhà nước chẳng tốn xu nào nên thỏa thuận được chấp nhận.
+
+Làm rẻ tiền và hay kẹt đạn, Budget Revolver chỉ được những Gungeoneer tuyệt vọng nhất dùng.
+#SPACECOREASSAULTRIFLE_ENCNAME
+Void Core Assault Rifle
+#SPACECOREASSAULTRIFLE_SHORTDESC
+Bắn Nhanh
+#SPACECOREASSAULTRIFLE_LONGDESC
+Trước khi bị Hegemony of Man giải tán, Void Core nổi danh khắp khu vực nhờ chiến công trong và ngoài chiến trường.
+
+Sau khi bị giải tán, đội trưởng Void Core lừng danh biệt hiệu Thunderbolt đã tìm đến Gungeon. 
+#SPACECORESHOTGUN_ENCNAME
+Void Shotgun
+#SPACECORESHOTGUN_SHORTDESC
+CQC
+#SPACECORESHOTGUN_LONGDESC
+Vũ khí ưa thích của lính tiền tuyến Void Core. 
+
+Tầm bắn ngắn đảm bảo mọi cuộc chạm trán đều chết người, bằng cách này hay cách khác.
+#MARINESIDEARM_ENCNAME
+Marine Sidearm
+#MARINESIDEARM_SHORTDESC
+Luôn Bên Bạn
+#MARINESIDEARM_LONGDESC
+Marine Sidearm do một lính Primerdyne cấp thấp mang đến Gungeon. 
+
+Trông khẩu súng này chắc chắn, nhưng nó hay hỏng đúng lúc cần nhất. 
+#MEGADOUSER_ENCNAME
+Mega Douser
+#MEGADOUSER_SHORTDESC
+Bên Trong Đang Nén Áp Suất
+#MEGADOUSER_LONGDESC
+Súng nước có vẻ là vũ khí tệ để làm Gungeoneer, và thường thì đúng vậy. Nhưng một tia nước đúng chỗ có thể dập đám cháy dữ dội; kẻ địch ướt sũng có thể bị điện giật; kẻ choáng váng có thể bị đẩy xuống vực. Ở Gungeon, sáng tạo là chìa khóa chiến thắng.
+#SYRINGEGUN_ENCNAME
+Plunger
+#SYRINGEGUN_SHORTDESC
+Tiêm Cho Đã!
+#SYRINGEGUN_LONGDESC
+Bắn ra dòng chất nhờn độc hại. 
+
+Syringe Gun được Médecins Sans Diplôme đặt cho Gungeon để truyền máu toàn bộ một lần. Thấy nguy hiểm, một Gungeoneer láu cá đã nhồi một con Poisbulon sống vào ống tiêm khổng lồ.
+#THOMPSONSUBMACHINEGUN_ENCNAME
+Thompson Sub-Machinegun
+#THOMPSONSUBMACHINEGUN_SHORTDESC
+Ừm Hử, Thấy Chưa!
+#THOMPSONSUBMACHINEGUN_LONGDESC
+Món khoái của tội phạm có tổ chức và Hollow Points, khẩu súng này tích lũy cả đống biệt danh sau hàng trăm năm dùng. Được gọi trìu mến là "Tommy Gun", "Chổi Chiến Hào", "Máy Chữ Chicago" và "Thứ Năm Của Kẻ Kiêng Rượu".
+#TSHIRTCANNON_ENCNAME
+T-Shirt Cannon
+#TSHIRTCANNON_SHORTDESC
+Máy Súng Chỉ Giặt Tay!
+#TSHIRTCANNON_LONGDESC
+Bắn áo thun.
+
+Gungeon Merch là một công ty khởi nghiệp yểu mệnh do vài Gundead lạc lối lập ra. Sau khi bắn khách hàng thứ tư liên tiếp, họ đành quay lưng với kinh doanh.
+#GHOSTLYSIDEARM_ENCNAME
+Ser Manuel's Revolver
+#GHOSTLYSIDEARM_SHORTDESC
+Linh Hồn Lạc Lối
+#GHOSTLYSIDEARM_LONGDESC
+Khẩu ổ quay này do một nhà thám hiểm gan dạ mang đến Gungeon, mà mục đích thật sự vẫn là bí ẩn.
+#HORNOFAUNICORN_ENCNAME
+Unicorn Horn
+#HORNOFAUNICORN_SHORTDESC
+Bắn Ra Tình Bạn
+#HORNOFAUNICORN_LONGDESC
+Chiếc sừng thần kỳ này chứng tỏ từng có ít nhất một con kỳ lân, và giờ nó hoặc đã chết hoặc mất sừng.
+#ASHESOFAGUNSLINGER_ENCNAME
+Gunslinger's Ashes
+#ASHESOFAGUNSLINGER_SHORTDESC
+Tinh Thần Sẵn Sàng
+#ASHESOFAGUNSLINGER_LONGDESC
+Thả ra một linh hồn báo thù, có vũ trang.
+
+Cách chính xác để bảo quản thi thể cùng khẩu súng đã thất truyền, nhưng High Priest, First of the Gun, vẫn còn nhớ...
+#MACHINEPISTOL_ENCNAME
+Machine Pistol
+#MACHINEPISTOL_SHORTDESC
+Bắn Nhanh
+#MACHINEPISTOL_LONGDESC
+Machine Pistol là khẩu súng máy cầm tay nhỏ nhưng mạnh. 
+
+Được Gundead đeo khăn bandana ưa chuộng, vì chúng nổi tiếng thiếu kiên nhẫn khi nạp đạn.
+#PORTALGUN_ENCNAME
+Portaler
+#PORTALGUN_SHORTDESC
+Thử Nghiệm
+#PORTALGUN_LONGDESC
+Tạo ra cổng dịch chuyển.
+
+Dù không dùng để chiến đấu, các Gungeoneer tinh ranh vẫn dùng cổng nó tạo ra để kết thúc cuộc đấu súng từ chỗ tương đối an toàn.
+#RATTLER_ENCNAME
+Rattler
+#RATTLER_SHORTDESC
+Rắn Trên Súng
+#RATTLER_LONGDESC
+Rattler là một trong những ý tưởng tệ nhất, và cuối cùng, của Emmitt Calx. Một khẩu shotgun Winchester quấn con rắn cực độc, thêm sức nổ độc cho mỗi loạt đạn. Nạp đạn đòi hỏi sự khéo léo tột độ. 
+#WINCHESTERSHOTGUN_ENCNAME
+Winchester
+#WINCHESTERSHOTGUN_SHORTDESC
+Còn Hơn Một Bó Hồng
+#WINCHESTERSHOTGUN_LONGDESC
+Khẩu shotgun cải tiến này được lắp lại để dùng một tay. 
+
+Winchester có sức mạnh như shotgun thường, nhưng lên đạn hiệu quả hơn.
+#YARIROCKETLAUNCHER_ENCNAME
+Yari Launcher
+#YARIROCKETLAUNCHER_SHORTDESC
+Quá. Đã.
+#YARIROCKETLAUNCHER_LONGDESC
+Bắn liên thanh tên lửa tự dẫn.
+
+Vũ khí huyền thoại do Zilla Industries chế tạo. Khẩu này được làm riêng cho một chiến binh mạnh mẽ, tên người đó đã chìm vào bóng tối. 
+#RUBEADYNEMKVI_ENCNAME
+RUBE-ADYNE Prototype
+#RUBEADYNEMKVI_SHORTDESC
+Không Bao Giờ Bỏ Cuộc
+#RUBEADYNEMKVI_LONGDESC
+Một khẩu blaster nảy đạn nguyên mẫu.
+
+Khẩu blaster này được chế tạo để thử giới hạn của va chạm đạn và vật lý nảy đạn.
+#EYEOFTHEBEHOLSTER_ENCNAME
+Eye of the Beholster
+#EYEOFTHEBEHOLSTER_SHORTDESC
+Đẹp Quá Đi!
+#EYEOFTHEBEHOLSTER_LONGDESC
+Khẩu súng sinh sản của Beholster khủng khiếp.
+
+Khi chủ nhân của nó cầm, nó triệu hồi Beholster con từ hư không.
+#SMILEYREVOLVER_ENCNAME
+Smiley's Revolver
+#SMILEYREVOLVER_SHORTDESC
+Toàn Nụ Cười
+#SMILEYREVOLVER_LONGDESC
+Khẩu súng ngắn của người em trong hai anh em viên đạn. Được khắc chữ 'S' chẳng giúp ích gì.
+
+Các chủ cửa hàng thấy tính tốt bụng của Smiley thật khó cưỡng, nên anh thường có lợi khi mặc cả giá.
+#SHADESREVOLVER_ENCNAME
+Shades's Revolver
+#SHADESREVOLVER_SHORTDESC
+Có Người Mất Một Mắt
+#SHADESREVOLVER_LONGDESC
+Khẩu súng ngắn của người anh ngầu hơn. Nòng súng có 17 vết khắc dọc theo thân, và khá lạc quẻ, một hình Bullet Kin đang cười.
+
+Ai dùng khẩu súng này trông cũng khá ngầu.
+#LTGREENSRIFLE_ENCNAME
+The Membrane
+#LTGREENSRIFLE_SHORTDESC
+Xanh Hay Vàng?
+#LTGREENSRIFLE_LONGDESC
+Bắn loạt chất nhầy tách đôi.
+
+Được người Blobulonian hiếu chiến mang đến Gungeon, hỏa lực áp chế của nó giúp Vua Visc Osbro III giành lại tỉnh Goopscone từ quân nổi loạn do em trai ông, Gel Osbro, cầm đầu.
+#LTREDSSHOTGUN_ENCNAME
+The Kiln
+#LTREDSSHOTGUN_SHORTDESC
+Bắn Chậu
+#LTREDSSHOTGUN_LONGDESC
+Các Gungeoneer ít coi trọng đồ gốm trang trí khắp Gungeon. Để thay nhanh đồ bị vỡ, người quản lý đặt làm khẩu súng sản xuất chậu này. Bản đầu tiên bắn chậu với vận tốc quá mạnh nên bị loại bỏ.
+#AKEY47_ENCNAME
+AKEY-47
+#AKEY47_SHORTDESC
+Mở Khóa Và Lên Đạn!
+#AKEY47_LONGDESC
+Có thể mở rương.
+
+AKey-47 là kiệt tác của nghệ thuật chế súng Gungeon, kết hợp hoàn hảo khả năng bắn tuyệt vời của AK-47 với khả năng mở khóa cực hữu ích. Dòng khắc trên khung súng ghi: "EX ARCHA, LIBERTAS."
+#GUNGEONANT_ENCNAME
+Gungeon Ant
+#GUNGEONANT_SHORTDESC
+Quân Đội Nào?
+#GUNGEONANT_LONGDESC
+Luân phiên giữa loạt đạn dầu và phát nổ lửa!
+
+Khi Viên Đạn vĩ đại rơi từ trời xuống, ngay cả lòng đất dưới Gungeon cũng không được tha. Lũ kiến làm tổ dưới các tầng trở nên to khủng khiếp và biết phun đạn. Gần tuyệt chủng, những con cuối cùng thỉnh thoảng nấp trong rương.
+#SAILGUN_ENCNAME
+Corsair
+#SAILGUN_SHORTDESC
+Vạch Hải Trình
+#SAILGUN_LONGDESC
+Đi vòng quanh phòng, rồi phát nổ.
+
+Nhiều năm trước, thủy thủ Gungeon dùng gió thay vì đốt cháy để đẩy đạn. Chuyến đi qua một phòng lâu đến mức đôi khi đạn nổi loạn và đổi hướng hoàn toàn.
+#BLUNDERBUSS_ENCNAME
+Blunderbuss
+#BLUNDERBUSS_SHORTDESC
+Bắn Được Mọi Thứ
+#BLUNDERBUSS_LONGDESC
+Chủ yếu được nông dân dùng để bảo vệ trang trại khỏi người khổng lồ đói, Blunderbuss bắn mọi thứ bạn nhét vào. Giữ để tích lực và phóng đạn thành chùm ngắn thiếu chính xác. Kém hiệu quả với rồng xảo quyệt.
+#BSG_ENCNAME
+BSG
+#BSG_SHORTDESC
+Súng Bắn To Đùng
+#BSG_LONGDESC
+Tích lực để dọn phòng.
+
+Một kinh điển của Gungeon, và là một trong những khẩu đầu tiên được nhập qua Gungeon Acquisitions Dept. Phát nổ mạnh của BSG xử gọn gần như mọi Gundead.
+#FALLENCREST_ENCNAME
+Crestfaller
+#FALLENCREST_SHORTDESC
+Thực Tại Lạnh Lẽo
+#FALLENCREST_LONGDESC
+Làm đóng băng kẻ địch.
+
+Vũ khí độc nhất này được một chiến binh sa cơ mang đến Gungeon và vứt bỏ khi anh ta bỏ cuộc. Đạn nó bắn ra có năng lượng cực thấp, mang đến cái chết lạnh lẽo và vô cùng u sầu.
+#EXCELLENTPRISMATICSPRAY_ENCNAME
+Luxin Cannon
+#EXCELLENTPRISMATICSPRAY_SHORTDESC
+Đa Sắc
+#EXCELLENTPRISMATICSPRAY_LONGDESC
+Bắn nhanh với màn kết hoành tráng.
+
+Lăng kính khó nhằn này cần mưu mẹo để dùng, nhưng với thấu kính đúng, nó bắn ra các mảnh ánh sáng đông đặc xẻ đôi kẻ địch cản đường. Tin đồn sai sự thật rằng nó có khả năng tự hồi máu.
+#ELECTRICGUITARGUN_ENCNAME
+Face Melter
+#ELECTRICGUITARGUN_SHORTDESC
+Ré-ré-ré-í-í-í-ơ-ơ!
+#ELECTRICGUITARGUN_LONGDESC
+Một cây đàn guitar điện bình thường. Thả bộ khuếch đại khi nạp đạn để tăng gấp đôi sức mạnh!
+
+Tiếc thay, tài năng âm nhạc và kỹ năng Gungeoneer hiếm khi đi cùng nhau. Mọi sát thương do "khẩu súng" này gây ra chẳng liên quan gì đến Gungeon.
+#ELECTRICRIFLE_ENCNAME
+Shock Rifle
+#ELECTRICRIFLE_SHORTDESC
+Zap
+#ELECTRICRIFLE_LONGDESC
+Shock Rifle dùng pin và cuộn dây cải tiến để phóng điện.
+#ELEPHANTGUN_ENCNAME
+Elephant Gun
+#ELEPHANTGUN_SHORTDESC
+Bắn Voi
+#ELEPHANTGUN_LONGDESC
+Vũ khí thô kệch của một thời kỳ kém văn minh. Súng này từng được dùng để làm đàn piano từ ngà.
+#TIGERGUN_ENCNAME
+El Tigre
+#TIGERGUN_SHORTDESC
+Nanh Vuốt
+#TIGERGUN_LONGDESC
+Bắn răng tự dẫn.
+
+Emmitt Calx nổi tiếng với tài săn bắn và óc sáng tạo chế súng. Nanh của El Tigre không ngừng truy lùng con mồi, mỗi lần cắn càng đau hơn.
+#MININGLASER_ENCNAME
+Mine Cutter
+#MININGLASER_SHORTDESC
+An Toàn Là Trên Hết
+#MININGLASER_LONGDESC
+Tia laser này được thiết kế để cắt đá chính xác trong hoạt động khai thác Thuốc Súng Đen của Gungeon, nhưng sức nổ mạnh của nó cũng hiệu quả không kém với Gundead.
+#MJOLNIR_ENCNAME
+Mjolnir
+#MJOLNIR_SHORTDESC
+Búa Của Các Vị Thần
+#MJOLNIR_LONGDESC
+Tích lực để cưỡi sét.
+
+Chỉ Gungeoneer hối hận nhất mới nhấc nổi.
+#COBALTHAMMER_ENCNAME
+Cobalt Hammer
+#COBALTHAMMER_SHORTDESC
+Đập Phá Tưng Bừng
+#COBALTHAMMER_LONGDESC
+Bắn vệt xanh. Có thể tích lực.
+
+Được hai trong những linh hồn đầu tiên chinh phục Gungeon mang đến. Họ xông pha không ngừng nhờ lòng tò mò không gì dập tắt được, ngay cả mệt mỏi cũng không làm chậm bước. Ngủ luân phiên, người nghỉ được cõng xuống sâu trên lưng người kia.
+
+Nhiều nhà thám hiểm khắp thiên hà lần đầu biết đến Gungeon qua những câu chuyện về chiến tích của họ.
+#PHOENIX_ENCNAME
+Phoenix
+#PHOENIX_SHORTDESC
+Tái Sinh Trong Lửa
+#PHOENIX_LONGDESC
+Tia lửa từ nòng khẩu súng ngắn rực lửa này có thể châm cháy kẻ địch.
+
+Biến kẻ địch về lại tro bụi.
+
+Nổi tiếng nhờ Two-Shot Erias dùng trong lần thử Gungeon cuối cùng của cô.
+#PILLOW_ENCNAME
+Silencer
+#PILLOW_SHORTDESC
+300 Xác Chết
+#PILLOW_LONGDESC
+Có thể làm choáng kẻ địch ở cự ly gần.
+
+Alben Smallbore nổi tiếng với việc phù phép đồ vật tầm thường thành giống súng. Chiếc gối từng trang trí phòng khách của ông là ví dụ hoàn hảo cho kiểu điên rồ độc nhất của ông.
+#PITCHFORK_ENCNAME
+Pitchfork
+#PITCHFORK_SHORTDESC
+Xiên Chết Luôn!
+#PITCHFORK_LONGDESC
+Món ưa thích của Fallen Bullet Kin, những kẻ học mọi thứ về làm quỷ từ tivi.
+#TRIDENT_ENCNAME
+Trident
+#TRIDENT_SHORTDESC
+Dưới Đáy Biển
+#TRIDENT_LONGDESC
+Cây đinh ba này được chế tác hoàn hảo, và các cổ ngữ mạnh khắc dọc thân cho phép nó dẫn phép thuật đạn cực mạnh. Đôi khi khi Gungeon dịch chuyển, cả vùng bị nhấn chìm.
+#TRICKGUN_ENCNAME
+Trick Gun
+#TRICKGUN_SHORTDESC
+Nạp Đạn Để Biến Hình
+#TRICKGUN_LONGDESC
+Luân phiên giữa dạng súng ngắn và shotgun.
+
+Truyền thuyết kể về những viên đạn quỷ sống ở tầng thấp nhất của Gungeon, làm hang dưới Lò Rèn vĩ đại. Trick Gun là món ưa thích của các Gungeoneer tự xưng thợ săn quỷ.
+#EXCALIBER_ENCNAME
+Patriot
+#EXCALIBER_SHORTDESC
+Kẻ Ăn Súng
+#EXCALIBER_LONGDESC
+Khẩu súng máy mạnh từng thuộc về một anh hùng bị lãng quên.
+
+Cơ chế của khẩu súng này quá phức tạp, nhưng ngoài chiến trường lại cực kỳ hiệu quả. Được nhiều người yêu thích dù có khuyết điểm.
+#EYEBALLGUN_ENCNAME
+Tear Jerker
+#EYEBALLGUN_SHORTDESC
+Q_Q
+#EYEBALLGUN_LONGDESC
+Bắn nước mắt có quán tính.
+
+Khẩu súng ghê rợn này làm từ những nhãn cầu buộc lại thành hình súng. Nước mắt là loại đạn hiệu quả đến bất ngờ khi thám hiểm ngục tối!
+#FLAMETHROWER_ENCNAME
+Flamethrower
+#FLAMETHROWER_SHORTDESC
+Cháy Đi Cưng!
+#FLAMETHROWER_LONGDESC
+Bản gốc chỉ là một Mega Douser đổ đầy xăng, với cái bật lửa dán vào đầu phun. Sau đó, Gungeon Acquisition Department đã ra lệnh nâng cấp. 
+#FREEZERAY_ENCNAME
+Freeze Ray
+#FREEZERAY_SHORTDESC
+Lạnh Lắm Mới Gặp
+#FREEZERAY_LONGDESC
+Đóng băng kẻ địch tại chỗ.
+#ICEGUN_ENCNAME
+Glacier
+#ICEGUN_SHORTDESC
+Đổ Đầy Khay Đá Đi!
+#ICEGUN_LONGDESC
+Đạn vỡ ra và đóng băng kẻ địch.
+#ALIENENGINE_ENCNAME
+Alien Engine
+#ALIENENGINE_SHORTDESC
+Vùng Nguy Hiểm
+#ALIENENGINE_LONGDESC
+Động cơ của một phi thuyền rơi được cải thành vũ khí năng lượng.
+#LAMP_ENCNAME
+Magic Lamp
+#LAMP_SHORTDESC
+Một Điều Ước, Ba Lần
+#LAMP_LONGDESC
+Ba lần may mắn.
+
+Gunie, không như đồng loại không phải súng, chẳng ngại điều ước chết chóc.
+#LAWGIVER_ENCNAME
+The Judge
+#LAWGIVER_SHORTDESC
+Phát Bắn Nóng
+#LAWGIVER_LONGDESC
+Mỗi băng đạn có một phát cuối với hiệu ứng khác nhau.
+
+Hãy phán xét kẻ địch của bạn.
+#M16_ENCNAME
+M16
+#M16_SHORTDESC
+Gắn Dưới Nòng
+#M16_LONGDESC
+Luân phiên với lựu đạn.
+
+M16 là súng máy quân dụng kinh điển, khi nạp đạn sẽ chuyển sang bắn đạn súng phóng lựu.
+#MAC10_ENCNAME
+MAC10
+#MAC10_SHORTDESC
+$#!^@ Không Dứt
+#MAC10_LONGDESC
+Tốc độ bắn cao và khá nhỏ gọn, được cả Gungeoneer lẫn tội phạm ưa chuộng.
+#SNOWBALLGUN_ENCNAME
+Snowballer
+#SNOWBALLGUN_SHORTDESC
+Có Thể Chứa Đá
+#SNOWBALLGUN_LONGDESC
+Vũ khí này được chế tạo vào lần duy nhất Gungeon có ngày tuyết rơi. Gundead mới cứ thế xuất hiện với những khẩu pháo này đeo trên người và ném mọi thứ trong tầm mắt bằng đạn bột. Cũng có nhiều chiếc răng bị mẻ.
+#MACHINEGUNHAND_ENCNAME
+Machine Fist
+#MACHINEGUNHAND_SHORTDESC
+Tuyết Lở Đạn
+#MACHINEGUNHAND_LONGDESC
+Luân phiên giữa súng máy bắn nhanh và nắm đấm nổ điều khiển bằng dây.
+
+Theo truyền thuyết, hai người đàn ông mỗi người được lắp một cánh tay này. Một bên trái, một bên phải.
+
+Lần gặp sau, chỉ một người bước đi được.
+#SPELLACTIONREVOLVER_ENCNAME
+Witch Pistol
+#SPELLACTIONREVOLVER_SHORTDESC
+Phù Phép Vận Mệnh Bạn
+#SPELLACTIONREVOLVER_LONGDESC
+Có cơ hội biến hóa.
+
+Witch Pistol là biến thể bị yểm bùa của khẩu magnum thường. Món ưa thích của pháp sư muốn làm quen với súng ống.
+#GREYMAUSER_ENCNAME
+Grey Mauser
+#GREYMAUSER_SHORTDESC
+Lặng Lẽ Và Chết Chóc
+#GREYMAUSER_LONGDESC
+Được tên trộm lừng danh cùng tên ưa dùng.
+
+Người cầm tàng hình khi nạp lại băng đạn rỗng. Gây thêm sát thương khi đang tàng hình.
+#MISSILELAUNCHER_ENCNAME
+Stinger
+#MISSILELAUNCHER_SHORTDESC
+Chiến Tranh Máy Bay Không Người Lái
+#MISSILELAUNCHER_LONGDESC
+Ban đầu dùng để hạ máy bay phiền phức, Stinger đã thành món ưa thích của Gungeoneer ngắm tồi.
+#GRASSHOPPER_ENCNAME
+Grasschopper
+#GRASSHOPPER_SHORTDESC
+Ồn Ào
+#GRASSHOPPER_LONGDESC
+Vũ khí nhỏ xinh này mạnh bất ngờ, và độ giật có thể hất người dùng ngã ngửa.
+#PEASHOOTER_ENCNAME
+Pea Shooter
+#PEASHOOTER_SHORTDESC
+Khẩu Súng Đầu Đời
+#PEASHOOTER_LONGDESC
+Theo truyền thống được trao cho Gungeoneer khi mới đến Gungeon. Yếu đến khó tin.
+#PROTONPACK_ENCNAME
+Proton Backpack
+#PROTONPACK_SHORTDESC
+Giao Cắt Tia
+#PROTONPACK_LONGDESC
+Gây thêm sát thương lên ma và bóng ma.
+
+Ban đầu được một đội điều tra viên mang đến Gungeon vì nghi có điều kỳ lạ đang xảy ra.
+#PULSERIFLE_ENCNAME
+Pulse Cannon
+#PULSERIFLE_SHORTDESC
+Giờ Tử...
+#PULSERIFLE_LONGDESC
+Bắn nhiều xung năng lượng phi nhất quán. Phiên bản đầu, kém kiểm soát của vũ khí năng lượng hiện đại.
+#RAWIRON_ENCNAME
+Unfinished Gun
+#RAWIRON_SHORTDESC
+Vẫn Còn Nóng
+#RAWIRON_LONGDESC
+Khẩu súng này vẫn đang được rèn! Ở trạng thái hiện tại nó gần như không chạy, nhưng có thể là lựa chọn khả thi khi thật sự tuyệt vọng. Một chiếc đồng hồ cát nhỏ được khắc nổi trên ổ đạn.
+#MEGAPHONE_ENCNAME
+Megaphone
+#MEGAPHONE_SHORTDESC
+Phản Đối Bằng Giọng
+#MEGAPHONE_LONGDESC
+Chiếc loa này được vặn lên mức mười một, đủ sức làm phiền cả Gundead cứng cựa nhất.
+#MERMAID_ENCNAME
+Siren
+#MERMAID_SHORTDESC
+Shotgun Nàng Tiên Cá
+#MERMAID_LONGDESC
+Ngăn hiệu ứng chất lỏng.
+
+Những phát nổ nước của Siren có thể cứu mạng khi đối mặt với vũng độc hay đám lửa.
+#RECTANGLESHOTUGN_ENCNAME
+Tangler
+#RECTANGLESHOTUGN_SHORTDESC
+Bị Vuông Hóa Nhé
+#RECTANGLESHOTUGN_LONGDESC
+Biến kẻ địch thành hình chữ nhật.
+
+Shotgun Tangler bắn các hạt từ một chiều không gian nơi vật chất chỉ tồn tại dưới dạng thẳng góc.
+#SCREECHGUN_ENCNAME
+Screecher
+#SCREECHGUN_SHORTDESC
+Bịt Tai Lại!
+#SCREECHGUN_LONGDESC
+Thiết bị chống tụ tập và giải tán đám đông quá tải. 
+
+Khiến kẻ địch quên mất mục đích và niềm tin của mình.
+#SHELLEGUN_ENCNAME
+Shellegun
+#SHELLEGUN_SHORTDESC
+Vòng Tròn Tử Thần
+#SHELLEGUN_LONGDESC
+Đỉnh cao trong nghiên cứu súng tử linh của Nuign. Được rèn từ một Shelleton sắp chết, khẩu súng này tự tái tạo khi nạp đạn.
+
+Revolvations 22:12
+Như mọi thứ, Khẩu Súng rồi cũng phải kết thúc; Viên Đạn cuối cùng sẽ rời khỏi ổ đạn, và mọi thứ sẽ được nạp lại.
+#SKULLGUN_ENCNAME
+Skull Spitter
+#SKULLGUN_SHORTDESC
+Đầu Cứng
+#SKULLGUN_LONGDESC
+Chết rồi đạn vẫn bay. Khẩu súng này do Nuign the Cursed chế tạo từ bộ xương của một Gundead đã hóa thành Spectre.
+
+Thi thể Nuign vẫn còn đâu đó sâu trong Hollow, và mọi Lời Nguyền đều bắt nguồn từ xương cốt của ông.
+#VERTEBRAEK47_ENCNAME
+VertebraeK-47
+#VERTEBRAEK47_SHORTDESC
+Đã Căng Thẳng Chưa?
+#VERTEBRAEK47_LONGDESC
+Một quái vật. Vũ khí đen tối này được ráp từ xương sống của một nhà thám hiểm đã ngã xuống và khung AK-47.
+
+Khi Nuign lần đầu bị đày khỏi quê hương, ông đau lòng tan nát. Trong nỗi đau, ông tìm đến Gungeon. 
+#TRIPLECROSSBOW_ENCNAME
+Triple Crossbow
+#TRIPLECROSSBOW_SHORTDESC
+3 > 1
+#TRIPLECROSSBOW_LONGDESC
+Triple Crossbow là đỉnh cao của công nghệ bắn nhiều mũi tên.
+
+Khẩu này luân phiên giữa mũi tên làm chậm và loạt ba mũi.
+#STICKYCROSSBOW_ENCNAME
+Sticky Crossbow
+#STICKYCROSSBOW_SHORTDESC
+Nạp Đạn, Nổ Tung
+#STICKYCROSSBOW_LONGDESC
+Phi tiêu nổ khi nạp đạn.
+
+Món ưa thích của nhà thám hiểm Frifle, người trân trọng vũ khí truyền thống nhưng không ngại vài nâng cấp dễ cháy nổ.
+#TRASHGUN_ENCNAME
+Trashcannon
+#TRASHGUN_SHORTDESC
+Đem Ra Ngoài!
+#TRASHGUN_LONGDESC
+Khẩu súng chế tạm bắn rác, tung độc khắp mọi hướng. Là mối đe dọa cho mọi người trong phòng, kể cả người cầm.
+
+Càng mạnh khi Gungeoneer mang càng nhiều Junk.
+#WINCHESTERRIFLE_ENCNAME
+Winchester Rifle
+#WINCHESTERRIFLE_SHORTDESC
+Súng Ống Và Quỷ Quyệt.
+#WINCHESTERRIFLE_LONGDESC
+Winchester Rifle được Frifle dùng nổi tiếng trong những cuộc phiêu lưu đầu tiên với Grey Mauser. Có hơi lỗi thời, nhưng vẫn mạnh ra phết.
+#ZAPPER_ENCNAME
+Light Gun
+#ZAPPER_SHORTDESC
+Hàng Bên Thứ Ba
+#ZAPPER_LONGDESC
+Mỗi băng đạn kết thúc bằng một con chim tự dẫn.
+
+Sau khi một đứa trẻ vụng về của Gungeon lỡ làm rơi món đồ chơi này xuống hố, chúng đành giải khuây bằng Dart Gun. 
+#ZORGUN_ENCNAME
+Zorgun
+#ZORGUN_SHORTDESC
+Đừng Bấm Nút Đỏ
+#ZORGUN_LONGDESC
+Mỗi băng đạn có một phát cuối gây nổ!
+
+Zorgun là súng máy đa dụng sản xuất hàng loạt. Thiết kế vỏ trứng giúp cất gọn trong khoang của tàu du lịch liên thiên hà.
+#SINGULARITY_ENCNAME
+Singularity
+#SINGULARITY_SHORTDESC
+Hút Chặt
+#SINGULARITY_LONGDESC
+Tạo ra một hố đen nhỏ, gây sát thương kẻ địch và phá hủy mọi đạn bị lực hấp dẫn của nó cuốn vào.
+
+Do Hegemony of Man tiên phong trong Chiến Tranh Mười Ngày, Portable Star Crusher bị coi là quá nguy hiểm để triển khai rộng rãi.
+#SMOKEBOMB_ENCNAME
+Smoke Bomb
+#SMOKEBOMB_SHORTDESC
+Biến Mất!
+#SMOKEBOMB_LONGDESC
+Tàng hình tạm thời.
+#BOMB_ENCNAME
+Bomb
+#BOMB_SHORTDESC
+Dùng Để Nổ
+#BOMB_LONGDESC
+Phát nổ sau một khoảng trễ ngắn.
+
+Vô số nhà thám hiểm kỳ cựu đã mang Bomb đến Gungeon để tìm cửa bí mật, rồi bị Blank phá bĩnh. Dù sao thì chất nổ vẫn có chỗ dùng.
+#MOLOTOV_ENCNAME
+Molotov
+#MOLOTOV_SHORTDESC
+Cảm Nhận Sức Nóng
+#MOLOTOV_LONGDESC
+Cocktail Molotov không phải súng, nên bị các Gungeoneer lâu năm coi thường. Nhưng việc vẫn xong.
+
+Biết Hegemony sẽ không cho mang vũ khí riêng đến Gungeon, Convict đã lén đưa vài chai này vào hàng hóa trên tàu vận chuyển.
+#C4_ENCNAME
+C4
+#C4_SHORTDESC
+Dán Rồi Nổ
+#C4_LONGDESC
+C4 có thể được đặt rồi kích nổ từ xa.
+
+Hữu dụng hơn bom hẹn giờ thường, nhưng bất tiện hơn mìn cảm ứng, thuốc nổ dẻo có thể được kích nổ thủ công.
+#DECOY_ENCNAME
+Decoy
+#DECOY_SHORTDESC
+Bắt Lấy Hắn!
+#DECOY_LONGDESC
+Đánh lạc hướng kẻ địch.
+
+Phần lớn cư dân Gungeon không phải loài thông minh nhất, và sẽ bắn bất cứ thứ gì chúng không nhận ra. Bản sao thô sơ của Gungeoneer này sẽ giữ sự chú ý của chúng một lúc.
+
+Nhiều Gundead có vẻ thích nhốt kẻ xâm nhập vào xà lim, dù bản tính hay lên cò. Đâu đó sâu trong Gungeon, có lẽ có một nhà tù đầy Decoy.
+#EXPDECOY_ENCNAME
+Explosive Decoy
+#EXPDECOY_SHORTDESC
+ẦM!
+#EXPDECOY_LONGDESC
+Đánh lạc hướng kẻ địch, rồi phát nổ.
+
+Do Winchester phát minh nhưng cuối cùng bị bỏ vì bực bội, sau khi ông mất hàng giờ dụ ai đó chơi trò của mình, rồi nhận ra đó là chính Decoy của ông.
+#DOUBLEVISION_ENCNAME
+Double Vision
+#DOUBLEVISION_SHORTDESC
+Mỗi Người Một Phần
+#DOUBLEVISION_LONGDESC
+Tạm thời nhân đôi lượng đạn bắn ra.
+
+Thức uống ưa thích của Two-Shot Erias. Trong thời gian ở Gungeon, cô khẳng định uống trước trận đấu súng sẽ nhân đôi hiệu quả chiến đấu, nhưng vì những lý do dễ hiểu nên chẳng ai coi trọng. Có lẽ lời kể của cô có phần đúng.
+#FORTUNESFAVOR_ENCNAME
+Fortune's Favor
+#FORTUNESFAVOR_SHORTDESC
+Dùng Để May Mắn
+#FORTUNESFAVOR_LONGDESC
+Đạn kẻ địch bay chệch.
+
+Thiết bị thử nghiệm do một Gungeoneer đặc biệt may mắn đeo. Rốt cuộc nó không đủ cứu mạng cô, nhưng chắc chắn đã kéo dài mạng sống.
+#VAMPIREARMOR_ENCNAME
+Blood Brooch
+#VAMPIREARMOR_SHORTDESC
+Họ Tạo Ra Âm Nhạc Gì!
+#VAMPIREARMOR_LONGDESC
+Chiếc trâm đáng ngại này từng được một cư dân xui xẻo của Gungeon đeo, dùng để hút máu từ kẻ địch bị thương.
+
+Tuy nhiên nó mang lời nguyền, và cái giá có thể không đáng với lợi ích.
+#JETPACK_ENCNAME
+Jetpack
+#JETPACK_SHORTDESC
+Để Bay
+#JETPACK_LONGDESC
+Cho phép bay, nhưng hạn chế lăn né.
+
+Chỉ Gungeoneer muốn chết mới bỏ lăn né. May thay, jetpack này dễ dàng bật tắt. 
+#KATANA_ENCNAME
+Katana
+#KATANA_SHORTDESC
+Kiếm Diệt Vong
+#KATANA_LONGDESC
+Đấu kiếm bị cấm, và chỉ kẻ mạnh nhất hoặc ngu muội nhất mới thoát tội khi dùng vũ khí cận chiến.
+
+Chọc giận Jammed.
+#HEROSWORD_ENCNAME
+Hero's Sword
+#HEROSWORD_SHORTDESC
+Enter The Swordgeon
+#HEROSWORD_LONGDESC
+Một vũ khí thanh lịch... dù có lẽ đã lỗi thời.
+#KNIFESHIELD_ENCNAME
+Knife Shield
+#KNIFESHIELD_SHORTDESC
+Dùng Lại Để Phóng!
+#KNIFESHIELD_LONGDESC
+Knife Shield là chiếc khiên làm từ những con dao báng bổ.
+
+Hãy thận trọng khi dùng, vì người ta tin nó sẽ khiến Jammed nổi giận.
+#MEDKIT_ENCNAME
+Medkit
+#MEDKIT_SHORTDESC
+Hồi Máu
+#MEDKIT_LONGDESC
+Medkit hồi máu đáng kể khi dùng. Chứa một mảnh tiên nhỏ.
+
+Tìm một nơi liên tục có người tuyệt vọng và bị thương, Médecins Sans Diplôme nhận ra Gungeon là chỗ hoàn hảo để lập phòng khám.
+#COOKIE_ENCNAME
+Friendship Cookie
+#COOKIE_SHORTDESC
+Ngon Tuyệt!
+#COOKIE_LONGDESC
+Hồi sinh một người bạn một lần.
+
+Mẹ nướng mới mỗi sáng! Ngon chết người! Hoặc, biết đâu, ngon để sống. 
+#POTIONOFMETALSKIN_ENCNAME
+Potion of Lead Skin
+#POTIONOFMETALSKIN_SHORTDESC
+Ta Bất Khả Chiến Bại!
+#POTIONOFMETALSKIN_LONGDESC
+Tạm thời bất khả xâm phạm.
+
+Thành quả nghiên cứu nghiêm túc của Giáo sư Goopton.
+#POTIONOFGUNFRIENDSHIP_ENCNAME
+Potion of Gun Friendship
+#POTIONOFGUNFRIENDSHIP_SHORTDESC
+Tạm Thời +1 Súng
+#POTIONOFGUNFRIENDSHIP_LONGDESC
+Tạm thời tăng khả năng chiến đấu.
+
+Một phát minh khác của Goopton. Potion of Gun Friendship tạm thời thắt chặt mối liên kết với vũ khí, tăng đáng kể sức chiến đấu.
+#GASEOUS_ENCNAME
+Ring of Ethereal Form
+#GASEOUS_SHORTDESC
+Hóa Thành Hư Ảo!
+#GASEOUS_LONGDESC
+Tạm thời phi vật chất.
+
+Chiếc nhẫn bí ẩn này cho phép tạm thời băng qua cõi hư ảo. Ngoài phi vật chất, nó còn ban khả năng bay. Cẩn thận đừng rơi khi quay lại!
+#PROXIMITYMINE_ENCNAME
+Proximity Mine
+#PROXIMITYMINE_SHORTDESC
+Dùng Để Đặt
+#PROXIMITYMINE_LONGDESC
+Mìn này kích hoạt khi kẻ địch đến gần.
+#CLUSTERMINE_ENCNAME
+Cluster Mine
+#CLUSTERMINE_SHORTDESC
+Nguy Hiểm Diện Rộng
+#CLUSTERMINE_LONGDESC
+Tạo một cụm mìn cảm ứng.
+#RATION_ENCNAME
+Ration
+#RATION_SHORTDESC
+Calo Đây, Bạn Ơi
+#RATION_LONGDESC
+Hồi máu khi dùng. Nếu đang trang bị, sẽ tự dùng khi chết.
+
+Khẩu phần ăn này có dạng bánh quy khô và đặc. Không ngon lắm, nhưng cung cấp calo cơ thể cần.
+#TELEPROTO_ENCNAME
+Teleporter Prototype
+#TELEPROTO_SHORTDESC
+Dịch Chuyển!?
+#TELEPROTO_LONGDESC
+Dịch chuyển người dùng.
+
+Một Gungeoneer bực mình với luật dịch chuyển bất tiện của Gungeon đã chế ra nguyên mẫu này. Dùng được bất cứ lúc nào, nhưng hướng đến thì khó đoán.
+#SENSEOFDIRECTION_ENCNAME
+Sense of Direction
+#SENSEOFDIRECTION_SHORTDESC
+Hiếm Đến Bất Ngờ.
+#SENSEOFDIRECTION_LONGDESC
+Lạ thay, kim của chiếc la bàn này luôn chỉ về thang máy đi xuống kế tiếp. 
+
+Mặt sau khắc dòng chữ "Woban, J.S.C.".
+#SUPPLYDROP_ENCNAME
+Supply Drop
+#SUPPLYDROP_SHORTDESC
+Cần Đạn Gấp!
+#SUPPLYDROP_LONGDESC
+Gọi một đợt thả đạn.
+#HEARTHOLSTER_ENCNAME
+Heart Holster
+#HEARTHOLSTER_SHORTDESC
+Đeo Tim Trên Tay Áo
+#HEARTHOLSTER_LONGDESC
+Thêm một ô tim.
+#HEARTLUNCHBOX_ENCNAME
+Heart Lunchbox
+#HEARTLUNCHBOX_SHORTDESC
+Bữa Ăn Lành Mạnh
+#HEARTLUNCHBOX_LONGDESC
+Thêm một ô tim.
+
+Những thợ mỏ đầu tiên đào Black Powder Mines đã mang cơm trong những chiếc hộp như thế này.
+#HEARTLOCKET_ENCNAME
+Heart Locket
+#HEARTLOCKET_SHORTDESC
+Memento Mori
+#HEARTLOCKET_LONGDESC
+Thêm một ô tim.
+
+Mặt dây chuyền hình tim này chứa tấm ảnh phai màu của hai người yêu đang ôm nhau. Có lẽ nó từng nhắc một Gungeoneer về quá khứ mà họ mong thay đổi.
+#HEARTBOTTLE_ENCNAME
+Heart Bottle
+#HEARTBOTTLE_SHORTDESC
+Sự Sống Dạng Lỏng
+#HEARTBOTTLE_LONGDESC
+Dụng cụ mang theo tiện lợi này thêm một ô tim. Nó còn mở được cả hai đầu để dễ rửa.
+#HEARTPURSE_ENCNAME
+Heart Purse
+#HEARTPURSE_SHORTDESC
+Hình Thức Sinh Ra Công Năng
+#HEARTPURSE_LONGDESC
+Chiếc túi của một Gungeoneer sành điệu. Thêm một ô tim.
+#BULLETTIME_ENCNAME
+Bullet Time
+#BULLETTIME_SHORTDESC
+Né Cái Này Đi
+#BULLETTIME_LONGDESC
+Chiếc đồng hồ này mang sức mạnh huyền bí giúp người kích hoạt làm chậm thời gian.
+#DODGEROLLRELOAD_ENCNAME
+Easy Reload Bullets
+#DODGEROLLRELOAD_SHORTDESC
+Nạp Đạn Khi Lăn
+#DODGEROLLRELOAD_LONGDESC
+Những vỏ đạn thủ công này cực dễ thao tác. Dễ đến mức có thể nạp một viên ngay trong một cú lăn né thông thường.
+
+Đạn đảo chiều do Edwin chế tạo. Về già, ông chán cảnh nheo mắt xem đầu nào của viên đạn hướng lên.
+#CHARMHORN_ENCNAME
+Charm Horn
+#CHARMHORN_SHORTDESC
+Tiếng Gọi Nghĩa Vụ
+#CHARMHORN_LONGDESC
+Khi thổi, chiếc kèn này sẽ gọi những kẻ gần đó đến giúp bạn.
+
+Gundead có những hành vi mâu thuẫn lạ lùng. Ban đầu người ta tưởng chúng là cỗ máy giết chóc vô tâm, nhưng chúng từng bắt giữ vài kẻ xâm nhập vì mục đích không rõ. Hơn nữa, người ta còn phát hiện dấu vết của một tôn giáo thô sơ. Biết đâu một ngày nào đó có thể nói lý với chúng?
+#CIGS_ENCNAME
+Cigarettes
+#CIGS_SHORTDESC
+Có Hại Cho Sức Khỏe
+#CIGS_LONGDESC
+Có thể gây bệnh nặng, thậm chí tử vong. Nhưng chúng vẫn có sức hấp dẫn nhất định.
+#NAPALMSTRIKE_ENCNAME
+Napalm Strike
+#NAPALMSTRIKE_SHORTDESC
+Thơm Phức!
+#NAPALMSTRIKE_LONGDESC
+Đỉnh cao của yểm trợ không quân Gungeon.
+#TABLETECHBLANK_ENCNAME
+Table Tech Blanks
+#TABLETECHBLANK_SHORTDESC
+Lật Bàn Thanh Tịnh
+#TABLETECHBLANK_LONGDESC
+Kỹ thuật cổ xưa này sẽ kích hoạt một Blank khi bàn bị lật.
+
+Chương bốn của "Tabla Sutra". Bàn sạch thì đầu óc sáng. 
+#TABLETECHMONEY_ENCNAME
+Table Tech Money
+#TABLETECHMONEY_SHORTDESC
+Lật Bàn Thịnh Vượng
+#TABLETECHMONEY_LONGDESC
+Kỹ thuật cổ xưa này tạo ra tiền mỗi khi bàn bị lật, và lật luôn mọi chiếc bàn chưa lật trong phòng.
+
+Chương năm của "Tabla Sutra". Người nghèo bán bàn. Người giàu mua bàn. Bậc hiền triết lật bàn, chẳng màng của cải tầm thường trên đời. Nhờ vậy, ông thực sự giàu có.
+#TABLETECHRAGE_ENCNAME
+Table Tech Rage
+#TABLETECHRAGE_SHORTDESC
+Lật Bàn Nổi Giận
+#TABLETECHRAGE_LONGDESC
+Kỹ thuật cổ xưa này tăng sát thương trong chốc lát mỗi khi bàn bị lật.
+
+Chương hai của "Tabla Sutra". Khi bị lật, chiếc bàn có giận không? Có phẫn nộ không? Hãy thấu hiểu cảm giác ấy, và khi lật bàn, chính bạn sẽ bị lật.
+
+Nổi danh nhờ trận đấu giữa Bậc Thầy Lật Thuật đời thứ ba và một kẻ lật bàn vô danh.
+#TABLETECHROCKET_ENCNAME
+Table Tech Rocket
+#TABLETECHROCKET_SHORTDESC
+Bàn Cuối
+#TABLETECHROCKET_LONGDESC
+Kỹ thuật cổ xưa này khiến bàn bay vút như tên lửa khi bị lật.
+
+Chương cuối của "Tabla Sutra". Các trang sách cháy sém nặng, gần như không đọc được.
+#TABLETECHVISION_ENCNAME
+Table Tech Sight
+#TABLETECHVISION_SHORTDESC
+Lật Bàn Nhân Đôi
+#TABLETECHVISION_LONGDESC
+Kỹ thuật cổ xưa này tăng sức bắn của súng trong chốc lát mỗi khi bàn bị lật.
+
+Chương ba của "Tabla Sutra". Lật bàn là ta tốt lên. Ai hiểu bàn là hiểu chính mình.
+#TABLETECHSTUN_ENCNAME
+Table Tech Stun
+#TABLETECHSTUN_SHORTDESC
+Lật Bàn Trình Diễn
+#TABLETECHSTUN_LONGDESC
+Kỹ thuật cổ xưa này làm choáng kẻ địch trong chốc lát mỗi khi bàn bị lật.
+
+Chương một của "Tabla Sutra". Khi chiếc bàn được lật điêu luyện, quả là cảnh tượng tráng lệ! Ai chứng kiến cú lật của bậc thầy thật sự hẳn sẽ đứng sững, há hốc miệng.
+#CHAFF_ENCNAME
+Chaff Grenade
+#CHAFF_SHORTDESC
+Choáng Váng Lú Lẫn
+#CHAFF_LONGDESC
+Làm choáng mọi kẻ địch.
+
+Quả lựu đạn này chứa đầy những hạt nhỏ lấp lánh. Kẻ địch trong vùng nổ sẽ mê mẩn hoàn toàn một lúc. Được lính đặc nhiệm và các nghệ sĩ thiếu nhi ưa chuộng!
+#ICEBOMB_ENCNAME
+Ice Bomb
+#ICEBOMB_SHORTDESC
+Hạ Nhiệt Đi!
+#ICEBOMB_LONGDESC
+Làm đóng băng kẻ địch.
+#IRONCOIN_ENCNAME
+Iron Coin
+#IRONCOIN_SHORTDESC
+Valar Morgunis
+#IRONCOIN_LONGDESC
+Tiền công cho dịch vụ đã trả. Đồng xu bí ẩn này biến mất khi tung lên không trung.
+#COOLANT_ENCNAME
+Coolant Leak
+#COOLANT_SHORTDESC
+Đừng Quá Nhiệt!
+#COOLANT_LONGDESC
+Phun chất làm mát lỏng lên một vùng. Hữu ích để dập lửa hoặc nhiễm điện khu vực!
+#BEESJAR_ENCNAME
+Jar of Bees
+#BEESJAR_SHORTDESC
+Đau Điếng!
+#BEESJAR_LONGDESC
+Đàn ong này được huấn luyện kỹ để săn đạn của kẻ địch... và phá hủy chúng.
+#POISONVIALS_ENCNAME
+Poison Vial
+#POISONVIALS_SHORTDESC
+Chỉ Dùng Bên Ngoài
+#POISONVIALS_LONGDESC
+Tạo một vũng chất độc nhờn.
+
+Lấy trộm từ kho của các Phù thủy, chiếc lọ này chứa Tinh chất Poisbulon. Độc với cả Gundead lẫn Gungeoneer!
+#ESCAPEROPE_ENCNAME
+Escape Rope
+#ESCAPEROPE_SHORTDESC
+Dùng Ở Đâu Cũng Được!
+#ESCAPEROPE_LONGDESC
+Dùng để thoát khỏi một phòng bị phong tỏa. 
+
+Lại một dụng cụ chuẩn của nhà thám hiểm bị kém hữu dụng vì cấu trúc bí ẩn của Gungeon. Thay vì đưa bạn về mặt đất, sợi dây này chỉ giúp thoát khỏi một phòng. Nhưng đôi khi thế là đủ.
+#ESTUSFLASK_ENCNAME
+Old Knight's Flask
+#ESTUSFLASK_SHORTDESC
+Hồi Máu Mỗi Tầng
+#ESTUSFLASK_LONGDESC
+Hồi máu, và được nạp lại ở mỗi tầng.
+
+Từng được các Gunknight hùng mạnh mang theo, những bình này đã mờ đi theo năm tháng. Có người nói chúng gắn liền với sức mạnh của Khẩu Súng.
+#GRAPPLINGHOOK_ENCNAME
+Grappling Hook
+#GRAPPLINGHOOK_SHORTDESC
+Di Chuyển Thần Tốc
+#GRAPPLINGHOOK_LONGDESC
+Cách nhanh để di chuyển, hoặc kéo vật phẩm về phía bạn. Có thể làm choáng một số kẻ địch trong chốc lát!
+
+Đây là loại móc leo có thể bắn đi. Có người gọi là Shoothook.
+#PORTABLETURRET_ENCNAME
+Portable Turret
+#PORTABLETURRET_SHORTDESC
+Cần Tự Lắp Ráp
+#PORTABLETURRET_LONGDESC
+Bắn kẻ địch trong một thời gian ngắn.
+
+Tháp pháo di động này thật ra là con búp bê thường tặng cho Gundead nhỏ. Nó bắn mọi thứ ở gần, và được cho là giúp rèn thói quen tốt.
+#AMMOBELT_ENCNAME
+Ammo Belt
+#AMMOBELT_SHORTDESC
+Tăng Sức Chứa Đạn!
+#AMMOBELT_LONGDESC
+Tăng sức chứa đạn.
+#AMULETOFTHEPITLORD_ENCNAME
+Amulet of the Pit Lord
+#AMULETOFTHEPITLORD_SHORTDESC
+Không Sát Thương Khi Rơi
+#AMULETOFTHEPITLORD_LONGDESC
+Chặn mọi sát thương khi rơi.
+
+Dù giỏi đến đâu, nhà thám hiểm nào cũng mắc sai lầm. Rơi xuống hố có lẽ là ví dụ bực nhất. Bùa này là giao kèo với Pit Lord, hóa thân của vực sâu. 
+#BACKPACK_ENCNAME
+Backpack
+#BACKPACK_SHORTDESC
+Tăng Sức Chứa Vật Phẩm!
+#BACKPACK_LONGDESC
+Backpack cho bạn dùng thêm một vật phẩm chủ động. Hữu ích nhưng cồng kềnh.
+#BALLISTICBOOTS_ENCNAME
+Ballistic Boots
+#BALLISTICBOOTS_SHORTDESC
+Nhanh Hơn Viên Đạn
+#BALLISTICBOOTS_LONGDESC
+Tăng tốc độ di chuyển.
+
+Khi cố làm đôi giày bắn ra đạn, pháp sư Alben Smallbore đã vô tình tạo ra thứ này. Mỗi bước chân như bị bắn ra từ khẩu đại bác!
+#BIONICLEG_ENCNAME
+Bionic Leg
+#BIONICLEG_SHORTDESC
+Máy Nhiều Hơn Người
+#BIONICLEG_LONGDESC
+Tăng tốc độ di chuyển.
+#BLOODYEYE_ENCNAME
+Bloody Eye
+#BLOODYEYE_SHORTDESC
+Đạn Địch Chậm Hơn
+#BLOODYEYE_LONGDESC
+Làm chậm đạn của kẻ địch.
+
+Chất gây say này cho người dùng tầm nhìn làm chậm tốc độ đạn của kẻ địch. Gun Cultist dùng nó trong nghi lễ hắc ám, mong được Order of the True Gun ban phước.
+#GUNKNIGHTGREAVES_ENCNAME
+Gunknight Greaves
+#GUNKNIGHTGREAVES_SHORTDESC
+Giáp Mỗi Tầng
+#GUNKNIGHTGREAVES_LONGDESC
+Giáp ống chân của Aimless Knight, Cormorant.
+
+Aimless Knight đến Gungeon như một thử thách xuất phát từ tò mò hơn là hối tiếc. Dù tài giỏi, điều đó khiến thất bại là không thể tránh.
+#GUNKNIGHTARMOR_ENCNAME
+Gunknight Armor
+#GUNKNIGHTARMOR_SHORTDESC
+Giáp Mỗi Tầng
+#GUNKNIGHTARMOR_LONGDESC
+Giáp ngực của Aimless Knight, Cormorant.
+
+Hạ gục Gundead dễ dàng, hiệp sĩ trở nên tự mãn. Sâu trong Hollow, sự tập trung suy yếu và ông chịu một vết thương chí mạng. 
+#GUNKNIGHTGAUNTLET_ENCNAME
+Gunknight Gauntlet
+#GUNKNIGHTGAUNTLET_SHORTDESC
+Giáp Mỗi Tầng
+#GUNKNIGHTGAUNTLET_LONGDESC
+Găng tay của Aimless Knight, Cormorant.
+
+Dù Aimless Knight chưa bao giờ phải nạp đạn, tài năng phi thường của ông vẫn không đủ để đánh bại con quái nằm dưới đáy Gungeon.
+#GUNKNIGHTHELMET_ENCNAME
+Gunknight Helmet
+#GUNKNIGHTHELMET_SHORTDESC
+Giáp Mỗi Tầng
+#GUNKNIGHTHELMET_LONGDESC
+Mũ giáp của Aimless Knight, Cormorant.
+
+Đến Forge vĩ đại, Cormorant tháo mũ giáp đặt xuống sàn. Khi nhận ra sai lầm và quay lại lấy, mũ đã biến mất, chỉ còn lại một mẩu giấy nhắn.
+#CARTOGRAPHERSRING_ENCNAME
+Cartographer's Ring
+#CARTOGRAPHERSRING_SHORTDESC
+Vài Tầng Trông Quen Quen
+#CARTOGRAPHERSRING_LONGDESC
+Thỉnh thoảng hé lộ cả tầng.
+
+Gungeon không thể vẽ bản đồ, nhưng xưa không phải vậy. Người ta kể thời trẻ, nhà vẽ bản đồ vĩ đại Woban đã vẽ bốn tấm bản đồ lớn, mỗi tấm cho một tầng của Gungeon. Khi làm tấm thứ năm và cuối cùng, các bức tường bỗng dịch chuyển kỳ lạ; chúng vẫn làm thế đến ngày nay.
+#COGOFBATTLE_ENCNAME
+Cog Of Battle
+#COGOFBATTLE_SHORTDESC
+Nạp Đạn Chủ Động
+#COGOFBATTLE_LONGDESC
+Cho phép nạp đạn chủ động.
+#CROWNOFTHECOINKING_ENCNAME
+Coin Crown
+#CROWNOFTHECOINKING_SHORTDESC
+Chơi Hay, Có Tiền
+#CROWNOFTHECOINKING_LONGDESC
+Di vật từ trước thời Gungeon.
+#GUNSOUL_ENCNAME
+Gun Soul
+#GUNSOUL_SHORTDESC
+BẠN ĐÃ BỊ ĐÁNH BẠI
+#GUNSOUL_LONGDESC
+Cho cơ hội thứ hai khi chết.
+
+Một mảnh linh hồn của một Gungeoneer huyền thoại. Dù họ có thể đã thất bại trong hành trình, linh hồn vẫn tỏa ra luồng khí khích lệ.
+#GUNSOULRECOVERED_SHORTDESC
+Bạn đã thu hồi 
+#EYEPATCH_ENCNAME
+Eyepatch
+#EYEPATCH_SHORTDESC
+Đánh Mạnh Hơn, Ít Trúng Hơn
+#EYEPATCH_LONGDESC
+Tăng sát thương đổi lại độ chính xác.
+
+Những chữ rune khắc trên da của miếng bịt mắt này là giao kèo với Kaliber, nữ thần súng đáng kính. Đổi lại thị giác chiều sâu, bà sẽ ban phước cho từng viên đạn bắn ra.
+#GUNDROMEDASTRAIN_ENCNAME
+Gundromeda Strain
+#GUNDROMEDASTRAIN_SHORTDESC
+Mọi Kẻ Địch Yếu Hơn!
+#GUNDROMEDASTRAIN_LONGDESC
+Giảm máu của kẻ địch.
+
+Bệnh lây nhanh trong đám Gundead, vì chúng ngủ chen chúc trong băng đạn.
+#BLUEPRINT_ENCNAME
+Gungeon Blueprint
+#BLUEPRINT_SHORTDESC
+Tự Cập Nhật Ngẫu Nhiên
+#BLUEPRINT_LONGDESC
+Hé lộ mọi phòng ở mọi tầng.
+
+Tác phẩm vĩ đại và cuối cùng của nhà vẽ bản đồ Woban. Tức giận vì Gungeon thích nghi với công trình trước của mình, Woban dành cả đời cho nghệ thuật vẽ bản đồ. Gần lúc lâm chung, ông trở lại Gungeon để tạo vật phẩm cuối cùng: Gungeon Blueprint.
+#MAP_ENCNAME
+Map
+#MAP_SHORTDESC
+Đã Lộ Diện Tầng
+#MAP_LONGDESC
+Bản đồ cách bố trí hiện tại của một tầng trong Gungeon. 
+
+Nhanh chóng lỗi thời.
+#HEARTSYNTHESIZER_ENCNAME
+Heart Synthesizer
+#HEARTSYNTHESIZER_SHORTDESC
+Chơi Hay, Có Tim
+#HEARTSYNTHESIZER_LONGDESC
+Thêm cơ hội rớt tim khi dọn sạch phòng.
+#HEAVYBULLETS_ENCNAME
+Heavy Bullets
+#HEAVYBULLETS_SHORTDESC
+Bịch!
+#HEAVYBULLETS_LONGDESC
+Tăng sát thương đổi lại tốc độ đạn.
+
+Những viên đạn nhiều mặt này lấp lánh các màu chưa từng thấy ở sâu trong Gungeon.
+#HIPHOLSTER_ENCNAME
+Hip Holster
+#HIPHOLSTER_SHORTDESC
+Rút Súng Nhanh
+#HIPHOLSTER_LONGDESC
+Bắn một viên đạn khi nạp đạn.
+#HONEYCOMB_ENCNAME
+Honeycomb
+#HONEYCOMB_SHORTDESC
+Ong Sẵn Sàng
+#HONEYCOMB_LONGDESC
+Tổ ong này gắn kết với người dùng, thả ong bảo vệ tổ khi bị thương.
+#ICECUBE_ENCNAME
+Ice Cube
+#ICECUBE_SHORTDESC
+Vật Phẩm Hồi Khi Đang Dùng
+#ICECUBE_LONGDESC
+Vật phẩm chủ động bắt đầu hồi chiêu sớm hơn và hồi nhanh hơn.
+
+Hầu hết vật phẩm trong Gungeon quá nhiệt trong chốc lát khi dùng. Viên đá này rất hợp để làm mát chúng!
+#LICHYTRIGGERFINGER_ENCNAME
+Lichy Trigger Finger
+#LICHYTRIGGERFINGER_SHORTDESC
+Tăng Tốc Độ Bắn
+#LICHYTRIGGERFINGER_LONGDESC
+Xương ngón tay của một lich cổ đại giỏi nghệ thuật bắn súng. Tiếc là xương này không phải phylactery của lich.
+#MASTEROFUNLOCKING_ENCNAME
+Master of Unlocking
+#MASTEROFUNLOCKING_SHORTDESC
+Chơi Hay, Có Chìa
+#MASTEROFUNLOCKING_LONGDESC
+Tăng cơ hội nhận chìa khóa khi dọn sạch phòng.
+#METRONOME_ENCNAME
+Metronome
+#METRONOME_SHORTDESC
+Càng Lúc Càng Hay
+#METRONOME_LONGDESC
+Cải thiện súng đang cầm sau mỗi lần hạ liên tiếp. Bị thương hoặc đổi súng sẽ đưa phần thưởng về không.
+#GHOSTBULLETS_ENCNAME
+Ghost Bullets
+#GHOSTBULLETS_SHORTDESC
+Bắn Xuyên Qua
+#GHOSTBULLETS_LONGDESC
+Mọi viên đạn đều xuyên thấu.
+#MAGICSWEET_ENCNAME
+Magic Sweet
+#MAGICSWEET_SHORTDESC
+Chỉ Số Miễn Phí
+#MAGICSWEET_LONGDESC
+Tăng máu, tốc độ di chuyển và sát thương.
+
+Món kẹo này ban đầu được tạo làm phần thưởng cho các trò chơi kỹ năng của Winchester.
+#NIMBLEFINGERS_ENCNAME
+Oiled Cylinder
+#NIMBLEFINGERS_SHORTDESC
+Nạp Đạn Nhanh Hơn
+#NIMBLEFINGERS_LONGDESC
+Tăng tốc độ nạp đạn của súng.
+#ALPHABULLET_ENCNAME
+Alpha Bullet
+#ALPHABULLET_SHORTDESC
+Nhất!
+#ALPHABULLET_LONGDESC
+Tăng sát thương của viên đạn đầu tiên trong băng.
+
+Một trong cặp đạn cổ vật do con gái Edwin rèn trong bài thi xuất sư của cô.
+#OMEGABULLET_ENCNAME
+Omega Bullets
+#OMEGABULLET_SHORTDESC
+Chót!
+#OMEGABULLET_LONGDESC
+Tăng sát thương của viên đạn cuối cùng trong băng.
+
+Một trong cặp đạn cổ vật do con gái Edwin rèn trong bài thi xuất sư của cô.
+#BADGE_ENCNAME
+Badge
+#BADGE_SHORTDESC
+Đúng Quy Định
+#BADGE_LONGDESC
+Huy hiệu cảnh sát. Của viên cảnh sát đang trực ở đồn Gungeon.
+
+Trông đã sờn nhiều. Chủ nhân huy hiệu này chắc sắp nghỉ hưu.
+#BETTERBULLET_ENCNAME
++1 Bullets
+#BETTERBULLET_SHORTDESC
++1 Cho Đạn
+#BETTERBULLET_LONGDESC
+Đạn tuyệt tác.
+
+Các nghiên cứu bình duyệt cho thấy những viên đạn này tốt hơn đạn thường đúng 1 điểm.
+#BRACELETRED_ENCNAME
+Ruby Bracelet
+#BRACELETRED_SHORTDESC
+Súng Ném Phát Nổ
+#BRACELETRED_LONGDESC
+Mọi khẩu súng ném khi đeo vòng này sẽ phát nổ!
+#BRACELETGREEN_ENCNAME
+Emerald Bracelet
+#BRACELETGREEN_SHORTDESC
+Súng Ném Quay Về
+#BRACELETGREEN_LONGDESC
+Những viên ngọc lục bảo trong vòng này cực kỳ ghen tuông. Chúng buộc mọi khẩu súng bị ném phải quay về, để không bàn tay nào khác được cầm.
+#RINGOFMISERLYPROTECTION_ENCNAME
+Ring of Miserly Protection
+#RINGOFMISERLYPROTECTION_SHORTDESC
+Giúp Người Biết Chi Tiêu
+#RINGOFMISERLYPROTECTION_LONGDESC
+Tăng mạnh máu. Mua bất cứ thứ gì sẽ làm vỡ chiếc nhẫn.
+
+Trước khi mở cửa hàng, Shopkeep là kẻ hám lợi và keo kiệt. Ông vẫn cẩn thận mọi khoản chi, nhưng nhờ chủ nghĩa tư bản đã gột sạch cảm xúc tiêu cực.
+#ROCKETPOWEREDBULLETS_ENCNAME
+Rocket-Powered Bullets
+#ROCKETPOWEREDBULLETS_SHORTDESC
+Đạn Nhanh Hơn
+#ROCKETPOWEREDBULLETS_LONGDESC
+Tăng tốc độ và sức mạnh đạn.
+
+Nổi tiếng thiếu kiên nhẫn, Cadence chán chờ đạn bay tới mục tiêu. Cô chế ra những tên lửa tí hon này để mỗi phát bắn thêm tốc độ.
+#ROLLINGEYE_ENCNAME
+Rolling Eye
+#ROLLINGEYE_SHORTDESC
+Trả Lại Cho Ngươi
+#ROLLINGEYE_LONGDESC
+Lăn qua đạn sẽ bật chúng về phía chủ nhân.
+
+Dù có nhiều thiếu sót, Ser Manuel là một trong những người lăn né giỏi nhất từng bước vào đại sảnh Gungeon. Con mắt này gần như hoàn toàn cấu thành từ Dodgicite, vật liệu hiếm phản ứng kỳ lạ khi gần đạn.
+#SCOPE_ENCNAME
+Scope
+#SCOPE_SHORTDESC
+Ngắm Vững
+#SCOPE_LONGDESC
+Ống ngắm tiêu chuẩn. Tăng độ chính xác!
+#SHELLETONKEY_ENCNAME
+Shelleton Key
+#SHELLETONKEY_SHORTDESC
+Ổ Khóa Đã Chết Với Bạn
+#SHELLETONKEY_LONGDESC
+Mở mọi ổ khóa. Không bao giờ bị tiêu hao.
+
+Công cụ tối thượng trong kho vũ khí của Phòng Thu Mua Gungeon.
+#CLONE_ENCNAME
+Clone
+#CLONE_SHORTDESC
+Tôi Mới Là Thật
+#CLONE_LONGDESC
+Thêm một mạng.
+
+Lời đáp khó chịu cho sự thật khó chịu. Bản sao này có thể thay thế một Gungeoneer khi họ chết, gần như không mất ký ức. 
+#ARMORSYNTH_ENCNAME
+Armor Synthesizer
+#ARMORSYNTH_SHORTDESC
+Chơi Hay, Có Giáp
+#ARMORSYNTH_LONGDESC
+Thỉnh thoảng tạo ra giáp. Kém hiệu quả hơn nếu bị rối loạn.
+#TWEEZERS_ENCNAME
+Ammo Synthesizer
+#TWEEZERS_SHORTDESC
+Có Cơ Hội Rớt Đạn Khi Hạ Địch
+#TWEEZERS_LONGDESC
+Tái chế đạn đã dùng từ những Gundead đã gục.
+#SHOTGUNCOLA_ENCNAME
+Shotga Cola
+#SHOTGUNCOLA_SHORTDESC
+Tăng Tốc
+#SHOTGUNCOLA_LONGDESC
+Nhiều caffeine, nhớ giữ lại cái nắp.
+#SHOTGUNCOFFEE_ENCNAME
+Shotgun Coffee
+#SHOTGUNCOFFEE_SHORTDESC
+Tăng Tốc
+#SHOTGUNCOFFEE_LONGDESC
+Nhiều caffeine, thoang thoảng thuốc súng. Đừng uống quá 99 tách.
+#MONSTERBALL_ENCNAME
+Monster Ball
+#MONSTERBALL_SHORTDESC
+Tỉ Lệ Bắt 100%
+#MONSTERBALL_LONGDESC
+Bắt kẻ địch và làm chúng bị mê hoặc khi thả ra.
+
+Những nhà huấn luyện quái vật thời cổ từng dùng những quả bóng này để thuần hóa cư dân Gungeon.
+
+Theo truyền thuyết địa phương, Emmitt Calx từng ném một quả vào Beholster. Không ăn thua. Nhưng nó khiến con quái phải chớp mắt, giúp Calx trốn thoát.
+#MONSTERBLOOD_ENCNAME
+Monster Blood
+#MONSTERBLOOD_SHORTDESC
+Vặn Để Mở
+#MONSTERBLOOD_LONGDESC
+Tiết ra chất nhớt chết người khi bị thương.
+
+Ống này chứa mẫu máu quái vật nguy hiểm, do Médecins Sans Diplôme thu thập để nghiên cứu.
+#UTILITYBELT_ENCNAME
+Utility Belt
+#UTILITYBELT_SHORTDESC
+Tăng Mọi Sức Chứa!
+#UTILITYBELT_LONGDESC
+Mang thêm một vật phẩm và nhiều đạn hơn.
+#ZSHIRT_ENCNAME
+Ballot
+#ZSHIRT_SHORTDESC
+Phiếu Tín Nhiệm!
+#ZSHIRT_LONGDESC
+Lá phiếu này là bằng chứng đã tham gia tiến trình dân chủ.
+
+Nhắn nhủ: Đi bầu là ngầu, ai nói gì thì nói!
+#ANTIBODY_ENCNAME
+Antibody
+#ANTIBODY_SHORTDESC
+Hồi Máu
+#ANTIBODY_LONGDESC
+Có cơ hội tăng lượng máu hồi nhận được.
+
+Một liệu pháp thử nghiệm do đơn vị y tế của Gungeon thực hiện. 
+#SUNGLASSES_ENCNAME
+Sunglasses
+#SUNGLASSES_SHORTDESC
+Tương Lai Sáng Lạn
+#SUNGLASSES_LONGDESC
+Làm chậm thời gian khi có vụ nổ. Tăng sức né khi có vụ nổ.
+
+Cặp kính này thuộc về một Gungeoneer cực ngầu. Anh đeo chúng rất chậm. Có người nói anh vẫn đang đeo.
+#ANICESMILE_ENCNAME
+Disarming Personality
+#ANICESMILE_SHORTDESC
+Cho Bạn Hả?
+#ANICESMILE_LONGDESC
+Giảm giá ở cửa hàng.
+
+Pilot có thể nói chuyện để dấn thân vào hầu như mọi thứ, thường là các cuộc đấu súng.
+#HIDDENCOMPARTMENT_ENCNAME
+Hidden Compartment
+#HIDDENCOMPARTMENT_SHORTDESC
+Thêm Chỗ Chứa
+#HIDDENCOMPARTMENT_LONGDESC
+Tăng sức chứa vật phẩm chủ động và lượng đạn tối đa.
+
+Từ khi bị Hegemony bắt quả tang vài món hàng đáng ngờ, Pilot chuyển sang những cách cất giấu kín đáo hơn.
+#SHADOWBULLETS_ENCNAME
+Shadow Bullets
+#SHADOWBULLETS_SHORTDESC
+Bắn Đôi
+#SHADOWBULLETS_LONGDESC
+Bắn thêm đạn.
+
+Những viên đạn bóng tối này ẩn trong bóng của các viên đạn khác, chờ thời điểm thích hợp để ra tay.
+#HOMINGBULLETS_ENCNAME
+Homing Bullets
+#HOMINGBULLETS_SHORTDESC
+Bắn Rồi Quên
+#HOMINGBULLETS_LONGDESC
+Do Grey Mauser phát minh đầu tiên để gian lận trong một trò chơi của Winchester. Dù Winchester cuối cùng đã nhận ra và làm lại mục tiêu trông thân thiện, những viên đạn này vẫn cực kỳ hữu dụng.
+#NUKESTRIKE_ENCNAME
+Big Boy
+#NUKESTRIKE_SHORTDESC
+Đốt Cháy Thế Giới
+#NUKESTRIKE_LONGDESC
+Vũ khí hạt nhân bị Hiệp Định Đình Chiến Liên Sao lần Ba cấm, nhưng nhiều phần của Gungeon có trước khi hiệp định được ký, nên về mặt pháp lý hơi mơ hồ.
+#AIRSTRIKE_ENCNAME
+Air Strike
+#AIRSTRIKE_SHORTDESC
+Vượt Trội!
+#AIRSTRIKE_LONGDESC
+Kích hoạt chuỗi đòn tên lửa.
+
+Chỉ những phi công liều nhất mới bay đủ thấp để vào Gungeon.
+#MAGICSCROLL_ENCNAME
+Scroll of Wonder
+#MAGICSCROLL_SHORTDESC
+Kỳ Diệuuu!
+#MAGICSCROLL_LONGDESC
+Một phép biến đổi với sức mạnh phi thường.
+
+Pháp sư Alben Smallbore cho rằng phép càng nhiều sức mạnh thì càng khó biết kết quả. Phép này cực kỳ mạnh.
+#COOPPASSIVE_ENCNAME
+Number 2
+#COOPPASSIVE_SHORTDESC
+Hết Làm Phụ
+#COOPPASSIVE_LONGDESC
+Tăng chỉ số khi chơi một mình.
+
+Nhân vật chính chết rồi, đến lúc tỏa sáng!
+#POISONSHOT_ENCNAME
+Irradiated Lead
+#POISONSHOT_SHORTDESC
+Đạn Độc
+#POISONSHOT_LONGDESC
+Những viên chì nhiễm phóng xạ này có cơ hội đầu độc mục tiêu chúng chạm vào.
+
+Món ưa thích của Resourceful Rat.
+#HAZMAT_ENCNAME
+Hazmat Suit
+#HAZMAT_SHORTDESC
+Quy Trình An Toàn
+#HAZMAT_LONGDESC
+Miễn nhiễm lửa, độc và điện.
+
+Không gì lọt qua bộ đồ này, ngoại trừ đạn.
+#GASMASK_ENCNAME
+Gas Mask
+#GASMASK_SHORTDESC
+Hít Thở Sâu
+#GASMASK_LONGDESC
+Chặn sát thương độc.
+
+Một trang bị hữu ích, dù đáng sợ. Một cỡ vừa mọi người!
+#RINGOFFIRERESISTANCE_ENCNAME
+Ring of Fire Resistance
+#RINGOFFIRERESISTANCE_SHORTDESC
+Không Bỏng
+#RINGOFFIRERESISTANCE_LONGDESC
+Chặn sát thương từ lửa.
+
+Chiếc nhẫn do chính người thợ súng huyền thoại đeo. Về sau Edwin không cần nữa, nhưng nó từng không thể thiếu trong những năm đầu ở Forge. Cuối cùng nó truyền cho con gái cả của ông.
+#RINGOFLIGHTNINGRESISTANCE_ENCNAME
+Ring of Lightning Resistance
+#RINGOFLIGHTNINGRESISTANCE_SHORTDESC
+Nối Đất
+#RINGOFLIGHTNINGRESISTANCE_LONGDESC
+Chặn sát thương từ điện.
+
+Chiếc nhẫn do Alistair, the Thunderbolt đeo ban đầu. Viên đá quý gắn trên vòng vàng nứt đôi ở giữa.
+#RINGOFGIANTSTRENGTH_ENCNAME
+Ring of Giant Strength
+#RINGOFGIANTSTRENGTH_SHORTDESC
+Ném mạnh hơn
+#RINGOFGIANTSTRENGTH_LONGDESC
+Tăng sát thương vũ khí ném.
+
+Chiếc nhẫn này ban cho sức mạnh thể chất phi thường. Tiếc là ở Gungeon, sức mạnh cơ bắp chẳng có mấy tác dụng.
+#SUPERHOT_ENCNAME
+Đồng hồ Super Hot
+#SUPERHOT_SHORTDESC
+Siiiiêu
+#SUPERHOT_LONGDESC
+Thời gian chỉ chạy khi bạn chạy.
+
+Chiếc đồng hồ này nóng bỏng tay.
+#TASERBULLETS_ENCNAME
+Đạn Sốc
+#TASERBULLETS_SHORTDESC
+Nhiễm điện!
+#TASERBULLETS_LONGDESC
+Nối các viên đạn bằng sét lan truyền.
+
+Vũ khí đặc trưng của Alistair, Tia Sét. Lần thứ hai xuống Gungeon, Tia Sét từng nói: "Sét không đánh hai lần cùng chỗ." Ông ấy nói không sai.
+#SECRETOFTHEOOZE_ENCNAME
+Giày Bọ
+#SECRETOFTHEOOZE_SHORTDESC
+Ớn quá!
+#SECRETOFTHEOOZE_LONGDESC
+Tạo độc khi lăn né, đồng thời miễn nhiễm độc.
+#CARDBOARDBOX_ENCNAME
+Hộp
+#CARDBOARDBOX_SHORTDESC
+Chỉ Là Cái Hộp
+#CARDBOARDBOX_LONGDESC
+Đỉnh cao của công nghệ tàng hình.
+
+Chẳng ai tinh mắt đến mức nhìn thủng một mẹo công phu thế này.
+#DEMONFACE
+Mặt Quỷ
+#SHRINE_YV_ENCNAME
+Pop
+#SHRINE_YV_SHORTDESC
+Đạn Từ Hư Không
+#SHRINE_CLEANSE_ENCNAME
+Được Thanh Tẩy
+#SHRINE_CLEANSE_SHORTDESC
+Tinh Thần Nhẹ Nhõm Hơn.
+#SHRINE_HERO_ENCNAME
+Dưới Bóng Vĩ Nhân
+#SHRINE_HERO_SHORTDESC
+Bị nguyền
+#SHRINE_AMMO_ENCNAME
+Giao Kèo Với Quỷ
+#SHRINE_AMMO_SHORTDESC
+Bóng Tối Dày Thêm
+#SHRINE_ANGEL_ENCNAME
+Hiến Tế Được Chấp Nhận
+#SHRINE_ANGEL_SHORTDESC
+Mạnh Hơn
+#SHRINE_PEACE_ENCNAME
+Bình Yên
+#SHRINE_PEACE_SHORTDESC
+Sống Để Bắn Ngày Mai
+#SHRINE_DICE_ENCNAME
+Gieo Xúc Xắc
+#SHRINE_DICE_SHORTDESC
+Có Chuyện Xảy Ra
+#SHRINE_DICE_BAD_HEALTH
+Đau Đớn
+#SHRINE_DICE_BAD_HEALTHSLOT
+Suy Nhược
+#SHRINE_DICE_BAD_MONEY
+Bị Cướp
+#SHRINE_DICE_BAD_GUN
+Bị Tước Súng
+#SHRINE_DICE_BAD_AMMOCAP
+Giới Hạn
+#SHRINE_DICE_BAD_BLANK
+Hết Blank
+#SHRINE_DICE_BAD_CURSE
+Bị nguyền
+#SHRINE_DICE_BAD_RELOAD
+Run Tay
+#SHRINE_DICE_BAD_FAIL
+Vô Giá
+#SHRINE_DICE_GOOD_HEALTH
+Hồi Phục
+#SHRINE_DICE_GOOD_HEALTHSLOT
+Được Củng Cố
+#SHRINE_DICE_GOOD_MOVESPEED
+Tăng Tốc
+#SHRINE_DICE_GOOD_MONEY
+Được Trả Tiền
+#SHRINE_DICE_GOOD_ARMOR
+Có Khiên
+#SHRINE_DICE_GOOD_CURSE
+Được Tẩy Rửa
+#SHRINE_DICE_GOOD_CHEST
+Quà
+#SHRINE_DICE_GOOD_AMMO
+Đã Nạp Đạn
+#SHRINE_DICE_GOOD_BLANK
+Có Blank
+//depricated
+//#SHRINE_BLANK_ENCNAME
+//Offering Accepted
+//#SHRINE_BLANK_SHORTDESC
+//Empty and Clean
+#JUNK_ENCNAME
+Đồ Bỏ
+#JUNK_SHORTDESC
+Lần Sau Dùng Chìa Khóa
+Bạn Mong Đợi Gì?
+#JUNK_LONGDESC
+Chỉ là đồ bỏ đi.
+#JUNKTRUTH_ENCNAME
+Dối Trá
+#JUNKTRUTH_SHORTDESC
+Lần Sau Nói Thật
+#JUNKTRUTH_LONGDESC
+Chỉ là đồ bỏ đi.
+
+Nhưng bạn thấy áy náy về món đồ bỏ này.
+#COLD45_ENCNAME
+Cold 45
+#COLD45_SHORTDESC
+Hàng Đặc Biệt Đêm Thứ Bảy
+#COLD45_LONGDESC
+Làm đóng băng kẻ địch.
+
+Khẩu súng này được gia công ngoài, và nhờ một lỗi đánh máy mà tốt hơn mong đợi.
+#TUTORIALHELM_ENCNAME
+Mũ Giáp Hiệp Sĩ Già
+#TUTORIALHELM_SHORTDESC
+Bảo Vệ Tri Thức
+#TUTORIALHELM_LONGDESC
+Một chiếc mũ chắc chắn, tuy khiêm tốn. Từng được một hiệp sĩ đầu to bất thường đội.
+#TUTORIALSHIELD_ENCNAME
+Khiên Hiệp Sĩ Già
+#TUTORIALSHIELD_SHORTDESC
+Nặng Trĩu Kinh Nghiệm
+#TUTORIALSHIELD_LONGDESC
+Khiên của Ser Manuel, khắc huy hiệu dòng họ ông, Chén Tri Thức.
+
+Mặt sau có sơ đồ chỉ cách đeo khiên và khi nào nên giơ lên. Gần như không hề mòn.
+#BLANK_ENCNAME
+Blank
+#BLANK_SHORTDESC
+Xua Đạn
+#BLANK_LONGDESC
+Xóa mọi đạn của kẻ địch trong phòng. Đẩy lùi kẻ địch và gây một ít sát thương.
+#ICE_BREAKERS_GUN_ENCNAME
+Ice Breaker
+#ICE_BREAKERS_GUN_SHORTDESC
+Đừng Bao Giờ Buông
+#ICE_BREAKERS_GUN_LONGDESC
+Luân phiên giữa luồng băng giá và đạn nổ.
+
+Ice Breaker do Edwin, thợ súng huyền thoại, thiết kế. Khẩu súng duy nhất gộp công nghệ đóng băng và đập vỡ vào một gói tiện lợi!
+#ICE_OGRE_HEAD_ENCNAME
+Đầu Ogre Băng
+#ICE_OGRE_HEAD_SHORTDESC
+Vai Lạnh Như Băng
+#ICE_OGRE_HEAD_LONGDESC
+Làm đóng băng kẻ địch.
+
+Đầu Ogre Băng vẫn thở ra hơi lạnh buốt. Món ưa thích của nhà thám hiểm Frifle.
+#HANDCROSSBOW_ENCNAME
+Nỏ Cổ Tay
+#HANDCROSSBOW_SHORTDESC
+Tiện Tay!
+#HANDCROSSBOW_LONGDESC
+Một chiếc nỏ cầm tay bằng gỗ thô sơ. Skullet ở Hollow thường dùng.
+#TWINENERGYGUN_ENCNAME
+Helix
+#TWINENERGYGUN_SHORTDESC
+Cắt Ghép Tứ Tung
+#TWINENERGYGUN_LONGDESC
+Bắn ra hai đạn dạng sóng.
+
+Lấy cảm hứng từ khoa học thật, Helix cực hữu dụng để trúng hai thứ cùng lúc, miễn là chúng cách nhau đúng một khoảng.
+#FUTUREASSAULT_ENCNAME
+Chromesteel Assault Rifle
+#FUTUREASSAULT_SHORTDESC
+Heavy Metal
+#FUTUREASSAULT_LONGDESC
+Chromesteel Assault Rifle từng là tuyến phòng thủ cuối cùng chống lại cuộc xâm lăng nhầy nhụa của Blobulonian. Dù vũ khí mạnh thế nào, số đông vẫn thắng.
+#DISTORTIONLAUNCHER_ENCNAME
+Particulator
+#DISTORTIONLAUNCHER_SHORTDESC
+Vật Chất Lạ
+#DISTORTIONLAUNCHER_LONGDESC
+Loạt hạt lạ đầu tiên kích hoạt thêm các phát bắn tự dẫn.
+
+Vũ khí từ tương lai. Biết đâu một Gungeoneer ở tương lai xa đã thành công và mang khẩu súng này về?
+
+Gunesis 1:1
+Thuở ban đầu, Gungeon vô hình và trống rỗng, và những viên đạn bay lượn trên mặt vực sâu. 
+#GILDEDHYDRA_ENCNAME
+Gilded Hydra
+#GILDEDHYDRA_SHORTDESC
+Đầu Lên!
+#GILDEDHYDRA_LONGDESC
+Tăng sức chứa băng đạn khi bị thương.
+
+Gilded Hydra là khẩu shotgun kiệt tác do Edwin, thợ súng huyền thoại, chế tạo. Sức chứa của nó tăng mỗi khi chủ nhân bị thương.
+
+Revolvations 2:1
+Đây là lời của Kaliber, đấng nắm bảy khẩu súng lục trong tay và bước giữa sáu buồng đạn đã nạp. Khi Khẩu Súng được rút về phía trái tim kẻ hòa bình, khi các buồng đạn đã trống và vỏ đạn đã cạn, Kẻ Bị Jam Cuối Cùng sẽ thăng thiên để phong ấn Breach mãi mãi.
+#SST_ENCNAME
+Super Space Turtle
+#SST_SHORTDESC
+Anh Hùng Từ Vũ Trụ
+#SST_LONGDESC
+Vũ khí tí hon này từng được Super Space Turtle lừng danh, người hùng từ ngoài các vì sao, sử dụng. Bàn tay người thường khó cầm, nhưng nó vẫn bắn như súng bình thường.
+
+Dùng tốt nhất trong tay Super Space Turtle, dù họ đang ở đâu.
+#RAIDENORBITAL_ENCNAME
+Bạn Không Gian
+#RAIDENORBITAL_SHORTDESC
+Người Bạn Từ Không Gian
+#RAIDENORBITAL_LONGDESC
+Đồng hành. Bắn vào kẻ địch.
+
+Con tàu nhỏ xíu này do một nhà du hành vũ trụ tí hon anh dũng cầm lái. Có lẽ họ có một quá khứ tí hon đầy những nuối tiếc tí hon?
+#R22_ENCNAME
+R2G2
+#R22_SHORTDESC
+Robot Gunmech
+#R22_LONGDESC
+Đồng hành. Bắn vào kẻ địch.
+
+Con robot này ban đầu phục vụ đồ uống cho Gundead lang thang trong các chambers.
+#OWL_ENCNAME
+Cú
+#OWL_SHORTDESC
+Hú Và Hơn Thế
+#OWL_LONGDESC
+Đồng hành. Thỉnh thoảng Blank đạn của kẻ địch.
+
+Chú cú gan dạ này theo bạn, vuốt nắm chặt một nắm Blank.
+#CATERPILLAR_ENCNAME
+Sâu Đói
+#CATERPILLAR_SHORTDESC
+Ăn Tim
+#CATERPILLAR_LONGDESC
+Có một con sâu đang theo bạn.
+
+Có vẻ nó đang thèm tim.
+#POWERSCOMBINED_ENCNAME
+Unity
+#POWERSCOMBINED_SHORTDESC
+Hợp Sức Mạnh
+#POWERSCOMBINED_LONGDESC
+Tăng hiệu quả chiến đấu theo số súng.
+
+Chiếc nhẫn này lấy một chút sức mạnh từ mỗi khẩu súng mang theo và cộng vào khẩu đang cầm.
+#CLAW_ENCNAME
+Vuốt Mèo
+#CLAW_SHORTDESC
+Nhào Nặn Kẻ Địch!
+#CLAW_LONGDESC
+Bắn phi tiêu nổ tự dẫn.
+#LOWERCASER_ENCNAME
+Chữ r Thường
+#LOWERCASER_SHORTDESC
+Theo Bảng Chữ Cái!
+#LOWERCASER_LONGDESC
+Chữ r trông giống một khẩu súng.
+
+Hiếm khi, nhưng không phải chưa từng, các khái niệm trừu tượng hóa thành súng khi được nhắc đến gần Gungeon.
+#WINDUPGUN_ENCNAME
+Súng Lên Dây
+#WINDUPGUN_SHORTDESC
+Sạc Nó Đi
+#WINDUPGUN_LONGDESC
+Sát thương giảm dần khi băng đạn cạn.
+
+Bạn phải lên dây cót!
+#CRESCENTMOONCROSSBOW_ENCNAME
+Nỏ Trăng Khuyết
+#CRESCENTMOONCROSSBOW_SHORTDESC
+Phát Bắn Lên Trăng
+#CRESCENTMOONCROSSBOW_LONGDESC
+Bắn ra ánh sao vỡ vụn.
+
+Chiếc nỏ tỏa sáng dưới ánh trăng Gunymede. Tích lực lên và ngắm sao băng bay.
+#MOLOTOVLAUNCHER_ENCNAME
+Molotov Launcher
+#MOLOTOVLAUNCHER_SHORTDESC
+Đúng Như Bạn Nghĩ
+#MOLOTOVLAUNCHER_LONGDESC
+Phóng Molotov.
+
+Molotov Launcher lấy nguyên lý chai gây cháy và bỏ đi cái đau tay.
+#MATTERANTIMATTERGUN_ENCNAME
+Dark Marker
+#MATTERANTIMATTERGUN_SHORTDESC
+Big Bang
+#MATTERANTIMATTERGUN_LONGDESC
+Bắn hai đạn. Nếu chúng gặp nhau...
+
+Vật chất chủ yếu gồm các hạt mạnh, phản vật chất gồm các hạt yếu. Khi gặp nhau, hạt mạnh áp đảo hạt yếu rồi nổ tung vì thỏa mãn.
+
+Đây là khẩu súng yêu thích của Gunsling King, người nói một cách khó hiểu rằng nó làm ông nhớ đến người hầu của mình.
+#COMPANIONAPP_ENCNAME
+Ứng Dụng iBomb
+#COMPANIONAPP_SHORTDESC
+Có App Cho Việc Đó
+#COMPANIONAPP_LONGDESC
+Kích nổ các vật dễ nổ trong phòng hiện tại.
+
+Bọn trẻ bây giờ kích nổ thuốc nổ bằng điện thoại. Thuở sơ khai ở Gungeon, còn phải bắn một phát.
+#TSTOPPER_ENCNAME
+Chuông Cổ
+#TSTOPPER_SHORTDESC
+Khoảng Lặng
+#TSTOPPER_LONGDESC
+Dừng thời gian trong chốc lát.
+
+Chiếc chuông này dường như làm từ các chất liệu khác nhau ở các thời điểm khác nhau. Tiếng ngân u buồn vang vọng tới trước và lui sau. Có người nói nghe được tiếng chuông trước khi nó kêu.
+#DUCTTAPE_ENCNAME
+Băng Keo
+#DUCTTAPE_SHORTDESC
+Bạn Của Thợ Súng
+#DUCTTAPE_LONGDESC
+Ghép khẩu súng đang cầm với khẩu súng kế tiếp.
+
+Không đẹp, nhưng đôi khi một cuộn băng keo làm nên điều kỳ diệu. Cứ nhìn Bundle of Wands hay Magitek Hybrid mà xem!
+#CRUTCH_ENCNAME
+Nạng
+#CRUTCH_SHORTDESC
+Bạn Cần Nó
+#CRUTCH_LONGDESC
+Thêm hỗ trợ ngắm, kiểu vậy.
+
+Ai cũng cần giúp đỡ đôi lúc. Với chiếc nạng này, mỗi viên đạn bắn ra đều cố hết sức trúng mục tiêu, dù ngắm sai.
+#ANGRYBULLETS_ENCNAME
+Đạn Giận Dữ
+#ANGRYBULLETS_SHORTDESC
+Khát Thêm
+#ANGRYBULLETS_LONGDESC
+Trúng kẻ địch có cơ hội bắn lại viên đạn vào kẻ địch gần đó.
+
+Những viên đạn này thấm đẫm cơn thịnh nộ nóng trắng của chính Kaliber. 
+#SCATTERSHOT_ENCNAME
+Scattershot
+#SCATTERSHOT_SHORTDESC
+Số Lượng Hơn Chất Lượng
+#SCATTERSHOT_LONGDESC
+Nhiều đạn hơn, sát thương thấp hơn.
+#RRNOTE1_ENCNAME
+Tờ Giấy Đáng Giận
+#RRNOTE1_SHORTDESC
+Bạn Bị Lừa Rồi...
+#RRNOTE1_LONGDESC
+Bạn bị lừa rồi... bởi Resourceful Rat! Thứ gì trong rương đó đã bị Kẻ Bị Truy Nã Nhất Gungeon lấy mất!
+#SPICE_ENCNAME
+Spice
+#SPICE_SHORTDESC
+Một khối sức mạnh đầy cám dỗ.
+Thêm một viên cũng không sao.
+Chỉ một lần nữa thôi...
+THÊM
+#SPICE_LONGDESC
+Tăng sức chiến đấu, hoàn toàn không có tác dụng phụ!
+
+Một loại thuốc tăng cường súng cực mạnh từ tận cùng thiên hà. Nổi tiếng cực kỳ gây nghiện và cực kỳ đắt.
+#DRUMCLIP_ENCNAME
+Băng Đạn Trống
+#DRUMCLIP_SHORTDESC
+Một Cỡ Vừa Tất Cả
+#DRUMCLIP_LONGDESC
+Tăng sức chứa băng đạn cho mọi súng.
+#EITRSHIELD_ENCNAME
+Khiên Của Thiếu Nữ
+#EITRSHIELD_SHORTDESC
+Đỡ Và Nạp
+#EITRSHIELD_LONGDESC
+Dùng để chặn đạn.
+
+Chiếc khiên cũ nát này từng có ngày tươi đẹp hơn, nhưng vẫn làm tốt việc. Bổ sung hữu ích cho kho vũ khí của mọi Gungeoneer nếu dùng điều độ. Khiên rất tốt, nhưng đừng để nó sinh ra thụ động.
+#BRACKET_ENCNAME
+Chìa Khóa Ngoặc
+#BRACKET_SHORTDESC
+`debugkill
+#BRACKET_LONGDESC
+Gây sát thương lớn lên mọi kẻ địch trong phòng.
+
+Di vật từ thời Gungeon còn đang xây dựng. Các kiến trúc sư Gungeon dùng những cổ vật này để nhanh chóng xuyên qua các chambers đầy Gundead. Dù cái này đã mất bớt sức mạnh theo năm tháng, nó vẫn là vũ khí đáng gờm.
+#REDBANDANA_ENCNAME
+Khăn Dính Máu
+#REDBANDANA_SHORTDESC
+Chớp Mắt Biến Mất
+#REDBANDANA_LONGDESC
+Lăn né được thay bằng dịch chuyển chớp nhoáng.
+
+Chiếc khăn giản dị này từng được một sát thủ lành nghề quàng. Bị chính anh em phản bội và tưởng đã chết...
+#BLUEBANDANA_ENCNAME
+Khăn Bịt Đầu Anh Hùng Cổ Đại
+#BLUEBANDANA_SHORTDESC
+Vô Hạn
+#BLUEBANDANA_LONGDESC
+Tăng mạnh sức chứa đạn.
+
+Chiếc khăn giản dị này từng che trán một anh hùng cổ đại, vẫn nhớ những lối xưa. Sức mạnh đã yếu đi qua năm tháng, nhưng vẫn đủ cho bạn lượng đạn gần như vô tận.
+#EYEOFTHETIGER_ENCNAME
+Bông Cải Xanh
+#EYEOFTHETIGER_SHORTDESC
+Làm Bạn Khỏe Mạnh
+#EYEOFTHETIGER_LONGDESC
+Bông cải xanh là loại cây xanh ăn được thuộc họ cải, người ta ăn phần hoa lớn như một loại rau.
+#HEARTOFICE_ENCNAME
+Trái Tim Băng
+#HEARTOFICE_SHORTDESC
+Lạnh Quá
+#HEARTOFICE_LONGDESC
+Bắn đạn băng khi bị thương.
+
+Trái tim băng giá này bị xé ra từ một người khổng lồ băng, mục tiêu quen thuộc của các thợ săn quái vật tài ba.
+#MIMICTOOTHNECKLACE_ENCNAME
+Dây Chuyền Răng Mimic
+#MIMICTOOTHNECKLACE_SHORTDESC
+Ngoạm
+#MIMICTOOTHNECKLACE_LONGDESC
+Mở mọi rương!
+
+Dây chuyền làm từ răng của Mimic. Thấy may mắn ghê!
+#LASERSIGHT_ENCNAME
+Laser Sight
+#LASERSIGHT_SHORTDESC
+Vua Chấm Đỏ
+#LASERSIGHT_LONGDESC
+Tăng độ chính xác.
+
+Laser sight hoạt động cực tốt ở Gungeon, nơi hiếm khi cần giấu mình.
+#NANOMACHINES_ENCNAME
+Nanomachines
+#NANOMACHINES_SHORTDESC
+Con Trai
+#NANOMACHINES_LONGDESC
+Nhận giáp khi bị thương nhiều lần.
+
+Những Nanomachines tự nhân bản này biến chì xâm nhập cơ thể thành giáp.
+#PEPPER_ENCNAME
+Ớt Gungeon
+#PEPPER_SHORTDESC
+Nóng Lên Rồi!
+#PEPPER_LONGDESC
+Gây sát thương cho kẻ địch ở gần.
+
+Quả ớt này đủ nóng để làm bị thương cả người qua đường vô tội.
+#GUONSTONE_DARKBLUE_ENCNAME
+Đá Guon Xanh Lam
+#GUONSTONE_DARKBLUE_SHORTDESC
+Về Phe Tôi
+#GUONSTONE_DARKBLUE_LONGDESC
+Làm chậm thời gian khi bị thương.
+
+Đá Guon Xanh Lam, hay Đá Nhận Thức Sinh Tử, tăng phản xạ của chủ nhân trong tình huống nguy hiểm.
+#GUONSTONE_RED_ENCNAME
+Đá Guon Đỏ
+#GUONSTONE_RED_SHORTDESC
+Né Tốt Hơn
+#GUONSTONE_RED_LONGDESC
+Cải thiện việc né.
+
+Đá Guon Đỏ chứa 40% Dodgicite, tăng mạnh tốc độ và quãng đường lăn né.
+#GUONSTONE_GREEN_ENCNAME
+Đá Guon Xanh Lục
+#GUONSTONE_GREEN_SHORTDESC
+Có Thể Hồi Máu
+#GUONSTONE_GREEN_LONGDESC
+Có cơ hội hồi máu khi bị thương.
+
+Đá Guon Xanh Lục ghét đau đớn, có cơ hội nhỏ chữa lành chủ nhân khi bị thương. Nó càng cuống khi nguy cơ chết tăng lên.
+#GUONSTONE_PINK_ENCNAME
+Đá Guon Hồng
+#GUONSTONE_PINK_SHORTDESC
+Tăng Máu
+#GUONSTONE_PINK_LONGDESC
+Tăng máu.
+
+Đá Guon Hồng thật ra là Đá Guon Trắng từng dùng trong các nghi lễ máu, thấm trái tim của những Gungeoneer đã ngã xuống.
+#GUONSTONE_WHITE_ENCNAME
+Đá Guon Trắng
+#GUONSTONE_WHITE_SHORTDESC
+Thắp Lửa Blank
+#GUONSTONE_WHITE_LONGDESC
+Tăng hồi Blank.
+
+Đá Guon Trắng ban cho chủ nhân thêm một Blank ở mỗi tầng.
+#GUONSTONE_ORANGE_ENCNAME
+Đá Guon Cam
+#GUONSTONE_ORANGE_SHORTDESC
+Đá Nóng
+#GUONSTONE_ORANGE_LONGDESC
+Tấn công kẻ địch.
+
+Năm xưa, Đá Guon Cam tăng sát thương cho chủ nhân, nhưng Belligerite trong lõi đã nổi giận đến mức chính viên đá giờ lao vào kẻ địch.
+#GUONSTONE_LIGHTBLUE_ENCNAME
+Đá Guon Trong Suốt
+#GUONSTONE_LIGHTBLUE_SHORTDESC
+Tinh Khiết
+#GUONSTONE_LIGHTBLUE_LONGDESC
+Vô hiệu sát thương độc.
+
+Đá Guon Trong Suốt không ngừng lọc mọi tạp chất khỏi máu chủ nhân.
+#BTCKTP_ENCNAME
+Viên Đạn Giết Quá Khứ
+#BTCKTP_SHORTDESC
+Đừng Bắn Trượt
+#BTCKTP_LONGDESC
+Một viên đạn có thể giết quá khứ. Bạn không biết chuyện gì sẽ xảy ra khi bắn, nhưng thấy phấn khích!
+#DOWNWELLBOOTS_ENCNAME
+Gunboots
+#DOWNWELLBOOTS_SHORTDESC
+Rơi Xuống Êm Ru
+#DOWNWELLBOOTS_LONGDESC
+Cải thiện lăn né bằng cách thêm đạn.
+
+Một anh hùng từ quá khứ xa xăm đã dùng đôi gunboots này để xuống một vực thẳm bí ẩn. Nhiều năm sau, như mọi cổ vật súng, chúng đến được Gungeon.
+#RATKEY_ENCNAME
+Chìa Khóa Bị Gặm
+#RATKEY_SHORTDESC
+Mở Ra Thứ Gì Đó
+#RATKEY_LONGDESC
+Tay cầm có hình sọ loài gặm nhấm. Nó mở được gì nhỉ?
+#LIGHTNING_ENCNAME
+ThunderBolt
+#LIGHTNING_SHORTDESC
+Thu Nhỏ Và Choáng
+#LIGHTNING_LONGDESC
+Thu nhỏ và làm choáng kẻ địch trong thời gian ngắn.
+
+Nghe nói chứa linh hồn một Gungeoneer nổi tiếng.
+#ARTFULDODGER_ENCNAME
+Súng Giải Thưởng
+#ARTFULDODGER_SHORTDESC
+Chắc Chắn Công Bằng
+#ARTFULDODGER_LONGDESC
+Dùng cho trò chơi của Winchester. Không gây sát thương.
+#ELECTROSHARKGUN_ENCNAME
+The Emperor
+#ELECTROSHARKGUN_SHORTDESC
+Nỗi Kinh Hoàng Điện
+#ELECTROSHARKGUN_LONGDESC
+Bắn các đạn liên kết.
+
+Khẩu súng này bắn các loạt điện tử mạnh, mô phỏng phép sét lan truyền cổ xưa.
+#SHARKGUN_ENCNAME
+Bình Khí Nén
+#SHARKGUN_SHORTDESC
+Bạn Biết Tác Phẩm Của Tôi
+#SHARKGUN_LONGDESC
+Bắn cá mập. Thật đấy.
+
+Khẩu súng này, một tác phẩm gốc của Calx, bắn cá mập tự dẫn. Bình thường nó chẳng thể hoạt động, nhưng Gungeon tôn trọng sự táo bạo thuần túy của sự tồn tại ấy.
+#SCRAMBLER_ENCNAME
+The Scrambler
+#SCRAMBLER_SHORTDESC
+Viên Đạn Hay Khẩu Súng?
+#SCRAMBLER_LONGDESC
+The Scrambler bắn những quả trứng đạn chưa nở, sắp nở đến nơi. Khi va chạm, một bầy đạn sơ sinh được thả ra, đói bữa đầu tiên!
+#SHOTGUNLOVE_ENCNAME
+Shotgun Đầy Tình Yêu
+#SHOTGUNLOVE_SHORTDESC
+Giết Bằng Lòng Tốt
+#SHOTGUNLOVE_LONGDESC
+Gây sát thương và có thể mê hoặc kẻ địch.
+
+Vũ khí ưa thích của Hespera, Niềm Kiêu Hãnh Sao Kim, một Gungeoneer được yêu mến.
+#RAILGUN_ENCNAME
+Railgun
+#RAILGUN_SHORTDESC
+Đang Hiệu Chỉnh
+#RAILGUN_LONGDESC
+Phóng một viên đạn kim loại đặc với tốc độ kinh người. Đạn nảy sẽ tự bám theo kẻ địch.
+
+Railgun này đã qua giai đoạn nguyên mẫu để vào sản xuất. Viên đạn được giảm khối lượng để cắt chi phí, nên yếu hơn nhưng nảy rất tốt.
+#RAILGUNVARIANT_ENCNAME
+Railgun Nguyên Mẫu
+#RAILGUNVARIANT_SHORTDESC
+NGUY HIỂM: ĐIỆN CAO THẾ
+#RAILGUNVARIANT_LONGDESC
+Phóng một viên đạn kim loại đặc với tốc độ kinh người.
+
+Nguyên mẫu quân sự bí mật, do Hegemony of Man chế tạo với giá cực đắt. Một phát có thể xuyên thủng mọi thứ, đến tàu sao cỡ Destroyer.
+#NIKITA_ENCNAME
+Tên Lửa RC
+#NIKITA_SHORTDESC
+Tránh Lỗi Người Dùng
+#NIKITA_LONGDESC
+Bắn tên lửa dẫn bằng dây, điều khiển bằng cách ngắm.
+
+Những tên lửa này rất hợp để đánh úp kẻ địch, hoặc có lẽ để băng qua hành lang nhiễm điện.
+#MEATLAUNCHER_ENCNAME
+Súng Phóng Mồi
+#MEATLAUNCHER_SHORTDESC
+Gặp Thịt Là Gặp Số Phận
+#MEATLAUNCHER_LONGDESC
+Phóng thịt thu hút loài ăn thịt.
+
+Vũ khí kỳ quặc này do Emmitt Calx nghĩ ra trong một chuyến săn thú lớn nổi tiếng. Miếng bít tết do máy bắn đá nhỏ này ném đi gần như chắc chắn thu hút mọi thú săn mồi quanh đó.
+#MESHOTGUN_ENCNAME
+Mass Shotgun
+#MESHOTGUN_SHORTDESC
+Khẩu Súng Yêu Thích Của Tôi
+#MESHOTGUN_LONGDESC
+Shotgun do các binh sĩ cấp cao nhất của Hegemony sử dụng.
+
+Thiết kế để triển khai nhanh và cất gọn, Mass Shotgun bắn một viên đạn lớn nổ thành nhiều viên nhỏ.
+#MASKGUN_ENCNAME
+Gunther
+#MASKGUN_SHORTDESC
+Vũ Khí Hay Ghen
+#MASKGUN_LONGDESC
+Mạnh hơn sau mỗi phòng dọn sạch.
+
+Khẩu súng đa nghi này đã có ý thức. Như mọi vũ khí thông minh, nên đối xử với nó tôn trọng và cẩn thận.
+#FLAREGUN_ENCNAME
+Súng Pháo Sáng
+#FLAREGUN_SHORTDESC
+Ở Đây Này
+#FLAREGUN_LONGDESC
+Đốt cháy mục tiêu!
+
+Tiếc là sâu trong Gungeon, ngoài bạn ra chẳng ai thấy pháo sáng này.
+#DERRINGER_ENCNAME
+Derringer
+#DERRINGER_SHORTDESC
+Chiêu Cuối
+#DERRINGER_LONGDESC
+Khẩu súng lục bé xíu này đấm cũng nhẹ tương xứng, nhưng nổi tiếng giúp chủ nhân thoát khỏi chỗ ngặt nghèo.
+#CEREBRALBORE_ENCNAME
+Khoan Đạn
+#CEREBRALBORE_SHORTDESC
+Nghiền Nát Tâm Trí
+#CEREBRALBORE_LONGDESC
+Mũi khoan nổ do súng bắn ra sẽ làm choáng kẻ địch trước khi nổ.
+
+Bullet Bore là vũ khí kỳ lạ từ quá khứ, khi sinh vật duy nhất mang súng là khủng long.
+#BLOCKGUN_ENCNAME
+Brick Breaker
+#BLOCKGUN_SHORTDESC
+Nhầm Loại Vữa
+#BLOCKGUN_LONGDESC
+Truyền thuyết kể về một nhà giả kim bí ẩn có thể biến gạch thành tiền xu, rùa, nấm và vô số thứ khác. 
+
+Nếu thật, khẩu súng này chỉ là bản sao tồi của tài năng đó, nhưng vẫn hữu dụng.
+#SAWGUN_ENCNAME
+Buzzkill
+#SAWGUN_SHORTDESC
+Cưa Tiếp Nào!
+#SAWGUN_LONGDESC
+Bắn lưỡi cưa.
+
+Đội tiếp thị của Saw Blader muốn đặt tên Sawed-On Shotgun, nhưng bị nhà thiết kế bác bỏ. Dù sao nó giống súng ngắn hơn.
+#SHOTGRUB_ENCNAME
+Shotgrub
+#SHOTGRUB_SHORTDESC
+Đừng Lo!
+#SHOTGRUB_LONGDESC
+Shotgrub non thường do một Shotgrub trưởng thành, người canh giữ Bullet Hell, sử dụng.
+
+Nó bắn đạn theo những hình thù rợn người. Gungeoneer nên cẩn thận đừng để nó bám vào thân não.
+#ANVILGUN_ENCNAME
+Anvillain
+#ANVILGUN_SHORTDESC
+Thực Tế Và An Toàn
+#ANVILGUN_LONGDESC
+Bắn đe!
+
+Món được ưa chuộng quê nhà! Anvillain được chứng minh là cách an toàn và hiệu quả nhất để hạ kẻ địch bằng cái đe.
+#BLASPHEMY_ENCNAME
+Blasphemy
+#BLASPHEMY_SHORTDESC
+Đi Thẳng Vào Vấn Đề
+#BLASPHEMY_LONGDESC
+Kẻ phản bội!
+#SWORDGUN_ENCNAME
+Fightsabre
+#SWORDGUN_SHORTDESC
+Tà Giáo
+#SWORDGUN_LONGDESC
+Nạp đạn để phản xạ đạn ở gần.
+
+Vũ khí cổ xưa, làm hoàn toàn từ ánh sáng đông cứng.
+#WOODGUN_ENCNAME
+Mahoguny
+#WOODGUN_SHORTDESC
+100% Hữu Cơ
+#WOODGUN_LONGDESC
+Khẩu súng đầy lá này làm từ Mahoguny, loại gỗ lạ chỉ bén rễ gần Gungeon.
+#BOMBGUN_ENCNAME
+Lil' Bomber
+#BOMBGUN_SHORTDESC
+Không Chịu Thua!
+#BOMBGUN_LONGDESC
+Tích lực để bắn bom.
+
+Một nhà thám hiểm đãng trí để quên túi đầy bom sâu trong Gungeon, và chúng nảy mầm thành vũ khí vui nhộn này. Món ưa thích của Gunsling King, người hay sai Manservante đi nhặt bom.
+#DISINTEGRATOR_ENCNAME
+Disintegrator
+#DISINTEGRATOR_SHORTDESC
+Trở Về Cát Bụi
+#DISINTEGRATOR_LONGDESC
+Bắn tia làm vật chất rã thành các hạt cấu thành.
+
+Tia phân rã này bị cấm ở hầu hết hành tinh có chính quyền, và mọi sinh vật cấu tạo từ vật chất đều khiếp sợ. Chỉ có hai nơi được bắn hợp pháp: Gungeon và nhà máy xử lý rác của Popolon V.
+#CHARGESHOT_ENCNAME
+Phát Bắn Tích Lực
+#CHARGESHOT_SHORTDESC
+Giữ Để Bắn
+#CHARGESHOT_LONGDESC
+Charge Shot là vũ khí từ Distant Lands. Tương truyền các đấu sĩ đột biến từng dùng nó trong những trận tử chiến bằng tên lửa, để tên lửa tiễn nhau về trời.
+#ZILLASHOTGUN_ENCNAME
+Zilla Shotgun
+#ZILLASHOTGUN_SHORTDESC
+Vui gấp bốn!
+#ZILLASHOTGUN_LONGDESC
+Khẩu shotgun bốn nòng có thể bắn cùng lúc.
+
+Zilla Industries nổi tiếng với những vũ khí đặt riêng cho xạ thủ tài ba. Khẩu shotgun này được tạo ra chỉ với một ý niệm: sức hủy diệt tối đa.
+#MUTANTARM_ENCNAME
+Đột biến
+#MUTANTARM_SHORTDESC
+Dù sao cũng đâu cần hai
+#MUTANTARM_LONGDESC
+Hậu quả kinh hoàng của phơi nhiễm phóng xạ.
+
+Ít ra cánh tay vẫn còn chút tác dụng.
+#CONDENSER_ENCNAME
+Đạn Băng 
+#CONDENSER_SHORTDESC
+Lửa băng
+#CONDENSER_LONGDESC
+Mọi viên đạn có thể làm kẻ địch đóng băng.
+
+Bản nâng cấp này gắn các bộ ngưng tụ nhỏ vào mỗi viên đạn, hạ nhiệt độ của chúng xuống rất thấp. Được phát minh tình cờ bởi đội Gungeon Acquisitions khi Cadence bảo Ox: "Làm mát đống đạn đó đi."
+#BLANKICE_ENCNAME
+Frost Ammolet
+#BLANKICE_SHORTDESC
+Có thể đóng băng
+#BLANKICE_LONGDESC
+Blank có khả năng đóng băng kẻ địch.
+
+Lạnh buốt khi chạm vào.
+#BLANKFIRE_ENCNAME
+Copper Ammolet
+#BLANKFIRE_SHORTDESC
+Blank bốc cháy
+#BLANKFIRE_LONGDESC
+Blank có khả năng đốt cháy kẻ địch.
+
+Bùa đồng phù phép này được rèn sâu trong Forge. Ấm khi chạm vào.
+#BLANKTRIEFFECT_ENCNAME
+Chaos Ammolet
+#BLANKTRIEFFECT_SHORTDESC
+Muốn gì được nấy
+#BLANKTRIEFFECT_LONGDESC
+Blank có khả năng đầu độc, đóng băng và đốt cháy kẻ địch.
+
+Chiếc bùa phù phép này làm từ kim loại quý nhất: chì. Dưới đáy có khắc dấu của người chế tác, nhưng thời gian đã làm nó mờ không đọc nổi.
+#BLANKPOISON_ENCNAME
+Uranium Ammolet
+#BLANKPOISON_SHORTDESC
+Blank gây độc
+#BLANKPOISON_LONGDESC
+Blank có khả năng đầu độc kẻ địch.
+
+Chiếc bùa phù phép này do một thợ súng đại tài tạo ra. Nghiên cứu kim loại nhiễm xạ đã cướp đi mạng sống của bà, nhưng nhiều khẩu súng ngày nay vẫn nhờ công trình ấy mà có.
+#BLANKFORCE_ENCNAME
+Lodestone Ammolet
+#BLANKFORCE_SHORTDESC
+Blank đẩy lùi mạnh hơn
+#BLANKFORCE_LONGDESC
+Blank hất kẻ địch bay đi.
+
+Chiếc bùa phù phép này bị phân cực kỳ lạ, đẩy lùi hầu hết vật thể lại gần. Nó ngân khẽ khi có Blank ở gần.
+#BLANKDAMAGE_ENCNAME
+Gold Ammolet
+#BLANKDAMAGE_SHORTDESC
+Blank sát thương cao hơn
+#BLANKDAMAGE_LONGDESC
+Blank gây thêm sát thương lên kẻ địch.
+
+Chiếc bùa phù phép này thật ra không làm từ vàng mà từ đồng thau của vỏ đạn nấu chảy. Đến giờ nó vẫn khao khát được bắn thứ gì đó.
+#BLANKELDER_ENCNAME
+Elder Blank
+#BLANKELDER_SHORTDESC
+Trục xuất đạn
+#BLANKELDER_LONGDESC
+Khác Blank thường, Elder Blank có thể dùng lại.
+
+Order of the True Gun cực kỳ khiếp sợ. Là điều nguyền rủa của mọi Gunkind.
+#FATBULLETS_ENCNAME
+Đạn Béo
+#FATBULLETS_SHORTDESC
+Càng béo càng mạnh
+#FATBULLETS_LONGDESC
+Làm đạn to hơn và hiệu quả hơn.
+
+Sức mạnh của viên đạn tỷ lệ thuận với kích thước, không có ngoại lệ.
+#FLUBBERBULLETS_ENCNAME
+Đạn Nảy
+#FLUBBERBULLETS_SHORTDESC
+Boing boing!
+#FLUBBERBULLETS_LONGDESC
+Mọi viên đạn có thêm nảy bật.
+
+Xạ thủ tài ba có thể làm đạn nảy với vài loại súng, nhưng loại đạn đặc biệt này giúp làm điều đó với mọi vũ khí.
+#CATHEDRALCREST_ENCNAME
+Huy hiệu cổ
+#CATHEDRALCREST_SHORTDESC
+Tăng giáp
+#CATHEDRALCREST_LONGDESC
+Một món giáp kỳ lạ.
+
+Huy hiệu của một tôn giáo lạ. Các cạnh đã trầy xước mòn vẹt, như thể từng bị nhét vào khung nhiều lần. Huy hiệu vẽ một viên đạn khổng lồ rơi từ trời xuống, xung quanh là những bóng Gundead phủ phục.
+#MEATBUN_ENCNAME
+Bánh bao nhân thịt
+#MEATBUN_SHORTDESC
+Lăn vào bếp
+#MEATBUN_LONGDESC
+Hồi một ít máu.
+
+Một chiếc bánh nướng thơm ngon, mới ra lò! Đôi khi mọi thứ cứ thế êm xuôi.
+#MELTEDROCK_ENCNAME
+Đá nóng chảy
+#MELTEDROCK_SHORTDESC
+Xác phát nổ
+#MELTEDROCK_LONGDESC
+Cộng hưởng với xác Gundead, khiến chúng phát nổ.
+
+Hòn đá này là bằng chứng về một linh hồn tội nghiệp, nỗi đau của họ lớn đến mức vẫn vang vọng trong những thi thể mới chết.
+#COOLSWORD_ENCNAME
+Kiếm nghi lễ
+#COOLSWORD_SHORTDESC
+Chữ K
+#COOLSWORD_LONGDESC
+Một thanh kiếm nghi lễ. Không dùng để chiến đấu.
+
+Vũ khí có lưỡi thường chọc giận Jammed, nhưng thanh kiếm nghi lễ này đã cùn và không thể dùng để chiến đấu.
+#HEAVYBOOTS_ENCNAME
+Giày nặng
+#HEAVYBOOTS_SHORTDESC
+Trọng tâm thấp
+#HEAVYBOOTS_LONGDESC
+Giúp Gungeoneer đứng vững, kể cả khi chịu lực rất lớn.
+#FIREBULLETS_ENCNAME
+Chì nóng
+#FIREBULLETS_SHORTDESC
+Có thể gây cháy
+#FIREBULLETS_LONGDESC
+Mọi viên đạn có khả năng đốt cháy kẻ địch.
+
+Vỏ đạn mới đúc, thẳng từ Forge của Gungeon. Viên chì ở lõi mỗi viên vẫn còn nóng chảy.
+#CLORANTHYRING_ENCNAME
+Nhẫn Cloranthy
+#CLORANTHYRING_SHORTDESC
+Tăng sức lăn né
+#CLORANTHYRING_LONGDESC
+Cải thiện việc né.
+
+Chiếc nhẫn cổ này quay chầm chậm quanh trục, kể cả khi đang đeo. Không rõ nguồn gốc.  
+#HEROSBLADE_ENCNAME
+Excaliber
+#HEROSBLADE_SHORTDESC
+Xưa và nay
+#HEROSBLADE_LONGDESC
+Nạp đạn để quét sạch đạn trong không khí. Vũ khí ghê tởm này chọc giận Jammed.
+
+Vũ khí của một anh hùng huyền thoại, được cho là đã chinh phục Gungeon. Nạp đạn kích hoạt loạt chém phòng thủ, mỗi nhát nhắm cắt đôi một viên đạn giữa không trung.
+#FAIRYWINGS_ENCNAME
+Cánh tiên
+#FAIRYWINGS_SHORTDESC
+Phù phép?
+#FAIRYWINGS_LONGDESC
+Đôi cánh phù phép, cho phép bay.
+
+Bạn sâu bướm của bạn đã biến thái thành một sinh vật diệu kỳ! Và sinh vật diệu kỳ đó là một con spinefly, loài chui vào cột sống của động vật có xương sống. Những kẻ sống sót sau ký sinh trùng này mọc cánh. 
+#WAXWINGS_ENCNAME
+Cánh sáp
+#WAXWINGS_SHORTDESC
+Bay quá gần họng súng
+#WAXWINGS_LONGDESC
+Cho phép bay mà vẫn giữ được khả năng cơ động.
+
+Một đôi cánh sáp được chế tác tinh xảo. 
+#TRAINING_ENCNAME
+Huấn luyện quân sự
+#TRAINING_SHORTDESC
+Giữ hướng về kẻ địch
+#TRAINING_LONGDESC
+Ký ức về những năm huấn luyện. Nạp đạn nhanh hơn và bắn chuẩn hơn.
+#TRIGGERRING_ENCNAME
+Nhẫn Cò Súng
+#TRIGGERRING_SHORTDESC
+Vật phẩm == Súng
+#TRIGGERRING_LONGDESC
+Triệu hồi đạn khi dùng vật phẩm chủ động.
+
+Chiếc nhẫn ban cho người đeo hiểu biết hiển nhiên rằng trong Gungeon mọi vật phẩm thật ra đều là súng ở dạng méo mó kỳ quái. Di vật từ niềm tin transgunstantiation của Order.
+#SPONGE_ENCNAME
+Bọt biển
+#SPONGE_SHORTDESC
+Sạch sẽ là kề bên thánh thiện
+#SPONGE_LONGDESC
+Liên tục xóa mọi chất nhầy trong bán kính nhỏ.
+
+Một miếng bọt biển bình thường, dùng để dọn đống lộn xộn. Cầm nó lên, bạn nghe thấy tiếng thì thầm của một thứ ngôn ngữ ngoài hành tinh.
+#HUNTRESS_ENCNAME
+Nhật ký Hunter
+#HUNTRESS_SHORTDESC
+May mắn hay tài năng?
+#HUNTRESS_LONGDESC
+Tăng nhẹ tỷ lệ rơi đồ.
+
+Chứa đầy bản đồ và đáp án cho những câu đố đã quên một nửa. Từ nhỏ, Hunter đã có tài tìm đồ.
+#PIGITEM1_ENCNAME
+Heo
+#PIGITEM2_ENCNAME
+Heo Anh Hùng
+#PIGITEM1_SHORTDESC
+Gian xảo
+#PIGITEM2_SHORTDESC
+Cậu ấy còn quá trẻ.
+#PIGITEM1_LONGDESC
+Một con heo kỳ lạ.
+
+Con heo này... chẳng có gì sai rõ rệt. Những cái liếc gian xảo và ánh nhìn kỳ quặc khiến bạn tự hỏi cậu ta định làm gì. Có lẽ không phải con heo tốt nhất để mang theo.
+#PIGITEM2_LONGDESC
+Một con heo anh hùng.
+
+Lẽ ra bạn không nên nghi ngờ con heo này. Cậu ấy là một anh hùng thực thụ.
+#BLANKCOMPANION_ENCNAME
+Nhẫn Blank Companion
+#BLANKCOMPANION_SHORTDESC
+Cậu ấy cố hết sức
+#BLANKCOMPANION_LONGDESC
+Kích hoạt một Blank khi dùng vật phẩm chủ động.
+
+Lớn lên trong Gungeon và chán tiếng súng, cậu ấy phấn khích mỗi khi có vật phẩm được dùng.
+#DOGITEM_ENCNAME
+Chó
+#DOGITEM_SHORTDESC
+Junior II
+#DOGITEM_LONGDESC
+Người bạn trung thành. Tìm vật phẩm khi dọn sạch phòng.
+
+Làm bạn với Hunter. Cậu ấy có mũi đánh hơi kho báu rất tốt, nhưng mọi nỗ lực huấn luyện chiến đấu đều thất bại.
+#LOCKPICKS_ENCNAME
+Bộ mở khóa đáng tin
+#LOCKPICKS_SHORTDESC
+Ai cần chìa khóa?
+#LOCKPICKS_LONGDESC
+Có thể mở khóa. Mỗi ổ khóa chỉ dùng được một lần.
+
+Bộ mở khóa này chưa bao giờ làm Pilot thất vọng, trừ vô số lần nó làm vậy.
+#EXPLODINGBULLETS_ENCNAME
+Đạn nổ
+#EXPLODINGBULLETS_SHORTDESC
+Nổ cực mạnh
+#EXPLODINGBULLETS_LONGDESC
+Thêm thuốc nổ nhỏ vào một số phát bắn.
+
+Ban đầu do các thợ mỏ Gundead sâu trong Black Powder Mines phát triển, những viên thuốc nổ nhỏ này cực hiệu quả khi dọn phòng.
+
+Món khoái khẩu của Gunsling King, người mê âm thanh chúng tạo ra.
+#RINGOFCHESTFRIENDSHIP_ENCNAME
+Nhẫn Bạn Rương
+#RINGOFCHESTFRIENDSHIP_SHORTDESC
+Bạn rương mãi mãi
+#RINGOFCHESTFRIENDSHIP_LONGDESC
+Tăng khả năng tìm thấy rương.
+
+Chiếc nhẫn này ban đầu được trao cho Winchester, phần lớn do nhầm tên. Chẳng cần kho báu, Winchester cuối cùng đem nó làm giải thưởng trong một trò chơi kỳ quặc của ông.
+#RINGOFMIMICFRIENDSHIP_ENCNAME
+Nhẫn Bạn Mimic
+#RINGOFMIMICFRIENDSHIP_SHORTDESC
+Đồng minh bất ngờ
+#RINGOFMIMICFRIENDSHIP_LONGDESC
+Làm rương an toàn hơn.
+
+Thật ra không phải nhẫn, mà là một sinh vật nhỏ giả làm nhẫn. Phát ra âm tâm linh lạ mà chỉ mimic nhận ra, khiến chúng không tấn công. 
+#RAGE_ENCNAME
+Bức ảnh chọc tức
+#RAGE_SHORTDESC
+Đừng tin lời dối trá của hắn
+#RAGE_LONGDESC
+Bức ảnh Convict mang theo vào Gungeon.
+
+Gây thêm sát thương trong thời gian ngắn sau khi trúng đòn.
+
+Trên đường đến Breach, Pilot từng hỏi sao cô cứ nhìn chằm chằm bức ảnh này. Sau đó, cô được thả khỏi phòng giam.
+#BACKTAPEDGUN_ENCNAME
+Súng dự phòng
+#BACKTAPEDGUN_SHORTDESC
+Coi chừng sau lưng
+#BACKTAPEDGUN_LONGDESC
+Bắn về phía sau.
+
+Một công dụng đáng kinh ngạc khác của băng dính trong Gungeon, khẩu súng quay ngược này được bỏ bùa để bắn cùng bất kỳ khẩu súng nào đang trang bị.
+#HELMET_ENCNAME
+Mũ chống nổ
+#HELMET_SHORTDESC
+Cúi xuống và nấp
+#HELMET_LONGDESC
+Giảm bán kính nguy hiểm của vụ nổ.
+
+Chiếc mũ bền bỉ này bảo vệ bạn khi ở quá gần vụ nổ. Nhưng cẩn thận, nó chỉ có tác dụng từ xa.
+#NERVESOFSTEEL_ENCNAME
+Riddle of Lead
+#NERVESOFSTEEL_SHORTDESC
+Thứ này tin được
+#NERVESOFSTEEL_LONGDESC
+Di vật của người anh hùng đầu tiên chinh phục Gungeon, có tài năng khiến chính Kaliber ganh tỵ. Ban cho lòng can đảm phi lý trước hiểm nguy, cùng vận may để sống sót.
+#BRICKBRIBE_ENCNAME
+Cục tiền
+#BRICKBRIBE_SHORTDESC
+Bí mật của thợ nề
+#BRICKBRIBE_LONGDESC
+Lộ ra cửa bí mật.
+
+Có thể dùng để mua chuộc những Snitch Brick vô lương tâm, sẵn sàng phản bội anh em xây vữa vì tiền mặt lạnh lùng. Không phải tiền tệ hợp pháp.
+#BUSTEDTV_ENCNAME
+Tivi hỏng
+#BUSTEDTV_SHORTDESC
+Hỏng và nặng
+#BUSTEDTV_LONGDESC
+Dùng để ném. Không thể mang theo khi lăn né.
+
+Chiếc tivi này cực nặng. Cũng cực hỏng. Đây không phải phẩm chất hữu ích để băng qua một ngục tối vô thời gian đầy đạn.
+#CELLKEY_ENCNAME
+Chìa khóa phòng giam
+#CELLKEY_SHORTDESC
+Nó mở được gì nhỉ?
+#ROBOTARM_ENCNAME
+Cánh tay thay thế
+#ROBOTARM_SHORTDESC
+Cánh tay này trông quen quen...
+#BALLOON_ENCNAME
+Bóng bay!
+#BALLOON_SHORTDESC
+Món khoái khẩu của Gundead
+#LIVEAMMO_ENCNAME
+Đạn thật
+#LIVEAMMO_SHORTDESC
+Tôi cũng là đạn!
+#LIVEAMMO_LONGDESC
+Cần gì đạn khi bạn LÀ một viên đạn? Miễn nhiễm sát thương khi chạm, và lăn vào kẻ địch gây thêm sát thương.
+#TICKETTOTHEGUNSHOW_ENCNAME
+Vé
+#TICKETTOTHEGUNSHOW_SHORTDESC
+Bạn có vé chưa?
+#TICKETTOTHEGUNSHOW_LONGDESC
+Triệu hồi Gatling Gull làm đồng minh.
+
+Gatling Gull coi trọng võ nghệ của Gungeoneer. Dùng tấm vé này để gọi súng hạng nặng đến.
+#ROBOTBULLETS_ENCNAME
+Đạn Pin
+#ROBOTBULLETS_SHORTDESC
+Zap!
+#ROBOTBULLETS_LONGDESC
+Nhiễm điện mọi viên đạn bắn ra.
+
+Quân xung kích của Hegemony of Man toàn là máy móc vô tâm, được che chắn khỏi điện áp. Còn nạn nhân của chúng đã học cách sợ cú giật không tránh khỏi từ vỏ đạn nhiễm điện.
+#CHAMBEREVIL_ENCNAME
+Buồng thứ sáu
+#CHAMBEREVIL_SHORTDESC
+Ân huệ của Kaliber
+#CHAMBEREVIL_LONGDESC
+Hút lấy lời nguyền.
+
+Một trong ba cổ vật dẫn đến sự ra đời của Jammed. Khi lời nguyền của họ càng vang dội, Kaliber càng mỉm cười với người mang điềm báo này.
+#SLOWBARREL_ENCNAME
+Liquid Valkyrie
+#SLOWBARREL_SHORTDESC
+Đau tối đa
+#SLOWBARREL_LONGDESC
+Làm chậm đạn của kẻ địch.
+
+Tăng mạnh thời gian phản ứng, ít tác dụng phụ. Thường được quân nổi dậy dùng trước khi tập kích các tiền đồn Hegemony.
+#STUFFEDSTAR_ENCNAME
+Ngôi sao nhồi bông
+#STUFFEDSTAR_SHORTDESC
+Thú bông hộ mệnh
+#STUFFEDSTAR_LONGDESC
+Bất khả xâm phạm tạm thời.
+
+Đây là một ngôi sao băng đã được ướp và nhồi bông mềm. Dán vài con lên người là an toàn tránh mọi tổn hại.
+#BULLETIDOL_ENCNAME
+Tượng Viên Đạn
+#BULLETIDOL_SHORTDESC
+Linh hồn báo thù
+#BULLETIDOL_LONGDESC
+Gây sát thương cho kẻ địch khi người mang bị thương.
+
+Ai cầm tượng này sẽ được báo thù nhanh chóng lên kẻ nào xúc phạm mình.
+#MUSTACHE_ENCNAME
+Ria mép
+#MUSTACHE_SHORTDESC
+Gương mặt quen thuộc
+#MUSTACHE_LONGDESC
+Có thể hồi máu khi tiêu tiền.
+
+Sức mạnh thương mại chảy trong huyết quản... và cả nang lông! Bộ ria này tích hợp theo chiều dọc các hiệp lực mua sắm, cho bạn cơ hội được hồi máu mỗi giao dịch.
+#DIAZAPAM_ENCNAME
+Thuốc giãn cơ
+#DIAZAPAM_SHORTDESC
+Thư giãn nào
+#DIAZAPAM_LONGDESC
+Tăng mạnh độ chính xác.
+
+Thuốc an thần này được xạ thủ bắn tỉa tầm xa ưa chuộng, nhất là khi trời lạnh. Chúng không trị hết run tay, nhưng hiệu quả hơn nín thở.
+#SPIKEARMOR_ENCNAME
+Giáp Gai
+#SPIKEARMOR_SHORTDESC
+Cơ thể bạn là vũ khí
+#SPIKEARMOR_LONGDESC
+Tăng mạnh sát thương khi lăn né.
+
+Những chiếc gai trên bộ giáp này chắc chắn phá hỏng ngày của bất kỳ ai, miễn là "bất kỳ ai" đó ở cách bạn vài tấc.
+#ANCIENTPRIMER_ENCNAME
+Prime Primer
+#ANCIENTPRIMER_SHORTDESC
+Phép thuật cổ
+#ANCIENTPRIMER_LONGDESC
+Bộ phận của viên đạn.
+
+Ngòi nổ của một trong những Gundead đầu tiên từng bước đi trong Gungeon. Nó vẫn rung lên với năng lượng giải phóng khi Viên Đạn giáng xuống.
+#TIMEGUNPOWDER_ENCNAME
+Thuốc súng huyền bí
+#TIMEGUNPOWDER_SHORTDESC
+Từ vực sâu
+#TIMEGUNPOWDER_LONGDESC
+Bộ phận của viên đạn.
+
+Trước khi Viên Đạn vĩ đại rơi xuống, chủ nhân đầu tiên của Gungeon đã dùng loại thuốc súng này trong các thí nghiệm. Bullet Kin vẫn đào nó từ lòng đất, chờ chủ nhân trở về.
+#ASTRALSLUG_ENCNAME
+Planar Lead
+#ASTRALSLUG_SHORTDESC
+Astral Slug
+#ASTRALSLUG_LONGDESC
+Bộ phận của viên đạn.
+
+Viên chì ngoài chiều không gian này từng là một phần của Viên Đạn vĩ đại rơi từ trời, nguồn gốc của mọi Gundead. Nó lấp lánh nhẹ, chuyển dịch giữa hai phía vật chất và hư ảo của Tấm Màn. Nóng lên khi có kẻ địch.
+#OBSIDIANSHELL_ENCNAME
+Vỏ đạn Obsidian
+#OBSIDIANSHELL_SHORTDESC
+Bất hoại
+#OBSIDIANSHELL_LONGDESC
+Bộ phận của viên đạn.
+
+Được đẽo từ nanh của High Dragun, chiếc vỏ này là vật liệu duy nhất đủ bền để bọc Planar Lead.
+#MASTERYTOKEN_CASTLE_ENCNAME
+Master Round
+#MASTERYTOKEN_CASTLE_SHORTDESC
+Buồng thứ nhất
+#MASTERYTOKEN_CASTLE_LONGDESC
+Cổ vật hiếm này chứng tỏ đã làm chủ buồng thứ nhất.
+
+Các văn bản ngụy thư thu từ tín đồ của Order cho thấy Khẩu Súng và Viên Đạn có liên hệ nào đó.
+#MASTERYTOKEN_GUNGEON_ENCNAME
+Master Round
+#MASTERYTOKEN_GUNGEON_SHORTDESC
+Buồng thứ hai
+#MASTERYTOKEN_GUNGEON_LONGDESC
+Cổ vật mạnh mẽ này chứng tỏ đã làm chủ buồng thứ hai.
+
+Ai bước vào Gungeon đều bị nguyền ở lại, sống vô số kiếp để phá vỡ vòng lặp.
+#MASTERYTOKEN_MINES_ENCNAME
+Master Round
+#MASTERYTOKEN_MINES_SHORTDESC
+Buồng thứ ba
+#MASTERYTOKEN_MINES_LONGDESC
+Cổ vật phi thường này chứng tỏ đã làm chủ buồng thứ ba.
+
+Ít ai trở về từ con đường chết chóc dẫn đến Forge. Và càng ít người sống sót khi dấn vào vùng đất ít được khám phá hơn.
+#MASTERYTOKEN_CATACOMBS_ENCNAME
+Master Round
+#MASTERYTOKEN_CATACOMBS_SHORTDESC
+Buồng thứ tư
+#MASTERYTOKEN_CATACOMBS_LONGDESC
+Cổ vật phi phàm này chứng tỏ đã làm chủ buồng thứ tư.
+
+Một tượng đài về người anh hùng huyền thoại chào đón mọi kẻ thách thức Gungeon, dù danh tính họ đã mất theo năm tháng.
+#MASTERYTOKEN_FORGE_ENCNAME
+Master Round
+#MASTERYTOKEN_FORGE_SHORTDESC
+Buồng thứ năm
+#MASTERYTOKEN_FORGE_LONGDESC
+Cổ vật khó lường này chứng tỏ đã làm chủ buồng áp chót. 
+
+Người anh hùng huyền thoại hạ gục con quái vật ở tim Gungeon bằng năm viên đạn. Theo thần thoại, viên thứ sáu vẫn chưa được bắn.
+#MASTERYTOKEN_HELL_ENCNAME
+Master Round
+#MASTERYTOKEN_HELL_SHORTDESC
+Buồng cuối
+#MASTERYTOKEN_HELL_LONGDESC
+Cổ vật bất khả này chứng tỏ đã làm chủ buồng cuối cùng.
+
+Một chiếc vỏ đạn thánh. Chỉ nhìn thôi cũng ban cho tâm hồn một sự bình yên lớn lao. Gungeon đã yên nghỉ.
+#CONVICTUNLOCK_ENCNAME
+Vali tiền mặt
+#CONVICTUNLOCK_SHORTDESC
+Lòng tham
+#CONVICTUNLOCK_LONGDESC
+Bao đau đớn và khổ sở, bao hy sinh cá nhân... bao dối trá, giận dữ, phản bội và trả thù; tất cả có đáng không?
+
+Có.
+#PILOTUNLOCK_ENCNAME
+Bạn đồng hành
+#PILOTUNLOCK_SHORTDESC
+Tôi yểm trợ cho bạn
+#PILOTUNLOCK_LONGDESC
+Dù sướng hay khổ, anh chàng này luôn yểm trợ sau lưng bạn.
+
+Giờ đây, anh ấy cũng có thể nói thế về bạn.
+#SOLDIERUNLOCK_ENCNAME
+Huân chương Dũng cảm Thiên hà
+#SOLDIERUNLOCK_SHORTDESC
+Tăng lòng dũng cảm
+#SOLDIERUNLOCK_LONGDESC
+Tăng đáng kể sát thương lên kẻ địch mạnh.
+
+Huân chương trao cho lòng dũng cảm khi đối mặt cái chết chắc chắn.
+
+Nhưng quan trọng nhất, bạn đã không làm đơn vị thất vọng. Làm tốt lắm, Marine.
+#GUIDEUNLOCK_ENCNAME
+Sói
+#GUIDEUNLOCK_SHORTDESC
+Junior
+#GUIDEUNLOCK_LONGDESC
+Người bạn trung thành. Đã đợi nhiều năm để chủ nhân trở về.
+
+Từng làm bạn với Hunter từ lâu lắm rồi. Đoàn tụ với chủ nhân qua dòng thời gian vỡ vụn.
+#TETRISGUN_ENCNAME
+Tetrominator
+#TETRISGUN_SHORTDESC
+THANH DÀI!
+#TETRISGUN_LONGDESC
+Tetrominator bắn mọi cách xếp có thể của bốn viên đạn.
+
+Lạ thay, hình "thanh dài" có vẻ hiếm hơn những hình khác.
+#MTXGUN_ENCNAME
+Súng Giao Dịch Vi Mô
+#MTXGUN_SHORTDESC
+Nạp tiền để thắng
+#MTXGUN_LONGDESC
+Mọi người tham gia chế tạo khẩu súng này đều thấy đây là ý tồi, nhưng cấp trên vẫn bắt họ làm.
+
+Sau đó, ban quản lý đóng cửa nhà máy súng ấy vì làm ra khẩu súng chẳng ai thích.
+#SUPERMEATGUN_ENCNAME
+Super Meat Gun
+#SUPERMEATGUN_SHORTDESC
+Rất nhanh
+#SUPERMEATGUN_LONGDESC
+Làm từ thịt. Cầm khẩu súng này giúp người dùng di chuyển nhanh hơn một chút.
+#TENTACLEGUN_ENCNAME
+Xúc tu vực thẳm
+#TENTACLEGUN_SHORTDESC
+Quay đi đi
+#TENTACLEGUN_LONGDESC
+Một chiếc xúc tu kinh hoàng, bị chặt từ một con quỷ vực thẳm.
+
+Nó cử động theo những kiểu rất bất an.
+#ORIGAMIGUN_ENCNAME
+Origuni
+#ORIGAMIGUN_SHORTDESC
+Ngàn nhát cắt
+#ORIGAMIGUN_LONGDESC
+Khẩu súng này, thật khó tin, được gấp hoàn toàn từ giấy.
+
+Chỉ bậc thầy chế súng thực thụ mới tạo ra được thứ thanh nhã thế này.
+#BANANA_ENCNAME
+Chuối
+#BANANA_SHORTDESC
+Planpain
+#BANANA_LONGDESC
+Chuối giống súng, lại giàu kali. Món ăn nhẹ và/hoặc vũ khí tiện lợi cho Gungeoneer.
+#QUADLASER_ENCNAME
+Quad Laser
+#QUADLASER_SHORTDESC
+Không ai đánh bại nổi
+#QUADLASER_LONGDESC
+Cổ vật kỳ lạ này bắn ra luồng năng lượng Mặt Trăng cực mạnh. Dù chậm kinh khủng, không gì cản được nó.
+#GUZHENG_ENCNAME
+Gunzheng
+#GUZHENG_SHORTDESC
+Hối hả
+#GUZHENG_LONGDESC
+Một nhạc cụ đàn tranh cổ bị linh hồn báo thù ám. Khó chơi, nhưng chết chóc trong tay bậc thầy.
+#GORNCANNON_ENCNAME
+Pháo tự chế
+#GORNCANNON_SHORTDESC
+Bạn chỉ có một phát
+#GORNCANNON_LONGDESC
+Vũ khí tự chế nhồi đầy thuốc súng và mảnh đạn. Cực mạnh, nhưng chỉ bắn được một lần.
+#CAMERAGUN_ENCNAME
+Máy ảnh
+#CAMERAGUN_SHORTDESC
+Cười lên nào
+#CAMERAGUN_LONGDESC
+Chiếc máy ảnh do một nhà báo mang đến Gungeon. Nó đủ giống súng để sống sót nơi sâu thẳm Gungeon.
+#ICEGIANT_ENCNAME
+Frost Giant
+#ICEGIANT_SHORTDESC
+Nắm tay băng giá
+#ICEGIANT_LONGDESC
+Luồng gió Bắc Cực của khẩu súng này có thể đóng băng kẻ địch ở cự ly gần.
+
+Khẩu súng này từng được một người khổng lồ băng mang theo từ lâu. Dù họ không còn thống trị vực băng, vài cổ vật vẫn còn.
+#DEVOLVER_ENCNAME
+Devolver
+#DEVOLVER_SHORTDESC
+Thoái hóa
+#DEVOLVER_LONGDESC
+Có thể biến mọi mục tiêu (hoặc tình huống) về trạng thái tồi tệ hơn.
+
+Nồng mùi rượu rum.
+#ORANGEITEM_ENCNAME
+Cam
+#ORANGEITEM_SHORTDESC
+Bạn đâu phải Alexander
+#ORANGEITEM_LONGDESC
+Có quả cam này, phong cách của bạn... bốc đồng. Phòng thủ của bạn, bất khả xâm phạm.
+#SEVENLEAF_ENCNAME
+Cỏ bảy lá
+#SEVENLEAF_SHORTDESC
+May mắn!
+#SEVENLEAF_LONGDESC
+Hiếm gấp nhiều lần cỏ bốn lá, bùa bảy lá này ban cho người mang vận may đáng kinh ngạc.
+#BOOMERANG_ENCNAME
+Boomerang
+#BOOMERANG_SHORTDESC
+Thường sẽ quay lại
+#BOOMERANG_LONGDESC
+Boomerang có trước công nghệ súng, nhưng vẫn hữu ích lúc ngặt nghèo. Một cú ném tốt có thể làm choáng!
+#FULLHEART_ENCNAME
+Tim đầy
+#HALFHEART_ENCNAME
+Nửa tim
+#KEY_ENCNAME
+Chìa khóa
+#ARMOR_ENCNAME
+Giáp
+#CHESTDEMO_ENCNAME
+Sách Giải phẫu Rương
+#CHESTDEMO_SHORTDESC
+Phá dỡ có kiểm soát
+#CHESTDEMO_LONGDESC
+Cải thiện đồ trong rương bị phá.
+
+Kiến thức tích lũy của nhiều thế hệ thợ săn kho báu. Cuốn sách tiện dụng này mô tả cơ chế bên trong bí ẩn của các rương trong ngục.
+#CHESTVAMPIREITEM_ENCNAME
+Nhẫn Ma Cà Rồng Rương
+#CHESTVAMPIREITEM_SHORTDESC
+Hút máu từ gỗ
+#CHESTVAMPIREITEM_LONGDESC
+Hồi máu khi phá mở rương.
+
+Chiếc nhẫn này, chế từ khung của một mimic mạnh, vẫn khao khát nuốt chửng rương.
+#REVENGEITEM_ENCNAME
+Khát khao báo thù
+#REVENGEITEM_SHORTDESC
+Chết cùng ngươi
+#REVENGEITEM_LONGDESC
+Hạ gục một kẻ địch ngay trước khi chết sẽ ngăn cái chết.
+
+Đôi khi trả được thù là thứ duy nhất bạn còn lại.
+#POXCANNON_ENCNAME
+Poxcannon
+#POXCANNON_SHORTDESC
+Áo thun tệ hại
+#POXCANNON_LONGDESC
+Khẩu pháo bắn áo thun độ chế này bắn ra quần áo nhiễm bệnh.
+
+Kẻ địch bị hạ sau khi nhiễm đậu mùa sẽ để lại vũng chất nhầy chết người.
+#PAXGUN_ENCNAME
+Phím điều hướng
+#PAXGUN_SHORTDESC
+Vào ra
+#PAXGUN_LONGDESC
+Khi khẩu súng này hết đạn, nó bị phá hủy và tạo ra một chiếc rương.
+
+Tấm đệm này từng dùng để triệu tập một hội pháp sư cổ đại. Nó chai sạn vì dùng quá nhiều, nhất là Lùi, Lùi, Đấm Thấp.
+//Below needs translation
+#RANDOMBULLETS_ENCNAME
+Chance Bullets
+#RANDOMBULLETS_SHORTDESC
+RNG tốt
+#RANDOMBULLETS_LONGDESC
+Đôi khi bắn ra đạn của các súng khác đang mang.
+
+Những viên đạn này tạo ra các vết nứt không-thời gian nhỏ trong mỗi khẩu súng của người cầm, thỉnh thoảng dịch chuyển đạn từ súng này sang súng khác.
+#STOUTBULLETS_ENCNAME
+Stout Bullets
+#STOUTBULLETS_SHORTDESC
+Kề sát tận nơi
+#STOUTBULLETS_LONGDESC
+Tăng sát thương ở cự ly gần.
+
+Những viên đạn này lấy từ bộ sưu tập riêng của Frifle, nhưng thất lạc trong mê cung lần đầu ông ta vào Gungeon.
+#BLOODY9MM_ENCNAME
+Bloody 9mm
+#BLOODY9MM_SHORTDESC
+Thực tế chút đi
+#BLOODY9MM_LONGDESC
+Hiếm khi một viên đạn nổi điên.
+
+Nói gì thì nói, những viên đạn này nhuộm đầy máu của kẻ địch đã bị hạ.
+#LAMENTBOX_ENCNAME
+Lament Configurum
+#LAMENTBOX_SHORTDESC
+Shellraiser
+#LAMENTBOX_LONGDESC
+Chiếc hộp giải đố này phát ra những giai điệu du dương tuyệt đẹp khi được giải.
+
+Ai biết nó chứa điều kỳ diệu bí ẩn nào?
+#CHARMBULLETS_ENCNAME
+Charming Rounds
+#CHARMBULLETS_SHORTDESC
+Làm bằng tình yêu
+#CHARMBULLETS_LONGDESC
+Loại đạn mới được phát triển sau khi nghiên cứu kỹ Shotgun Full of Love.
+
+Trong lúc rèn, mỗi viên đạn được tôi trong nước mắt của những Bullet Kin trẻ tuổi, vô danh.
+#DRAGONBOOTS_ENCNAME
+Springheel Boots
+#DRAGONBOOTS_SHORTDESC
+Nhảy đôi
+#DRAGONBOOTS_LONGDESC
+Cho phép lăn né lần thứ hai khi đang lăn.
+
+Vốn được một tên trộm huyền thoại mang để leo những độ cao bất khả, đặc tính kỳ lạ của đôi giày này cho phép Gungeoneer kéo dài cú lăn né, nên là một món đồ cực kỳ mạnh. 
+#BATTLESTANDARD_ENCNAME
+Battle Standard
+#BATTLESTANDARD_SHORTDESC
+Tự lập cờ của mình!
+#BATTLESTANDARD_LONGDESC
+Tăng hiệu quả của đồng đội và kẻ địch bị mê hoặc.
+
+Trước khi xã hội Gundead phát triển, những bầy Bullet Kin hiếu chiến thường nhảy múa quanh các lá cờ này trước khi đột kích các tầng trên.
+#JUNKSHRINE_ENCNAME
+Ser Junkan's Boon
+#JUNKSHRINE_SHORTDESC
+Hiệp sĩ giáp sáng
+#ZOMBIEBULLETS_ENCNAME
+Zombie Bullets
+#ZOMBIEBULLETS_SHORTDESC
+Việc dang dở
+#ZOMBIEBULLETS_LONGDESC
+Thỉnh thoảng hoàn lại đạn khi đạn bắn trượt.
+
+Những phát bắn trượt đôi khi sống lại từ cõi chết, vô thức đi tìm sự an yên mà chúng chưa từng có khi còn sống.
+#HYPERLIGHTGUN_ENCNAME
+Hyper Light Blaster
+#HYPERLIGHTGUN_SHORTDESC
+Kỹ năng mài sắc
+#HYPERLIGHTGUN_LONGDESC
+Phát bắn trúng kẻ địch được hoàn lại.
+
+Vũ khí từng thuộc về một lữ khách dũng cảm, chiến tích đã chìm vào dòng thời gian. Ban đầu được thiết kế dùng cùng một lưỡi kiếm, khẩu này đã được sửa để tự nạp lại.
+#FLAKBULLETS_ENCNAME
+Flak Bullets
+#FLAKBULLETS_SHORTDESC
+Đón lấy nào!
+#FLAKBULLETS_LONGDESC
+Đạn bắn ra nổ thành các viên nhỏ hơn khi va chạm.
+
+Dù về mặt kỹ thuật flak không hoạt động thế này, Gungeon vốn luôn vận hành theo suy nghĩ ngây thơ về cách súng chạy hơn là cách chúng thật sự chạy.
+#GOLDBULLETS_ENCNAME
+Gilded Bullets
+#GOLDBULLETS_SHORTDESC
+Nhóm một phần trăm súng
+#GOLDBULLETS_LONGDESC
+Giàu có làm tăng sát thương.
+
+Những viên đạn rèn từ ngai vàng của một vị vua xa hoa có triều đại trước cả Gungeon.
+#MAGICBULLETS_ENCNAME
+Magic Bullets
+#MAGICBULLETS_SHORTDESC
+Đủ tiên tiến
+#MAGICBULLETS_LONGDESC
+Cho mọi viên đạn một cơ hội nhỏ biến hình.
+
+Mỗi viên đạn này đã được một nữ pháp sư quyền năng phù phép. Chúng có vẻ cực kỳ cổ xưa.
+#METROIDBOMBS_ENCNAME
+Roll Bomb
+#METROIDBOMBS_SHORTDESC
+Nạp sức mạnh
+#METROIDBOMBS_LONGDESC
+Tạo ra một quả bom khi lăn né.
+
+Cơ cấu kỳ lạ này nhả ra thuốc nổ khi được xoay.
+#JUNKAN_ENCNAME
+Đồ Bỏ
+#JUNKAN_SHORTDESC
+Lần sau... anh ta là ai?
+#JUNKAN_LONGDESC
+Đống rác kỳ lạ có tri giác. Nó có vẻ háo hức theo bạn trong hành trình.
+#SILVERBULLETS_ENCNAME
+Silver Bullets
+#SILVERBULLETS_SHORTDESC
+Kim loại thánh
+#SILVERBULLETS_LONGDESC
+Tăng cực mạnh sát thương lên kẻ Jammed. Cũng khá hiệu quả với trùm.
+
+Từng viên đạn này đã được ban phước để diệt kẻ bị nguyền.
+#CHAOSBULLETS_ENCNAME
+Chaos Bullets
+#CHAOSBULLETS_SHORTDESC
+Nếm thử Painbow
+#CHAOSBULLETS_LONGDESC
+Đạn có cơ hội làm... một điều gì đó với kẻ địch.
+
+Những viên đạn khó lường này thay đổi từng khoảnh khắc. Luôn hủy diệt, không bao giờ nhàm chán!
+#BLANKVEST_ENCNAME
+Full Metal Jacket
+#BLANKVEST_SHORTDESC
+Phòng thủ tự động
+#BLANKVEST_LONGDESC
+Tự động kích hoạt Blank hiện có khi gặp nguy hiểm.
+
+Một món đồ Gungeon nguyên bản. Chiếc áo bảo hộ này, cắt laser nguyên khối từ một Blank khổng lồ, nhận biết được khi người mặc bị đe dọa.
+#FAIRWEATHERFRIEND_ENCNAME
+Fairweather Friend
+#FAIRWEATHERFRIEND_SHORTDESC
+Khi thuận buồm xuôi gió
+#FAIRWEATHERFRIEND_LONGDESC
+Kẻ bám theo những người khỏe mạnh và thịnh vượng.
+#GLASSGUONSTONE_ENCNAME
+Glass Guon Stone
+#GLASSGUONSTONE_SHORTDESC
+Phòng thủ phù du
+#GLASSGUONSTONE_LONGDESC
+Chặn đạn, nhưng vỡ nếu chủ nhân bị thương.
+
+Món quà từ Lady of Pane. 
+
+Gungeoneer nào cầu nguyện với vị nữ thần ngớ ngẩn này sẽ nhận được phước lành là ba Glass Guon Stone.
+#DUELINGLASER_ENCNAME
+Dueling Laser
+#DUELINGLASER_SHORTDESC
+Thế này thú vị hơn!
+#DUELINGLASER_LONGDESC
+Không tốn đạn, nhưng nạp lại như một món đồ.
+
+Cách xa ngàn thế giới, trên một hành tinh chiến tranh tàn phá, khẩu súng này dùng trong các cuộc đấu tay đôi sinh tử. Tia mạnh của nó không tốn đạn, nhưng cần thời gian nạp lại. Bắn vội phải trả giá.
+#BLANKBULLETS_ENCNAME
+Blank Bullets
+#BLANKBULLETS_SHORTDESC
+Phòng thủ tốt nhất là...
+#BLANKBULLETS_LONGDESC
+Đạn trúng đích có thể kích hoạt một Blank tầm ngắn.
+
+Không hài lòng với súng bắn đạn để giết Đạn cầm súng bắn đạn, những viên đạn này được chế ra để giết đạn bắn từ súng của Bullet. Bullet.
+#BULLETGUN_ENCNAME
+Bullet
+#BULLETGUN_SHORTDESC
+Bắn ra súng
+#BULLETGUN_LONGDESC
+Khẩu súng kỳ lạ này, hình viên đạn, bắn ra những viên đạn hình khẩu súng.
+
+Những viên đạn hình súng đó tiếp tục bắn đạn khi đang bay, nhưng đạn đó trông như đạn thường. Kỹ thuật Gungeon thẳng thắn quá!
+#SHOTGUNGUN_ENCNAME
+Shell
+#SHOTGUNGUN_SHORTDESC
+Bắn ra súng shotgun
+#SHOTGUNGUN_LONGDESC
+Khẩu súng kỳ lạ này, hình vỏ đạn shotgun, bắn ra những viên đạn hình shotgun.
+
+Những viên đạn hình shotgun đó sẽ bắn tung một loạt đạn khi va chạm, y như shotgun thật.
+#BASEBALLBAT_ENCNAME
+Casey
+#BASEBALLBAT_SHORTDESC
+Đánh .50
+#BASEBALLBAT_LONGDESC
+Cây gậy bóng chày thường, được sửa để đánh đạn thay vì bóng. Đánh đạn kẻ địch trả lại đầy thù hận!
+
+Không gì xảy ra cho đến khi bạn vung gậy.
+#HAMMEROFDAWN_ENCNAME
+Mourning Star
+#HAMMEROFDAWN_SHORTDESC
+Mưa vệ tinh
+#HAMMEROFDAWN_LONGDESC
+Bắn một tia dò mục tiêu, khi giữ trên kẻ địch sẽ gọi một đợt tấn công từ quỹ đạo.
+
+Kéo dài khi còn giữ cò. Có thể điều hướng.
+#STARPEW_ENCNAME
+Starpew
+#STARPEW_SHORTDESC
+Gieo và gặt
+#STARPEW_LONGDESC
+Tích lực liên tiếp để bắn nhiều phát hơn!
+
+Một bình tưới do Bullet Kin dùng, những kẻ thậm chí chẳng hiểu cơ bản về nông nghiệp.
+#BALLOONGUN_ENCNAME
+Balloon Gun
+#BALLOONGUN_SHORTDESC
+Khí nóng
+#BALLOONGUN_LONGDESC
+Cho bay khi cầm, nhưng nổ khi chịu sát thương. Có thể bơm lại bằng hộp đạn.
+
+Quà tiệc quen thuộc ở các bữa tiệc Gungeon. Mà công bằng mà nói, tiệc Gungeon khá hiếm.
+#CRITICALGUN_ENCNAME
+Vorpal Gun
+#CRITICALGUN_SHORTDESC
+Chí mạng cỡ .50
+#CRITICALGUN_LONGDESC
+Thỉnh thoảng gây sát thương khổng lồ.
+
+Khẩu súng ngắn bắt mắt này được một thợ súng bị lãng quên rèn từ hàng trăm năm trước. Dù sức mạnh đã yếu đi, thỉnh thoảng nó nhớ lại uy lực xưa.
+#SHRINE_GLASS_ENCNAME
+Glass Armor
+#SHRINE_GLASS_SHORTDESC
+Phước lành của Pane
+#HELIXBULLETS_ENCNAME
+Helix Bullets
+#HELIXBULLETS_SHORTDESC
+Ca ngợi nhé
+#HELIXBULLETS_LONGDESC
+Súng bắn thêm một phát. Đạn bay theo hình xoắn ốc và gây sát thương thấp hơn chút. 
+
+Những viên đạn hóa thạch chứa DNA của một sinh vật Gungeon bị lãng quên.
+#EMPTYBOTTLE_ENCNAME
+Bottle
+#EMPTYBOTTLE_SHORTDESC
+Ngăn chứa tim
+#EMPTYBOTTLE_LONGDESC
+Có thể giữ tim hoặc đạn để dùng sau. Dùng một lần để thu thập, dùng lần nữa để tiêu thụ!
+#STRAFEGUN_ENCNAME
+STRAFE® Gun
+#STRAFEGUN_SHORTDESC
+Lối chơi tiên phong
+#STRAFEGUN_LONGDESC
+Bắn đinh nổ, phát nổ khi thả cò hoặc sau một lúc ngắn.
+
+Mẫu này thuộc bản phát hành lại Súng của năm 1996.
+#REMOTEBULLETS_ENCNAME
+Remote Bullets
+#REMOTEBULLETS_SHORTDESC
+Bàn tay vô hình
+#REMOTEBULLETS_LONGDESC
+Mọi viên đạn có thể được điều hướng sau khi bắn.
+
+Những động cơ tí hon này điều khiển từ xa được, cho phép người cầm đổi quỹ đạo tùy ý.
+#RELODESTONE_ENCNAME
+Relodestone
+#RELODESTONE_SHORTDESC
+Cực bắc Magunetic
+#RELODESTONE_LONGDESC
+Hút đạn kẻ địch trong chốc lát và đổi chúng thành đạn của bạn.
+
+Các phân tử trong mẩu đá hiếm này tự nhiên xếp thẳng hàng, khiến mọi viên đạn của chúng cùng hướng một phía.
+#RADGUN_ENCNAME
+Rad Gun
+#RADGUN_SHORTDESC
+Quá chất
+#RADGUN_LONGDESC
+Nạp đạn chủ động cho hiệu ứng cộng dồn dành cho những gã (và cô nàng) đủ ngầu.
+#CROWNOFGUNS_ENCNAME
+Crown of Guns
+#CROWNOFGUNS_SHORTDESC
+Tung hô
+#CROWNOFGUNS_LONGDESC
+Bắn nhanh mọi hướng.
+
+Chiếc vương miện cồng kềnh này biểu thị quyền thống trị trên những viên đạn.
+#CURSEBULLETS_ENCNAME
+Cursed Bullets
+#CURSEBULLETS_SHORTDESC
+Rợn quá
+#CURSEBULLETS_LONGDESC
+Lời nguyền tăng sát thương.
+
+Đạn thẳng từ ĐỊAAAA NGỤC!
+#YELLOWCHAMBER_ENCNAME
+Yellow Chamber
+#YELLOWCHAMBER_SHORTDESC
+"vật bị jammed"
+#YELLOWCHAMBER_LONGDESC
+Trong các ổ đạn của nó khắc một ký hiệu duy nhất đã mòn.
+
+Cho phép Kin nhìn thấy, như bạn vậy.
+#CUCCO_ENCNAME
+Chicken Flute
+#CUCCO_SHORTDESC
+Trò gà
+#CUCCO_LONGDESC
+Âm thanh từ nhạc cụ lạ này dường như đã triệu hồi một con gà.
+
+Hữu ích ghê!
+#CHESTTELEPORTER_ENCNAME
+Chest Teleporter
+#CHESTTELEPORTER_SHORTDESC
+Zap
+#CHESTTELEPORTER_LONGDESC
+Chuyển một rương sang tầng kế.
+
+Dụng cụ phiêu lưu khác thường này đẩy rương tiến lên trong dòng thời gian, khiến nó già đi và có thể lên cấp!
+#UBERBOTGUN_ENCNAME
+Robot's Left Hand
+#UBERBOTGUN_SHORTDESC
+Hẹn gặp lại
+#UBERBOTGUN_LONGDESC
+Bàn tay trái của một robot tấn công đã trốn đến Gungeon. 
+
+Hóa ra hầu hết robot đều thuận tay trái.
+//second update?
+#BANKBAG_ENCNAME
+Loot Bag
+#BANKBAG_SHORTDESC
+Không nổi được
+#BANKBAG_LONGDESC
+Mang lại của cải, dễ bị rách.
+
+Kích cỡ hoàn hảo cho chuyến đi gọn nhẹ hay buổi tập gym, chiếc túi duffle cổ điển này có vẻ ngoài vượt thời gian và dây đeo vai tháo rời có đệm. Không chống đạn.
+#PAYDAYDRILL_ENCNAME
+Drill
+#PAYDAYDRILL_SHORTDESC
+Sawgeant
+#PAYDAYDRILL_LONGDESC
+Mở rương khóa. Ồn ào.
+
+Thiết bị từng dùng để vào các ngăn trong cùng của kho tiền cổ đại. Chế tạo rẻ tiền, dễ hỏng. Trong văn bản cổ, từ "khoan" thường đi kèm các câu chửi thề.
+#PAYDAYMASK_ENCNAME
+Clown Mask
+#PAYDAYMASK_SHORTDESC
+Hỗ trợ ẩn danh
+#PAYDAYMASK_LONGDESC
+Mang lại sự ẩn danh, tình bạn.
+
+Những chiếc mặt nạ kiểu này từng dùng để khám phá các công trình nguyên thủy giống Gungeon chứa đầy tiền, nay gọi là "Mungeon". Ẩn danh rất quan trọng với các Mungeoneer thời đó. Thiết kế chú hề thân thiện được cho là giúp họ hòa hảo với cư dân bản địa.
+#HUNTERWAVE_ENCNAME
+Heroine (Wave Beam)
+#HUNTERICE_ENCNAME
+Heroine (Ice Beam)
+#HUNTERPLASMA_ENCNAME
+Heroine (Plasma Beam)
+#HUNTERHYPER_ENCNAME
+Heroine (Hyper Beam)
+#RUBERIFLE_ENCNAME
+Rubenstein's Monster
+#RUBERIFLE_SHORTDESC
+Unit 00
+#RUBERIFLE_LONGDESC
+Khẩu súng trường nảy đạn cực mạnh.
+
+Ghép từ các bộ phận tương thích của RUBE-ADYNE và nguyên mẫu của nó, khẩu súng chắp vá này mang sức sát thương tối đa trong một gói tiện lợi.
+#MEGAHAND_AIR_ENCNAME
+Air Shooter
+#MEGAHAND_HEAT_ENCNAME
+Atomic Fire
+#MEGAHAND_BUBBLE_ENCNAME
+Bubble Lead
+#MEGAHAND_CRASH_ENCNAME
+Crash Bomber
+#MEGAHAND_WOOD_ENCNAME
+Leaf Shield
+#MEGAHAND_METAL_ENCNAME
+Metal Blade
+#MEGAHAND_QUICK_ENCNAME
+Quick Boomerang
+#MEGAHAND_FLASH_ENCNAME
+Time Stopper
+#PLATINUMBULLETS_ENCNAME
+Platinum Bullets
+#PLATINUMBULLETS_SHORTDESC
+Đã phục vụ hơn một triệu
+#PLATINUMBULLETS_LONGDESC
+Mỗi lần phục vụ, chúng càng mạnh hơn.
+
+Những vỏ đạn sáng loáng này đã được rèn đi rèn lại hàng trăm nghìn lần, ít nhất là mười trăm.
+#TURKEY_ENCNAME
+Turkey
+#TURKEY_SHORTDESC
+Chạm ba lần
+#TURKEY_LONGDESC
+Hồi một ít đạn khi trúng ba phát liên tiếp.
+
+Theo ghi chép lịch sử, loài chim thế này thường được tặng khi hạ gục các nhóm sinh vật tên 'pin' bằng những quả đạn to và thô sơ.
+#GEGG_ENCNAME
+Weird Egg
+#GEGG_SHORTDESC
+Phép màu của súng
+#GEGG_LONGDESC
+Ấp dần theo thời gian. Dùng để nhận... thứ gì đó.
+
+Một quả trứng lạ tìm thấy trong Gungeon. Giàu protein.
+#DEVOLVERBULLETS_ENCNAME
+Devolver Rounds
+#DEVOLVERBULLETS_SHORTDESC
+Lùi hai bước
+#DEVOLVERBULLETS_LONGDESC
+Cho mọi viên đạn một cơ hội nhỏ làm kẻ địch thoái hóa.
+
+Mỗi viên đạn tuân theo hợp đồng đạn-súng tiêu chuẩn. Mỗi viên đều có thể thu hồi.
+#RACCOON_ENCNAME
+Raccoon
+#RACCOON_SHORTDESC
+Tên trộm tinh ranh
+#RACCOON_LONGDESC
+Giúp đi qua những khu vực nguy hiểm.
+
+Ở một thời đại khác, chú Raccoon này là tên trộm rất thành công. Nhưng sau khi nghịch du hành thời gian, nó bị ám ảnh và bỏ nghề trộm để theo kho báu vô tận của Gungeon.
+#CRITICALBULLETS_ENCNAME
+Vorpal Bullets
+#CRITICALBULLETS_SHORTDESC
+Xuyên thấu
+#CRITICALBULLETS_LONGDESC
+Thỉnh thoảng bắn một viên đặc biệt gây sát thương khổng lồ.
+
+Những viên đạn sành điệu này thất thường, chỉ bắn khi thích, và có lẽ chẳng bao giờ bắn lúc bạn thật sự cần.
+#RRRING_ENCNAME
+Ring of the Resourceful Rat
+#RRRING_SHORTDESC
+Fufufufufufu
+#RRRING_LONGDESC
+Chiếc nhẫn từng do Resourceful Rat đeo. Tượng trưng cho tình thân mong manh với một kẻ thù cũ.
+#CONTROLLER_ENCNAME
+3rd Party Controller
+#CONTROLLER_SHORTDESC
+Nắm quyền trực tiếp
+#CONTROLLER_LONGDESC
+Cho phép điều khiển trực tiếp kẻ địch.
+
+Được mua làm quà cho một đứa trẻ của Gungeon sau chuyến đi mỏ thành công đầu tiên. Do sự kết hợp chẳng may giữa vụng về phi thường và căn nhà đầy hố, tay cầm sớm lạc vào lòng sâu Gungeon.
+
+Một trong các cần gạt cực kỳ lắc lư.
+#GOLDJUNK_ENCNAME
+Gold Junk
+#GOLDJUNK_SHORTDESC
+Rác người này, báu người kia
+#GOLDJUNK_LONGDESC
+Đáng giá bằng trọng lượng của nó.
+
+Bản sao gần như hoàn hảo của một bao rác, được tạc tỉ mỉ bằng vàng ròng.
+#CRISISSTONE_ENCNAME
+Crisis Stone
+#CRISISSTONE_SHORTDESC
+Nạp. Nạp. Nạp.
+#CRISISSTONE_LONGDESC
+Bất khả xâm phạm khi nạp lại băng đạn rỗng.
+
+Viên đá này cộng hưởng mạnh khắp chiều không gian thứ tư, cho người mang bước ra khỏi khung thực tại. Lạ thay, chỉ hoạt động trong một số hoàn cảnh.
+#FOLDINGTABLE_ENCNAME
+Portable Table Device
+#FOLDINGTABLE_SHORTDESC
+Biết lúc nào nên gập
+#FOLDINGTABLE_LONGDESC
+Polyme tiên tiến gia cố mặt bàn ăn cầm tay tối tân này.
+#BLANKPERSONALITY_ENCNAME
+Holey Grail
+#BLANKPERSONALITY_SHORTDESC
+Chiếc bình khô héo
+#BLANKPERSONALITY_LONGDESC
+Kích hoạt hiệu ứng Blank khi nhận sát thương, nạp đầy đạn.
+
+Cổ vật của Kaliber này thất lạc theo thời gian cho đến khi Mine Flayer và đồng loại liên chiều không gian của chúng xuất hiện.
+#DARUMA_ENCNAME
+Daruma
+#DARUMA_SHORTDESC
+Vận may
+#DARUMA_LONGDESC
+Chỉ dùng được trong chốc lát sau khi né thành công một viên đạn. Dùng để phản đòn bằng Blank.
+
+Tượng nhỏ này là tiêu điểm cho tinh thần chiến đấu. Mang lại may mắn trong lúc chiến đấu sôi sục.
+#BRITTLEBULLET_ENCNAME
+Brittle Bullet
+#BRITTLEBULLET_SHORTDESC
+Rủi ro/Phần thưởng
+#BRITTLEBULLET_LONGDESC
+Tăng mạnh hỏa lực. Mọi đạn đang trang bị sẽ vỡ khi nhận sát thương.
+
+Phải là kẻ ngốc mới làm được chuyện ngầu. Vì thế mới ngầu!
+#BEEBULLETS_ENCNAME
+Bumbullets
+#BEEBULLETS_SHORTDESC
+Bumblecore
+#BEEBULLETS_LONGDESC
+Một số viên đạn này chứa ong.
+
+Những vỏ đạn này chứa tổ ong tí hon. Súng và ong là ví dụ kinh điển về khái niệm "cộng sinh". Tra thử đi!
+#SNOWBULLETS_ENCNAME
+Snowballets
+#SNOWBULLETS_SHORTDESC
+Sức mạnh bột tuyết
+#SNOWBULLETS_LONGDESC
+Đạn to dần và mạnh dần khi bay.
+
+Những viên đạn này hút các hạt đạn trong bầu không khí Gungeon, to dần đều đặn. Bullet Kin hay xếp chúng chơi cho vui. Cãi vã thường nổ ra vì chiếc khăn duy nhất trong Gungeon.
+#TABLETECHSHOTGUN_ENCNAME
+Table Tech Shotgun
+#TABLETECHSHOTGUN_SHORTDESC
+Lật kèo
+#TABLETECHSHOTGUN_LONGDESC
+Kỹ thuật cổ xưa này sẽ bắn một phát shotgun hung bạo khi lật bàn.
+
+Chương sáu của "Tabla Sutra". Trong cú lật có cả sự tạo ra thoáng chốc lẫn sự hủy diệt vĩnh viễn. Cả hai đều đáng trân trọng.
+#TABLETECHHOLE_ENCNAME
+Table Tech Hole
+#TABLETECHHOLE_SHORTDESC
+Lật vào hư vô
+#TABLETECHHOLE_LONGDESC
+Kỹ thuật cấm này khiến bàn bị lật tăng khối lượng theo cấp số nhân, và sụp đổ gần như tức thì.
+
+Một văn bản ngụy thư của "Tabla Sutra". Điều gì ta không thể lật, ta phải lặng lẽ bỏ qua.
+#TABLETECHLIFE_ENCNAME
+Table Tech Life
+#TABLETECHLIFE_SHORTDESC
+Con cái của cú lật 
+#TABLETECHLIFE_LONGDESC
+Kỹ thuật bị lãng quên này khiến bàn bị lật có tri giác, dù chỉ thoáng chốc.
+
+Một văn bản ngụy thư của "Tabla Sutra". Cuộn giấy cổ này gọi tên tablegrammaton, danh xưng bốn chữ của cái bàn.
+#BIGSHOTGUN_ENCNAME
+Big Shotgun
+#BIGSHOTGUN_SHORTDESC
+Khẩu shotgun to đùng
+#BIGSHOTGUN_LONGDESC
+Một khẩu shotgun to.
+
+So với Shotgun thường, khẩu này to hơn.
+#WOODBEAM_ENCNAME
+Wood Beam
+#WOODBEAM_SHORTDESC
+Nói nhỏ nhẹ
+#WOODBEAM_LONGDESC
+Một thanh xà gỗ, thường dùng trong xây dựng.
+
+Về kỹ thuật không phải súng, nhưng chắc bạn đập Bullet Kin tơi bời với nó được.
+#CUEBULLETS_ENCNAME
+Cue Bullets
+#CUEBULLETS_SHORTDESC
+Bullet Kin, vào lỗ góc
+#CUEBULLETS_LONGDESC
+Tăng mạnh lực đẩy lùi khi hạ kẻ địch; kẻ địch bị xác chết đập trúng nhận sát thương.
+
+Một Gungeoneer lừng danh thời xưa tên Blast Eddie nổi tiếng nhờ dùng những viên đạn này để bắn thắng đối thủ trong một ván của Winchester.
+#ARMOREDGUN_ENCNAME
+AC-15
+#ARMOREDGUN_SHORTDESC
+Cấp giáp khác không
+#ARMOREDGUN_LONGDESC
+Mạnh hơn khi người mang có giáp.
+
+Các kỹ sư làm ra khẩu súng này ban đầu định chế hệ thống xem đạn có trúng mục tiêu không, nhưng phép tính phản trực giác đến nỗi họ bỏ cuộc hẳn. Một vài người không còn nói chuyện với nhau!
+#GIANTHEAD_ENCNAME
+Stone Dome
+#GIANTHEAD_SHORTDESC
+Chế độ đầu bự
+#GIANTHEAD_LONGDESC
+Phun đạn, nỗi sợ.
+
+Đẽo từ một tảng lớn nguyên tố hiếm Cranium, gương mặt đá đáng sợ này là vật tổ của một vị thần giận dữ.
+#BOXINGGLOVE_ENCNAME
+Boxing Glove
+#BOXINGGLOVE_SHORTDESC
+Súng lục Hondo
+#BOXINGGLOVE_LONGDESC
+Bắn ra một găng tay đấm bốc, đại khái vậy.
+
+Do Resourceful Rat chế để gian lận khi đấm nhau, chiếc găng này được sửa để bật ra một cách hài hước.
+#BUBBLER_ENCNAME
+Bubble Blaster
+#BUBBLER_SHORTDESC
+Bọt xà phòng
+#BUBBLER_LONGDESC
+Bắn bong bóng. 
+
+Hiệu quả độc đáo trong hoàn cảnh thích hợp. Cũng là món đồ chơi vui cho em bé.
+#COMBINE_ENCNAME
+Combined Rifle
+#COMBINE_SHORTDESC
+Nửa mạng
+#COMBINE_LONGDESC
+Luân phiên bắn xung và một quả cầu năng lượng cực mạnh.
+
+Công nghệ ngoài hành tinh, được Hegemony of Man chiếm dụng sau khi giải phóng thành công Hành tinh 17.
+#EXOTICGUN_ENCNAME
+The Exotic
+#EXOTICGUN_SHORTDESC
+Bầy sói
+#EXOTICGUN_LONGDESC
+Bắn tên lửa tầm nhiệt nổ thành bầy đàn tầm ngắn. Kèm theo một người bạn hữu ích.
+
+Dù khẩu súng này được chế tạo ở nơi xa không tưởng, dường như định mệnh đã đưa nó đến Gungeon.
+#GLASSCANNON_ENCNAME
+Glass Cannon
+#GLASSCANNON_SHORTDESC
+Mong manh, chí mạng
+#GLASSCANNON_LONGDESC
+Mạnh, nhưng vỡ khi nhận sát thương.
+
+Bình thường, súng thủy tinh sẽ vỡ ngay lập tức, nhưng năng lượng Gungeon đã gia cố món đồ thiếu khôn ngoan này đến mức gần như dùng được.
+#GUNDERTALE_ENCNAME
+Gundertale
+#GUNDERTALE_SHORTDESC
+Tràn đầy quyết tâm
+#GUNDERTALE_LONGDESC
+Không bắn. Từ từ kết bạn với kẻ địch.
+
+Một khẩu ổ quay cổ. Nó hết đạn. Vào những ngày như thế này...
+#LIFEORB_ENCNAME
+Life Orb
+#LIFEORB_SHORTDESC
+Linh hồn ngươi thuộc về ta
+#LIFEORB_LONGDESC
+Hút ý chí từ kẻ địch.
+
+Món đồ để Gungeoneer cầm. Có thể dùng ý chí cướp được làm vũ khí chống lại kẻ thù của người cầm.
+#PLANETGUN_ENCNAME
+Mr. Accretion Jr.
+#PLANETGUN_SHORTDESC
+Khúc nhạc của các tầng thiên cầu
+#PLANETGUN_LONGDESC
+Bắn bản sao các hành tinh của một hệ mặt trời hư cấu. Sưu tập đủ tám!
+
+Nhờ mẹo phối cảnh, những hành tinh hai chiều này trông như hình cầu. Dù nhỏ hơn nhiều so với bản gốc, chúng vẫn đấm rất đau.
+#RECHARGEGUN_ENCNAME
+Turbo-Gun
+#RECHARGEGUN_SHORTDESC
+Chấn thương lặp lại
+#RECHARGEGUN_LONGDESC
+Khi đang nạp đạn, mỗi lần cố nạp thêm sẽ tăng hệ số sát thương.
+
+Nhiều năm trước, các Gungeoneer thông thái chế thiết bị tự bóp cò nhanh hơn tay người. Chẳng hiểu sao chúng lỗi thời.
+#TACHYONGUN_ENCNAME
+The Fat Line
+#TACHYONGUN_SHORTDESC
+Thuật ngữ rối rắm
+#TACHYONGUN_LONGDESC
+Bắn đạn từ vị trí mục tiêu về phía súng.
+
+Vì Tachyon là hạt chuyển động nhanh hơn ánh sáng, Hegemony of Man từ lâu dùng chúng để liên lạc giữa các vì sao. Như mọi công nghệ, cuối cùng nó bị vũ khí hóa. Nhưng tachyon đi ngược thời gian, khiến súng này khó ngắm.
+#TEAPOTGUN_ENCNAME
+Teapot
+#TEAPOTGUN_SHORTDESC
+Quái vật đơn nhãn
+#TEAPOTGUN_LONGDESC
+Đốt kẻ địch gần đó khi nạp đạn.
+
+Nạp đạn ấm trà này làm nóng các monocule H2O của nước bên trong.
+#TRIGUN_ENCNAME
+Triple Gun
+#TRIGUN_SHORTDESC
+Đạn dồn bầy
+#TRIGUN_LONGDESC
+Biến đổi giữa ba dạng tùy lượng đạn hiện có.
+
+Thoạt nhìn như súng bình thường, thực ra khẩu súng này là một loài cây rất hiếm.
+#BLACKREVOLVER2_ENCNAME
+Black Revolver
+#BLACKREVOLVER2_SHORTDESC
+Sâu sáu tầng
+#BLACKREVOLVER2_LONGDESC
+Khẩu súng lục này từng thuộc về kẻ mang một lời nguyền khủng khiếp. Viên đạn cuối trong ổ giúp bạn điều khiển đạn của kẻ địch trong chốc lát.
+
+Chạm vào thấy lạnh toát.
+#SPRENITEM_ENCNAME
+Sprun
+#SPRENITEM_SHORTDESC
+Đạo Của Súng
+#SPRENITEM_LONGDESC
+Biến thành vũ khí mạnh mẽ trong hoàn cảnh bí ẩn.
+
+Bullet Sprite này sẽ biến thành vũ khí năng lượng rực sáng cực mạnh trong một số điều kiện. Theo truyền thống, đó là chứng tỏ tay nghề giao hàng và bảo trì cầu. Nếu không có cầu, nó sẽ xét đến những thứ ít quan trọng hơn như lòng dũng cảm hay quyết tâm.
+#SPRENGUN_ENCNAME
+Windgunner
+#TEAPOT_ENCNAME
+Teapot
+#TEAPOT_SHORTDESC
+Quái Vật Đeo Kính
+#TEAPOT_LONGDESC
+Đốt kẻ địch ở gần khi nạp đạn. Có bạn bè thì càng tốt.
+
+Nạp đạn ấm trà này làm nóng các monocule H2O của nước bên trong.
+#SHOVEL_ENCNAME
+Knight's Gun
+#SHOVEL_SHORTDESC
+Lưỡi Cày
+#SHOVEL_LONGDESC
+Xả hỏa lực vào kẻ thù, đào đất.
+
+Chiếc xẻng đáng tin này được một chủng tộc du hành gồm những chiếc du thuyền có tri giác tặng cho một trong những Gungeoneer đầu tiên.
+#CHEESE_ENCNAME
+Elimentaler
+#CHEESE_SHORTDESC
+Đầy Lỗ Thủng
+#CHEESE_LONGDESC
+Phô mai hóa kẻ địch.
+
+Món khoái khẩu của Resourceful Rat. Anh ta không chuộng khẩu súng nào cả, chỉ sưu tầm để làm đầy kho báu, nhưng khẩu này thì đặc biệt ngon miệng.
+#TURTLE_PROBLEM_ENCNAME
+Turtle Problem
+#TURTLE_PROBLEM_SHORTDESC
+Vậy Có Bình Thường Không?
+#TURTLE_PROBLEM_LONGDESC
+Thu hút những con rùa bình thường.
+
+Bạn vừa thừa kế một rắc rối to.
+#HUNGRYBULLETS_ENCNAME
+Hungry Bullets
+#HUNGRYBULLETS_SHORTDESC
+Đói Đói Đói
+#HUNGRYBULLETS_LONGDESC
+Một số viên đạn có khả năng ăn thịt đồng loại.
+
+Phép thuật của Gungeon ban tri giác cho những viên đạn vừa bắn ra, và chúng quay về bản năng cơ bản nhất: kiếm ăn.
+#SHRINE_BLOOD_ENCNAME
+Hiến Tế
+#SHRINE_BLOOD_SHORTDESC
+Kaliber Mah Shakti De
+#BABYMIMIC_ENCNAME
+Baby Good Mimic
+#BABYMIMIC_SHORTDESC
+Tình Yêu Bắt Chước
+#BABYMIMIC_LONGDESC
+Mimic con bị bỏ rơi này nhớ anh em của nó, nên bám theo người đi theo đầu tiên mà nó thấy.
+#MACHOBRACE_ENCNAME
+Macho Brace
+#MACHOBRACE_SHORTDESC
+Xứng Công Sức
+#MACHOBRACE_LONGDESC
+Dụng cụ tập luyện này giúp đạn lớn mạnh. Phát bắn mạnh hơn khi bắn ngay sau khi lăn né. Không ảnh hưởng tốc độ.
+
+Muốn trở thành người giỏi nhất cần có sự tận tâm và chăm chỉ.
+#CHEESEWHEEL_ENCNAME
+Partially-Eaten Cheese
+#CHEESEWHEEL_SHORTDESC
+Ủ Gần 40 Năm
+#CHEESEWHEEL_LONGDESC
+Tạm thời đổi trò chơi bạn đang chơi.
+
+Được ủ trong một máy arcade cũ suốt hàng thập kỷ, miếng phô mai này thành món ngon, nhưng chỉ với những ai sành ăn.
+#RATBAG_ENCNAME
+Resourceful Sack
+#RATBAG_SHORTDESC
+Băng Chuột Tích Trữ
+#RATBAG_LONGDESC
+Cho phép trộm đạn của kẻ địch giữa không trung. Dùng để bắn đạn đã trộm.
+
+Chiếc bao bình thường, được Right People dùng để trộm cắp. Nó có mười ba miếng vá bằng nhiều chất liệu khác nhau.
+#RATBOOTS_ENCNAME
+Rat Boots
+#RATBOOTS_SHORTDESC
+Lướt Bay
+#RATBOOTS_LONGDESC
+Cho bất tử tạm thời và bay khi người mang đi qua hố.
+
+Tài trộm cắp của Resourceful Rat là huyền thoại, và đôi giày này đã giúp anh ta. Cuỗm từ một nhà thám hiểm tai nhọn xui xẻo.
+#COMPANIONSHRINE_ENCNAME
+Bạn Đồng Hành Dũng Cảm
+#COMPANIONSHRINE_SHORTDESC
+Bạn Trong Lúc Hoạn Nạn
+#DRAGUNPURP_ENCNAME
+High Dragunfire
+#DRAGUNPURP_SHORTDESC
+Dựng Sẵn
+#DRAGUNPURP_LONGDESC
+Cân bằng hoàn hảo, bắn nhanh. Sẽ đốt cháy kẻ thù.
+
+Từng bị cho là huyền thoại suông, nhưng việc tìm thấy khẩu súng này chứng minh nó luôn nằm trong các đại sảnh Gungeon, chỉ là bạn tìm chưa kỹ.
+#RATNOTE1_LONGDESC
+Tao lấy đồ của mày, mày vẫn cứ tiến lên; tao sẽ cố hơn, chuột này chào tạm biệt! -R.R.
+#RATNOTE2_LONGDESC
+Rương đỏ có, rương xanh nhiều hơn; trong đó có gì, tao cũng cuỗm sạch trơn! -R.R.
+
+Cảm ơn đồ nhé, %INSULT! -R.R.
+#RATNOTE3_LONGDESC
+Giá mà thấy mặt mày lúc này. Mong một món đồ, thấy mảnh giấy thay! -R.R.
+
+Cảm ơn đã luôn ủng hộ. Fufufufufufu... -R.R.
+#RATNOTE4_LONGDESC
+Giết mày thì chẳng vui gì; cho cười một trận, tao cuỗm khẩu súng đi! -R.R.
+
+Chúc may mắn, %INSULT! -R.R.
+#RATNOTE5_LONGDESC
+Nếu mày tìm được tao, tao bắt mày quỳ gối. Mày chỉ là loài gặm nhấm, tao mới là Big Cheese! -R.R.
+#RATNOTE6_LONGDESC
+Mày muốn tìm đường đi, nhưng chưa đủ hiểu biết. Đường dành cho mày, đừng gian lận trên mạng! -R.R.
+#RATNOTEMIMIC_LONGDESC
+Người bảo tao hay đùa, nhưng giận đã đóng chai; bắt Mimic nuốt trang này, đâu phải chuyện dễ dàng! 
+
+Thanh Mimic. -R.R.
+#SUNLIGHTSPEAR_ENCNAME
+Sunlight Javelin
+#SUNLIGHTSPEAR_SHORTDESC
+Hào Quang Rực Rỡ
+#SUNLIGHTSPEAR_LONGDESC
+Khiến kẻ địch phát sáng chói lòa.
+
+Ngọn lao này sinh ra từ sự ăn ý của hai anh hùng cùng chinh phục Gungeon.
+#VOIDCOREROCKET_ENCNAME
+Void Core Cannon
+#VOIDCOREROCKET_SHORTDESC
+Đòn Chí Mạng
+#VOIDCOREROCKET_LONGDESC
+Vốn được Void Core dùng cho chiến đấu giữa các tàu, vũ khí VCC bắn ra quả cầu plasma tăng tốc, tung cú đấm tàn phá.
+
+Mẫu cầm tay này là bản cải tiến thiết kế riêng cho Thunderbolt.
+#KALIBERPISTOL_ENCNAME
+High Kaliber
+#KALIBERPISTOL_SHORTDESC
+Kẻ Gặt Linh Hồn
+#KALIBERPISTOL_LONGDESC
+Có thể cắt đứt linh hồn kẻ địch.
+
+Khẩu súng rỗ và phồng này xé toạc linh hồn khỏi thân xác.
+#FINISHEDGUN_ENCNAME
+Finished Gun
+#FINISHEDGUN_SHORTDESC
+Cảm Ơn Đã Chơi
+#FINISHEDGUN_LONGDESC
+Một khẩu súng thống trị tất cả.
+
+Bản tuyệt xướng của một thợ súng lừng danh. Dù mới hoàn thành, nó lại thấy quen thuộc lạ lùng. Trên ổ xoay có khắc một chiếc đồng hồ cát nhỏ, cát đã đầy nửa dưới.
+#EVOLVER_ENCNAME
+Evolver
+#EVOLVER_SHORTDESC
+Tamagunchi
+#EVOLVER_LONGDESC
+Khẩu súng này biết thích nghi.
+
+Có người cãi rằng súng không thể đổi hình hay thích nghi với môi trường mới trong Gungeon, nhưng vũ khí này là bằng chứng không thể chối cãi. Từ khi nó được phát hiện, số người tự xưng là phủ nhận gunvolution đã tăng 4%.
+#CATBULLETKINGTHRONE_ENCNAME
+Cat Bullet King Throne
+#CATBULLETKINGTHRONE_SHORTDESC
+Ngai Mèo
+#CATBULLETKINGTHRONE_LONGDESC
+Bắn đạn tí hon khi lăn né.
+
+Ngai vàng này vốn dành cho bản vật lý. Do lỗi sản xuất, kích cỡ lệch hẳn, chỉ vừa với một con mèo. Cuối cùng nó bị ném vào Gungeon.
+#KALIBERITEM_ENCNAME
+Lich's Eye Bullets
+#KALIBERITEM_SHORTDESC
+Điểm Ngắm Sắt
+#KALIBERITEM_LONGDESC
+Từng được chúa tể Tầng Sáu dùng làm mắt giả, dù có thể chỉ để làm màu.
+
+Cặp đạn này tỏa ra sức mạnh ma thuật khôn lường.
+#TABLETECHHEAT_ENCNAME
+Table Tech Heat
+#TABLETECHHEAT_SHORTDESC
+Lật Nóng Bỏng
+#TABLETECHHEAT_LONGDESC
+Kỹ thuật bàn thời đại mới này tạo nhiệt và lửa khi lật bàn.
+
+Phụ lục E của "Tabla Sutra". Thời gian là ngọn lửa ta cháy trong đó. Bàn chỉ là tàn lửa của quá khứ.
+#ORBITALBULLETS_ENCNAME
+Orbital Bullets
+#ORBITALBULLETS_SHORTDESC
+Cách Mạng Chết Chóc
+#ORBITALBULLETS_LONGDESC
+Phát bắn trượt sẽ quay quanh.
+
+Việc phát triển những viên đạn này bắt đầu ngay sau khi Mr. Accretion Jr. thử nghiệm thực địa thành công.
+#BABYSHELLETON_ENCNAME
+Baby Good Shelleton
+#BABYSHELLETON_SHORTDESC
+Chàng Trai Mộ Phần
+#BABYSHELLETON_LONGDESC
+Tên hầu địa ngục này bị lạc và trốn trong rương. Giờ nó là của bạn.
+
+Được ghép từ vài chục vỏ đạn bỏ đi, thú theo Gundead này có sức mạnh vừa phải.
+#ENCIRCLER_ENCNAME
+Encircler
+#ENCIRCLE_SHORTDESC
+Vây Cả Lũ
+#ENCIRCLE_LONGDESC
+Vây quanh kẻ địch.
+
+Encircler bắn các hạt từ một chiều không gian cờ bạc, nơi mọi vật chất đều hình cầu.
+#PREDATOR_GUN_ENCNAME
+The Predator
+#PREDATOR_GUN_SHORTDESC
+Công Nghệ Cao $#!*
+#PREDATOR_GUN_LONGDESC
+Khóa mục tiêu. Theo dõi nhiệt của kẻ địch.
+
+Khẩu pháo plasma gắn vai này từng được một thợ săn ngoài hành tinh dùng. Gundead thường không chảy máu, nhưng súng này vẫn hạ chúng nhanh gọn.
+#JK47_ENCNAME
+JK-47
+#JK47_SHORTDESC
+Hàng Thay Thế
+#JK47_LONGDESC
+Sợi mì hình khẩu súng. Dọa kẻ địch khiếp vía.
+
+Sợi mì dài, dẹt, hình súng. Món chủ lực của ẩm thực Gundead. Tuy nhiên, Gundead có nỗi sợ ăn sâu trong văn hóa là bị mì súng xoay trúng, vì Gundead thanh thiếu niên bảo rằng sự mềm nhũn và ngoe nguẩy của sợi mì lây sang người mới khi chạm vào.
+#MOONCROWN_ENCNAME
+Moonlight Tiara
+#MOONCROWN_SHORTDESC
+Than Ôi, Sniperion
+#MOONCROWN_LONGDESC
+Bắn ánh trăng.
+
+Biểu tượng hoàng gia của xã hội từng sống trên mặt trăng cổ nhất của Gunymede, Sniperion. Chiếc vương miện này được một du khách có râu bí ẩn từ hành tinh tặng cho một nữ hoàng cổ đại. Truyền thuyết kể rằng người đó muốn có tình cảm của nữ hoàng và bị từ chối.
+#UPPERCASE_R_ENCNAME
+Uppercase R
+#UPPERCASE_R_SHORTDESC
+THEO BẢNG CHỮ CÁI!
+#UPPERCASE_R_LONGDESC
+Phiên bản viết hoa của chữ r.
+
+Dù chữ "R" viết hoa không giống súng, khoảng trống giữa hai nét dưới tạo hình một cái máng, mà máng nghe gần giống bắn. Phần còn lại thì rõ rồi.
+#GUNNER_ENCNAME
+GuNNER
+#GUNNER_SHORTDESC
+Không Kèm Ba Lô
+#GUNNER_LONGDESC
+Khẩu súng sặc sỡ này đổi hình theo chu kỳ, nên hơi khó cầm. Dù vậy, bạn chắc chắn sẽ bắn rất đã!
+#GLAIVE_ENCNAME
+Kruller Glaive
+#GLAIVE_SHORTDESC
+Đã Học Kiếm Pháp
+#GLAIVE_LONGDESC
+Mảnh kim loại đúc bóng loáng này được mua từ một quầy bán hàng ở trung tâm thương mại cổ xưa. Mẹ người mua bán nó ở chợ trời khi họ dọn đi cho một nhà sưu tầm trung niên. Người đó thề rằng cuối cùng nó sẽ đáng giá gấp nhiều lần. Tiếc là ông thất vọng, và nó vô giá trị khi ông cô đơn qua đời. Giờ nó nằm trong Gungeon!
+#GUNDERFURY_ENCNAME
+Gunderfury
+#GUNDERFURY_SHORTDESC
+Súng Của Nghề Súng
+#GUNDERFURY_LONGDESC
+Khẩu súng được ban phước của Gunseeker.
+
+Khẩu súng này lên kinh nghiệm sau mỗi lần hạ gục, và kháng lạ thường với các vết nứt thời gian của Gungeon. Kinh nghiệm tích lũy sẽ tồn tại xuyên thời gian.
+
+Khẩu súng trong truyền thuyết. Từng được Gunderaan, Hoàng Tử Súng, sử dụng, vũ khí này cuối cùng đến Gungeon sau khi bị hàng triệu kẻ ngốc dùng sai suốt vô số giờ.
+#KIRBYGUN_ENCNAME
+Puff Gun
+#KIRBYGUN_SHORTDESC
+Chiến Binh Giấc Mơ
+#KIRBYGUN_LONGDESC
+Todo
+#CHAMBERGUN_ENCNAME
+Chamber Gun
+#CHAMBERGUN_SHORTDESC
+Sản Phẩm Của Môi Trường
+#CHAMBERGUN_LONGDESC
+Biến đổi theo từng tầng.
+
+Khẩu súng này dùng hợp kim nhớ hình tiên tiến. Khi tiếp xúc với các kích thích môi trường khác nhau, nó phản ứng với muối trong cơ thể Gungeoneer và biến thành súng đặc trưng của nơi đó. Master Round cũng có thể ảnh hưởng hình dạng của vũ khí kỳ lạ này.
+#LUTE_ENCNAME
+Really Special Lute
+#LUTE_SHORTDESC
+Văn Phong Màu Tím
+#LUTE_LONGDESC
+Gần như chẳng phải súng, mà là cây đàn lute rất, rất đặc biệt. Ít nhất người ta bảo vậy. Có vẻ tiếp sức cho thính giả thân thiện.
+
+Nhạc cụ này thuộc về một Gungeoneer tài hoa đến khó chịu, người không ai biết tên thật. Ông chơi điêu luyện đến mức về già vẫn thấy phải kể cho một sử gia nổi tiếng. Ông tả từng buổi biểu diễn kỹ đến nỗi sử gia phải dùng nhiều trang chỉ để tả sự ngưỡng mộ của khán giả trong một bài hát. Nghe nói Gungeoneer ấy cũng từng giết một vị vua, và tìm Khẩu Súng để xóa hành động đó. Nhưng chi tiết câu chuyện không được ghi lại, vì sử gia đã hết mực.
+#MAGAZINERACK_ENCNAME
+Magazine Rack
+#MAGAZINERACK_SHORTDESC
+Đặt Hàng Qua Thư Tức Thì
+#MAGAZINERACK_LONGDESC
+Đặt xuống để tạo vùng đạn vô hạn.
+
+Thường thấy trong phòng khám bác sĩ của Gungeon, giá này bày đủ loại tạp chí. Những băng đạn bên trong sẽ hữu ích và dồi dào, kể cả với Gungeoneer ngắm tệ nhất.
+#KAGEBUNSHIN_ENCNAME
+Shadow Clone
+#KAGEBUNSHIN_SHORTDESC
+Không Cần Nhẫn Thuật
+#KAGEBUNSHIN_LONGDESC
+Tạo ra một bạn thứ hai tạm thời.
+
+Chất lượng bản sao này còn gây tranh cãi, nhưng tin hay không, nó đã được dùng rất nhiều trong Gungeon.
+
+Đừng nhầm với Clone. Clone cho bạn cơ hội sống thứ hai, còn Shadow Clone chỉ cười vào mặt bạn khi bạn chết.
+#RATCHETSCANNER_ENCNAME
+Scouter
+#RATCHETSCANNER_SHORTDESC
+Đảm Bảo Chất Lượng
+#RATCHETSCANNER_LONGDESC
+Hiển thị dữ liệu chiến đấu. Tăng một chút độ chính xác và sát thương.
+
+Chiếc scouter đã mòn vì dùng nhiều này cung cấp dữ liệu chi tiết về kẻ địch gặp trong Gungeon. Tên "Ritvik" được khắc trên viền.
+#LUTE_LONGDESC_V2
+Tiếp sức cho thính giả thân thiện.
+
+Gần như chẳng phải súng, mà là cây đàn lute rất, rất đặc biệt. Ít nhất người ta bảo vậy.
+
+Có vẻ lạc tông khi có lửa xanh xung quanh.
+#GLAIVE_LONGDESC_V2
+Mảnh kim loại đúc bóng loáng này được mua từ một quầy bán hàng ở trung tâm thương mại cổ xưa. Mẹ người mua bán nó ở chợ trời khi họ dọn đi cho một nhà sưu tầm trung niên. Người đó thề rằng cuối cùng nó sẽ đáng giá gấp nhiều lần. Tiếc là ông thất vọng, và nó vô giá trị khi ông qua đời. Giờ nó nằm trong Gungeon!
+#KATANA_ZERO_ENCNAME
+Katana Bullets
+#KATANA_ZERO_SHORTDESC
+Chì Gấp Lớp
+#KATANA_ZERO_LONGDESC
+Những viên đạn này nhắm thẳng mục tiêu và tiếp tục chém.
+
+Truyền thuyết kể về viên đạn katana nhanh và điêu luyện đến mức từng chém đôi một phân tử đạn giữa không trung.
+#ROBOTBULLETS_V2_LONGDESC
+Nhiễm điện mọi viên đạn bắn ra. Tăng độ chính xác.
+
+Quân xung kích của Hegemony of Man toàn là máy móc vô tâm, được che chắn khỏi điện áp. Còn nạn nhân của chúng đã học cách sợ cú giật không tránh khỏi từ vỏ đạn nhiễm điện.
+#GUNHAND_V2_LONGDESC
+Bàn tay phải của một robot tấn công đã trốn đến Gungeon. Khi Robot cầm, nó kết hợp với Junk để tăng toàn bộ sát thương.
+
+Chỉ là hệ thống phóng đạn đơn giản. Đáng tin, nhưng nòng ngắn nên thiếu tinh xảo. Dưới sự điều khiển của AI ngắm bắn, nó trở nên thật đáng sợ.
+#MEATBUN_LONGDESC_V2
+Hồi một ít máu. Tăng sát thương cho đến khi bị thương.
+
+Một chiếc bánh nướng thơm ngon, mới ra lò! Đôi khi mọi thứ cứ thế êm xuôi.
+#MUSTACHE_LONGDESC_V2
+Tiêu tiền làm tâm hồn dịu lại.
+
+Sức mạnh thương mại chảy trong huyết quản... và cả nang lông! Bộ ria này tích hợp theo chiều dọc các hiệp lực mua sắm, cho bạn cơ hội được hồi máu mỗi giao dịch.
+#BRACELETRED_SHORTDESC_V2
+Tiến Về Phía Trước
+#BRACELETRED_LONGDESC_V2
+Cứ di chuyển mà không lăn né hay bị đánh để tích lũy luồng động năng, có thể giải phóng bằng cách lăn né vào kẻ địch.
+
+Ở một thời đã qua của Gungeon, sự khan hiếm sai lầm khiến việc ném súng làm vũ khí cuối cùng có vẻ khả thi.
+
+Thời nay, khi đã khôn ngoan hơn, cư dân Gungeon hiểu rằng ném súng vừa vụng về vừa vô ích. Chiếc Ruby Bracelet ở dạng cũ vô dụng đến mức Gunsmith đã nung chảy và rèn lại.
+#CARDBOARDBOX_LONGDESC_V2
+Công nghệ tàng hình tối thượng. Đòn đánh lén gây thêm sát thương.
+
+Chẳng ai tinh mắt đến mức nhìn thủng một mẹo công phu thế này.
+#SYRINGEGUN_LONGDESC_V2
+Bắn ra dòng chất nhầy độc. Đạn có thể tái sử dụng.
+
+Syringe Gun được Médecins Sans Diplôme đặt cho Gungeon để truyền máu toàn bộ một lần. Thấy nguy hiểm, một Gungeoneer láu cá đã nhồi một con Poisbulon sống vào ống tiêm khổng lồ.
+#EMPTYBOTTLE_LONGDESC_V2
+Có thể chứa tim, đạn hoặc vật nhặt khác để dùng sau. Dùng một lần để thu thập, dùng lần nữa để thả!
+
+#SLINGER_GUN_ENCNAME
+Slinger
+#SLINGER_GUN_SHORTDESC
+Giã Từ Vũ Khí
+#SLINGER_GUN_LONGDESC
+Được một chuyên gia súng đạn huyền thoại mang đến Gungeon.
+
+Kẻ thù gọi ông là tay súng không phải vì tài ngắm bắn, mà vì thói quen lạ là ném thẳng khẩu súng khi hết đạn rồi thay bằng khẩu khác từ chiếc đai phép chứa cả triệu khẩu súng.
+///end of file

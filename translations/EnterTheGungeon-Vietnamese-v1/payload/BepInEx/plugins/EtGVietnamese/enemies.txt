@@ -1,0 +1,1353 @@
+#JUSTICE_ENCNAME
+Justice
+#KILLEDBYDEFAULT
+Phản xạ chậm của chính bạn
+#DEADENEMY
+Một Gã Đã Chết
+#FIRE
+Ngọn Lửa
+#GOOP
+Vũng Chất Nhầy
+#SHRINE
+Một Đền Thờ
+#EXPLOSION
+Một Vụ Nổ
+#PIT
+Một Cái Hố
+#MUSHROOM
+Một Cây Nấm
+#SMOKING
+Hút Thuốc
+#FORGE_HAMMER
+Một Cây Búa
+#TRAP
+Một Cái Bẫy Chết Người
+#THEFLOOR
+Mặt Sàn
+#BULLETGUNDEAD_ENCNAME
+Bullet Kin
+#BULLETGUNDEAD_SHORTDESC
+Hàng Tiêu Chuẩn
+#BULLETGUNDEAD_LONGDESC
+Bullet Kin là Gundead phổ biến nhất. 
+
+Những chiếc vỏ có tri giác này được ban sự sống hàng trăm năm trước, khi Viên Đạn vĩ đại giáng xuống và tạo ra Gungeon. 
+
+Chúng là sinh vật đơn giản, nhưng cảnh giác và trung thành.
+#BULLETGUNDEADEYEPATCH_ENCNAME
+Veteran Bullet Kin
+#BULLETGUNDEADEYEPATCH_SHORTDESC
+Mắt Thần
+#BULLETGUNDEADEYEPATCH_LONGDESC
+Dày dạn hơn đồng loại Bullet Kin thường, Veteran hiểu rõ hơn về súng đạn. 
+
+Những tay súng xảo quyệt này đoán trước chuyển động của mục tiêu, ngắm vào nơi chúng sẽ đến chứ không phải nơi chúng đang đứng.
+#BULLETGUNDEADBANDANA_ENCNAME
+Bandana Bullet Kin
+#BULLETGUNDEADBANDANA_SHORTDESC
+Vũ Trang Đầy Mình
+#BULLETGUNDEADBANDANA_LONGDESC
+Bullet Kin hung hăng, lao thẳng vào mục tiêu không sợ hãi, xả đạn từ súng lục tiểu liên một cách liều lĩnh.
+
+Một số người cho rằng chiếc bandana là mầm mống của văn hóa Gundead. Tuy vậy, bằng chứng chẳng có mấy ngoài thỉnh thoảng một cặp kính râm.
+#BULLETRIFLEMAN_ENCNAME
+Sniper Shell
+#BULLETRIFLEMAN_SHORTDESC
+Bắn Đi
+#BULLETRIFLEMAN_LONGDESC
+Sniper Shell mắt tinh đứng một mình thì dễ xử, nhưng yểm trợ cho Gundead khác thì khá nguy hiểm.
+
+Các nhà thám hiểm từng gặp chúng chia phe: Gundead lớn lên giống vũ khí chúng chọn, hay sinh ra đã hợp với một loại súng nhất định.
+#BULLETRIFLEPROFESSIONAL_ENCNAME
+Professional
+#BULLETRIFLEPROFESSIONAL_SHORTDESC
+TẤT CẢ MỌI NGƯỜI!
+#BULLETRIFLEPROFESSIONAL_LONGDESC
+Chỉ những Sniper Shell tài năng nhất mới được gọi là Professional.
+
+Những tay hành quyết thiện xạ này đã nâng cấp súng trường bằng đạn flak đặc chế, nổ thành mảnh đạn chết người khi trúng đích.
+#BULLETMANMAGIC_ENCNAME
+Wizbang
+#BULLETMANMAGIC_SHORTDESC
+Đạn Linh Hồn
+#BULLETMANMAGIC_LONGDESC
+Wizbang nổi tiếng với chiêu linh hồn xuất thể, những viên đạn chết người có thể xuyên qua các cõi vô hình.
+
+Họ bị Học Viện Gunjuration coi là kẻ bội giáo.
+#BLOBULON_ENCNAME
+Blobulon
+#BLOBULON_SHORTDESC
+Thắng Nhờ Số Đông
+#BLOBULON_LONGDESC
+Lính xung kích của Quân Đội Blobulon, Sư Đoàn 3. Có thể phân tách khi chết, áp đảo kẻ thù bằng số đông.
+
+Đế Chế Blobulon đáng sợ từng trải dài ngàn thế giới, và chỉ bắt đầu sụp đổ sau một chiến dịch mùa đông thảm họa qua vùng không gian cực lạnh.
+
+Blobulon khao khát chiến trận hơn mọi thứ, và trong Gungeon chúng được sống lại di sản vẻ vang và tàn bạo của mình.
+#BLOBULOID_ENCNAME
+Blobuloid
+#BLOBULOID_SHORTDESC
+Chia Để Trị
+#BLOBULOID_LONGDESC
+Khi một Blobulon chết, nó lập tức sinh ra hai Blobuloid đầy thù hận.
+
+Nhanh hơn hẳn tiền thân, Blobuloid nổi tiếng áp đảo con mồi bằng chiến thuật gọng kìm.
+#BLOBULIN_ENCNAME
+Blobulin
+#BLOBULIN_SHORTDESC
+Số Lượng Hơn Chất Lượng
+#BLOBULIN_LONGDESC
+Blobulin là cấp thấp nhất của Quân Đội Blobulon. 
+
+Những chiến binh cuồng tín này lao vào chiến đấu bất chấp tất cả. Tốc độ đầy hận thù của chúng chỉ sánh được với sự mong manh.
+#POISBULON_ENCNAME
+Poisbulon
+#POISBULON_SHORTDESC
+Chiến Tranh Hóa Học
+#POISBULON_LONGDESC
+Poisbulon là bước tiến đáng sợ trong chiến tranh của Blobulon, để lại vệt độc phía sau.
+
+Đế Chế Blobulon không ký Công Ước Guneva, nên không bị ràng buộc bởi các hạn chế truyền thống về vũ khí hóa học.
+#POISBULOID_ENCNAME
+Poisbuloid
+#POISBULOID_SHORTDESC
+Mối Quan Hệ Độc Hại
+#POISBULOID_LONGDESC
+Quy trình di truyền tạo ra Poisbulon đã gây ra một lỗi trong quá trình nhân bản.
+
+Dính chặt vào nhau, những khối nhầy bị hành hạ này chỉ biết đau đớn.
+#POISBULIN_ENCNAME
+Poisbulin
+#POISBULIN_SHORTDESC
+Sẵn Sàng Chiến Đấu
+#POISBULIN_LONGDESC
+Poisbulin, cuối cùng thoát khỏi nỗi đau làm Poisbuloid, hành quân theo khúc ca tự do và tấn công không màng gì.
+#BULLAT_ENCNAME
+Bullat
+#BULLAT_SHORTDESC
+Dơi Đạn
+#BULLAT_LONGDESC
+Những con dơi từng làm tổ ở đây đã bị Viên Đạn vĩ đại biến đổi. 
+
+Có thể bay tốc độ cao để tấn công, nhưng không sống sót nổi lực va chạm.
+#BULLATGHOST_ENCNAME
+Spirat
+#BULLATGHOST_SHORTDESC
+Dơi Ma
+#BULLATGHOST_LONGDESC
+Hồn ma của những Bullat chết anh dũng, trở về từ bên kia Bức Màn.
+
+Bullat Rỗng có thể đổi vị trí trước khi va chạm, khiến chúng trông như tấn công theo bầy.
+#BULLATGRENADE_ENCNAME
+Grenat
+#BULLATGRENADE_SHORTDESC
+Dơi Lựu Đạn
+#BULLATGRENADE_LONGDESC
+Grenat nổ khi va chạm.
+
+Chốt bị vứt của chúng là nguyên liệu quý trong Gunjuration.
+#BULLATSHOTGUN_ENCNAME
+Shotgat
+#BULLATSHOTGUN_SHORTDESC
+Dơi Đạn Ghém
+#BULLATSHOTGUN_LONGDESC
+Shotgat tách làm đôi, bắn theo hình chữ V. Đứng yên sẽ làm chúng ngắm trượt.
+#WIZARDPURPLE_ENCNAME
+Lore Gunjurer
+#WIZARDPURPLE_SHORTDESC
+Giờ Kể Chuyện!
+#WIZARDPURPLE_LONGDESC
+Không như đồng loại hiếu động, Lore Gunjurer thích nghiên cứu cổ thư hơn là luyện Ammomancy.
+
+Cẩn thận! Dù đang đọc sách, phép thuật tiềm ẩn của họ vẫn có thể gây hiệu ứng bất ngờ.
+#WIZARD_BLUE_ENCNAME
+High Gunjurer
+#WIZARD_BLUE_SHORTDESC
+Pháp Sư Xanh
+#WIZARD_BLUE_LONGDESC
+High Gunjurer biết nhiều hơn đúng một loại phép so với các anh em áo đỏ, và không bao giờ để họ quên điều đó.
+
+Những vòng đạn tròn của họ là minh chứng cho thuật bói địa chiêm. 
+#WIZARD_RED_ENCNAME
+Gunjurer
+#WIZARD_RED_SHORTDESC
+Pháp Sư Đỏ
+#WIZARD_RED_LONGDESC
+Học Viện Gunjuration dạy một dạng Ammomancy bí ẩn, nghệ thuật tạo đạn từ bên kia Bức Màn.
+
+Khi niệm chú, Gunjurer sẽ thu hồi đạn, làm phép mạnh hơn. Nhà thám hiểm khôn ngoan nên đợi vòng đạn vỡ rồi mới tấn công.
+#WIZARD_YELLOW_ENCNAME
+Apprentice Gunjurer
+#WIZARD_YELLOW_SHORTDESC
+Thợ Nặn Đạn
+#WIZARD_YELLOW_LONGDESC
+Ít kinh nghiệm hơn các Ammomancer khác, Apprentice Gunjurer phải rèn nghề bằng cách xếp đạn thành nhiều hình đơn giản.
+#SHOTGUNMAN_ENCNAME
+Red Shotgun Kin
+#SHOTGUNMAN_SHORTDESC
+Đỏ, Chết.
+#SHOTGUNMAN_LONGDESC
+Vỏ của Red Kin là loại vạm vỡ và bền bỉ nhất trong các Shotgundead.
+
+Trong xã hội Bullet, Shotgun Kin thường làm côn đồ thi hành luật cho đám đàn em nhỏ con hơn.
+#SHOTGUNMANBLUE_ENCNAME
+Blue Shotgun Kin
+#SHOTGUNMANBLUE_SHORTDESC
+Xanh, Toang.
+#SHOTGUNMANBLUE_LONGDESC
+Vỏ đạn của Blue Kin bắn nhanh hơn anh em Red, còn lại thì cũng na ná nhau.
+
+Shotgun Kin nổ tung khi chết, như một màn trả thù cuối cùng với kẻ hạ gục chúng.
+#GHOST_ENCNAME
+Hollowpoint
+#GHOST_SHORTDESC
+Gundead Bất Tử
+#GHOST_LONGDESC
+Có thể tàng hình rồi hiện hình tùy ý, những hồn ma này vẫn bám lấy lối chiến đấu thuở còn sống.
+
+Khi một Bullet Kin chết, nó bị đày xuống Hollow. Những vỏ đạn đã bắn này đôi khi quay về Chamber cũ, mang thêm sức mạnh ma quái.
+#RUBBERBULLET_ENCNAME
+Rubber Kin
+#RUBBERBULLET_SHORTDESC
+Vô Hại
+#RUBBERBULLET_LONGDESC
+Rubber Kin cố hất văng mục tiêu đi khắp nơi, nhưng không thể gây sát thương trực tiếp.
+
+Hăng máu đánh nhau, nhưng quá yếu cho những trận đấu súng trong Gungeon.
+#TASERBULLET_ENCNAME
+Tazie
+#TASERBULLET_SHORTDESC
+Giật Điện
+#TASERBULLET_LONGDESC
+Chán bị xô đẩy, Tazie là Rubber Gundead đã tiến hóa ra khả năng tấn công.
+
+Nhanh nhẹn và chạm vào là giật, Tazie có thể rất nguy hiểm.
+#GRENADEGUY_ENCNAME
+Pinhead
+#GRENADEGUY_SHORTDESC
+Cá Tính Bùng Nổ
+#GRENADEGUY_LONGDESC
+Pinhead sống vì khoảnh khắc tự bùng cháy rực rỡ của mình. Coi chừng cú nhảy của chúng!
+
+Kiên định với mục đích, Pinhead sẵn sàng hy sinh để bảo vệ Gungeon và kho báu của nó.
+#BLIZZBULON_ENCNAME
+Blizzbulon
+#BLIZZBULON_SHORTDESC
+Món Ăn Ngon Nhất Khi Lạnh
+#BLIZZBULON_LONGDESC
+Coi chừng đợt bắn vòng tròn của Blizzbulon, vì nó luôn báo trước vài đòn nhắm thẳng vào bạn.
+
+Được Đế chế Blobulonian tạo ra cho chiến dịch mùa đông thất bại, Blizzbulon không chút thương xót trong trái tim băng giá.
+#CUBULON_ENCNAME
+Cubulon
+#CUBULON_SHORTDESC
+Đối Xứng Đáng Sợ
+#CUBULON_LONGDESC
+Blobulon thăng cấp đã biết bay. Cú đập của chúng hất văng dữ dội số đạn tích trong cơ thể sền sệt.
+
+Quân đội Blobulonian luôn thực dụng. Nén thân thành hình khối, Cubulon xếp gọn hơn trên tàu quân sự trong các chiến dịch chinh phạt. 
+#CUBULEAD_ENCNAME
+Cubulead
+#CUBULEAD_SHORTDESC
+Cái Chết Từ Tính
+#CUBULEAD_LONGDESC
+Miễn nhiễm sát thương khi cứng lại.
+
+Cubulon giữ hình khối quá lâu sẽ cứng lại, không thể trở về dạng nhão ban đầu. Cubulead chấp nhận số phận này, và có thể nhiễm từ cơ thể thép để kéo đạn của mình quay về.
+#SUNBURST_ENCNAME
+Muzzle Wisp
+#SUNBURST_SHORTDESC
+Chớp Nhanh
+#SUNBURST_LONGDESC
+Khi những khẩu súng lớn nhất khai hỏa, tia lửa nòng chói lòa triệu hồi các Wisp này.
+
+Kinh thánh của Order nói ngôi sao mà Gunymede quay quanh chính là một Wisp, sinh ra khi Viên Đạn vĩ đại bắn từ thiên giới.
+#SUNBURSTBLUE_ENCNAME
+Muzzle Flare
+#SUNBURSTBLUE_SHORTDESC
+Xanh Rực Cháy
+#SUNBURSTBLUE_LONGDESC
+Đừng coi thường những quả cầu sáng này. Cháy nóng hơn các Wisp khác, ít ai thấy được ánh rực rỡ của chúng mà sống sót.
+
+Những sinh vật này thỉnh thoảng trồi lên từ đáy Gungeon. Hoang mang và thất thường, chúng thắp sáng bầu trời bằng ánh chói lòa.
+#ICECUBEGUY_ENCNAME
+Mountain Cube
+#ICECUBEGUY_SHORTDESC
+Cảnh Báo Tuyết Lở
+#ICECUBEGUY_LONGDESC
+Những hộ vệ vạm vỡ này tấn công kẻ xâm nhập theo mọi hướng, miễn là ngang hoặc dọc.
+
+Mountain Cube cũng tồn tại bên ngoài Gungeon, và từng bị bắt gặp mặc áo len sến súa.
+#FLOATINGEYE_ENCNAME
+Beadie
+#FLOATINGEYE_SHORTDESC
+Mắt Có Vấn Đề
+#FLOATINGEYE_LONGDESC
+Nô lệ theo ý chí của Beholster.
+
+Những quái thai này được triệu hồi mỗi khi Beholster bắn vũ khí đặc trưng của nó, Con Mắt.
+#POWDERSKULL_ENCNAME
+Skusket
+#POWDERSKULL_SHORTDESC
+Đầu Lâu Thuốc Súng
+#POWDERSKULL_LONGDESC
+Đầu lâu của những nhà thám hiểm bị lãng quên, nhồi đầy thuốc súng từ Mines của Gungeon. 
+#MUSHROOMGUYSMALL_ENCNAME
+Fungun
+#MUSHROOMGUYSMALL_SHORTDESC
+Nấm Nổ
+#MUSHROOMGUYSMALL_LONGDESC
+Nấm con. Những myconid này đã thích nghi với Gungeon, phóng ra đám mây đạn chết người thay cho bào tử.
+
+Thường thấy bên cạnh Spogre nguy hiểm hơn nhiều.
+#MUSHROOMGUYGIANT_ENCNAME
+Spogre
+#MUSHROOMGUYGIANT_SHORTDESC
+Nấm Nổ Tung
+#MUSHROOMGUYGIANT_LONGDESC
+Nấm cha mẹ. Spogre cao sừng sững trên đám Fungun con, và mây đạn của chúng cũng to tương xứng.
+#MET_ENCNAME
+Gat
+#MET_SHORTDESC
+Tấn Công Là Thượng Sách
+#MET_LONGDESC
+Gat là lính gác cơ khí, do một nhà thám hiểm lanh lợi chế tạo từ nhiều năm trước.
+
+Nay chúng đã hòa nhập hoàn toàn vào xã hội Gundead và không còn nhớ chủ cũ.
+#MIMICWOOD_ENCNAME
+Mimic
+#MIMICWOOD_SHORTDESC
+Bất Ngờ Chưa!
+#MIMICWOOD_LONGDESC
+Mimic rất nguy hiểm, vì nhiều Gungeoneer dại dột lơ là trước rương báu.
+
+Một số chuyên gia cho rằng Mimic mới là chủ thật sự của mọi ngục tối, vì không quái vật nào thoải mái hơn nó.
+#SHOTGUNCREECHER_ENCNAME
+Creech
+#SHOTGUNCREECHER_SHORTDESC
+Một Khẩu Shotgun?
+#SHOTGUNCREECHER_LONGDESC
+Creech là bản nhại quỷ dị của Shotgun Kin. Vỏ đạn giả của nó che một đống mắt đang giật. 
+#COALGUY_ENCNAME
+Coaler
+#COALGUY_SHORTDESC
+Nóng Quá Đi!
+#COALGUY_LONGDESC
+Coaler là cục than thô cầm vũ khí, dù không rõ chúng có mục đích rõ ràng như Gundead.
+
+Cẩn thận, chúng dễ bắt lửa, và đi loạng choạng khi đang cháy.
+#GATLINGGULL_TITLE
+GATLING GULL
+#GATLINGGULL_SUBTITLE
+CHIM BẮN LIÊN HOÀN
+#GATLINGGULL_QUOTE
+
+#GATLINGGULL_ENCNAME
+Gatling Gull
+#GATLINGGULL_SHORTDESC
+Chim Bắn Liên Hoàn
+#GATLINGGULL_LONGDESC
+Làm tổ ở Chamber đầu tiên, con chim này đuổi kẻ xâm nhập bằng vũ khí đặc trưng của nó.
+
+Bị phép thuật Gungeon biến đổi, nó đã quên từ lâu mình từng ra sao trước khi Viên Đạn vĩ đại giáng xuống.
+#BEHOLSTER_TITLE
+BEHOLSTER
+#BEHOLSTER_SUBTITLE
+CON MẮT QUỶ!
+#BEHOLSTER_QUOTE
+
+#BEHOLSTER_ENCNAME
+Beholster
+#BEHOLSTER_SHORTDESC
+Quả Cầu Nhiều Súng
+#BEHOLSTER_LONGDESC
+Ác quỷ từ vực sâu. Beholster dùng sáu khẩu súng cùng lúc, khẩu sau đáng sợ hơn khẩu trước. 
+
+Con mắt khổng lồ của nó phóng được tia năng lượng lớn, nhưng không quay nhanh được khi đang bắn.
+#BUNKERBOSS_TITLE
+BUNKER
+#BUNKERBOSS_SUBTITLE
+CĂN CỨ TIỀN TIẾN
+#BUNKERBOSS_QUOTE
+
+#BUNKERBOSS_ENCNAME
+Bunker
+#BUNKERBOSS_SHORTDESC
+Vị Trí Kiên Cố
+#BUNKERBOSS_LONGDESC
+Tường hầm này dày mấy bước chân, và tối quá nên không rõ ai đang điều khiển các tháp pháo.
+
+Hình như có thứ gì đó đang cựa quậy bên trong.
+#BUNKERMIMICBOSS_ENCNAME
+Bunker
+#BUNKERMIMICBOSS_SHORTDESC
+Vị Trí Kiên Cố
+#BUNKERMIMICBOSS_LONGDESC
+Tường hầm này dày mấy bước chân, và tối quá nên không rõ ai đang điều khiển các tháp pháo.
+
+Hình như có thứ gì đó đang cựa quậy bên trong.
+#BULLETKING_TITLE
+BULLET KING
+#BULLETKING_SUBTITLE
+TRÊN NGAI CHÌ
+#BULLETKING_QUOTE
+
+#BULLETKING_ENCNAME
+Bullet King
+#BULLETKING_SHORTDESC
+Loạt Đạn Bùng Nổ
+#BULLETKING_LONGDESC
+Ngồi trên Lead Throne, Bullet King cai trị Gundead của Leadfort. Ông sẽ tiếp bất kỳ ai đủ gan tới được thánh địa của mình.
+
+Coi chừng Chancellor của ông, vì hắn đang nén một cơn thịnh nộ khủng khiếp.
+#OLDBULLETKING_TITLE
+OLD KING
+#OLDBULLETKING_SUBTITLE
+CHIẾN BINH BẤT DIỆT
+#OLDBULLETKING_ENCNAME
+Old King
+#OLDBULLETKING_SHORTDESC
+Chiến Binh Bất Diệt
+#OLDBULLETKING_LONGDESC
+Vị vua cổ xưa, người bảo vệ lăng mộ hoàng gia, sống mãi như một á thần.
+#BULLETSKELETON_ENCNAME
+Skullet
+#BULLETSKELETON_SHORTDESC
+Trơ Xương
+#BULLETSKELETON_LONGDESC
+Skullet là Gundead được nạp lại bằng Ammomancy hắc ám. 
+
+Chúng có thể được triệu hồi hàng loạt từ các nấm mồ của Hollow.
+#NECROMANCER_ENCNAME
+Ammomancer
+#NECROMANCER_SHORTDESC
+Chúa Tể Hầm Mộ
+#NECROMANCER_LONGDESC
+Ammomancer là Gunjurer hắc ám bị trục xuất khỏi các tầng trên của Gungeon.
+
+Hay né tránh, nhưng Gundead chúng triệu hồi có thể cực nguy hiểm, và đánh mãi không dứt.
+#ZOMBULLET_ENCNAME
+Spent
+#ZOMBULLET_SHORTDESC
+Ổ Đạn Rỗng
+#ZOMBULLET_LONGDESC
+Spent là Gundead vô hồn, được nạp lại mà không có linh hồn bên trong.
+
+Chúng không còn dùng được súng, nhưng dễ dàng áp đảo một Gungeoneer đơn độc.
+#SHELLETON_ENCNAME
+Shelleton
+#SHELLETON_SHORTDESC
+Chúa Tể Mồ Mả
+#SHELLETON_LONGDESC
+Shelleton là tay sai địa ngục của thế lực hắc ám bị đày xuống Chamber thứ 6. 
+
+Hình thành từ hàng trăm vỏ đạn bỏ đi, những linh hồn Gundead này nắm sức mạnh khủng khiếp. Chừng nào đầu lâu còn nguyên, chúng sẽ hồi đầy sức.
+#SPECTRE_ENCNAME
+Spectre
+#SPECTRE_SHORTDESC
+Kẻ Lang Thang
+#SPECTRE_LONGDESC
+Hollowpoint đầy thù hận này khóa mục tiêu và trút xuống một loạt đạn kinh hoàng.
+#MUMMY_ENCNAME
+Gummy
+#MUMMY_SHORTDESC
+Quấn Kín Mít
+#MUMMY_LONGDESC
+Coi chừng thần chú đen tối của chúng, dẫn đường cho đạn sống tới con mồi.
+
+Thời Old King còn trị vì, Gundead cổ đại quấn chặt vỏ đạn đã bắn bằng băng vải rồi rút đầu đạn ra khỏi vỏ. Cách này giữ viên đạn nguyên vẹn nhiều năm.
+#BULLETBROS_TITLE
+TRIGGER TWINS
+#BULLETBROS_NEWSTRINGFORHEALTHBAR
+Trigger Twins
+#BULLETBROS_SUBTITLE
+NÃ ĐÔI
+#BULLETBROS_QUOTE
+
+#BULLETBROS_SMILEY_ENCNAME
+Smiley
+#BULLETBROS_SMILEY_SHORTDESC
+Viên Đạn Ngoan
+#BULLETBROS_SMILEY_LONGDESC
+Trẻ hơn và vô tư hơn anh mình, Smiley phụ trách huấn luyện các Bullet Kin non. 
+
+To lớn và oai hơn Gundead thường, cặp Trigger Twins canh giữ Chamber đầu tiên khỏi các Gungeoneer tập sự.
+#BULLETBROS_SHADES_ENCNAME
+Shades
+#BULLETBROS_SHADES_SHORTDESC
+Viên Đạn Hư
+#BULLETBROS_SHADES_LONGDESC
+Đúc từ cùng một khuôn, Shades và Smiley luôn kề vai sát cánh.
+
+Nếu một trong hai Trigger Twins ngã xuống, người còn lại sẽ càng quyết tâm diệt Gungeoneer xâm nhập.
+#BOSSSTATUES_TITLE
+KILL PILLARS
+#BOSSTATUES_NEWSTRINGFORHEALTHBAR
+KILL PILLARS
+#BOSSTATUES_NEWSTRINGFORHEALTHBAR2
+Kaliber Idol
+#BOSSSTATUES_SUBTITLE
+TRÁI TIM ĐÁ
+#BOSSSTATUES_QUOTE
+
+#BOSSSTATUES_ENCNAME
+Kill Pillars
+#BOSSSTATUES_SHORTDESC
+Trái Tim Đá
+#BOSSSTATUES_LONGDESC
+Tượng cổ của các anh hùng Gundead đã giải ngũ, được linh hồn thù hận làm cho sống dậy.
+
+Ít Gundead nào sánh được ác ý của những thần tượng bị lãng quên này. Có lẽ chúng bị trói buộc bởi một thế lực còn đen tối hơn...?
+#DEMONWALL_TITLE
+WALLMONGER
+#DEMONWALL_SUBTITLE
+CỐI QUỶ
+#DEMONWALL_QUOTE
+
+#DEMONWALL_ENCNAME
+Wallmonger
+#DEMONWALL_SHORTDESC
+Cối Quỷ
+#DEMONWALL_LONGDESC
+Bức tường địa ngục chặn lối vào Forge.
+
+Sau khi Gungeoneer đầu tiên vượt qua Hollow, các Gunjurer quyền năng đã nặn Wallmonger từ vỏ của hàng trăm Gundead giải ngũ. 
+#DRAGUN_TITLE
+HIGH DRAGUN
+#DRAGUN_SUBTITLE
+CỔ XƯA VÀ ĐÁNG KÍNH
+#DRAGUN_QUOTE
+
+#DRAGUN_ENCNAME
+Dragun
+#DRAGUN_SHORTDESC
+Hơi Thở Tử Thần
+#DRAGUN_LONGDESC
+Khi chưa bị quấy rầy, Dragun thích nằm trên núi đạn, canh giữ kho báu đầy ghen tị. 
+
+Mọi Dragun đều là hậu duệ của Gunrax, Shelldrake đầu tiên. Từng được cho là bất khả chiến bại, nhưng giờ đã xác nhận những sinh vật khủng khiếp này có thể bị giết.
+#HIGHPRIEST_TITLE
+HIGH PRIEST
+#HIGHPRIEST_SUBTITLE
+NGƯỜI ĐẦU TIÊN CỦA ORDER
+#HIGHPRIEST_QUOTE
+
+#HIGHPRIEST_ENCNAME
+High Priest
+#HIGHPRIEST_SHORTDESC
+Người Đầu Tiên Của Order
+#HIGHPRIEST_LONGDESC
+Hiện thân của Kaliber trên cõi phàm, High Priest dẫn dắt Order of the True Gun.
+#BOSSDOORMIMIC_TITLE
+DOOR LORD
+#BOSSDOORMIMIC_SUBTITLE
+MỐI ĐE DỌA ẨN GIẤU
+#BOSSDOORMIMIC_QUOTE
+
+#BOSSDOORMIMIC_ENCNAME
+Door Lord
+#BOSSDOORMIMIC_SHORTDESC
+Bậc Thầy Mimic
+#BOSSDOORMIMIC_LONGDESC
+Một Mimic cửa khổng lồ chủ động săn Gungeoneer. 
+
+Mimic là loài cực kỳ cổ xưa và đáng kính. Các nhà Gungeon học ước tính những Mimic già nhất có lẽ còn có trước cả Gungeon.
+#GIANTPOWDERSKULL_TITLE
+CANNONBALROG
+#GIANTPOWDERSKULL_SUBTITLE
+SÚNG DƯỚI VỰC SÂU
+#GIANTPOWDERSKULL_QUOTE
+
+#GIANTPOWDERSKULL_ENCNAME
+Cannonbalrog
+#GIANTPOWDERSKULL_SHORTDESC
+Súng Dưới Vực Sâu
+#GIANTPOWDERSKULL_LONGDESC
+Thủ lĩnh của đám Skusket, chiếc đầu lâu khổng lồ này bao phủ trong mây đen thuốc súng và hận thù.
+
+Nó không cho ai đi qua.
+#MEDUZI_TITLE
+THE GORGUN
+#MEDUZI_SUBTITLE
+NỮ PHÙ THỦY SÚNG BỊ NGUYỀN 
+#MEDUZI_QUOTE
+
+#MEDUZI_ENCNAME
+The Gorgun
+#MEDUZI_SHORTDESC
+Nữ Phù Thủy Súng Báo Thù
+#MEDUZI_LONGDESC
+The Gorgun, Meduzi, đã là dấu chấm hết của nhiều Gungeoneer tập sự.
+
+Sự hiện diện của bà tạm thời hóa đá cơ cấu bắn, và tiếng thét triệu đạn từ bên kia Curtain.
+#TANKTREADER_TITLE
+TREADNAUGHT
+#TANKTREADER_SUBTITLE
+XE TĂNG HÀNH QUYẾT
+#TANKTREADER_QUOTE
+
+#TANKTREADER_ENCNAME
+Treadnaught
+#TANKTREADER_SHORTDESC
+Vũ Khí 100%
+#TANKTREADER_LONGDESC
+Gundead đã học cách điều khiển cỗ máy quân sự mạnh mẽ này, và có thể tự phóng mình ra từ tháp pháo uy lực của nó.
+
+Di vật từ cuộc chiếm đóng thất bại của Hegemony ở Gungeon. Đám Gundead giành lại nó dường như đã học theo nhiều tập tục quân đội.
+#BASHELLISK_TITLE
+AMMOCONDA
+#BASHELLISK_SUBTITLE
+RẮN VỎ ĐẠN
+#BASHELLISK_QUOTE
+
+#BASHELLISK_ENCNAME
+Ammoconda
+#BASHELLISK_SHORTDESC
+Rắn Vỏ Đạn
+#BASHELLISK_LONGDESC
+Ammoconda gồm nhiều đốt, mỗi đốt có thể tự bắn riêng.
+
+Đói ngấu nghiến, con rắn vỏ đạn này dài ra và mạnh lên khi ăn.
+#BIRD_ENCNAME
+Gigi
+#BIRD_SHORTDESC
+Eo ơi!
+#BIRD_LONGDESC
+Gigi là loài chim kỳ lạ đẻ trứng chứa đầy đạn. 
+#BUBBLELIZARD_ENCNAME
+Gunzookie
+#BUBBLELIZARD_SHORTDESC
+Đạn Bong Bóng
+#BUBBLELIZARD_LONGDESC
+Con non của một quái thú lớn. 
+
+Chúng tự nhiên tạo ra đạn, nhưng còn non nên chỉ phun ra vô thức.
+#BUBBLELIZARDRED_ENCNAME
+Gunzockie
+#BUBBLELIZARDRED_SHORTDESC
+Bong Bóng Nóng Hổi
+#BUBBLELIZARDRED_LONGDESC
+Con non của một quái thú lớn.
+
+Gunzockie đã gần biết phun đạn thật, nhưng chưa thuần thục.
+#GUNNUT_ENCNAME
+Gun Nut
+#GUNNUT_SHORTDESC
+Hắc Kỵ Sĩ
+#GUNNUT_LONGDESC
+Gun Nut chỉ huy Gundead cấp thấp bằng quyền lực của Bullet King, và tuần tra các hành lang Gungeon với thanh kiếm rèn từ đạn nguyên chất.
+#LEADWIZARD_ENCNAME
+Gunsinger
+#LEADWIZARD_SHORTDESC
+Biên Niên Sử Đạn
+#LEADWIZARD_LONGDESC
+Ứng viên của School of Gunjuration, những pháp sư tập sự này khao khát được cấp trên ưu ái. 
+
+Coi chừng, vì tuy bản thân nhát gan, chúng có thể khiến kẻ địch khác mạnh lên đáng kể.
+#LEADWIZARDBLUE_ENCNAME
+Aged Gunsinger
+#LEADWIZARDBLUE_SHORTDESC
+Thi Sĩ Đạn
+#LEADWIZARDBLUE_LONGDESC
+Gunsinger có thể khơi dậy sự vĩ đại ở cả những Gundead thảm hại nhất.
+#TBULON_ENCNAME
+Leadbulon
+#TBULON_SHORTDESC
+L-1000
+#TBULON_LONGDESC
+Leadbulon là bộ binh hạng nặng của Quân đội Blobulonian.
+ 
+Dù khối lượng lớn khiến không phân chia được, nhiệt độ bên trong Leadbulon tăng vọt khi chết.
+#DETONATORPLUS_ENCNAME
+Det
+#DETONATORPLUS_SHORTDESC
+Cộng Và Nhân
+#DETONATORPLUS_LONGDESC
+Bắn laser bốn hướng và nổ khi chết.
+
+Vì bản chất dễ nổ, Minelet từng hy sinh Det để đẩy nhanh việc đào mỏ.
+#SHOTGUNSAWEDOFF_ENCNAME
+Veteran Shotgun Kin
+#SHOTGUNSAWEDOFF_SHORTDESC
+Mắt Thần
+#SHOTGUNSAWEDOFF_LONGDESC
+Những chiến binh hùng mạnh này kết hợp khả năng đoán trước của xạ thủ với vùng sát thương rộng của shotgun. Có thể bị lừa bởi chuyển động thất thường.
+#BULLETMINER_ENCNAME
+Minelet
+#BULLETMINER_SHORTDESC
+Thấp Mà Lì
+#BULLETMINER_LONGDESC
+Minelet nấp dưới mũ cứng để chuẩn bị một loạt đạn nhanh.
+
+Dạng Gundead duy nhất mọc được bộ râu rậm, khiến họ hàng phát thèm.
+#ANGRYBOOKRED_ENCNAME
+Bookllet
+#ANGRYBOOKRED_SHORTDESC
+Gunjuration 101
+#ANGRYBOOKRED_LONGDESC
+Những cuốn sách rực lửa này là tài liệu bắt buộc của Gunjuror tập sự. 
+#ANGRYBOOKBLUE_ENCNAME
+Blue Bookllet
+#ANGRYBOOKBLUE_SHORTDESC
+Ammomancy 201
+#ANGRYBOOKBLUE_LONGDESC
+Những cuốn sách nước này là tài liệu bắt buộc của môn Ammomancy 201.
+
+Đắt lạ cho một cuốn sách cứ muốn bắn độc giả.
+#ANGRYBOOKGREEN_ENCNAME
+Green Bookllet
+#ANGRYBOOKGREEN_SHORTDESC
+Biết Chữ Biết Đạn
+#ANGRYBOOKGREEN_LONGDESC
+Những cuốn sách này chỉ dành cho sinh viên Advanced Gunjuration.
+#ANGRYBOOKNECRO_ENCNAME
+Dread Book
+#ANGRYBOOKNECRO_SHORTDESC
+Klaatu Beretta Nikto
+#ANGRYBOOKNECRO_LONGDESC
+Từng là Ammonomicon của một Gungeoneer đã ngã xuống, cuốn sách này được viết bằng mỡ súng và đóng lại bằng da thịt Gundead.
+#BULLETDEVIL_ENCNAME
+Fallen Bullet Kin
+#BULLETDEVIL_SHORTDESC
+Quỷ Quái
+#BULLETDEVIL_LONGDESC
+Cư dân Chamber thứ Sáu này khoái tra tấn, đau đớn, và tiệc hóa trang.
+
+Coi chừng phép thuật địa ngục của chúng.
+#BULLETMANSHROOMED_ENCNAME
+Shroomer
+#BULLETMANSHROOMED_SHORTDESC
+Lỗi Sản Xuất
+#BULLETMANSHROOMED_LONGDESC
+Shroomer là Bullet Kin dị dạng, bị bắn sớm nhưng vẫn hoạt động được. Hay hoang tưởng.
+#BULLETMANTANK_ENCNAME
+Tanker
+#BULLETMANTANK_SHORTDESC
+Kỷ Luật Thép!
+#BULLETMANTANK_LONGDESC
+Tanker Bullet Kin là những vỏ cứng kỷ luật cao. 
+
+Những lính hung hăng và bền bỉ, được biên chế vào đội hình thiết giáp.
+#SHOTGRUBMAN_ENCNAME
+Shotgrub
+#SHOTGRUBMAN_SHORTDESC
+Nỗi Kinh Hoàng Từ Dưới Sâu
+#SHOTGRUBMAN_LONGDESC
+Phiên bản ác mộng của Shotgun Kin hình thành ở Chamber thứ Sáu.
+#BULLETSKELETONHELMET_ENCNAME
+Skullmet
+#BULLETSKELETONHELMET_SHORTDESC
+Vũ Trang Sẵn Sàng
+#BULLETSKELETONHELMET_LONGDESC
+Skullmet là Skullet mặc giáp, nên nguy hiểm hơn.
+
+Skullet có đầu lâu to so với thân, nên mũ bảo hiểm là loại giáp hiệu quả nhất.
+#FLESHCUBEGUY_ENCNAME
+Flesh Cube
+#FLESHCUBEGUY_SHORTDESC
+Cân Thịt
+#FLESHCUBEGUY_LONGDESC
+Những cỗ máy địa ngục này dường như được bọc bằng thịt của những sinh vật từng sống.
+#METALCUBEGUY_ENCNAME
+Lead Cube
+#METALCUBEGUY_SHORTDESC
+Xe Hủy Diệt
+#METALCUBEGUY_LONGDESC
+Những Lead Cube khổng lồ này không thể bị giết hay cản lại. Chỉ khi tiếng súng ngừng hẳn chúng mới chịu ngủ yên.
+#LICH_TITLE
+LICH
+#LICH_SUBTITLE
+CHỦ NHÂN GUNGEON
+#LICH_QUOTE
+
+#LICH_ENCNAME
+Lich
+#LICH_SHORTDESC
+Chủ Nhân Gungeon
+#LICH_LONGDESC
+Dù bị đày xuống Bullet Hell, Gundead vẫn biết hắn là chủ nhân bất tử của Gungeon.
+#PSYCHOMAN_TITLE
+VAMPIRE MANTIS
+#PSYCHOMAN_SUBTITLE
+CHIẾN BINH SIÊU NĂNG LỰC
+#PSYCHOMAN_QUOTE
+
+#PSYCHOMAN_ENCNAME
+Vampire Mantis
+#PSYCHOMAN_SHORTDESC
+Lính Tâm Thần
+#PSYCHOMAN_LONGDESC
+
+#BULLETBISHOP_TITLE
+BULLET BISHOP
+#BULLETBISHOP_SUBTITLE
+EX CATHEDRA
+#BULLETBISHOP_QUOTE
+
+#BULLETBISHOP_ENCNAME
+Bullet Bishop
+#BULLETBISHOP_SHORTDESC
+Ex Cathedra
+#BULLETBISHOP_LONGDESC
+Viên đạn thánh này nói bằng chính giọng của Kaliber.
+
+Ông bắn không bao giờ trượt, ít nhất là khi bắn từ bục giảng.
+#BLOBULORD_TITLE
+BLOBULORD
+#BLOBULORD_SUBTITLE
+TƯỚNG BỐN SAO
+#BLOBULORD_QUOTE
+
+#BLOBULORD_ENCNAME
+Blobulord
+#BLOBULORD_SHORTDESC
+Tướng Bốn Sao
+#BLOBULORD_LONGDESC
+Sĩ quan cấp cao của Quân đội Blobulon tại Gungeon. Tướng Blobulon được phong cấp theo số ngôi sao đã nuốt.
+
+Nhà chiến lược tàn độc này mang trong mình kinh nghiệm tàn bạo và thống trị hàng thế kỷ. Mối đe dọa không chỉ với Gungeon, mà cả thiên hà.
+//#SHOPKEEP_BOSS_TITLE
+//SHOPKEEP_BOSS
+//#SHOPKEEP_BOSS_SUBTITLE
+//
+//#SHOPKEEP_BOSS_QUOTE
+//
+//#SHOPKEEP_BOSS_ENCNAME
+//Shopkeep_Boss
+//#SHOPKEEP_BOSS_SHORTDESC
+//
+//#SHOPKEEP_BOSS_LONGDESC
+//
+#MANFREDSRIVAL_TITLE
+BLOCKNER
+#MANFREDSRIVAL_SUBTITLE
+KẺ PHẢN BỘI
+#MANFREDSRIVAL_QUOTE
+
+#MANFREDSRIVAL_ENCNAME
+Blockner
+#MANFREDSRIVAL_SHORTDESC
+Kẻ Phản Bội
+#MANFREDSRIVAL_LONGDESC
+Trước là Ser Blockner, con chuột phản bội này đã bán đứng bạn mình và tìm vinh quang một mình trong Gungeon.
+
+Nổi tiếng vì dùng khiên và tỏ vẻ coi thường mọi cú lăn né. Cuối cùng chết dưới tay một học trò của Ser Manuel, chấm dứt cuộc tranh cãi mãi mãi. Chán cõi âm, thỉnh thoảng hắn lang thang trong các hành lang đổi thay của Gungeon như một oan hồn báo thù giải trí.
+#RESOURCEFULRAT_TITLE
+RESOURCEFUL RAT
+#RESOURCEFULRAT_SUBTITLE
+SIÊU TRỘM
+#RESOURCEFULRAT_ENCNAME
+The Resourceful Rat
+#RESOURCEFULRAT_SHORTDESC
+Say cheese rồi chết đi!
+#RESOURCEFULRAT_LONGDESC
+Mối họa bí ẩn của Gungeon này tự xưng là "The Resourceful Rat", và chắc chắn là kẻ phiền nhất Gungeon từng thấy.
+
+Sống để chọc tức Gungeoneer, và phát đạt nhờ trộm đồ của họ, con chuột này đã tích trữ cả kho cổ vật Gungeon.
+
+Làm tổ bên dưới Oubliette, Resourceful Rat tận dụng cấu trúc luôn thay đổi của Gungeon để dựng mê cung hành hạ Gungeoneer đến đòi nợ.
+#FLOATINGBOMB_TITLE
+TSAR BOMBA
+#FLOATINGBOMB_SUBTITLE
+
+#FLOATINGBOMB_QUOTE
+
+#FLOATINGBOMB_ENCNAME
+Tsar Bomba
+#FLOATINGBOMB_SHORTDESC
+
+#FLOATINGBOMB_LONGDESC
+
+#BOSSFINALGUIDE_TITLE
+QUÁI VẬT CỦA DR. WOLF
+#BOSSFINALGUIDE_SUBTITLE
+CỖ MÁY QUÁI DỊ
+#BOSSFINALGUIDE_QUOTE
+
+#BOSSFINALGUIDE_ENCNAME
+Quái Vật Của Dr. Wolf
+#BOSSFINALGUIDE_SHORTDESC
+Khoa Học Dỏm
+#BOSSFINALGUIDE_LONGDESC
+Nghiên cứu cổ thư và lời kể truyền miệng, Hunter cuối cùng đã tìm ra vị trí di vật. Tiếc là cô không biết tổ chức Blacksword đang theo dõi mình, và đã ra tay lấy di vật ngay trước khi cô tới nơi.
+
+Không nản, Hunter đột nhập trụ sở chúng để đánh cắp, và thấy di vật đang cấp điện cho một cỗ máy huyền bí. Cô bị Dr. Wolfenclaw chặn và nhốt lại, định đông lạnh rồi lấy làm vật thí nghiệm. Hunter thoát được nhờ công nghệ bí ẩn, nhưng phải đánh với một quái vật của Dr. Wolfenclaw. Với tài của chiến binh rèn qua nhiều kiếp chiến đấu, Hunter thắng và trốn thoát.
+
+Nếu không thoát được lúc đó, có lẽ cô đã bị đóng băng cả thiên niên kỷ.
+#BOSSFINALMARINE_TITLE
+QUÁI VẬT LIÊN CHIỀU
+#BOSSFINALMARINE_SUBTITLE
+ÁC QUỶ VỰC THẲM
+#BOSSFINALMARINE_QUOTE
+
+#BOSSFINALMARINE_ENCNAME
+Quái Vật Liên Chiều
+#BOSSFINALMARINE_SHORTDESC
+Ác Quỷ Từ Vực Thẳm
+#BOSSFINALMARINE_LONGDESC
+Quá kiêu ngạo, đội khoa học Primerdyne đã mở một cổng xuyên chiều không gian. Họ không ngờ thứ đang chờ bên kia. Ngay sau khi vết nứt xuất hiện, quái vật tràn ra như quân đoàn. Đội an ninh cố chặn dòng bóng tối, nhưng nhiều người đã chết hoặc phát điên vì sợ trước khi đóng được cổng.
+
+Nghe còi báo động vang khắp trạm, Marine bước ra khỏi phòng giam và thấy vệt máu dẫn tới Phòng Thí Nghiệm. Kẻ hèn hơn có thể đã chạy tới khoang thoát hiểm, nhưng Marine gia nhập đồng đội đang chùn bước và diệt tai họa quỷ dữ. Ai biết anh lấy đâu ra can đảm và tài chiến đấu đến vậy.
+#BOSSFINALCONVICT_TITLE
+BLACK STACHE
+#BOSSFINALCONVICT_SUBTITLE
+BỘ VEST QUANH CO
+#BOSSFINALCONVICT_QUOTE
+
+#BOSSFINALCONVICT_ENCNAME
+Black Stache
+#BOSSFINALCONVICT_SHORTDESC
+Con Chó Phản Bội
+#BOSSFINALCONVICT_LONGDESC
+Quan chức Hegemony đã phản bội bộ óc tội phạm Laser Lily, làm tê liệt tổ chức của cô.
+
+Sau khi nhận cả gia tài hối lộ để làm ngơ các phi vụ phi pháp, Black Stache dùng hiểu biết về tổ chức để mở một chiến dịch bắt gọn. Với hộp đêm kiêm trụ sở "Confession" bị bao vây, thật là phép màu khi Convict thoát ra thắng cuộc từ trận đấu súng. Cô trốn đi cùng một gia tài tiền hối lộ, và không ai còn nghe hay thấy cô nữa.
+#BOSSFINALROGUE_TITLE
+HM ABSOLUTION
+#BOSSFINALROGUE_SUBTITLE
+CHIẾN HẠM HEGEMONY
+#BOSSFINALROGUE_QUOTE
+
+#BOSSFINALROGUE_ENCNAME
+HS Absolution
+#BOSSFINALROGUE_SHORTDESC
+Chiến Hạm Hegemony
+#BOSSFINALROGUE_LONGDESC
+Chiến hạm khổng lồ đã dồn Pilot và bạn đồng hành vào đường cùng khi họ đang thu nhặt một xác tàu vũ trụ bỏ hoang trong không phận Hegemony. 
+
+Hegemony of Man triển khai hàng trăm chiến hạm này để tuần tra các vùng không gian nó cai trị. Một Hegemony Battleship có hỏa lực áp đảo, và một tàu chở hàng nhỏ như Sword không đời nào đọ nổi trong một trận giáp lá cà. Ai cũng sẽ hiểu nếu bạn chọn bỏ chạy.
+
+Nhưng nhờ lăn né, Pilot đã đánh bại HS Absolution và cứu Z... chứng minh rằng Battleship không thể thắng Tình Bạn.
+#ILLITHID_ENCNAME
+Killithid
+#ILLITHID_SHORTDESC
+Kẻ Lột Súng
+#ILLITHID_LONGDESC
+Nỗi kinh hoàng khôn dò từ vực sâu, đến Gundead mạnh nhất cũng phải khiếp sợ.
+
+Killithid có khả năng khống chế súng của kẻ khác, quay nó lại chống chủ nhân. Chỉ những tay súng ý chí sắt đá nhất mới mong thoát khỏi vòng nô dịch của chúng.
+#REAPER_ENCNAME
+Gunreaper
+#REAPER_SHORTDESC
+Thiên Thần Vỏ Đạn
+#REAPER_LONGDESC
+Cái chết đợi tất cả chúng ta.
+
+Ý chí của Kaliber hóa thân. Săn người sống với quyết tâm không gì cản nổi.
+#SREAPER_ENCNAME
+Chúa Tể Jammed
+#SREAPER_SHORTDESC
+Không Ngừng Nghỉ
+#SREAPER_LONGDESC
+Khi tiếng gào của lũ Jammed lên đến đỉnh điểm, lính canh này sẽ bị triệu hồi từ bên kia Bức Màn.
+
+Sinh vật bất tử này không thể mặc cả hay nói lý, và sẽ săn con mồi không chút thương xót.
+#POOPULON_ENCNAME
+Poopulon
+#POOPULON_SHORTDESC
+Vĩ Đại Hùng Mạnh
+#POOPULON_LONGDESC
+Một cục rác thải ghê tởm. Một Blobulon bị hủy hoại sau nhiều thập kỷ ở Bullet Hell.
+#TOMBSTONER_ENCNAME
+Tombstoner
+#TOMBSTONER_SHORTDESC
+Kẻ Hòa Giải
+#TOMBSTONER_LONGDESC
+Đám tay sai bằng đá cẩm thạch của Lich này là vệ binh riêng của hắn, canh chừng hắn như bia mộ đứng cạnh nấm mồ.
+#ASHBULLETGUNDEAD_ENCNAME
+Ashen Bullet Kin
+#ASHBULLETGUNDEAD_SHORTDESC
+Gã Tro Tàn
+#ASHBULLETGUNDEAD_LONGDESC
+Bị thiêu thành tro bởi ngọn lửa lớn nào đó, đám Bullet Kin này có thể ngủ yên hàng thập kỷ nếu không bị quấy rầy.
+#ASHSHOTGUNMAN_ENCNAME
+Ashen Shotgun Kin
+#ASHSHOTGUNMAN_SHORTDESC
+Vỏ Đạn Xám Xịt
+#ASHSHOTGUNMAN_LONGDESC
+Bị thiêu thành tro bởi ngọn lửa lớn, đám Shotgun Kin này được một ý chí bên ngoài điều khiển.
+
+Ai đang điều khiển đám Gundead này từ bên kia Bức Màn?
+#BULLETMANMUTANT_ENCNAME
+Mutant Bullet Kin
+#BULLETMANMUTANT_SHORTDESC
+Lão Bẩn Thỉu
+#BULLETMANMUTANT_LONGDESC
+Sống bị nhốt trong vực sâu bẩn thỉu Oubliette của Gungeon đã khiến lũ Gundead này đột biến.
+
+Sự cô lập khiến chúng phát điên, nhưng chúng vẫn nhớ mục đích chết chóc của mình.
+#BULLETSHOTGUNMUTANT_ENCNAME
+Mutant Shotgun Kin
+#BULLETSHOTGUNMUTANT_SHORTDESC
+Súng Không Dao Găm!
+#BULLETSHOTGUNMUTANT_LONGDESC
+Giống đồng loại đột biến, đám Shotgun Kin dị dạng này đã bị vực sâu thay đổi.
+
+Chúng không còn tìm đường lên các tầng trên, thích bóng tối ẩm ướt của Oubliette hơn.
+#BULLETSHARK_ENCNAME
+Bullet Shark
+#BULLETSHARK_SHORTDESC
+Không Phải Tai Nạn
+#BULLETSHARK_LONGDESC
+Để lại vệt đạn phía sau.
+#HAMMERHEADSHARK_ENCNAME
+Great Bullet Shark
+#HAMMERHEADSHARK_SHORTDESC
+Viên Đạn Bự Hơn
+#HAMMERHEADSHARK_LONGDESC
+Một con bullet shark đã lớn hơn và nhanh hơn.
+
+Cả Gungeon đều khiếp sợ loài cá mập này, dù ngạc nhiên là mỗi năm chỉ có rất ít ca tử vong do cá mập.
+#GIANTBULLAT_ENCNAME
+King Bullat
+#GIANTBULLAT_SHORTDESC
+Đạn Dơi Bự
+#GIANTBULLAT_LONGDESC
+Loài Bullat lớn nhất từng biết.
+#GUNNUTSPECTRE_ENCNAME
+Spectral Gun Nut
+#GUNNUTSPECTRE_SHORTDESC
+Từ Bên Kia
+#GUNNUTSPECTRE_LONGDESC
+Những Gun Nut cấp cao vẫn tiếp tục phục vụ, dù giáp đã hư nát.
+#GUNFAIRY_ENCNAME
+Gun Fairy
+#GUNFAIRY_SHORTDESC
+Mimic Bình Gốm
+#GUNFAIRY_LONGDESC
+Linh hồn ác độc này sống trong những cái bình khắp Gungeon.
+
+Nó sẽ tấn công dữ dội bất kỳ ai đập vỡ đồ gốm của nó.
+#HORNET_ENCNAME
+Bullet Hornet
+#HORNET_SHORTDESC
+Nọc Bại Trận
+#HORNET_LONGDESC
+Một loài côn trùng khổng lồ đã tiến hóa ra ngòi đốt bắn được.
+
+Tiếc là nó đốt được nhiều lần trước khi chết.
+#LEADMAIDEN_ENCNAME
+Lead Maiden
+#LEADMAIDEN_SHORTDESC
+Con Gái Của Tàn Sát
+#LEADMAIDEN_LONGDESC
+Không thể xuyên thủng khi đóng. 
+
+Dụng cụ tra tấn do Gundead chế tạo, bên trong lót đầy những cánh tay nhỏ.
+#TOTEMPOLE_ENCNAME
+Shambling Round
+#TOTEMPOLE_SHORTDESC
+Thần Tượng Sống
+#TOTEMPOLE_LONGDESC
+Vật tế hình cột totem dâng lên Nữ Thần Đạn bảy tay.
+
+Càng vỡ vụn càng hung hãn. Gungeoneer khôn ngoan sẽ kiểm soát nhịp độ trận đánh.
+#FORGEHAMMER_ENCNAME
+Dead Blow
+#FORGEHAMMER_SHORTDESC
+Sắt Đau Đớn
+#FORGEHAMMER_LONGDESC
+Những chiếc búa nung đỏ này lấp đầy Lò Rèn lớn, là một bước thiết yếu trong việc chế tạo Bullet Kin.
+#REVOLVENANT_ENCNAME
+Revolvenant
+#REVOLVENANT_SHORTDESC
+Tín Đồ Của Lich
+#REVOLVENANT_LONGDESC
+Hiệp sĩ phù thủy đáng sợ từng học Ammomancy dưới trướng chính người tạo ra Gungeon.
+
+Đến Gundead cũng sợ, Revolvenant đáng sợ đã bước những bước đầu trên con đường dài đau đớn để thành Lich.
+#BULLETSNAKE_ENCNAME
+Snakeshooter
+#BULLETSNAKE_SHORTDESC
+Lột Vỏ Đạn
+#BULLETSNAKE_LONGDESC
+Con cháu của Ammoconda vĩ đại, mỗi Snakeshooter lột vỏ hàng ngàn lần trước khi trưởng thành. 
+
+Rất ít con sống đến tuổi trưởng thành.
+#HARPY_ENCNAME
+Gurpy
+#HARPY_SHORTDESC
+Gương Mặt Quen
+#HARPY_LONGDESC
+Người gác cổng Bullet Hell. Sẽ tấn công dữ dội mọi phàm nhân đặt chân đến Chamber thứ Sáu.
+
+Hiếm ai sống sót kể lại, nhưng người ta biết nó mang gương mặt của con mồi.
+
+Đánh nó khi nó đáp xuống!
+#HELLFACE_ENCNAME
+Agonizer
+#HELLFACE_SHORTDESC
+Mặt Nạ Tử Thần
+#HELLFACE_LONGDESC
+Nỗi đau của những kẻ chết ở Bullet Hell hiện hình.
+#BULLETCARDINAL_ENCNAME
+Cardinal
+#BULLETCARDINAL_SHORTDESC
+Của Khẩu Súng
+#BULLETCARDINAL_LONGDESC
+Thành viên cấp cao của Order of the True Gun.
+
+Đám Gundead này truyền bá lời Kaliber giữa các Gundead, và được ban sức mạnh từ phúc lành của bà.
+#CULTIST_ENCNAME
+Gun Cultist
+#CULTIST_SHORTDESC
+Tàn Dư Của Order
+#CULTIST_LONGDESC
+Từ bỏ ý muốn rời đi hay thay đổi quá khứ, những tín đồ cuồng tín của Khẩu Súng này thất thường và khó đoán. 
+
+Thỉnh thoảng hiền, nhưng thường liên minh với Gundead để bảo vệ kho báu của Gungeon. Nhiều Cultist học được bí quyết lăn né từ Ser Manuel.
+#BLOODBULON_ENCNAME
+Bloodbulon
+#BLOODBULON_SHORTDESC
+Kẻ Ngấu Nghiến Chiến Trận
+#BLOODBULON_LONGDESC
+Hiệp sĩ tinh nhuệ của Quân Đội Blobulonian, Sư Đoàn 1. Sống nhờ chém giết.
+
+Dày đặc và nặng nề máu kẻ thù, Bloodbulon đã hoàn toàn khuất phục trước cơn cuồng nộ vốn có của mọi Blobulon.
+#MANFRED_ENCNAME
+Ser Manuel
+//NEEDS TRANSLATION
+#MINEFLAYER_TITLE
+MINE FLAYER
+#MINEFLAYER_SUBTITLE
+TIẾNG CHUÔNG BẤT TƯỜNG VANG LÊN
+#MINEFLAYER_QUOTE
+
+#MINEFLAYER_ENCNAME
+Mine Flayer
+#MINEFLAYER_SHORTDESC
+Chuông Bất Tường
+#MINEFLAYER_LONGDESC
+Nỗi kinh hoàng khôn dò từ vực sâu, đến Gundead mạnh nhất cũng phải khiếp sợ.
+
+Greater Killithid có khả năng khống chế súng của kẻ khác, quay nó lại chống chủ nhân. Chỉ những tay súng ý chí sắt đá nhất mới mong thoát khỏi vòng nô dịch của chúng.
+#JAMROMANCER_ENCNAME
+Jammomancer
+#JAMROMANCER_SHORTDESC
+Nghệ Thuật Thất Truyền
+#JAMROMANCER_LONGDESC
+Thầy tu bị nguyền thực hành nhánh Ammomancy bị cấm này có thể biến một cư dân bình thường của Gungeon thành một Jammed kinh hoàng.
+#JAMERLENGO_ENCNAME
+Jamerlengo
+#JAMERLENGO_SHORTDESC
+Pháp Sư Máu
+#JAMERLENGO_LONGDESC
+Jamerlengo là đỉnh cao ghê rợn của phép thuật Gunsinger. Những tên nịnh bợ phình to này có thể làm Jammed mọi Gundead trong phạm vi cả căn phòng.
+#ARROWHEAD_ENCNAME
+Arrowkin
+#ARROWHEAD_SHORTDESC
+Đạn Hang Động
+#ARROWHEAD_LONGDESC
+Arrowkin là Bullet Kin nguyên thủy từ thời cổ đại. Tranh vẽ trên vách hang củng cố giả thuyết rằng Gungeoneer thời xưa trông giống bò rừng.
+#BOMBSHEE_ENCNAME
+Bombshee
+#BOMBSHEE_SHORTDESC
+Gào Thét Kinh Hoàng
+#BOMBSHEE_LONGDESC
+Mãi tìm báo thù, những sinh vật này rú lên với tần số trùng Blank, vô hiệu hóa đạn của Gungeoneer.
+#KILLITHID_ENCNAME
+Killithid
+#KILLITHID_SHORTDESC
+Hành Động Tà Thuật Chiến Thuật
+#KILLITHID_LONGDESC
+Killithid tồn tại trong chiều không gian của đấu súng tâm linh, nơi súng thật là thừa thãi. Chúng ghét ánh nắng, chỉ sống ở những chamber sâu nhất của Gungeon. Killithid có trước Gungeon, và phép thuật của chúng là một trong những loại đầu tiên được ghi chép trong vũ trụ.
+#KEYBULLETKIN_ENCNAME
+Keybullet Kin
+#KEYBULLETKIN_SHORTDESC
+BẮT NÓ!
+#KETBULLETKIN_LONGDESC
+Keybullet Kin là những viên đạn tinh quái đã bỏ ác ý để chơi đùa vui vẻ. Chúng trêu Gungeoneer bằng vỏ đạn bóng loáng và đầu đạn hình chìa khóa, thách đuổi theo giữa trận đấu súng.
+
+Nếu bị phớt lờ, chúng sẽ chán và biến mất sau Bức Màn. Thân xác vô hồn của chúng vừa khít ổ khóa bạc rải rác khắp Gungeon. 
+#SHOTGUNCUTIONER_ENCNAME
+Executioner
+#SHOTGUNCUTIONER_SHORTDESC
+Kin Sát Thủ
+#SHOTGUNCUTIONER_LONGDESC
+Khác các Shotgun Kin khác, những chiếc vỏ đạn trùm mũ này được ban chút sức mạnh Ammomancy.
+
+Chết người khi đi theo nhóm, chúng nổi tiếng dùng xích đạn để trói kẻ thù.
+#HOODEDBULLET_ENCNAME
+Confirmed
+#HOODEDBULLET_SHORTDESC
+Giáo Phái Bí Ẩn
+#HOODEDBULLET_LONGDESC
+Những Bullet Kin mặc áo choàng này đã cố che giấu sự biến đổi khi lê bước điên loạn khắp gungeon.
+
+Chúng sở hữu sức mạnh kỳ lạ do kẻ nào đã làm chúng ô nhiễm ban cho.
+#CHAINGUNNER_ENCNAME
+Chain Gunner
+#CHAINGUNNER_SHORTDESC
+Mắt Xích Yếu!
+#CHAINGUNNER_LONGDESC
+Chain Gunner là tàn dư của một quân đoàn Gun Nut đã mất, nổi tiếng với vũ khí độc đáo.
+#LASTHUMAN_TITLE
+NGƯỜI CUỐI CÙNG
+#LASTHUMAN_SUBTITLE
+TRANSISTOR ĐIỆN TRỞ
+#LASTHUMAN_QUOTE
+
+#LASTHUMAN_ENCNAME
+Người Cuối Cùng
+#LASTHUMAN_SHORTDESC
+Transistor Điện Trở
+#LASTHUMAN_LONGDESC
+Tên: Human #7,868,929
+Tuổi: 39 năm Sol của loài người
+Ưu tiên: 1
+Ghi chú: Tìm hiểu băng đô tương thích với robot.
+
+Người hùng cuối cùng của nhân loại, hy vọng của loài người. Nếu cô sống sót, một ngày nào đó loài người có thể có cơ hội chống lại lũ robot đàn áp. 
+#AGUNIM_TITLE
+AGUNIM
+#AGUNIM_SUBTITLE
+PHÁP SƯ HẮC ÁM
+#AGUNIM_QUOTE
+
+#AGUNIM_ENCNAME
+Agunim
+#AGUNIM_SHORTDESC
+Pháp Sư Hắc Ám
+#AGUNIM_LONGDESC
+Tể tướng gian ác này là kẻ cầm đầu cuộc đảo chính chiếm Gungeon khỏi Chủ Nhân thực sự. Hắn hiện ra thân thiện, hiền hòa trước Bullet Kin và hứa hẹn thịnh vượng.
+
+Không ai biết hắn từ đâu đến hay học Ammomancy kiểu đó ở đâu. Bị giam trong một phòng giam lớn từ lâu, hắn đang mưu tính trốn thoát.
+#SHADOW_AGUNIM_ENCNAME
+Bóng Pháp Sư
+#SHADOW_AGUNIM_SHORTDESC
+Bóng Tối Của Ác
+#SHADOW_AGUNIM_LONGDESC
+Dường như bị một chủ nhân vô hình điều khiển, bóng hình bí ẩn này gần đây bắt đầu rình rập các Chamber của Gungeon.
+#CANONDORF_TITLE
+CANNON
+#CANNONDORF_SUBTITLE
+VUA ÁC
+#CANNONDORFQUOTE
+
+#CANNONDORF_ENCNAME
+Cannon
+#CANNONDORF_SHORTDESC
+Vua Ác
+#CANNONDORF_LONGDESC
+Nhiều năm trước, một phù thủy lôi cuốn đến Gungeon, hứa hẹn thịnh vượng và đạn dược cho ai theo chủ nhân của hắn: con quỷ bí ẩn Cannon.
+
+Cannon khao khát cháy bỏng chiếm quyền lực Gungeon để cai trị bằng móng sắt đẫm mồ hôi. Dưới thời Cannon, Quá Khứ chưa bao giờ bị giết và không Chamber nào được nạp đạn lại.
+
+Dù quỷ vương bị chặn đứng, Agunim bị giam trong phòng giam sâu dưới Gungeon. Có người nói hắn vẫn ở đó, gom tài nguyên để triệu hồi chúa tể hắc ám Cannon lần nữa.
+#METALGEARRAT_ENCNAME
+Mecha RAT
+#PHASESPIDER_ENCNAME
+Phaser Spider
+#PHASESPIDER_SHORTDESC
+Nhện Lên Nòng
+#PHASESPIDER_LONGDESC
+Phaser Spider kết hợp hai điểm đáng lo: biết bắn đạn, và là nhện.
+
+Vào chiều không gian của Gungeon qua vết rách Bức Màn do Mine Flayer tạo ra, Phaser Spider giăng mạng đạn sáng rực để bẫy Gungeoneer lang thang. Nghe nói còn để lại chất dính.
+#PEDESTALMIMIC_ENCNAME
+Pedestal Mimic
+#PEDESTALMIMIC_SHORTDESC
+Bệ Thờ Giả Dạng
+#PEDESTALMIMIC_LONGDESC
+Một mimic đã học cách biến hình đi xa hơn hầu hết đồng loại. 
+
+Rình những nhà thám hiểm đã kiệt sức sau khi đụng độ kẻ thù mạnh hơn nhiều.
+#FUSEBOMB_ENCNAME
+Fuselier
+#FUSEBOMB_SHORTDESC
+Ngòi Nổ Nóng
+#FUSEBOMB_LONGDESC
+Sự hợp nhất khủng khiếp giữa bấc và bom, sinh vật lơ lửng này làm tổ bên trong một quả bom khổng lồ.
+
+Quyết định nhanh được, nhưng đôi khi phải đập vài ngòi mới ra được một quả bomblette.
+#WALLMIMIC_ENCNAME
+Wall Mimic
+#WALLMIMIC_SHORTDESC
+Phá Tường
+#WALLMIMIC_LONGDESC
+Thấp hơn vài bậc trên dòng tiến hóa Mimic, Wall Mimic có thể ngụy trang vào gần như mọi bề mặt trong Gungeon.
+
+Chúng hiếm khi xuất hiện, nhưng bất ngờ đến mức có thể làm Gungeoneer tân binh leo tường.
+#CHANCEBULLETKIN_ENCNAME
+Chance Kin
+#CHANCEBULLETKIN_SHORTDESC
+Không Làm Lại
+#CHANCEBULLETKIN_LONGDESC
+Họ hàng của Keybullet Kin, Chance Kin có thể giấu nhiều món hữu ích trong chiếc đầu vuông vức. 
+
+Nếu bị phớt lờ, chúng sẽ chán và biến mất sau Bức Màn. Chỉ Gungeoneer lành nghề mới dám liều với vận may chúng đem lại.
+#WALLMASTER_ENCNAME
+Gripmaster
+#WALLMASTER_SHORTDESC
+Bàn Tay Tìm Súng
+#WALLMASTER_LONGDESC
+Sinh vật lạ này sở hữu một phần nhỏ khả năng thao túng thời gian bí ẩn của Gungeon.
+
+Gungeoneer nào rơi vào tay nó sẽ bị xóa một chút quá khứ gần đây.
+#DISPLACERBEAST_ENCNAME
+Misfire Beast
+#DISPLACERBEAST_SHORTDESC
+Lạc Chỗ
+#DISPLACERBEAST_LONGDESC
+Misfire Beast là thú săn mồi vô hình, dùng roi đạn chết người để tấn công con mồi. 
+
+Ngoài ra, chúng còn biết một kiểu bắn lạ gọi là "Phóng Chiếu", cho phép bắn ra ảo ảnh của chính mình để đánh lừa tầm ngắm của Gungeoneer.
+#LIKELIKE_ENCNAME
+Tarnisher
+#LIKELIKE_SHORTDESC
+Vành Đai Gỉ Sét
+#LIKELIKE_LONGDESC
+Nửa bao súng, nửa quái vật, Tarnisher sống chủ yếu bằng súng. Lạ thay, điều này khiến nó vừa là kẻ ăn đáy vừa là thú săn đầu bảng trong Gungeon.
+
+Tarnisher không chỉ thích súng - nó thích thích súng.
+#CHANCEBULON_ENCNAME
+Chancebulon
+#CHANCEBULON_SHORTDESC
+Blobserker
+#CHANCEBULON_LONGDESC
+Chancebulon là lớp cuồng chiến trong đội quân xung kích đế quốc Blobulonian. 
+
+Nổi tiếng với kiểu tấn công thất thường, bạo lực, ai đụng phải Chancebulon hiếm khi còn được nghe tin tức.
+#KILLEDBY_RESOURCEFULRAT
+Phản xạ quá chậm của bạn
+Kỹ năng đáng buồn của bạn
+Tâm trí bạn không ở trong trận
+Sự thiếu cam kết của bạn
+Tham vọng lạc chỗ của bạn
+Sự kiêu ngạo của bạn
+Lòng tự hào của bạn
+Vị Vua Đẹp Trai Nhất
+High Lord Gungeon
+Ai đó giỏi hơn bạn
+Con Chuột Giàu Nhất
+#RESOURCEFULRAT_AGD_LONGDESC_PREKILL
+Tên trộm phong độ này được kính nể và khiếp sợ khắp thiên hà, là nhà thám hiểm thành công và giàu nhất vũ trụ, đồng thời là High King thực sự của Gungeon.
+
+Biệt danh của hắn nói về cả sự xảo quyệt lẫn nguồn tài nguyên gần như vô hạn, có được qua vô số lần chinh phục Gungeon thành công, dù hắn chẳng hối tiếc khi giết chóc.
+
+Hắn mạnh đến mức các hành hương từ khắp các vì sao đến dâng lễ vật ca ngợi, làm kho báu của hắn thêm nguy nga.
+
+Nhiều người đã thử đánh bại hắn, và tất cả đều thất bại.
+#RESOURCEFULRAT_AGD_LONGDESC_POSTKILL
+Sinh vật chuột này chưa bao giờ tìm Gungeon vì kho báu, mà bị số phận cuốn đến đây.
+
+Sinh ra trong khoang một tàu buôn, hắn buộc phải trộm cắp để gia đình sống sót, cho đến khi bi kịch lớn giáng xuống trò tinh quái của hắn.
+
+Lần cập bến sau, hắn trốn đi và thấy mình cô độc trên hành tinh này. Hắn lang thang cho đến khi tình cờ gặp Gungeon.
+
+Mắc kẹt trong vòng lặp thời gian, hắn làm tổ, gây dựng tên tuổi và luyện tập mỗi ngày. Võ nghệ của hắn không thể chối cãi, và có lẽ hắn đủ giỏi để chạm tới Khẩu Súng.
+
+Nhưng trong thử thách, hắn tìm ra thiên hướng: làm kẻ khó ưa với Gungeoneer. Khẩu Súng không làm hắn quan tâm; trong mắt hắn, hắn không hối tiếc, vì hắn là Vua.
+#DYNAMITEGUY_ENCNAME
+Nitra
+#DYNAMITEGUY_SHORTDESC
+Bất Ngờ Hòa Bình
+#DYNAMITEGUY_LONGDESC
+Những mối đe dọa hình ống này báo hiệu không kích bằng ánh sáng từ ngòi đang cháy.
+
+Nitra trưởng thành rất hiếm do tính phá phách thời niên thiếu; nhiều Nitra chết sớm khi ngang nhiên kích nổ hộp thư hay bồn cầu. 
+#AGUNIM_HELI_TITLE
+AGUNIM
+#AGUNIM_HELI_SUBTITLE
+CAM CLARKE TRONG VAI...
+//END OF FILE
