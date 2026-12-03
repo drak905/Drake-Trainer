@@ -1,0 +1,229 @@
+id|English|Español|Français|Deutsch|Português|Tiếng Việt|русский|中文|日本語|한국어
+ossreso|Resolution|Resolución|Résolution|Auflösung|Resolução|Độ phân giải|Разрешение|分辨率|解像度|해상도
+ossdisplaymode|Display Mode|Modo de pantalla|Mode d’affichage|Anzeigemodus|Modo de exibição|Chế độ hiển thị|Режим экрана|显示模式|表示モード|화면 모드
+ossgfxq|GFX Quality|Calidad gráfica|Qualité des graphismes|GFX-Qualität|Qualidade gráfica|Chất lượng đồ họa|Качество графики|GFX质量|グラフィック品質|그래픽 품질
+ossmusic|Music Volume|Volumen de música|Volume de la musique|Lautstärke Musik|Volume da música|Âm lượng nhạc|Громкость музыки|音乐音量|BGMの音量|음악 볼륨
+osssound|Sound Volume|Volumen de sonido|Volume sonore|Lautstärke Geräusche|Volume dos sons|Âm lượng hiệu ứng|Громкость звуков|音效音量|効果音の音量|음향 볼륨
+ossshake|Screenshake Intensity|Intensidad de movimiento de pantalla|Intensité de vibration d’écran|Bildschirmwackeln|Intensidade da vibração da tela|Độ rung màn hình|Тряска экрана|震屏强度|画面の揺れの激しさ|화면 떨림 강도
+ossuis|UI Scale|Escala de IU|Échelle de l’IU|UI-Maßstab|Escala da UI|Cỡ giao diện|Шкала интерфейса|UI尺度|UIスケール|UI 크기
+ossruntime|Display Run Time|Mostrar tiempo de partida|Affichage du temps du run|Laufzeit anzeigen|Mostrar tempo de jogo|Hiện thời gian chơi|Время работы экрана|显示竞跑时间|タイムを表示|게임 시간 표시
+osshidenums|Hide Damage Numbers|Ocultar cantidad de daño|Cacher les valeurs de dégâts|Schadenszahlen verbergen|Ocultar número de dano|Ẩn số sát thương|Скрыть цифры урона|隐藏伤害数字|ダメージ数値を非表示|대미지 수치 숨기기
+osshideitem|Hide Item Info|Ocultar información de objetos|Cacher les informations d’objets|Gegenstandsinfo verbergen|Ocultar info dos itens|Ẩn thông tin vật phẩm|Скрыть информацию о предметах|隐藏物品信息|アイテム情報を隠す|아이템 정보 숨기기
+ossccp1|Change Controls (P1)|Modificar controles (J1)|Changer les commandes (J1)|Steuerung ändern (Sp.1)|Mudar controles (J1)|Đổi phím (P1)|Сменить управление (И1)|更改控制（P1）|コントロール変更 (P1)|컨트롤 변경 (P1)
+ossccp2|Change Controls (P2)|Modificar controles (J2)|Changer les commandes (J2)|Steuerung ändern (Sp.2)|Mudar controles (J2)|Đổi phím (P2)|Сменить управление (И2)|更改控制（P2）|コントロール変更 (P2)|컨트롤 변경 (P2)
+osshdt|Health Display Type|Tipo de visualización de vida|Type d’affichage de la santé|Lebenspunkteanzeige|Tipo de exibição de vida|Kiểu hiện máu|Отображение здоровья|生命值显示类型|HPの表示タイプ|생명력 표시 방식
+ossquickdrop|Quick Drop|Caída rápida|Drop rapide|Schnelles Fallen|Queda rápida|Thả nhanh|Быстрый сбор|快速掉落|クイックドロップ|퀵 드롭
+osspowersel|Power Selection Type|Tipo de selección de poder|Type de sélection de Pouvoir|Kraftauswahlart|Tipo de seleção de Poder|Kiểu chọn năng lực|Тип выбора способностей|强力武器选择类型|パワーの選択タイプ|능력 선택 방식
+ossdoubletapdash|Double Tap Dash|Carrera con toque doble|Glissade double-clic|Doppeltippen-Spurt|Corrida com toque duplo|Chạm đúp để lướt|Рывок при двойном нажатии|双击冲刺|2度押しでダッシュ|더블 탭 질주
+ossarcadetest|Arcade Stick Test Mode|Modo de prueba de joystick|Mode de test stick arcade|Arcade Stick Testmodus|Modo de teste de controle|Chế độ thử cần arcade|Тестовый режим аркадной ручки управления|街机操纵杆测试模式|アーケードスティック・テストモード|아케이드 스틱 시험 모드
+ossdeadzone|Control Stick Dead Zone|Zona inactiva del joystick|Zone morte du stick de commade|Control Stick Dead Zone|Zona morta do controle|Vùng chết cần điều khiển|Мертвая зона ручки управления|操纵杆死区|コントロールスティックのあそび|컨트롤 스틱 데드존
+osstrue|True|TRUE|Oui|Wahr|Verdadeiro|Bật|Истина|真|オン|참
+ossfalse|False|FALSE|Non|Falsch|Falso|Tắt|Ложь|假|オフ|거짓
+ossdefaults|Restore Defaults|Restablecer valores predeterminados|Restaurer paramètres par défaut|Standard wiederherstellen|Restaurar padrões|Khôi phục mặc định|Сбросить|恢复默认值|デフォルトに戻す|기본값 복원
+kbsmoveup|Move Up|Mover hacia arriba|Aller en haut|Nach oben|Cima|Lên|Вверх|上移|上に移動|위로 이동
+kbsmovedown|Move Down|Mover hacia abajo|Aller en bas|Nach unten|Baixo|Xuống|Вниз|下移|下に移動|아래로 이동
+kbsmoveleft|Move Left|Mover a la izquierda|Aller à gauche|Nach links|Esquerda|Sang trái|Влево|左移|左に移動|왼쪽으로 이동
+kbsmoveright|Move Right|Mover a la derecha|Aller à droite|Nach rechts|Direita|Sang phải|Вправо|右移|右に移動|오른쪽으로 이동
+kbsprimaryatk|Primary Attack|Ataque principal|Attaque principale|Primärangriff|Ataque primário|Đánh chính|Основная атака|主要进攻|メイン攻撃|주 공격
+kbsjump|Jump|Salto|Sauter|Springen|Pulo|Nhảy|Прыжок|跳|ジャンプ|점프
+kbspower1|Power 1|Poder 1|Pouvoir 1|Kraft 1|Poder 1|Năng lực 1|Способность 1|强力武器1|パワー 1|능력 1
+kbspower2|Power 2|Poder 2|Pouvoir 2|Kraft 2|Poder 2|Năng lực 2|Способность 2|强力武器2|パワー 2|능력 2
+kbspower3|Power 3|Poder 3|Pouvoir 3|Kraft 3|Poder 3|Năng lực 3|Способность 3|强力武器3|パワー 3|능력 3
+kbspower4|Power 4 / Dracocharge|Poder 4|Pouvoir 4|Kraft 4|Poder 4|NL 4 / Dracocharge|Способность 4|强力武器4|パワー4 / ドラコチャージ|능력 4
+kbsdash|Dash|Carrera|Glissade|Spurt|Corrida|Lướt|Рывок|冲刺|ダッシュ|질주
+kbsactivate|Activate Thing|Activar mecanismo|Activer machin|Ding aktivieren|Ativar coisas|Dùng vật|Активировать|激活物品|アクション|사용
+kbscycle|Cycle Powers|Alternar poderes|Basculer Pouvoirs|Kräfte durchsehen|Alternar Poderes|Đổi năng lực|Зациклить способности|回收强力武器|パワー切り替え|능력 전환
+kbspause|Pause|Pausa|Pause|Pause|Pausa|Tạm dừng|Пауза|暂停|ポーズ|일시 정지
+kbsaccept|Accept|Aceptar|Accepter|Annehmen|Aceitar|Chọn|Принять|接受|決定|수락
+kbsback|Back|Atrás|Retour|Zurück|Voltar|Về|Назад|返回|戻る|뒤로
+kbsset|SET|CONFIGURAR|PARAMÉTRER|SET|DEFINIR|ĐẶT|НАБОР|套件|受付中：|설정
+kbskey|KEY|TECLA|TOUCHE|TASTE|TECLA|PHÍM|КЛЮЧ|图列|キー|키
+kbsprofilequery|View Profile|REPORT ME|REPORT ME|REPORT ME|REPORT ME|Xem hồ sơ|REPORT ME|REPORT ME|REPORT ME|REPORT ME
+ovswindowed|Windowed|Ventana|Mode fenêtré|Fenstermodus|Janela|Cửa sổ|Оконный режим|窗口|ウィンドウあり|창 모드
+ovsbwin|Borderless Window|Ventana sin borde|Fenêtre sans bords|Rahmenloses Fenster|Janela sem borda|Cửa sổ không viền|Безрамочное окно|无框窗口|ボーダーレスウィンドウ|테두리 없는 창 모드
+ovsfsv|Fullscreen (v-sync)|Pantalla completa (con sincronización vertical)|Plein écran (v-sync)|Vollbild (V-Sync)|Tela cheia (v-sync)|Toàn màn hình (v-sync)|Полный экран (верт. синхр.)|全屏（v-sync）|フルスクリーン（V-Sync）|전체 화면 (수직 동기화)
+ovsfsnov|Fullscreen (no v-sync)|Pantalla completa (sin sincronización vertical)|Plein écran (sans v-sync)|Vollbild (kein V-Sync)|Tela cheia (sem v-sync)|Toàn màn hình (không v-sync)|Полный экран (без верт. синхр.)|全屏（无v-sync）|フルスクリーン（非V-Sync）|전체 화면 (수직 동기화 없음)
+ovserrorstr|I AM ERROR.|SOY UN ERROR.|JE SUIS ERREUR.|ICH BIN EIN FEHLER.|EU SOU ERRO.|TÔI LÀ LỖI.|Я ОШИБКА.|我是个错误。|エラーです。|오류입니다.
+ovshybrid|Hybrid (default)|Híbrido (predeterminado)|Hybride (par défaut)|Hybrid (Standard)|Híbrido (padrão)|Kết hợp (mặc định)|Гибрид (по умолчанию)|混合（默认）|ハイブリッド（デフォルト）|혼합 (기본값)
+ovsbars|Bars Only|Solo barras|Barres uniquement|Nur Balken|Apenas barras|Chỉ thanh|Только индикаторы|仅条形图|バーのみ|막대만
+ovsnumbers|Numbers Only|Solo números|Chiffres uniquement|Nur Zahlen|Apenas números|Chỉ số|Только цифры|仅数字|数字のみ|숫자만
+ovshigh|High (default)|Alto (predeterminado)|Élevé (par défaut)|Hoch (Standard)|Alto (padrão)|Cao (mặc định)|Высокое (по умолчанию)|高（默认）|高（デフォルト）|높음 (기본값)
+ovsalmosthigh|Almost High|Casi alto|Presque élevé|Fast hoch|Quase alto|Gần cao|Почти высокое|相当高|ほぼ高|거의 높음
+ovslesshigh|Less High|Menos alto|Moins élevé|Weniger hoch|Menos alto|Hơi cao|Менее высокое|不太高|わずかに高|덜 높음
+ovsnormal|Normal|Normal|Normal|Normal|Normal|Thường|Обычное|普通|ノーマル|보통
+ovscycle|Cycle|Ciclo|Basculement|Durchsehen|Alternar|Xoay vòng|Цикл|回收|サイクル|전환
+ovswheel|Wheel|Rueda|Molette|Rad|Roda|Vòng tròn|Колесо|转轮|ホイール|휠
+ovskeyboard|Keyboard|Teclado|Clavier|Tastatur|Teclado|Bàn phím|Клавиатура|键盘|キーボード|키보드
+ovskeyboardauto|Keyboard (auto)|Teclado (automático)|Clavier (auto)|Tastatur (Auto)|Teclado (auto)|Bàn phím (tự động)|Клавиатура (авто)|键盘（自动）|キーボード（自動）|키보드 (자동)
+ensrolly|ROLLY|ROLLY|ROLLY|ROLLY|ROLLY|ROLLY|РОЛЛИ|ROLLY|ロリー|롤리
+ensophidian|SNOMP|SNOMP|SNOMP|SNOMP|SNOMP|SNOMP|СНОМП|SNOMP|スノンプ|스놈프
+ensbat|FLAPP|FLAPP|FLAPP|FLAPP|FLAPP|FLAPP|ФЛАПП|蝙蝠|フラップ|플랩
+ensdeathswarm|THE FAILED FLOCK|BANDADA DEL FRACASO|LE TROUPEAU RATÉ|THE FAILED FLOCK|REVOADA FRACASSADA|ĐÀN THẤT BẠI|НЕТАКОЙ|败寇|フェイル・フロック|실패자 무리
+ensbee|BZZOMB|BZZOMB|BZZOMB|BZZOMB|BZZOMB|BZZOMB|БЗЗОМБ|BZZOMB|バゾンブ|브좀비
+ensturret|BLASTER|BLASTER|BLASTEUR|BLASTER|CANHÃO|BLASTER|БЛАСТЕР|BLASTER|ブラスター|블래스터
+enslotus|LOTUS|LOTO|LOTUS|LOTUS|LÓTUS|LOTUS|ЛОТОС|莲花|ロータス|연꽃
+enslotusspawn|LOTUS SPAWN|SEMILLA DE LOTO|REJETON DU LOTUS|LOTUS SPAWN|CRIA DA LÓTUS|CON SEN|БУТОН ЛОТОСА|莲花籽|ロータス・スポーン|연꽃 종자
+ensgorilla|GROME|GROMO|GROME|GROME|GROME|GROME|ГРОМ|金刚|グローム|그롬
+ensspirit|FOREST LURKER|ACECHADOR SILVANO|RÔDEUR FORESTIER|FOREST LURKER|SER DA FLORESTA|KẺ RÌNH RẬP RỪNG|ЛЕСНОЙ БРОДЯГА|森林潜行者|フォレスト・ラーカー|숲 잠복꾼
+ensmaintcore|MAINTCORE|NÚCLEO DE MANTENIMIENTO|ROBOTENANCE|MAINTCORE|MAINTCORE|MAINTCORE|МЕЙНТКОР|蝎尾狮|メントコア|메인트코어
+enspenguin|PENG|PINGÜI|PING|PENG|PING|PENG|ПИНГВИ|企鹅|ペング|펭
+enscreeper|SPLODER|ESPLODER|XPLOSEUR|SPLODER|XPLOSIVO|SPLODER|ЗРЫВАТЕЛЬ|自爆蜘蛛|スプローダー|스플로더
+enscloudguy|CLOUDBOLT|PERNUBE|NUAGEORAYON|CLOUDBOLT|NUVELÉTRICA|CLOUDBOLT|МОЛНИЯ|云博特|クラウドボルト|클라우드볼트
+ensmaceguy|MACEKNIGHT|CABAMACERO|CHEVALIER MASSE|MACEKNIGHT|CAVALEIRO ARMADO|MACEKNIGHT|РЫЦАРЬ С БУЛАВОЙ|狼牙骑士|メイスナイト|철퇴기사
+enscannon|ARKOR|ARKOR|ARKOR|ARKOR|ARKOR|ARKOR|АРКОР|ARKOR|アーカー|아르코
+ensbombhive|BOMBHIVE|COLMENA EXPLOSIVA|RUCHEBOMBE|BOMBHIVE|BOMBEIA|BOMBHIVE|КАССЕТНАЯ БОМБА|炸弹蜂窝|ボムハイヴ|폭탄통
+ensfreeze|FROSTY ASSASSIN|ASESINO GÉLIDO|ASSASSIN GLACIAL|FROSTY ASSASSIN|ASSASSINO GELADO|SÁT THỦ BĂNG GIÁ|ЛЕДЯНОЙ УБИЙЦА|冰霜刺客|フロスティ・アサシン|서리의 암살자
+ensgeyser|FLAME SPEWER|LANZALLAMAS|CRACHEUR DE FLAMMES|FLAME SPEWER|CUSPIDOR DE FOGO|KẺ PHUN LỬA|ИЗРЫГАТЕЛЬ ПЛАМЕНИ|火焰喷射器|フレイム・スピュワー|화염 방사기
+ensrollyboss|ROLLSTER|GIRADOR|ROLLSTER|ROLLSTER|ROLLSTER|ROLLSTER|РОЛЛСТЕР|转轮怪|ロールスター|롤스터
+ensbatboss|ETERNAL STAR|ESTRELLA ETERNA|ÉTOILE ÉTERNELLE|ETERNAL STAR|ESTRELA ETERNA|NGÔI SAO VĨNH CỬU|НЕУГАСАЮЩАЯ ЗВЕЗДА|恒星|エターナル・スター|영원의 별
+ensturretboss|THE PERFORATOR|EL PERFORADOR|LE PERFORATEUR|DER PERFORATOR|O PERFURADOR|THE PERFORATOR|ПЕРФОРАТОР|穿刺机|パーフォレイター|천공기
+ensalboss|AL SOMEHOW??|¿SERÁ AL?|AL QUELQUE CHOSE ??|AL IRGENDWAS??|AL DE ALGUM MODO??|AL KIỂU GÌ ĐÓ??|ЭЛ СЛУЧАЙНО???|AL怎么会？？|え？なんでALが？？|AL 뭐시기??
+ensdragonboss|KUR, GATEKEEPER|KUR EL GUARDIÁN|KUR, GARDIEN DE LA PORTE|KUR, TORWÄCHTER|KUR, O GUARDIÃO DO PORTAL|KUR, NGƯỜI GÁC CỔNG|КУР, СТРАЖ ВРАТ|KUR，守门者|門番のカール|문지기 쿠르
+ensgorillaboss|TWIN ASTRALS|GEMELOS ASTRALES|JUMEAUX ASTRAUX|TWIN ASTRALS|GÊMEOS ATRAIS|SONG SINH ASTRAL|АСТРАЛЬНЫЕ БЛИЗНЕЦЫ|双胞星体|ツイン・アストラル|쌍둥이 별
+ensarch|THE ARCHITECTS|LOS ARQUITECTOS|LES ARCHITECTES|DIE ARCHITEKTEN|OS ARQUITETOS|CÁC KIẾN TRÚC SƯ|АРХИТЕКТОРЫ|首领来了|設計者|건축가
+enslotusboss|DEATH LOTUS|LOTO LETAL|LOTUS DE LA MORT|DEATH LOTUS|LÓTUS MORTAL|SEN TỬ THẦN|МЕРТВЫЙ ЛОТОС|死亡莲花|デス・ロータス|죽음의 연꽃
+enspenguinboss|SHATTERBEAK|PIQUEBRANTADOR|BECPLOSEUR|SHATTERBEAK|BICO PARTIDO|SHATTERBEAK|ОСТРЫЙ ШИП|钢喙鸟|シャタービーク|산산부리
+ensmaintcorebos|VILE VISAGE|ROSTRO VIL|VIL VISAGE|VILE VISAGE|FACE FATAL|GƯƠNG MẶT HÈN HẠ|ЗЛОЙ ЛИК|鬼脸怪|ヴァイル・ヴィサージュ|사악한 얼굴
+enscreeperboss|SPLODE|ESPLODER|XPLOSE|SPLODE|XPLOSIVO|SPLODE|ЗРЫВ|蜘蛛爆炸|スプロード|스플로드
+ensspiderboss|ARACH, VILE SPIDER|ARAC EL ARÁCNIDO VIL|ARACH, VILE ARAIGNÉE|ARACH, WIDERLICHE SPINNE|ARACH, ARANHA MALIGNA|ARACH, NHỆN HÈN HẠ|АРАХ, КОВАРНЫЙ ПАУК|黑寡妇，邪恶蜘蛛|汚クモのアラク|사악한 거미 아라크
+ensbullet|BULLET OF SOME KIND|UN TIPO DE BALA|SORTE DE MUNITION|EINE ART KUGEL|ALGUM TIPO DE BALA|MỘT LOẠI ĐẠN NÀO ĐÓ|КАКАЯ-ТО ПУЛЯ|某种子弹|何らかの弾|일종의 탄환
+enscannonball|CANNONBALL|BALA DE CAÑÓN|BOULET DE CANON|KANONENKUGEL|BALA DE CANHÃO|ĐẠN PHÁO|ПУШЕЧНОЕ ЯДРО|炮弹|キャノンボール|대포알
+ensfallblock|FALLING BLOCK|LADRILLO EN CAÍDA|BLOC TOMBANT|HERABFALLENDER BLOCK|BLOCO CAINDO|KHỐI RƠI|ПАДАЮЩИЙ БЛОК|下沉块|落下ブロック|떨어지는 블록
+enslava|LAVA|LAVA|LAVE|LAVA|LAVA|DUNG NHAM|ЛАВА|熔岩|溶岩|용암
+ensflgasflame|FLAME HAZARD|PELIGRO INCENDIARIO|DANGER ENFLAMMÉ|FLAMMENGEFAHR|ARMADILHA DE FOGO|NGỌN LỬA NGUY HIỂM|ОГНЕННАЯ УГРОЗА|火焰危险物|炎の障害物|불길 위험 요소
+ensspike|ENVIRONMENTAL HAZARD|PELIGRO AMBIENTAL|DANGER ENVIRONNEMENTAL|UMWELTGEFAHR|ARMADILHA DO CENÁRIO|NGUY HIỂM MÔI TRƯỜNG|ВНЕШНЯЯ УГРОЗА|环境危险物|障害物|환경 위험 요소
+enstoxin|DEADLY NEUROTOXIN|NEUROTOXINA MORTAL|NEUROTOXINE MEURTRIÈRE|TÖDLICHES NERVENGIFT|NEUROTOXINA MORTAL|ĐỘC THẦN KINH CHẾT NGƯỜI|СМЕРТЕЛЬНЫЕ НЕЙРОТОКСИНЫ|致命的神经毒素|死に至る毒|치명적인 신경독
+ensfalling|GRAVITY|GRAVEDAD|GRAVITÉ|SCHWERKRAFT|GRAVIDADE|TRỌNG LỰC|ПРИТЯЖЕНИЕ|重力|重力|중력
+ensshopkeep|SHOPKEEP|RESPONSABLE DE LA TIENDA|MARCHAND|LADENINHABER|COMERCIANTE|CHỦ TIỆM|ВЛАДЕЛЕЦ МАГАЗИНА|店员|ショップの店主|상점 주인
+ensmachine|GENEROUS DONATION|DONACIÓN GENEROSA|DON GÉNÉREUX|GROSSZÜGIGE SPENDE|DOAÇÃO GENEROSA|KHOẢN QUYÊN GÓP HÀO PHÓNG|ЩЕДРОЕ ПОЖЕРТВОВАНИЕ|慷慨捐赠|惜しみない寄付|너그러운 기부
+rnslevel|LEVEL REACHED|NIVEL ALCANZADO|NIVEAU ATTEINT|LEVEL ERREICHT|FASE ALCANÇADA|MÀN ĐÃ ĐẠT|ДОСТИГНУТ УРОВЕНЬ|到达关卡|到達ステージ|레벨 도달
+rnskills|ENEMIES KILLED|ENEMIGOS ELIMINADOS|ENNEMIS TUÉS|GETÖTETE FEINDE|INIMIGOS MORTOS|KẺ ĐỊCH ĐÃ HẠ|УБИТО ВРАГОВ|杀死的敌人|敵撃破数|적 처치
+rnsfinalnuts|FINAL NUT TOTAL|TOTAL DE TUERCAS|TOTAL FINAL D’ÉCROUS|MUTTERN INSGESAMT|TOTAL DE PORCAS|TỔNG NUTS CUỐI|ИТОГОВОЕ КОЛ-ВО БОЛТОВ|最后总螺钉|ナット残数|최종 너트 합계
+rnssoulnuts|SOUL CHIPS FOUND|CHIPS ESENCIALES ENCONTRADOS|JETONS D’ÂME DÉCOUVERTS|SEELEN-CHIPS GEFUNDEN|CHIPS DE ALMA ENCONTRADOS|SOUL CHIP TÌM ĐƯỢC|НАЙДЕНО ОСКОЛКОВ ДУШИ|找到的灵魂芯片|ソウルチップ発見数|영혼 칩 발견
+rnstime|RUN TIME|TIEMPO DE PARTIDA|TEMPS DE RUN|LAUFZEIT|TEMPO DECORRIDO|THỜI GIAN CHƠI|ВРЕМЯ ЗАБЕГА|竞跑时间|タイム|공략 시간
+rnsbiggesthit|BIGGEST HIT|MAYOR IMPACTO|MEILLEUR COUP|GRÖSSTER TREFFER|MAIOR ACERTO|ĐÒN MẠNH NHẤT|ЛУЧШИЙ УДАР|最大击中|最大ヒット|최고 대미지
+rnsdamagedealt|DAMAGE DEALT|DAÑO INFLIGIDO|DÉGÂTS INFLIGÉS|SCHADEN ZUGEFÜGT|DANO CAUSADO|SÁT THƯƠNG GÂY RA|НАНЕСЕНО УРОНА|造成伤害|与ダメージ|준 대미지
+rnsdamagetaken|DAMAGE TAKEN|DAÑO RECIBIDO|DÉGÂTS SUBIS|SCHADEN ERLITTEN|DANO SOFRIDO|SÁT THƯƠNG NHẬN VÀO|ПОЛУЧЕНО УРОНА|受到伤害|被ダメージ|받은 대미지
+rnsscore|FINAL SCORE|PUNTUACIÓN FINAL|SCORE FINAL|GESAMTPUNKTE|PONTUAÇÃO FINAL|ĐIỂM CUỐI|ИТОГОВЫЙ СЧЕТ|最终得分|最終スコア|최종 점수
+sssruns|RUN COUNT|# CARRERAS|# RUNS|# LÄUFE|# JOGOS|SỐ LƯỢT CHƠI|# ЗАБЕГОВ|#次竞跑|プレイ回数|공략 횟수
+ssswins|WINS|VICTORIAS|VICTOIRES|SIEGE|VITÓRIAS|THẮNG|ПОБЕД|获胜|勝利|승리
+sssnotwins|NOT WINS|NO VICTORIAS|DÉFAITES|KEINE SIEGE|NÃO VITÓRIAS|KHÔNG THẮNG|НЕ ПОБЕД|未获胜|敗北|승리하지 않음
+ssstotalgametime|TOTAL GAME TIME|TIEMPO DE JUEGO TOTAL|TEMPS DE JEU TOTAL|GESAMTE SPIELZEIT|TEMPO DE JOGO TOTAL|TỔNG THỜI GIAN CHƠI|ОБЩЕЕ ВРЕМЯ ИГРЫ|总游戏时间|プレイ時間合計|총 게임 시간
+ssshighhp|HIGHEST HP|PV MÁS ALTOS|PV PLUS ÉLEVÉS|HÖCHSTE LP|MAIOR HP|HP CAO NHẤT|МАКСИМАЛЬНОЕ ЗДОРОВЬЕ|最大生命值|HP最高値|최고 HP
+ssshighnrg|HIGHEST NRG|ENE MÁS ALTA|NRJ PLUS ÉLEVÉE|HÖCHSTE ENERGIE|MAIOR EN|NRG CAO NHẤT|МАКСИМАЛЬНАЯ ЭНЕРГИЯ|最大能量值|EN最高値|최고 에너지
+ssshighnuts|HIGHEST NUTS|MAYOR TOTAL DE TUERCAS|MAXIMUM D’ÉCROUS|HÖCHSTE ZAHL MUTTERN|MÁXIMO DE PORCAS|NUTS CAO NHẤT|МАКСИМУМ БОЛТОВ|最大螺钉|ナット最高数|최고 너트
+sssnutsspent|NUTS SPENT|TUERCAS GASTADAS|ÉCROUS DÉPENSÉS|MUTTERN AUSGEGEBEN|PORCAS GASTAS|NUTS ĐÃ TIÊU|ПОТРАЧЕНО БОЛТОВ|花费螺钉|ナット消費数|너트 사용
+sssnutsfound|NUTS FOUND|TUERCAS ENCONTRADAS|ÉCROUS TROUVÉS|MUTTERN GEFUNDEN|PORCAS ACHADAS|NUTS TÌM ĐƯỢC|НАЙДЕНО БОЛТОВ|找到螺钉|ナット発見数|너트 발견
+sssscfound|SOUL CHIPS FOUND|CHIPS ESENCIALES ENCONTRADOS|JETONS D’ÂME TROUVÉS|SEELEN-CHIPS GEFUNDEN|CHIPS DE ALMA ENCONTRADOS|SOUL CHIP TÌM ĐƯỢC|НАЙДЕНО ОСКОЛКОВ ДУШИ|找到的灵魂芯片|ソウルチップ発見数|영혼 칩 발견
+sssbestattack|BEST ATTACK|MEJOR ATAQUE|MEILLEURE ATTAQUE|BESTER ANGRIFF|MELHOR ATAQUE|ĐÒN ĐÁNH TỐT NHẤT|ЛУЧШАЯ АТАКА|最佳进攻|ベストアタック|최고 공격
+sssbestpwr|BEST POWER|MEJOR PODER|MEILLEUR POUVOIR|BESTE KRAFT|MELHOR PODER|NĂNG LỰC TỐT NHẤT|ЛУЧШАЯ СПОСОБНОСТЬ|最佳强力武器|ベストパワー|최고 능력
+sssbestspeed|BEST SPEED|MEJOR VELOCIDAD|MEILLEURE VITESSE|BESTES TEMPO|MELHOR VELOCIDADE|TỐC ĐỘ TỐT NHẤT|ЛУЧШАЯ СКОРОСТЬ|最佳速度|ベストスピード|최고 속도
+sssbestjump|BEST JUMP|MEJOR SALTO|MEILLEUR SAUT|BESTER SPRUNG|MELHOR PULO|NHẢY TỐT NHẤT|ЛУЧШИЙ ПРЫЖОК|最佳跳跃|ベストジャンプ|최고 점프
+cusscene11|In the year 20XX...|En el año 20XX…|En l’an de grâce 20XX...|Im Jahr 20XX ...|No ano de 20XX...|Vào năm 20XX...|Шел 20ХХ год.|公元20XX年...|時は20XX年…|20XX년...
+cusscene12|Nothing is ruined. Everything's fine!|Nada está en ruinas. ¡Todo está bien!|Rien n’est en ruines. Tout va bien !|Nichts ist zerstört. Alles ist im grünen Bereich!|Nada está arruinado. Tudo está bem!|Chẳng có gì bị hỏng cả. Mọi thứ đều ổn!|Ничего нигде не разрушилось, все в порядке!|什么也没被毁。一切很好!|問題などない。なにもかも順調だ！|아무것도 파괴되지 않았다. 아무 일도 없다!
+cusscene13|It *will* be, anyway.|O quizá *lo estará*.|Enfin, tout *ira* bien, en tout cas.|Das *wird* es jedenfalls sein.|Pelo menos *vai* ficar.|Kiểu gì rồi cũng *sẽ* ổn thôi.|Ну или *будет* в порядке.|至少*以后*会好起来。|いや、ちょっと問題かもしれん…|아니, 그럴 것이다.
+cusscene14|Let's get to work!|¡Manos a la obra!|Alors mettons-nous au travail !|Machen wir uns an die Arbeit!|Vamos ao trabalho!|Bắt tay vào việc nào!|За работу!|那就开始干活吧！|よし、出番だ！|그러니까 일을 시작하자!
+gvsgeneratinglevel|Generating level..|Generando nivel…|Génération du niveau...|Level werden generiert ...|Gerando fase...|Đang tạo màn..|Создание уровня...|正在生成关卡...|ステージを生成中…|레벨 생성 중...
+gvstutorialcomplete|Tutorial complete! Prepare to die.|¡Tutorial completado! Prepárate para morir.|Tutoriel terminé ! Préparez-vous à mourir.|Tutorial abgeschlossen! Sei bereit, zu sterben.|Tutorial concluído! Prepare-se para morrer.|Xong hướng dẫn! Chuẩn bị chết đi nhé.|Обучение завершено! Приготовьтесь умереть.|教程已完成！准备好受死吧。|チュートリアル終了！ ここからが本番だ|튜토리얼 완료! 죽을 각오를 하세요.
+gvslevelclear|Level clear! Generating next level..|¡Nivel completado! Generando el próximo…|Niveau terminé ! Génération du niveau suivant...|Level geschafft! Generiere nächsten Level ...|Fase concluída! Gerando próxima fase...|Qua màn! Đang tạo màn kế tiếp..|Уровень зачищен! Создается следующий...|通关！正在生成下一关卡...|ステージクリア！ 次のステージを生成中…|레벨 완료! 다음 레벨 생성 중..
+gvsjourneybeg|The journey begins.|Comienza la aventura.|Le voyage commence.|Die Reise beginnt.|A jornada começa.|Hành trình bắt đầu.|Путешествие началось.|旅程开始了。|冒険が始まる…|여정을 시작합니다.
+gvsdisconnectcontinuealone|Your teammate has left.#Attempting to continue game alone.|Tu acompañante se fue.#Intentando continuar la partida.|Votre coéquipier est parti.#Tentative de jeu solo.|Dein Teamkamerad ist ausgestiegen.#Versuche, das Spiel allein fortzusetzen.|Seu aliado saiu.#Tentando continuar o jogo sozinho.|Đồng đội của bạn đã rời đi.#Đang thử tiếp tục game một mình.|Ваш соратник вышел.#Попытка продолжить игру в одиночку.|你的队友已离开。#尝试独自继续游戏。|チームメイトが離脱しました。#単独でゲームを続けます。|팀원이 떠났습니다.#혼자서 게임을 계속합니다.
+gvscreatelobby|Attempting to create lobby..|Intentando crear una sala de espera…|Tentative de création du lobby...|Versuche Lobby zu erstellen.|Tentando criar o lobby...|Đang thử tạo phòng chờ..|Попытка создать игровую комнату.|尝试创建大厅...|ロビーを作成しています…|로비 생성 중..
+gvslobbycreated|Lobby created successfully.|La sala de espera se creó con éxito.|Lobby créé avec succès.|Lobby wurde erfolgreich erstellt.|Lobby criado com sucesso.|Tạo phòng chờ thành công.|Игровая комната создана.|大厅成功创建...|ロビーを作成しました。|로비 생성에 성공했습니다.
+gvslobbyfailed|Lobby creation failed, errorcode|Error de creación de sala de espera, errorcode.|Échec de la création du lobby, code d’erreur|Lobby wurde nicht erstellt, Fehlercode|Falha na criação do lobby, código de erro|Tạo phòng chờ thất bại, mã lỗi|Не удалось создать игровую комнату, код ошибки|大厅创建失败，错误码|ロビーを作成できませんでした。エラーコード|로비 생성에 실패했습니다. 오류 코드
+gvsnolobbyfoundcreatingone|No good lobbies found. Creating one.|No se encontraron salas de espera. Creando una.|Aucun bon lobby trouvé. Création d’un lobby.|Keine geeigneten Lobbys gefunden. Ich erstelle eine.|Nenhum bom lobby encontrado. Criando um.|Không có phòng chờ phù hợp. Đang tạo một phòng.|Не найдено подходящих комнат. Создание комнаты.|未找到好大厅。创建一个。|有効なロビーが見つかりません。ロビーを作成します。|좋은 로비를 찾지 못했습니다. 생성 중입니다.
+gvslobbyjoined|Lobby joined! Players:|¡Entraste a la sala de espera! Jugadores:|Lobby rejoint ! Joueurs :|Lobby beigetreten! Spieler:|Entrou no lobby! Jogadores:|Đã vào phòng chờ! Người chơi:|Выполнен вход в игровую комнату. Игроков:|已加入大厅！玩家：|ロビーに参加しました！プレイヤー：|로비에 참여했습니다! 플레이어:
+gvsjoinfailed|Join game failed. errorcode|No se pudo unirse a la partida. errorcode.|Échec de connexion à la partie. code d’erreur|Spielbeitritt nicht erfolgreich, Fehlercode|Falha ao entrar no jogo. Código de erro|Vào game thất bại. mã lỗi|Не удалось присоединиться к игре, код ошибки|加入游戏失败。错误码|ゲームに参加できませんでした。エラーコード|게임 참여에 실패했습니다. 오류 코드
+gvssearchlobby|"Searching for Lobbies.."|"Buscando salas de espera…"|« Recherche de lobbys... »|"Suche nach Lobbys ..."|"Procurando lobbies..."|"Đang tìm phòng chờ.."|«Идет поиск игровых комнат...«|“正在搜索大厅...”|「ロビーを検索中…」|"로비 탐색 중.."
+gvshostleft|The host has left.#Network disconnected.|El anfitrión se fue.#Se desconectó la red.|L’hôte est parti.#Réseau déconnecté.|Der Host hat das Spiel verlassen.#Netzwerkverbindung beendet.|O anfitrião saiu.#Rede desconectada.|Chủ phòng đã rời đi.#Mất kết nối mạng.|Водящий вышел.#Произошло отключение от сети.|主机已离开。#网络断开。|ホストが離脱しました。#ネットワークが切断されました。|호스트가 떠났습니다.#네트워크 연결이 끊어졌습니다.
+gvsclientleft|Your teammate has left.#Network disconnected.|Tu acompañante se fue.#Red desconectada.|Votre coéquipier est parti.#Réseau déconnecté.|Dein Teamkamerad hat das Spiel verlassen.#Netzwerkverbindung beendet.|Seu aliado saiu.#Rede desconectada.|Đồng đội của bạn đã rời đi.#Mất kết nối mạng.|Ваш соратник вышел.#Произошло отключение от сети.|你的队友已离开。#网络断开。|チームメイトが離脱しました。#ネットワークが切断されました。|팀원이 떠났습니다.#네트워크 연결이 끊어졌습니다.
+gvshasjoined|has joined the game.|se unió a la partida.|a rejoint la partie.|ist dem Spiel beigetreten.|entrou no jogo.|đã vào game.|входит в игру.|加入了游戏。|がゲームに参加しました。|님이 게임에 참여했습니다.
+gvshasleft|has left the game.|abandonó la partida.|a quitté la partie.|hat das Spiel verlassen.|saiu do jogo.|đã rời game.|покидает игру.|已离开游戏。|がゲームを離脱しました。|님이 게임을 떠났습니다.
+gvsplayerjoining|A player is joining your game.|Un jugador se está uniendo a la partida.|Un joueur rejoint votre partie.|Ein Spieler tritt dem Spiel bei.|Um jogador está entrando no seu jogo.|Có người chơi đang vào game của bạn.|Игрок присоединился к вам.|有一个玩家正在加入你的游戏。|プレイヤーがこのゲームに参加しようとしています。|플레이어가 게임에 참여하고 있습니다.
+ossnukesave|Delete Save Data|Borrar los datos guardados|Supprimer les données de sauvegarde|Gespeicherte Spieldaten löschen|Deletar jogo salvo|Xóa dữ liệu lưu|Удалить сохраненные данные|删除保存数据|セーブデータを削除|저장 데이터 삭제
+omsnormal|NORMAL|NORMAL|NORMAL|NORMAL|NORMAL|BÌNH THƯỜNG|ОБЫЧНЫЙ|普通模式|ノーマル|일반
+omsreverent|REVERENT|REVERENTE|RESPECTUEUX|EHRFURCHTSVOLL|HONRADO|REVERENT|ПОЧТИТЕЛЬНЫЙ|恭敬模式|オマージュ|추억
+omsdefiant|DEFIANT|DE COMPETICIÓN|DIFFICILE|FRECH|DESAFIADOR|DEFIANT|СЛОЖНЫЙ|挑衅模式|ディファイアント|도전
+omsnormaldesc|20XX's standard difficulty.|Dificultad estándar del 20XX|La difficulté standard de 20XX.|Die Standardschwierigkeit von 20XX.|Dificuldade padrão de 20XX.|Độ khó tiêu chuẩn của 20XX.|Стандартный уровень сложности 20ХХ|20XX的标准难度。|20XXの標準の難易度です|20XX의 기본 난이도입니다.
+omsreverentdesc|Enjoy an easier run through 20XX with three lives.##Perfect for beginners.|Disfruta de una carrera más fácil en 20XX con tres vidas.##Ideal para principiantes.|Un run un peu plus tranquille dans 20XX avec trois vies.##Parfait pour les débutants.|Ein einfacherer Lauf durch 20XX mit drei Leben.##Perfekt für Anfänger.|Aproveite um versão mais fácil de 20XX com três vidas.##Perfeito para iniciantes.|Chơi 20XX dễ hơn với ba mạng.##Rất hợp cho người mới.|Наслаждайтесь более легким забегом с тремя жизнями в 20ХХ.##Идеально подойдет для новичков.|3条命竞跑20XX，较简单。##适合初学者。|ライフ3つで、通常より簡単な20XXを楽しめます。##初心者に最適|생명 3개로 20XX를 가볍게 즐겨 보세요.##초보자에게 딱 맞습니다.
+omsdefiantdesc|Struggle through a brutal run through 20XX with optional Skull modifiers activated.##Perfect for those who crave a challenge.|Atrévete a una carrera despiadada en 20XX con los modificadores de dificultad opcionales activados.##Ideal cuando se te antoja un desafío.|Tentez de survivre dans un run brutal avec des modificateurs Crânes optionnels.##Parfait pour ceux qui veulent du défi.|Kämpfe dich durch einen brutalen Lauf durch 20XX mit optional aktivierten Skull-Mods.###Perfekt für alle, die eine Herausforderung suchen.|Encare uma versão brutal de 20XX, com modificadores de Caveira opcionais ativados.##Perfeito para aqueles que anseiam por um desafio.|Vật lộn qua một lượt chơi 20XX tàn khốc, có thể bật thêm mod Skull.##Rất hợp cho ai thích thử thách.|Вы будете с трудом продвигаться вперед в жестоком забеге 20XX с дополнительными активированными черепами-модификаторами.##Идеально для тех, кто жаждет тяжелых испытаний.|残忍野蛮地竞跑20XX，相当折磨，激活可选头骨难度修改器。##适合渴望挑战的骨灰。|オプションのスカルを発動させ、通常より厳しい20XXに挑みます。##熟練者に最適|스컬을 선택적으로 활성화하여 20XX를 무시무시한 난이도에서 플레이해 보세요.##도전이 필요한 사람들에게 딱 맞습니다.
+omschoosemode|MODE SELECT|SELECCIÓN DE MODO|SÉLECTION DU MODE|MODUS WÄHLEN|SELECIONAR MODO|CHỌN CHẾ ĐỘ|ВЫБОР РЕЖИМА|模式选择|モード選択|모드 선택
+omslanguage|Language|Idioma|Langue|Sprache|Idioma|Ngôn ngữ|Язык|语言|言語|언어
+ovsenglish|English|Inglés|Anglais|Englisch|Inglês|Tiếng Anh|английский|英语|英語|영어
+ovsspanish|Spanish|Español|Espagnol|Spanisch|Espanhol|Tiếng Tây Ban Nha|испанский|西班牙语|スペイン語|스페인어
+ovsgerman|German|Alemán|Allemand|Deutsch|Alemão|Tiếng Đức|немецкий|德语|ドイツ語|독일어
+ovsfrench|French|Francés|Français|Französisch|Francês|Tiếng Pháp|французский|法语|フランス語|프랑스어
+ovsportuguese|Portuguese|Portugués|Portugais|Portugiesisch|Português|Tiếng Bồ Đào Nha|португальский|葡萄牙语|ポルトガル語|포르투갈어
+ovschinese|Chinese|Chino|Chinois|Chinesisch|Chinês|Tiếng Trung|китайский|中文|中国語|중국어
+ovskorean|Korean|Coreano|Coréen|Koreanisch|Coreano|Tiếng Hàn|корейский|韩语|韓国語|한국어
+ovsrussian|Russian|Ruso|Russe|Russisch|Russo|Tiếng Nga|русский|俄语|ロシア語|러시아어
+ovsjapanese|Japanese|Japonés|Japonais|Japanisch|Japonês|Tiếng Nhật|японский|日语|日本語|일본어
+osslanguage|Language|Idioma|Langue|Sprache|Idioma|Ngôn ngữ|Язык|语言|言語|언어
+ogschips|soul chips|chips esenciales|jetons d’âme|Seelen-Chips|chips de alma|soul chip|Осколки души|灵魂芯片|ソウルチップ|영혼 칩
+ogstoken|token|Token|ficha|jeton|ficha|token|жетон|代币|トークン|토큰
+ogspermon|UPGRADES ACTIVATED!|¡MEJORAS ACTIVADAS!|AMÉLIORATIONS ACTIVÉES !|VERBESSERUNGEN AKTIVIERT!|APRIMORAMENTOS ATIVADOS!|ĐÃ BẬT NÂNG CẤP!|УЛУЧШЕНИЕ АКТИВИРОВАНО!|升级激活！|アップグレード有効！|업그레이드 활성화!
+ogspermoff|UPGRADES DEACTIVATED.|MEJORAS DESACTIVADAS.|AMÉLIORATIONS DÉSACTIVÉES.|VERBESSERUNGEN DEAKTIVIERT.|APRIMORAMENTOS DESATIVADOS.|ĐÃ TẮT NÂNG CẤP.|УЛУЧШЕНИЕ ОТКЛЮЧЕНО.|升级消除。|アップグレード停止|업그레이드 비활성화.
+ogspermget|PERMANENT UPGRADE UNLOCKED!|¡MEJORA PERMANENTE DESBLOQUEADA!|AMÉLIORATION PERMANENTE DÉBLOQUÉE !|PERMANENTE VERBESSERUNG FREIGESCHALTET!|APRIMORAMENTO PERMANENTE DESBLOQUEADO!|MỞ KHÓA NÂNG CẤP VĨNH VIỄN!|ОТКРЫТО ПОСТОЯННОЕ УЛУЧШЕНИЕ!|永久升级已解锁！|永久アップグレードをアンロック！|영구 업그레이드 잠금 해제!
+ogsreconnectfail|Join game failed. Host began game with a different player.|No pudiste unirte a la partida. El anfitrión comenzó con otro jugador.|Échec de connexion à la partie. L’hôte a commencé une partie avec un autre joueur.|Spielbeitritt nicht erfolgreich. Der Host hat das Spiel mit einem anderen Spieler begonnen.|Falha ao entrar no jogo. O anfitrião começou o jogo com um jogador diferente.|Vào game thất bại. Chủ phòng đã bắt đầu game với người chơi khác.|Не удалось присоединиться к игре. Водящий начал игру с другим игроком.|加入游戏失败。主机用不同的玩家开始游戏。|ゲームに参加できませんでした。ホストが他のプレイヤーとゲームを開始しました。|게임 참여에 실패했습니다. 호스트가 다른 플레이어와 게임을 시작했습니다.
+ogsreconnecting|A player is reconnecting to your game!|Un jugador se está reconectando a la partida.|Un joueur se reconnecte à votre partie !|Ein Spieler verbindet sich wieder mit deinem Spiel!|Um jogador está reconectando ao seu jogo!|Có người chơi đang kết nối lại vào game của bạn!|Игрок подключается к игре повторно!|一个玩家正在重新连接到你的游戏！|プレイヤーがこのゲームに再接続しようとしています！|플레이어가 게임에 재연결하는 중입니다!
+ogsreconnected|Reconnect successful!|¡Reconexión completada!|Reconnexion réussie !|Erneut verbinden erfolgreich!|Reconexão bem-sucedida!|Kết nối lại thành công!|Повторное подключение выполнено.|重新连接成功！|再接続できました！|재연결 성공!
+ogsreconnectavailable|Reconnect available!|¡Reconexión disponible!|Reconnexion disponible !|Erneut verbinden möglich!|Reconexão disponível!|Có thể kết nối lại!|Можно подключиться повторно.|重新连接可用！|再接続できます！|재연결 가능!
+ogsreconnectmaybe|A player has left. They may be able to reconnect via Steam invite or join.|Se fue un jugador. Puede volver a conectarse desde Steam con una invitación o uniéndose a la partida.|Un joueur est parti. Il peut peut-être se reconnecter grâce à une invitation Steam.|Ein Spieler hat das Spiel verlassen. Er kann sich mit einer Einladung oder dem Beitritt über Steam wieder verbinden.|Um jogador saiu. Ele pode ser capaz de se reconectar através de um convite no Steam ou entrando.|Một người chơi đã rời đi. Họ có thể kết nối lại qua lời mời Steam hoặc vào lại.|Игрок покинул игру. Он сможет снова подключиться к игре в Steam по приглашению или самостоятельно.|玩家离开了。他们可以通过Steam邀请或加入重新连接。|プレイヤーが抜けました。Steamの招待か再接続で、また参加できる場合があります。|플레이어가 나갔습니다. Steam 초대 또는 참여를 통해 재연결할 수도 있습니다.
+ogsloading|LOADING..|CARGANDO…|CHARGEMENT...|LÄDT ...|CARREGANDO...|ĐANG TẢI..|ЗАГРУЗКА...|加载中...|ロード中…|불러오는 중..
+ogscontrollerwarn|Use of a wired Xbox 360 controller is STRONGLY recommended. Try other controllers at your own risk!|Se recomienda MUCHO que uses un control Xbox 360. Usa otros a tu propio riesgo.|L’utilisation d’une manette filaire Xbox 360 est FORTEMENT recommandé. Si vous utilisez une autre manette, c’est à vos risques et périls !|Wir empfehlen dringend die Verwendung eines Xbox 360 Controllers. Verwende andere Controller auf eigenes Risiko!|O uso de um controle Xbox 360 com fio é ALTAMENTE recomendado. Use outros controles por sua conta e risco!|RẤT NÊN dùng tay cầm Xbox 360 có dây. Dùng tay cầm khác thì tự chịu rủi ro nhé!|НАСТОЯТЕЛЬНО рекомендуем использовать проводной контроллер Xbox 360. Работоспособность с другими контроллерами не гарантируется!|强烈推荐使用有线Xbox 360控制器。尝试其他控制器风险自负！|Xbox 360の有線コントローラを強くおすすめします。他のコントローラについては、ご自身の責任でご利用ください！|Xbox 360 유선 컨트롤러 사용을 강하게 권장합니다. 그 외의 컨트롤러 사용에 따른 책임은 사용자에게 있습니다!
+ogsblanketwarn|Use of a controller is STRONGLY recommended!|Se recomienda MUCHO que uses un control.|L’utilisation d’une manette est FORTEMENT recommandé !|Wir empfehlen dringend die Verwendung eines Controllers!|O uso de um controle é ALTAMENTE recomendado!|RẤT NÊN dùng tay cầm!|НАСТОЯТЕЛЬНО рекомендуем использовать контроллер!|强烈推荐使用控制器！|コントローラの使用を強くおすすめします！|컨트롤러 사용을 강하게 권장합니다.
+ogspressanykey|Press any key to continue|Pulsa una tecla para continuar|Appuyez sur une touche pour continuer|Drücke eine beliebige Taste zum Fortfahren.|Aperte qualquer tecla para continuar|Nhấn phím bất kỳ để tiếp tục|Нажмите любую клавишу для продолжения|按任意键继续|キーを押してください|계속하려면 아무 키나 누르세요
+ogsplay|PLAY!|¡JUEGA!|JOUER !|SPIELEN!|JOGAR!|CHƠI!|ИГРАТЬ!|开始游戏！|プレイ！|플레이!
+ogsitemunlocks|ITEM#UNLOCKS|DESBLOQUEOS#DE OBJETOS|DÉBLOCAGES#D’OBJET|FREIGESCHALTETE#GEGENSTÄNDE|ITENS#DESBLOQUEADOS|MỞ KHÓA#VẬT PHẨM|ОТКРЫТО#ПРЕДМЕТОВ|物品解锁|アイテム#アンロック|아이템 잠금 해제
+ogspermanentupgrades|PERMANENT#UPGRADES|MEJORAS#PERMANENTES|AMÉLIORATIONS#PERMANENTES|PERMANENTE#VERBESSERUNGEN|APRIMORAMENTOS#PERMANENTES|NÂNG CẤP#VĨNH VIỄN|ПОСТОЯННЫХ#УЛУЧШЕНИЙ|永久升级|永久#アップグレード|영구 업그레이드
+ogsnextrunitems|NEXT RUN#ITEMS|OBJETOS DE LA#PRÓXIMA PARTIDA|OBJETS DU#RUN SUIVANT|GEGENSTÄNDE IM#NÄCHSTEN LAUF|ITENS DA#PRÓXIMA PARTIDA|VẬT PHẨM#LƯỢT SAU|ПРЕДМЕТЫ В СЛЕД.#ЗАБЕГЕ|下一个竞跑物品|次のプレイ#アイテム|다음 공략 아이템
+ogschallenges|CHALLENGES|DESAFÍOS|DÉFIS|HERAUSFORDERUNGEN|DESAFIOS|THỬ THÁCH|ИСПЫТАНИЯ|挑战|チャレンジ|도전
+ogsgamesetup|GAME#SETUP|CONFIGURACIÓN|PARAMÈTRES#DE LA PARTIE|SPIELAUFBAU|DEFINIÇÕES#DO JOGO|THIẾT LẬP#GAME|НАСТРОЙКА#ИГРЫ|游戏设置|ゲーム#設定|게임 설정
+ogsarchive|ARCHIVE|ARCHIVO|ARCHIVE|ARCHIV|ARQUIVO|LƯU TRỮ|АРХИВ|存档|アーカイブ|기록실
+ossadaptive|Adaptive Camera|Adaptive Camera|Adaptive Camera|Adaptive Camera|Adaptive Camera|Camera thích ứng|Adaptive Camera|Adaptive Camera|アーカイブ|Adaptive Camera
+ogshostwaiting|Hosting game:|Creando un juego:|Héberge la partie :|Spiel hosten:|Hospedando jogo:|Đang tạo game:|Хост игры:|正在创建游戏：|ゲームをホスト：|호스팅 게임:
+ogshostwaitingb|Waiting for a player...|Esperando a algún jugador…|En attente de joueur...|Warte auf einen Spieler ...|Esperando jogador...|Đang chờ người chơi...|Ожидание другого игрока...|正在等待一位玩家加入…|プレイヤーを待っています…|플레이어를 기다리는 중…
+ogsjoinwaiting|Joining game:|Uniéndose a un juego:|Rejoint la partie :|Spielbeitritt:|Entrando no jogo:|Đang vào game:|Подключение к игре:|正在加入游戏：|ゲームに参加：|참여 게임:
+ogsjoinwaitingb|Connecting to host...|Conectándose a un juego creado…|Connexion à l'hôte...|Verbinde zum Host ...|Conexão com o anfitrião...|Đang kết nối tới chủ phòng...|Идет подключение к хосту...|正在连接主机…|ホストに接続中…|호스트에 접속 중…
+ossquickdrop2|Quick Drop (P2)|Caída rápida (J2)|Drop rapide (J2)|Schnelles Fallen (Sp.2)|Queda rápida (J2)|Thả nhanh (P2)|Быстрый сбор (И2)|快速掉落 (P2)|クイックドロップ (P2)|퀵 드롭（P2）
+osspowersel2|Power Selection Type (P2)|Tipo de selección de poder (J2)|Type de sélection de Pouvoir (J2)|Kraftauswahlart (Sp.2)|Tipo de seleção de Poder (J2)|Kiểu chọn năng lực (P2)|Тип выбора способностей (И2)|强力武器选择类型 (P2)|パワーの選択タイプ (P2)|능력 선택 방식（P2）
+ossdoubletapdash2|Double Tap Dash (P2)|Carrera con toque doble (J2)|Glissade double-clic (J2)|Doppeltippen-Spurt (Sp.2)|Corrida com toque duplo (J2)|Chạm đúp để lướt (P2)|Рывок при двойном нажатии (И2)|双击冲刺 (P2)|2度押しでダッシュ (P2)|더블 탭 질주（P2）
+ossswapdashpower|Dash With A|Correr con A|Courir avec A|Mit A spurten|Corra com A|Lướt bằng A|Сделайте рывок кнопкой "А"|按A键冲刺|Aボタンでダッシュ|A로 질주하세요
+ossswapdashpower2|Dash With A (P2)|Correr con A (J2)|Courir avec A (J2)|Mit A spurten (Sp.2)|Corra com A (J2)|Lướt bằng A (P2)|Сделайте рывок кнопкой "А" (И2)|按A键冲刺（P2）|Aボタンでダッシュ (P2)|A로 질주하세요 (P2)
+ogssaving|SAVING...|GUARDANDO…|SAUVEGARDE...|SPEICHERN ...|SALVANDO...|ĐANG LƯU...|Идет сохранение...|正在保存|セーブ中…|저장하는 중…
+ovsitalian|Italian|Italiano|Italien|Italienisch|Italiano|Tiếng Ý|Итальянский|意大利语|イタリア語|이탈리아어
+ogsunlock|UNLOCK|DESBLOQUEAR|DÉBLOQUER|FREISCHALTEN|LIBERAR|MỞ KHÓA|ОТКРЫТЬ|解锁|アンロック|잠금 해제
+ensfatboss|DR. BRIGHTON SHARP|DR. BRIGHTON SHARP|DR. BRIGHTON SHARP|DR. BRIGHTON SHARP|DR. BRIGHTON SHARP|TS. BRIGHTON SHARP|DR. BRIGHTON SHARP|DR. BRIGHTON SHARP|ドクター・ブライトン|DR. BRIGHTON SHARP
+enstallboss|DR. ARLAN FLAT|DR. ARLAN FLAT|DR. ARLAN FLAT|DR. ARLAN FLAT|DR. ARLAN FLAT|TS. ARLAN FLAT|DR. ARLAN FLAT|DR. ARLAN FLAT|ドクター・アルラン|DR. ARLAN FLAT
+ogsspectating|You are dead. Spectating your savior.|You are dead. Spectating your savior.|You are dead. Spectating your savior.|You are dead. Spectating your savior.|You are dead. Spectating your savior.|Bạn đã chết. Đang xem vị cứu tinh của mình.|You are dead. Spectating your savior.|You are dead. Spectating your savior.|You are dead. Spectating your savior.|You are dead. Spectating your savior.
+ogsnoachievements|Achievements cannot be obtained on this difficulty.|Los logros no se pueden obtener en este nivel de dificultad.|Les succès ne peuvent être obtenus à ce niveau de difficulté.|Auf dieser Schwierigkeitsstufe können keine Erfolge erzielt werden.|Conquistas não podem ser obtidas nesta dificuldade.|Không thể nhận thành tựu ở độ khó này.|На этой сложности нельзя получить достижения.|此难度模式无法获得成就。|この難易度では実績を取得できません。|이 도전에 대한 업적은 얻을 수 없습니다.
+ogsnotrophies|Trophies cannot be obtained on this difficulty.|Los trofeos no se pueden obtener en este nivel de dificultad.|Les trophées ne peuvent être obtenus à ce niveau de difficulté.|Auf dieser Schwierigkeitsstufe können keine Trophäen erlangt werden.|Troféus não podem ser obtidos nesta dificuldade.|Không thể nhận cúp ở độ khó này.|На этой сложности нельзя получить трофеи.|此难度模式无法获得奖杯。|この難易度ではトロフィーを取得できません。|이 도전에서 트로피를 얻을 수 없습니다.
+ossdashwithcircle|Dash With O|Correr con O|Courir avec O|Mit O spurten|Corra com O|Lướt bằng O|Сделайте рывок кнопкой "O"|按O键冲刺|Oボタンでダッシュ|O로 질주하세요
+ossdashwithcircle2|Dash With O (P2)|Correr con O (J2)|Courir avec O (J2)|Mit O spurten (Sp.2)|Corra com O (J2)|Lướt Bằng O (P2)|Сделайте рывок кнопкой "O" (И2)|按O键冲刺（P2）|Oボタンでダッシュ (P2)|O로 질주하세요 (P2)
+ossdashwithb|Dash With B|Correr con B|Courir avec B|Mit B spurten|Corra com B|Lướt Bằng B|Сделайте рывок кнопкой "B"|按B键冲刺|Bボタンでダッシュ|B로 질주하세요
+ossdashwithb2|Dash With B (P2)|Correr con B (J2)|Courir avec B (J2)|Mit B spurten (Sp.2)|Corra com B (J2)|Lướt Bằng B (P2)|Сделайте рывок кнопкой "B" (И2)|按B键冲刺（P2）|Bボタンでダッシュ (P2)|B로 질주하세요 (P2)
+ossadvancedoptions|Advanced Options|Opciones avanzadas|Options avancées|Erweiterte Einstellungen|Opções Avançadas|Tùy Chọn Nâng Cao|Дополнительные параметры|高级选项|高度なオプション|고급 옵션
+ossgfxbloom|Bloom|Florecer|Floraison|Aufblühen|Florescer|Bloom|Свечение|开花|花|꽃
+ossgfxdistort|Distort|Distorsionar|Déformez|Verzerren|Distorcer|Méo Hình|Искажение|扭曲|歪み|비틀기
+ossgfxbossfade|Disable Boss Fades|Deshabilitar Boss Fades|Désactivez les lentes disparitions du chef|Ausblenden von Endgegnern ausschalten|Desabilitar Desaparecimentos dos Chefes|Tắt Mờ Dần Của Trùm|Отключить угасание босса|禁用 BOSS 闪白|ボスのフェードを無効化|보스 사라짐 비활성화
+osshidesplosions|Hide Explosions|Ocultar explosiones|Masquez les explosions|Explosionen nicht anzeigen|Esconder Explosões|Ẩn Vụ Nổ|Скрыть взрывы|隐藏爆炸|爆発を非表示|폭발물 숨기기
+osshideenemyparts|Hide Enemy Bits|Ocultar Bits enemigos|Masquez les parties ennemies|Teile von Gegnern nicht anzeigen|Esconder Pedaços dos Inimigos|Ẩn Mảnh Địch|Скрыть осколки противника|隐藏敌人残骸|敵の欠片を非表示|적의 조각 숨기기
+ossuiopacity|UI Opacity|Opacidad IU|Opacité de l'interface utilisateur|Trübung der Benutzeroberfläche|Opacidade da UI|Độ Mờ Giao Diện|Затемнение пользовательского интерфейса|界面透明|UIの不透明度|UI 투명도
+osshideforegrounds|Hide Foregrounds|Ocultar primeros planos|Masquez les premiers plans|Vordergründe verdecken|Esconder Foregrounds|Ẩn Tiền Cảnh|Скрыть передний план|隐藏前景|前景を非表示|전경 숨기기
+osscontrollericontype|Controller Icon Type|Tipo de controlador de iconos|Type d'icône de manette|Symboltyp des Controllers|Tipo de Ícone do Controle|Kiểu Biểu Tượng Tay Cầm|Тип символов джойстика|手柄图标类型|コントローラーのアイコンの種類|컨트롤러 아이콘 종류
+ossmutevoices|Mute Voices|Silenciar voces|Coupez le son des voix|Stimmen stumm schalten|Silenciar Vozes|Tắt Tiếng Thoại|Убрать звук|关闭语音|音声を消す|목소리 끄기
+ossloadscreenspeed|Disable Load Screen Fades|Deshabilitar los fundidos de pantalla de carga|Désactivez le chargement des fondus d'écran|Ausblenden von Ladebildschirmen deaktivieren|Desabilitar Desaparecimentos da Tela de Carregamento|Tắt Mờ Dần Màn Tải|Отключить угасание загруженного экрана|禁用加载屏闪白|ロード画面のフェードを無効化|로딩화면 비활성화
+ogstoinvite|to invite a player|para invitar a un jugador|pour inviter un joueur|um einen Spieler einzuladen|para convidar um jogador|để mời người chơi|пригласить игрока|邀请玩家|プレイヤーを招待するには|플레이어를 초대하시려면
+ossdisabledracoupcharge|Disable Draco Up-to-Charge|Desactivar Carga de Draco|Désactiver Draco jusqu'à la charge|Draco Auf-zum-Laden deaktivieren|Desativar Cima para Carregar de Draco|Tắt Draco Nạp Khi Lên|Отключить опцию нажатия клавиши Вверх для заряда|禁用“德拉科”按住向上键储能|十字キー上でチャージ無効化（ドラコ）|들어서 전기공격 비활성화
+ossautocharge|Autocharge|Carga automática|Charge auto|Autom. laden|Recarga Automática|Tự Nạp|Автоматическое заряжание|自动充能|自動チャージ|자동 충전
+osssendmetrics|Send Game Balance Metrics|Enviar balance de la información del juego|Envoyer les statistiques de jeu|Spielbalance-Daten senden|Enviar Dados de Equilíbrio de Jogo|Gửi Số Liệu Cân Bằng Game|Отправить показатели баланса игры|发送游戏公平性数据|プレイデータを開発に送信する|게임 밸런스 매트릭스 전송
+ossviewmetricsinfo|View Metrics Info (opens browser)|View Metrics Info (opens browser)|View Metrics Info (opens browser)|View Metrics Info (opens browser)|View Metrics Info (opens browser)|Xem Thông Tin Số Liệu (mở trình duyệt)|View Metrics Info (opens browser)|View Metrics Info (opens browser)|View Metrics Info (opens browser)|View Metrics Info (opens browser)
+rpshq|In HQ|En la Sede|Dans le QG|Im Hauptquartier|No QG|Trong HQ|In HQ|In HQ|In HQ|In HQ
+rpsmenu|In Menus|En Menús|Dans les menus|In Menüs|Nos Menus|Trong Menu|In Menus|In Menus|In Menus|In Menus
+rpsplaying|In a Standard Run|En una Partida Estándar|Dans une partie standard|In einem Standard-Durchlauf|Em uma Partida Comum|Trong Một Lượt Thường|In a Standard Run|In a Standard Run|In a Standard Run|In a Standard Run
+rpsdc|In Daily Challenge|Desafío Diario|Défi Quotidien|Tagesherausforderung|Desafio Diário|Trong Thử Thách Ngày|In Daily Challenge|In Daily Challenge|In Daily Challenge|In Daily Challenge
+rpshdhc|In Daily Hardcore Challenge|Desafío Diario Extremo|Défi Hardcore Quotidien|Hardcore-tagesherausforderung|Desafio Hardcore Diário|Trong Thử Thách Hardcore Ngày|In Daily Hardcore Challenge|In Daily Hardcore Challenge|In Daily Hardcore Challenge|In Daily Hardcore Challenge
+rpswc|In Weekly Challenge|Desafío Semanal|Défi Hebdomadaire|Wochenherausforderung|Desafio Semanal|Trong Thử Thách Tuần|In Weekly Challenge|In Weekly Challenge|In Weekly Challenge|In Weekly Challenge
+rpswhc|In Weekly Hardcore Challenge|Desafío Semanal Extremo|Défi Hardcore Hebdomadaire|Hardcore-wochenherausforderung|Desafio Hardcore Semanal|Trong Thử Thách Hardcore Tuần|In Weekly Hardcore Challenge|In Weekly Hardcore Challenge|In Weekly Hardcore Challenge|In Weekly Hardcore Challenge
+rpsbr|In a Rush Job|Tarea Urgente|En Speed|Eilauftrag|Trabalho Corrido|Trong Việc Gấp|In a Rush Job|In a Rush Job|In a Rush Job|In a Rush Job
+rpssr|In Seed Racer|Carrera con Generator de Mapas|Coureur de Graines|Seedlauf|Corredor Veloz|Trong Seed Racer|In Seed Racer|In Seed Racer|In Seed Racer|In Seed Racer

@@ -22,6 +22,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Construct 3 / WebView2** | Sol Cesto | **Chrome DevTools Protocol (CDP)** WebSocket Injector | Python websockets / CDP client, Web Worker hook |
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
 | **.NET Framework 4.0 x86 (FNA)** | Rogue Legacy | **`.NET AppDomainManager` (`RogueLegacy.exe.config`) + HarmonyX** | ILSpy, HarmonyX (`net20`), GDI+ `SpriteFont` rasterizer |
+| **Custom C++ Engine (32-bit, D3D9)** | 20XX | **Native Proxy DLL** (`dinput8.dll`) + **MinHook** on D3D9 `Present` / `Reset` + Dear ImGui; reads and writes the player object in memory; Vietnamese replaces the Italian column in the game's own `.bin` tables | zig c++, MinHook, Dear ImGui, Frida |
 | **Custom Engine (emulated Master System, DX11)** | Wonder Boy: The Dragon's Trap | **Native Proxy DLL** (`winmm.dll`) + MinHook on D3D11 `Present` + Dear ImGui; edits the emulated Z80 RAM in memory | zig c++, MinHook, Dear ImGui, trace logs |
 
 ---
@@ -106,6 +107,13 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The trainer (`EtGTrainer.dll`) patches the game's own damage, currency, ammo, dodge-roll and stat code with Harmony. The game has no jump, so F4 lets a new dodge roll start in the middle of a roll instead. F10 uses the same stat call as the game's own Hegemony Credit pickup, so the credits stay in the save.
   - The Vietnamese plugin (`EtGVietnamese.dll`) adds `TIẾNG VIỆT` as a 12th language on the unused `RUBEL_TEST` slot (saves stay valid) with Harmony patches on the `StringTableManager` loaders and the language option list. Text comes from files in the plugin folder. One Noto Sans SemiBold font is baked offline into a bitmap atlas for the `dfGUI` labels and for the `tk2d` dialogue boxes.
   - Both packs share one BepInEx core through install manifests (`EtG_core_manifest.txt`): it is installed only when missing and removed only with the last plugin.
+
+### 2.12 32-bit C++ Engine & Italian Column Swap (20XX)
+* **Target Games**: *20XX* (Epic build 1.42.13, 32-bit `20XX.exe`, D3D9).
+* **Mechanism**:
+  - The trainer is a 32-bit `dinput8.dll` proxy that forwards `DirectInput8Create` to `System32`, hooks D3D9 `Present` and `Reset` with MinHook and draws a keyboard-only Dear ImGui menu (F9). It checks the `20XX.exe` SHA-256 and switches itself off on any other build. No game file is edited, and the build uses `zig c++` only (no Visual Studio).
+  - God Mode, energy, air jumps and speed work on the player entity (health and energy fields, the Box2D body and the jump velocity). A "TRAINER ON" banner lists the active features because the online score upload could not be blocked cleanly.
+  - The Vietnamese pack needs no code. The game keeps every language in one column of its `data\*.bin` tables, so Vietnamese replaces the Italian column (same column count) and the picker name becomes "Tiếng Việt". The Prototype font has no Vietnamese marks, so 100 glyphs, composed from the game's own letters plus marks from a font already in the game folder, were added to all 47 `*_default.font` atlases. The installers check the exe hash and restore the original files by hash.
 
 ---
 

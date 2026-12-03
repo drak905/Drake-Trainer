@@ -2486,5 +2486,83 @@
         "effect_vi": "Cộng 100 Hegemony Credits mỗi lần nhấn (được lưu vĩnh viễn vào file save)"
       }
     ]
+  },
+  {
+    "id": "20xx",
+    "title": "20XX",
+    "version": "v1.0.0",
+    "engine": "Custom C++ Engine (32-bit, D3D9)",
+    "injection": "Native Proxy DLL (dinput8.dll) + MinHook + ImGui D3D9",
+    "thumbnail": "assets/thumbnails/20xx.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/20XX-Trainer-v1.zip",
+    "repoFolder": "trainers/33.20XX",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Platformer",
+      "Roguelike",
+      "Run-and-Gun",
+      "Native C++",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable 32-bit dinput8.dll proxy trainer with a keyboard-only in-game menu (F9) for 20XX (Epic Games build 1.42.13, single-player), plus a Vietnamese language pack. It edits the running game's memory only and changes no game file. v1 has God Mode, unlimited energy, air jumps, move speed x2, a refill key and a menu language switch. Money, items and one-hit kill are not in v1 (they are shown greyed out in the menu), and 20XX has no map screen, so there is nothing to reveal. Online score upload is not blocked: a TRAINER ON banner shows while a feature is on, so do not submit scores from that run. The Vietnamese pack replaces the Italian language (pick Tiếng Việt in Settings > Language) and works together with the trainer.",
+    "description_vi": "Trainer dùng DLL proxy dinput8.dll 32-bit gốc với menu trong game chỉ dùng bàn phím (F9) cho 20XX (bản Epic Games 1.42.13, chơi một người), kèm gói Việt hóa. Chỉ sửa bộ nhớ game đang chạy, không sửa file game nào. Bản v1 có Bất tử, năng lượng vô hạn, nhảy trên không, tốc độ chạy x2, phím hồi đầy và nút đổi ngôn ngữ menu. Tiền, vật phẩm và hạ gục 1 đòn chưa có trong v1 (menu hiện chúng màu xám), và 20XX không có màn hình bản đồ nên không có gì để hiện. Việc gửi điểm lên bảng xếp hạng online không bị chặn: khi một tính năng đang bật sẽ có biểu ngữ TRAINER ON, nên đừng gửi điểm từ lượt chơi đó. Gói Việt hóa thay ngôn ngữ Ý (chọn Tiếng Việt trong Settings > Language) và dùng chung được với trainer.",
+    "features": [
+      "In-game menu (F9)",
+      "God Mode (F1)",
+      "Unlimited Energy (F3)",
+      "Unlimited Jump, air jumps (F4)",
+      "2x Move Speed (F5)",
+      "Refill Health & Energy (F7)",
+      "Menu language VI / EN (F11)"
+    ],
+    "features_vi": [
+      "Menu trong game (F9)",
+      "Bất tử (F1)",
+      "Năng lượng vô hạn (F3)",
+      "Nhảy không giới hạn, nhảy trên không (F4)",
+      "Tốc độ di chuyển x2 (F5)",
+      "Hồi đầy máu và năng lượng (F7)",
+      "Ngôn ngữ menu VI / EN (F11)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F9",
+        "effect": "Show / hide the in-game trainer menu (keyboard only, no mouse)",
+        "effect_vi": "Ẩn / hiện menu trainer trong game (chỉ dùng bàn phím, không dùng chuột)"
+      },
+      {
+        "key": "F1",
+        "effect": "God Mode (health is topped up about 100 times a second while you are alive; it does not revive you; pits and instant kills not tested)",
+        "effect_vi": "Bất tử (máu được bù đầy khoảng 100 lần mỗi giây khi còn sống; không hồi sinh; hố và đòn chết ngay chưa kiểm chứng)"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited energy (the power bar stays full; money is not covered)",
+        "effect_vi": "Năng lượng vô hạn (thanh năng lượng luôn đầy; không áp dụng cho tiền)"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited jump (air jumps: every Space press jumps again, also in the air)",
+        "effect_vi": "Nhảy không giới hạn (nhảy trên không: mỗi lần nhấn Space là nhảy tiếp, cả khi đang ở trên không)"
+      },
+      {
+        "key": "F5",
+        "effect": "2x Character Move Speed (also doubles conveyors and knock-back)",
+        "effect_vi": "Tốc độ di chuyển nhân vật x2 (băng chuyền và lực đẩy lùi cũng nhân đôi)"
+      },
+      {
+        "key": "F7",
+        "effect": "Refill health and energy (one press)",
+        "effect_vi": "Hồi đầy máu và năng lượng (nhấn một lần)"
+      },
+      {
+        "key": "F11",
+        "effect": "Menu language: Tiếng Việt / English",
+        "effect_vi": "Ngôn ngữ của menu: Tiếng Việt / English"
+      }
+    ]
   }
 ]
