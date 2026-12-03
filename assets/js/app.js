@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 28 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 29 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">28</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">29</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">13</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">14</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -80,6 +80,7 @@
       tr_roguelegacy: 'Plugin AppDomainManager + HarmonyX thêm Tiếng Việt vào Tùy chọn: dịch đủ 1.619 chuỗi LocStrings kèm 4 bộ font FNA Noto Sans dựng lúc chạy. Không sửa file game nào.',
       tr_voidwrought: 'Bộ chặn bảng bản địa hóa BepInEx và bộ nạp atlas font tiếng Việt.',
       tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
+      tr_wbdt: 'Gói Việt hóa thay tệp ngôn ngữ Thụy Điển của game bằng bản dịch Việt: 514 chuỗi (menu, hội thoại, vật phẩm, mật khẩu), kèm hai font Dragon Viet Sans có đủ dấu tiếng Việt. Chọn tiếng việt trong Tùy chọn → Ngôn ngữ. Không sửa wb.exe.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -2597,6 +2598,98 @@
             "key": "F9",
             "effect": "Toggle Unlock All Rune Abilities (5x stacks)",
             "effect_vi": "Bật/tắt mở khóa toàn bộ năng lực Cổ Ngữ (x5 cộng dồn)"
+          }
+        ]
+      },
+      {
+        "id": "wonder-boy-dragons-trap",
+        "title": "Wonder Boy: The Dragon's Trap",
+        "version": "v1.0.0",
+        "engine": "Custom Engine (emulated Master System)",
+        "injection": "Native Proxy DLL (winmm.dll) + MinHook + ImGui DX11",
+        "thumbnail": "assets/thumbnails/wonder-boy-dragons-trap.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/WonderBoyDT-Trainer-v1.zip",
+        "repoFolder": "trainers/29.Wonder-Boy-The-Dragons-Trap",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Platformer",
+          "Action-Adventure",
+          "Metroidvania",
+          "Native C++",
+          "ImGui Overlay",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable native winmm.dll proxy trainer with its own Dear ImGui menu (F10) for Wonder Boy: The Dragon's Trap (Epic Games build 1.03g, DX11 wb.exe, single-player), plus a Vietnamese language pack. It edits the running game's memory only and changes no game file; the installer finds the Epic install on any drive.",
+        "description_vi": "Trainer dùng DLL proxy winmm.dll gốc với menu Dear ImGui riêng (F10) cho Wonder Boy: The Dragon's Trap (bản Epic Games 1.03g, wb.exe DX11, chơi một người), kèm gói Việt hóa. Chỉ sửa bộ nhớ game đang chạy, không sửa file game nào; trình cài đặt tự tìm game Epic trên mọi ổ đĩa.",
+        "features": [
+          "In-game menu (F10)",
+          "God Mode (F3)",
+          "Add Gold (F4)",
+          "Unlimited Money & Items (F5)",
+          "Unlimited Jump (F6)",
+          "2x Move Speed (F7)",
+          "Reveal All Locations (F11)",
+          "Get All 6 Stones (F12)",
+          "One-Hit Kill (menu, experimental)"
+        ],
+        "features_vi": [
+          "Menu trong game (F10)",
+          "Bất tử (F3)",
+          "Cộng vàng (F4)",
+          "Tiền & vật phẩm vô hạn (F5)",
+          "Nhảy không giới hạn (F6)",
+          "Tốc độ di chuyển x2 (F7)",
+          "Mở toàn bộ địa điểm (F11)",
+          "Nhận đủ 6 viên đá (F12)",
+          "Hạ gục 1 đòn (trong menu, thử nghiệm)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F10",
+            "effect": "Open / close the trainer menu (mouse); every feature is also a checkbox or button there",
+            "effect_vi": "Mở / đóng menu trainer (dùng chuột); mọi tính năng cũng có trong menu"
+          },
+          {
+            "key": "F3",
+            "effect": "God Mode (hits do no damage, life stays full)",
+            "effect_vi": "Bất tử (bị đánh không mất máu, máu luôn đầy)"
+          },
+          {
+            "key": "F4",
+            "effect": "Add Gold (10,000 per press by default, max total 999,999)",
+            "effect_vi": "Cộng vàng (mặc định 10.000 mỗi lần, tổng tối đa 999.999)"
+          },
+          {
+            "key": "F5",
+            "effect": "Unlimited Money & Items (gold 999,999, free shopping, items stay at 99)",
+            "effect_vi": "Tiền & vật phẩm vô hạn (vàng 999.999, mua đồ miễn phí, vật phẩm luôn 99)"
+          },
+          {
+            "key": "F6",
+            "effect": "Unlimited Jump: press jump again in the air (every form)",
+            "effect_vi": "Nhảy không giới hạn: nhấn nhảy tiếp khi ở trên không (mọi dạng nhân vật)"
+          },
+          {
+            "key": "F7",
+            "effect": "2x Character Move Speed (monsters and music keep normal speed)",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2 (quái và nhạc giữ tốc độ thường)"
+          },
+          {
+            "key": "F11",
+            "effect": "Reveal All Locations (the game has no item map, so this replaces Show All Items)",
+            "effect_vi": "Mở toàn bộ địa điểm (game không có bản đồ vật phẩm nên thay cho Hiện mọi vật phẩm)"
+          },
+          {
+            "key": "F12",
+            "effect": "Get All 6 Stones",
+            "effect_vi": "Nhận đủ 6 viên đá"
+          },
+          {
+            "key": "Menu",
+            "effect": "One-Hit Kill (experimental, not confirmed in play)",
+            "effect_vi": "Hạ gục 1 đòn (thử nghiệm, chưa xác nhận khi chơi)"
           }
         ]
       }
