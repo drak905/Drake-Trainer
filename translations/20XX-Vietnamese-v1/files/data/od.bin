@@ -1,0 +1,66 @@
+full|desc|span|fr|gr|port|it|ru|cn|jp|kr
+odhealthmachine|$3 -> 1 HP|$3 -> 1 PV|3 $ -> 1 PV|$3 -> 1 LP|$3 -> 1 HP|$3 -> 1 HP|$3 -> 1 ЕД. ЗДОРОВЬЯ|$3 -> 1 生命值|$3→1HP|$3 -> 1 HP
+odcheaphealthmachine|$2 -> 1 HP|$2 -> 1 PV|2 $ -> 1 PV|$2 -> 1 LP|$2 -> 1 HP|$2 -> 1 HP|$2 -> 1 ЕД. ЗДОРОВЬЯ|$2 -> 1生命值|$2→1HP|$2 -> 1 HP
+odnrgmachine|$1 -> 1 NRG|$1 -> 1 ENE|1 $ -> 1 NRJ|$1 -> 1 ENERGIE|$1 -> 1 EN|$1 -> 1 NRG|$1 -> 1 ЕД. ЭНЕРГИИ|$1 -> 1 能量|$1→1EN|$1 -> 1 에너지
+odbloodmachine|1 HP -> $1|1 PV -> $1|1 PV -> 1 $|1 LP -> $1|1 HP -> $1|1 HP -> $1|1 ЕД. ЗДОРОВЬЯ -> $1|1生命值-> $1|1HP→$1|1 HP -> $1
+odtokenbuy|$2 per token!|¡$2 por ficha!|2 $ par jeton !|$2 je Token!|$2 por ficha!|$2 mỗi token!|$2 за жетон!|每枚代币$2！|トークン1枚につき$2！|토큰당 $2!
+odninasel|PLAY AS NINA|JUGAR COMO NINA|JOUER AVEC NINA|ALS NINA SPIELEN|JOGUE COMO NINA|CHƠI NINA|ИГРАТЬ ЗА НИНУ|选择Nina|ニナでプレイ|니나로 플레이
+odacesel|PLAY AS ACE|JUGAR COMO ACE|JOUER AVEC ACE|ALS ACE SPIELEN|JOGUE COMO ACE|CHƠI ACE|ИГРАТЬ ЗА ЭЙСА|选择ACE|エースでプレイ|에이스로 플레이
+odsavequit|SAVE AND QUIT|GUARDAR Y SALIR|SAUVEGARDER ET QUITTER|SPEICHERN UND BEENDEN|SALVAR E SAIR|LƯU VÀ THOÁT|СОХРАНИТЬ И ВЫЙТИ|保存并退出|セーブして終了|저장 및 종료
+odskulls|SKULLS (DIFFICULTY MODS)|CRÁNEOS (MODIFICADORES DE DIFICULTAD)|CRÂNES (MODES DE DIFFICULTÉ)|SKULLS (SCHWIERIGKEITSMODS)|CAVEIRAS (MODIFICADORES DE DIFICULDADE)|SKULL (MOD ĐỘ KHÓ)|ЧЕРЕПА (МОДИФИКАТОРЫ СЛОЖНОСТИ)|头骨 (难度修改器)|スカル（難易度MOD）|스컬 (난이도 조정)
+odviewlb|VIEW LEADERBOARDS|VER MARCADORES|VOIR CLASSEMENTS|BESTENLISTEN ANSEHEN|VER PLACARES|XEM BẢNG XẾP HẠNG|ОТКРЫТЬ ТАБЛИЦУ ЛИДЕРОВ|查看排行榜|リーダーボードを見る|순위표 보기
+odrevive|REVIVE!|¡REVIVIR!|RESSUSCITER !|WIEDERBELEBEN!|REVIVER!|HỒI SINH!|ВОСКРЕСИТЬ!|重振 ！|リバイブ！|부활!
+odplaynormal|PLAY 20XX|JUGAR 20XX|JOUER À 20XX|20XX SPIELEN|JOGAR 20XX|CHƠI 20XX|ИГРАТЬ В 20XX|玩20XX|20XXをプレイ|20XX 플레이 
+odplaycasual|PLAY 20XX (CASUAL)|JUGAR 20XX (FÁCIL)|JOUER À 20XX (FACILE)|20XX (LÄSSIG) SPIELEN|JOGAR 20XX (CASUAL)|CHƠI 20XX (THƯ GIÃN)|ИГРАТЬ В 20XX (СЛУЧАЙНЫЙ)|玩20XX （休闲模式）|20XXをプレイ（カジュアル）|20XX 플레이 (쉬움)
+odplaydefiant|PLAY 20XX (DEFIANT)|JUGAR 20XX (DIFÍCIL)|JOUER À 20XX (DIFFICILE)|20XX (FRECH) SPIELEN|JOGAR 20XX (DESAFIADOR)|CHƠI 20XX (DEFIANT)|ИГРАТЬ В 20XX (СЛОЖНЫЙ)|玩20XX （挑衅模式）|20XXをプレイ（ディファイアント）|20XX 플레이 (도전)
+odreplaytutorial|REPLAY TUTORIAL|REPETIR EL TUTORIAL|REJOUER TUTORIEL|TUTORIAL ERNEUT SPIELEN|REPETIR O TUTORIAL|CHƠI LẠI HƯỚNG DẪN|ПОВТОРИТЬ ОБУЧЕНИЕ|重玩教程|チュートリアルをもう一度プレイ|튜토리얼 다시 하기
+odnextlevel|SOJOURN FORTH|SEGUIR ADELANTE|POURSUIVRE PLUS AVANT|VORNE VERWEILEN|FICAR MAIS|LÊN ĐƯỜNG|ПЕРЕЙТИ ВПЕРЕД|旅途愉快|先に進む|전진하기
+odbacktolevel|BACK TO LEVEL|VOLVER AL NIVEL|RETOUR AU NIVEAU|ZURÜCK ZUM LEVEL|VOLTAR À FASE|QUAY LẠI MÀN|ОБРАТНО НА УРОВЕНЬ|回到关卡|ステージに戻る|레벨로 돌아가기
+odshop|SCRAP RECYCLER|RECICLADOR DE CHATARRA|RECYCLEUR DE FERRAILLE|SCHROTTVERWERTER|RECICLAGEM DE SUCATA|TRẠM TÁI CHẾ PHẾ LIỆU|ПЕРЕРАБОТЧИК ХЛАМА|碎片回收处|スクラップ再生屋|고철 재활용 장치
+odchallenge|GLORY ZONE|ZONA DE GLORIA|ZONE DE GLOIRE|RUHMESZONE|ZONA DE GLÓRIA|KHU VINH QUANG|ЗОНА СЛАВЫ|荣耀地带|グローリー・ゾーン|영광의 지역
+odlab|VERY SAFE LABORATORY|LABORATORIO DE ALTA SEGURIDAD|LABORATOIRE TRÈS SÉCURISÉ|SEHR SICHERES LABOR|LABORATÓRIOS SEGUROS|PHÒNG THÍ NGHIỆM RẤT AN TOÀN|ОЧЕНЬ БЕЗОПАСНАЯ ЛАБОРАТОРИЯ|非常安全实验室|セーフラボ|초안전 연구소
+odoutoforder|OUT OF ORDER|FUERA DE SERVICIO|HORS SERVICE|AUSSER BETRIEB|COM DEFEITO|HỎNG RỒI|НЕ РАБОТАЕТ|故障|故障中|고장
+oddailychallenge|DAILY CHALLENGE|DESAFÍO DIARIO|DÉFI QUOTIDIEN|TAGESHERAUSFORDERUNG|DESAFIO DIÁRIO|THỬ THÁCH HẰNG NGÀY|ЕЖЕДНЕВНОЕ ИСПЫТАНИЕ|每日挑战|デイリーチャレンジ|일일 도전
+odweeklychallenge|WEEKLY CHALLENGE|DESAFÍO SEMANAL|DÉFI HEBDOMADAIRE|WOCHENHERAUSFORDERUNG|DESAFIO SEMANAL|THỬ THÁCH HẰNG TUẦN|ЕЖЕНЕДЕЛЬНОЕ ИСПЫТАНИЕ|每周挑战|ウィークリーチャレンジ|주간 도전
+odslotma|1 TOKEN PER SPIN|1 FICHA POR GIRO|1 JETON PAR TOUR|1 TOKEN JE DREH|1 FICHA POR GIRO|1 TOKEN MỖI LƯỢT QUAY|1 ЖЕТОН ЗА ВРАЩЕНИЕ КОЛЕСА|每次旋转1枚代币|1回1トークン！|스핀당 토큰 1개
+odundev|1 CHIP ->#REROLL#UNDEVELOPER|1 CHIP ->#LANZAR DE NUEVO#QUITAVENTAJAS|1 JETON ->#NOUVEAU TOUR#DÉDÉVELOPPEUR|1 CHIP ->#ERNEUT ROLLEN#ZURÜCKENTWICKELN|1 FICHA ->#GIRAR DE NOVO#SUBDESENVOLVER|1 CHIP ->#ROLL LẠI#UNDEVELOPER|1 ОСКОЛОК ->#ПОВТОРНОЕ ВРАЩЕНИЕ#БЛОКИРАТОР|1片芯片->#重新旋转#欠发展|1チップ→#封印一覧を#更新|칩 1개 ->#다시 돌리기#개발 취소자
+oddailyhardcore|DAILY HARDCORE CHALLENGE|DESAFÍO DIARIO EXTREMO|DÉFI HARDCORE QUOTIDIEN|HARDCORE-TAGESHERAUSFORDERUNG|DESAFIO HARDCORE DIÁRIO|THỬ THÁCH HARDCORE HẰNG NGÀY|ЕЖЕДНЕВНОЕ ХАРДКОРНОЕ ИСПЫТАНИЕ|每日硬派挑战|デイリーハードコア・チャレンジ|일일 하드코어 도전
+odweeklyhardcore|WEEKLY HARDCORE CHALLENGE|DESAFÍO SEMANAL EXTREMO|DÉFI HARDCORE HEBDOMADAIRE|HARDCORE-WOCHENHERAUSFORDERUNG|DESAFIO HARDCORE SEMANAL|THỬ THÁCH HARDCORE HẰNG TUẦN|ЕЖЕНЕДЕЛЬНОЕ ХАРДКОРНОЕ ИСПЫТАНИЕ|每周硬派挑战|ウィークリーハードコア・チャレンジ|주간 하드코어 도전
+odbossrush|RUSH JOB|TAREA URGENTE|EN SPEED|EILAUFTRAG|TRABALHO CORRIDO|VIỆC GẤP|СРОЧНЫЙ ЗАКАЗ|急事|ラッシュ・ジョブ|긴급 작업
+odseedracer|SEED RACER|CARRERA CON GENERADOR DE MAPAS|COUREUR DE GRAINES|SEEDLAUF|CORREDOR VELOZ|ĐUA SEED|СГЕНЕРИРОВАННЫЙ ЗАБЕГ|种子竞赛|シード・レーサー|시드 경주자
+odmp|MULTIPLAYER|MULTIJUGADOR|MULTIJOUEUR|MEHRSPIELER|MULTIJOGADOR|NHIỀU NGƯỜI CHƠI|МУЛЬТИПЛЕЕР|多人游戏|マルチプレイ|멀티플레이어
+odwith|with|con|avec|mit|com|với|с|与|~|와(과)
+odand|and|y|et|und|e|và|и|和|~|및
+odlocked|LOCKED|BLOQUEADO|VERROUILLÉ|GESPERRT|BLOQUEADO|ĐÃ KHÓA|ЗАБЛОКИРОВАНО|已锁定|ロック中|잠김
+odnoconnection|no connection available|no hay conexiones disponibles|pas de connexion disponible|Keine Verbindung verfügbar|nenhuma conexão disponível|không có kết nối|Нет подключения к сети|无可用连接|接続されていません|인터넷 연결이 없습니다
+odalreadyplayed|already played today!|¡ya jugaste hoy!|déjà joué aujourd’hui !|heute schon gespielt!|já jogou hoje!|hôm nay bạn chơi rồi!|Уже сыграно сегодня.|今天已经玩了！|今日はもうプレイ済みです！|오늘 이미 플레이했습니다!
+oddisabled|DISABLED|DESACTIVADO|DÉSACTIVÉ|DEAKTIVIERT|DESABILITADO|ĐÃ TẮT|ОТКЛЮЧЕНО|已禁用|無効|비활성
+odlocalcoop|DURING LOCAL CO-OP|EN PARTIDA COOPERATIVA LOCAL|PENDANT LE CO-OP LOCAL|WÄHREND LOKALEM KO-OP|DURANTE COOPERATIVO LOCAL|KHI CHƠI CO-OP CỤC BỘ|В СОВМЕСТНОЙ ЛОКАЛЬНОЙ ИГРЕ|本地合作游戏期间|ローカルCOOP中|로컬 협동 게임 도중
+odnetwork|NETWORK|RED|RÉSEAU|NETZWERK|REDE|MẠNG|СЕТЬ|网络|ネットワーク|네트워크
+odendless|ENDLESS STRUGGLE|LUCHA INTERMINABLE|LUTTE ÉTERNELLE|ENDLOSER KAMPF|DESAFIO SEM FIM|VẬT LỘN VÔ TẬN|БЕСКОНЕЧНАЯ БОРЬБА|无穷挣扎|エンドレス・ストラグル|끝없는 투쟁
+odonward|ONWARD|ADELANTE|EN AVANT|VORWÄRTS|ADIANTE|TIẾN LÊN|ВПЕРЕД|继续|進む|전진
+odonwardstill|ONWARD STILL|SIGUE ADELANTE|TOUJOURS EN AVANT|WEITER VORWÄRTS|MAIS ADIANTE|VẪN TIẾN LÊN|ТАКЖЕ ВПЕРЕД|仍然继续|さらに進む|계속 전진
+odbreakcycle|BREAK THE CYCLE|ROMPE EL CICLO|ROMPRE LE CYCLE|DURCHBRICH DEN KREISLAUF|QUEBRE O CICLO|PHÁ VÒNG LẶP|ПРЕРВАТЬ ЦИКЛ|中断循环|ブレイク・ザ・サイクル|순환 깨뜨리기
+odrollster|ROLLSTER|GIRADOR|ROLLSTER|ROLLSTER|ROLLSTER|ROLLSTER|РОЛЛСТЕР|转轮怪|ロールスター|롤스터
+odperf|PERFORATOR|PERFORADOR|PERFORATEUR|PERFORATOR|PERFURADOR|PERFORATOR|ПЕРФОРАТОР|穿刺机|パーフォレイター|천공기
+odgorilla|ASTRAL TWINS|GEMELOS ASTRALES|JUMEAUX ASTRAUX|ASTRAL TWINS|GÊMEOS ASTRAIS|SONG SINH ASTRAL|АСТРАЛЬНЫЕ БЛИЗНЕЦЫ|双胞星体|アストラル・ツイン|별의 쌍둥이
+odlotus|DEATH LOTUS|LOTO LETAL|LOTUS DE LA MORT|DEATH LOTUS|LÓTUS MORTAL|SEN TỬ THẦN|ЛОТОС СМЕРТИ|死亡莲花|デス・ロータス|죽음의 연꽃
+odmaintcore|VILE VISAGE|ROSTRO VIL|VIL VISAGE|VILE VISAGE|FACE FATAL|GƯƠNG MẶT HÈN HẠ|ЗЛОЙ ЛИК|鬼脸怪|ヴァイル・ヴィサージュ|사악한 얼굴
+odpenguin|SHATTERBEAK|PIQUEBRANTADOR|BECPLOSEUR|SHATTERBEAK|BICO PARTIDO|SHATTERBEAK|ОСТРЫЙ ШИП|钢喙鸟|シャタービーク|산산부리
+odbat|ETERNAL STAR|ESTRELLA ETERNA|ÉTOILE ÉTERNELLE|ETERNAL STAR|ESTRELA ETERNA|NGÔI SAO VĨNH CỬU|НЕУГАСАЮЩАЯ ЗВЕЗДА|恒星|エターナル・スター|영원의 별
+odkur|KUR|KUR|KUR|KUR|KUR|KUR|КУР|KUR|カール|쿠르
+odbro1|~|~|~|~|~|~|~|~|~|~
+odbro2|~|~|~|~|~|~|~|~|~|~
+odagni|AGNISORT|IGNISORT|AGNISORT|AGNISORT|AGNISORT|AGNISORT|АГНИСОРТ|AGNISORT|アグニゾート|아그니소트
+odvacu|VACULAB|VACUOLAB|VACULAB|VACULAB|VACULAB|VACULAB|ВАКУЛАБ|VACULAB|ヴァキュラブ|배큐랩
+odfros|FROSTOR|GÉLIDOR|FROSTOR|FROSTOR|FROSTOR|FROSTOR|МОРОЗОР|FROSTOR|フロスター|프로스토르
+odskyt|SKYTEMPLE|TEMPLAIRE|CÉLESTEMPLE|SKYTEMPLE|SKYTEMPLE|SKYTEMPLE|НЕБЕСНЫЙ ХРАМ|SKYTEMPLE|スカイテンプル|스카이템플
+odhq|HQ|CUARTEL GENERAL|QG|HQ|QG|HQ|БАЗА|总部|本部|본부
+odunk|THE FINAL UNKNOWN|EL FINAL DESCONOCIDO|L'ULTIME INCONNU|DER LETZTE UNBEKANNTE|O ÚLTIMO DESCONHECIDO|ẨN SỐ CUỐI CÙNG|ПОСЛЕДНЕЕ НЕИЗВЕДАННОЕ|最终未知|未知なる最後|마지막 미지의 세계
+odrequireready|requires all players ready|requiere a todos los jugadores listos|nécessite que tous les joueurs soient prêts|alle Spieler müssen bereit sein|requer que todos os jogadores estejam prontos|cần tất cả người chơi sẵn sàng|Необходимо, чтобы все игроки были готовы.|要求所有玩家都准备好|準備が整っていないプレイヤーがいます|모든 플레이어가 준비를 마쳐야 합니다
+odnotgamehost|disabled while not game host|desactivado sin el anfitrión del juego|désactivé quand vous n’êtes pas l’hôte du jeu|deaktiviert solange nicht Host|desabilitado quando não for o anfitrião do jogo|tắt khi không phải chủ phòng|Функция доступна только водящему.|对非游戏主机禁用|ゲームのホストでない時は無効|게임 호스트 중일 때만 활성화됩니다
+odduringonline|disabled during online play|desactivado durante partidas en línea|désactivé en mode en ligne|deaktiviert beim Online-Spiel|desabilitado durante jogo online|tắt khi chơi online|Функция отключена во время онлайн-игры.|在线玩游戏期间禁用|オンラインプレイ時は無効|온라인 플레이 중에는 비활성화됩니다
+odreadyup|READY UP|TODO LISTO|PRÊT !|BEREIT|PRONTO|SẴN SÀNG|ГОТОВО!|准备好|準備OK|준비되었으면 확인을 누르세요
+odpermtoggle|TOGGLE PERMANENT UPGRADES#(NORMAL/REVERENT ONLY)|ACTIVA LAS MEJORAS PERMANENTES#(SOLO EN NORMAL/REVERENTE)|ACTIVE/DÉSACTIVE LES AMÉLIORATIONS PERMANENTES#(SEULEMENT EN NORMAL/RESPECTUEUX)|PERMANENTE VERBESSERUNGEN UMSCHALTEN#(NUR NORMAL/EHRFURCHTSVOLL)|ATIVA APRIMORAMENTOS PERMANENTES#(APENAS NORMAL/HONRADO)|ĐỔI TRẠNG THÁI NÂNG CẤP VĨNH VIỄN#(CHỈ NORMAL/REVERENT)|ВКЛ./ВЫКЛ. ПОСТОЯННЫЕ УЛУЧШЕНИЯ#(ТОЛЬКО ДЛЯ РЕЖИМОВ ОБЫЧНЫЙ/ПОЧТИТЕЛЬНЫЙ)|切换永久升级#（仅限于普通/恭敬模式）|永久アップグレードの切り替え#（ノーマル/オマージュのみ）|영구 업그레이드 켜기/끄기#(일반/추억 전용)
+odhawksel|PLAY AS HAWK|JUGAR COMO HAWK|JOUER AVEC HAWK|ALS HAWK SPIELEN|JOGUE COMO HAWK|CHƠI HAWK|ИГРАТЬ ЗА ХОУК|选择HAWK|ホークでプレイ|호크로 플레이
+oddracosel|PLAY AS DRACO|JUGAR COMO DRACO|JOUER AVEC DRACO|ALS DRACO SPIELEN|JOGUE COMO DRACO|CHƠI DRACO|ИГРАТЬ ЗА ДРАКО|选择DRACO|ドラコでプレイ|드레이코로 플레이

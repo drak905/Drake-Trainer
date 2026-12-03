@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 32 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 33 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">32</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">33</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">17</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">18</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -84,6 +84,7 @@
       tr_wbdt: 'Gói Việt hóa thay tệp ngôn ngữ Thụy Điển của game bằng bản dịch Việt: 514 chuỗi (menu, hội thoại, vật phẩm, mật khẩu), kèm hai font Dragon Viet Sans có đủ dấu tiếng Việt. Chọn tiếng việt trong Tùy chọn → Ngôn ngữ. Không sửa wb.exe.',
       tr_neon: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào menu ngôn ngữ của game: 2.631 mục dịch (menu, hội thoại, vật phẩm, mô tả), dùng một font Việt tạo lúc game chạy từ LiberationSans có sẵn trong game. Chọn TIẾNG VIỆT trong Options → Language. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được. Hãy mở game bằng Epic Games Launcher.',
       tr_etg: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào Options → Gameplay → Language: 5.920 đoạn dịch (menu, vật phẩm, kẻ địch, synergy, hội thoại), dùng một font Noto Sans dựng sẵn thành ảnh bitmap. Không cần mở app Epic để chạy game. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được.',
+      tr_20xx: 'Gói Việt hóa thay ngôn ngữ Ý của game bằng tiếng Việt: 1.894 ô dịch trong 10 file dữ liệu, cùng 47 bảng font được thêm 100 ký tự có dấu. Chọn Tiếng Việt trong Settings > Language (sau Português). Có sao lưu và Uninstall.bat khôi phục theo mã băm; Epic Verify cũng trả lại tiếng Ý. Chưa xem trong game: chữ nhặt đồ, cửa hàng, giới thiệu boss. Dùng chung được với trainer.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -2990,6 +2991,84 @@
             "key": "F10",
             "effect": "Add 100 Hegemony Credits per press (saved permanently in your save file)",
             "effect_vi": "Cộng 100 Hegemony Credits mỗi lần nhấn (được lưu vĩnh viễn vào file save)"
+          }
+        ]
+      },
+      {
+        "id": "20xx",
+        "title": "20XX",
+        "version": "v1.0.0",
+        "engine": "Custom C++ Engine (32-bit, D3D9)",
+        "injection": "Native Proxy DLL (dinput8.dll) + MinHook + ImGui D3D9",
+        "thumbnail": "assets/thumbnails/20xx.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/20XX-Trainer-v1.zip",
+        "repoFolder": "trainers/33.20XX",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Platformer",
+          "Roguelike",
+          "Run-and-Gun",
+          "Native C++",
+          "ImGui Overlay",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable 32-bit dinput8.dll proxy trainer with a keyboard-only in-game menu (F9) for 20XX (Epic Games build 1.42.13, single-player), plus a Vietnamese language pack. It edits the running game's memory only and changes no game file. v1 has God Mode, unlimited energy, air jumps, move speed x2, a refill key and a menu language switch. Money, items and one-hit kill are not in v1 (they are shown greyed out in the menu), and 20XX has no map screen, so there is nothing to reveal. Online score upload is not blocked: a TRAINER ON banner shows while a feature is on, so do not submit scores from that run. The Vietnamese pack replaces the Italian language (pick Tiếng Việt in Settings > Language) and works together with the trainer.",
+        "description_vi": "Trainer dùng DLL proxy dinput8.dll 32-bit gốc với menu trong game chỉ dùng bàn phím (F9) cho 20XX (bản Epic Games 1.42.13, chơi một người), kèm gói Việt hóa. Chỉ sửa bộ nhớ game đang chạy, không sửa file game nào. Bản v1 có Bất tử, năng lượng vô hạn, nhảy trên không, tốc độ chạy x2, phím hồi đầy và nút đổi ngôn ngữ menu. Tiền, vật phẩm và hạ gục 1 đòn chưa có trong v1 (menu hiện chúng màu xám), và 20XX không có màn hình bản đồ nên không có gì để hiện. Việc gửi điểm lên bảng xếp hạng online không bị chặn: khi một tính năng đang bật sẽ có biểu ngữ TRAINER ON, nên đừng gửi điểm từ lượt chơi đó. Gói Việt hóa thay ngôn ngữ Ý (chọn Tiếng Việt trong Settings > Language) và dùng chung được với trainer.",
+        "features": [
+          "In-game menu (F9)",
+          "God Mode (F1)",
+          "Unlimited Energy (F3)",
+          "Unlimited Jump, air jumps (F4)",
+          "2x Move Speed (F5)",
+          "Refill Health & Energy (F7)",
+          "Menu language VI / EN (F11)"
+        ],
+        "features_vi": [
+          "Menu trong game (F9)",
+          "Bất tử (F1)",
+          "Năng lượng vô hạn (F3)",
+          "Nhảy không giới hạn, nhảy trên không (F4)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hồi đầy máu và năng lượng (F7)",
+          "Ngôn ngữ menu VI / EN (F11)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F9",
+            "effect": "Show / hide the in-game trainer menu (keyboard only, no mouse)",
+            "effect_vi": "Ẩn / hiện menu trainer trong game (chỉ dùng bàn phím, không dùng chuột)"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (health is topped up about 100 times a second while you are alive; it does not revive you; pits and instant kills not tested)",
+            "effect_vi": "Bất tử (máu được bù đầy khoảng 100 lần mỗi giây khi còn sống; không hồi sinh; hố và đòn chết ngay chưa kiểm chứng)"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited energy (the power bar stays full; money is not covered)",
+            "effect_vi": "Năng lượng vô hạn (thanh năng lượng luôn đầy; không áp dụng cho tiền)"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited jump (air jumps: every Space press jumps again, also in the air)",
+            "effect_vi": "Nhảy không giới hạn (nhảy trên không: mỗi lần nhấn Space là nhảy tiếp, cả khi đang ở trên không)"
+          },
+          {
+            "key": "F5",
+            "effect": "2x Character Move Speed (also doubles conveyors and knock-back)",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2 (băng chuyền và lực đẩy lùi cũng nhân đôi)"
+          },
+          {
+            "key": "F7",
+            "effect": "Refill health and energy (one press)",
+            "effect_vi": "Hồi đầy máu và năng lượng (nhấn một lần)"
+          },
+          {
+            "key": "F11",
+            "effect": "Menu language: Tiếng Việt / English",
+            "effect_vi": "Ngôn ngữ của menu: Tiếng Việt / English"
           }
         ]
       }
