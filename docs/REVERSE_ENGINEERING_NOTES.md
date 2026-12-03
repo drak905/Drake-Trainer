@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
@@ -26,7 +26,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 ## 2. In-Depth Injection Methodologies
 
 ### 2.1 BepInEx 5 + HarmonyX (`winhttp.dll` Doorstop)
-* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*.
+* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*.
 * **Mechanism**:
   - The game executable loads Windows `winhttp.dll` dynamically on startup.
   - Placing a custom `winhttp.dll` (Unity Doorstop) in the game root diverts execution to BepInEx before the Mono runtime finishes initialization.
@@ -60,6 +60,12 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 * **Mechanism**:
   - Dead Cells uses Shiro Games' HashLink virtual machine.
   - Python-based bytecode scanning locates opcode sequences for gold reduction, cell consumption, and invulnerability timers, replacing decrements with no-ops or additions.
+
+### 2.6 Unity 2022 New Input System & Addressables Localization
+* **Target Games**: *Knightica*.
+* **Mechanism**:
+  - Knightica compiles Unity `2022.3.62f2` with `activeInputHandler = 1` (New Input System only), so calling `UnityEngine.Input` throws `InvalidOperationException`. The trainer uses `Unity.InputSystem.Keyboard.current` and targets game simulation APIs directly (`CommanderData`, `TroopBehaviour`, `Currency`, `ItemData`, `ShopData`, `FormationData`, `TimeManager`, `CurrentWorld`, `UnlockableDatabase`).
+  - Rather than patching Addressables `.bundle` archives on disk, the Vietnamese localization plugin appends a native `vi` `Locale` (`Tiếng Việt`) to `LocalesProvider.Locales`, serves cloned `StringTable` instances through `ITableProvider`, and registers four dynamic `TMP_FontAsset` fallbacks (Noto Sans Regular/Bold/SemiBold/BoldItalic) via `FontFallbackHandler`.
 
 ---
 

@@ -1797,5 +1797,104 @@
         "effect_vi": "Lưu game cưỡng bức qua SaveSystem của game"
       }
     ]
+  },
+  {
+    "id": "knightica",
+    "title": "Knightica",
+    "version": "v1.0.0",
+    "engine": "Unity 2022 Mono",
+    "injection": "BepInEx 5.4.23 + HarmonyX (winhttp.dll)",
+    "thumbnail": "assets/thumbnails/knightica.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Knightica-Trainer-v1.zip",
+    "repoFolder": "trainers/26.Knightica",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Roguelike",
+      "Auto-Battler",
+      "Strategy",
+      "Unity",
+      "BepInEx",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable BepInEx 5 & HarmonyX in-game trainer (Unity New Input System) with God Mode for Commander & Army, Gold/Reroll boosts, Infinite Money & Items, All Board Tiles & Cap 20, 1x/2x/4x Speed, Map/Enemy/Item Intel, One-Hit Kill, and full Vietnamese localization compatibility.",
+    "description_vi": "Trainer trong game dùng BepInEx 5 & HarmonyX (Unity New Input System): Bất tử Chỉ Huy & Quân Đoàn, thêm +10.000 Vàng & +50 Lượt quay, Tiền & Vật phẩm vô hạn, Mở khóa toàn bộ ô bàn cờ & Sức chứa 20, Tốc độ 1x/2x/4x, Soi Bản đồ/Địch/Vật phẩm, Hạ gục 1 đòn và tương thích song song bản Việt hóa.",
+    "features": [
+      "In-Game Overlay Menu (Insert / Home, Draggable OnGUI)",
+      "God Mode for Player Commander & Army (F1)",
+      "Add +10,000 Gold & +50 Free Rerolls (F2)",
+      "Unlimited Money & Infinite Consumable Items (F3)",
+      "Unlimited Rerolls, Unlock All Board Tiles & Cap 20 (F4)",
+      "Unit & Battle Speed Cycle 1x / 2x / 4x (F5)",
+      "Map Steps (incl. Hidden), Enemy & Item Intel Panel (F6)",
+      "One-Hit Kill + Win Battle Now (F7)",
+      "Level Up Shop & Troop XP (F8)",
+      "Unlock All Commanders & Codex (F9)"
+    ],
+    "features_vi": [
+      "Menu overlay trong game (Insert / Home, kéo thả chuột)",
+      "Bất tử cho Chỉ Huy & Quân Đoàn người chơi (F1)",
+      "Cộng +10.000 Vàng & +50 Lượt quay miễn phí (F2)",
+      "Tiền vô hạn & Vật phẩm tiêu hao không mất (F3)",
+      "Quay lại vô hạn, Mở toàn bộ ô bàn cờ & Sức chứa 20 (F4)",
+      "Chuyển tốc độ đơn vị & trận đấu 1x / 2x / 4x (F5)",
+      "Bảng soi Chặng bản đồ (cả chặng ẩn), Địch & Vật phẩm (F6)",
+      "Hạ gục 1 đòn + Thắng trận ngay (F7)",
+      "Tăng cấp Cửa hàng & Kinh nghiệm Quân đoàn (F8)",
+      "Mở khóa toàn bộ Chỉ Huy & Bách khoa (F9)"
+    ],
+    "hotkeys": [
+      {
+        "key": "Insert / Home",
+        "effect": "Toggle In-Game Trainer Overlay Menu",
+        "effect_vi": "Bật/tắt menu overlay trainer trong game"
+      },
+      {
+        "key": "F1",
+        "effect": "God Mode (Immortal Commander & invincible TeamID 1 troops)",
+        "effect_vi": "Bất tử (Chỉ Huy bất tử & toàn bộ quân phe người chơi miễn sát thương)"
+      },
+      {
+        "key": "F2",
+        "effect": "Add +10,000 Gold / Currencies & +50 Free Rerolls (skips HP)",
+        "effect_vi": "Cộng +10.000 Vàng / Tiền tệ & +50 Lượt quay (bỏ qua Máu)"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Money & Infinite Items (CanBuy = true, blocks spend/expire)",
+        "effect_vi": "Tiền & Vật phẩm vô hạn (luôn đủ tiền mua, chặn trừ tiền & hết hạn)"
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Rerolls, Unlock All Board Tiles & Max Cap 20",
+        "effect_vi": "Quay lại vô hạn, mở toàn bộ ô bàn cờ & nâng giới hạn đơn vị lên 20"
+      },
+      {
+        "key": "F5",
+        "effect": "Cycle Unit & Battle Speed (1x -> 2x -> 4x)",
+        "effect_vi": "Chuyển tốc độ di chuyển & trận đấu (1x -> 2x -> 4x)"
+      },
+      {
+        "key": "F6",
+        "effect": "Map Steps, Enemy Squads & Shop/Item Intel Overlay",
+        "effect_vi": "Hiện bảng soi Chặng bản đồ, Đội hình địch & Vật phẩm cửa hàng"
+      },
+      {
+        "key": "F7",
+        "effect": "One-Hit Kill on Enemies (includes Win Battle Now button)",
+        "effect_vi": "Hạ gục kẻ địch một đòn (kèm nút Thắng trận ngay trong menu)"
+      },
+      {
+        "key": "F8",
+        "effect": "Level Up Shop & Grant Full XP to Active Formations",
+        "effect_vi": "Nâng cấp Cửa hàng & cộng đầy XP cho đội hình đang ra trận"
+      },
+      {
+        "key": "F9",
+        "effect": "Unlock All Commanders & Codex Entries (UnlockableDatabase)",
+        "effect_vi": "Mở khóa toàn bộ Chỉ Huy & mục Bách khoa trong cơ sở dữ liệu"
+      }
+    ]
   }
 ]

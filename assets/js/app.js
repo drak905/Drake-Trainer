@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 25 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 26 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">25</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">26</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">10</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">11</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -74,6 +74,7 @@
       tr_dg: 'Thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch toàn bộ 5.302 đoạn văn bản, kèm font tiếng Việt. Giọng nói và chữ vẽ trong hình ảnh vẫn là tiếng Anh.',
       tr_ghostsong: 'Font dự phòng sub-mesh của Unity TextMeshPro với bộ ký tự Latin mở rộng tùy chỉnh.',
       tr_guac: 'Thay atlas bitmap font và thay thế từ điển văn bản trong bộ nhớ.',
+      tr_knightica: 'Plugin BepInEx thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch đủ 1.816 chuỗi (giao diện, Chỉ Huy, Binh Chủng, Vật Phẩm, Phép Thuật, Thế Giới & Bách Khoa) kèm bộ font Noto Sans SDF 134 ký tự. Không sửa file game nào.',
       tr_9years: 'Công cụ thay font BepInEx và bản dịch hội thoại cốt truyện hoàn chỉnh.',
       tr_voidwrought: 'Bộ chặn bảng bản địa hóa BepInEx và bộ nạp atlas font tiếng Việt.',
       tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
@@ -124,7 +125,7 @@
         'Stealth-Action': 'Hành động lén lút', 'Action-Adventure': 'Hành động phiêu lưu',
         'Spellcasting': 'Phép thuật', 'Deckbuilder': 'Xây bộ bài', 'Action': 'Hành động',
         'Platformer': 'Đi cảnh', 'Run-and-Gun': 'Vừa chạy vừa bắn', 'Retro': 'Hoài cổ',
-        'Dungeon': 'Hầm ngục', 'Roguelike': 'Roguelike', 'Souls-like': 'Souls-like'
+        'Dungeon': 'Hầm ngục', 'Roguelike': 'Roguelike', 'Souls-like': 'Souls-like', 'Auto-Battler': 'Tự động chiến đấu', 'Strategy': 'Chiến thuật', 'In-Game Menu': 'Menu trong game'
       }
     },
     en: {
@@ -2293,6 +2294,105 @@
             "key": "Home",
             "effect": "Force Save via Game SaveSystem",
             "effect_vi": "Lưu game cưỡng bức qua SaveSystem của game"
+          }
+        ]
+      },
+      {
+        "id": "knightica",
+        "title": "Knightica",
+        "version": "v1.0.0",
+        "engine": "Unity 2022 Mono",
+        "injection": "BepInEx 5.4.23 + HarmonyX (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/knightica.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Knightica-Trainer-v1.zip",
+        "repoFolder": "trainers/26.Knightica",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Roguelike",
+          "Auto-Battler",
+          "Strategy",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 & HarmonyX in-game trainer (Unity New Input System) with God Mode for Commander & Army, Gold/Reroll boosts, Infinite Money & Items, All Board Tiles & Cap 20, 1x/2x/4x Speed, Map/Enemy/Item Intel, One-Hit Kill, and full Vietnamese localization compatibility.",
+        "description_vi": "Trainer trong game dùng BepInEx 5 & HarmonyX (Unity New Input System): Bất tử Chỉ Huy & Quân Đoàn, thêm +10.000 Vàng & +50 Lượt quay, Tiền & Vật phẩm vô hạn, Mở khóa toàn bộ ô bàn cờ & Sức chứa 20, Tốc độ 1x/2x/4x, Soi Bản đồ/Địch/Vật phẩm, Hạ gục 1 đòn và tương thích song song bản Việt hóa.",
+        "features": [
+          "In-Game Overlay Menu (Insert / Home, Draggable OnGUI)",
+          "God Mode for Player Commander & Army (F1)",
+          "Add +10,000 Gold & +50 Free Rerolls (F2)",
+          "Unlimited Money & Infinite Consumable Items (F3)",
+          "Unlimited Rerolls, Unlock All Board Tiles & Cap 20 (F4)",
+          "Unit & Battle Speed Cycle 1x / 2x / 4x (F5)",
+          "Map Steps (incl. Hidden), Enemy & Item Intel Panel (F6)",
+          "One-Hit Kill + Win Battle Now (F7)",
+          "Level Up Shop & Troop XP (F8)",
+          "Unlock All Commanders & Codex (F9)"
+        ],
+        "features_vi": [
+          "Menu overlay trong game (Insert / Home, kéo thả chuột)",
+          "Bất tử cho Chỉ Huy & Quân Đoàn người chơi (F1)",
+          "Cộng +10.000 Vàng & +50 Lượt quay miễn phí (F2)",
+          "Tiền vô hạn & Vật phẩm tiêu hao không mất (F3)",
+          "Quay lại vô hạn, Mở toàn bộ ô bàn cờ & Sức chứa 20 (F4)",
+          "Chuyển tốc độ đơn vị & trận đấu 1x / 2x / 4x (F5)",
+          "Bảng soi Chặng bản đồ (cả chặng ẩn), Địch & Vật phẩm (F6)",
+          "Hạ gục 1 đòn + Thắng trận ngay (F7)",
+          "Tăng cấp Cửa hàng & Kinh nghiệm Quân đoàn (F8)",
+          "Mở khóa toàn bộ Chỉ Huy & Bách khoa (F9)"
+        ],
+        "hotkeys": [
+          {
+            "key": "Insert / Home",
+            "effect": "Toggle In-Game Trainer Overlay Menu",
+            "effect_vi": "Bật/tắt menu overlay trainer trong game"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (Immortal Commander & invincible TeamID 1 troops)",
+            "effect_vi": "Bất tử (Chỉ Huy bất tử & toàn bộ quân phe người chơi miễn sát thương)"
+          },
+          {
+            "key": "F2",
+            "effect": "Add +10,000 Gold / Currencies & +50 Free Rerolls (skips HP)",
+            "effect_vi": "Cộng +10.000 Vàng / Tiền tệ & +50 Lượt quay (bỏ qua Máu)"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Money & Infinite Items (CanBuy = true, blocks spend/expire)",
+            "effect_vi": "Tiền & Vật phẩm vô hạn (luôn đủ tiền mua, chặn trừ tiền & hết hạn)"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Rerolls, Unlock All Board Tiles & Max Cap 20",
+            "effect_vi": "Quay lại vô hạn, mở toàn bộ ô bàn cờ & nâng giới hạn đơn vị lên 20"
+          },
+          {
+            "key": "F5",
+            "effect": "Cycle Unit & Battle Speed (1x -> 2x -> 4x)",
+            "effect_vi": "Chuyển tốc độ di chuyển & trận đấu (1x -> 2x -> 4x)"
+          },
+          {
+            "key": "F6",
+            "effect": "Map Steps, Enemy Squads & Shop/Item Intel Overlay",
+            "effect_vi": "Hiện bảng soi Chặng bản đồ, Đội hình địch & Vật phẩm cửa hàng"
+          },
+          {
+            "key": "F7",
+            "effect": "One-Hit Kill on Enemies (includes Win Battle Now button)",
+            "effect_vi": "Hạ gục kẻ địch một đòn (kèm nút Thắng trận ngay trong menu)"
+          },
+          {
+            "key": "F8",
+            "effect": "Level Up Shop & Grant Full XP to Active Formations",
+            "effect_vi": "Nâng cấp Cửa hàng & cộng đầy XP cho đội hình đang ra trận"
+          },
+          {
+            "key": "F9",
+            "effect": "Unlock All Commanders & Codex Entries (UnlockableDatabase)",
+            "effect_vi": "Mở khóa toàn bộ Chỉ Huy & mục Bách khoa trong cơ sở dữ liệu"
           }
         ]
       }

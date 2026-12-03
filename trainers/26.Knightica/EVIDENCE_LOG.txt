@@ -1,0 +1,24 @@
+Knightica In-Game Trainer v1.0.0 - Reverse Engineering Evidence Log
+Target: E:\EpicGames\KnighticavleXT\Knightica.exe (Unity 2022.3.62f2 Mono x64)
+Assembly-CSharp.dll SHA256: A8C1DDAE4AC210F68AEDADECFFF50AADF456B9BB7B92E0FF7BEFA755AA9B6483
+ActiveInputHandler: 1 (Unity.InputSystem.Keyboard.current ONLY; legacy UnityEngine.Input throws InvalidOperationException)
+
+[EV-KN-COMBAT-01] PlayerCommanderHolder.ChangeHP(int _HP, bool _IsPartial, bool _Force) & IsImmortal
+  -> Intercepts negative _HP when GodMode is ON and maintains IsImmortal = true.
+
+[EV-KN-COMBAT-02] Health.TakeAttack(IAttackInfos), Health.TakeLethalAttack(IAttackInfos), Health.ChangeHealth(double, bool)
+  -> UnitController.FormationData.TeamID == 1 identifies Player units; TeamID != 1 identifies Enemy units.
+  -> GodMode blocks incoming damage/lethal attacks for TeamID == 1; OneHitKill applies lethal ChangeHealth for TeamID != 1.
+
+[EV-KN-ECON-01] Currency.Add(int), Currency.CanBuy(int), HealthCurrency.Add/CanBuy, ShopData.CanBuy(int), ItemData.CheckUsedUp/IsUsedUp
+  -> F2 Add Money calls Currency.Add() on active non-HealthCurrency currencies (updates HUD + Save System cleanly).
+  -> F3 Unlimited Money blocks negative Currency.Add(), forces CanBuy() -> true, and prevents ItemData.IsUsedUp expiration.
+
+[EV-KN-BOARD-01] ShopData.CanRoll(), ShopData.Roll(...), WorldStepRollButton.CanBuy(), UnlockableGridController.CanUnlockTiles(), UnlockableGridSlot.ForceBought(), BoardData.CurrentMaxUnitCount
+  -> F4 enables free unlimited rerolls (_ForcedFree = true, _IncreaseRollCount = false), unlocks locked board tiles, and raises unit cap to 20.
+
+[EV-KN-SPEED-01] FormationData.get_SpeedMultiplier() & TimeManager.INTERNALSetTimeScale(float, bool)
+  -> F5 cycles 1x -> 2x -> 4x for player unit movement (TeamID == 1) and active time scale (> 0.1f, preserving pause & death slow-mo).
+
+[EV-KN-MAP-01] CurrentWorld (m_Steps, CurrentRound, Results), ArmyHolder (TeamID != 1), ShopData.CurrentDraw, PlayerInventory.EquippedItems, UnlockableDatabase.Unlockables
+  -> F6 renders full roadmap (including hidden steps), enemy squads, and shop/inventory intel; F9 unlocks all entries.
