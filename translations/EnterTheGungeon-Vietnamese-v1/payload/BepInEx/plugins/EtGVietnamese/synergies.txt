@@ -1,0 +1,903 @@
+#DECOYOCTOROK
+Decoy Octorok
+#SNIPERWOLF
+Sniper Woof
+#EXPLORER
+Swift Sloop
+#TRIGGERTWINS
+Trigger Twins
+#SUPERSERUM
+Super Serum
+#EMERGENCYHELP
+Emergency Help
+#LOVEHATE
+Love/Hate
+#BEHOLSTER
+Behold!
+#HAMMERANDNAIL
+Hammer and Nail
+#JOTUNTIME
+Jotun Time!
+#MERCHMASTER
+http://merch.devolverdigital.com
+#WINDINMYSAILS
+Three Sheets
+#GEAROFWAR
+Cao Ngang Rương Là Đỉnh Nhất
+#COOLEST
+Hippie Kung Fu, Rapper Lướt Sóng
+#LOVEGOLD
+Cơn Mê Vàng
+#DEMONHUNTER
+Địa Ngục Ca
+#RIOTGEAR
+Giáp Chống Bạo Loạn
+#LIVINGAMMO
+Bình Minh Của Gundead
+#BULLETKINKIN
+Blammo!
+#METROIDCRAWL
+sao k bò đc vậy
+#CHARMING
+Quyến Rũ Không Tưởng
+#BEACHICKEN
+Gà Ơi Trỗi Dậy
+#THECOINKING
+Hai Nặng
+#DOWNERWELL
+Gấp Đôi Cược
+#EXPLOSIVESHARKS
+Cười lên nào, đồ khốn...
+#DOUBLEMOLOTOV
+Quầy Bar Mở Cửa
+#HELLGUNS
+Nóng Hơn Cả Địa Ngục
+#BEHINDME
+Khắc Tinh Của Gruber
+#MASSIVEEFFECT
+Hiệu Ứng Khủng
+#ANGRIERBULLETS
+Hằn Học Vô Cớ
+#GILDEDTABLES
+Bàn Mạ Vàng
+#HAMMERANDANVIL
+Búa Và Đe
+#SUCCULENT
+Mọng Nước DOOM
+#MIRRORSHIELD
+Khiên Gương
+#DUCKEGG
+KẺ SÁT TRỨNG
+#DBOYFORLIFE
+D-Boy Cay Nồng
+#PAPERWORK
+Giấy Tờ
+#SCRAMBLERFLUTE
+Viên Đạn Hay Quả Trứng
+#OUTERTURTLE
+Siêu Rùa Vũ Trụ DX
+#ICEWATER
+Nước Đá
+#MERMAIDBARREL
+Súng Lục Nàng Tiên Cá
+#ALPHAFIRE
+Hiệu Ứng Thêm - Lửa
+#ALPHAICE
+Hiệu Ứng Thêm - Băng
+#ALPHAPOISON
+Hiệu Ứng Thêm - Độc
+#OMEGAFIRE
+Vũ Khí Ruby
+#OMEGAICE
+Vũ Khí Kim Cương
+#OMEGAPOISON
+Vũ Khí Ngọc Lục Bảo
+#TESLASHADOW
+Sét Dây Chuyền
+#CORPSESHOOT
+Ca Mổ Cực Đoan
+#DOUBLEHOLSTER
+Nhanh Tay Hơn Gundead
+#EXPLOSIVEAIRSTRIKE
+Chi Viện Trên Không
+#MASTEROFUNLOCKING
+Kẹp Khóa Gia Cố
+#SERIOUSSAMPUB
+Hợp Đồng Serious Sam Publishing
+#GUNGEONPUB
+Nghĩa Vụ Hợp Đồng
+#STRAFEPUB
+Câu Lạc Bộ Ngầu
+#HEAVYBULLETSPUB
+Quá Liều
+#ICETOMEETYOU
+Lạnh Lắm Mới Gặp
+#ICETOMEETYOUTOO
+Rất Vui Được Gặp Băng
+#MONSTERGRUB
+Ấu Trùng Quái Vật
+#HORNETS
+Ong Cộng
+#PAPERLANTERNS
+Đèn Lồng Giấy
+#TECHARM
+Công Nghệ Neo, Yo
+#TECHARM2
+Công Nghệ Neo, Yo
+#CAMERAFLASH
+Vị Cứu Tinh Vũ Trụ
+#DOUBLEBOMBERMAN
+Bạn Đồng Bom
+#DOUBLEICEBOMBERMAN
+Siêu Bạn Đồng Bom
+#ALIENTURBO
+Người Ngoài Hành Tinh Cổ Đại
+#DOUBLERUBES
+Rubenstein's Monster
+#SUBMACHINES
+Tay Súng Tiểu Liên
+#TITANIC
+Không Thể Chìm
+#EXTRABLOODY
+Huyết Mạch Độc
+#SLINGSANDARROWS
+Trăm Cung Nghìn Tên
+#BACKPACKROCKET
+Tên Lửa Mini MM6
+#RAINBROS
+Cầu Vồng Đôi
+#SKULLANDBONES
+Cướp Biển Jolly Roger
+#WHATATHRILL
+Hồi Hộp Làm Sao
+#HOMINGBOMBS
+Bom Thông Minh
+#ENGINEERINGDEPARTMENT
+Mẫu Sản Xuất
+#HOMINGBOMBS2
+Bom Thông Minh
+#HOMINGBOMBS3
+Bom Thông Minh
+#HOMINGBOMBS4
+Bom Thông Minh
+#STUDIEDBLADE
+Ta Đã Học Kiếm Thuật
+#MASSCUTTER
+Máy Chém Hàng Loạt
+#SHADOWWARRIOR
+Chiến Binh Bóng Tối
+#ROBOTHANDS
+Nhìn Này, Không Cần Tay
+#WINGMANPLUS
+Phi Công Hộ Tống
+#SPACEFRIENDPLUS
+Bạn Thân Vũ Trụ
+#FRIENDOFCATS
+Bạn Của Mèo
+#MASTERDUELIST
+Tử Địa Vuông
+#SCIENCE
+Khoa Học Kỳ Quặc
+#FIGHTSABRETRAINING
+Huấn Luyện Kiếm Ánh Sáng
+#TURRETRANDOMIZER
+Liên Kết Tháp Pháo
+#RELODESTAR
+Relodestar
+#REGULARGUNS
+Súng Thường Cũ Kỹ
+#ROLLINGSNOWBALLS
+Frosty Bạo Chúa Đạn
+#SUPPLYDROP
+Cập Nhật Thả Tiếp Tế
+#MYLITTLEFRIEND
+Giữ Tiền Thừa
+#TRASHJUNKAN
+Trashkan
+#INSIGHT
+Thấu Thị
+#FOSSILPHOENIX
+Quái Vật Bí Ẩn
+#NANOMACHINES
+Bóng Đại Học
+#SAMUSPLASMA
+Tia Plasma
+#SAMUSICE
+Tia Băng
+#SAMUSWAVE
+Tia Sóng
+#SAMUSHYPER
+Siêu Tia
+#BLOODDECOY
+Mồi Nhử Chết Chóc
+#ICEDECOY
+Mồi Nhử Băng Giá
+#BLOODEXPLOSIVEDECOY
+Mồi Nhử Chết Chóc Hơn
+#ICEEXPLOSIVEDECOY
+Mồi Nhử Giá Buốt Hơn
+#HARDWOOD
+Gỗ Cứng
+#FIERYTHORN
+Cháy Ngược
+#KEYWITNESS
+Nhân Chứng Chìa Khóa
+#COSMICHORROR
+Kinh Dị Vũ Trụ
+#IBOMBS
+Trợ Lý AI
+#STUNNINGFLASH
+Ngại Máy Ảnh
+#ROCKETTABLES
+Bàn Truy Lùng
+#ROCKETTABLESTWO
+Bàn Truy Lùng
+#TRIPLESTICKY
+Dính Ba Lần
+#YARIOIL
+Tôn Vinh Đức Vua
+#AKEY
+Akey Breaky
+#ASSAULTANDBATTERY
+Tấn Công Và Pin
+#ISLANDAK
+AK-47 (Dạng Đảo)
+#BETRAYER
+Lời Dối Của Kẻ Phản Bội
+#STUFFEDSHELL
+Vỏ Mềm
+#MINORBLANKABLES1
+Đừng Lo Về Cái Bình
+#MINORBLANKABLES2
+Đừng Lo Về Cái Bình
+#MINORBLANKABLES3
+Đừng Lo Về Cái Bình
+#MINORBLANKABLES4
+Đừng Lo Về Cái Bình
+#MINORBLANKABLES5
+Đừng Lo Về Cái Bình
+#MINORBLANKABLES6
+Đừng Lo Về Cái Bình
+#ALPHABETPLUSONE
+Gia Cố
+#ALPHABETCHARM
+Mê Hoặc
+#ALPHABETALPHA
+Gốc
+#ALPHABETOMEGA
+Tàn Dư
+#ALPHABETANGRY
+Điên Dại
+#BLASTCROWN
+Vương Miện Nổ
+#NAILBAT
+Lặp Lại Cẩn Thận
+#LUXINCORN
+Sừng Pha Lê
+#FRUITGUON
+Enter the Fruitguon
+#MILITARYMIGHT
+Pháo Hạng Nặng
+#CRESTFALLENSOUL
+Linh Hồn Thất Vọng
+#SCREECHINGLASER
+Tiếng Gào Banshee
+#STOUTBREW
+Bia Đen Người Lùn
+#HEARTSHAPEDBOX
+Hộp Hình Tim
+#HEARTUNLOCKET
+Mặt Dây Tim Mở
+#QUEENOFHEARTS
+Nữ Hoàng Cơ
+#HOTONES
+Món Cay
+#COLDONES
+Món Lạnh
+#BUGGINGOUT
+Bọ Quậy Tung
+#BLANKGENERATION
+Thế Hệ Blank
+#METALBUSTER
+Trang Bị -M-
+#BUBBLEBUSTER
+Trang Bị -B-
+#BUBBLEBUSTER2
+Trang Bị -B-
+#AIRBUSTER
+Trang Bị -A-
+#LEAFBUSTER
+Trang Bị -W-
+#FLASHBUSTER
+Trang Bị -F-
+#FLASHBUSTER2
+Trang Bị -F-
+#CRASHBUSTER
+Trang Bị -C-
+#HEATBUSTER
+Trang Bị -H-
+#QUICKBUSTER
+Trang Bị -Q-
+#COFFEEANDCIGS
+Cà Phê Và Thuốc Lá
+#PARTICLEACCELERATOR
+Máy Gia Tốc Hạt
+#WORLDWAR
+Đại Chiến
+#BLASTBOOTS
+Nhà Thám Hiểm Hang Động
+#ONEFISHTWOFISH
+Một Cá Hai Cá
+#GHOSTBROS
+Bóng Ma Siêu Hạng
+#CHESTMASTER
+Rương Vinh Quang Phía Trước
+#ISAACLIKE
+Cơn Thịnh Nộ Của Blam
+#BLASTINHECK
+Nổ Banh Xác
+#KAGEBUNSHIN
+Kage Bunshin
+#GUNGEONUNITY
+bạn dùng engine nào vậy
+#GARBAGECOLLECTION
+Dọn Rác
+#WOUNDUP
+Lên Dây Cót
+#HYDROPUMP
+Bơm Thủy Lực
+#HEROOFCHICKEN
+Kiếm Gà
+#TWINSNAKES
+Rắn Song Sinh
+#RECTANGLERS
+Hình Khối Nguyên Thủy
+#MOONINITES
+Nhảy... vô dụng
+#STARBURSTS
+Lửa Sao Bùng
+#TRUESHOTGRUB
+Y Như Hàng Thật
+#GHOSTPROTONS
+Bộ Electron
+#COMPOSITEMETAL
+Làn Đạn
+#TIMINGBELT
+Thắt Dây An Toàn
+#ALPHABETGOLD
+Rực Rỡ
+#ALPHABETSILVER
+Sáng Chói
+#ALPHABETMAGIC
+Phù Văn
+#ALPHABETEXPLOSIVE
+Phản Ứng
+#ALPHABETGHOST
+Hồi Sinh
+#ALPHABETANATOMY
+Nghiên Cứu
+#REDRIDING
+Mũ Đỏ
+#NORTHSTARS
+Bạn Sao
+#YETIDUNK
+Sao Viên Đạn Khóc?
+#COLTS
+Cold 1896
+#FINALFANTASY7
+cái 'pizza' &^#$# đó
+#ANTIMATTERBODY
+Phòng Phản Vật Chất
+#BLESSEDCURSED
+Phúc Và Họa
+#MELTDOWN
+Tan Chảy
+#TRIPLEJUMP
+Nhảy Ba Lần
+#HELLHOLE
+Hố Địa Ngục
+#LITROLLS
+Cuộn Lửa
+#EXPLOSIVEHOLSTER
+Để Dành Món Ngon Nhất
+#LANDAMONGTHESTARS
+Đáp Xuống Giữa Các Vì Sao
+#DEMONSLAYER
+Chỉ Còn Chiến Tranh
+#INSECTKINGDOM
+Tỉ Lệ Lộn Xộn
+#DESTINY
+Gunderlord
+#FINGERPULSE
+Bắt Mạch
+#VOIDCORE
+Quân Đoàn Hư Không
+#PLATINUMGOLD
+Kim Loại Quý
+#TWOEGGS
+Hai Trứng Ốp La
+#VORPALGUN
+Xoẹt Xoẹt
+#OUTERLIMITS
+Giới Hạn Ngoài
+#KILNPEOPLE
+Đầu Nóng
+#SNOWBREAKERS
+Băng Tích Tụ
+#CRISISROCK
+Lá Chắn Người
+#DESTINY2
+Định Mệnh Của Bạn
+#MOONPLANET
+Trăng Tinh
+#NANOARMOR
+Da Thép
+#ARMOREDCORE
+Quân Đoàn Giáp
+#SEAFOAM
+Rắc Rối Bong Bóng
+#SHOTGUNSPEED
+Hợp Súng Ngắn
+#TWOBLADES
+Ném Hết Dao Găm
+#LIGHTKNIVES
+Dao Chiến
+#REALDARKSOULS
+Ca Ngợi Khẩu Súng
+#KEEPINGTHEBEAT
+Giữ Nhịp
+#MINEFRIEND
+Mine Craft
+#WELLDRESSED
+Ăn Mặc Lịch Sự
+#TRUEHERO
+Anh Hùng Lặn
+#TERMINATOR
+Bị Hủy Diệt
+#GOODSOLDIER
+Đầy Huân Chương
+#SAUSAGEANDPEPPERS
+Xúc Xích Và Ớt
+#SWEETNESSANDLIGHT
+Ngọt Ngào Và Ánh Sáng
+#TUTORIALIZED
+Bị Hướng Dẫn Hóa
+#IDOLHANDS
+Đồ Chơi Của Quỷ
+#EVENACHILD
+Dễ Như Trẻ Con
+#DOUBLEHELIX
+Xoắn Kép Gấp Đôi
+#HORNUCOPIA
+Hornucopia
+#HL2ROCKET
+Hạ Gục Tàu Chiến
+#DOUBLETELEPORTERS
+Dịch Chuyển Chết Chóc
+#LICHESSTITCHES
+Lich Khâu Vá
+#DUMBSMARTBULLETS
+Đạn Thông Minh Ngốc
+#HALOGUNS
+Trang Bị Spartan
+#DOUBLECHESTFRIENDS
+Bạn Rương Đôi
+#FRIENDTOBOTH
+Bạn Của Súng Và Đạn
+#RADIOACTIVEROCK
+Gungeonite
+#MENINBLACK
+Người Bảo Vệ Thiên Hà
+#CREAM
+Tiền Làm Chủ Mọi Súng Quanh Tôi
+#NINJATOOLS
+Đồ Của Raizo
+#DRAGUNICE
+Dragunice
+#NAPALMB
+Napalm B
+#BLADESRUNNER
+Lưỡi Dao Chạy
+#TELEPORTERACCIDENT
+Tai Nạn Thứ Hai
+#TEARSOFBLOOD
+Nước Mắt Máu
+#CRITICALIBER
+Criticaliber
+#EMPTYVESSELS
+Vỏ Rỗng
+#DEADPREZ
+Tổng Thống Chết
+#LASERPLASMA
+Dòng Hạt
+#ANTIAIR
+Phòng Không
+#MAGNUMPI
+Thám Tử Magnum
+#ELEPHANTGUN
+Con Voi Trong Phòng
+#ELEPHANTGUN2
+Con Voi Trong Phòng
+#LOOPERTIME
+Lộn Một Vòng
+#SAWEDON
+Chưa Cưa Hết
+#FLUBBER
+Đãng Trí
+#SYNTHESIZERS1
+Khiên Tổng Hợp
+#SYNTHESIZERS2
+Khiên Tổng Hợp
+#SYNTHESIZERS3
+Khiên Tổng Hợp
+#DUNGEONOWL
+Đừng Bắn Chim Đưa Tin
+#CASTIRON
+Gang Đúc
+#CASTIRON2
+Gang Đúc
+#CASTIRON3
+Gang Đúc
+#KINGOFTHESEA
+Poseigun
+#NORUSHING
+Không Việc Vặt
+#PULPGUNGEON
+Pulp Gungeon
+#THESTARWAR
+Cuộc Chiến Các Vì Sao
+#CLAWNTLET
+Clawntlet
+#CORMORANTFLIGHT
+Giờ Hiệp Sĩ
+#ARMOREDGUNKNIGHT
+Kiểm Tra Thể Chất
+#TERMINATORTWO
+Bị Hủy Diệt Nữa
+#BIGSHOTGUNGUN
+Súng Shotgun Cỡ Bự
+#THREESIXTY
+Ống Ngắm 360 Có
+#TABLETECHBEES1
+Ong Công Nghệ Ẩn
+#TABLETECHBEES2
+Ong Công Nghệ Ẩn
+#TABLETECHBEES3
+Ong Công Nghệ Ẩn
+#TABLETECHTIME
+Giờ Công Nghệ Ẩn
+#HOLYBELL
+Chuông Thánh
+#FEATHERPILLOW
+Gối Lông Vũ
+#BOWLING
+Kingpin
+#METEORFLARE
+Bùng Phát Mặt Trời
+#MRSHADOW
+Ngài Bóng Tối
+#BULLETKILN
+Lò Nung Đạn
+#USEFULTOOLS
+Đồ Chơi Tuyệt Vời
+#DOGANDWOLF
+Husky
+#RESOURCEFULRAT
+Quả Là Tháo Vát
+#BETARAY
+Tia Beta
+#BULLETBUD
+Bạn Đạn
+#SHOTGUNGUY
+Gã Shotgun
+#KLOBBETIME
+Giờ Klobber
+#PEACANNON
+Pháo Đậu
+#KALIBREATH
+Kalibreath
+#MACHINEPISTOL
+Máy Súng Lục
+#LASERLIGHTSHOW
+Màn Trình Diễn Laser
+#DUALINGPISTOL
+Súng Lục Song Đấu
+#RUSTIERGOOPER
+Súng Lục Đại Dịch
+#BUSTERGUN
+Súng Buster
+#THUNDERBOLT
+Thang Của Alistair
+#SNOWBALLSHOTGUN
+Shotgun Cầu Tuyết
+#BLUNDERBRACE
+Blunderbrace
+#KALIBERSGRIP
+Báng Của Kaliber
+#PIGTECTION
+Heo Hộ Mệnh
+#DOUBLELIGHT
+Ánh Sáng Cứng
+#ONTHEFORCE
+Chế Độ Thám Tử
+#PLANPAIN
+Trái Cây Và Rau Củ
+#TACTICOOL
+Đa Dụng M1
+#BLACKFLAG
+Cờ Đen
+#LASERTHOMPSON
+Găng Tơ Tương Lai
+#SLUGIRON
+Đạn Sắt
+//POST-EXPORT
+#MISSILE_BOW
+Phát Bắn Ngang Mũi Tàu
+#SPECIAL_FORCES
+Đặc Nhiệm Hegemony
+#BATTERY_POWERED
+Chạy Bằng Pin
+#IGNITION_REMIX
+Dự Trữ Đặc Biệt
+#LOADED_DICE
+Phép Tối Đa
+#NOXIN_CANNON
+Pháo Noxin
+#NAILCANNON
+Đóng Đinh Rồi!
+#APIARY
+Trại Ong
+#ALTERNATIVE_ROCK
+Rock Thay Thế
+#MASTER_CHIEF
+Chief Master
+#RECYCLING
+Thùng Tái Chế
+#CACTUS_FLOWER
+Hoa Xương Rồng
+#DRINKING_PROBLEM
+Đâu Đó Đã Năm Giờ
+#PHOENIX_AND_EGG
+Phượng Hoàng Trỗi Dậy
+#FISH_BACKUP
+Dễ Như Bắn Cá
+#GUON_UPGRADE_GREEN
+Đá Guon Xanh Hơn
+#GUON_UPGRADE_ORANGE
+Đá Guon Cam Hơn
+#GUON_UPGRADE_CLEAR
+Đá Guon Trong Hơn
+#GUON_UPGRADE_RED
+Đá Guon Đỏ Hơn
+#GUON_UPGRADE_PINK
+Đá Guon Hồng Hơn
+#GUON_UPGRADE_BLUE
+Đá Guon Lam Hơn
+#GUON_UPGRADE_WHITE
+Đá Guon Trắng Hơn
+#FLAIR_GUN
+Bắn Có Phong Cách
+#ZIP_ZAPPER
+Thị Giác Ngoại Vi
+#LESS_MINI_GUN
+Không Còn Mini Lắm
+#ARCTIC_WARFARE
+Chiến Tranh Bắc Cực
+#CURLY_BRACE
+Square Brace
+#LOTUS_BLOOM
+Sen Nở
+#KING_BOMBER
+Vua Đặt Bom
+#BORING_COMPANY
+Công Ty Khoan
+#RUBY_CARBINE
+Carbine Ruby
+#COMAMMO_BELT
+Đai Comammo
+#CEREBRAL_BROS
+Anh Em Não
+#MOONRAKING_IT_IN
+Double Moon 7
+#RAIDEN
+RAIDEN
+#ANTQUEEN
+Đại Kiến Hoàng Hậu
+#MERMAIDFISH
+Thế Giới Mới Tươi Đẹp
+#CAPTAINPLANTIT
+Thuyền Trưởng Gài Bom
+#CONTRAIL
+Vệt Mây
+#PITCHPERFECT
+Cao Độ Hoàn Hảo
+#PARCHMENTAL
+Giấy Da
+#LINK
+Cung Tiên Tộc
+#DRWORM
+Bác Sĩ Sâu
+#MAGNIFYINGGLASS
+Thám Tử Lần Ra
+#MAKPAK
+Mak Pak
+#HEAVYJOLTER
+Giật Mạnh
+#DODGELOAD
+Lăn Nạp Đạn
+#IRONSHOT
+Tư Thế Sắt
+#THORNPRICK
+Tắm Gai, ôi!
+#ROLLSPHERE
+Bắn Lăn
+#ROBOCOP
+Phục Vụ Android
+#CANNONREBORN
+Sự Trở Lại
+#OUTLAWSTAR
+Hết Luật Rồi
+#MARIOPARTY
+Tiệc Khối
+#BREAKFASTCLUB
+Câu Lạc Bộ Bữa Sáng
+#KLOBBERINGTIME
+Giờ Klobber
+#FRIFLEMAUSER
+Súng Ống Và Quỷ Kế
+#HEDWIG
+Giao Hàng Đặc Biệt
+#HEAVYMETAL
+Heavy Metal
+#BLADERUNNER
+Blade Runner
+#DIAZEPAM
+Diazepam
+#BEES
+ONG
+#MUSIC
+Shredder
+#BATMAN
+Gunnerang
+#REVOLUTIONARY
+Cách Mạng
+#SNAKEPLISSKIN
+Iroquois
+#VEGETABLES
+Rau Củ
+#MGUNS
+Ừmmmmmm MMMMmm!
+#VULCANRAVEN
+Vulcan Quẩy
+#LOWER_CASE_R
+Hacker
+#DEADSPACE
+Nơi Chết
+#WOODAXE
+Thợ Đốn Củi
+#ALPHAOMEGA
+J am
+#POSTMAN
+Stanley Dẹt
+#QUAKE
+Đúng Tâm Trạng!
+#GARBAGE
+Gã Cáu Kỉnh
+#FORTUNESFAVOR
+Dead Cell
+#OCELOT
+Khá Tốt
+#COLDASICE
+Sẵn Sàng Hy Sinh
+#BLOODBORNE
+Sợ Dòng Máu Cổ
+#CHARGESHOT
+Bắn Dồn Dập
+#SPONGEBOB
+Spengbab
+#DEMONIC
+Ca Ngợi Satan!
+#CHICKENANDPIG
+Thịt Xông Khói Và Trứng
+#ZELDA
+Cung Tiên Nữ
+#CAPTAINCOLD
+Mũ Băng
+#REPLETE
+No Nê
+#KILLINGJOKE
+Trò Đùa Chết Chóc
+#TURTLESOLUTIONS
+Giải Pháp Rùa
+#SECRETTWIN
+Song Sinh Bí Mật
+#USURPER
+Kẻ Soán Ngôi
+#SOULAIR
+\o/
+#ORRERY
+Orrery
+#MONOCLES
+Quái Vật Và Kính Một Mắt
+#TEAFORTWO
+Trà Cho Hai Người
+#POWERHOUSE
+Nhà Máy Năng Lượng Tế Bào
+#GREENTHUMB
+Tay Làm Vườn
+#SHIELDNIGHT
+Đêm Khiên
+#TWOKINDSOFPEOPLE
+Hai Loại Người
+#BIRTHRIGHT
+Quyền Thừa Kế
+#SHELLATON
+Shell-A-Ton
+#JUSTINCASE
+Phòng Hờ
+#SNIPERION
+Than Ôi, Sniperion
+#MASTERCHAMBERS
+Phòng Của Chủ Nhân
+#CHANCEONHIT
+Tỉ Lệ Khi Trúng
+#ELDERBLANKBULLETS
+Đạn Blank Cổ
+#HIDDENTECHSHOTGUN
+Súng Shotgun Lớn Công Nghệ Ẩn
+#HIDDENTECHFLARE
+Pháo Sáng Công Nghệ Ẩn
+#MAGAZINECLIPS
+Băng Đạn
+#KINJUTSU
+Cấm Thuật
+#CIRCLEOFBRICKS
+Vòng Gạch
+#TILEMATCH
+Ghép Ô
+#LARGERNUMBER
+một số còn lớn hơn nữa
+#CRAVEGLAIVE
+Thèm Glaive
+#BLADE
+lưỡi kiếm
+#MAXPANE
+Max Pane
+#WHALETIME
+Cá Voi Vui Vẻ
+#THERMALIMAGING
+Ảnh Nhiệt
+#KALIBERKBOOM
+Kaliber k'pow uboom k'bhang
+#JUSTSHOOTME
+Bắn Tôi Đi
+#JUNKMAIL
+Thư Rác
+#PLANTPOWER
+Sức Mạnh Thực Vật
+#WICKEDSISTER
+Chị Gái Độc Ác
+#MADCATS
+Mèo Điên
+#NATURALSELECTION
+Chọn Lọc Tự Nhiên
+#FITTEST
+Kẻ Thích Nghi Nhất
+#COOLER
+Mát Hơn
+#FULLCIRCLE
+Trọn Vòng
+#THREEPARTHARMONY
+Hòa Âm Ba Bè
+#INTIME
+Đúng Lúc
+#NEEDSCISSORS
+Tôi cần cái kéo! 61!
+#WORLDSOFGUNCRAFT
+Thế Giới Guncraft
+#HEADSUP
+Cúi Đầu
+#AIRSOFT
+Khí Mềm
+#BATTLEMODE
+Chế Độ Chiến Đấu

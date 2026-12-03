@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 31 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 32 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">31</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">32</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">16</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">17</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -83,6 +83,7 @@
       tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
       tr_wbdt: 'Gói Việt hóa thay tệp ngôn ngữ Thụy Điển của game bằng bản dịch Việt: 514 chuỗi (menu, hội thoại, vật phẩm, mật khẩu), kèm hai font Dragon Viet Sans có đủ dấu tiếng Việt. Chọn tiếng việt trong Tùy chọn → Ngôn ngữ. Không sửa wb.exe.',
       tr_neon: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào menu ngôn ngữ của game: 2.631 mục dịch (menu, hội thoại, vật phẩm, mô tả), dùng một font Việt tạo lúc game chạy từ LiberationSans có sẵn trong game. Chọn TIẾNG VIỆT trong Options → Language. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được. Hãy mở game bằng Epic Games Launcher.',
+      tr_etg: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào Options → Gameplay → Language: 5.920 đoạn dịch (menu, vật phẩm, kẻ địch, synergy, hội thoại), dùng một font Noto Sans dựng sẵn thành ảnh bitmap. Không cần mở app Epic để chạy game. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -2891,6 +2892,104 @@
             "key": "Menu / F10",
             "effect": "Menu buttons: Full Heal Party, Instant Win Battle, 1x/2x/5x Rewards, +10 Owned Items; F10 (in VI Pack) toggles Tiếng Việt <-> English live",
             "effect_vi": "Nút menu: Hồi đầy đội, Thắng trận ngay, Nhân EXP/Vàng 1x/2x/5x, +10 Vật phẩm đang có; F10 (Gói Việt hóa) đổi nhanh Tiếng Việt <-> English"
+          }
+        ]
+      },
+      {
+        "id": "enter-the-gungeon",
+        "title": "Enter the Gungeon",
+        "version": "v1.0.0",
+        "engine": "Unity 2017.4 Mono",
+        "injection": "BepInEx 5.4.23.3 + Harmony (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/enter-the-gungeon.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/EnterTheGungeon-Trainer-v1.zip",
+        "repoFolder": "trainers/32.Enter-the-Gungeon",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Roguelike",
+          "Shooter",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 + Harmony in-game trainer for Enter the Gungeon (Epic Games build 2.1.9, Unity 2017.4 Mono, single-player) with one F-key per feature and a menu on F8, plus a Vietnamese language pack. No Epic app is needed to start the game, and no game file is changed. F4 is an unlimited dodge-roll chain (the game has no jump). F10 adds +100 Hegemony Credits and they stay in the save. The trainer and the Vietnamese pack share one BepInEx core: install either alone or both, in any order.",
+        "description_vi": "Trainer trong game dùng BepInEx 5 + Harmony cho Enter the Gungeon (bản Epic Games 2.1.9, Unity 2017.4 Mono, chơi một người), mỗi tính năng một phím F và menu ở F8, kèm gói Việt hóa. Không cần mở app Epic để chạy game, và không sửa file game nào. F4 là lăn né liên tục không giới hạn (game không có nút nhảy). F10 cộng +100 Hegemony Credits và số này được lưu vào save. Trainer và gói Việt hóa dùng chung một lõi BepInEx: cài riêng hoặc cài cả hai, theo thứ tự nào cũng được.",
+        "features": [
+          "In-game menu (F8)",
+          "God Mode (F1)",
+          "Add 500 Casings (F2)",
+          "Unlimited Money & Items (F3)",
+          "Unlimited Dodge-Roll Chain (F4, the game has no jump)",
+          "2x Move Speed (F5)",
+          "Reveal Map (F6)",
+          "Heal (F7)",
+          "One-Hit Kill (F9)",
+          "+100 Hegemony Credits, kept in the save (F10)"
+        ],
+        "features_vi": [
+          "Menu trong game (F8)",
+          "Bất tử (F1)",
+          "Cộng 500 casing (F2)",
+          "Tiền & vật phẩm vô hạn (F3)",
+          "Lăn né không giới hạn (F4, game không có nút nhảy)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện bản đồ (F6)",
+          "Hồi máu (F7)",
+          "Hạ gục 1 đòn (F9)",
+          "+100 Hegemony Credits, lưu vào save (F10)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F8",
+            "effect": "Show / hide the in-game trainer menu (list with ON / OFF for every feature)",
+            "effect_vi": "Ẩn / hiện menu trainer trong game (danh sách ON / OFF cho từng tính năng)"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (all players; shown against enemy bullets, contact hits and traps not tested)",
+            "effect_vi": "Bất tử (mọi người chơi; đã thấy với đạn của quái, va chạm và bẫy chưa kiểm chứng)"
+          },
+          {
+            "key": "F2",
+            "effect": "Add 500 casings per press",
+            "effect_vi": "Cộng 500 casing mỗi lần nhấn"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Money & Items (casings, keys, blanks and ammo are not spent)",
+            "effect_vi": "Tiền & vật phẩm vô hạn (casing, chìa khóa, blank và đạn không bị trừ)"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited dodge-roll chain (the game has no jump; start a new roll in the middle of a roll)",
+            "effect_vi": "Lăn né liên tục không giới hạn (game không có nút nhảy; lăn tiếp ngay giữa lúc đang lăn)"
+          },
+          {
+            "key": "F5",
+            "effect": "2x Character Move Speed",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2"
+          },
+          {
+            "key": "F6",
+            "effect": "Reveal the whole floor map (every room, secret rooms too)",
+            "effect_vi": "Hiện toàn bộ bản đồ tầng (mọi phòng, cả phòng bí mật)"
+          },
+          {
+            "key": "F7",
+            "effect": "Heal (hearts to full, armor to at least 6)",
+            "effect_vi": "Hồi máu (đầy tim, giáp tối thiểu 6)"
+          },
+          {
+            "key": "F9",
+            "effect": "One-Hit Kill (any hit on an enemy kills it; bosses not tested)",
+            "effect_vi": "Hạ gục 1 đòn (mọi đòn đánh vào quái đều giết ngay; boss chưa thử)"
+          },
+          {
+            "key": "F10",
+            "effect": "Add 100 Hegemony Credits per press (saved permanently in your save file)",
+            "effect_vi": "Cộng 100 Hegemony Credits mỗi lần nhấn (được lưu vĩnh viễn vào file save)"
           }
         ]
       }
