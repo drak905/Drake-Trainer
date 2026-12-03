@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 29 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 30 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">29</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">30</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">14</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">15</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -81,6 +81,7 @@
       tr_voidwrought: 'Bộ chặn bảng bản địa hóa BepInEx và bộ nạp atlas font tiếng Việt.',
       tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
       tr_wbdt: 'Gói Việt hóa thay tệp ngôn ngữ Thụy Điển của game bằng bản dịch Việt: 514 chuỗi (menu, hội thoại, vật phẩm, mật khẩu), kèm hai font Dragon Viet Sans có đủ dấu tiếng Việt. Chọn tiếng việt trong Tùy chọn → Ngôn ngữ. Không sửa wb.exe.',
+      tr_neon: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào menu ngôn ngữ của game: 2.631 mục dịch (menu, hội thoại, vật phẩm, mô tả), dùng một font Việt tạo lúc game chạy từ LiberationSans có sẵn trong game. Chọn TIẾNG VIỆT trong Options → Language. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được. Hãy mở game bằng Epic Games Launcher.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -2690,6 +2691,100 @@
             "key": "Menu",
             "effect": "One-Hit Kill (experimental, not confirmed in play)",
             "effect_vi": "Hạ gục 1 đòn (thử nghiệm, chưa xác nhận khi chơi)"
+          }
+        ]
+      },
+      {
+        "id": "neon-abyss",
+        "title": "Neon Abyss",
+        "version": "v1.0.0",
+        "engine": "Unity 2018.4 Mono",
+        "injection": "BepInEx 5.4.23.3 + Harmony (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/neon-abyss.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/NeonAbyss-Trainer-v1.zip",
+        "repoFolder": "trainers/30.Neon-Abyss",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Roguelike",
+          "Shooter",
+          "Platformer",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 + Harmony in-game trainer for Neon Abyss (Epic Games build, Unity 2018.4 Mono, single-player) with one F-key per feature and a menu on F8, plus a Vietnamese language pack. No game file is changed. Start the game through the Epic Games Launcher (it quits otherwise). Achievements are switched off while any feature is on. The trainer and the Vietnamese pack share one BepInEx core: install either alone or both, in any order.",
+        "description_vi": "Trainer trong game dùng BepInEx 5 + Harmony cho Neon Abyss (bản Epic Games, Unity 2018.4 Mono, chơi một người), mỗi tính năng một phím F và menu ở F8, kèm gói Việt hóa. Không sửa file game nào. Hãy mở game bằng Epic Games Launcher (game tự thoát nếu mở trực tiếp). Thành tựu bị tắt khi có tính năng đang bật. Trainer và gói Việt hóa dùng chung một lõi BepInEx: cài riêng hoặc cài cả hai, theo thứ tự nào cũng được.",
+        "features": [
+          "In-game menu (F8)",
+          "God Mode (F1)",
+          "Add 1,000 Coins (F2)",
+          "Unlimited Money & Items (F3)",
+          "Unlimited Jump (F4)",
+          "2x Move Speed (F5)",
+          "Show All Rooms & Items on Map (F6)",
+          "Heal (F7)",
+          "One-Hit Kill (F9)",
+          "Achievements are off while any feature is on"
+        ],
+        "features_vi": [
+          "Menu trong game (F8)",
+          "Bất tử (F1)",
+          "Cộng 1.000 xu (F2)",
+          "Tiền & vật phẩm vô hạn (F3)",
+          "Nhảy không giới hạn (F4)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện mọi phòng & vật phẩm trên bản đồ (F6)",
+          "Hồi máu (F7)",
+          "Hạ gục 1 đòn (F9)",
+          "Thành tựu bị tắt khi có tính năng đang bật"
+        ],
+        "hotkeys": [
+          {
+            "key": "F8",
+            "effect": "Show / hide the in-game trainer menu (list with ON / OFF for every feature)",
+            "effect_vi": "Ẩn / hiện menu trainer trong game (danh sách ON / OFF cho từng tính năng)"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (player takes no damage; shown against contact hits, bullets and traps not proven)",
+            "effect_vi": "Bất tử (không nhận sát thương; đã thấy với va chạm, đạn và bẫy chưa kiểm chứng)"
+          },
+          {
+            "key": "F2",
+            "effect": "Add 1,000 coins per press (the game caps coins at 999)",
+            "effect_vi": "Cộng 1.000 xu mỗi lần nhấn (game giới hạn xu tối đa 999)"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Money & Items (coins, keys, bombs and crystal shields are not spent)",
+            "effect_vi": "Tiền & vật phẩm vô hạn (xu, chìa khóa, bom và khiên pha lê không bị trừ)"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Jump (unlimited mid-air jumps)",
+            "effect_vi": "Nhảy không giới hạn (nhảy tiếp liên tục trên không)"
+          },
+          {
+            "key": "F5",
+            "effect": "2x Character Move Speed",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2"
+          },
+          {
+            "key": "F6",
+            "effect": "Show all rooms and item icons on the map",
+            "effect_vi": "Hiện toàn bộ phòng và biểu tượng vật phẩm trên bản đồ"
+          },
+          {
+            "key": "F7",
+            "effect": "Heal (refills hearts; crystal hearts are not created)",
+            "effect_vi": "Hồi máu (đầy tim; không tạo thêm tim pha lê)"
+          },
+          {
+            "key": "F9",
+            "effect": "One-Hit Kill (hits on monsters deal 99999; bosses have scripted phases)",
+            "effect_vi": "Hạ gục 1 đòn (đòn đánh vào quái gây 99999; boss có các pha theo kịch bản)"
           }
         ]
       }
