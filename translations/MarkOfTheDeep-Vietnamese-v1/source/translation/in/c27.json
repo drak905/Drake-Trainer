@@ -1,0 +1,410 @@
+[
+{
+"id": 1438,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_07_Line_00",
+"en": "Rookie, have you come across Joren? Do you know where he is?"
+},
+{
+"id": 1439,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_08_Line_00",
+"en": "He was captured by another pirate crew?!"
+},
+{
+"id": 1440,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_08_Line_01",
+"en": "By the storms! Kidnapped by fellow humans!"
+},
+{
+"id": 1441,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_08_Line_02",
+"en": "I appreciate you sharing this information, Rookie. This is important to me."
+},
+{
+"id": 1442,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_08_Line_03",
+"en": "I'll be back with Joren as soon as I can. You have my word."
+},
+{
+"id": 1443,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_10_Line_00",
+"en": "I see... still no word on Joren then..."
+},
+{
+"id": 1444,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_10_Line_01",
+"en": "I know you're doing what you can, Rookie. I appreciate it..."
+},
+{
+"id": 1445,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_10_Line_02",
+"en": "Hang in there, Joren... we'll find you soon..."
+},
+{
+"id": 1446,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_12_Line_00",
+"en": "Hahaha! The Amazing Rookie! You've found Joren!"
+},
+{
+"id": 1447,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_12_Line_01",
+"en": "My Joren is safe and sound, all thanks to you!"
+},
+{
+"id": 1448,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_12_Line_02",
+"en": "I find it hard to express how grateful I am. You're a true hero."
+},
+{
+"id": 1449,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_12_Line_03",
+"en": "We're still a long way from home, but your actions have reignited hope in my chest."
+},
+{
+"id": 1450,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_12_Line_04",
+"en": "Please, accept this as a token of my gratitude."
+},
+{
+"id": 1451,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_13_Line_00",
+"en": "Thank you, lad. You've done more than we could have asked for."
+},
+{
+"id": 1452,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_13_Line_01",
+"en": "Ortega saw something special in you when he brought you aboard. I can see it too."
+},
+{
+"id": 1453,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_13_Line_02",
+"en": "Despite your tiny size, you're a valiant warrior. Hats off to your bravery, lad."
+},
+{
+"id": 1454,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_14_Line_00",
+"en": "This place you've found with Blackeye is a jewel found in a wasteland."
+},
+{
+"id": 1455,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_14_Line_02",
+"en": "I owe you a great debt for rescuing Joren."
+},
+{
+"id": 1456,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_14_Line_03",
+"en": "Oh Joren... the thought of his whole ordeal is disheartening."
+},
+{
+"id": 1457,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_14_Line_04",
+"en": "Your efforts in safeguarding the crew, especially when many of us are laid low, haven't gone unnoticed."
+},
+{
+"id": 1458,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_14_Line_05",
+"en": "You've grown leaps and bounds since you first joined the crew. Keep it up, Rookie."
+},
+{
+"id": 1459,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_00_Line_00",
+"en": "I was shot back on the ship... Before the storm took us..."
+},
+{
+"id": 1460,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_00_Line_01",
+"en": "I awoke here... The wound has taken me...  Memories fading..."
+},
+{
+"id": 1461,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_00_Line_02",
+"en": "Someone from our crew pulled the trigger... But the face is a blur..."
+},
+{
+"id": 1462,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_01_Line_00",
+"en": "Go now, Rookie... Just go... Ill be rottin' soon..."
+},
+{
+"id": 1463,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_01_Line_01",
+"en": "Others might be out there, in better chances of savin'..."
+},
+{
+"id": 1464,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_01_Line_02",
+"en": "Find them... Before this island claims them too..."
+},
+{
+"id": 1465,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_02_Line_00",
+"en": "I'm glad... at least one familiar face before the end..."
+},
+{
+"id": 1466,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_02_Line_01",
+"en": "I won't make it. This wound... it's too deep..."
+},
+{
+"id": 1467,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_02_Line_02",
+"en": "But I have something for you... something that might help..."
+},
+{
+"id": 1468,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_02_Line_03",
+"en": "Take it... It's better off with you now..."
+},
+{
+"id": 1469,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Pepperoni_Dialogue_03_Line_00",
+"en": "Rookie? Is that really you?"
+},
+{
+"id": 1470,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_00",
+"en": "Ah, Rookie, is it truly you?"
+},
+{
+"id": 1471,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_01",
+"en": "Goodness. What a relief to see a familiar face amidst most terrible circumstances."
+},
+{
+"id": 1472,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_02",
+"en": "This place is beyond comprehension. We were in the open seas when the ship started to shatter."
+},
+{
+"id": 1473,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_03",
+"en": "Yet, we emerged on this land... Quite the enigma!"
+},
+{
+"id": 1474,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_04",
+"en": "You bring news of others? That is heartening, indeed."
+},
+{
+"id": 1475,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_05",
+"en": "Blackeye, that old geezer. Sent you off to danger while he rests at a safe camp?"
+},
+{
+"id": 1476,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_06",
+"en": "Well. I imagine the reason being is that this illness doesn't seem to affect you."
+},
+{
+"id": 1477,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_07",
+"en": "My deepest gratitude for finding me, Rookie. I feared my end had was near."
+},
+{
+"id": 1478,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_00_Line_08",
+"en": "I'll join Blackeye at the Ancient Crossroads then."
+},
+{
+"id": 1479,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_01_Line_00",
+"en": "I'm afraid we find ourselves in the direst of situations."
+},
+{
+"id": 1480,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_01_Line_01",
+"en": "Rookie. Perchance, have you encountered Captain Ramsey yet? Or Ortega?"
+},
+{
+"id": 1481,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_01_Line_02",
+"en": "With no captain, I don't have high hopes for our future."
+},
+{
+"id": 1482,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_01_Line_04",
+"en": "Just be ready for anything."
+},
+{
+"id": 1483,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_02_Line_00",
+"en": "I need a minute to catch my breath."
+},
+{
+"id": 1484,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_02_Line_01",
+"en": "Having gills feels quite bizarre."
+},
+{
+"id": 1485,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_02_Line_02",
+"en": "Be sure to be back at the camp as soon as you can."
+},
+{
+"id": 1486,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_02_Line_03",
+"en": "Stay out of danger. You can do this."
+},
+{
+"id": 1487,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_00",
+"en": "This is no home, but these ruins are the best refuge we've found on this island."
+},
+{
+"id": 1488,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_01",
+"en": "Rookie, I understand the gravity of our situation, and I hesitate to ask more of you."
+},
+{
+"id": 1489,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_02",
+"en": "But our predicament is dire. We've lost our ship, our captain, our first mate, and most of our valuable cargo."
+},
+{
+"id": 1490,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_03",
+"en": "As the purser, it is my responsibility to manage our crew's compensation and resources."
+},
+{
+"id": 1491,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_04",
+"en": "Keep in mind that this island, cursed as it may be, could hold valuable riches."
+},
+{
+"id": 1492,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_05",
+"en": "Should you come across any relics or items of value during your explorations, bring them to me."
+},
+{
+"id": 1493,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_06",
+"en": "It is vital that we salvage whatever wealth we can from this ordeal."
+},
+{
+"id": 1494,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_03_Line_07",
+"en": "Rest assured, you will be duly compensated for each valuable you bring."
+},
+{
+"id": 1495,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_04_Line_00",
+"en": "Remarkable work, Rookie. Your talent for finding valuable items is most impressive."
+},
+{
+"id": 1496,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_04_Line_01",
+"en": "Here, take this. It should aid you in your endeavors."
+},
+{
+"id": 1497,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_05_Line_00",
+"en": "These relics are exceptional. You have outdone yourself."
+},
+{
+"id": 1498,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_05_Line_01",
+"en": "As promised, here is your rightful share."
+},
+{
+"id": 1499,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_06_Line_00",
+"en": "Who would have guessed that the youngest member of our crew would turn out to be such an accomplished booty hunter?"
+},
+{
+"id": 1500,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_06_Line_01",
+"en": "This will be the final reward I can offer for a relic. The booty hunt is now officially concluded."
+},
+{
+"id": 1501,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_06_Line_02",
+"en": "Now, our focus must shift to leaving this island and returning home alive."
+},
+{
+"id": 1502,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_06_Line_03",
+"en": "Once we do, all this treasure will be a comfort to the ones who survived. Sure, we will also honor our fallen mates."
+},
+{
+"id": 1503,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_07_Line_00",
+"en": "You're telling me Pepperoni was shot before we ended up on this island?"
+},
+{
+"id": 1504,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_07_Line_01",
+"en": "This can't be mere happenstance. In my years at sea, I've learned that such events are rarely coincidental."
+},
+{
+"id": 1505,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_07_Line_02",
+"en": "The real question is... who shot him? And for what purpose?"
+}
+]

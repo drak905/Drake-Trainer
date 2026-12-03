@@ -1,0 +1,572 @@
+[
+{
+"id": 66,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Shipwreck_Description",
+"en": "I found the place where Demon's Galley shipwrecked on the island. While the Angry Mermaid crashed on a beach, the Demon's Galley sits on TOP of a mountain. I saw it for myself. How furious was the storm that launched the ship to the skies I do not know.\n\nAn old fishman pirate named Rolf, first mate of the vessel, tried to explain that they sank onto the mountain but I believe he can't recall all details. He said that most of the crew survived the crash, but most of them died after turning up against their captain. High treason of the seas."
+},
+{
+"id": 67,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Shipwreck_Title",
+"en": "Demon’s Galley Ship"
+},
+{
+"id": 68,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Title",
+"en": "Demon's Galley"
+},
+{
+"id": 69,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Mermaids_Description",
+"en": "Mermaids are angry"
+},
+{
+"id": 70,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Mermaids_Title",
+"en": "Angry Mermaids"
+},
+{
+"id": 71,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue01_Line01",
+"en": "Have ye seen my ship outside?"
+},
+{
+"id": 72,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue01_Line02",
+"en": " I am Rolf, First Officer of the Demon's Galley, at yer service."
+},
+{
+"id": 73,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue01_Line03",
+"en": "Our crew was in our best days when we found a sinkhole in the middle of the ocean."
+},
+{
+"id": 74,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue01_Line04",
+"en": "The whole ship sank on top of the mountain."
+},
+{
+"id": 75,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue02_Line01",
+"en": "The crew blamed the Captain, my good friend Flint Scallywag."
+},
+{
+"id": 76,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue02_Line02",
+"en": "He went on an expedition with some of his most loyal men, but they were killed by mutineers."
+},
+{
+"id": 77,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue02_Line03",
+"en": "Captain Flint escaped. I tried to warn him, but he wanted to keep explorin' the island."
+},
+{
+"id": 78,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue02_Line04",
+"en": "In the end, he was captured and killed by his quartermaster, leader of the mutiny. Barnacle Bess."
+},
+{
+"id": 79,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue02_Line05",
+"en": "How it happened then I do not know."
+},
+{
+"id": 80,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue02_Line06",
+"en": "I've been readin' every entry log I have from the ship, tryin' to piece together the last moments of the Captain and his loyal crew."
+},
+{
+"id": 81,
+"ns": "ST_Biome03_Narrative",
+"key": "NPC_Rolf_Dialogue03",
+"en": "Any luck findin' information on the captain's final days, pirate?"
+},
+{
+"id": 82,
+"ns": "ST_Biome03_Narrative",
+"key": "Quests_DemonsLogs_Objective01",
+"en": "A man named Rolf asked for help retrieving his Captain’s missing logs so he can prove Captain Flint did not betray his crew."
+},
+{
+"id": 83,
+"ns": "ST_Biome03_Narrative",
+"key": "Quests_DemonsLogs_Objective02",
+"en": "Talk to Rolf"
+},
+{
+"id": 84,
+"ns": "ST_Biome03_Narrative",
+"key": "Quests_DemonsLogs_Title",
+"en": "Captain's Missing Logs"
+},
+{
+"id": 85,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_BarnacleFight_Dialogue01",
+"en": "Groaaaaaaawwll"
+},
+{
+"id": 86,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_Mutiny_Dialogue01",
+"en": "Do you see them anywhere?"
+},
+{
+"id": 87,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_Mutiny_Dialogue02",
+"en": "No, but we can't waste time."
+},
+{
+"id": 88,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_Mutiny_Dialogue03",
+"en": "Let's go!"
+},
+{
+"id": 89,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_Mutiny_Dialogue04",
+"en": "Come on. Don't make me do it."
+},
+{
+"id": 90,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_Mutiny_Dialogue05",
+"en": "They always run."
+},
+{
+"id": 91,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfIntro_Dialogue01",
+"en": "Huh?"
+},
+{
+"id": 92,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfIntro_Dialogue02",
+"en": "Now I haven't seen a livin' bein' in days."
+},
+{
+"id": 93,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfIntro_Dialogue03",
+"en": "Can ye guess how long it's been since I' seen a livin' pirate?"
+},
+{
+"id": 94,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfIntro_Dialogue04",
+"en": "Well, I for one cannot. It could have been decades. Centuries, perhaps?"
+},
+{
+"id": 95,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfTransformation_Dialogue01",
+"en": "Please, let me have them! I need to know what happened."
+},
+{
+"id": 96,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfTransformation_Dialogue02",
+"en": "He... murdered them."
+},
+{
+"id": 97,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfTransformation_Dialogue03",
+"en": "That son of a darned wench."
+},
+{
+"id": 98,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfTransformation_Dialogue04",
+"en": "He slashed their throats in their sleep! How... could he?"
+},
+{
+"id": 99,
+"ns": "ST_Biome03_Narrative",
+"key": "SE_RolfTransformation_Dialogue05",
+"en": "That... treacherous... murdering...--GYAAAH"
+},
+{
+"id": 100,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Beatriz",
+"en": "Beatriz"
+},
+{
+"id": 101,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BlackEye",
+"en": "Blackeye"
+},
+{
+"id": 102,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossBrokenGolem",
+"en": "Broken Golem"
+},
+{
+"id": 103,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossCalanthus",
+"en": "Calanthus"
+},
+{
+"id": 104,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossErebusian",
+"en": "Erebusian"
+},
+{
+"id": 105,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossGlaucus",
+"en": "Glaucus"
+},
+{
+"id": 106,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossGolemB2",
+"en": "Spinel Golem"
+},
+{
+"id": 107,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossGolemB3",
+"en": "Golden Golem"
+},
+{
+"id": 108,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossGolemB9",
+"en": "Emerald Golem"
+},
+{
+"id": 109,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossHalcyon",
+"en": "Halcyon"
+},
+{
+"id": 110,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossJellyfishBigMama",
+"en": "Jellyfish Big Mama"
+},
+{
+"id": 111,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossKingCrab",
+"en": "King Crab"
+},
+{
+"id": 112,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossNereida",
+"en": "Nereida"
+},
+{
+"id": 113,
+"ns": "ST_Character_Names",
+"key": "CharacterName_BossStygianos",
+"en": "Stygianos"
+},
+{
+"id": 114,
+"ns": "ST_Character_Names",
+"key": "CharacterName_CaptainRamsey",
+"en": "Captain James Ramsey"
+},
+{
+"id": 115,
+"ns": "ST_Character_Names",
+"key": "CharacterName_CaptainSulen",
+"en": "Captain Sulen"
+},
+{
+"id": 116,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Eurydara",
+"en": "Eurydara"
+},
+{
+"id": 117,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Faidon",
+"en": "Faidon Tolakus"
+},
+{
+"id": 118,
+"ns": "ST_Character_Names",
+"key": "CharacterName_FullName_EduardoOrtega",
+"en": "Eduardo Ortega"
+},
+{
+"id": 119,
+"ns": "ST_Character_Names",
+"key": "CharacterName_FullName_GyrgionTheGuru",
+"en": "Gyrgion, the Guru"
+},
+{
+"id": 120,
+"ns": "ST_Character_Names",
+"key": "CharacterName_FullName_MeiTheCollector",
+"en": "Mei, the Collector"
+},
+{
+"id": 121,
+"ns": "ST_Character_Names",
+"key": "CharacterName_FullName_MiroScreech",
+"en": "Miro \"Screech\" Borislov"
+},
+{
+"id": 122,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Guru",
+"en": "The Guru"
+},
+{
+"id": 123,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Hangman",
+"en": "Hangman"
+},
+{
+"id": 124,
+"ns": "ST_Character_Names",
+"key": "CharacterName_HoufengMerchant",
+"en": "Houfeng Merchant"
+},
+{
+"id": 125,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Joren",
+"en": "Joren"
+},
+{
+"id": 126,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Leviathan",
+"en": "Leviathan"
+},
+{
+"id": 127,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Mei",
+"en": "Mei"
+},
+{
+"id": 128,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Okiros",
+"en": "Okiros"
+},
+{
+"id": 129,
+"ns": "ST_Character_Names",
+"key": "CharacterName_OldFolkGeneric",
+"en": "Opposition Villager"
+},
+{
+"id": 130,
+"ns": "ST_Character_Names",
+"key": "CharacterName_OldFolkMerchant",
+"en": "Old Folk Merchant"
+},
+{
+"id": 131,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Ortega",
+"en": "Ortega"
+},
+{
+"id": 132,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Patches",
+"en": "Patches"
+},
+{
+"id": 133,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Pepperoni",
+"en": "Pepperoni"
+},
+{
+"id": 134,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Rascal",
+"en": "Rascal"
+},
+{
+"id": 135,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Rookie",
+"en": "Rookie"
+},
+{
+"id": 136,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Rusty",
+"en": "Rusty"
+},
+{
+"id": 137,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorBilly",
+"en": "Sailor Billy"
+},
+{
+"id": 138,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorChipper",
+"en": "Sailor Chipper"
+},
+{
+"id": 139,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorConan",
+"en": "Sailor Conan"
+},
+{
+"id": 140,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorGavin",
+"en": "Sailor Gavin"
+},
+{
+"id": 141,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorHano",
+"en": "Sailor Hano"
+},
+{
+"id": 142,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorHansel",
+"en": "Sailor Hansel"
+},
+{
+"id": 143,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorJanus",
+"en": "Sailor Janus"
+},
+{
+"id": 144,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorKairon",
+"en": "Sailor Kairoh"
+},
+{
+"id": 145,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorKaitan",
+"en": "Sailor Kaitan"
+},
+{
+"id": 146,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorLirin",
+"en": "Sailor Lirin"
+},
+{
+"id": 147,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorMargaret",
+"en": "Sailor Margaret"
+},
+{
+"id": 148,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorMeilin",
+"en": "Sailor Meilin"
+},
+{
+"id": 149,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorNina",
+"en": "Sailor Nina"
+},
+{
+"id": 150,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorSabine",
+"en": "Sailor Sabine"
+},
+{
+"id": 151,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorStubbs",
+"en": "Sailor Stubbs"
+},
+{
+"id": 152,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorSuyin",
+"en": "Sailor Suyin"
+},
+{
+"id": 153,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorTenzu",
+"en": "Sailor Tenzu"
+},
+{
+"id": 154,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorYulai",
+"en": "Sailor Yulai"
+},
+{
+"id": 155,
+"ns": "ST_Character_Names",
+"key": "CharacterName_SailorZhenya",
+"en": "Sailor Zhenya"
+},
+{
+"id": 156,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Screech",
+"en": "Screech"
+},
+{
+"id": 157,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorAriel",
+"en": "Sailor Ariel"
+},
+{
+"id": 158,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorBlaze",
+"en": "Sailor Blaze"
+},
+{
+"id": 159,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorCai",
+"en": "Sailor Cai"
+},
+{
+"id": 160,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorDusk",
+"en": "Sailor Dusk"
+}
+]

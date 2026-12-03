@@ -1,0 +1,374 @@
+[
+{
+"id": 362,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue01Line01",
+"en": "I'm delighted to see the Mermaid again."
+},
+{
+"id": 363,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue01Line02",
+"en": "I can sell ye some trinkets if ye be in need. Care to take a peek?"
+},
+{
+"id": 364,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue02Line01",
+"en": "That pinche cabrón really left us!"
+},
+{
+"id": 365,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue02Line02",
+"en": "He never really thought of his mates. That's all I'm gonna say."
+},
+{
+"id": 366,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue02Line03",
+"en": "Nothin' else we can do. Patches is on his own now."
+},
+{
+"id": 367,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue02Line04",
+"en": "Lucky you he didn't bought anything from my storege just to leave us, now you can buy these items for yourself."
+},
+{
+"id": 368,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue03Line01",
+"en": "Lots of pirates have returned. I wonder who's helpin' them find their way here."
+},
+{
+"id": 369,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue03Line02",
+"en": "Ye be behind savin' them? Cut the hogwash, I don't believe ye."
+},
+{
+"id": 370,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue03Line03",
+"en": "But I suggest you to buy my stuff before everyone gets back, otherwise there will be nothing for you to buy, so take a look!"
+},
+{
+"id": 371,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue04Line01",
+"en": "All the survivors be back. The impressive thing is that no one really knows how!"
+},
+{
+"id": 372,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue04Line02",
+"en": "Heh. Just teasin' ye, sailor. Ye, a fierce warrior. Who'd have imagined it?"
+},
+{
+"id": 373,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue04Line03",
+"en": "Now you're not my only costumer, so I suggest you to buy these things as fast as possible, take a look on what I have!"
+},
+{
+"id": 374,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue05Line01",
+"en": "It did happen. Patches turned into an evil sea horror."
+},
+{
+"id": 375,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue05Line02",
+"en": "It sounds worse than death, if ye ask me."
+},
+{
+"id": 376,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue05Line03",
+"en": "He brought this upon 'imself."
+},
+{
+"id": 377,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue05Line04",
+"en": "..."
+},
+{
+"id": 378,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue05Line05",
+"en": "I suggest you to take some of my Items, it might help you not to become what Patches is now."
+},
+{
+"id": 379,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizConditionalDialogue06Line",
+"en": "If ye're here for trinkets I have no more left. You bought everthing."
+},
+{
+"id": 380,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhausted01Line",
+"en": "Crazy island, huh?"
+},
+{
+"id": 381,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhausted02Line",
+"en": "The whole sky now be comin' fer us."
+},
+{
+"id": 382,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhausted03Line",
+"en": "When we finally set sail, drinks be on me."
+},
+{
+"id": 383,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhaustedRescuableLine",
+"en": "I'll join Blackeye at the Mermaid now."
+},
+{
+"id": 384,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhaustedVendor01Line",
+"en": "In need of a trinket?"
+},
+{
+"id": 385,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhaustedVendor02Line",
+"en": "Check for more of these later."
+},
+{
+"id": 386,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizExhaustedVendor03Line",
+"en": "If you're here for items there's nothin' left. Ye bought everythin'."
+},
+{
+"id": 387,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizFirstEncounterALine01",
+"en": "What do ye think ye be doin'? Ye just spooked the rabbit I was huntin'!"
+},
+{
+"id": 388,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizFirstEncounterALine02",
+"en": "Help? I was doin' just fine, sailor. Ye can be on yer way now."
+},
+{
+"id": 389,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizFirstEncounterALine03",
+"en": "Blackeye alive? At last some good news. I'll join 'im at the Angry Mermaid. Ye comin' along or what?"
+},
+{
+"id": 390,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizTest001",
+"en": "BeatrizTest001"
+},
+{
+"id": 391,
+"ns": "ST_Demo_Dialogues",
+"key": "BeatrizTest002",
+"en": "BeatrizTest002"
+},
+{
+"id": 392,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue01Line01",
+"en": "This sickly air... It's less ferocious around this area. I move too far, me mind rushes. When I ventured outside, death stared at me in the eye. But here -- it's slow. Yet ye seem to be immune."
+},
+{
+"id": 393,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue01Line02",
+"en": "Ye shouldn't take long to go. 'Tis no ordinary illness. Find the other crewmembers. Bring the livin' ones back to the Angry Mermaid."
+},
+{
+"id": 394,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue02Line01",
+"en": "I'm not surprised she made it alive. Beatriz de Contreras is a merciless pirate and a darn fine navigator."
+},
+{
+"id": 395,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue02Line02",
+"en": "If we be ever to set sail, we'll be needin' our navigator. Appreciated, pirate."
+},
+{
+"id": 396,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue03Line01",
+"en": "Ole Patches has returned. Strong as an ox. With the heart o' a mamma whale."
+},
+{
+"id": 397,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue03Line02",
+"en": "He helps take care of others while I focus on bringin' the Mermaid back to life."
+},
+{
+"id": 398,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue04Line",
+"en": "And I took most of 'em to be dead. Ye tellin' me there's better days to aspire for?"
+},
+{
+"id": 399,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue05Line01",
+"en": "Many lives were lost in the past few days. The livin' ones, you brought them to the Mermaid."
+},
+{
+"id": 400,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue05Line02",
+"en": "I've seen ye do more for this crew than anyone, pirate. With the Cap'n and the First Mate missin', we be needin' someone with yer courage to lead us."
+},
+{
+"id": 401,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue05Line03",
+"en": "Aye, trust me. Ye be a natural leader. 'Tis yer destiny."
+},
+{
+"id": 402,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue06Line01",
+"en": "The stench o' death is upon us. Aye, I figured it be probably yer doin'. I trust ye to carry on if ye think it's helpin' us."
+},
+{
+"id": 403,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue06Line02",
+"en": "Go now. An' finish this."
+},
+{
+"id": 404,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue07Line01",
+"en": "Lad, there be somethin' cookin' in Patches' mind which wasn't caused by the illness. It be stinkin', I can tell ye that."
+},
+{
+"id": 405,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue07Line02",
+"en": "He's plannin' to leave the Mermaid. Said he be lookin' for someone. Ye need to stop him, otherwise he'll turn into these sea fiends."
+},
+{
+"id": 406,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue07Line03",
+"en": "Can ye talk to 'im, Rookie? Put some sense in 'is head. If he leaves, he dies."
+},
+{
+"id": 407,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue08Line01",
+"en": "Patches left. We all told him to stay put. Yet, he did it anyway."
+},
+{
+"id": 408,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue08Line02",
+"en": "Don't try to get me hopes up, Rookie. Patches probably has barnacles all over 'is face now. 'Tis the sad truth."
+},
+{
+"id": 409,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue08Line03",
+"en": "No, I don't blame ye. No one does. Patches brought this upon 'imself. All I hope fer is that he dies quickly an' don't turn into a mindless abomination."
+},
+{
+"id": 410,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue09Line01",
+"en": "No matter how strong. No matter how loyal. No matter how respectable someone is."
+},
+{
+"id": 411,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue09Line02",
+"en": "In the end, we die. That be all that's left fer us. No matter how good or evil ye be. We die."
+},
+{
+"id": 412,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeConditionalDialogue09Line03",
+"en": "Patches been a valuable mate. He deserved better."
+},
+{
+"id": 413,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeExhausted01Line",
+"en": "Ye'd better hurry. 'Tis no ordinary illness. Go find the others, bring 'em to the Angry Mermaid."
+},
+{
+"id": 414,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeExhausted03Line",
+"en": "I trust ye to carry on if ye think it's gonna help us set sail at last."
+},
+{
+"id": 415,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine01",
+"en": "By the Siren's grace!"
+},
+{
+"id": 416,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine02",
+"en": "Thought I been lookin' at another rottin' corpse."
+},
+{
+"id": 417,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine03",
+"en": "Glad an old pirate can still be fooled."
+},
+{
+"id": 418,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine04",
+"en": "Don't die on me yet, Rookie. I'll bring ye to a safe place."
+},
+{
+"id": 419,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine05",
+"en": "Ye be finally awake!"
+},
+{
+"id": 420,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine06",
+"en": "I know the ship's in a bad shape. That there been the angriest storm I've e'er seen. 'Tis nothin' short o' a miracle we survived."
+},
+{
+"id": 421,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine07",
+"en": "Look around. The livin' be dead, an' the dead been risen as abominations. There be a strange sickness in the air. I feel me mind slowly decayin'. As if I be about to turn into a rottin' horror any time now."
+},
+{
+"id": 422,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine08",
+"en": "But ye, ye seem fine. Could other pirates also be? Aye, ye should investigate. At least some might not be dead yet."
+},
+{
+"id": 423,
+"ns": "ST_Demo_Dialogues",
+"key": "BlackeyeFirstEncounterALine09",
+"en": "I'll get the Angry Mermaid to one piece. There be somethin' about this place. Me mind seems to be at peace here. If ye find survivors, tell them to come 'ere."
+}
+]

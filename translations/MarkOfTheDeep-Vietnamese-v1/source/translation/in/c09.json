@@ -1,0 +1,404 @@
+[
+{
+"id": 685,
+"ns": "ST_Demo_GenericNames",
+"key": "PlayerGoldCount",
+"en": "Gold"
+},
+{
+"id": 686,
+"ns": "ST_Demo_GenericNames",
+"key": "TidemasterAbilityName",
+"en": "Tidemaster"
+},
+{
+"id": 687,
+"ns": "ST_Demo_GenericNames",
+"key": "UIHealthFragmentsName",
+"en": "Health Fragments"
+},
+{
+"id": 688,
+"ns": "ST_Demo_GenericNames",
+"key": "UIScrollName",
+"en": "Scroll"
+},
+{
+"id": 689,
+"ns": "ST_Demo_GenericNames",
+"key": "UISlotName",
+"en": "Slot Count"
+},
+{
+"id": 690,
+"ns": "ST_Demo_GenericNames",
+"key": "UISoulFragmentsName",
+"en": "Soul Fragments"
+},
+{
+"id": 691,
+"ns": "ST_GDC_Dialogues",
+"key": "B3VendorExhausted01Line",
+"en": "There's more of that stuff ye been lookin' at. Check this out."
+},
+{
+"id": 692,
+"ns": "ST_GDC_Dialogues",
+"key": "B3VendorExhausted02Line",
+"en": "Heh,  I have nothing left, pal. It was nice doin' business with ye."
+},
+{
+"id": 693,
+"ns": "ST_GDC_Dialogues",
+"key": "B3VendorFirstEncounterLine",
+"en": "A fellow human? Better, a fellow pirate! I sell the best goods around, matey. Help me help ye by taking a look at my stuff."
+},
+{
+"id": 694,
+"ns": "ST_GDC_Dialogues",
+"key": "B4VendorExhausted01Line",
+"en": "Please. Just buy something"
+},
+{
+"id": 695,
+"ns": "ST_GDC_Dialogues",
+"key": "B4VendorExhausted02Line",
+"en": "Well... I guess there's nothing left, friend. I think you'll put these items to good use."
+},
+{
+"id": 696,
+"ns": "ST_GDC_Dialogues",
+"key": "B4VendorFirstEncounterLine",
+"en": "Stranger, you are the only one that is adventuring out there who is not dead. I have items to sell. Take a look."
+},
+{
+"id": 697,
+"ns": "ST_GDC_Dialogues",
+"key": "B9VendorExhausted01Line",
+"en": "I'm not here to entertain you. Are you going to buy or not?"
+},
+{
+"id": 698,
+"ns": "ST_GDC_Dialogues",
+"key": "B9VendorExhausted02Line",
+"en": "I already sold you everything. Why are you still here?"
+},
+{
+"id": 699,
+"ns": "ST_GDC_Dialogues",
+"key": "B9VendorFirstEncounterLine",
+"en": "You're here for my stuff right? Do you want to buy something or not?"
+},
+{
+"id": 700,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithExhausted01Line",
+"en": "Someday I will open my shop again... then I will be able to upgrade this weapon of yours."
+},
+{
+"id": 701,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithExhausted02Line",
+"en": "I guess I perfected your weapons as much as I could. There's nothing else I can do for you."
+},
+{
+"id": 702,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithFirstEncounterLine01",
+"en": "Hello there, traveler. I assume that Okiros told you to find me right? He told that I might know something about your crew mates?"
+},
+{
+"id": 703,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithFirstEncounterLine02",
+"en": "Well... he's right, I do have information about them."
+},
+{
+"id": 704,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithFirstEncounterLine03",
+"en": "There is one on the east after the bridge in the flooded city and one somewhere north of the forbiden forest"
+},
+{
+"id": 705,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithFirstEncounterLine04",
+"en": "The last one was seen in the high peak mountains, to access it you need to use the Gondola west of here."
+},
+{
+"id": 706,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithFirstEncounterLine05",
+"en": "Finding them will open the Capital gate for you to proceed in your journey."
+},
+{
+"id": 707,
+"ns": "ST_GDC_Dialogues",
+"key": "BlacksmithFirstEncounterLine06",
+"en": "Good luck."
+},
+{
+"id": 708,
+"ns": "ST_GDC_Dialogues",
+"key": "FarrywomanExhaustedLine",
+"en": "Oi... hop on! Want to go somewhere?"
+},
+{
+"id": 709,
+"ns": "ST_GDC_Dialogues",
+"key": "FarrywomanFirstEncounterLine01",
+"en": "Oi, traveler. Ya new around these parts aren't ya?"
+},
+{
+"id": 710,
+"ns": "ST_GDC_Dialogues",
+"key": "FarrywomanFirstEncounterLine02",
+"en": "I've been operating the ferry for a long time, and I can take ya anywhere around the island with it."
+},
+{
+"id": 711,
+"ns": "ST_GDC_Dialogues",
+"key": "FarrywomanFirstEncounterLine03",
+"en": "But I can only go to the ports ya find on foot first. That's the only rule."
+},
+{
+"id": 712,
+"ns": "ST_GDC_Dialogues",
+"key": "FarrywomanFirstEncounterLine04",
+"en": "So... where to now?"
+},
+{
+"id": 713,
+"ns": "ST_GDC_Dialogues",
+"key": "Generic01ExhaustedLine",
+"en": "You look... different than us. I can't say exactly what."
+},
+{
+"id": 714,
+"ns": "ST_GDC_Dialogues",
+"key": "Generic02ExhaustedLine",
+"en": "What ya looking at? Ya have a problem with me?"
+},
+{
+"id": 715,
+"ns": "ST_GDC_Dialogues",
+"key": "Generic03ExhaustedLine",
+"en": "Mind your own business, pirate."
+},
+{
+"id": 716,
+"ns": "ST_GDC_Dialogues",
+"key": "Generic04ExhaustedLine",
+"en": "If you want to buy something, go pester the village vendor."
+},
+{
+"id": 717,
+"ns": "ST_GDC_Dialogues",
+"key": "Generic05ExhaustedLine",
+"en": "I miss the good old days"
+},
+{
+"id": 718,
+"ns": "ST_GDC_Dialogues",
+"key": "Officer01Exhausted02Line",
+"en": "Ye have me gratitude for the save, lad. May the winds be ever in yer favor."
+},
+{
+"id": 719,
+"ns": "ST_GDC_Dialogues",
+"key": "Officer01FirstEncounterALine",
+"en": "Arr, I thought I was goin’ to be shark bait. but now I'm safe and ye are one step ahead to go to the Capital."
+},
+{
+"id": 720,
+"ns": "ST_GDC_Dialogues",
+"key": "Officer02Exhausted02Line",
+"en": "Keep yer eyes open over there."
+},
+{
+"id": 721,
+"ns": "ST_GDC_Dialogues",
+"key": "Officer02FirstEncounterALine",
+"en": "Shiver me timbers, ye pulled me out o’ the briny deep, but ye need to find the others to finish opening the gate to the Capital"
+},
+{
+"id": 722,
+"ns": "ST_GDC_Dialogues",
+"key": "Officer03Exhausted02Line",
+"en": "Did ye opened the gate? No? So shove off."
+},
+{
+"id": 723,
+"ns": "ST_GDC_Dialogues",
+"key": "Officer03FirstEncounterALine",
+"en": "Blimey, a Rookie saved me arse! I reckon I should thank ye. But I will only thank ye once ye finish opening the Capital gate."
+},
+{
+"id": 724,
+"ns": "ST_GDC_Dialogues",
+"key": "OfficersExhausted01Line",
+"en": "It’s too risky to linger here, I’m off to the HUB now."
+},
+{
+"id": 725,
+"ns": "ST_GDC_Dialogues",
+"key": "OfficersExhausted03Line",
+"en": "If ye be ready, I say ye set course to the capital to end this once and for all."
+},
+{
+"id": 726,
+"ns": "ST_GDC_Dialogues",
+"key": "OfficersFirstEncounterBLine01",
+"en": "Ye be a true lifesaver, lad."
+},
+{
+"id": 727,
+"ns": "ST_GDC_Dialogues",
+"key": "OfficersFirstEncounterBLine02",
+"en": "Now that ye saved all o' us, ye should set course to the capital. The gate is now open."
+},
+{
+"id": 728,
+"ns": "ST_GDC_Dialogues",
+"key": "OfficersFirstEncounterBLine03",
+"en": "Once ye be there, there will be no turnin' back, so end this. And may fortune favor ye."
+},
+{
+"id": 729,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosExhausted01Line01",
+"en": "Just follow the path, and you will find what you need to roam without getting killed."
+},
+{
+"id": 730,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosExhausted01Line02",
+"en": "I will meet you again once you acquire it"
+},
+{
+"id": 731,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosExhausted02Line01",
+"en": "With the hookshot, you will be able to uncover many more secrets."
+},
+{
+"id": 732,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosExhausted02Line02",
+"en": "Don’t neglect your crewmates. They’ll prove their worth when it matters most."
+},
+{
+"id": 733,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosExhausted03Line01",
+"en": "Good to see you again. I see you are making great use of the hookshot. Don't let me get in your way."
+},
+{
+"id": 734,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterALine01",
+"en": "Hello stranger, It seems you are not an evil being just like any other thing on this Island"
+},
+{
+"id": 735,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterALine02",
+"en": "I see something different in you, hope perhaps?"
+},
+{
+"id": 736,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterALine03",
+"en": "Whatever it is, it won't last long if you don't know how to walk around here"
+},
+{
+"id": 737,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterALine04",
+"en": "There's something you need if you want to reach places you can't go to."
+},
+{
+"id": 738,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterALine05",
+"en": "Just follow the path, and you will find what you need. Farewell."
+},
+{
+"id": 739,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterBLine01",
+"en": "Well done, young buccaneer."
+},
+{
+"id": 740,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterBLine02",
+"en": "In your hands lies the hookshot. Pirates much older than you use it to traverse the harsh terrain across the island."
+},
+{
+"id": 741,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterBLine03",
+"en": "Now that you have it, you should see Yonis... A great Blacksmith from back in the day."
+},
+{
+"id": 742,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterBLine04",
+"en": "He might have information about your fellow crew members."
+},
+{
+"id": 743,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterBLine05",
+"en": "You can find him north of the Grand Plateu center."
+},
+{
+"id": 744,
+"ns": "ST_GDC_Dialogues",
+"key": "OkirosFirstEncounterBLine06",
+"en": "I will be at the HUB once more. Drop by once in a while."
+},
+{
+"id": 745,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesExhausted01Line",
+"en": "Still too early for chit chat. Activate that lever so we can talk."
+},
+{
+"id": 746,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesExhausted02Line",
+"en": "I can sell my goods now... but I suggest you to find me at the HUB after we finish here... can't know when one of does monsters are going to show up."
+},
+{
+"id": 747,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesExhausted03Line",
+"en": "Feel free to take a look at my inventory."
+},
+{
+"id": 748,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesExhausted04Line",
+"en": "That was it, Rookie. You bought every item I had."
+},
+{
+"id": 749,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesFirstEncounterALine01",
+"en": "Is that you, Rookie? Before we catch up, you have to get me get out of here."
+},
+{
+"id": 750,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesFirstEncounterALine02",
+"en": "See the lever close to the clam? Activate it to free me. But listen... you won't be able to destroy the clam's shell, but if you deflect its shot, then it will be vulnerable for attacks."
+},
+{
+"id": 751,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesFirstEncounterALine03",
+"en": "Prove me right and show me you can do this, lad."
+}
+]

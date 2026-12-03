@@ -1,0 +1,392 @@
+[
+{
+"id": 1783,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_01_Line_03",
+"en": "For an eternal being to linger among mortals for this long unsettles the fundamental balance of the universe."
+},
+{
+"id": 1784,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_01_Line_04",
+"en": "Thou bearest my Mark, thus thine essence is intertwined with mine own. The duty of unshackling me falls upon thee."
+},
+{
+"id": 1785,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_01_Line_05",
+"en": "Yet, be wary, for salvation demands sacrifice."
+},
+{
+"id": 1786,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_02_Line_00",
+"en": "Releasing me shall doom the isle, yet time shall be granted for the worthy to escape."
+},
+{
+"id": 1787,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_02_Line_01",
+"en": "Takon stands as the final barrier to salvation."
+},
+{
+"id": 1788,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_03_Line_00",
+"en": "Fear not, Mark Keeper."
+},
+{
+"id": 1789,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_03_Line_01",
+"en": "Though danger lurks ahead, my blessing shall light thy path."
+},
+{
+"id": 1790,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_04_Line_00",
+"en": "The Mark of the Deep grants blessings not to be seized by a mortal, but to be gifted by a deity."
+},
+{
+"id": 1791,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_04_Line_01",
+"en": "Mortal hands, in their hubris, have wielded it unwisely, bringing naught but chaos and despair."
+},
+{
+"id": 1792,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_04_Line_02",
+"en": "Yet, as I descended to reap the myriad souls sacrificed by Takon, his Blood Ritual forcibly entwined our fates."
+},
+{
+"id": 1793,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_04_Line_03",
+"en": "Bound to this realm I remain, for our destinies are now inextricably intertwined."
+},
+{
+"id": 1794,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_04_Line_04",
+"en": "As such it shall remain, until his existence is finally shattered."
+},
+{
+"id": 1795,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_05_Line_00",
+"en": "I blessed the Old Folk when they first worshipped me, bringing prosperity and sovereignty to their dominion."
+},
+{
+"id": 1796,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_05_Line_01",
+"en": "Yet, their pursuit for power birthed selfishness and pride, corrupting hearts and leading to their civilization's downfall."
+},
+{
+"id": 1797,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_05_Line_02",
+"en": "Devout worshippers strayed, forsaking the peace that once defined them."
+},
+{
+"id": 1798,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_05_Line_03",
+"en": "War ravaged their land and fractured the fabric of their society."
+},
+{
+"id": 1799,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_05_Line_04",
+"en": "The people I once blessed crafted their own demise."
+},
+{
+"id": 1800,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_06_Line_00",
+"en": "Those mortals, inherently flawed, proved unworthy of my divine blessings."
+},
+{
+"id": 1801,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_06_Line_01",
+"en": "Consumed by hubris, they forsook their patron god in search of seizing divine power."
+},
+{
+"id": 1802,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_06_Line_02",
+"en": "Yet thee, Marcus Ramsey, who gained thy powers unwittingly, stands apart from them."
+},
+{
+"id": 1803,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_06_Line_03",
+"en": "With each step thou takest upon destiny's path, my respect for thee deepens."
+},
+{
+"id": 1804,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_07_Line_00",
+"en": "Above all else, do thy duty as a Mark Keeper. End what should not be in the first place."
+},
+{
+"id": 1805,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_00_Line_00",
+"en": "I wager you were navigating the vast seas when your vessel sank..."
+},
+{
+"id": 1806,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_00_Line_01",
+"en": "You're not the first, and surely not the last, to get stranded in this accursed island."
+},
+{
+"id": 1807,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_00_Line_02",
+"en": "Given you've proven able to decipher this Stone Tablet, allow me to assist."
+},
+{
+"id": 1808,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_00_Line_03",
+"en": "A handful of pirates, much like you, landed not far from here, at the Ancient Crossroads."
+},
+{
+"id": 1809,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_00_Line_04",
+"en": "But temper your expectations. When small folks arrive on this island, it's rare they land at the same location."
+},
+{
+"id": 1810,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_01_Line_00",
+"en": "Ah, indeed... I bear the likeness of a fish now..."
+},
+{
+"id": 1811,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_01_Line_01",
+"en": "But once, I was much different."
+},
+{
+"id": 1812,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_01_Line_02",
+"en": "The exact moment of my transformation eludes me, lost in the passage of time."
+},
+{
+"id": 1813,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_01_Line_03",
+"en": "But one certainty remains... the grip of this vile corruption."
+},
+{
+"id": 1814,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_01_Line_04",
+"en": "It lingers in the very air we breathe."
+},
+{
+"id": 1815,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_01_Line_05",
+"en": "Fear not. In time, all here take on a form like mine."
+},
+{
+"id": 1816,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_02_Line_00",
+"en": "Ah, what to cook today... perhaps a hearty mushroom soup?"
+},
+{
+"id": 1817,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_02_Line_01",
+"en": "Blast it. I've forgotten the rosemary again."
+},
+{
+"id": 1818,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_02_Line_02",
+"en": "Still lingering around, are you?"
+},
+{
+"id": 1819,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_02_Line_03",
+"en": "Off with you. There are far more imperative tasks at hand than chatting with an old cook like me."
+},
+{
+"id": 1820,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_03_Line_00",
+"en": "You're an odd one, even by the standards of small folk."
+},
+{
+"id": 1821,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_03_Line_01",
+"en": "You've been here a while now, yet you seem... completely unaffected."
+},
+{
+"id": 1822,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_03_Line_02",
+"en": "No signs of scales or gills, no marks of the island's corruption on your skin..."
+},
+{
+"id": 1823,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_03_Line_03",
+"en": "Hmmm..."
+},
+{
+"id": 1824,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_03_Line_04",
+"en": "Can't recall last time I saw someone not affected by it..."
+},
+{
+"id": 1825,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_04_Line_00",
+"en": "It's a relief to see you without any signs of scales – an anomaly these days."
+},
+{
+"id": 1826,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_04_Line_01",
+"en": "Never in my wildest dreams did I imagine I'd end up like this."
+},
+{
+"id": 1827,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_04_Line_02",
+"en": "Watching those around me being corrupted into vicious creatures ... it's a harrowing sight."
+},
+{
+"id": 1828,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_04_Line_03",
+"en": "I'm afraid all there's left to do is to mourn our beloved island's downfall."
+},
+{
+"id": 1829,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_05_Line_00",
+"en": "The most bothersome of all is how my memory fails me."
+},
+{
+"id": 1830,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_05_Line_01",
+"en": "I wish I could recall how I looked like back then, but those details have slipped away."
+},
+{
+"id": 1831,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_05_Line_02",
+"en": "My mind clings to fragments. Pathways around the island. Cooking recipes. Or..."
+},
+{
+"id": 1832,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_05_Line_03",
+"en": "Oh, dear."
+},
+{
+"id": 1833,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_05_Line_04",
+"en": "Would you care for some fish stew? I wonder if you would find it unpleasant."
+},
+{
+"id": 1834,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_06_Line_00",
+"en": "Let me think... What do small folk like to eat?"
+},
+{
+"id": 1835,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_07_Line_00",
+"en": "Ah, there you are, pirate! It's a relief to see you're still among the living."
+},
+{
+"id": 1836,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_07_Line_01",
+"en": "This island hasn't claimed you yet. You've proven to be more than just a reader of ancient stone tablets."
+},
+{
+"id": 1837,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_07_Line_02",
+"en": "I find myself in a bit of a bind. If you have a moment, could you meet me at the Flooded Ruins?"
+},
+{
+"id": 1838,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_07_Line_03",
+"en": "You might be the very person I need."
+},
+{
+"id": 1839,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_08_Line_00",
+"en": "How to get to the Flooded Ruins, you ask?"
+},
+{
+"id": 1840,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_08_Line_01",
+"en": "Oh, right! I guess that is something I should've told you earlier."
+},
+{
+"id": 1841,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_08_Line_02",
+"en": "You can go straight from where we are, Rookie. Just ride the gondola on the right."
+},
+{
+"id": 1842,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_08_Line_03",
+"en": "It's quite straightforward. You will soon understand what this is all about."
+},
+{
+"id": 1843,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_09_Line_00",
+"en": "Don't worry, I'll tell you all about it once you reach the Flooded Ruins."
+},
+{
+"id": 1844,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_00",
+"en": "Hello, Rookie. Sorry for the mystery, I didn't mean to come across as fishy..."
+},
+{
+"id": 1845,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_01",
+"en": "There's a delicate matter I need your help with."
+},
+{
+"id": 1846,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_02",
+"en": "Something of an ironic situation, you see. Because I now bear the likeness of a fish."
+},
+{
+"id": 1847,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_03",
+"en": "I... I can't swim, Rookie."
+}
+]

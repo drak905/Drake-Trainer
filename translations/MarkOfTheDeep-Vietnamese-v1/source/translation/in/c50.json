@@ -1,0 +1,140 @@
+[
+{
+"id": 2922,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeeds6Trinkets",
+"en": "Available once you have 6 trinkets."
+},
+{
+"id": 2923,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeeds9Trinkets",
+"en": "Available once you have 9 trinkets."
+},
+{
+"id": 2924,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeedsExtraPotion",
+"en": "Available once the other Extra Potion is bought."
+},
+{
+"id": 2925,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeedsStrongAttack",
+"en": "Available once the Strong Attack is unlocked."
+},
+{
+"id": 2926,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeedsWeaponPart",
+"en": "Available once the other Weapon Part is bought."
+},
+{
+"id": 2927,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningOtherHPBought",
+"en": "Available once the other Leviathan's Blood fragment is bought"
+},
+{
+"id": 2928,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningOtherSPBought",
+"en": "Available once the other Soul Gem fragment is bought"
+},
+{
+"id": 2929,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WeddingRingAcquired",
+"en": "Wedding Ring Acquired"
+},
+{
+"id": 2930,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Binding_A",
+"en": "• Rookie now becomes invulnerable when using the Mark of the Binding."
+},
+{
+"id": 2931,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Binding_B",
+"en": "• The Mark of the Binding now deals more damage."
+},
+{
+"id": 2932,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Essence_AB",
+"en": "• Rookie now damages enemies when rolling through them"
+},
+{
+"id": 2933,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Flow_A",
+"en": "• Rookie now can charge the Mark of the Flow faster"
+},
+{
+"id": 2934,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Flow_B",
+"en": "• Mark of the Flow now deals more damage"
+},
+{
+"id": 2935,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Rift_A",
+"en": "• The Mark of the Rift now has a bigger area of effect"
+},
+{
+"id": 2936,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_Rift_B",
+"en": "• The Mark of the Rift now deals more damage"
+},
+{
+"id": 2937,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_StrongAttack_A",
+"en": "• The Strong Attack cannot be interrupted."
+},
+{
+"id": 2938,
+"ns": "ST_UI_HUD",
+"key": "UpgradeBulletpoints_StrongAttack_B",
+"en": "• The Strong Attack now deals more damage"
+},
+{
+"id": 2939,
+"ns": "ST_UI_HUD",
+"key": "UpgradeTitle_Binding",
+"en": "Greater Mark of the Binding"
+},
+{
+"id": 2940,
+"ns": "ST_UI_HUD",
+"key": "UpgradeTitle_Essence",
+"en": "Greater Mark of the Essence"
+},
+{
+"id": 2941,
+"ns": "ST_UI_HUD",
+"key": "UpgradeTitle_Flow",
+"en": "Greater Mark of the Flow"
+},
+{
+"id": 2942,
+"ns": "ST_UI_HUD",
+"key": "UpgradeTitle_Rift",
+"en": "Greater Mark of the Rift"
+},
+{
+"id": 2943,
+"ns": "ST_UI_HUD",
+"key": "UpgradeTitle_StrongAttack",
+"en": "Upgraded Strong Attack"
+},
+{
+"id": 2944,
+"ns": "ST_UI_HUD",
+"key": "Warning_NotEnoughGold",
+"en": "You don't have enough gold"
+}
+]

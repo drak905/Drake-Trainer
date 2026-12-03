@@ -1,0 +1,368 @@
+[
+{
+"id": 1027,
+"ns": "ST_Journals_OldFolks",
+"key": "SectionDescription_CultOfTheDeep",
+"en": "The Cultists, also known as the members of the Cult of the Deep, were followers of Takon. They instigated the Old Folk Civil War, destroying sacred shrines and unleashing chaos upon the island. Resorting to ruthless tactics, they enforced their dominance, leaving a trail of devastation in their wake as they sought to fulfill their leader's insatiable lust for power."
+},
+{
+"id": 1028,
+"ns": "ST_Journals_OldFolks",
+"key": "SectionDescription_TheOpposition",
+"en": "The members of the Opposition were Old Folk who fought against the Cult of the Deep. Led by their leader, Faidon Tolakus, they battled for their lives and legacy as Leviathan worshippers."
+},
+{
+"id": 1029,
+"ns": "ST_Journals_OldFolks",
+"key": "SectionTitle_Commoners",
+"en": "Civilians"
+},
+{
+"id": 1030,
+"ns": "ST_Journals_OldFolks",
+"key": "SectionTitle_CultOfTheDeep",
+"en": "The Cult of the Deep"
+},
+{
+"id": 1031,
+"ns": "ST_Journals_OldFolks",
+"key": "SectionTitle_TheOpposition",
+"en": "The Opposition"
+},
+{
+"id": 1032,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_AbyssalClam",
+"en": "Under the Abyssal Corruption, once peaceful island clams turned hostile, gaining new abilities that endanger inhabitants. Some can shoot fire, others bite, and some even float, united by a newfound bloodthirst."
+},
+{
+"id": 1033,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_AbyssalCrabs",
+"en": "The Abyssal Corruption had a profound impact on the island's wildlife, turning corpses into undead and people into fish-like creatures. On top of all that, the corruption also transformed sea life into menacing beasts. As a result, all the crabs on the island became hostile, with some exhibiting newfound abilities previously unseen in their species."
+},
+{
+"id": 1034,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_AbyssalJellyFishes",
+"en": "The Abyssal Corruption brought several changes to the island's underwater creatures. Once harmless jellyfish, reliant on water to survive, have evolved under its influence, gaining the ability to traverse land by crawling and floating. Now, they exhibit aggression and wield newfound abilities, posing a threat beyond the sea."
+},
+{
+"id": 1035,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_JellyfishBigMama",
+"en": "Jellyfish Big Mama epitomizes the malevolent traits of the other abyssal jellyfish that infest the island, serving as a haunting reminder of the Abyssal Corruption's darkest manifestations. This immense creature wields the power to summon other abyssal jellyfish, employing them to dominate any who dare to oppose it."
+},
+{
+"id": 1036,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_KingCrab",
+"en": "The King Crab stands as a grim testament to the most sinister effects of Abyssal Corruption. Transformed into a monstrous beast, it possesses enhanced size and deadly abilities. Additionally, it wields the power to summon other abyssal crabs, using them to dominate its prey."
+},
+{
+"id": 1037,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_Mushrooms",
+"en": "Under the influence of the Abyssal Corruption, the fungi on the island underwent a huge transformation. Harmless mushrooms gained lethal abilities, becoming capable of releasing poison, attacking trespassers, and chasing away anyone who ventures too close to them."
+},
+{
+"id": 1038,
+"ns": "ST_Journals_WildLife",
+"key": "EntryDescription_Plants",
+"en": "The Abyssal Corruption altered the island's flora, with some plants remaining decorative while others gained consciousness and deadly abilities. These aggressive specimens can bite, shoot poison, and pose a threat to anyone who approaches their surroundings."
+},
+{
+"id": 1039,
+"ns": "ST_Journals_WildLife",
+"key": "EntryTitle_AbyssalClam",
+"en": "Abyssal Clam"
+},
+{
+"id": 1040,
+"ns": "ST_Journals_WildLife",
+"key": "EntryTitle_AbyssalCrabs",
+"en": "Abyssal Crabs"
+},
+{
+"id": 1041,
+"ns": "ST_Journals_WildLife",
+"key": "EntryTitle_AbyssalJellyfishes",
+"en": "Abyssal JellyFishes"
+},
+{
+"id": 1042,
+"ns": "ST_Journals_WildLife",
+"key": "EntryTitle_JellyfishBigMama",
+"en": "JellyFish Big Mama"
+},
+{
+"id": 1043,
+"ns": "ST_Journals_WildLife",
+"key": "EntryTitle_Mushrooms",
+"en": "Mushrooms"
+},
+{
+"id": 1044,
+"ns": "ST_Journals_WildLife",
+"key": "EntryTitle_Plants",
+"en": "Plants"
+},
+{
+"id": 1045,
+"ns": "ST_Journals_WildLife",
+"key": "SectionTitle_Clam",
+"en": "Clam"
+},
+{
+"id": 1046,
+"ns": "ST_Journals_WildLife",
+"key": "SectionTitle_Crabs",
+"en": "Crabs"
+},
+{
+"id": 1047,
+"ns": "ST_Journals_WildLife",
+"key": "SectionTitle_Jellyfish",
+"en": "Jellyfish"
+},
+{
+"id": 1048,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_00_Line_00",
+"en": "Thank you for the help, Rookie! May the seas bless you forever."
+},
+{
+"id": 1049,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_01_Line_00",
+"en": "So, Kenton met his fate..."
+},
+{
+"id": 1050,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_01_Line_01",
+"en": "Aye, the sea has its way of balancin' the scales."
+},
+{
+"id": 1051,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_02_Line_00",
+"en": "Such bleak misfortune..."
+},
+{
+"id": 1052,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_02_Line_01",
+"en": "At least the tides can't turn any more foul... can they?"
+},
+{
+"id": 1053,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_03_Line_00",
+"en": "See you at the Ancient Crossroads, Rookie."
+},
+{
+"id": 1054,
+"ns": "ST_NPC_AngryMermaid",
+"key": "AMSailors_Dialogue_03_Line_01",
+"en": "Now don't die to these nasty things, you hear?"
+},
+{
+"id": 1055,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_00_Line_00",
+"en": "Rookie! By the stars, you're alive."
+},
+{
+"id": 1056,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_00_Line_01",
+"en": "I need your help to get out of this cage."
+},
+{
+"id": 1057,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_00_Line_02",
+"en": "Manfred went down that archway path."
+},
+{
+"id": 1058,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_00_Line_03",
+"en": "He was being chased by members of our crew!"
+},
+{
+"id": 1059,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_00_Line_04",
+"en": "Or what was left of them..."
+},
+{
+"id": 1060,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_01_Line_00",
+"en": "Go now, Rookie!"
+},
+{
+"id": 1061,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_01_Line_01",
+"en": "Not much I can do while I'm in this cage."
+},
+{
+"id": 1062,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_00",
+"en": "Thanks to you, I'm out of that bind. I am in your debt, Rookie."
+},
+{
+"id": 1063,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_01",
+"en": "This is no bad dream... It's all too real."
+},
+{
+"id": 1064,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_02",
+"en": "I had a bad feeling about this voyage since we first set sail."
+},
+{
+"id": 1065,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_03",
+"en": "I tried to warn Captain James. There was some faint uneasiness to the sea."
+},
+{
+"id": 1066,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_04",
+"en": "He wouldn't listen. Insisted we would be safe. How wrong he was..."
+},
+{
+"id": 1067,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_05",
+"en": "Blackeye is safe from this madness?"
+},
+{
+"id": 1068,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_02_Line_06",
+"en": "Aye, I'll make my way where he is. Just need a moment to collect myself."
+},
+{
+"id": 1069,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_03_Line_00",
+"en": "When we woke up on this island, there was only myself and two others alive."
+},
+{
+"id": 1070,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_03_Line_01",
+"en": "Suddenly, the skeletons of the dead began to walk again. Undead monstrosities!"
+},
+{
+"id": 1071,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_03_Line_02",
+"en": "I locked myself in a cage for protection. Janus ran for it, but Manfred... he wasn't so lucky."
+},
+{
+"id": 1072,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_03_Line_03",
+"en": "Killed by the swords of his crewmates."
+},
+{
+"id": 1073,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_03_Line_04",
+"en": "I see you found Manfred's Flintlock."
+},
+{
+"id": 1074,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_03_Line_05",
+"en": "His most prized treasure. It's in good hands now."
+},
+{
+"id": 1075,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_04_Line_00",
+"en": "What kind of twisted fate has brought us to this foul place?"
+},
+{
+"id": 1076,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_04_Line_01",
+"en": "I can feel it, Rookie, something's happening inside me..."
+},
+{
+"id": 1077,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_04_Line_02",
+"en": "You've also seen it, aye? Fish who walk as men!"
+},
+{
+"id": 1078,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_04_Line_03",
+"en": "What sort of hex has taken hold of our crew?"
+},
+{
+"id": 1079,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_04_Line_04",
+"en": "Is this dreadful island where the Angry Mermaid crew meets its fate?"
+},
+{
+"id": 1080,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_05_Line_00",
+"en": "As the ship's navigator, I affirm. This island is in no map."
+},
+{
+"id": 1081,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_05_Line_01",
+"en": "It's as if an island sprung out of the open waters the moment we were sailing by."
+},
+{
+"id": 1082,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_05_Line_02",
+"en": "How is that possible?"
+},
+{
+"id": 1083,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_05_Line_03",
+"en": "Can we ever wake from this nightmare?"
+},
+{
+"id": 1084,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_06_Line_00",
+"en": "I'm heading to the Ancient Crossroads and meet with Blackeye."
+},
+{
+"id": 1085,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_06_Line_01",
+"en": "Be sure to check on me once you are there."
+},
+{
+"id": 1086,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_06_Line_02",
+"en": "I might have a thing or two that could help you on your journey."
+},
+{
+"id": 1087,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_07_Line_00",
+"en": "To imagine we would find a haven like this in such a forsaken place."
+}
+]

@@ -1,0 +1,92 @@
+[
+{
+"id": 841,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionOppositionDescription",
+"en": "- They are a rebel group that goes against the Cult of the Deep\n- Their leader is Reverend Faidon\n- They protect the 3 Temple keys and the Great Vulcan\n- The Opposition live in the island in their small village as Abyssal Creatures\n- They are indifferent towards Rookie at the beginning\n- Later in the game, when Rookie opens the gate of the Great Vulcan, the Opposition will become hostile"
+},
+{
+"id": 842,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionOppositionName",
+"en": "Opposition"
+},
+{
+"id": 843,
+"ns": "ST_GDC_MainMenu",
+"key": "FaunaAndFloraDescription",
+"en": "- Nature and its animals are also affected by abyssal corruption\n- The corruption give life to plants and turns creatures into beasts\n- All fauna and flora affected by corruption becomes aggressive and hostile"
+},
+{
+"id": 844,
+"ns": "ST_GDC_MainMenu",
+"key": "GameWorldIslandButton",
+"en": "The Island"
+},
+{
+"id": 845,
+"ns": "ST_GDC_MainMenu",
+"key": "LoreAbyssalCorruptionButton",
+"en": "Abyssal Corruption"
+},
+{
+"id": 846,
+"ns": "ST_GDC_MainMenu",
+"key": "LoreLeviathanAndMarkOfTheDeepButton",
+"en": "Leviathan and the Mark of the Deep"
+},
+{
+"id": 847,
+"ns": "ST_GDC_MainMenu",
+"key": "LoreOldFolksStoryButton",
+"en": "Old Folks Story"
+},
+{
+"id": 848,
+"ns": "ST_GDC_MainMenu",
+"key": "LorePirateCrewButton",
+"en": "Pirate Crew Story"
+},
+{
+"id": 849,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuDisclaimerDescription",
+"en": "Welcome to Mark of the Deep - Pre-Alpha Demo\n\nThis Demo serves as a representation of our pre-alpha development phase, and is specifically organized to replicate the final experience inside a small gameplay loop, with up to 2 hours of gameplay.\n\nOur primary focus is to give an immersive gameplay experience for the players. This is demonstrated through the game's core loop which feratures a fast-paced souls-lite combat, and metroidvania-like exploration and progression.\n\nIt is important to note that the development of the game is still ongoing and, as such, additional content will be added along with polished version of the existing content.\n\nWe hope that you find the Pre-Alpha Demo enjoyable and we welcome feedback that you may have refarding the game.\n"
+},
+{
+"id": 850,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuGameName",
+"en": "Mark of the Deep"
+},
+{
+"id": 851,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuOverViewDescription",
+"en": "Mark of the Deep is a story-rich action adventure game where the player controls Markus “Rookie” Ramsey, a rookie pirate, exploring the mysteries of a cursed island in order to find the lost pirate crew, lift the island’s curse and leave."
+},
+{
+"id": 852,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuPlayBiome1AreasButton",
+"en": "Play Game"
+},
+{
+"id": 853,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuPlayButton",
+"en": "Play Demo"
+},
+{
+"id": 854,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuStoryDescription",
+"en": "A pirate ship wrecked in a mystic and cursed island, till then known only by myths n’ tales. Rookie face all perils to find his lost crew. However, by exploring the eerie biomes and \nfighting abyssal monsters, he will learn that the Island was cursed centuries ago, when the cultist leader of the Old Folks, the native inhabitants of the island, imprisoned the Leviathan in the pursuit of Immortality.\n\nMark of the Deep is inspired by both Hollow Knight and Death's Door as it has strong elements of metroidvanias, with a rich world and is an isometric action adventure game filled with different abilities and mechanics."
+},
+{
+"id": 855,
+"ns": "ST_GDC_MainMenu",
+"key": "MenuStoryName",
+"en": "Story Summary"
+}
+]

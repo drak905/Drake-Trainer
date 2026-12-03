@@ -1,0 +1,410 @@
+[
+{
+"id": 1300,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_08_Line_03",
+"en": "I hope you don't mind me asking for another favor."
+},
+{
+"id": 1301,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_08_Line_04",
+"en": "Patches, my brother, he needs to be saved from this curse."
+},
+{
+"id": 1302,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_08_Line_05",
+"en": "Please, find him. He deserves freedom more than anyone."
+},
+{
+"id": 1303,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_09_Line_00",
+"en": "It is unbearable to think about what Patches is facing out there, alone."
+},
+{
+"id": 1304,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_09_Line_01",
+"en": "Please, Rookie. Bring him back in one piece."
+},
+{
+"id": 1305,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_00",
+"en": "I can see what those Houfeng pirates meant when they say they wouldn't suffer from the curse at the Haven."
+},
+{
+"id": 1306,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_01",
+"en": "Blackeye seems to be struggling..."
+},
+{
+"id": 1307,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_02",
+"en": "I overheard some Houfeng sailors talking about the waterfall warding off the corruption."
+},
+{
+"id": 1308,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_03",
+"en": "I didn't quite grasp what they meant with it."
+},
+{
+"id": 1309,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_04",
+"en": "In that cage, I really felt like it was the end for me."
+},
+{
+"id": 1310,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_05",
+"en": "Don't let the others know terrified I was, okay?"
+},
+{
+"id": 1311,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_10_Line_06",
+"en": "After all, my moniker is Cutthroat."
+},
+{
+"id": 1312,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_11_Line_00",
+"en": "Oh, Rookie!"
+},
+{
+"id": 1313,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_11_Line_01",
+"en": "I'm at a loss for words. Outstanding job, Rookie."
+},
+{
+"id": 1314,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_11_Line_02",
+"en": "The thought of what Patches must have endured alone... it's haunting."
+},
+{
+"id": 1315,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_11_Line_03",
+"en": "I am happy to be part of the same crew as you."
+},
+{
+"id": 1316,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_12_Line_00",
+"en": "Thank you, Rookie."
+},
+{
+"id": 1317,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_12_Line_01",
+"en": "The dedication you've shown to our crew, to Patches and me... it's something we'll never forget."
+},
+{
+"id": 1318,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_13_Line_00",
+"en": "Thank you for rescuing me, Rookie."
+},
+{
+"id": 1319,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_13_Line_01",
+"en": "I have to ask, though... Where is Patches?"
+},
+{
+"id": 1320,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_13_Line_02",
+"en": "Blackeye mentioned he was here, but I don't see him..."
+},
+{
+"id": 1321,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_13_Line_03",
+"en": "He left? To find me?"
+},
+{
+"id": 1322,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_13_Line_04",
+"en": "Oh no... what if he..."
+},
+{
+"id": 1323,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_14_Line_01",
+"en": "I'm filled with dread thinking about what might have happened to him... This is a cruel twist of fate."
+},
+{
+"id": 1324,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_15_Line_00",
+"en": "Patches... turned into a monster?"
+},
+{
+"id": 1325,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_15_Line_01",
+"en": "Wait... I can't breathe... How am I supposed to keep going now?"
+},
+{
+"id": 1326,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_15_Line_02",
+"en": "He went out there for me... and became a beast..."
+},
+{
+"id": 1327,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_15_Line_04",
+"en": "The pain is unbearable. A nightmare I can't wake up from..."
+},
+{
+"id": 1328,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_15_Line_05",
+"en": "No..."
+},
+{
+"id": 1329,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_16_Line_01",
+"en": "Please, just leave me alone..."
+},
+{
+"id": 1330,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_00",
+"en": "Captain Sulen kept me in a cage to bring an obscene amount of wealth to her crew!?"
+},
+{
+"id": 1331,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_01",
+"en": "They were living in the safest spot in the whole damn island! Why would she value being rich in such circumstances?"
+},
+{
+"id": 1332,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_02",
+"en": "Such vile, despicable greed!"
+},
+{
+"id": 1333,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_03",
+"en": "I guess I'm failing to see it because I was the one at the end of the rope... perhaps we wouldn't have done it so differently..."
+},
+{
+"id": 1334,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_04",
+"en": "It's a strange thought, Rookie, but for the first time, I've pondered life beyond piracy."
+},
+{
+"id": 1335,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_05",
+"en": "Nonsense..."
+},
+{
+"id": 1336,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_06",
+"en": "Aye, she was doing her duty as a captain. Taking care of her crew."
+},
+{
+"id": 1337,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_17_Line_07",
+"en": "Time to go back to our own. Let's head back to camp, shall we?"
+},
+{
+"id": 1338,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_18_Line_00",
+"en": "Finally free, and now I can actually appreciate this view. But, that waterfall's roar... it's still haunting me."
+},
+{
+"id": 1339,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_18_Line_01",
+"en": "It was like a constant reminder of being trapped in a cage."
+},
+{
+"id": 1340,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_18_Line_02",
+"en": "I overheard some sailors saying this waterfall is what's keeping the corruption at bay."
+},
+{
+"id": 1341,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_18_Line_03",
+"en": "I find it hard to believe, but... Who knows for sure?"
+},
+{
+"id": 1342,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_18_Line_04",
+"en": "Truth or not, I'd much rather be with Blackeye and the crew at the Ancient Crossroads, skin or scales."
+},
+{
+"id": 1343,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_00",
+"en": "It's baffling, truly... I've delved into countless languages, deciphered myriad ideograms..."
+},
+{
+"id": 1344,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_01",
+"en": "But the inscriptions on these stones? They elude me entirely..."
+},
+{
+"id": 1345,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_02",
+"en": "Ah, Rookie! You've arrived just in time."
+},
+{
+"id": 1346,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_03",
+"en": "Hold on... You can actually read these?"
+},
+{
+"id": 1347,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_04",
+"en": "Incredible! Rookie, this island is a trove of hidden knowledge, and these tablets are the keys."
+},
+{
+"id": 1348,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_05",
+"en": "Listen, lad. The duty of traversing this land and uncovering the secrets they hold has fallen on you."
+},
+{
+"id": 1349,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_06",
+"en": "For the sake of History itself. The potential for discovery here is immense..."
+},
+{
+"id": 1350,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_07",
+"en": "Blackeye and more of our crew in a camp?"
+},
+{
+"id": 1351,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_00_Line_08",
+"en": "Aye, I'll be heading there. But, by the Siren, please take this duty seriously..."
+},
+{
+"id": 1352,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_01_Line_00",
+"en": "As soon as I opened my eyes, I knew I'd heard stories about this place somewhere."
+},
+{
+"id": 1353,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_01_Line_01",
+"en": "I was as certain as the tide meets the shore."
+},
+{
+"id": 1354,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_01_Line_02",
+"en": "I heard of the missing island with the giant fish-folk..."
+},
+{
+"id": 1355,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_01_Line_03",
+"en": "I gotta say I've always wanted to see it personally..."
+},
+{
+"id": 1356,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_01_Line_04",
+"en": "But I've been trying to decipher these symbols for so long..."
+},
+{
+"id": 1357,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_01_Line_05",
+"en": "When I noticed scales popping up on my skin... I was afraid I was a goner..."
+},
+{
+"id": 1358,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_02_Line_00",
+"en": "I'm sure there are lots for me to discover at the Ancient Crossroads."
+},
+{
+"id": 1359,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_02_Line_01",
+"en": "I will see you again soon, Rookie."
+},
+{
+"id": 1360,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_00",
+"en": "We are truly in a terrible situation, ain't we? Makes one think about the golden days of the Angry Mermaid."
+},
+{
+"id": 1361,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_01",
+"en": "Do you recall that ballad we used to sing when you first joined our ranks?"
+},
+{
+"id": 1362,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_02",
+"en": "The tune and lyrics escape me now. Only fragments still linger in my memory."
+},
+{
+"id": 1363,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_03",
+"en": "That song, it wasn't just a melody. It was our anchor in stormy seas, a beacon in the darkest of times."
+},
+{
+"id": 1364,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_04",
+"en": "I believe that song still holds the power to kindle hope in our hearts."
+},
+{
+"id": 1365,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_05",
+"en": "If we could just piece it together again... would you seek out other sailors, see how much they remember?"
+},
+{
+"id": 1366,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_06",
+"en": "Each verse and each note remembered could help us rebuild the song."
+},
+{
+"id": 1367,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_03_Line_07",
+"en": "Should you succeed in piecing it all together, return to me. Together we'll revive the siren's melody and lift our spirits to the sky."
+}
+]

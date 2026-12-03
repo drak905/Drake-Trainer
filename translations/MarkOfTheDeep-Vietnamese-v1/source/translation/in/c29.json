@@ -1,0 +1,374 @@
+[
+{
+"id": 1572,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_14_Line_00",
+"en": "Don't drop dead on the way, Rookie."
+},
+{
+"id": 1573,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_14_Line_01",
+"en": "We've already lost a Captain on this island."
+},
+{
+"id": 1574,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_15_Line_00",
+"en": "Be as bold and brave as your old man."
+},
+{
+"id": 1575,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_15_Line_01",
+"en": "Just don't treat your crew as cannon fodder. Don't make the same mistakes of that blasted man."
+},
+{
+"id": 1576,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_16_Line_00",
+"en": "All sold out, sweetie. No more treasures in me chest. Save some gold now, aye?"
+},
+{
+"id": 1577,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_00_Line_00",
+"en": "Rookie! You're in great shape. It's a relief to see a familiar face in this dreaded place."
+},
+{
+"id": 1578,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_00_Line_01",
+"en": "I've been wondering where other survivors might be. This island makes me full of despair."
+},
+{
+"id": 1579,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_00_Line_02",
+"en": "I've been humming that old sea shanty we used to sing when we were down. It always lifted our spirits, remember?"
+},
+{
+"id": 1580,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_00_Line_03",
+"en": "But blast it, the words are slipping away from me. I'm betting others from our crew might recall a line or two..."
+},
+{
+"id": 1581,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_01_Line_00",
+"en": "Hmm... Hmm... Hmmmm...I'm trying to piece together our old shanty, to bring some cheer to this dreary place."
+},
+{
+"id": 1582,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_01_Line_01",
+"en": "I've got bits and pieces, but it's like trying to catch fish with me bare hands. Maybe some of the crew at your camp can fill in the gaps?"
+},
+{
+"id": 1583,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_02_Line_00",
+"en": "Once more, thanks for the rescue. I owe you one, mate. Hmm.. hmmm... "
+},
+{
+"id": 1584,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_03_Line_00",
+"en": "Rookie! You're in great shape. It's a relief to see a familiar face in this dreaded place. "
+},
+{
+"id": 1585,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_03_Line_01",
+"en": "I've been wondering where other survivors might be. This island makes me full of despair. "
+},
+{
+"id": 1586,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_03_Line_02",
+"en": "I've been humming that old sea shanty we used to sing when we were down. It always lifted our spirits, remember? "
+},
+{
+"id": 1587,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_03_Line_03",
+"en": "But blast it, the words are slipping away from me. I'm betting others from our crew might recall a line or two... "
+},
+{
+"id": 1588,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_04_Line_00",
+"en": "Hmm... Hmm... Hmmmm...I'm trying to piece together our old shanty, to bring some cheer to this dreary place. "
+},
+{
+"id": 1589,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_04_Line_01",
+"en": "I've got bits and pieces, but it's like trying to catch fish with me bare hands. Maybe some of the crew at your camp can fill in the gaps? "
+},
+{
+"id": 1590,
+"ns": "ST_NPC_AngryMermaid",
+"key": "ShantySailors_Dialogue_05_Line_00",
+"en": "Once more, thanks for the rescue. I owe you one, mate. Hmm.. hmmm..."
+},
+{
+"id": 1591,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Stubbs_Dialogue_00_Line_00",
+"en": "Blimey... Should've kept a closer watch on Kenton."
+},
+{
+"id": 1592,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Stubbs_Dialogue_00_Line_01",
+"en": "Now we're doomed to waste away in this wretched cage."
+},
+{
+"id": 1593,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Stubbs_Dialogue_02_Line_00",
+"en": "Ahoy, mate! Thanks again for the rescue. I owe you one!"
+},
+{
+"id": 1594,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_00_Line_00",
+"en": "Another lost traveler? It's been quite a while since I saw one of them glow."
+},
+{
+"id": 1595,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_00_Line_01",
+"en": "We call them 'shrines'. You'll find them scattered throughout the island."
+},
+{
+"id": 1596,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_00_Line_02",
+"en": "Me? The other Old Folk call me Eurydara."
+},
+{
+"id": 1597,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_00_Line_03",
+"en": "I see you are brimming with questions. I might be able to satisfy your curiosity a bit."
+},
+{
+"id": 1598,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_01_Line_00",
+"en": "These are ancient relics, older than the Old Folk, from a time long forgotten."
+},
+{
+"id": 1599,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_01_Line_01",
+"en": "They used to grant protection to those surrounding them."
+},
+{
+"id": 1600,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_01_Line_02",
+"en": "Now they sit collecting mould. Wet rocks from a bygone era."
+},
+{
+"id": 1601,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_01_Line_03",
+"en": "Yet, one of them shines bright... You've awakened their power."
+},
+{
+"id": 1602,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_02_Line_00",
+"en": "The Western Ruins was once magnificent."
+},
+{
+"id": 1603,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_02_Line_01",
+"en": "The Mark Keepers used them as a gateway to reach the Tidal Stronghold."
+},
+{
+"id": 1604,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_02_Line_02",
+"en": "The civil war brought chaos, and the cultists attempted to seize control."
+},
+{
+"id": 1605,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_02_Line_03",
+"en": "The gates of the Tidal Stronghold remain closed to this day."
+},
+{
+"id": 1606,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_02_Line_04",
+"en": "I'm glad Stygianos' sacrifice was not in vain."
+},
+{
+"id": 1607,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_03_Line_00",
+"en": "The Tidal Stronghold is an ancient fortress."
+},
+{
+"id": 1608,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_03_Line_01",
+"en": "Built by Mark Keepers well before the rise of Cult of the Deep."
+},
+{
+"id": 1609,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_03_Line_02",
+"en": "Its purpose was to safeguard the Abyssal Woods. It was sealed by the Mark Keepers, during the Civil War."
+},
+{
+"id": 1610,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_03_Line_03",
+"en": "To reopen it, one must search within the Western Ruins."
+},
+{
+"id": 1611,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_04_Line_00",
+"en": "Still here? I will linger a while more, don't mind me."
+},
+{
+"id": 1612,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_04_Line_01",
+"en": "You seem eager to explore this cursed place. Just make sure you live up to the task. Don't break my heart."
+},
+{
+"id": 1613,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_05_Line_00",
+"en": "Ah. It has been some time."
+},
+{
+"id": 1614,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_05_Line_01",
+"en": "I must admit, I half expected the curse to have claimed you by now. It's a pleasant surprise to see you still around."
+},
+{
+"id": 1615,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_05_Line_02",
+"en": "Your mind must be teeming with questions about your recent experiences."
+},
+{
+"id": 1616,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_05_Line_03",
+"en": "Let me share what wisdom I can."
+},
+{
+"id": 1617,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_06_Line_00",
+"en": "The Tidal Stronghold is an old probing grounds built by the Mark Keepers of old."
+},
+{
+"id": 1618,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_06_Line_01",
+"en": "For the uninvited, passing through it was the only way to reach the Abyssal Woods."
+},
+{
+"id": 1619,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_06_Line_02",
+"en": "Remarkably, its gates have opened once more after a countless number of years."
+},
+{
+"id": 1620,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_06_Line_03",
+"en": "Even though a long time has passed, I know that its defenses still hold. Only a fool would dare to go through it."
+},
+{
+"id": 1621,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_06_Line_04",
+"en": "You are new here. Tread carefully, or you will get yourself killed."
+},
+{
+"id": 1622,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_07_Line_00",
+"en": "This island shows no mercy to the living, and neither to the dead."
+},
+{
+"id": 1623,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_07_Line_01",
+"en": "Rest is a luxury often denied here."
+},
+{
+"id": 1624,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_07_Line_02",
+"en": "Beware of the undead. Some might have been allies once, but now, they're driven by a mindless hunger."
+},
+{
+"id": 1625,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_07_Line_03",
+"en": "Only those with extraordinary resolve can remain sane after turning into undead."
+},
+{
+"id": 1626,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_08_Line_00",
+"en": "Well... If I were to tell you every secret of this island, we would be here for an eternity."
+},
+{
+"id": 1627,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_08_Line_01",
+"en": "There's much more for you to discover out there."
+},
+{
+"id": 1628,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_09_Line_00",
+"en": "Go on, now. Make good use of the knowledge I've shared. Don't let my time spent on you be wasted."
+},
+{
+"id": 1629,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_10_Line_00",
+"en": "Your transformation into a seasoned Mark Keeper is remarkable."
+},
+{
+"id": 1630,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_10_Line_01",
+"en": "I can see the spark in your eyes. We'll need it to dispel the darkness that shrouds this place."
+},
+{
+"id": 1631,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_10_Line_02",
+"en": "You have enlightened many shrines."
+},
+{
+"id": 1632,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_10_Line_03",
+"en": "Perhaps their flow can bless this cursed island once again..."
+},
+{
+"id": 1633,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_10_Line_04",
+"en": "I ask you, Mark Keeper, to rekindle every shrine found on this island."
+}
+]

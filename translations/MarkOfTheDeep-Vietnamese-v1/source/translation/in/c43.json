@@ -1,0 +1,122 @@
+[
+{
+"id": 2437,
+"ns": "ST_Tablets",
+"key": "B4B_CenterTablet",
+"en": "The imposing sight of the Cathedral of the Deep looms over the lands of our old ruins, which can always be accessed via the Gondola at the Ancient Crossroads.\n\nAfter exploring the extent of the ruins, one will find the temple gate closed. Fortunately, there is an alternate route through the Fishing Village. Once past the gate, accessing the Cathedral becomes possible.\n\nAs the cultists rose to power, they submerged the ruins underwater in an attempt to deter opposition from accessing the area. Yet, the water could never prevent the Old Folk from reaching the Cathedral to worship our one true savior, Leviathan.\n\nHidden somewhere within the Cathedral is a key with the power to forever alter the destiny of the island, and there it shall remain concealed.\n\nOur minds may vanish, but never will our reverence."
+},
+{
+"id": 2438,
+"ns": "ST_Tablets",
+"key": "B4B_LeftTablet",
+"en": "The True Vaults are located at the summit of the High Peaks. They were once our safest vaults, a place where we stored our most precious treasures.\n\nWhen the Cultists of the Deep took over, they plundered these treasures, desecrated the True Vaults, and destroyed the main connection to the High Peaks.\n\nHowever, the Cultists were unaware of the ancient road to the High Peaks, the Forgotten Passageway, located on the west side of the Ancient Crossroads.\n\nNow, within the True Vault, a critical secret is held that could change the fate of the entire Old Folk civilization and should remain untouched.\n\nOur minds may vanish, but never will our strength."
+},
+{
+"id": 2439,
+"ns": "ST_Tablets",
+"key": "B4B_RightTablet",
+"en": "Taking in the sight of the Royal Garden leads to the Mausoleum, a sanctuary where we mourn our cherished ones and uphold our heritage.\n\nThe cult spared no effort in attempting to destroy the memories preserved in the Mausoleum. Still, our past shall never be erased.\n\nThe path to get there is clear: one must pass through the Royal Gardens to find the tombstones that pay homage to the departed Old Folk.\n\nAmong the epitaphs and memories, one might discover something that could bring havoc to this land once again, taking our sacrifices for granted.\n\nOur minds may vanish, but never will our honor."
+},
+{
+"id": 2440,
+"ns": "ST_Tablets",
+"key": "B4C_SoulJarWarning",
+"en": "Beware, wanderer, heed this final warning.\n\nThe outcomes of your actions in this chamber may shape the fate of the Old Folk in ways beyond  mortal comprehension. \n\nDo not act recklessly, for our destiny hangs precariously.\n\nAny attempt to tamper with the integrity of the Soul Jar will result in grave consequences."
+},
+{
+"id": 2441,
+"ns": "ST_Tablets",
+"key": "B5A_BloodRitualRecap",
+"en": "The Blood Ritual demanded immense sacrifice, claiming countless lives in its wake.\n\nBut for Takon, the steep toll in blood was trivial as he relentlessly pursued the dark ritual.\n\nWith his newfound power came not only formidable strength but also profound despair, pervasive corruption, and the sinister enthrallment of a god."
+},
+{
+"id": 2442,
+"ns": "ST_Tablets",
+"key": "B5B_MassacreMotive",
+"en": "To ensnare Leviathan, Takon crafted a perverse plan to lure him to our shores.\n\nHe believed that a vast collection of fresh souls would be adequate to entice the deity.\n\nThus, he mercilessly slaughtered all opposition prisoners from the civil war on this very beach, an ultimate display of his cruelty and dominance."
+},
+{
+"id": 2443,
+"ns": "ST_Tablets",
+"key": "B5B_MassacreOutcome",
+"en": "This very soil beneath your feet bore witness to Takon's wickedness.\n\nIn grief we remain, desperately clinging to a last sliver of hope.\n\nHenceforth, since that blood-drenched day, this land is known as the Sacrificial Beach.\n\nThose souls shall not be forgotten."
+},
+{
+"id": 2444,
+"ns": "ST_Tablets",
+"key": "B9A_GalucusStatue",
+"en": "The Fishermen's Priest lived a life of toil and might.\n\nBearing the Mark of the Flow, his journey a beacon of light.\n\nGlaucus, a name all should hear, and in memory hold tight."
+},
+{
+"id": 2445,
+"ns": "ST_Tablets",
+"key": "B9C_FishingVillageIntro",
+"en": "The Fishing Village was not just home to many; it represented the bond of the Old Folk with the seas.\n\nAs you go through the land that once held us in safety, recall the ways of the Old Folk.\n\nOur people shall never forget our roots. Our highest way of honoring our origins is by killing cultists.\n"
+},
+{
+"id": 2446,
+"ns": "ST_Tablets",
+"key": "D00_TidalStrongholdDestination",
+"en": "As a divisor of the feeble and the vigorous, the Tidal Stronghold stands.\nSince its construction, the path to the Abyssal Woods remains obstructed.\nThus, Faidon diligently safeguards both the woods and the opposition village against potential threats."
+},
+{
+"id": 2447,
+"ns": "ST_Tablets",
+"key": "D00_TidalStrongholdOrigin",
+"en": "Before the shadow of the cultists loomed, the Tidal Stronghold was built by the hands of the Mark Keepers.\nYet, as the Civil War ignited, its gates were sealed, its hopes denied.\nThe key to unsealing them lies in the Western Ruins."
+},
+{
+"id": 2448,
+"ns": "ST_Tablets",
+"key": "TempleB2_Beware",
+"en": "Beware, wanderer!\n\nThe outcome of your actions in this room may shape the Old Folk people's destiny.\n\nProceed with caution, for our fate hangs in the air."
+},
+{
+"id": 2449,
+"ns": "ST_Tablets",
+"key": "TempleB2_BloodRitualConcept",
+"en": "Upon traveling to lands and seeking power, Takon heard of a ritual that could grant him all the might he sought.\n\nTaking a god hostage, misleading the nation and sacrificing peers was part of his plans to make it all happen.\n\nThat was necessary for him to do the famed Blood Ritual."
+},
+{
+"id": 2450,
+"ns": "ST_Tablets",
+"key": "TempleB2_BloodRitualItSelf",
+"en": "With the completion of the Blood Ritual, Takon wielded immense power, holding the almighty Leviathan captive.\n\nThis brought led our island into calamity, as we lacked Leviathan's blessing and the Abyssal Corruption took place.\n\nOnly the stone enchantment could halt the cultists' rampage beyond our shores.\n\nOur freedom was lost. Our freedom was the cost.\n"
+},
+{
+"id": 2451,
+"ns": "ST_Tablets",
+"key": "TempleB2_BloodRitualPreparation",
+"en": "Among Takon's schemes to enact the ritual, he had to not only sway the Old Folk but also to summon Leviathan himself.\nTo achieve this, he sacrificed hundreds of war prisoners from the civil conflict, offering their souls to Leviathan to lure him into his trap.\nThe sorrow the massacre brought lingers across every inch of the island.\nIt is etched into the hearts of the Old Folk for all time."
+},
+{
+"id": 2452,
+"ns": "ST_Tablets",
+"key": "TempleB2_CivilWarContext",
+"en": "The civil war has taken a heavy toll on our people.\n\nThe truest Old Folk never sought conflict, especially not amongst our own kin.\n\nYet, during those turbulent times, the Cultists and the Opposition turned the entire island into a battleground."
+},
+{
+"id": 2453,
+"ns": "ST_Tablets",
+"key": "TempleB3_CivilWarOrigins",
+"en": "Craving power, Takon, 'The Knower', undermined the leadership of Reverend Faidon Tolakus.\n\nDriven by despair and uncertainty, the Old Folk abandoned their leader, fracturing the nation, collapsing in war.\n\nTo this day, the Opposition and the Cultists are remembered for their pivotal roles that shaped our future for ages to come"
+},
+{
+"id": 2454,
+"ns": "ST_Tablets",
+"key": "TempleB3_CivilWarOutcome",
+"en": "The civil war drove the Old Folk to desecrate their own land and heritage, a cataclysm that should never befall any nation.\n\nFaidon and the Opposition valiantly defended the island, yet in the war's final throes, Takon gained the upper hand.\n\nWhen the conflict finally ceased, Takon cemented his legacy, unleashing his tyranny upon the Sacrificial Beach."
+},
+{
+"id": 2455,
+"ns": "ST_Tablets",
+"key": "TempleB3_KnowerOrigins",
+"en": "Amid the chaos of conflicts and calamities, a beacon of hope emerged for the Old Folk. A child blessed with visions of our destiny was born.\n\nRecognizing his potential, the Church of the Deep nurtured him, preparing his ascension as the Knower.\n\nWhere great power arises, so does ambition. Consumed by a thirst for dominance, the Knower ultimately betrayed the trust of his people."
+},
+{
+"id": 2456,
+"ns": "ST_Tablets",
+"key": "TempleB9_CulstistRise",
+"en": "The cultist menace flourished amidst a nation engulfed in despair and hopelessness.\n\nDuring the decade-long war endured by the Old Folk, Takon, the Knower, exploited the turmoil to sow seeds of hatred and violence.\n\nAmidst such chaos, it fell upon the opposition to fight back. Our duty was to preserve peace and cherish our land."
+}
+]

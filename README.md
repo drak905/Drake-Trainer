@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-26%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-27%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -53,12 +53,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **24** | **[Sol Cesto](trainers/24.Sol-Cesto)** | Construct 3 / WebView2 | Chrome DevTools Protocol (CDP) | Dual Launcher (`PlaySolCesto.bat`), God Mode (Infinite Lives & Shields), Infinite Gold & Keys, Instant Room Clear, Unlock All Stars | [View](trainers/24.Sol-Cesto) |
 | **25** | **[SpeedBrawl](trainers/25.SpeedBrawl)** | Unity 2019 Mono | BepInEx 5.4.23 + HarmonyX (`winhttp.dll`) | In-Game Menu (`Insert`), God Mode (`F1`), Unlimited Air Jumps (`F2`), 2x Move Speed (`F3`), Infinite Stamina/Special (`F4`), Infinite Coins (`F5`), Add +100k Coins (`F6`), Infinite Items (`F7`), Unlock All Gear (`F8`), Show All Items/ESP (`F9`), One-Hit Kill (`F10`), Unlock All Championships (`F11`), Force Save (`Home`) | [View](trainers/25.SpeedBrawl) |
 | **26** | **[Knightica](trainers/26.Knightica)** | Unity 2022 Mono | BepInEx 5.4.23 + HarmonyX (`winhttp.dll`) | In-Game Menu (`Insert`/`Home`), God Mode (`F1`), +10k Gold & +50 Rerolls (`F2`), Infinite Money & Items (`F3`), Unlimited Rerolls & All Board Tiles (`F4`), 1x/2x/4x Speed (`F5`), Map Steps & Enemy/Item Intel (`F6`), One-Hit Kill (`F7`), Level Up Shop & Troop XP (`F8`), Unlock All Commanders & Codex (`F9`) | [View](trainers/26.Knightica) |
+| **27** | **[Mark of the Deep](trainers/27.Mark-of-the-Deep)** | Unreal Engine 5.6 | UE4SS v4.0.0 Lua mod (`dwmapi.dll`) | In-Game Panel (`F11` hides/shows), God Mode (`F1`), +5,000 Gold (`F2`), Unlimited Money & Items (`F3`), Unlimited Jump on `J` (`F4`), 2x Move Speed (`F5`), Show Full Map (`F6`), Infinite SP (`F7`), Full Heal (`F8`), Unlock All Abilities/Firearms/Trinkets (`F9`), Kill Nearby Enemies (`F10`) | [View](trainers/27.Mark-of-the-Deep) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 11 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 12 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -70,6 +71,7 @@ In addition to trainers, this repository preserves 11 complete Vietnamese langua
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
 | **Guacamelee! STCE** | v1.0.0 | Bitmap Font Atlas Replacement & String Dict | [translations/Guacamelee-STCE-Vietnamese-v1](translations/Guacamelee-STCE-Vietnamese-v1) |
 | **Knightica** | v1.0.0 | BepInEx 5 Plugin (`LocalesProvider` + `ITableProvider` + Noto Sans SDF, 1,816 strings) | [translations/Knightica-Vietnamese-v1](translations/Knightica-Vietnamese-v1) |
+| **Mark of the Deep** | v1.0.0 | Override Pak (`pakchunk99-Windows_P.pak`) Replacing the `en` Locres (3,221 strings) + Cardo Font Extended with 64 Vietnamese Letters | [translations/MarkOfTheDeep-Vietnamese-v1](translations/MarkOfTheDeep-Vietnamese-v1) |
 | **9 Years of Shadows** | v1.0.0 | BepInEx Font Injector & UI String Table | [translations/NineYearsOfShadows-Vietnamese-v1](translations/NineYearsOfShadows-Vietnamese-v1) |
 | **Voidwrought** | v1.0.0 | BepInEx Unity Localization Interceptor | [translations/Voidwrought-Vietnamese-v1](translations/Voidwrought-Vietnamese-v1) |
 | **Wizard of Legend** | v1.0.0 | BepInEx 5 Plugin (Harmony) Language Entry | [translations/WizardOfLegend-Vietnamese-v1](translations/WizardOfLegend-Vietnamese-v1) |
@@ -106,8 +108,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (37 packages)
-├── trainers/                          # Organized trainer projects (26 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (39 packages)
+├── trainers/                          # Organized trainer projects (27 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -133,10 +135,11 @@ Drake-Trainer/
 │   ├── 23.ScourgeBringer/
 │   ├── 24.Sol-Cesto/
 │   ├── 25.SpeedBrawl/
-│   └── 26.Knightica/
+│   ├── 26.Knightica/
+│   └── 27.Mark-of-the-Deep/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (11 games)
+└── translations/                      # Preserved Vietnamese localization packs (12 games)
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
     ├── Bo-Vietnamese-v1/
@@ -145,6 +148,7 @@ Drake-Trainer/
     ├── GhostSong-Vietnamese-v1/
     ├── Guacamelee-STCE-Vietnamese-v1/
     ├── Knightica-Vietnamese-v1/
+    ├── MarkOfTheDeep-Vietnamese-v1/
     ├── NineYearsOfShadows-Vietnamese-v1/
     ├── Voidwrought-Vietnamese-v1/
     └── WizardOfLegend-Vietnamese-v1/

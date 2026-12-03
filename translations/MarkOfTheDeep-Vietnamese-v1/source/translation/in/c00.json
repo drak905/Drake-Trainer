@@ -1,0 +1,398 @@
+[
+{
+"id": 0,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameAbyssalWoods",
+"en": "Abyssal Woods"
+},
+{
+"id": 1,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameAncientCrossroads",
+"en": "Ancient Crossroads"
+},
+{
+"id": 2,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameCapital",
+"en": "Capital"
+},
+{
+"id": 3,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameCathedralOfTheDeep",
+"en": "Cathedral of the deep"
+},
+{
+"id": 4,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameDesolatedCoast",
+"en": "Desolated Coast"
+},
+{
+"id": 5,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameFishingVillage",
+"en": "Fishing Village"
+},
+{
+"id": 6,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameFloodedRuins",
+"en": "Flooded Ruins"
+},
+{
+"id": 7,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameForgottenPassageway",
+"en": "Forgotten Passageway"
+},
+{
+"id": 8,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameHOTFP",
+"en": "Haven of the Free People"
+},
+{
+"id": 9,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameHighPeaks",
+"en": "High Peaks"
+},
+{
+"id": 10,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameLeviathanTemple",
+"en": "Leviathan Temple"
+},
+{
+"id": 11,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameMausoleum",
+"en": "Mausoleum"
+},
+{
+"id": 12,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameOldFolkVaults",
+"en": "Old Folk Vaults"
+},
+{
+"id": 13,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameRoyalGarden",
+"en": "Royal Garden"
+},
+{
+"id": 14,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameTidalStronghold",
+"en": "Tidal Stronghold"
+},
+{
+"id": 15,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameTrueVaults",
+"en": "True Vaults"
+},
+{
+"id": 16,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameUnderRuins",
+"en": "Under Ruins"
+},
+{
+"id": 17,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameVolcano",
+"en": "Volcano"
+},
+{
+"id": 18,
+"ns": "ST_AreaName",
+"key": "EntryAreaNameWesternRuins",
+"en": "Western Ruins"
+},
+{
+"id": 19,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameAbyssalWoodsCave",
+"en": "Abyssal Woods Cave"
+},
+{
+"id": 20,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameCultistsShore",
+"en": "Cultist's Shore"
+},
+{
+"id": 21,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameExiledWoods",
+"en": "Exiled Woods"
+},
+{
+"id": 22,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameIndoorRuins",
+"en": "Indoor Ruins"
+},
+{
+"id": 23,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameNavysShipwreck",
+"en": "Navy's Shipwreck"
+},
+{
+"id": 24,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameOppositionVillage",
+"en": "Opposition Village"
+},
+{
+"id": 25,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameSacrificialBeach",
+"en": "Sacrificial Beach"
+},
+{
+"id": 26,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameSurvivorsCamp",
+"en": "Survivor's Camp"
+},
+{
+"id": 27,
+"ns": "ST_AreaName",
+"key": "EntrySubAreaNameTakonsThroneRoom",
+"en": "Takon's Throne Room"
+},
+{
+"id": 28,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_Beach",
+"en": "Beach"
+},
+{
+"id": 29,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_Camp",
+"en": "Camp"
+},
+{
+"id": 30,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_Central",
+"en": "Central"
+},
+{
+"id": 31,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_East",
+"en": "East"
+},
+{
+"id": 32,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_Entrance",
+"en": "Entrance"
+},
+{
+"id": 33,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_MausoleumEntrance",
+"en": "Mausoleum Entrance"
+},
+{
+"id": 34,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_NorthEntrance",
+"en": "North Entrance"
+},
+{
+"id": 35,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_Northwest",
+"en": "Northwest"
+},
+{
+"id": 36,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_SouthEntrance",
+"en": "South Entrance"
+},
+{
+"id": 37,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_Southwest",
+"en": "Southwest"
+},
+{
+"id": 38,
+"ns": "ST_AreaName",
+"key": "FastTravel_Shrine_West",
+"en": "West"
+},
+{
+"id": 39,
+"ns": "ST_Biome03_Narrative",
+"key": "HUD_JournalUpdated",
+"en": "Journal Updated"
+},
+{
+"id": 40,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Category_Characters",
+"en": "Important Characters"
+},
+{
+"id": 41,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Category_Storyline",
+"en": "Storyline"
+},
+{
+"id": 42,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_BarnacleBess_Description",
+"en": "Barnacle Bess is a member of the Demon's Galley, main opposition to Captain Flint."
+},
+{
+"id": 43,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_BarnacleBess_Title",
+"en": "Barnacle Bess"
+},
+{
+"id": 44,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Campfire_Description",
+"en": "Found a group of pirates long dead around a campfire. If I had to guess, I'd say they were killed in their sleep. There was one more bedroll than bodies. \n\nOne body is missing."
+},
+{
+"id": 45,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Campfire_Title",
+"en": "Pirate Campfire"
+},
+{
+"id": 46,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Description",
+"en": "Demon's Galley Description"
+},
+{
+"id": 47,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Flint01_Description",
+"en": "Flint is the Captain of the Demon's Galley. His crew turned against him when the ship wreaked in the island."
+},
+{
+"id": 48,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Flint02_Description",
+"en": "Flint betrayed the Demon's Galley by killing his own men when he knew he could lost his position as the Captain."
+},
+{
+"id": 49,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Flint03_Description",
+"en": "Flint was found dead near the entrance of the Golden Vaults."
+},
+{
+"id": 50,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Flint_Title",
+"en": "Captain Flint"
+},
+{
+"id": 51,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_FlintsBody_Description",
+"en": "The body of Captain Flint, of the Demon's Galley, lies deep in the island's caves. They tied his corpse to a stick, captain's hat dangling from his skull. Whatever the story is, this captain met his fate at the hands of an angry crew."
+},
+{
+"id": 52,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_FlintsBody_Title",
+"en": "Captain's murder"
+},
+{
+"id": 53,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log01_Description",
+"en": "There is a strange evil in the air.\n\nI can feel my mind slipping. Is this island cursed? While I write these words, I can feel myself teetering on the precipice of madness. Some of the crew, their minds have passed the point of no return. \n\nWe embarked on an expedition into the mountains today. Whispers of a mutiny seep through the ship, and their accusing eyes tell me I'm their scapegoat. First Mate Rolf whispered of a plot, with Barnacle Bess at its helm, a treacherous scheme to usurp my authority.\n\nI must act, lest they act first."
+},
+{
+"id": 54,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log01_Title",
+"en": "Captain's Log (1/4)"
+},
+{
+"id": 55,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log02_Description",
+"en": "The treasure we took from the Sankari islands. It haunts me. It consumes my thoughts, my every waking moment.\n\nI've hidden it away, buried within the depths of this forsaken mountain. It's safely concealed now. No one except myself knows where it is. I have drawn a map to the treasure's location. It is my treasure, and none shall have it.\n\nTrust is a luxury I can no longer afford."
+},
+{
+"id": 56,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log02_Title",
+"en": "Captain's Log (2/4)"
+},
+{
+"id": 57,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log03_Description",
+"en": "I believe I can still trust my first mate. Rolf is different than the mutineers. He seems unswayed by these whispers that taunt me from the shadows. His mind seems less touched by the madness that I know has taken hold of me. I can use him to guide me through this darkness\n\nI don't think about the Sankari treasure any longer. I saw unreachable vaults of gold buried deep behind an unmovable gate. We've been calling them the Golden Vaults—an enigma shrouded in a veil of legends. \n\nBut for now, we abandoned them. There are urgent matters to attend to. Once I rid myself of Barnacle Bess' traitorous scoundrels, I shall venture forth with the rest of my loyal crew."
+},
+{
+"id": 58,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log03_Title",
+"en": "Captain's Log (3/4)"
+},
+{
+"id": 59,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log04_Description",
+"en": "I have entrusted Rolf with the map to the Sankari treasure. A perilous burden for a loyal friend. He's oblivious of the expedition's true cost—the lives of those who once called me Captain. My hands are tainted with their blood, a grim deed in the name of safeguarding my treasure.\n\nI slashed their throats in their sleep. One by one. Out of my own depravity. My own insanity.\n\nGods... what have I become?"
+},
+{
+"id": 60,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Log04_Title",
+"en": "Captain's Log (4/4)"
+},
+{
+"id": 61,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Riot_Description",
+"en": "Pirates from the same crew are killing one another. The curse of this island has rendered all of them insane."
+},
+{
+"id": 62,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Riot_Title",
+"en": "Demon's Galley Riot"
+},
+{
+"id": 63,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Rolf01_Description",
+"en": "Rolf was once a crew member of the Demon's Galley crew. When the mutiny happened and the survivors locked Captain Flint behind bars, he stayed behind, as he didn't think it was possible for them to bring the treasure back. He was patient, and after the rest of the crew became abyssal creatures, Rolf remained in search of someone who would help him get the treasure."
+},
+{
+"id": 64,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Rolf02_Description",
+"en": "After his trust in his Captain was broken when he found out the truth in his logs, Rolf lost the only thing he was holding onto and finally became an Abyssal Monster."
+},
+{
+"id": 65,
+"ns": "ST_Biome03_Narrative",
+"key": "Journal_Demons_Rolf_Title",
+"en": "Rolf"
+}
+]

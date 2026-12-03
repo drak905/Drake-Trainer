@@ -1,0 +1,422 @@
+[
+{
+"id": 1368,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_00",
+"en": "Something odd happened at the ship, right before the Mermaid fell apart."
+},
+{
+"id": 1369,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_01",
+"en": "Details are blurry. But some strange, yet familiar words are etched into my mind..."
+},
+{
+"id": 1370,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_02",
+"en": "Long ago, while traveling with the crew, we got to an island where we heard an elder tell us folklore about a ritual."
+},
+{
+"id": 1371,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_03",
+"en": "One with the power to steal the powers of a god. To make a mortal immortal."
+},
+{
+"id": 1372,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_04",
+"en": "A mock of the ritual was performed. A very specific chant was sung. Of course, we all assumed it to be just folklore."
+},
+{
+"id": 1373,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_05",
+"en": "Yet, I'm certain I heard the same eerie words coming from the captain's quarters during the storm."
+},
+{
+"id": 1374,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_04_Line_06",
+"en": "Could the captain have attempted something like that? That would have made us... sacrifice."
+},
+{
+"id": 1375,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_05_Line_00",
+"en": "I have read about this island and heard stories from folks much wiser than myself."
+},
+{
+"id": 1376,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_05_Line_01",
+"en": "Tales of a people torn asunder, following a leader into the abyss, witnessing horrors that led their land to ruin..."
+},
+{
+"id": 1377,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_05_Line_02",
+"en": "I always thought them mere fables, but now, standing here, I see the shadows of those tales all around us..."
+},
+{
+"id": 1378,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_05_Line_03",
+"en": "The ritual I once dismissed as myth... it seems we're entangled in its bleak vestiges."
+},
+{
+"id": 1379,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_05_Line_04",
+"en": "Everything tells me we're doomed as the Old Folk were... Maybe there's more to this we can learn?"
+},
+{
+"id": 1380,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_06_Line_00",
+"en": "Such a vast place... so much hidden knowledge..."
+},
+{
+"id": 1381,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_07_Line_00",
+"en": "By the stars, you've actually done it! You've recovered the whole song!"
+},
+{
+"id": 1382,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_07_Line_01",
+"en": "That's nothing short of remarkable, Rookie!"
+},
+{
+"id": 1383,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_07_Line_02",
+"en": "There's nothing like a good tune to rekindle hope. And our spirits could sure use a lifting in such a dreadful place."
+},
+{
+"id": 1384,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Miro_Dialogue_07_Line_03",
+"en": "Let's call the crew together. It's time our voices rose above this gloom."
+},
+{
+"id": 1385,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_00_Line_00",
+"en": "Please go..."
+},
+{
+"id": 1386,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_00_Line_01",
+"en": "Put an end to all this... For the Angry Mermaid..."
+},
+{
+"id": 1387,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_01_Line_00",
+"en": "Rookie... is that you?"
+},
+{
+"id": 1388,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_01_Line_01",
+"en": "I'm glad to see you once more..."
+},
+{
+"id": 1389,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_01_Line_02",
+"en": "I'm afraid I won't make it much farther..."
+},
+{
+"id": 1390,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_01_Line_03",
+"en": "But you ought to know what really happened..."
+},
+{
+"id": 1391,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_00",
+"en": "Our captain betrayed us... Sacrificed the crew in search for immortality..."
+},
+{
+"id": 1392,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_01",
+"en": "But I did not allow it to occur as he expected..."
+},
+{
+"id": 1393,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_02",
+"en": "Have you wondered why you are not affected by the blithe that touches all of us?"
+},
+{
+"id": 1394,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_03",
+"en": "You've also become immortal."
+},
+{
+"id": 1395,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_04",
+"en": "It was the ritual he performed..."
+},
+{
+"id": 1396,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_05",
+"en": "He planned to steal the powers of a god..."
+},
+{
+"id": 1397,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_06",
+"en": "But they went to his next of kin instead..."
+},
+{
+"id": 1398,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_07",
+"en": "Do you understand what this means?"
+},
+{
+"id": 1399,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_08",
+"en": "It's easy to see the similarities now. You do have his valiant eyes..."
+},
+{
+"id": 1400,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_09",
+"en": "Please, don't follow James' descent into madness..."
+},
+{
+"id": 1401,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_10",
+"en": "Save the rest of the crew..."
+},
+{
+"id": 1402,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_02_Line_11",
+"en": "This should help you out, Rookie."
+},
+{
+"id": 1403,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_00",
+"en": "James thirsted to get all that power..."
+},
+{
+"id": 1404,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_01",
+"en": "Alas, I did what I could never think myself capable of doing..."
+},
+{
+"id": 1405,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_02",
+"en": "In his cabin... at the very last second... the bullet came from my gun..."
+},
+{
+"id": 1406,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_03",
+"en": "I thwarted his plan, but it didn't stop him from getting his revenge..."
+},
+{
+"id": 1407,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_04",
+"en": "I will soon die. I'll join all the crewmembers he sacrificed..."
+},
+{
+"id": 1408,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_05",
+"en": "I should have noted it beforehand... He'd become a recluse months before... that was so unlike him..."
+},
+{
+"id": 1409,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_06",
+"en": "Captain James Ramsey is the root of all our suffering. He had it all planned before we set sail."
+},
+{
+"id": 1410,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Ortega_Dialogue_03_Line_07",
+"en": "How did this ever come to be... ?"
+},
+{
+"id": 1411,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_00",
+"en": "Rookie, my good lad..."
+},
+{
+"id": 1412,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_01",
+"en": "It's a relief to see you alive. And... in strong health?"
+},
+{
+"id": 1413,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_02",
+"en": "I have no idea to where we are and what is happening to us."
+},
+{
+"id": 1414,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_03",
+"en": "But it is clear that this place is nefarious."
+},
+{
+"id": 1415,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_04",
+"en": "Blackeye? I see. I'll head to the Ancient Crossroads then."
+},
+{
+"id": 1416,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_05",
+"en": "Rookie. Once you go there, go look for me."
+},
+{
+"id": 1417,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_00_Line_06",
+"en": "I have a favor to ask."
+},
+{
+"id": 1418,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_01_Line_00",
+"en": "Let's talk once I'm settled at the Ancient Crossroads."
+},
+{
+"id": 1419,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_02_Line_00",
+"en": "This place you and Blackeye found is a gem found in a wasteland."
+},
+{
+"id": 1420,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_02_Line_01",
+"en": "The corruption seems at bay here, thankfully."
+},
+{
+"id": 1421,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_02_Line_02",
+"en": "But Rookie, I have a favor to ask. I warn you, though. It is a big request."
+},
+{
+"id": 1422,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_02_Line_03",
+"en": "My partner, Joren, is still out there. We got separated after the shipwreck."
+},
+{
+"id": 1423,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_02_Line_04",
+"en": "I'd rescue him myself, but I don't think I would last much if I leave."
+},
+{
+"id": 1424,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_02_Line_05",
+"en": "Please, bring him to me."
+},
+{
+"id": 1425,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_03_Line_00",
+"en": "Joren and I don't look much alike. But I assure you. We are family."
+},
+{
+"id": 1426,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_03_Line_01",
+"en": "He's no warrior. And it was useless to try and teach him real survival skills."
+},
+{
+"id": 1427,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_03_Line_02",
+"en": "I know you got your hands full. And it's selfish of me to ask to look for him when there are so many still missing."
+},
+{
+"id": 1428,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_03_Line_03",
+"en": "But if you keep an eye out for him. I'll be forever in your debt."
+},
+{
+"id": 1429,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_04_Line_00",
+"en": "Please, Rookie. Find and rescue Joren."
+},
+{
+"id": 1430,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_04_Line_01",
+"en": "I can't imagine what would life be without him."
+},
+{
+"id": 1431,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_05_Line_00",
+"en": "My dear Joren... where could you be?"
+},
+{
+"id": 1432,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_05_Line_01",
+"en": "Oh! Rookie, you caught me off guard."
+},
+{
+"id": 1433,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_05_Line_02",
+"en": "Any news about his whereabouts?"
+},
+{
+"id": 1434,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_05_Line_03",
+"en": "Don't be concerned over my shape. I can still fight. No corruption can stop me from finding Joren."
+},
+{
+"id": 1435,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_05_Line_04",
+"en": "Just let me know if you get any leads on his location."
+},
+{
+"id": 1436,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_06_Line_00",
+"en": "I just need you to give me a direction. "
+},
+{
+"id": 1437,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Patches_Dialogue_06_Line_01",
+"en": "Find out where he is and I'll join the search party."
+}
+]

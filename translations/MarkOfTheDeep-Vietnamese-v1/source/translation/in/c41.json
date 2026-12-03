@@ -1,0 +1,290 @@
+[
+{
+"id": 2358,
+"ns": "ST_Quests",
+"key": "NewCook_Objective_00",
+"en": "Talk to Okiros on the flooded ruins."
+},
+{
+"id": 2359,
+"ns": "ST_Quests",
+"key": "NewCook_Objective_01",
+"en": "Find Okiros's Cooking utensils."
+},
+{
+"id": 2360,
+"ns": "ST_Quests",
+"key": "NewCook_Objective_02",
+"en": "Give Okiros his cooking equipment back."
+},
+{
+"id": 2361,
+"ns": "ST_Quests",
+"key": "PursueTheJourney_Complete",
+"en": "Rookie found a place to take shelter, at the heart of the Ancient Crossroads."
+},
+{
+"id": 2362,
+"ns": "ST_Quests",
+"key": "PursueTheJourney_Description",
+"en": "There should be a safe place to be around this island, somewhere..."
+},
+{
+"id": 2363,
+"ns": "ST_Quests",
+"key": "PursueTheJourney_Name",
+"en": "Pursue the Journey"
+},
+{
+"id": 2364,
+"ns": "ST_Quests",
+"key": "PursueTheJourney_Objective_00",
+"en": "Find a camp for you to take shelter."
+},
+{
+"id": 2365,
+"ns": "ST_Quests",
+"key": "RecordingHistory_Complete",
+"en": "Rookie was given the responsibility to unveil the history of this island. After exploring the island, Rookie managed to read every stone tablet of this place!"
+},
+{
+"id": 2366,
+"ns": "ST_Quests",
+"key": "RecordingHistory_Counter_00",
+"en": "Stone Tablets read"
+},
+{
+"id": 2367,
+"ns": "ST_Quests",
+"key": "RecordingHistory_Description",
+"en": "Screech seems really interested about all these stone tablets scattered through this place. It's a shame he cannot read it himself, though...\nRookie should look for and read every stone tablet so that no piece of history is left unseen!"
+},
+{
+"id": 2368,
+"ns": "ST_Quests",
+"key": "RecordingHistory_Name",
+"en": "Recording History"
+},
+{
+"id": 2369,
+"ns": "ST_Quests",
+"key": "RecordingHistory_Objective_00",
+"en": "Find and read all the stone tablets of the island."
+},
+{
+"id": 2370,
+"ns": "ST_Quests",
+"key": "RescuingCrew_Completed",
+"en": "Rookie searched everywhere and managed to save every angry mermaid that was standing on this island, still breathing. Who knows what the future has in store for the Angry Mermaid crew?"
+},
+{
+"id": 2371,
+"ns": "ST_Quests",
+"key": "RescuingCrew_Counter_00",
+"en": "Rescued crewmembers"
+},
+{
+"id": 2372,
+"ns": "ST_Quests",
+"key": "RescuingCrew_Description",
+"en": "Who knows what happened to the Angry Mermaids... Rookie seems to be in great condition, unlike Blackeye. Rookie must take advantage of that and try to find all other crewmembers... if they're still alive."
+},
+{
+"id": 2373,
+"ns": "ST_Quests",
+"key": "RescuingCrew_Name",
+"en": "Rescuing the Crew"
+},
+{
+"id": 2374,
+"ns": "ST_Quests",
+"key": "RescuingCrew_Objective_00",
+"en": "Find and rescue the crewmembers of The Angry Mermaid"
+},
+{
+"id": 2375,
+"ns": "ST_Quests",
+"key": "SearchOfAncientMyths_Complete",
+"en": "After several years, Mei has got the relic she's been looking for! Thanks to Rookie, she can now return to her crew."
+},
+{
+"id": 2376,
+"ns": "ST_Quests",
+"key": "SearchOfAncientMyths_Description",
+"en": "Not even the meanest pirate could help but empathyze with Mei after meeting such persistent character. After all the hard work she has been through, she could be able to reunite with the Houfeng Crew after having the Jade Crown on hands. She has been looking for that relic for so long... Maybe Rookie could give her a hand, looking for it as well."
+},
+{
+"id": 2377,
+"ns": "ST_Quests",
+"key": "SearchOfAncientMyths_Fail",
+"en": "Mei could never return to her crew without the Jade Crown on hands. She might try to find some other relic, but it seems that anything besides the jade crown won't suffice. It's clear that she lost all hope in ever reuniting with the Houfeng crew. One can only hope the corruption doesn't take her."
+},
+{
+"id": 2378,
+"ns": "ST_Quests",
+"key": "SearchOfAncientMyths_Name",
+"en": "In the Search of Ancient Myths"
+},
+{
+"id": 2379,
+"ns": "ST_Quests",
+"key": "SearchOfAncientMyths_Objective_01",
+"en": "Give the Jade Crown to Mei"
+},
+{
+"id": 2380,
+"ns": "ST_Quests",
+"key": "ShrineHunter_Complete",
+"en": "All shrines of the island are lit up, slowing down the abyssal corruption and blooming hope in the Old Folk's hearts."
+},
+{
+"id": 2381,
+"ns": "ST_Quests",
+"key": "ShrineHunter_Counter_00",
+"en": "Rekindled Shrines"
+},
+{
+"id": 2382,
+"ns": "ST_Quests",
+"key": "ShrineHunter_Description",
+"en": "Eurydara told Rookie about the importance of the shrines scattered through the island. They keep the area surrounding them safe, slowing down the corruption's effect greatly.\nRookie needs to use his powers to light all shrines around the island."
+},
+{
+"id": 2383,
+"ns": "ST_Quests",
+"key": "ShrineHunter_Name",
+"en": "The Shrine Hunter"
+},
+{
+"id": 2384,
+"ns": "ST_Quests",
+"key": "ShrineHunter_Objective_00",
+"en": "Rekindle all shrines across the island."
+},
+{
+"id": 2385,
+"ns": "ST_Quests",
+"key": "SirensMelody_Complete",
+"en": "All sailors who could remember the sea shanty were found! There isn't anything that lifts the spirits of pirates the way music does."
+},
+{
+"id": 2386,
+"ns": "ST_Quests",
+"key": "SirensMelody_Counter_00",
+"en": "Rescued Sailors"
+},
+{
+"id": 2387,
+"ns": "ST_Quests",
+"key": "SirensMelody_Description",
+"en": "There's no way to not feel down when locked up on a cursed island... if only we could sing together once again to light up our spirits...\nRookie should find sailors that remember the Angry Mermaids' sea shanty in order to put the lyrics together."
+},
+{
+"id": 2388,
+"ns": "ST_Quests",
+"key": "SirensMelody_Name",
+"en": "Siren's Melody"
+},
+{
+"id": 2389,
+"ns": "ST_Quests",
+"key": "SirensMelody_Objective_00",
+"en": "Find Sailors that remember the Sea Shanty"
+},
+{
+"id": 2390,
+"ns": "ST_Quests",
+"key": "SirensMelody_Objective_01",
+"en": "Report back to Miro"
+},
+{
+"id": 2391,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_1_Lines_A",
+"en": "Now gather, round pirates, and listen to me,\nThe Angry Mermaids are back at the sea"
+},
+{
+"id": 2392,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_1_Lines_B",
+"en": "Now Marcus the captain, with us to preside,\nA new dawn for pirates, in him we take pride."
+},
+{
+"id": 2393,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_2_Lines_A",
+"en": "Rookie, our captain, the savior of seas,\nFrom curses and shadows, in stories to please."
+},
+{
+"id": 2394,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_2_Lines_B",
+"en": "Though some have fallen, and yet here we rise,\nWith Marcus, our captain, we’ll follow his stride."
+},
+{
+"id": 2395,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_3_Lines_A",
+"en": "Takon, the villain, the curse he began,\nSeeking immortality, locked up Leviathan."
+},
+{
+"id": 2396,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_3_Lines_B",
+"en": "Rookie resisted, with brave all his might,\nBattling the despot and winning the fight."
+},
+{
+"id": 2397,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_4_Lines_A",
+"en": "The abyssal corruption that twisted so many,\nCame from the depths, a secret to many."
+},
+{
+"id": 2398,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_CaptainMarcus_Verse_4_Lines_B",
+"en": "Had cursed me and this island, every heart, every place,\nUntil one arrived to erase the disgrace."
+},
+{
+"id": 2399,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Chorus_Any_Lines_A",
+"en": "We're pirates, we follow our Captain so grand,\nHe leads us to riches, far off from the land."
+},
+{
+"id": 2400,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Chorus_James_Lines_B",
+"en": "We question him never, for wisdom's his stand,\nIn James we trust, though it leads to our end."
+},
+{
+"id": 2401,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Chorus_Marcus_Lines_B",
+"en": "Marcus the captain, the savior of all,\nIn Rookie we trust, with him we stand tall."
+},
+{
+"id": 2402,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Quest_Verse_1_Lines_A",
+"en": "Gather ‘round sailors and hear what I say\n‘bout the great Captain James that lead us the way"
+},
+{
+"id": 2403,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Quest_Verse_1_Lines_B",
+"en": "Stronger in battle than anyone could brave\nHaunted by death, in mortality's embrace."
+},
+{
+"id": 2404,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Quest_Verse_2_Lines_A",
+"en": "In myths and old stories, his fate intertwined, \nA dream of forever, to death's chains unbind."
+},
+{
+"id": 2405,
+"ns": "ST_SeaShanty",
+"key": "SeaShanty_Quest_Verse_2_Lines_B",
+"en": "He sought immortality, power and might,\nAnd led us to doom in the dead of the night."
+}
+]

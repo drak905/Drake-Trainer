@@ -1,0 +1,572 @@
+[
+{
+"id": 267,
+"ns": "ST_Demo_Biomes",
+"key": "Biome10Name",
+"en": "Abyssal Coast"
+},
+{
+"id": 268,
+"ns": "ST_Demo_Biomes",
+"key": "Biome1Name",
+"en": "Desolated Beach"
+},
+{
+"id": 269,
+"ns": "ST_Demo_Biomes",
+"key": "Biome2Name",
+"en": "Grand Plateau"
+},
+{
+"id": 270,
+"ns": "ST_Demo_Biomes",
+"key": "Biome4Name",
+"en": "Forsaken Woods"
+},
+{
+"id": 271,
+"ns": "ST_Demo_Biomes",
+"key": "Biome5Name",
+"en": "Ship Graveyard"
+},
+{
+"id": 272,
+"ns": "ST_Demo_Biomes",
+"key": "Biome6Name",
+"en": "Quarry"
+},
+{
+"id": 273,
+"ns": "ST_Demo_Biomes",
+"key": "Biome8Name",
+"en": "Waterfalls"
+},
+{
+"id": 274,
+"ns": "ST_Demo_Biomes",
+"key": "Biome9Name",
+"en": "Flooded City"
+},
+{
+"id": 275,
+"ns": "ST_Demo_Cheats",
+"key": "AbilitiesScreenDescription",
+"en": "During the exploration of the Target World, you will find several of the Rookie’s abilities. \nIn this panel you can unlock them beforehand and test it out."
+},
+{
+"id": 276,
+"ns": "ST_Demo_Cheats",
+"key": "AbilitiesScreenName0",
+"en": "Abilities and Firearms"
+},
+{
+"id": 277,
+"ns": "ST_Demo_Cheats",
+"key": "AbilitiesScreenName1",
+"en": "Abilities"
+},
+{
+"id": 278,
+"ns": "ST_Demo_Cheats",
+"key": "AbilitiesScreenName2",
+"en": "Firearms"
+},
+{
+"id": 279,
+"ns": "ST_Demo_Cheats",
+"key": "AbilityChargeName",
+"en": "Charge"
+},
+{
+"id": 280,
+"ns": "ST_Demo_Cheats",
+"key": "AbilityDashName",
+"en": "Dash"
+},
+{
+"id": 281,
+"ns": "ST_Demo_Cheats",
+"key": "AbilityDiveName",
+"en": "Dive"
+},
+{
+"id": 282,
+"ns": "ST_Demo_Cheats",
+"key": "AbilityHookName",
+"en": "Hookshot"
+},
+{
+"id": 283,
+"ns": "ST_Demo_Cheats",
+"key": "AbilityJumpName",
+"en": "Jump"
+},
+{
+"id": 284,
+"ns": "ST_Demo_Cheats",
+"key": "Biome10Location1",
+"en": "TargetBiome010_Area01"
+},
+{
+"id": 285,
+"ns": "ST_Demo_Cheats",
+"key": "Biome10Location2",
+"en": "TargetBiome010_Area02"
+},
+{
+"id": 286,
+"ns": "ST_Demo_Cheats",
+"key": "Biome1Location1",
+"en": "TargetBiome01_Area01"
+},
+{
+"id": 287,
+"ns": "ST_Demo_Cheats",
+"key": "Biome1Location2",
+"en": "TargetBiome01_Area02"
+},
+{
+"id": 288,
+"ns": "ST_Demo_Cheats",
+"key": "Biome2Location1",
+"en": "TargetBiome02_Area01"
+},
+{
+"id": 289,
+"ns": "ST_Demo_Cheats",
+"key": "Biome2Location2",
+"en": "TargetBiome02_Area02"
+},
+{
+"id": 290,
+"ns": "ST_Demo_Cheats",
+"key": "Biome3Location1",
+"en": "TargetBiome03_Area01"
+},
+{
+"id": 291,
+"ns": "ST_Demo_Cheats",
+"key": "Biome3Location2",
+"en": "TargetBiome03_Area02"
+},
+{
+"id": 292,
+"ns": "ST_Demo_Cheats",
+"key": "Biome4Location1",
+"en": "TargetBiome04_Area01"
+},
+{
+"id": 293,
+"ns": "ST_Demo_Cheats",
+"key": "Biome5Location1",
+"en": "TargetBiome05_Area01"
+},
+{
+"id": 294,
+"ns": "ST_Demo_Cheats",
+"key": "Biome5Location2",
+"en": "TargetBiome05_Area02"
+},
+{
+"id": 295,
+"ns": "ST_Demo_Cheats",
+"key": "Biome6Location1",
+"en": "TargetBiome06_Area01"
+},
+{
+"id": 296,
+"ns": "ST_Demo_Cheats",
+"key": "Biome6Location2",
+"en": "TargetBiome06_Area02"
+},
+{
+"id": 297,
+"ns": "ST_Demo_Cheats",
+"key": "Biome7Location1",
+"en": "TargetBiome07_Area01"
+},
+{
+"id": 298,
+"ns": "ST_Demo_Cheats",
+"key": "Biome8Location1",
+"en": "TargetBiome08_Area01"
+},
+{
+"id": 299,
+"ns": "ST_Demo_Cheats",
+"key": "Biome9Location1",
+"en": "TargetBiome09_Area01"
+},
+{
+"id": 300,
+"ns": "ST_Demo_Cheats",
+"key": "Biome9Location2",
+"en": "TargetBiome09_Area02"
+},
+{
+"id": 301,
+"ns": "ST_Demo_Cheats",
+"key": "BlunderbussInputAndDescription",
+"en": "Input: B / RMB\nBlunderbuss is a close range firearm.\nIt consumes an average amount of SP"
+},
+{
+"id": 302,
+"ns": "ST_Demo_Cheats",
+"key": "ChargeInputAndDescription",
+"en": "Input: LT/ L-CTRL\nAfter a charge-up, Rookie will move\nextremely fast with lower maneuverability"
+},
+{
+"id": 303,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputGold",
+"en": "G -> Gain Gold"
+},
+{
+"id": 304,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputKeyboardDisabled",
+"en": "Keyboard Cheats Disabled"
+},
+{
+"id": 305,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputKill",
+"en": "K -> Kill Enemies"
+},
+{
+"id": 306,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputLoseHP",
+"en": "H -> Lose HP"
+},
+{
+"id": 307,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputMap",
+"en": "Select / Tab: Map"
+},
+{
+"id": 308,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputPanel",
+"en": "R3 / C: Cheat Panel"
+},
+{
+"id": 309,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputRegenHP",
+"en": "Z -> Toggle Regen HP (OFF)/(ON)"
+},
+{
+"id": 310,
+"ns": "ST_Demo_Cheats",
+"key": "CheatInputSP",
+"en": "X -> Toggle Regen SP (OFF)/(ON)"
+},
+{
+"id": 311,
+"ns": "ST_Demo_Cheats",
+"key": "CheatScreenFastTravelButton",
+"en": "Fast Travel"
+},
+{
+"id": 312,
+"ns": "ST_Demo_Cheats",
+"key": "CheatScreenMiscButton",
+"en": "Misc"
+},
+{
+"id": 313,
+"ns": "ST_Demo_Cheats",
+"key": "CheatScreenName",
+"en": "Categories"
+},
+{
+"id": 314,
+"ns": "ST_Demo_Cheats",
+"key": "CheatScreenPlayerAbilitiesButton",
+"en": "Player Abilities"
+},
+{
+"id": 315,
+"ns": "ST_Demo_Cheats",
+"key": "DashInputAndDescription",
+"en": "Input: A / SPACE\nDash is a better version of roll, where Rookie have invulnerability while doing it"
+},
+{
+"id": 316,
+"ns": "ST_Demo_Cheats",
+"key": "DebugFPSInput",
+"en": "M -> FPS"
+},
+{
+"id": 317,
+"ns": "ST_Demo_Cheats",
+"key": "DebugUnitGraphInput",
+"en": "N -> Unit Graph"
+},
+{
+"id": 318,
+"ns": "ST_Demo_Cheats",
+"key": "DiveInputAndDescription",
+"en": "Input: (on air) A/ LMB\nRookie will make a dive attack"
+},
+{
+"id": 319,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome10Area1Button",
+"en": "B10-A1"
+},
+{
+"id": 320,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome10Area2Button",
+"en": "B10-A2"
+},
+{
+"id": 321,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome10Name",
+"en": "Biome 10: The Abyssal Coast"
+},
+{
+"id": 322,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome1Area1Button",
+"en": "B1-A1"
+},
+{
+"id": 323,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome1Area2Button",
+"en": "B1-A2"
+},
+{
+"id": 324,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome1Name",
+"en": "Biome 1: The Desolated Beach"
+},
+{
+"id": 325,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome2Area1Button",
+"en": "B2-A1"
+},
+{
+"id": 326,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome2Area2Button",
+"en": "B2-A2"
+},
+{
+"id": 327,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome2Name",
+"en": "Biome 2: The Grand Plateau"
+},
+{
+"id": 328,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome3Area1Button",
+"en": "B3-A1"
+},
+{
+"id": 329,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome3Area2Button",
+"en": "B3-A2"
+},
+{
+"id": 330,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome3Name",
+"en": "Biome 3: The High Peaks Mountains"
+},
+{
+"id": 331,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome4Area1Button",
+"en": "B4-A1"
+},
+{
+"id": 332,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome4Name",
+"en": "Biome 4: The Forsaken Woods"
+},
+{
+"id": 333,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome5Area1Button",
+"en": "B5-A1"
+},
+{
+"id": 334,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome5Area2Button",
+"en": "B5-A2"
+},
+{
+"id": 335,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome5Name",
+"en": "Biome 5: The Ship Graveyard"
+},
+{
+"id": 336,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome6Area1Button",
+"en": "B6-A1"
+},
+{
+"id": 337,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome6Area2Button",
+"en": "B6-A2"
+},
+{
+"id": 338,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome6Name",
+"en": "Biome 6: The Quarry"
+},
+{
+"id": 339,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome7Area1Button",
+"en": "B7-A1"
+},
+{
+"id": 340,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome7Name",
+"en": "Biome 7: The Volcano"
+},
+{
+"id": 341,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome8Area1Button",
+"en": "B8-A1"
+},
+{
+"id": 342,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome8Name",
+"en": "Biome 8: The Waterfalls"
+},
+{
+"id": 343,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome9Area1Button",
+"en": "B9-A1"
+},
+{
+"id": 344,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome9Area2Button",
+"en": "B9-A2"
+},
+{
+"id": 345,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenBiome9Name",
+"en": "Biome 9: The Swamp"
+},
+{
+"id": 346,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenDescription",
+"en": "Most of the Biomes have 2 areas in the Target World, in a total of 17 areas. \nUse this cheat panel to Fast Travel to each of the area in the Target World"
+},
+{
+"id": 347,
+"ns": "ST_Demo_Cheats",
+"key": "FastTravelScreenName",
+"en": "BIOMES"
+},
+{
+"id": 348,
+"ns": "ST_Demo_Cheats",
+"key": "FirearmBlunderName",
+"en": "Blunderbuss"
+},
+{
+"id": 349,
+"ns": "ST_Demo_Cheats",
+"key": "FirearmCannonName",
+"en": "Cannon"
+},
+{
+"id": 350,
+"ns": "ST_Demo_Cheats",
+"key": "FirearmMortarName",
+"en": "Mortar"
+},
+{
+"id": 351,
+"ns": "ST_Demo_Cheats",
+"key": "FirearmPistolName",
+"en": "Pistol"
+},
+{
+"id": 352,
+"ns": "ST_Demo_Cheats",
+"key": "GoldCountInfo",
+"en": "Gold: {CurrentGold}"
+},
+{
+"id": 353,
+"ns": "ST_Demo_Cheats",
+"key": "HandCannonInputAndDescription",
+"en": "Input: B / RMB\nHand-Cannon is the strongest firearm.\nIt consumes a high amount of SP"
+},
+{
+"id": 354,
+"ns": "ST_Demo_Cheats",
+"key": "HookshotInputAndDescription",
+"en": "Input: RT/ E\nThe Hookshot pulls Rookie towards\n any object, including enemies"
+},
+{
+"id": 355,
+"ns": "ST_Demo_Cheats",
+"key": "JumpInputAndDescription",
+"en": "Input: LB / SHIFT\nRookie can now jump and reach high distances"
+},
+{
+"id": 356,
+"ns": "ST_Demo_Cheats",
+"key": "MiscScreenKeyboardButton",
+"en": "Keyboard Cheats"
+},
+{
+"id": 357,
+"ns": "ST_Demo_Cheats",
+"key": "MiscScreenName",
+"en": "MISCELLANEOUS"
+},
+{
+"id": 358,
+"ns": "ST_Demo_Cheats",
+"key": "MortarInputAndDescription",
+"en": "Input: B / RMB\nMortar is a long range firearm.\nIt consumes an average amount of SP"
+},
+{
+"id": 359,
+"ns": "ST_Demo_Cheats",
+"key": "MscScreenDeleteSaveButton",
+"en": "Delete Save Data"
+},
+{
+"id": 360,
+"ns": "ST_Demo_Cheats",
+"key": "PistolInputAndDescription",
+"en": "Input: B / RMB\nPistol is Rookie’s basic firearm. It consumes\na low amount of SP to use."
+},
+{
+"id": 361,
+"ns": "ST_Demo_Cheats",
+"key": "WaterMarkVersionInfo",
+"en": "v{VersionNumber} | In-development by: Mad Mimic"
+}
+]

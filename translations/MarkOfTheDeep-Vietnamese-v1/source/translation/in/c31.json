@@ -1,0 +1,446 @@
+[
+{
+"id": 1709,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_03_Line_01",
+"en": "Nice going. Let me see what I can grant you."
+},
+{
+"id": 1710,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_00",
+"en": "Hey there, traveler! First time in these parts?"
+},
+{
+"id": 1711,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_01",
+"en": "Oh, we've met before? What was your name again?"
+},
+{
+"id": 1712,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_02",
+"en": "Just pulling your leg, small man. I've got a sense of humor too, you know."
+},
+{
+"id": 1713,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_03",
+"en": "I'm afraid I haven't introduced myself yet."
+},
+{
+"id": 1714,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_04",
+"en": "Some call me an old soul, others a mystic dreamer..."
+},
+{
+"id": 1715,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_05",
+"en": "But most just stick with the Guru."
+},
+{
+"id": 1716,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_04_Line_06",
+"en": "Has a nice ring to it, don't you think?"
+},
+{
+"id": 1717,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_00",
+"en": "I'm not sure how much of this island you've seen yet."
+},
+{
+"id": 1718,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_01",
+"en": "I'm sure you've noticed it isn't like any other. This island is unique."
+},
+{
+"id": 1719,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_02",
+"en": "We all lived here in peace. All of us. The Old Folk. Until the war broke out."
+},
+{
+"id": 1720,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_03",
+"en": "Before all that, we would all pray to the same deity, we would pray to... ehhh..."
+},
+{
+"id": 1721,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_04",
+"en": "Which one was it again?"
+},
+{
+"id": 1722,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_05",
+"en": "Oh, right. So you know Leviathan as well. Some folks call him The Deep."
+},
+{
+"id": 1723,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_06",
+"en": "He blessed the island. He made us prosper."
+},
+{
+"id": 1724,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_05_Line_07",
+"en": "Now that is all gone. But maybe the essences you find can bring us back some good vibes."
+},
+{
+"id": 1725,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_06_Line_00",
+"en": "Imagine this, Rookie. We Old Folk were living here, vibing, and then, boom, some dude convinces half of us to ditch the chill."
+},
+{
+"id": 1726,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_06_Line_01",
+"en": "It might have been a bit more complex than that, but hey, I'm no historian."
+},
+{
+"id": 1727,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_06_Line_02",
+"en": "I wasn't a part of it, you know? As soon as I saw what would happen, I had the opportunity and I seized it."
+},
+{
+"id": 1728,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_06_Line_03",
+"en": "Yeah, I took off running and stumbled upon this lovely hideout."
+},
+{
+"id": 1729,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_06_Line_04",
+"en": "And these waterfalls, man, they just have a way of keeping you... hmmmm..."
+},
+{
+"id": 1730,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_06_Line_05",
+"en": "Chill..."
+},
+{
+"id": 1731,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_07_Line_00",
+"en": "The Houfeng crew, they've been hanging around for a bit."
+},
+{
+"id": 1732,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_07_Line_01",
+"en": "They take their 'pirate honor' pretty seriously, whatever that means."
+},
+{
+"id": 1733,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_07_Line_02",
+"en": "But they're fun to watch, never caused any harm to the haven."
+},
+{
+"id": 1734,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_07_Line_03",
+"en": "Oh, there was this one time, one of them got loopy from boredom."
+},
+{
+"id": 1735,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_07_Line_04",
+"en": "Started rambling about a... a red chest? Called it 'mad something."
+},
+{
+"id": 1736,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_07_Line_05",
+"en": "Heh... That was a hoot!"
+},
+{
+"id": 1737,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_08_Line_00",
+"en": "Rookie... yeah, it's Rookie, right?"
+},
+{
+"id": 1738,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_08_Line_01",
+"en": "Little wanderer, I gotta hand it to you."
+},
+{
+"id": 1739,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_08_Line_02",
+"en": "You've collected all the shrine essences, man. That's some solid work right there."
+},
+{
+"id": 1740,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_08_Line_03",
+"en": "You know, I've been around these falls for years, but I've never felt as complete as I do now with these essences."
+},
+{
+"id": 1741,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_08_Line_04",
+"en": "By collecting these, you've honored our past and our present. It was like fate, us being together."
+},
+{
+"id": 1742,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_08_Line_05",
+"en": "Yeah, man. Our paths are aligned now. I'll be hanging out with your crew at the Ancient Crossroads."
+},
+{
+"id": 1743,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_09_Line_00",
+"en": "Over time, this place became a bit of a hotspot. People came, made it their home."
+},
+{
+"id": 1744,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_09_Line_01",
+"en": "Then either left out of boredom or went off on some quest and never came back."
+},
+{
+"id": 1745,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_09_Line_02",
+"en": "Me? Not planning to leave any time soon..."
+},
+{
+"id": 1746,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_09_Line_03",
+"en": "These waterfalls, you see, aren't just a pretty sight. They shield us from the corruption."
+},
+{
+"id": 1747,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_09_Line_04",
+"en": "Unless I stop feeling like I have to be here, this is the place to be."
+},
+{
+"id": 1748,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_10_Line_00",
+"en": "You've earned my utmost respect, Rookie."
+},
+{
+"id": 1749,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_10_Line_01",
+"en": "I will be with your crew at the Ancient Crossroads."
+},
+{
+"id": 1750,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_11_Line_00",
+"en": "I've been talking to these pirates around here."
+},
+{
+"id": 1751,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_11_Line_01",
+"en": "They talk about you, you know? But it's all thanking and whatnot. They surely like you."
+},
+{
+"id": 1752,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_12_Line_00",
+"en": "I am deeply connected to the island at heart..."
+},
+{
+"id": 1753,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_12_Line_01",
+"en": "Hmmmm..."
+},
+{
+"id": 1754,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_12_Line_02",
+"en": "That doesn't mean I want to die on it. How about we leave quicker?"
+},
+{
+"id": 1755,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_00_Line_00",
+"en": "Small folks stole."
+},
+{
+"id": 1756,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_00_Line_01",
+"en": "Small folks be punished to turn into fish."
+},
+{
+"id": 1757,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_00_Line_02",
+"en": "But. If small folks bring back stolen treasure."
+},
+{
+"id": 1758,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_00_Line_03",
+"en": "Small folks be released."
+},
+{
+"id": 1759,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_01_Line_00",
+"en": "Hangman happy. Hangman useful again."
+},
+{
+"id": 1760,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_01_Line_01",
+"en": "Hangman loves hanging folks."
+},
+{
+"id": 1761,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_01_Line_02",
+"en": "But Faidon says only bad folks need hanging."
+},
+{
+"id": 1762,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_01_Line_03",
+"en": "Cultists gone. Lack of bad people."
+},
+{
+"id": 1763,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_01_Line_04",
+"en": "Small folks in cage now. Small folks bad!"
+},
+{
+"id": 1764,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_02_Line_00",
+"en": "If small folks bring back stolen treasure."
+},
+{
+"id": 1765,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_03_Line_00",
+"en": "Huzzah! Small folks brought back me boy's little toy."
+},
+{
+"id": 1766,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_03_Line_01",
+"en": "Small folks not bad. Small folks good."
+},
+{
+"id": 1767,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_03_Line_02",
+"en": "Small folks free to go."
+},
+{
+"id": 1768,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_04_Line_00",
+"en": "Me boy to be happy with his toy again."
+},
+{
+"id": 1769,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_04_Line_01",
+"en": "Hangman waits now."
+},
+{
+"id": 1770,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_04_Line_02",
+"en": "Hangman can't remember when boy returns."
+},
+{
+"id": 1771,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_04_Line_03",
+"en": "Hangman needs to be patient..."
+},
+{
+"id": 1772,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_05_Line_00",
+"en": "Me boy very brave."
+},
+{
+"id": 1773,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_05_Line_01",
+"en": "Boy gone to fight bad cultists."
+},
+{
+"id": 1774,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_05_Line_02",
+"en": "Boy favorite to be next Mark Keeper."
+},
+{
+"id": 1775,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_05_Line_03",
+"en": "Hangman waits for boy to return, gives toy back."
+},
+{
+"id": 1776,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_06_Line_00",
+"en": "Hangman needs to wait for boy to return."
+},
+{
+"id": 1777,
+"ns": "ST_NPC_OldFolks",
+"key": "Hangman_Dialogue_06_Line_01",
+"en": "Boy comes home soon."
+},
+{
+"id": 1778,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_00_Line_00",
+"en": "I am the Deep."
+},
+{
+"id": 1779,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_00_Line_01",
+"en": "Approach, Mark Keeper. Heed my words."
+},
+{
+"id": 1780,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_01_Line_00",
+"en": "The fate of this isle now lies in thy hands. For thou alone holdest the power to reweave the strands of destiny."
+},
+{
+"id": 1781,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_01_Line_01",
+"en": "As this land succumbs, only one path of salvation remains."
+},
+{
+"id": 1782,
+"ns": "ST_NPC_OldFolks",
+"key": "Leviathan_Dialogue_01_Line_02",
+"en": "I, the Leviathan, bear the divine duty and the burden of harvesting the souls who perish at sea."
+}
+]

@@ -1,0 +1,134 @@
+[
+{
+"id": 946,
+"ns": "ST_Journals_Common",
+"key": "Category_Areas",
+"en": "Areas"
+},
+{
+"id": 947,
+"ns": "ST_Journals_Common",
+"key": "Category_Humans",
+"en": "Humans"
+},
+{
+"id": 948,
+"ns": "ST_Journals_Common",
+"key": "Category_Journals",
+"en": "Journals"
+},
+{
+"id": 949,
+"ns": "ST_Journals_Common",
+"key": "Category_Monsters",
+"en": "Wildlife"
+},
+{
+"id": 950,
+"ns": "ST_Journals_Common",
+"key": "Category_OldFolks",
+"en": "Old Folk"
+},
+{
+"id": 951,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_AbyssalPirates",
+"en": "Abyssal pirates were those who had the dire fate of being affected by the Abyssal Corruption. Transformed into beasts, they now patrol the island looking for their next victim."
+},
+{
+"id": 952,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_BarnacleBess",
+"en": "Barnacle Bess was once a member of the Imperial Navy. Some say he was responsible for ending his captain's life, after accusing the captain of treason. After being affected by the abyssal corruption, he transformed into a beast that now lurks around the High Peaks, where his late crew used to take shelter."
+},
+{
+"id": 953,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_Beatriz",
+"en": "Meet Beatriz de Contreras, the navigator of the Angry Mermaid. Beatriz navigates with the precision of the stars and the fury of the tempest. Her unmatched skill, unwavering resolve, and fierce loyalty make her the most reliable navigator on the Seven Seas."
+},
+{
+"id": 954,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_Blackeye",
+"en": "Daron \"Blackeye\" Fermanian, a carpenter and master shipwright whose craftsmanship rivals that of the gods. With hands as steady as the tides, he breathes life into timber, forging vessels that defy the seas. Blackeye is also known for his compassion and loyalty towards the crew."
+},
+{
+"id": 955,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_Caelen",
+"en": "Caelen Redlocks, a member of the Azure Fleet of the Imperial Navy, was stranded on this island. He found a way to fight the beasts that rampage across the land. Displaying bravery and might unparalleled, Caelen taught the Old Folk that there is more to life than hiding from their enemies. His presence was a wake-up call, encouraging them to fight for their people's freedom."
+},
+{
+"id": 956,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_CaptainFlintScallywag",
+"en": "Captain Cornelius Stormwind, commander of the Azure Fleet of the Imperial Navy, met an untimely end amidst a dispute fueled by greed and mistrust among his own crew."
+},
+{
+"id": 957,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_CaptainJames",
+"en": "Captain James Ramsay, once a brave Imperial Navy sailor, was appointed captain of the Angry Mermaid. Initially a mighty leader, age brought forgetfulness and temper. He became more mysterious and reserved throughout the years, yet the Angry Mermaid pirates never questioned his decisions, as in James they trust."
+},
+{
+"id": 958,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_CaptainSulen",
+"en": "Captain Sulen Shek of the Houfeng Crew is a formidable pirate captain known for her unwavering loyalty to her crew. With fierce determination and a strong fist, she defends and cares for her crew—and her crew alone—earning their unwavering respect and cementing her name on the high seas."
+},
+{
+"id": 959,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_ImperialNavyCorruptedSailors",
+"en": "The corrupted sailors of the Imperial Navy were like any other humans unlucky enough to be stranded on the island. They lost their sanity to the abyssal corruption and now lurk around, covered in scales, thirsty for blood."
+},
+{
+"id": 960,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_InfectedPirates",
+"en": "Infected pirates, cursed by the Abyssal corruption, now transformed into monstrous beasts, roam the island in search of their next prey. Those pirates did not merely become undead; they were also infected by the Abyssal Corruption's deadly mist."
+},
+{
+"id": 961,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_Joren",
+"en": "Joren \"Cutthroat\" Paddle is one of the members of the Angry Mermaid crew. A loyal pirate, he is always ready to face whatever destiny has in store for the mermaids. He shares a special bond with his partner, Patches, relying on each other through all adventures and dangers they face."
+},
+{
+"id": 962,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_JournalCaelen_1",
+"en": "In this strange place, I'm surrounded by bizarre creatures and a pervasive sense of hopelessness. The temple smells awful, and despite reading all the stone tablets, most of the information doesn't make sense.\n\nThe word \"Leviathan\" keeps popping up everywhere, suggesting its importance. But what is its significance? And who are these mark keepers I keep reading about? I need clear and straightforward answers."
+},
+{
+"id": 963,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_JournalCaelen_2",
+"en": "Skeletons, animated and aggressive, haunt my every step. Their relentless attacks leave an indelible mark on my psyche. The horror of this place seems endless.\n\nDespite the despair that threatens to consume me, I can't help but notice the stark contrast between myself and these wretched creatures. They were human once, like me. It's a grim reminder of the fate that could befall anyone in this forsaken land.\n\nI try not to dwell on my despair. There's still a lot to explore and many creatures to encounter. I just hope some of them are friendly. As for my crew, I can't shake the worry about what happened to them amidst all this chaos. Where could they be?"
+},
+{
+"id": 964,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_JournalCaelen_3",
+"en": "Even amidst the destruction, this garden remains oddly soothing... but there's no time to dwell on it. I'm too busy fighting these beasts to fully appreciate the scene.\n\nI've become more skilled at fighting these fish-men, but I can't shake the thought of what drove them to this state. How did this island turn into such a nightmare?\n\nRecently, I encountered two creatures named Yonis and Calanthus. Despite sharing the appearance of the hostile fish-men, they displayed kindness and lacked the bloodlust of their kin. It's perplexing, and I wonder what keeps them sane amidst this madness. They believe I'm here to change the island's fate, to save them all. That's nonsense, of course. How would such a responsibility ever fall upon me?\n\nNevertheless, I must decide my next move."
+},
+{
+"id": 965,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_JournalCaelen_4",
+"en": "Who would have thought there'd be friendly fish-men, or rather, OldFolk? Yonis gets a bit uncomfortable when I refer to him as a fish. I'll stick with OldFolk then.\n\nDespite the suffocating weight of our situation, Calanthus and Yonis seem to place their faith in me. It's a heavy burden, but being a symbol of hope for them brings some sense of purpose.\n\nIn moments like these, it's easy to forget our impending doom. Making friends like Calanthus and Yonis makes me question why I was so fixated on finding my own crew. Whatever happened here is bigger than all of us."
+},
+{
+"id": 966,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_JournalCaelen_5",
+"en": "Since arriving on this cursed island, I've encountered a mix of creatures, some hostile, others guiding me toward strength. But now, lying amidst these ruins, I realize I might be about to fail in my promise.\n\nBefore me stands the epitome of my nightmares: the Giant King Crab. Escaping its clutches and continuing my quest to free us from this land is essential. However, this beast poses a challenge unlike any I've faced.\n\nYonis and Calanthus, who once looked to me as a beacon of hope, would be disappointed if they knew I might not make it. But I can't give up. I must summon all my strength to overcome this trial and continue our journey to freedom."
+},
+{
+"id": 967,
+"ns": "ST_Journals_Humans",
+"key": "EntryDescription_JournalCaptainFlint_1",
+"en": "As I delve deeper into this accursed territory, I find myself pondering an escape route. As a member of the Imperial Navy, perseverance is ingrained in me. Courage is our creed, driving us ever forward, but these maxims seem woefully inadequate in the face of such malevolence. The corruption here feels palpable, gnawing at the edges of my sanity. Will there ever be respite from this torment?\n\nAll that remains is to salvage what good we can from this chaos. Perhaps uncovering relics amidst this nightmare could redeem our suffering. Yet, I must determine which among our crew has the fortitude to join me in this pursuit."
+}
+]

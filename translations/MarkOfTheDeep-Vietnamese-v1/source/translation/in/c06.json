@@ -1,0 +1,368 @@
+[
+{
+"id": 481,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue02Line01",
+"en": "I have found out that Joren is alive. My brother is stranded, waiting for help, somewhere on this island."
+},
+{
+"id": 482,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue02Line02",
+"en": "If I could survive out there, I wouldn't be asking this of you. But I know that if I leave the Mermaid, I won't be coming back."
+},
+{
+"id": 483,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue02Line03",
+"en": "Please, find Joren. While his wits are still intact."
+},
+{
+"id": 484,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue02Line04",
+"en": "And before you go, consider take some items to help you in this journey, take a look at them."
+},
+{
+"id": 485,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue03Line01",
+"en": "This was an accomplishment, warrior. The surviving pirates have returned."
+},
+{
+"id": 486,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue03Line02",
+"en": "With everyone giving a hand, we'll be out of this place in no time."
+},
+{
+"id": 487,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue03Line03",
+"en": "We are almost done with this, take a good look on the items left so you can prepare yourself to the last chalenges to come!"
+},
+{
+"id": 488,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue04Line01",
+"en": "Joren is back. You are a true hero, Rookie. I have commissioned Screech to write an epic about your deeds."
+},
+{
+"id": 489,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue04Line02",
+"en": "No, these are not tears. Just some dust that got into my eyes again."
+},
+{
+"id": 490,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue04Line03",
+"en": "You have my deepest gratitude, hero."
+},
+{
+"id": 491,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue04Line04",
+"en": "But I don't think you're here to see me silly face, you want some items right? Take a look!"
+},
+{
+"id": 492,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue05Line01",
+"en": "No! Look at all that smoke in the air. The island is collapsing, and Joren is still out there!"
+},
+{
+"id": 493,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue05Line02",
+"en": "I will not stand by and sit. If you can't find Joren, then I have to. Farewell."
+},
+{
+"id": 494,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue06Line01",
+"en": "You return. Have you any news from Joren?"
+},
+{
+"id": 495,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue06Line02",
+"en": "What if I join...? You are right. I might lose my mind. Please, hurry then. I have a bad feeling about his condition."
+},
+{
+"id": 496,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue07Line01",
+"en": "All this smoke and ashes. It was a blessing you found Joren before the mountain exploded."
+},
+{
+"id": 497,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue07Line02",
+"en": "It would have been impossible to find him now."
+},
+{
+"id": 498,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue07Line03",
+"en": "Listen, you need to stay stronger in this current situation, take a look at my items and see if they can help you."
+},
+{
+"id": 499,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue08Line",
+"en": "Nothing to sell anymore, my storage is empty."
+},
+{
+"id": 500,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesExhausted01Line",
+"en": "This is no ordinary island. Evil lurks behind every rock. I feel insanity trying to pry my mind open as we speak."
+},
+{
+"id": 501,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesExhausted02Line",
+"en": "Thanks for bringing him back in one piece."
+},
+{
+"id": 502,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesExhausted03Line",
+"en": "The crew is back, all thanks to your efforts. And I can't thank you enough for bringing my brother back."
+},
+{
+"id": 503,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesExhaustedRescuableLine",
+"en": "On my way to the Angry Mermaid. Thanks for the help."
+},
+{
+"id": 504,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesExhaustedVendor01Line",
+"en": "Looking to buy?"
+},
+{
+"id": 505,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesExhaustedVendor02Line",
+"en": "Stop by when you have the chance."
+},
+{
+"id": 506,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesFirstEncounterALine01",
+"en": "The one and only. Rookie of the Angry Mermaid."
+},
+{
+"id": 507,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesFirstEncounterALine02",
+"en": "It is good to finally see another warrior with his wits intact."
+},
+{
+"id": 508,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesFirstEncounterALine03",
+"en": "Those are wonderful news. If there are others alive, that's where I should be heading."
+},
+{
+"id": 509,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue01Line01",
+"en": "Mr. Rookie. Thanks again for saving me."
+},
+{
+"id": 510,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue01Line02",
+"en": "Fortunately, while looking under the ship debris, I found the old safe with everyone's pay intact."
+},
+{
+"id": 511,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue01Line03",
+"en": "As the ship's finance officer, my job is to hold pirates' fortunes. Under normal circumstances, I'd store treasure you found for you, but this feature is not included in this demo."
+},
+{
+"id": 512,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue02Line01",
+"en": "Oh my, you've just been respawned, haven't you?"
+},
+{
+"id": 513,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue02Line02",
+"en": "Don't worry. You will probably find your soul essence at the place you fell."
+},
+{
+"id": 514,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue02Line03",
+"en": "Just be sure not to be killed again on your way there. You will not find anything."
+},
+{
+"id": 515,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue03Line01",
+"en": "You are carrying so much gold! Who knew this island would hold so many riches?"
+},
+{
+"id": 516,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue03Line02",
+"en": "I wish I could help you store it. Maybe next time."
+},
+{
+"id": 517,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue04Line01",
+"en": "The crew is all safe, let me guess, all thanks to you?"
+},
+{
+"id": 518,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue04Line02",
+"en": "You need a more suiting alias than Rookie."
+},
+{
+"id": 519,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue04Line03",
+"en": "No signs of the captain. If only we had a brave enough hero to step up for the task, we might have a chance getting out of here."
+},
+{
+"id": 520,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue04Line04",
+"en": "Enough with the ramblings. So many pirates, so much plunder to distribute. Fairly, of course."
+},
+{
+"id": 521,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue05Line01",
+"en": "That's some terrible news. Pirates are used to seeing their crew members lose their lives, but you are never ready when it is one of his caliber."
+},
+{
+"id": 522,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue05Line02",
+"en": "Patches will be remembered fondly by everyone. Never heard anything bad said about that man."
+},
+{
+"id": 523,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue05Line03",
+"en": "Thank you for doing what you could."
+},
+{
+"id": 524,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue06Line01",
+"en": "Are you witnessing that? Brimstone and smoke. Soon there could be fire all around us."
+},
+{
+"id": 525,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalConditionalDialogue06Line02",
+"en": "Be careful, lad. If you push too hard you could kill us all."
+},
+{
+"id": 526,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalExhausted01Line",
+"en": "If you need to deposit your treasure just in case, I'll be here."
+},
+{
+"id": 527,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalExhausted02Line01",
+"en": "No matter how dire things look, the crew can always count on me to keep their gold safe."
+},
+{
+"id": 528,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalExhausted02Line02",
+"en": "I did that after the black storm now, didn't I?"
+},
+{
+"id": 529,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalExhausted03Line",
+"en": "All in all, it's great to see everyone in one piece. Now, where was I with the counting?"
+},
+{
+"id": 530,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalExhaustedRescuableLine",
+"en": "Onwards to the Mermaid, then. See you there?"
+},
+{
+"id": 531,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalFirstEncounterALine01",
+"en": "Aren't you the Mermaid's latest hire, Marcus? The one everyone calls Rookie."
+},
+{
+"id": 532,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalFirstEncounterALine02",
+"en": "Gladly, you're one of the brave ones. Thank you for finding me here."
+},
+{
+"id": 533,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalFirstEncounterALine03",
+"en": "Others alive? Where, exactly?"
+},
+{
+"id": 534,
+"ns": "ST_Demo_Dialogues",
+"key": "RascalFirstEncounterALine04",
+"en": "All right. Onwards to the Mermaid, then. See you there?"
+},
+{
+"id": 535,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue010Line",
+"en": "Sorry, no more upgrades left."
+},
+{
+"id": 536,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue01Line01",
+"en": "There ye be, mate. Thanks again for the help. Things could have gone real bad if ye didn't show up."
+},
+{
+"id": 537,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue01Line02",
+"en": "When I most needed her, Shirley stopped shooting. Huh? Ye don't know who's Shirley? My pistol, naturally. I don't believe ye never heard of her. A legend in all Thirteen Seas."
+},
+{
+"id": 538,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue01Line03",
+"en": "If ye want to survive in this damned isle, bring yer firearm. Blades can only get ye so far. True pirates have guns."
+},
+{
+"id": 539,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue01Line04",
+"en": "I'm carrying some things that can improve yer gun. Wanna take a look?"
+},
+{
+"id": 540,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue02Line01",
+"en": "Look at that! Ye found yer own Shirley, didn't ye? Pretty thing. She looks more like a Moira, actually. Maybe, Katie?"
+},
+{
+"id": 541,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue02Line02",
+"en": "How are yer shootin', skills by the way? When in doubt, aim for the head."
+}
+]

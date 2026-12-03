@@ -1,0 +1,398 @@
+[
+{
+"id": 1506,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_07_Line_03",
+"en": "Be cautious, Rookie. This could spell disaster for the entire crew."
+},
+{
+"id": 1507,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_08_Line_00",
+"en": "I've known Captain James for a very long time."
+},
+{
+"id": 1508,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_08_Line_01",
+"en": "A legendary pirate, ruled the seas for decades, even before the inception of the Angry Mermaid."
+},
+{
+"id": 1509,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_08_Line_02",
+"en": "His reputation is unmatched. Despite his advancing years, I never imagined he would lead us into such a terrible situation."
+},
+{
+"id": 1510,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_08_Line_03",
+"en": "Our greatest hope now is that he still lives. A crew without its Captain is like a ship without a rudder – directionless and vulnerable."
+},
+{
+"id": 1511,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_00",
+"en": "Such a grim turn of events... Ortega, too, has fallen?"
+},
+{
+"id": 1512,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_01",
+"en": "And he accused Captain James?"
+},
+{
+"id": 1513,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_02",
+"en": "Pardon me, but I find it hard to believe. Captain James betraying his own crew? His most valued treasure?"
+},
+{
+"id": 1514,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_03",
+"en": "I know Ortega was a man of honor, true, and his loyalty to the captain was unwavering."
+},
+{
+"id": 1515,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_04",
+"en": "But we need more than the words of a dying man to confirm such a grave accusation."
+},
+{
+"id": 1516,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_05",
+"en": "Let's keep this matter confined to ourselves and Blackeye for now."
+},
+{
+"id": 1517,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_09_Line_06",
+"en": "If this news were to spread, it could lead to chaos and mutiny among the crew."
+},
+{
+"id": 1518,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_10_Line_00",
+"en": "My apologies to Ortega... I doubted his final words, but they seemed too far-fetched to be true."
+},
+{
+"id": 1519,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_10_Line_01",
+"en": "Now, Miro echoes the same allegations... It's perplexing. Why would they fabricate such a story?"
+},
+{
+"id": 1520,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_10_Line_02",
+"en": "Rookie, it's imperative that you find the captain. Only then we will know what really happened."
+},
+{
+"id": 1521,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_11_Line_00",
+"en": "Farewell, captain James."
+},
+{
+"id": 1522,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_11_Line_01",
+"en": "Your final actions were heinous in nature. Yet, I cannot help but remember the good years you brought us."
+},
+{
+"id": 1523,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_11_Line_02",
+"en": "And now, to think that Ortega had secretly brought the captain's own son into our ranks..."
+},
+{
+"id": 1524,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_11_Line_03",
+"en": "Such a dramatic turn of events!"
+},
+{
+"id": 1525,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_11_Line_04",
+"en": "Rookie -- or should I say -- Marcus Ramsey, son of James Ramsey. The captain's coat suits you well."
+},
+{
+"id": 1526,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_11_Line_05",
+"en": "Your leadership might be the very thing we need to guide us out of this cursed place."
+},
+{
+"id": 1527,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_12_Line_00",
+"en": "Go now, Rookie! Time's not on our side. There's a whole island out there teeming with untold riches just waiting to be discovered."
+},
+{
+"id": 1528,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_12_Line_01",
+"en": "Sure you want to spend your time in idle chit-chat here with me?"
+},
+{
+"id": 1529,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rascal_Dialogue_13_Line_00",
+"en": "Rookie, the renowned booty hunter' – now that's a title that suits you well! The relics you brought will be of great use to all of us."
+},
+{
+"id": 1530,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_00_Line_00",
+"en": "Rookie, you're alive!"
+},
+{
+"id": 1531,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_00_Line_01",
+"en": "We're in a right pickle as you can see. Those fish men brutes have captured us."
+},
+{
+"id": 1532,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_00_Line_02",
+"en": "They called us thieves and left us here to meet our end."
+},
+{
+"id": 1533,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_00_Line_03",
+"en": "But it was that fool, Kenton, who's to blame. Even after I told him straight to keep his thievin' hands to himself!"
+},
+{
+"id": 1534,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_00_Line_04",
+"en": "The coward's scarpered off, but I'd wager he's still lurkin' nearby."
+},
+{
+"id": 1535,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_01_Line_00",
+"en": "I can't make heads or tails of this nightmare we're in."
+},
+{
+"id": 1536,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_01_Line_01",
+"en": "Having the Mermaid going under was too dreadful of a thing. Now this."
+},
+{
+"id": 1537,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_01_Line_02",
+"en": "I don't know what will kill me first: starvation or this wretched illness..."
+},
+{
+"id": 1538,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_01_Line_03",
+"en": "I can feel it deep inside, twistin' my mind and my body...."
+},
+{
+"id": 1539,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_02_Line_00",
+"en": "So you're tellin' me this Illness is some sort of a curse?"
+},
+{
+"id": 1540,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_02_Line_01",
+"en": "And every soul here's destined to turn into one of those fishy horrors?"
+},
+{
+"id": 1541,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_02_Line_02",
+"en": "What in the blazes is this hole? How'd we even end up on this forsaken island..."
+},
+{
+"id": 1542,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_02_Line_03",
+"en": "Those creatures... they weren't born monsters. They were transformed... just like we might be."
+},
+{
+"id": 1543,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_02_Line_04",
+"en": "You can see it in their eyes. Their minds shattered, barely holdin' on to sanity..."
+},
+{
+"id": 1544,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_02_Line_06",
+"en": "Fate's dealt a grim card to us."
+},
+{
+"id": 1545,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_03_Line_00",
+"en": "Rookie, go find Kenton, and bring back what that bastard stole."
+},
+{
+"id": 1546,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_03_Line_01",
+"en": "I believe you. I'm not going to die like this."
+},
+{
+"id": 1547,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_04_Line_00",
+"en": "Rookie! I knew I you'd come through for us!"
+},
+{
+"id": 1548,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_04_Line_01",
+"en": "Words can't describe how it feels to be out of that blasted cage!"
+},
+{
+"id": 1549,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_04_Line_02",
+"en": "Other crewmembers still alive? Aye, some exciting news for a change."
+},
+{
+"id": 1550,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_04_Line_03",
+"en": "I'll be headin' to the Ancient Crossroads then, and rendezvous with Blackeye."
+},
+{
+"id": 1551,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_04_Line_04",
+"en": "Keep your wits about you, Rookie. You might be our only hope of escapin' this wretched place."
+},
+{
+"id": 1552,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_05_Line_00",
+"en": "Ah... Manfred is dead then? At least his Flintlock found a worthy hand."
+},
+{
+"id": 1553,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_05_Line_01",
+"en": "I handpicked the gun when I was tasked with teaching how to shoot."
+},
+{
+"id": 1554,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_05_Line_02",
+"en": "May it serve you true, never falterin'. May it aid you in the trials ahead."
+},
+{
+"id": 1555,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_05_Line_03",
+"en": "When you're back at camp, seek me out. I've a few tricks up me sleeve that might just aid you on your journey."
+},
+{
+"id": 1556,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_06_Line_01",
+"en": "I'm in your debt for saving me."
+},
+{
+"id": 1557,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_07_Line_00",
+"en": "Hey Rookie, thanks for busting me out of that cage."
+},
+{
+"id": 1558,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_07_Line_01",
+"en": "Doesn't matter if it's the Imperial Navy or some ancient sea monster. Being locked up is never fun."
+},
+{
+"id": 1559,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_07_Line_02",
+"en": "Managed to salvage some of my gear from the shipwreck. Might have a few things that could help you out."
+},
+{
+"id": 1560,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_08_Line_00",
+"en": "Nothing in the world comes free, honey."
+},
+{
+"id": 1561,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_08_Line_01",
+"en": "Show me your gold and I'll show you my goods."
+},
+{
+"id": 1562,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_09_Line_00",
+"en": "Got a stash of strange and useful items here."
+},
+{
+"id": 1563,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_09_Line_01",
+"en": "Take a gander, but don't be stingy."
+},
+{
+"id": 1564,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_10_Line_00",
+"en": "Stay alive out there, Rookie."
+},
+{
+"id": 1565,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_10_Line_01",
+"en": "A lot of folks are counting on you."
+},
+{
+"id": 1566,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_11_Line_00",
+"en": "Keep that Flintlock of yours clean and ready."
+},
+{
+"id": 1567,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_11_Line_01",
+"en": "Last thing you need is it to misfire when you need it most."
+},
+{
+"id": 1568,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_12_Line_00",
+"en": "Ahoy, Captain!"
+},
+{
+"id": 1569,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_12_Line_01",
+"en": "How's it feel to wear the coat?"
+},
+{
+"id": 1570,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_13_Line_00",
+"en": "Anything for my new Captain."
+},
+{
+"id": 1571,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Rusty_Dialogue_13_Line_01",
+"en": "I'm here to make sure you're well-equipped."
+}
+]

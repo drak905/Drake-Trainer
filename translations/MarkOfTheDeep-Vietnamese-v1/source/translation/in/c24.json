@@ -1,0 +1,434 @@
+[
+{
+"id": 1228,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_00_Line_01",
+"en": "I would've expected Blackeye or Patches to survive the Omni Storm. But you?"
+},
+{
+"id": 1229,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_00_Line_02",
+"en": "The seas were to claim the weak, still you defied them."
+},
+{
+"id": 1230,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_00_Line_03",
+"en": "If the ritual hadn't been interrupted, the sacrifices wouldn't have been in vain."
+},
+{
+"id": 1231,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_01_Line_00",
+"en": "I see now. So you are the wrench in my plans."
+},
+{
+"id": 1232,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_01_Line_01",
+"en": "Everything I did was for the legacy of the mighty Angry Mermaid crew."
+},
+{
+"id": 1233,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_01_Line_02",
+"en": "The lives I took were a minor cost for legend I was crafting. I gave them the most honorable demise at sea."
+},
+{
+"id": 1234,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_01_Line_03",
+"en": "But despite my efforts, the ritual failed. I died."
+},
+{
+"id": 1235,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_01_Line_04",
+"en": "And the worst outcome of all, a mere sailor wields the powers from Leviathan."
+},
+{
+"id": 1236,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_02_Line_00",
+"en": "Don't waste your energy, kid. It barely matters now how the odds played out."
+},
+{
+"id": 1237,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_02_Line_01",
+"en": "I might be dead, but I'm still standing. And I'm still your captain."
+},
+{
+"id": 1238,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_02_Line_02",
+"en": "Don't delude yourself into thinking you can survive a fight against me. After all, at the end of the day..."
+},
+{
+"id": 1239,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_02_Line_03",
+"en": "You're just a Rookie."
+},
+{
+"id": 1240,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_03_Line_00",
+"en": "What.... How did this happen?"
+},
+{
+"id": 1241,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_03_Line_01",
+"en": "I... I can see clearer now..."
+},
+{
+"id": 1242,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_03_Line_02",
+"en": "Rookie... or should I say, Marcus, as destiny would have it..."
+},
+{
+"id": 1243,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_03_Line_03",
+"en": "I now see the depth of my betrayal, the chaos I've unleashed."
+},
+{
+"id": 1244,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_03_Line_04",
+"en": "In my blind pursuit of immortality, yearning to defeat the march of time..."
+},
+{
+"id": 1245,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_03_Line_05",
+"en": "I spiraled into madness, forsaking the very essence of a captain's duty."
+},
+{
+"id": 1246,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_04_Line_00",
+"en": "Marcus... Take my words of regret to the Angry Mermaid crew, if they are still standing."
+},
+{
+"id": 1247,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_04_Line_01",
+"en": "I'm sure they shall never forgive me... Still they need someone to guide them. And I was never the leader they deserved."
+},
+{
+"id": 1248,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_04_Line_02",
+"en": "Make sure the Angry Mermaids never suffer under a vile captain like me again."
+},
+{
+"id": 1249,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_04_Line_03",
+"en": "Take my jacket with you, sailor, as a reminder that of the captain's solemn duty to uphold the lives of his crew."
+},
+{
+"id": 1250,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_04_Line_05",
+"en": "Learn from my mistakes."
+},
+{
+"id": 1251,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_04_Line_06",
+"en": "What a strange thought. For some reason, your eyes remind me of my late mother... Huh..."
+},
+{
+"id": 1252,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Chipper_Dialogue_00_Line_00",
+"en": "I heard Kenton pinched somethin' from 'em."
+},
+{
+"id": 1253,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Chipper_Dialogue_00_Line_01",
+"en": "But leavin' us to rot over a mere trinket? It's a harsh price to pay."
+},
+{
+"id": 1254,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Chipper_Dialogue_01_Line_00",
+"en": "We'll be joinin' Miss Rusty, headin' to the Ancient Crossroads."
+},
+{
+"id": 1255,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Chipper_Dialogue_01_Line_01",
+"en": "Can't thank you enough, Rookie."
+},
+{
+"id": 1256,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Chipper_Dialogue_02_Line_00",
+"en": "You saved this old sea dog. Aye, I'll forever be in your debt."
+},
+{
+"id": 1257,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Gavin_Dialogue_00_Line_00",
+"en": "Hey Rookie... thanks for leading us back."
+},
+{
+"id": 1258,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Gavin_Dialogue_00_Line_01",
+"en": "I'll tag along with Screech now."
+},
+{
+"id": 1259,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Gavin_Dialogue_01_Line_00",
+"en": "Rookie...?"
+},
+{
+"id": 1260,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Gavin_Dialogue_01_Line_01",
+"en": "Wait... is this a mirage?"
+},
+{
+"id": 1261,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Gavin_Dialogue_02_Line_00",
+"en": "I tagged along with Screech. He seemed to know where he was going..."
+},
+{
+"id": 1262,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Gavin_Dialogue_02_Line_01",
+"en": "Thankfully, you stumbled upon us and got us safe here."
+},
+{
+"id": 1263,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Hansel_Dialogue_01_Line_01",
+"en": "If we make it out of this, I swear on the stars, I'll mend me ways."
+},
+{
+"id": 1264,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Hansel_Dialogue_01_Line_02",
+"en": "No more pilferin' for me. Promise."
+},
+{
+"id": 1265,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Janus_Dialogue_00_Line_00",
+"en": "Eh, Rookie! By the depths, you survived, mate!"
+},
+{
+"id": 1266,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Janus_Dialogue_00_Line_01",
+"en": "Miss Contreras is in danger, just north from here. Please save her!"
+},
+{
+"id": 1267,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Janus_Dialogue_01_Line_00",
+"en": "Eh, Rookie! By the depths, you look good, mate!"
+},
+{
+"id": 1268,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Janus_Dialogue_01_Line_01",
+"en": "You rescued Miss Contreras north from here? Thank the Siren."
+},
+{
+"id": 1269,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Janus_Dialogue_01_Line_02",
+"en": "Aye, I'll join Blackeye at the Ancient Crossroads."
+},
+{
+"id": 1270,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Janus_Dialogue_03_Line_00",
+"en": "Can't believe I got lost around this horrid place. I'm glad you were there to save me and Miss Contreras."
+},
+{
+"id": 1271,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_00_Line_00",
+"en": "Please hurry, Rookie."
+},
+{
+"id": 1272,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_00_Line_01",
+"en": "We're running out of time. The fate of our entire crew hangs in the balance."
+},
+{
+"id": 1273,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_01_Line_00",
+"en": "Rookie! How... did you find me?"
+},
+{
+"id": 1274,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_01_Line_01",
+"en": "And how come you're in such a great shape?"
+},
+{
+"id": 1275,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_01_Line_02",
+"en": "I could use a little favor, you see..."
+},
+{
+"id": 1276,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_01_Line_03",
+"en": "The one in charge is captain Sulen. Would you convince her to let me go?"
+},
+{
+"id": 1277,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_01_Line_04",
+"en": "Please. I need to get back... I need to see Patches again..."
+},
+{
+"id": 1278,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_03_Line_00",
+"en": "Finally free... I can hardly believe it."
+},
+{
+"id": 1279,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_03_Line_01",
+"en": "I appreciate it, matey. I owe you my life."
+},
+{
+"id": 1280,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_03_Line_02",
+"en": "We need to regroup and find the rest of our crew."
+},
+{
+"id": 1281,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_03_Line_03",
+"en": "I'll head to the Ancient Crossroads to meet Blackeye."
+},
+{
+"id": 1282,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_04_Line_00",
+"en": "No time to waste. I'll be at the Ancient Crossroads with the others."
+},
+{
+"id": 1283,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_05_Line_00",
+"en": "You got news from anyone else from the crew?"
+},
+{
+"id": 1284,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_05_Line_01",
+"en": "So Blackeye is alive... Then there might be other survivors..."
+},
+{
+"id": 1285,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_05_Line_02",
+"en": "I could definitely use your help. But save as many as you can.."
+},
+{
+"id": 1286,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_05_Line_04",
+"en": "...I wonder if he's still alive..."
+},
+{
+"id": 1287,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_06_Line_00",
+"en": "While you're out there, please try your best to keep everyone safe"
+},
+{
+"id": 1288,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_06_Line_01",
+"en": "If you happen to see Patches..."
+},
+{
+"id": 1289,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_06_Line_02",
+"en": "...oh, If he learned about my situation..."
+},
+{
+"id": 1290,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_06_Line_03",
+"en": "\"...I can't bear to think of the risks he'd take to rescue me..."
+},
+{
+"id": 1291,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_06_Line_04",
+"en": "I just hope he can be rational before coming here."
+},
+{
+"id": 1292,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_07_Line_00",
+"en": "Rookie... I've been meaning to ask..."
+},
+{
+"id": 1293,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_07_Line_01",
+"en": "Have you been able to locate Patches yet?"
+},
+{
+"id": 1294,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_07_Line_02",
+"en": "You did?.... Please do not jest with me..."
+},
+{
+"id": 1295,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_07_Line_03",
+"en": "He must be frantic with worry!"
+},
+{
+"id": 1296,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_07_Line_04",
+"en": "Please, don't let him do anything rash. Coming here is not safe. Please, don't let him come on his own."
+},
+{
+"id": 1297,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_07_Line_05",
+"en": "He's always looking out for everyone else, but right now he needs someone to look out for him."
+},
+{
+"id": 1298,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_08_Line_00",
+"en": "I'm deeply grateful for your help in freeing me from the hands of that crew."
+},
+{
+"id": 1299,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Joren_Dialogue_08_Line_01",
+"en": "You've been tirelessly working to save us all, but..."
+}
+]

@@ -1,0 +1,650 @@
+[
+{
+"id": 2814,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_GodModeDisclaimer",
+"en": "This choice is irreversible."
+},
+{
+"id": 2815,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_GodModeTitleA",
+"en": "Enable"
+},
+{
+"id": 2816,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_GodModeTitleB",
+"en": "God Mode"
+},
+{
+"id": 2817,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_NewGame",
+"en": "New Game"
+},
+{
+"id": 2818,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_SaveSlotsTitle",
+"en": "Save Slots"
+},
+{
+"id": 2819,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_TimePlayedHours",
+"en": "Time Played: {0} Hours"
+},
+{
+"id": 2820,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_TimePlayedMinutes",
+"en": "Time Played: {0} Minutes"
+},
+{
+"id": 2821,
+"ns": "ST_UI_HUD",
+"key": "SaveWarning",
+"en": "This save file was created on a different version of the game. Loading it will reset certain mechanics and may cause progression issues."
+},
+{
+"id": 2822,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_AimAssist",
+"en": "Aim Assist"
+},
+{
+"id": 2823,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Attack",
+"en": "Attack"
+},
+{
+"id": 2824,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Audio",
+"en": "Audio"
+},
+{
+"id": 2825,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_CameraShake",
+"en": "Camera Shake"
+},
+{
+"id": 2826,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_ColorblindFilter",
+"en": "Colorblind Filter"
+},
+{
+"id": 2827,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Combat",
+"en": "Combat"
+},
+{
+"id": 2828,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Controls",
+"en": "Controls"
+},
+{
+"id": 2829,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Deuteranope",
+"en": "Deuteranope"
+},
+{
+"id": 2830,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Disabled",
+"en": "Disabled"
+},
+{
+"id": 2831,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Down",
+"en": "Down"
+},
+{
+"id": 2832,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_EffectsQuality",
+"en": "Effects Quality"
+},
+{
+"id": 2833,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Empty",
+"en": "Empty"
+},
+{
+"id": 2834,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_EquipFirearm1",
+"en": "Equip Firearm 1"
+},
+{
+"id": 2835,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_EquipFirearm2",
+"en": "Equip Firearm 2"
+},
+{
+"id": 2836,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_EquipFirearm3",
+"en": "Equip Firearm 3"
+},
+{
+"id": 2837,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_EquipFirearm4",
+"en": "Equip Firearm 4"
+},
+{
+"id": 2838,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_FastForward",
+"en": "Fast Forward"
+},
+{
+"id": 2839,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_FoliageQuality",
+"en": "Foliage Quality"
+},
+{
+"id": 2840,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Fullscreen",
+"en": "Fullscreen"
+},
+{
+"id": 2841,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Gameplay",
+"en": "Gameplay"
+},
+{
+"id": 2842,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Graphics",
+"en": "Graphics"
+},
+{
+"id": 2843,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_High",
+"en": "High"
+},
+{
+"id": 2844,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Left",
+"en": "Left"
+},
+{
+"id": 2845,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_LookAround",
+"en": "Look Around"
+},
+{
+"id": 2846,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Low",
+"en": "Low"
+},
+{
+"id": 2847,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Marks",
+"en": "Marks"
+},
+{
+"id": 2848,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_MasterVolume",
+"en": "Master Volume"
+},
+{
+"id": 2849,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Medium",
+"en": "Medium"
+},
+{
+"id": 2850,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_MusicVolume",
+"en": "Music Volume"
+},
+{
+"id": 2851,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Mute",
+"en": "Mute"
+},
+{
+"id": 2852,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_PostprocessingQuality",
+"en": "Post-processing"
+},
+{
+"id": 2853,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Protanope",
+"en": "Protanope"
+},
+{
+"id": 2854,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_ResetToDefault",
+"en": "Reset to Default"
+},
+{
+"id": 2855,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Resolution",
+"en": "Resolution"
+},
+{
+"id": 2856,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Right",
+"en": "Right"
+},
+{
+"id": 2857,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_SFXVolume",
+"en": "SFX Volume"
+},
+{
+"id": 2858,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_TextLanguage",
+"en": "Text \nLanguage"
+},
+{
+"id": 2859,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_TextureQuality",
+"en": "Texture Quality"
+},
+{
+"id": 2860,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Tritanope",
+"en": "Tritanope"
+},
+{
+"id": 2861,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Ultra",
+"en": "Ultra"
+},
+{
+"id": 2862,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Up",
+"en": "Up"
+},
+{
+"id": 2863,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Update",
+"en": "Update"
+},
+{
+"id": 2864,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_VSync",
+"en": "VSync"
+},
+{
+"id": 2865,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Vibration",
+"en": "Controller\nVibration"
+},
+{
+"id": 2866,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_VoiceLanguage",
+"en": "Voice Language"
+},
+{
+"id": 2867,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Voices",
+"en": "Voices"
+},
+{
+"id": 2868,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_WindowMode",
+"en": "Window Mode"
+},
+{
+"id": 2869,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_Windowed",
+"en": "Windowed"
+},
+{
+"id": 2870,
+"ns": "ST_UI_HUD",
+"key": "ScreenPaused_WindowedFullscreen",
+"en": "Windowed Fullscreen"
+},
+{
+"id": 2871,
+"ns": "ST_UI_HUD",
+"key": "ShrineInteraction_Hold",
+"en": "Hold"
+},
+{
+"id": 2872,
+"ns": "ST_UI_HUD",
+"key": "ShrineInteraction_ToEquipTrinket",
+"en": "to equip trinkets"
+},
+{
+"id": 2873,
+"ns": "ST_UI_HUD",
+"key": "Skins",
+"en": "Skins"
+},
+{
+"id": 2874,
+"ns": "ST_UI_HUD",
+"key": "SplashScreen_MinisterioDaCultura",
+"en": "Ministry of Culture and Government of the State of São Paulo, by means of the Department of Culture and the Creative Economy presents"
+},
+{
+"id": 2875,
+"ns": "ST_UI_HUD",
+"key": "Stats",
+"en": "Statistics"
+},
+{
+"id": 2876,
+"ns": "ST_UI_HUD",
+"key": "Title_ChooseYourDestination",
+"en": "Choose Your Destination"
+},
+{
+"id": 2877,
+"ns": "ST_UI_HUD",
+"key": "Title_EquipTrinkets",
+"en": "Equip Trinkets"
+},
+{
+"id": 2878,
+"ns": "ST_UI_HUD",
+"key": "TrinketScreen_TrinketsCollected",
+"en": "Trinkets Collected:"
+},
+{
+"id": 2879,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_Aquired",
+"en": "Acquired"
+},
+{
+"id": 2880,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredAbilityTitle",
+"en": "Ability\n<Emphasis>Acquired</>"
+},
+{
+"id": 2881,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredAbyssalIngot",
+"en": "Abyssal Ingot Acquired"
+},
+{
+"id": 2882,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredAbyssalOre",
+"en": "Abyssal Ore Acquired"
+},
+{
+"id": 2883,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredBlunderbuss",
+"en": "Blunderbuss Acquired"
+},
+{
+"id": 2884,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredCaptainCoat",
+"en": "Captain's Coat Acquired"
+},
+{
+"id": 2885,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredCharge",
+"en": "Mark of the Flow Acquired"
+},
+{
+"id": 2886,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredDash",
+"en": "Mark of the Essence Acquired"
+},
+{
+"id": 2887,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredDeflect",
+"en": "Deflect Acquired"
+},
+{
+"id": 2888,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredDive",
+"en": "Mark of the Rift Acquired"
+},
+{
+"id": 2889,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredExtraTrinketSlot",
+"en": "Extra Trinket Slot Acquired"
+},
+{
+"id": 2890,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredFirearmTitle",
+"en": "Firearm\n<Emphasis>Acquired</>"
+},
+{
+"id": 2891,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredGrenade",
+"en": "Grenade Acquired"
+},
+{
+"id": 2892,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredHandCannon",
+"en": "Hand Cannon Acquired"
+},
+{
+"id": 2893,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredHealthFragment",
+"en": "Leviathan's Blood Fragment Acquired"
+},
+{
+"id": 2894,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredHookshot",
+"en": "Mark of the Binding Acquired"
+},
+{
+"id": 2895,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredJadeCrown",
+"en": "Jade Crown Acquired"
+},
+{
+"id": 2896,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredLeap",
+"en": "Mark of the Vortex Acquired"
+},
+{
+"id": 2897,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredLeviathanBloodFragmentTitle",
+"en": "Leviathan's Blood Fragment\n<Emphasis>Acquired</>"
+},
+{
+"id": 2898,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredLostToy",
+"en": "Lost Toy Acquired"
+},
+{
+"id": 2899,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredOkirosEq",
+"en": "Okiros' Cooking Equipment Acquired"
+},
+{
+"id": 2900,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredPistol",
+"en": "Flintlock Acquired"
+},
+{
+"id": 2901,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredPotion",
+"en": "Potion Acquired"
+},
+{
+"id": 2902,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredPotionStrength",
+"en": "Potion Strength Acquired"
+},
+{
+"id": 2903,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredRelic",
+"en": "Relic Acquired"
+},
+{
+"id": 2904,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredShrineEssence",
+"en": "Shrine Essence Acquired"
+},
+{
+"id": 2905,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredSoulFragment",
+"en": "Soul Gem Fragment Acquired"
+},
+{
+"id": 2906,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredSoulGemTitle",
+"en": "Soul Gem Fragment\n<Emphasis>Acquired</>"
+},
+{
+"id": 2907,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredTrinket",
+"en": "{0} Trinket Acquired"
+},
+{
+"id": 2908,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredTrinketTitle",
+"en": "Trinket\n<Emphasis>Acquired</>"
+},
+{
+"id": 2909,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredWeaponChunk",
+"en": "Weapon Chunk Acquired"
+},
+{
+"id": 2910,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_AquiredWeaponPart",
+"en": "Weapon Part Acquired"
+},
+{
+"id": 2911,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_BlankCompleted",
+"en": "Was Completed"
+},
+{
+"id": 2912,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_BlankUpdated",
+"en": "Updated"
+},
+{
+"id": 2913,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_BossDefeated",
+"en": "Boss Defeated"
+},
+{
+"id": 2914,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_IncreasedHealth",
+"en": "Health Increased"
+},
+{
+"id": 2915,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_IncreasedSoul",
+"en": "Soul Points Increased"
+},
+{
+"id": 2916,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_Quest",
+"en": "Quest"
+},
+{
+"id": 2917,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_Upgraded",
+"en": "Upgraded"
+},
+{
+"id": 2918,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeeds12Trinkets",
+"en": "Available once you have 12 trinkets."
+},
+{
+"id": 2919,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeeds15Trinkets",
+"en": "Available once you have 15 trinkets."
+},
+{
+"id": 2920,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeeds18Trinkets",
+"en": "Available once you have 18 trinkets."
+},
+{
+"id": 2921,
+"ns": "ST_UI_HUD",
+"key": "UpdateHUDText_WarningNeeds3Trinkets",
+"en": "Available once you have 3 trinkets."
+}
+]

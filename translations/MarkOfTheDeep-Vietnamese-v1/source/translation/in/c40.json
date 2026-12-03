@@ -1,0 +1,326 @@
+[
+{
+"id": 2304,
+"ns": "ST_Quests",
+"key": "BootyHunter_Complete",
+"en": "Rookie found and delivered all relics that Rascal could take. Rookie became a true Booty Hunter!"
+},
+{
+"id": 2305,
+"ns": "ST_Quests",
+"key": "BootyHunter_Counter_00",
+"en": "Delivered relics"
+},
+{
+"id": 2306,
+"ns": "ST_Quests",
+"key": "BootyHunter_Description",
+"en": "In a misterious island that is centuries old, who knows what kind of relics could be found? Of course, as a pirate and a purser, Rookie's crewmate Rascal wants to know, and is willing to reward Rookie for finding them all."
+},
+{
+"id": 2307,
+"ns": "ST_Quests",
+"key": "BootyHunter_Name",
+"en": "Booty Hunter"
+},
+{
+"id": 2308,
+"ns": "ST_Quests",
+"key": "BootyHunter_Objective_00",
+"en": "Find relics and deliver them to Rascal."
+},
+{
+"id": 2309,
+"ns": "ST_Quests",
+"key": "CaelensFate_Complete",
+"en": "Rookie gave information about Caelen's fate to Yonis, as so, Yonis could finally have closure about what happened to his old friend."
+},
+{
+"id": 2310,
+"ns": "ST_Quests",
+"key": "CaelensFate_Description",
+"en": "Yonis had a human friend, long before the Angry Mermaids got to this place. After countless years without seeing his friend Caelen, it would certainly be nice for Yonis to hear about his friend again."
+},
+{
+"id": 2311,
+"ns": "ST_Quests",
+"key": "CaelensFate_Name",
+"en": "Caelen's Fate"
+},
+{
+"id": 2312,
+"ns": "ST_Quests",
+"key": "CaelensFate_Objective_00",
+"en": "Find out what happened to Caelen"
+},
+{
+"id": 2313,
+"ns": "ST_Quests",
+"key": "CaelensFate_Objective_01",
+"en": "Tell Yonis about Caelen's outcome"
+},
+{
+"id": 2314,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Complete",
+"en": "Rookie denied to give Cornelius's journal pages to Rolf. Whew! Rolf's sanity was hanging by a thread of faith towards his captain. Who know what could've happened if Rolf had known about Cornelius's betrayal? It's great that he managed to put all this behind."
+},
+{
+"id": 2315,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Counter_00",
+"en": "Cornelius's log's found"
+},
+{
+"id": 2316,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Description",
+"en": "Rolf seems passionate about proving his captain, Cornelius Stormwind, didn't kill their crewmates. There might be journals around the area that could hint about what really happened to them all. Rookie should find and read those journals to help Rolf out."
+},
+{
+"id": 2317,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Fail",
+"en": "After discovering that his captain wasn't innocent at all, Rolf became enraged and started attacking everything around him, becoming another victim of this cursed Island."
+},
+{
+"id": 2318,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Name",
+"en": "The Captain's Innocence"
+},
+{
+"id": 2319,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Objective_00",
+"en": "Find Captain Cornelius's journal pages"
+},
+{
+"id": 2320,
+"ns": "ST_Quests",
+"key": "CaptainsInnocence_Objective_01",
+"en": "Report back to Rolf"
+},
+{
+"id": 2321,
+"ns": "ST_Quests",
+"key": "CaptainsTreasure_Complete",
+"en": "Captain Sulen has the Jade Crown, after having her crew look for it for ages. Seems good to have such strong crew as the Houfeng on Rookie's side."
+},
+{
+"id": 2322,
+"ns": "ST_Quests",
+"key": "CaptainsTreasure_Description",
+"en": "Captain Sulen didn't seem to be kidding when she said she'll only free Joren under those conditions. Rookie should find the relic she was talking about... giving Captain Sulen the Jade Crown means Joren gets rescued for free."
+},
+{
+"id": 2323,
+"ns": "ST_Quests",
+"key": "CaptainsTreasure_Fail",
+"en": "Rookie couldn't manage to give the Jade Crown to Captain Sulen. Will the Houfeng get their hands on it some other way?"
+},
+{
+"id": 2324,
+"ns": "ST_Quests",
+"key": "CaptainsTreasure_Name",
+"en": "A Captain's Treasure"
+},
+{
+"id": 2325,
+"ns": "ST_Quests",
+"key": "CaptainsTreasure_Objective_00",
+"en": "Find the Jade Crown"
+},
+{
+"id": 2326,
+"ns": "ST_Quests",
+"key": "CaptainsTreasure_Objective_01",
+"en": "Give the Jade Crown to Captain Sulen"
+},
+{
+"id": 2327,
+"ns": "ST_Quests",
+"key": "GreaterMarkKeeper_Complete",
+"en": "Rookie found all Shrine Essences that the Guru wanted! Now that the Guru is alongside Rookie, everything might even get a little more... chill."
+},
+{
+"id": 2328,
+"ns": "ST_Quests",
+"key": "GreaterMarkKeeper_Counter_00",
+"en": "Shrine Essences delivered"
+},
+{
+"id": 2329,
+"ns": "ST_Quests",
+"key": "GreaterMarkKeeper_Description",
+"en": "What an odd character that Guru is.\nHe talked about Shrine essences that Rookie needs gather throughout the island. He did mention rewards, so... why not?"
+},
+{
+"id": 2330,
+"ns": "ST_Quests",
+"key": "GreaterMarkKeeper_Name",
+"en": "Greater Mark Keeper"
+},
+{
+"id": 2331,
+"ns": "ST_Quests",
+"key": "GreaterMarkKeeper_Objective_00",
+"en": "Find Shrine Essences and deliver them to Guru."
+},
+{
+"id": 2332,
+"ns": "ST_Quests",
+"key": "IntriguingStoneTablet_Complete",
+"en": "Rookie found the three stone tablets he was looking for. They hold information about temples he ought to seek."
+},
+{
+"id": 2333,
+"ns": "ST_Quests",
+"key": "IntriguingStoneTablet_Description",
+"en": "That odd stone tablet has words about three other stone tablets hidden around the land. Although enigmatic, they apparently hold importance in Rookie's journey, somehow. Finding them could probably help Rookie understand what happened around this place."
+},
+{
+"id": 2334,
+"ns": "ST_Quests",
+"key": "IntriguingStoneTablet_Name",
+"en": "The Intriguing Stone Tablet"
+},
+{
+"id": 2335,
+"ns": "ST_Quests",
+"key": "IntriguingStoneTablet_Objective_00",
+"en": "Find the three stone tablets mentioned when you first got to this place."
+},
+{
+"id": 2336,
+"ns": "ST_Quests",
+"key": "LeavingIsland_Complete",
+"en": "Rookie managed to find people to sail the ship. Now, Tim and Rookie need to find a way to actually leave this place."
+},
+{
+"id": 2337,
+"ns": "ST_Quests",
+"key": "LeavingIsland_Counter_00",
+"en": "Assembled crew"
+},
+{
+"id": 2338,
+"ns": "ST_Quests",
+"key": "LeavingIsland_Description",
+"en": "Tim has a boat, but he needs a large enough crew to navigate it. Anyone Rookie doesn't take to the boat is stuck on this island forever."
+},
+{
+"id": 2339,
+"ns": "ST_Quests",
+"key": "LeavingIsland_Name",
+"en": "Leaving the Island"
+},
+{
+"id": 2340,
+"ns": "ST_Quests",
+"key": "LeavingIsland_Objective_00",
+"en": "Assemble a crew to navigate the escape ship."
+},
+{
+"id": 2341,
+"ns": "ST_Quests",
+"key": "MissingFamily_Completed",
+"en": "Due to Rookie's efforts, Joren is safe and sound alongside Patches at the Ancient Crossroads."
+},
+{
+"id": 2342,
+"ns": "ST_Quests",
+"key": "MissingFamily_Description",
+"en": "Patches wouldn't be able to go on without his other half, and every other crewmember can see that.\n\nRookie should try and find Joren, so the couple can be reunited."
+},
+{
+"id": 2343,
+"ns": "ST_Quests",
+"key": "MissingFamily_Fail",
+"en": "Patches went to look for Joren himself... that is no good, considering the curse that haunts this island. As Rookie is the only one immune to the corruption, one can only pray for Joren and Patches to meet again someday..."
+},
+{
+"id": 2344,
+"ns": "ST_Quests",
+"key": "MissingFamily_Name",
+"en": "The Missing Family"
+},
+{
+"id": 2345,
+"ns": "ST_Quests",
+"key": "MissingFamily_Objective_00",
+"en": "Find where Joren ended up"
+},
+{
+"id": 2346,
+"ns": "ST_Quests",
+"key": "MissingFamily_Objective_01",
+"en": "Find a way to rescue Joren"
+},
+{
+"id": 2347,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Complete",
+"en": "Rookie has put the ghost of Captain James to rest. Figuring out his plans was not easy, but accepting a Captain's betrayal is definitely worse. Rookie got the Captain's jacket out of it."
+},
+{
+"id": 2348,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Description",
+"en": "After hearing Pepperoni's last words, it is clear that something happened before the Angry Mermaids got to this island.\nRookie should figure out what happened on the ship, and most importantly, where is Captain James Ramsey."
+},
+{
+"id": 2349,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Name",
+"en": "Mystery Among the Mermaids"
+},
+{
+"id": 2350,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Objective_00",
+"en": "Miro said he thinks he heard some words of a ritual coming out of the captain's quarters. Should the Angry mermaids be concerned about that?"
+},
+{
+"id": 2351,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Objective_01",
+"en": "Beatriz said this island was never supposed to be here. She knows all there is about navigation, so it must be true. How could this be?"
+},
+{
+"id": 2352,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Objective_02",
+"en": "Ortega said that the Captain was trying to hurt the crew, and that if it wasn't for Ortega, he would've done it. How could this happen?"
+},
+{
+"id": 2353,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Objective_03",
+"en": "Rascal said Rookie must find the captain to truly figure out what happened."
+},
+{
+"id": 2354,
+"ns": "ST_Quests",
+"key": "MysteryAmongTheMermaids_Objective_04",
+"en": "Find out what happened to Captain James."
+},
+{
+"id": 2355,
+"ns": "ST_Quests",
+"key": "NewCook_Complete",
+"en": "Okiros has his equipment again. That's great! What dishes wil he cook now?"
+},
+{
+"id": 2356,
+"ns": "ST_Quests",
+"key": "NewCook_Description",
+"en": "Okiros seems to be such a great cook. Rookie should try some of his dishes to ease the despair around this cursed land...\nRookie needs to help Okiros out by retrieving his cooking equipment. Okiros would get it himself, if only that fish could swim."
+},
+{
+"id": 2357,
+"ns": "ST_Quests",
+"key": "NewCook_Name",
+"en": "A New Cook"
+}
+]

@@ -1,0 +1,188 @@
+[
+{
+"id": 2406,
+"ns": "ST_Tablets",
+"key": "B0A_AboutTheAbyssalCorruption",
+"en": "Those who read these words likely know the corruption's touch.\n\nSome say that it is the effect of sharing existance with ethereal souls. Others blame it on Karma's clutch.\n\nYet, all agree: Abyssal Corruption breeds hostility, attacks, and... gills."
+},
+{
+"id": 2407,
+"ns": "ST_Tablets",
+"key": "B0A_AboutTheKnower",
+"en": "In dire straits, the Old Folk sought a guiding hand. When a prophet arose, offering visions that initially benefitted all, many shifted their faith toward him. However, as his power grew so did his selfishness, and Takon's darker nature emerged. His actions wreaked havoc, and the Old Folk people were split in half."
+},
+{
+"id": 2408,
+"ns": "ST_Tablets",
+"key": "B0A_AboutTheOldFolkOrigins",
+"en": "The Old Folk were once devout, worshiping the mighty Leviathan. Under its blessing, the island flourished, enabling the Old Folk to encounter other peoples and cultures. With growth came strife, with war knocking at their doorstep."
+},
+{
+"id": 2409,
+"ns": "ST_Tablets",
+"key": "B0A_AboutTheShrines",
+"en": "Shrines nurture life and bring divine protection since long before any had set foot on the island.\nOnce the Shrines became dormant, every corner of the island succumbed to the Abyssal Corruption.\nReactivating the Shrines will not eliminate the corruption, but it will diminish its vile effects around it."
+},
+{
+"id": 2410,
+"ns": "ST_Tablets",
+"key": "B0A_QuestGiverTablet_01",
+"en": "Stranger, if these words reveal themselves to you, know they are meant for your eyes alone.\n\nSeek your answers in the Old Folk Village, deep within the Abyssal Woods.\n\nA potent curse binds this island. To break free and escape its grasp, you must embrace your destiny."
+},
+{
+"id": 2411,
+"ns": "ST_Tablets",
+"key": "B0A_TidalStrongholdIntro",
+"en": "Brace yourself, for the journey unfolds.\nAhead lies testing grounds through which only the truly deserving can get through.\nThe grounds of the Tidal Stronghold keep the unworthy away."
+},
+{
+"id": 2412,
+"ns": "ST_Tablets",
+"key": "B0B_CalanthusStatue",
+"en": "Calanthus, Warrior Priest. \n\nMark Keeper bearer of the Mark of the Binding"
+},
+{
+"id": 2413,
+"ns": "ST_Tablets",
+"key": "B0B_CombatTutorial_01",
+"en": "Use \"Left Mouse Button\" to do a Basic Attack."
+},
+{
+"id": 2414,
+"ns": "ST_Tablets",
+"key": "B0B_CombatTutorial_02",
+"en": "Use \"SPACE\" to roll. Rookie is briefly invencible while rolling."
+},
+{
+"id": 2415,
+"ns": "ST_Tablets",
+"key": "B0B_EurydaraStatue",
+"en": "Eurydara, Priestess of the Shrines. \n\nMark Keeper bearer of the Mark of the Journey"
+},
+{
+"id": 2416,
+"ns": "ST_Tablets",
+"key": "B0B_FaidonStatue",
+"en": "Faidon Tolakus, High Priest of the Old Folk. \n\nMark Keeper bearer of the Mark of the Essence"
+},
+{
+"id": 2417,
+"ns": "ST_Tablets",
+"key": "B0B_GlaucusStatue",
+"en": "Glaucus, Priest of the Fishermen. \n\nMark Keeper bearer of the Mark of the Flow"
+},
+{
+"id": 2418,
+"ns": "ST_Tablets",
+"key": "B0B_HalcyonStatue",
+"en": "Halcyon, Priest of Coins. \n\nMark Keeper bearer of the Mark of the Rift"
+},
+{
+"id": 2419,
+"ns": "ST_Tablets",
+"key": "B0B_LeviathanTablet",
+"en": "Sing, O' Siren, of Leviathan, the sea's eternal king,\nWhose blessings graced our shores, revered by Old Folks' kin.\nIn ancient times, it graced our land with blessings of the deep,\nBestowed us his shrines, from age to age, our souls in keep."
+},
+{
+"id": 2420,
+"ns": "ST_Tablets",
+"key": "B0B_NereidaStatue",
+"en": "Nereida, Priestess of Travelling. \n\nMark Keeper bearer of the Mark of the Vortex"
+},
+{
+"id": 2421,
+"ns": "ST_Tablets",
+"key": "B0B_ShrineTutorial",
+"en": "In ancient days, when time was young,\nShrines stood tall beneath the sun.\nBefore the footfalls of mortal tread,\nShrines held sway, their aura spread."
+},
+{
+"id": 2422,
+"ns": "ST_Tablets",
+"key": "B1A_AboutTheMainQuest",
+"en": "The ruins guard our people's stories, secrets buried deep within.\nTo delve into our history’s depth, seek the concealed switch.\nThe path to knowledge shall be open."
+},
+{
+"id": 2423,
+"ns": "ST_Tablets",
+"key": "B1A_AboutWesternRuins",
+"en": "The Western Ruins, once just a beautiful sight, became the key to a grander scheme.\n\nAs the doors to the Tidal Stronghold were closed due to the Cultist's uprise,\n\nThe only key to unlock the gates lies in front of these words."
+},
+{
+"id": 2424,
+"ns": "ST_Tablets",
+"key": "B1A_EurydaraStatue",
+"en": "As a journey begins, it's easy for one to stray or lose their way.\nNot so for Eurydara, the Priestess of the Shrines.\nNone know the path ahead as well as she does, the bearer of the Mark of the Journey."
+},
+{
+"id": 2425,
+"ns": "ST_Tablets",
+"key": "B2A_NereidaStatue",
+"en": "Round and round, like a vortex's dance, swirling without cease,\n\nThe Priestess of Travel roams, ensuring the Old Folk's peace.\n\nFor Nereida, caring hearts and helping hands will never cease."
+},
+{
+"id": 2426,
+"ns": "ST_Tablets",
+"key": "B2A_RoyalGardenIntro",
+"en": "Do not be deceived by the Royal Gardens' tranquil façade,\n\nThese lands, like any other on the island, have been the stage to the Abyssal Corruption.\n\nBeware of the beasts lurking amidst the gardens."
+},
+{
+"id": 2427,
+"ns": "ST_Tablets",
+"key": "B3A_HighPeaksIntro",
+"en": "The High Peaks, towering and frigid, crown the height of our island.\n\nLet neither the wondrous sight nor the biting cold divert you as you go.\n\nIn the wake of corruption, tread cautiously, for beasts now roam the trails."
+},
+{
+"id": 2428,
+"ns": "ST_Tablets",
+"key": "B3B_ForgottenPassagewayAndCivilWar",
+"en": "As the nation divided, the ousted sought solace and a place to thrive.\n\nHence, the Priest of Coins committed his days to repel the cult's sway.\n\nNever had the opposition encountered such benevolence in a being.\n\nNo victims of the stone enchantment linger near the passageway."
+},
+{
+"id": 2429,
+"ns": "ST_Tablets",
+"key": "B3B_ForgottenPassagewayIntro",
+"en": "Built to repel the unworthy, and keep the name of the Knower away,\n\nThe Forgotten Passageway is a fortress of valor, where honor is bred."
+},
+{
+"id": 2430,
+"ns": "ST_Tablets",
+"key": "B3B_HalcyonIntroduction",
+"en": "In the heart of the Forgotten Passageway, the Priest of Coins awaits.\n\nHalcyon, bearer of the Mark of the Rift, has devoted his being to protecting these lands."
+},
+{
+"id": 2431,
+"ns": "ST_Tablets",
+"key": "B3B_PeaksAndVaults",
+"en": "Long before it became a barrier against the cult's influence,\n\nThis path led to the high peaks, where treasures are hidden away.\n\nNow it stands forsaken, the Forgotten Passageway."
+},
+{
+"id": 2432,
+"ns": "ST_Tablets",
+"key": "B4A_CalanthusStatue",
+"en": "Calanthus displayed his might in battles against the Knower's army.\n\nThe blood of cultists stains the hands of the Warrior Priest, bearer of the Mark of the Binding.\n\nFighters as such are born, not made. Calanthus secured his renown by defending our people with all his heart."
+},
+{
+"id": 2433,
+"ns": "ST_Tablets",
+"key": "B4A_FaidonStatue",
+"en": "The high priest, once a leader, saw his beloved island torn asunder. \n\nThose who were loyal to him fought against a curse, while the cultists were turned to stone.\n\nStill, the bearer of the Mark of the Essence remained steadfast in his principles.\n\nSacrifice was required, yet Faidon Tolakus stands eternal, guarding all from the cult's bane."
+},
+{
+"id": 2434,
+"ns": "ST_Tablets",
+"key": "B4A_LeviathanWorships",
+"en": "The truest of the Old Folk will pledge their hearts to this land, as the Mark of the Deep enlightens our souls. \n\nLeviathan's blessing sparked our ascent, yet defying him led to our downfall. \n\nWhen the Knower submerged him beneath the waves, chaos ensued, exacting a price yet to be reckoned."
+},
+{
+"id": 2435,
+"ns": "ST_Tablets",
+"key": "B4A_OldFolkWayofLiving",
+"en": "This village, now a refuge for the opposition, once welcomed us as kin. \n\nThe wooden houses hold eons of history of our ancestors. \n\nBy battling the cultists and defying the curse, we honor the legacy of those who came before us."
+},
+{
+"id": 2436,
+"ns": "ST_Tablets",
+"key": "B4A_WhyTabletsExist",
+"en": "The Old Folk must never forget their origins.\n\nCherish the letters from your loved ones, and the images of the mighty Leviathan. \n\nTurn to these tablets whenever your mind feels unclear."
+}
+]

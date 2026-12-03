@@ -1,0 +1,182 @@
+[
+{
+"id": 997,
+"ns": "ST_Journals_Humans",
+"key": "SectionDescription_Houfeng",
+"en": "The Houfeng Crew, notorious among pirate circles, sails the seas with a blend of daring and cunning that sets them apart. Legends in the world of piracy, they thrived for ages but mysteriously went missing years ago. Not a word about them has been heard ever since."
+},
+{
+"id": 998,
+"ns": "ST_Journals_Humans",
+"key": "SectionDescription_ImperialNavy",
+"en": "Roaming the vast oceans, the Imperial Navy tirelessly sought riches for their nation while combating piracy at every turn. Despite some members' pirate pasts, they vowed to leave that life behind, dedicating themselves to upholding the honor and integrity of the navy."
+},
+{
+"id": 999,
+"ns": "ST_Journals_Humans",
+"key": "SectionDescription_LostPirates",
+"en": "Many pirates dedicate their lives to seeking treasures, wealth, and territory. However, some unfortunate souls stumbled upon this cursed island, where they were afflicted by the Abyssal Corruption. This malevolent force transformed these fallen pirates into savage beasts, forever changed by its dark influence."
+},
+{
+"id": 1000,
+"ns": "ST_Journals_Humans",
+"key": "SectionTitle_Houfeng",
+"en": "Houfeng Pirates"
+},
+{
+"id": 1001,
+"ns": "ST_Journals_Humans",
+"key": "SectionTitle_ImperialNavy",
+"en": "Imperial Navy"
+},
+{
+"id": 1002,
+"ns": "ST_Journals_Humans",
+"key": "SectionTitle_LostPirates",
+"en": "Lost Pirates"
+},
+{
+"id": 1003,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_AbyssalOldFolk",
+"en": "The Abyssal Old Folk, once resistors against the cult's tyranny, have succumbed to the deepest depths of abyssal corruption. Transformed into savage beasts, they are hostile towards any living creature they encounter, devoid of hope for ever reclaiming their former lives as ordinary Old Folk."
+},
+{
+"id": 1004,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Calanthus",
+"en": "Calanthus, a mark keeper and bearer of the Mark of the Binding, and an outspoken member of the Opposition, dared to challenge the decision of confinement on the island. He took matters into his own hands by stealing Faidon's stone tablets along with his friend Yonis, both envisioning a day when a beacon of hope would arise to vanquish the cultists and liberate the Old Folk from the eternal wait amid the abyssal corruption."
+},
+{
+"id": 1005,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Cultist",
+"en": "The cult members fervently worship Takon, unwavering in their commitment to his vision. Reawakened after being set in stone for years, they zealously spread their principles, sparing no effort to enforce their dominance. They will fight anyone who stands in their way, wreaking havoc upon the island to ensure the cult's ascendancy."
+},
+{
+"id": 1006,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Eurydara",
+"en": "Eurydara, a resilient mark keeper, has spent her life combating the cultists with unwavering determination. Her profound connection to the islands is manifested through her intimate bond with the shrines. As the bearer of the Mark of the Journey, she possesses intimate knowledge of the island's secrets and is steadfast in her commitment to aiding those who seek to end the Cult of the Deep."
+},
+{
+"id": 1007,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Faidon",
+"en": "Reverend Faidon Tolakus, once revered among the Old Folk, now mourns their destruction and the island's demise under Takon's tyranny. Faidon is not only the leader of the Opposition but also was the leader of the Old Folk before the civil war commenced. He wielded the soul jar to turn the cultists into stone, a desperate measure to halt their havoc and protect his people."
+},
+{
+"id": 1008,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Glaucus",
+"en": "Glaucus, the fishermen's priest, led a life of labor and resilience. In the battle against the cultists, he relentlessly exerted himself, embodying the spirit of a mark keeper determined to eradicate the Cult of the Deep. Glaucus bears the Mark of the Flow, guiding his unwavering commitment to this noble cause."
+},
+{
+"id": 1009,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Guru",
+"en": "The Guru, an elderly member of the Old Folk, sought refuge at the Haven of the Free People when the civil war erupted. There, he spent decades in meditation, untouched by the abyssal corruption. He is very patient, caring, and remarkably... chill."
+},
+{
+"id": 1010,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Halcyon",
+"en": "The Priest of Coins, bearer of the Mark of the Rift, Halcyon has demonstrated immense strength and determination in defending the land against the cult's onslaught. Following the outbreak of the civil war, he dedicated himself to protecting the forgotten passageway, ensuring that no cultist would breach its defenses."
+},
+{
+"id": 1011,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Nereida",
+"en": "Nereida, the Priestess of Travel, defies expectations with her formidable strength and compassionate heart. Unyielding in her resolve, she vows never to forgive the Cult of the Deep for the suffering inflicted upon her people. As a mark keeper bearing the Mark of the Vortex, she strives to end the cult's reign and safeguard the fate of the Old Folk."
+},
+{
+"id": 1012,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Okiros",
+"en": "Okiros, a charismatic cook on the lookout for exotic spices, is an Old Folk who harbored the ideals of the opposition, lacking the ability to fight the cultists with his own hands. Upon hearing Zinovia's prophecy of a savior, he dedicated himself to aiding anyone able to decipher the stone tablets, hopeful that they might be the chosen one foretold by the prophet."
+},
+{
+"id": 1013,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_OldFolkUndead",
+"en": "The Undead Old Folk are the spectral remnants of those who perished on the island over centuries of the corruption's grip. Lacking consciousness or purpose, they wander as lifeless entities, driven solely by an insatiable thirst for blood, haunting the land with their relentless presence."
+},
+{
+"id": 1014,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_OppositionVillagers",
+"en": "The village served as a sanctuary for members of the Opposition, offering shelter from the relentless attacks of the Cult. Led by Faidon, these determined fighters strategize and prepare their next moves, steadfast in their mission to prevent the dominance of the Cult of the Deep."
+},
+{
+"id": 1015,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Takon",
+"en": "Takon Erodus, once revered as \"the knower\" for his prophetic visions, turned to darkness, sparking a civil war for godlike power. His cultists desecrated shrines, crafting masks from their stones, symbols of both protection and tyranny. As his power grew, so did the shadow of his tyranny, eclipsing the very principles he once upheld."
+},
+{
+"id": 1016,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Tim",
+"en": "Despite his appearance as a cultist, Tim opposes the principles of the Cult of the Deep. He secretly built an escape ship, essential for Rookie and others to leave the island. Tim's reluctant association with the cult must remain hidden, as any disclosure would be deemed treason against Takon, punishable by severe consequences."
+},
+{
+"id": 1017,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Yonis",
+"en": "Yonis, a former blacksmith and member of the Opposition, fled with Calanthus, stealing stone tablets from Faidon due to disagreement over eternal lockdown orders. Guarding Calanthus's Mark of the Binding, he clings to hope that the prophecy of a mark keeper freeing the Old Folk will eventually come true."
+},
+{
+"id": 1018,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryDescription_Zinovia",
+"en": "Zinovia, gifted with visions akin to those of Takon, was once his sibling but grew distant early on. Contrary to Takon's ideals, she fervently seeks to defeat the cult alongside the Opposition. Using her visions, she inspires hope among her allies, prophesying the arrival of a mark keeper destined to liberate Old Folk Island from the eternal torment of abyssal corruption."
+},
+{
+"id": 1019,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_AbyssalOldFolk",
+"en": "Abyssal OldFolk"
+},
+{
+"id": 1020,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_Cultist",
+"en": "Cultists"
+},
+{
+"id": 1021,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_Faidon",
+"en": "Faidon"
+},
+{
+"id": 1022,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_Guru",
+"en": "Guru"
+},
+{
+"id": 1023,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_OldFolkUndead",
+"en": "OldFolk Undead"
+},
+{
+"id": 1024,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_OppositionVillagers",
+"en": "Opposition Villagers"
+},
+{
+"id": 1025,
+"ns": "ST_Journals_OldFolks",
+"key": "EntryTitle_Takon",
+"en": "Takon"
+},
+{
+"id": 1026,
+"ns": "ST_Journals_OldFolks",
+"key": "SectionDescription_Commoners",
+"en": "During the Old Folk civil war, the cultists ruthlessly targeted anyone who opposed them. While some Old Folk bravely fought back as part of the Opposition, others opted to flee, seeking shelter or simply striving to survive amidst the chaos and turmoil of those troubled times."
+}
+]

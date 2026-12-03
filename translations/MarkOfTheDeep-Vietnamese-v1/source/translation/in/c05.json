@@ -1,0 +1,344 @@
+[
+{
+"id": 424,
+"ns": "ST_Demo_Dialogues",
+"key": "BlacksmithConditionalDialogueLine",
+"en": "So I will asume you liked my skill with upgrading eh? want me to work on yer weapons again?"
+},
+{
+"id": 425,
+"ns": "ST_Demo_Dialogues",
+"key": "BlacksmithExhausted01Line",
+"en": "Let me work on yer weapons!"
+},
+{
+"id": 426,
+"ns": "ST_Demo_Dialogues",
+"key": "BlacksmithExhausted02Line",
+"en": "I'm afraid yer weapons are fully upgraded, there's nothing I can give ye my friend."
+},
+{
+"id": 427,
+"ns": "ST_Demo_Dialogues",
+"key": "BlacksmithFirstEncounterLine",
+"en": "Oi travaller, want to upgrade yer weapons?"
+},
+{
+"id": 428,
+"ns": "ST_Demo_Dialogues",
+"key": "FarrymanFirstEncounterALine01",
+"en": "Hello, stranger!"
+},
+{
+"id": 429,
+"ns": "ST_Demo_Dialogues",
+"key": "FarrymanFirstEncounterALine02",
+"en": "I am the Ferryman, and I can take you to places you have already visited!"
+},
+{
+"id": 430,
+"ns": "ST_Demo_Dialogues",
+"key": "FarrymanFirstEncounterBLine01",
+"en": "Be careful, for what lies beyond these destinations"
+},
+{
+"id": 431,
+"ns": "ST_Demo_Dialogues",
+"key": "FarrymanFirstEncounterBLine02",
+"en": "is absurdly unimaginable!"
+},
+{
+"id": 432,
+"ns": "ST_Demo_Dialogues",
+"key": "FarrymanFirstEncounterCLine",
+"en": "Where would you like to go today?"
+},
+{
+"id": 433,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenConditionalDialogue01Line",
+"en": "I know ye might be dealing with so many problems. But please, find and bring my brother Patches here. He is all I have."
+},
+{
+"id": 434,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenConditionalDialogue02Line",
+"en": "Ye found Patches! I owe ye a bucket of gold now. And my deepest gratitude."
+},
+{
+"id": 435,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenExhausted01Line",
+"en": "If ye find Patches, bring him here as soon as possible."
+},
+{
+"id": 436,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenExhausted02Line",
+"en": "Ye be a true hero, lad. Thanks again for saving me and my brother."
+},
+{
+"id": 437,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenExhaustedRescuable01Line",
+"en": "I'm heading to the Mermaid, but please keep an eye out for Patches. Trust me, he is still alive. "
+},
+{
+"id": 438,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenExhaustedRescuable02Line",
+"en": "I can't wait to see my brother well."
+},
+{
+"id": 439,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenFirstEncounterALine01",
+"en": "Thank goodness. I had the feeling I was the only one here."
+},
+{
+"id": 440,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenFirstEncounterALine02",
+"en": "Others are alive? Aye, I'll be heading there. Please keep an eye out for my brother Patches. I know he's still alive."
+},
+{
+"id": 441,
+"ns": "ST_Demo_Dialogues",
+"key": "JorenFirstEncounterBLine02",
+"en": "Patches is alive? By the thirteen seas! I'm heading to the Angry Mermaid then."
+},
+{
+"id": 442,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line01",
+"en": "Salutations, pirate."
+},
+{
+"id": 443,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line02",
+"en": "I wonder why thou art not affected by the Abyssal Corruption. Last time I met a person who had not fallen prey to it was before the fall of the Knower."
+},
+{
+"id": 444,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line03",
+"en": "Oh dearest, how long hath it been...? Two, three thousand years? Mind is feeble, some days I simply can't recall."
+},
+{
+"id": 445,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line04",
+"en": "The Knower united the land under a single religion yet  ended up desiring the power of the gods.  He encountered a way to capture a god.  He summoned the Leviathan and absorbed his faculties  becoming the new soul collector"
+},
+{
+"id": 446,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line05",
+"en": "The Knower united the land under a single religion, but tarnished his legacy craving for power that was not meant for a man. Yet, he found a way to capture a god. He summoned the Leviathan, absorbed his powers and became the new soul collector."
+},
+{
+"id": 447,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line06",
+"en": "A hero surged and the Knower was imprisoned for eternity. Yet, the corruption stayed behind. With the passing of time, everyone became either insane or dead. Except me and a few others. Yet, thou seem unaffected?"
+},
+{
+"id": 448,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue01Line07",
+"en": "Mayhap thou art the one who saves us? We've been living this nightmare for too long. I bid thee luck, young buccaneer."
+},
+{
+"id": 449,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue02Line01",
+"en": "Thou hast collected all three treasures. The gates of the Volcano are now open. Thy destiny lies inside."
+},
+{
+"id": 450,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue02Line02",
+"en": "But beware. The Old Folk who slumber within might not be as friendly as I am."
+},
+{
+"id": 451,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue03Line01",
+"en": "Is that the Blunderbuss thou are bearing? I still remember the pirate who left it behind. I believe he turned into a seashell of a very peculiar shape... A rather unexpected memory."
+},
+{
+"id": 452,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue03Line02",
+"en": "I believe interacting with these pirates is improving mine mind a bit. So lively, so eager to eat well, to drink well."
+},
+{
+"id": 453,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue04Line01",
+"en": "Thou hast learned the Dive Attack. That's an ancient technique used by the Old Folks to defend against invading armies."
+},
+{
+"id": 454,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue04Line02",
+"en": "One less treasure to go."
+},
+{
+"id": 455,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue05Line01",
+"en": "The mighty Dash! Now nought can very stand in thy way."
+},
+{
+"id": 456,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue05Line02",
+"en": "A masterpiece of a job, pirate."
+},
+{
+"id": 457,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue06Line01",
+"en": "I am beyond words. Thou hast done the unthinkable."
+},
+{
+"id": 458,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue06Line02",
+"en": "Yet, the island is dying. Thou shall want to traverse it carefully. More monsters lurk now than ever before."
+},
+{
+"id": 459,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue06Line03",
+"en": "Best of luck, pirate. May the spirit of the dead Old Folks guide thy way."
+},
+{
+"id": 460,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosConditionalDialogue06Line04",
+"en": "When thou hast all three treasures, come to me and the Crimson Gates shall be open."
+},
+{
+"id": 461,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosExhausted01Line01",
+"en": "Thousands of years ago, I was a cook working for a noble family in the capital. Hmm, I love the smell of fresh herbs and spices on a freshly-caught fish fillet."
+},
+{
+"id": 462,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosExhausted01Line02",
+"en": "And to this day, that is how I still spend most of mine day. While I keep mine mind busy with cooking, the Corruption leaves me alone."
+},
+{
+"id": 463,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosExhausted01Line03",
+"en": "[remove]"
+},
+{
+"id": 464,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosExhausted02Line01",
+"en": "I was It is not easy to see the island being ravaged so fiercely."
+},
+{
+"id": 465,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosExhausted02Line02",
+"en": "Yet, it had to be done. Finish thy mission so we can leave this forsaken place for good. "
+},
+{
+"id": 466,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterALine01",
+"en": "Well"
+},
+{
+"id": 467,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterALine02",
+"en": "Yes, the fish-man is talking to thee. Join closer. Should I hast no reason to fear thee, thou hast no reason to fear me."
+},
+{
+"id": 468,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterALine03",
+"en": "I am Okiros, would I remember correctly.  It takes effort to keep one's sanity in here. Thou see it in the friends thou find. Add a few thousand years, and thou shall understand the burden of carrying mine woes."
+},
+{
+"id": 469,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterALine04",
+"en": "Enough chatting. Should thou crave to hear more, head to the high peak mountains, where thou shall encounter a tool to help traverse the island."
+},
+{
+"id": 470,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterBLine01",
+"en": "Greetings again."
+},
+{
+"id": 471,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterBLine02",
+"en": "Thou hast reached the arena. There is a most special piece of equipment for thee if thou survive its perils."
+},
+{
+"id": 472,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterBLine03",
+"en": "No more giving up, so best luck to thee."
+},
+{
+"id": 473,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterCLine01",
+"en": "Well done, pirate."
+},
+{
+"id": 474,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterCLine02",
+"en": "In thy hands lies the hookshot, which shall help thou traverse the harsh terrains of the island."
+},
+{
+"id": 475,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterCLine03",
+"en": "Thy future lies inside the volcano, yet crimson gates block thy way. They shall open once thou locate three treasures."
+},
+{
+"id": 476,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterCLine04",
+"en": "A blunderbuss, a dive ability and a Dash. Only then thou shall be able to face thy destiny."
+},
+{
+"id": 477,
+"ns": "ST_Demo_Dialogues",
+"key": "OkirosFirstEncounterCLine05",
+"en": "If thou need me, I shall be cooking. Lots of people are gathering at a shipwreck, and it's likely they would appreciate good food."
+},
+{
+"id": 478,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue01Line01",
+"en": "In your hands, the hook is a formidable weapon. You are very skilled."
+},
+{
+"id": 479,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue01Line02",
+"en": "I carry things that can make it even better."
+},
+{
+"id": 480,
+"ns": "ST_Demo_Dialogues",
+"key": "PatchesConditionalDialogue01Line03",
+"en": "Why don't you take a look? Might find something useful."
+}
+]

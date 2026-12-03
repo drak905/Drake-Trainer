@@ -1,0 +1,434 @@
+[
+{
+"id": 1088,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_07_Line_01",
+"en": "This shelter... Mind and body can catch a break from the madness out there."
+},
+{
+"id": 1089,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_07_Line_02",
+"en": "I'm grateful you're untouched by this sickness, Rookie."
+},
+{
+"id": 1090,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_07_Line_03",
+"en": "I'm in no condition to fight, but I'll make sure I'll supply everything you need."
+},
+{
+"id": 1091,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_07_Line_04",
+"en": "Well, of course there's a price! What kind of pirate do you take me for?"
+},
+{
+"id": 1092,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_08_Line_00",
+"en": "You seem to be doing all right, lad."
+},
+{
+"id": 1093,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_08_Line_01",
+"en": "Need anything?"
+},
+{
+"id": 1094,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_09_Line_00",
+"en": "Ahoy, Rookie."
+},
+{
+"id": 1095,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_09_Line_01",
+"en": "Make sure you bring some gold."
+},
+{
+"id": 1096,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_10_Line_00",
+"en": "Happy to serve, Rookie."
+},
+{
+"id": 1097,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_10_Line_01",
+"en": "I'll be here if you need anything."
+},
+{
+"id": 1098,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_11_Line_00",
+"en": "Take care out there, Rookie."
+},
+{
+"id": 1099,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_11_Line_01",
+"en": "Hope these will help you on your journey."
+},
+{
+"id": 1100,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_12_Line_00",
+"en": "Hey hey, Cap."
+},
+{
+"id": 1101,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_12_Line_01",
+"en": "How can I be of service?"
+},
+{
+"id": 1102,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_13_Line_00",
+"en": "Captain Rookie! I like the sound of that."
+},
+{
+"id": 1103,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_13_Line_01",
+"en": "I hope you brought gold."
+},
+{
+"id": 1104,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_14_Line_00",
+"en": "I'm glad to be of service, Captain."
+},
+{
+"id": 1105,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_14_Line_01",
+"en": "I'll be here when you need me."
+},
+{
+"id": 1106,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_15_Line_00",
+"en": "Until next time, Captain Rookie."
+},
+{
+"id": 1107,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_15_Line_01",
+"en": "You can be my Captain but I'll still charge you"
+},
+{
+"id": 1108,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_16_Line_00",
+"en": "I'm afraid there's not much else for me to sell."
+},
+{
+"id": 1109,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_00",
+"en": "I still think it is crazy that we set sail in such terrible conditions."
+},
+{
+"id": 1110,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_01",
+"en": "I had warned the captain... We shouldn't have boarded that day."
+},
+{
+"id": 1111,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_02",
+"en": "Captain Ramsey knew about the risks. He knew exactly what he was getting us all into."
+},
+{
+"id": 1112,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_03",
+"en": "He definitely knew it... He... Whoa..."
+},
+{
+"id": 1113,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_04",
+"en": "Could it be possible that, by any reason, the captain would want to see us all dead?"
+},
+{
+"id": 1114,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_05",
+"en": "That is completely unthinkable... Yet, here we are..."
+},
+{
+"id": 1115,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Beatriz_Dialogue_17_Line_06",
+"en": "What must've been on his mind? Where the hell is that wretched man!?"
+},
+{
+"id": 1116,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_00_Line_00",
+"en": "Rookie! By the Siren, you're a sight for these weary eyes."
+},
+{
+"id": 1117,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_00_Line_01",
+"en": "You seem untouched by the corruption that plagues this land... How?"
+},
+{
+"id": 1118,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_00_Line_02",
+"en": "This place, it's unfamiliar to me. But if you've survived, there's hope others have too."
+},
+{
+"id": 1119,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_00_Line_03",
+"en": "I may be asking much, given the circumstances, but you appear to be in a much better shape than myself."
+},
+{
+"id": 1120,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_00_Line_04",
+"en": "Our crewmates could be anywhere on this island. You must seek them out."
+},
+{
+"id": 1121,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_01_Line_00",
+"en": "None of this makes any sense to me."
+},
+{
+"id": 1122,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_01_Line_01",
+"en": "We should've been lost to that storm, swallowed by the sea."
+},
+{
+"id": 1123,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_01_Line_02",
+"en": "If Beatriz is still alive, I will confirm with her. But this island is in no chart. Should not exist."
+},
+{
+"id": 1124,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_01_Line_03",
+"en": "The very air here feels tarnished. I feel it seeping into my bones and thoughts."
+},
+{
+"id": 1125,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_01_Line_04",
+"en": "I never imagined the Angry Mermaid and her crew would meet such a fate..."
+},
+{
+"id": 1126,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_02_Line_00",
+"en": "You're saying that a curse binds this island, and escape is but a fool's hope?"
+},
+{
+"id": 1127,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_02_Line_01",
+"en": "It is hard to dismiss your words, especially considering these Stone Tablets you speak of."
+},
+{
+"id": 1128,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_02_Line_02",
+"en": "Though I'm stuck in this camp, count on me for support on your journey."
+},
+{
+"id": 1129,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_00",
+"en": "So... Pepperoni is dead..."
+},
+{
+"id": 1130,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_01",
+"en": "It's one thing to hear of our crew's plight, another to lose such good souls."
+},
+{
+"id": 1131,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_02",
+"en": "He was shot before we shipwrecked?"
+},
+{
+"id": 1132,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_03",
+"en": "That's a dark and strange twist in our tale."
+},
+{
+"id": 1133,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_04",
+"en": "Sinister forces are at play here, forces beyond our understanding..."
+},
+{
+"id": 1134,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_05",
+"en": "But let's not get tangled in old mysteries now."
+},
+{
+"id": 1135,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_03_Line_06",
+"en": "Our priority remains clear – we've got crew out there, some still alive. Find them."
+},
+{
+"id": 1136,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_04_Line_00",
+"en": "Go on now, Rookie."
+},
+{
+"id": 1137,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_04_Line_01",
+"en": "We can't afford a moment's delay while our mates are still out there needing help."
+},
+{
+"id": 1138,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_05_Line_00",
+"en": "Oi, Rookie. Good to see you're still in one piece."
+},
+{
+"id": 1139,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_05_Line_01",
+"en": "Surviving in this accursed land is no small feat."
+},
+{
+"id": 1140,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_05_Line_02",
+"en": "Having Beatriz back here with us is a stroke of hope. You've done well in finding her."
+},
+{
+"id": 1141,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_05_Line_03",
+"en": "She's the best navigator I've ever seen. If we're ever to leave, she'll be the one guiding us to safety."
+},
+{
+"id": 1142,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_06_Line_00",
+"en": "Manfred... Pepperoni..."
+},
+{
+"id": 1143,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_06_Line_01",
+"en": "The skin of our crewmates has rotten. Their skeletons have risen with a lust for blood."
+},
+{
+"id": 1144,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_06_Line_02",
+"en": "It shivers me bones to think of the fate that has befallen the others."
+},
+{
+"id": 1145,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_06_Line_03",
+"en": "Nay, now's not the time to lose hope. There are still living crewmates to rescue."
+},
+{
+"id": 1146,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_06_Line_04",
+"en": "When we escape this forsaken place we'll be able to mourn the ones we lost."
+},
+{
+"id": 1147,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_07_Line_00",
+"en": "It is as I suspected..."
+},
+{
+"id": 1148,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_07_Line_01",
+"en": "We were sailing through charted waters. This island was not meant to be here."
+},
+{
+"id": 1149,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_07_Line_02",
+"en": "Beatriz is too skilled to miss a landmass like this. She blames herself, but it's not her fault."
+},
+{
+"id": 1150,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_07_Line_03",
+"en": "She warned the captain against sailing in such stormy seas."
+},
+{
+"id": 1151,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_07_Line_04",
+"en": "It was captain's orders. We all have to follow them."
+},
+{
+"id": 1152,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_08_Line_00",
+"en": "I met an intriguing fellow recently."
+},
+{
+"id": 1153,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_08_Line_01",
+"en": "Goes by the name of Ting. Says he is from some far away land I never heard about."
+},
+{
+"id": 1154,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_08_Line_02",
+"en": "He mentioned something about exploring new parts of this island now that the Tidal Stronghold's Gates are open."
+},
+{
+"id": 1155,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_08_Line_03",
+"en": "He sounded surprisingly sane for someone who is almost entirely a fish man by now."
+},
+{
+"id": 1156,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_08_Line_04",
+"en": "Makes one wonder about what's really going on in this place..."
+},
+{
+"id": 1157,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_09_Line_00",
+"en": "Have you talked to Patches lately?"
+},
+{
+"id": 1158,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_09_Line_01",
+"en": "I'm worried about him. I know our current conditions are dire."
+},
+{
+"id": 1159,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_09_Line_02",
+"en": "But he's battling an entirely different kind of monster."
+}
+]

@@ -1,0 +1,386 @@
+[
+{
+"id": 1920,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_06_Line_00",
+"en": "You should have realized your efforts against me are futile."
+},
+{
+"id": 1921,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_06_Line_01",
+"en": "Cease this madness. United, our powers could reshape the whole world."
+},
+{
+"id": 1922,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_06_Line_02",
+"en": "Will you continue to wander this forsaken land, or will you embrace the true path with the cult?"
+},
+{
+"id": 1923,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_07_Line_00",
+"en": "With the powers you wield, aligning with me is the only logical choice."
+},
+{
+"id": 1924,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_08_Line_00",
+"en": "You may believe you to be morally superior to us, you should know that your strength is a byproduct of the Blood Ritual."
+},
+{
+"id": 1925,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_08_Line_01",
+"en": "Though your powers pale in comparison to mine, keep it in mind..."
+},
+{
+"id": 1926,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_08_Line_02",
+"en": "Your power was forged from the sacrifice of countless innocent lives from the past. Their blood is now on your hands."
+},
+{
+"id": 1927,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_08_Line_03",
+"en": "Let this knowledge consume you, Mark Keeper."
+},
+{
+"id": 1928,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_08_Line_04",
+"en": "Your strength belongs in the cult of the deep..."
+},
+{
+"id": 1929,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_09_Line_00",
+"en": "Not only is your moniker misplaced, your actions follow suit."
+},
+{
+"id": 1930,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_10_Line_00",
+"en": "Is your refusal to join me because I excluded the rest of the crew?"
+},
+{
+"id": 1931,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_10_Line_01",
+"en": "Let go of meaningless attachments. With your power you will forge new alliances. New adversaries."
+},
+{
+"id": 1932,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_10_Line_02",
+"en": "Deep down, you must realize that not all lives warrant salvation."
+},
+{
+"id": 1933,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_10_Line_03",
+"en": "Those friends of yours are doomed to perish. You are immortal. Clinging to them is futile."
+},
+{
+"id": 1934,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_10_Line_04",
+"en": "Cease this aimless wandering. Embrace your powers."
+},
+{
+"id": 1935,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_11_Line_00",
+"en": "Your tenacity trying to find your way around this place is amusing."
+},
+{
+"id": 1936,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_12_Line_00",
+"en": "You should abandon this fruitless endeavor. It doesn't matter whether you intentionally freed us or not."
+},
+{
+"id": 1937,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_12_Line_01",
+"en": "I offered you to join me because your powers are formidable and suit us well."
+},
+{
+"id": 1938,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_12_Line_02",
+"en": "However, upon reflection, I find your obstinacy less than desirable in a disciple."
+},
+{
+"id": 1939,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_13_Line_00",
+"en": "Defiance against me is a grave mistake, one you will come to regret deeply."
+},
+{
+"id": 1940,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_14_Line_00",
+"en": "If you believe you possess the strength to challenge me, then come forth."
+},
+{
+"id": 1941,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_14_Line_01",
+"en": "I'll be expecting you."
+},
+{
+"id": 1942,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_15_Line_00",
+"en": "You truly are a fool for confronting me directly."
+},
+{
+"id": 1943,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_16_Line_00",
+"en": "The stone enchantment was but a temporary hindrance."
+},
+{
+"id": 1944,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_16_Line_01",
+"en": "Being Mark Keeper will do nothing to save you."
+},
+{
+"id": 1945,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_17_Line_00",
+"en": "You stand against a might that has subdued every corner of this island."
+},
+{
+"id": 1946,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_17_Line_01",
+"en": "A force that will soon conquer the seas and beyond."
+},
+{
+"id": 1947,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_17_Line_02",
+"en": "Brace yourself, for your end is nigh."
+},
+{
+"id": 1948,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_17_Line_03",
+"en": "As your soul fades into the void, etch this into your memory for all eternity:"
+},
+{
+"id": 1949,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_17_Line_04",
+"en": "I was the one who destroyed you."
+},
+{
+"id": 1950,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_00",
+"en": "In case you are wondering about my cultist looks. Let me shed some light on that."
+},
+{
+"id": 1951,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_01",
+"en": "Back when all this cultist frenzy started, I sort of got caught in the trend."
+},
+{
+"id": 1952,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_02",
+"en": "It was more about being in the wrong place at the wrong time. Went along with the crowd, you see?"
+},
+{
+"id": 1953,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_03",
+"en": "They needed a skilled shipwright, and well, I am one. I also didn't fancy getting sacrificed in a bloody ritual..."
+},
+{
+"id": 1954,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_04",
+"en": "But let me be clear, I never bought into their madness."
+},
+{
+"id": 1955,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_05",
+"en": "At first it wasn't so bad hanging out with them. Then later I realized I was just a pawn in their grand scheme."
+},
+{
+"id": 1956,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_00_Line_06",
+"en": "Let's just say I had my wake-up call. But enough about that, you've got a crew to assemble."
+},
+{
+"id": 1957,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_01_Line_00",
+"en": "Keep up the pace, Rookie. We need a full crew to sail this ship. Time's not on our side."
+},
+{
+"id": 1958,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_02_Line_00",
+"en": "Eh, Rookie! How is the recruitment coming along?"
+},
+{
+"id": 1959,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_02_Line_01",
+"en": "I've bumped into a few folks around here that are as small as you!"
+},
+{
+"id": 1960,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_02_Line_02",
+"en": "They've been giving me some odd looks -- probably not used to seeing a former Old Folk cultist, eh?"
+},
+{
+"id": 1961,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_02_Line_03",
+"en": "Could be just because I'm not used to their bizarre faces."
+},
+{
+"id": 1962,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_02_Line_04",
+"en": "Anyway... Don't let me keep you. You've got important things to handle."
+},
+{
+"id": 1963,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_02_Line_05",
+"en": "I'll be here, all set to cast off this island the moment you say the word."
+},
+{
+"id": 1964,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_03_Line_00",
+"en": "Don't forget our deal, Rookie. We need more hands on deck in case we don't want to die out there."
+},
+{
+"id": 1965,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_03_Line_01",
+"en": "Our lives are at stake. You worry about recruiting, I worry about our vessel."
+},
+{
+"id": 1966,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_04_Line_00",
+"en": "It's hard to believe we've managed to gather enough crew to set sail."
+},
+{
+"id": 1967,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_04_Line_01",
+"en": "Let's just hope Takon doesn't decide to chase after us. The thought alone is unsettling..."
+},
+{
+"id": 1968,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_05_Line_00",
+"en": "Hey, you. Hold up a minute!"
+},
+{
+"id": 1969,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_06_Line_00",
+"en": "Uhm... who, or what might you be?"
+},
+{
+"id": 1970,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_06_Line_01",
+"en": "Pirate? I don't see an eyepatch. No wooden leg. No chatty bird perched on your shoulder."
+},
+{
+"id": 1971,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_06_Line_02",
+"en": "Oh, never mind all that. So, you got stuck in this island after a shipwreck."
+},
+{
+"id": 1972,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_06_Line_03",
+"en": "That is dreadful for you... but also excellent!"
+},
+{
+"id": 1973,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_06_Line_04",
+"en": "You've just had the luckiest day since you've landed here. Rookie, was it?"
+},
+{
+"id": 1974,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_07_Line_00",
+"en": "Okay, Rookie, how about I offer you a way off this cursed island?"
+},
+{
+"id": 1975,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_08_Line_00",
+"en": "Whoa, easy there! I know, I know! 'Tim the cultist', as you see."
+},
+{
+"id": 1976,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_08_Line_01",
+"en": "But trust me, I'm no longer affiliated with them cultists."
+},
+{
+"id": 1977,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_08_Line_02",
+"en": "Besides, I didn't fancy turning into a fish anyhow."
+},
+{
+"id": 1978,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_00",
+"en": "Let's forget about that cultist business for a second. Here's the deal."
+},
+{
+"id": 1979,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_01",
+"en": "I've got a ship, all primed and ready. Just need a crew to sail her."
+},
+{
+"id": 1980,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_02",
+"en": "You gather enough folks to man this vessel and we're free to sail away from this nightmare."
+},
+{
+"id": 1981,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_03",
+"en": "Yes, I'll go with you. A deal that is good for everyone, don't you think?"
+},
+{
+"id": 1982,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_04",
+"en": "Great! I'll be at your camp, waiting for you to deliver the crew."
+},
+{
+"id": 1983,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_05",
+"en": "And hey, don't go around telling other cultists about this plan. They tend to be one angry lot, I'll tell you."
+}
+]

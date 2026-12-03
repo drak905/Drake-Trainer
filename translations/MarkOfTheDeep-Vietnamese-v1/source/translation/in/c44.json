@@ -1,0 +1,338 @@
+[
+{
+"id": 2457,
+"ns": "ST_Tablets",
+"key": "TempleB9_StoneEnhancement1",
+"en": "As Takon enacted the ritual to seize power, dooming our civilization in the process,\n\nThe opposition countered by invoking an enchantment to break his will.\n\nSacrifice was made. The cultists turned to stone, their vileness frozen for all eternity."
+},
+{
+"id": 2458,
+"ns": "ST_Tablets",
+"key": "TempleB9_StoneEnhancement2",
+"en": "The stone enchantment brought an end to the Cult's reign of terror. Though potent, it demanded a grave sacrifice.\n\nIt halted Takon's spread of chaos beyond our shores, nonetheless condemned the island to the Abyssal Corruption.\n\nYet, through the Soul Jar, the enchantment was wrought, safeguarding not only our island, but the entire world, from the threat of the Cult."
+},
+{
+"id": 2459,
+"ns": "ST_Trinkets",
+"key": "BigHookTrinketDescription",
+"en": "Increases the range of the Rookie's hook, allowing him to slash foes at a greater distance. Can't equip with Gigantic Hook.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2460,
+"ns": "ST_Trinkets",
+"key": "BigHookTrinketName",
+"en": "Big Hook"
+},
+{
+"id": 2461,
+"ns": "ST_Trinkets",
+"key": "Coliseum_BigHook",
+"en": "Increases the range of the Rookie's hook, allowing him to slash foes at a greater distance. Can't equip with Gigantic Hook."
+},
+{
+"id": 2462,
+"ns": "ST_Trinkets",
+"key": "Coliseum_ComebackKnuckles",
+"en": "After being hit by an enemy, Rookie will deal 20% more damage. The damage increase applies to all of his damage sources."
+},
+{
+"id": 2463,
+"ns": "ST_Trinkets",
+"key": "Coliseum_CorsairsSturdyBoots",
+"en": "Rookie is able to roll more often. Also, it decreases the recovery time after rolling."
+},
+{
+"id": 2464,
+"ns": "ST_Trinkets",
+"key": "Coliseum_EnchantedFlask",
+"en": "When drinking a potion, Rookie gains a protective magical shield. The magical shield is not indestructible and will be destroyed if it absorbs too much damage. Once destroyed, Rookie must rest in a Shrine in order to restore the magical shield"
+},
+{
+"id": 2465,
+"ns": "ST_Trinkets",
+"key": "Coliseum_FastAttacks",
+"en": "Rookie attacks faster with his hook, allowing him to slash more rapidly."
+},
+{
+"id": 2466,
+"ns": "ST_Trinkets",
+"key": "Coliseum_FocusedAttack",
+"en": "When Rookie's SP is full, his hook attack damage increases by 20%."
+},
+{
+"id": 2467,
+"ns": "ST_Trinkets",
+"key": "Coliseum_GiganticHook",
+"en": "Greatly increases the range of the Rookie's hook, allowing him to slash foes at an enourmous distance. Can't equip with Big Hook."
+},
+{
+"id": 2468,
+"ns": "ST_Trinkets",
+"key": "Coliseum_LeaviathansBrooch",
+"en": "Rookie's damage increases by 20%, but he will take double damage. The damage increase applies to all of his damage sources. Can't equip with Leaviathan's Crest"
+},
+{
+"id": 2469,
+"ns": "ST_Trinkets",
+"key": "Coliseum_LeaviathansCrest",
+"en": "Rookie's damage increases by 20%. The damage increase applies to all of his damage sources. Can't equip with Leaviathan's Brooch"
+},
+{
+"id": 2470,
+"ns": "ST_Trinkets",
+"key": "Coliseum_LuckyCoinTrinket",
+"en": "Rookie gains additional gold when defeating enemies."
+},
+{
+"id": 2471,
+"ns": "ST_Trinkets",
+"key": "Coliseum_MermaidScaleBandolier",
+"en": "When Rookie kills an enemy using one of his firearms, he recovers an amount of SP equals to the SP spent for using that firearm."
+},
+{
+"id": 2472,
+"ns": "ST_Trinkets",
+"key": "Coliseum_MobileWhirlwind",
+"en": "When using the Strong Attack ability, Rookie moves faster while charging, the damage is increased by 50%, and Rookie moves further away."
+},
+{
+"id": 2473,
+"ns": "ST_Trinkets",
+"key": "Coliseum_PiratesMug",
+"en": "Increases speed of drinking a potion."
+},
+{
+"id": 2474,
+"ns": "ST_Trinkets",
+"key": "Coliseum_PlotArmor",
+"en": "When Rookie has 1 HP, all of his damage sources increases by 20%."
+},
+{
+"id": 2475,
+"ns": "ST_Trinkets",
+"key": "Coliseum_PowederCarnage",
+"en": "When Rookie kills an enemy using one of his firearms, his next hook attack damage increases by 20%."
+},
+{
+"id": 2476,
+"ns": "ST_Trinkets",
+"key": "Coliseum_PowerAttack",
+"en": "When Rookie's HP is full, his hook attack damage increases by 20%."
+},
+{
+"id": 2477,
+"ns": "ST_Trinkets",
+"key": "Coliseum_PowerfulGunner",
+"en": "When Rookie's HP is full, his firearms will deal 20% more damage."
+},
+{
+"id": 2478,
+"ns": "ST_Trinkets",
+"key": "Coliseum_SirensSkullCrown",
+"en": "Greatly increases the amount of SP gained when striking with the hook. Can't equip with Skull Ring."
+},
+{
+"id": 2479,
+"ns": "ST_Trinkets",
+"key": "Coliseum_SirensSkullRing",
+"en": "Increases the amount of SP gained when striking with the hook. Can't equip with Skull Crown."
+},
+{
+"id": 2480,
+"ns": "ST_Trinkets",
+"key": "Coliseum_SoulMaster",
+"en": "When Rookie's SP is full, his firearms will deal 20% more damage."
+},
+{
+"id": 2481,
+"ns": "ST_Trinkets",
+"key": "Coliseum_SoulRecovery",
+"en": "Rookie gains SP when taking damage"
+},
+{
+"id": 2482,
+"ns": "ST_Trinkets",
+"key": "Coliseum_StrongDeflect",
+"en": "Increases Rookie's deflect damage by 50%."
+},
+{
+"id": 2483,
+"ns": "ST_Trinkets",
+"key": "Coliseum_TrinketSlot",
+"en": "Trinket slot cost: {0}"
+},
+{
+"id": 2484,
+"ns": "ST_Trinkets",
+"key": "ComebackKnucklesTrinketDescription",
+"en": "After being hit by an enemy, Rookie will deal 20% more damage. The damage increase applies to all of his damage sources.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2485,
+"ns": "ST_Trinkets",
+"key": "ComebackKnucklesTrinketName",
+"en": "Urchin Knuckles"
+},
+{
+"id": 2486,
+"ns": "ST_Trinkets",
+"key": "CorsairsSturdyBootsTrinketDescription",
+"en": "Rookie is able to roll more often. Also, it decreases the recovery time after rolling.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2487,
+"ns": "ST_Trinkets",
+"key": "CorsairsSturdyBootsTrinketName",
+"en": "Corsair's Sturdy Boots"
+},
+{
+"id": 2488,
+"ns": "ST_Trinkets",
+"key": "EnchantedFlaskTrinketDescription",
+"en": "When drinking a potion, Rookie gains a protective magical shield. The magical shield is not indestructible and will be destroyed if it absorbs too much damage. Once destroyed, Rookie must rest in a Shrine in order to restore the magical shield\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2489,
+"ns": "ST_Trinkets",
+"key": "EnchantedFlaskTrinketName",
+"en": "Enchanted Flask"
+},
+{
+"id": 2490,
+"ns": "ST_Trinkets",
+"key": "FastAttacksTrinketDescription",
+"en": "Rookie attacks faster with his hook, allowing him to slash more rapidly.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2491,
+"ns": "ST_Trinkets",
+"key": "FastAttacksTrinketName",
+"en": "Duelist Talisman"
+},
+{
+"id": 2492,
+"ns": "ST_Trinkets",
+"key": "FocusedAttackTrinketDescription",
+"en": "When Rookie's SP is full, his hook attack damage increases by 20%.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2493,
+"ns": "ST_Trinkets",
+"key": "FocusedAttackTrinketName",
+"en": "Siren's Pendant"
+},
+{
+"id": 2494,
+"ns": "ST_Trinkets",
+"key": "GiganticHookTrinketDescription",
+"en": "Greatly increases the range of the Rookie's hook, allowing him to slash foes at an enourmous distance. Can't equip with Big Hook.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2495,
+"ns": "ST_Trinkets",
+"key": "GiganticHookTrinketName",
+"en": "Gigantic Hook"
+},
+{
+"id": 2496,
+"ns": "ST_Trinkets",
+"key": "LeaviathansBroochTrinketDescription",
+"en": "Rookie's damage increases by 20%, but he will take double damage. The damage increase applies to all of his damage sources. Can't equip with Leaviathan's Crest\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2497,
+"ns": "ST_Trinkets",
+"key": "LeaviathansBroochTrinketName",
+"en": "Leviathan's Brooch"
+},
+{
+"id": 2498,
+"ns": "ST_Trinkets",
+"key": "LeaviathansCrestTrinketDescription",
+"en": "Rookie's damage increases by 20%. The damage increase applies to all of his damage sources. Can't equip with Leaviathan's Brooch\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2499,
+"ns": "ST_Trinkets",
+"key": "LeaviathansCrestTrinketName",
+"en": "Leviathan's Crest"
+},
+{
+"id": 2500,
+"ns": "ST_Trinkets",
+"key": "LuckyCoinTrinketDescription",
+"en": "Rookie gains additional gold when defeating enemies.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2501,
+"ns": "ST_Trinkets",
+"key": "LuckyCoinTrinketName",
+"en": "Lucky Coin"
+},
+{
+"id": 2502,
+"ns": "ST_Trinkets",
+"key": "MermaidScaleBandolierTrinketDescription",
+"en": "When Rookie kills an enemy using one of his firearms, he recovers an amount of SP equals to the SP spent for using that firearm.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2503,
+"ns": "ST_Trinkets",
+"key": "MermaidScaleBandolierTrinketName",
+"en": "Mermaid Scale Bandolier"
+},
+{
+"id": 2504,
+"ns": "ST_Trinkets",
+"key": "Mobile WhirlwindTrinketDescription",
+"en": "When using the Strong Attack ability, Rookie moves faster while charging, the damage is increased by 50%, and Rookie moves further away.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2505,
+"ns": "ST_Trinkets",
+"key": "MobileWhirlwindTrinketName",
+"en": "Buccaneer's Scabard"
+},
+{
+"id": 2506,
+"ns": "ST_Trinkets",
+"key": "PiratesMugTrinketDescription",
+"en": "Increases speed of drinking a potion.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2507,
+"ns": "ST_Trinkets",
+"key": "PiratesMugTrinketName",
+"en": "Pirate's Mug"
+},
+{
+"id": 2508,
+"ns": "ST_Trinkets",
+"key": "PlotArmorTrinketDescription",
+"en": "When Rookie has 1 HP, all of his damage sources increases by 20%.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2509,
+"ns": "ST_Trinkets",
+"key": "PlotArmorTrinketName",
+"en": "Calanthu's Aegis"
+},
+{
+"id": 2510,
+"ns": "ST_Trinkets",
+"key": "PowederCarnageTrinketDescription",
+"en": "When Rookie kills an enemy using one of his firearms, his next hook attack damage increases by 20%.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2511,
+"ns": "ST_Trinkets",
+"key": "PowederCarnageTrinketName",
+"en": "Kraken's Gauntlet"
+},
+{
+"id": 2512,
+"ns": "ST_Trinkets",
+"key": "PowerAttackTrinketDescription",
+"en": "When Rookie's HP is full, his hook attack damage increases by 20%.\n\nTrinket slot cost: {0}"
+}
+]

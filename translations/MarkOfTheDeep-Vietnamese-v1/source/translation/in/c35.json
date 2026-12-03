@@ -1,0 +1,386 @@
+[
+{
+"id": 1984,
+"ns": "ST_NPC_OldFolks",
+"key": "Tim_Dialogue_09_Line_06",
+"en": "I'll be at your camp. I'm counting on you, Pirate!"
+},
+{
+"id": 1985,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_00_Line_00",
+"en": "Leave me be, small man."
+},
+{
+"id": 1986,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_00_Line_01",
+"en": "I am working here. Begone."
+},
+{
+"id": 1987,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_01_Line_00",
+"en": "Go forth and collect my gift, Mark Keeper."
+},
+{
+"id": 1988,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_02_Line_00",
+"en": "Before I became this abomination, I made my livelihood as a blacksmith for the Old Folk."
+},
+{
+"id": 1989,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_02_Line_01",
+"en": "Pray tell how can I assist you in your journey."
+},
+{
+"id": 1990,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_03_Line_00",
+"en": "Calanthus was a Mark Keeper, instrumental in aiding Reverend Faidon to contain the Cultists."
+},
+{
+"id": 1991,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_03_Line_01",
+"en": "However, after we met Caelen, we realized the sacrifice we made"
+},
+{
+"id": 1992,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_03_Line_02",
+"en": "It was Calanthus and I who hid the Stone Tablets away."
+},
+{
+"id": 1993,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_03_Line_03",
+"en": "Alas, we betrayed Faidon. This treachery was too heavy on Calanthus."
+},
+{
+"id": 1994,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_03_Line_04",
+"en": "His demise came, and as an Abyssal Monster he is protecting the Tablets to this day."
+},
+{
+"id": 1995,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_03_Line_05",
+"en": "Calanthus is no more. His Mark has passed to another. My purpose to be here has faded."
+},
+{
+"id": 1996,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_04_Line_00",
+"en": "You're not the first human to set foot on this accursed island."
+},
+{
+"id": 1997,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_04_Line_01",
+"en": "But only a handful ever explored it without succumbing to the corruption."
+},
+{
+"id": 1998,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_04_Line_02",
+"en": "Many centuries back, an explorer visited us in the Village. Caelen Redlocks was his name."
+},
+{
+"id": 1999,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_04_Line_03",
+"en": "He was the first contact we had with the outside world after this Island became isolated."
+},
+{
+"id": 2000,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_04_Line_04",
+"en": "His arrival led Calanthus and I to make a fateful decision – to steal the stone tablets from reverend Faidon."
+},
+{
+"id": 2001,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_04_Line_05",
+"en": "I often wonder what became of Caelen..."
+},
+{
+"id": 2002,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_05_Line_00",
+"en": "I'm sure your mind must be flooded with questions, but I assure you, I'll be of better use at the Ancient Crossroads."
+},
+{
+"id": 2003,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_07_Line_00",
+"en": "Great to see you, Rookie. I'm eager to see what improvements you have in mind. How can I be useful?"
+},
+{
+"id": 2004,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_08_Line_00",
+"en": "So, the mighty Caelen has passed..."
+},
+{
+"id": 2005,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_08_Line_01",
+"en": "I've often pondered if things could have been different."
+},
+{
+"id": 2006,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_08_Line_02",
+"en": "The knowledge that his end wasn't due to any fault of mine... it brings a bittersweet relief."
+},
+{
+"id": 2007,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_08_Line_03",
+"en": "Your efforts in bringing me this closure are appreciated."
+},
+{
+"id": 2008,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_08_Line_04",
+"en": "While I will always miss my friend, understanding the fate of his journey is invaluable."
+},
+{
+"id": 2009,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_08_Line_05",
+"en": "Thank you for putting an end to my endless speculations."
+},
+{
+"id": 2010,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_09_Line_00",
+"en": "As you're aware, you are not the first human to set foot on this accursed island."
+},
+{
+"id": 2011,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_09_Line_01",
+"en": "But most importantly, you are not the first small folk I've came to close contact with."
+},
+{
+"id": 2012,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_09_Line_02",
+"en": "Caelen Redlocks, captain of the Azure Crew, became an old friend. What happened to him remains a mystery to me."
+},
+{
+"id": 2013,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_09_Line_03",
+"en": "Rookie, I am witness of the remarkable feats you Mark Keepers are capable of."
+},
+{
+"id": 2014,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_09_Line_04",
+"en": "I shall aid you maintaining and improving your equipment."
+},
+{
+"id": 2015,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_09_Line_05",
+"en": "In return, I ask for your help in unraveling the fate that befell my long-lost friend."
+},
+{
+"id": 2016,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_10_Line_00",
+"en": "Take care, Rookie. Use your skills for the greater good."
+},
+{
+"id": 2017,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_10_Line_01",
+"en": "And if you happen to uncover anything about Caelen's outcome... Would you kindly let me know?"
+},
+{
+"id": 2018,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_11_Line_00",
+"en": "Safe travels, Rookie. Remember, I'm here, ready to work the forge for whatever you may need."
+},
+{
+"id": 2019,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_11_Line_01",
+"en": "You're the hero we've been waiting for all this time."
+},
+{
+"id": 2020,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_12_Line_00",
+"en": "When I first heard you allowed a cultist to linger among us, I was taken aback, considering all we've fought against."
+},
+{
+"id": 2021,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_12_Line_01",
+"en": "But having heard Tim's story, it has led me to ponder."
+},
+{
+"id": 2022,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_12_Line_02",
+"en": "Perhaps there were others, like him, ensnared by Takon's influence against their will."
+},
+{
+"id": 2023,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_12_Line_03",
+"en": "I've always held a firm stance against trusting cultists, a rule I've lived by without exception."
+},
+{
+"id": 2024,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_12_Line_04",
+"en": "Yet, witnessing Tim renounce his past and emerge as a pivotal figure in our quest for freedom... it challenges my convictions."
+},
+{
+"id": 2025,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_12_Line_05",
+"en": "You've shown wisdom in extending him the benefit of doubt."
+},
+{
+"id": 2026,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_13_Line_00",
+"en": "Remarkable... Can it truly be?"
+},
+{
+"id": 2027,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_13_Line_01",
+"en": "Or do these cursed fish eyes weave the wickedest of illusions?"
+},
+{
+"id": 2028,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_13_Line_02",
+"en": "Years, perhaps decades, have passed since a mark keeper last graced my sight."
+},
+{
+"id": 2029,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_13_Line_03",
+"en": "Calanthus. The once cruel winds bring us good tidings at last."
+},
+{
+"id": 2030,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_13_Line_04",
+"en": "A gift awaits you, pirate. If you prove worthy to receive it."
+},
+{
+"id": 2031,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_00",
+"en": "Can you feel it? This new power?"
+},
+{
+"id": 2032,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_01",
+"en": "It is as I thought. You truly are a Mark Keeper."
+},
+{
+"id": 2033,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_02",
+"en": "You've now harnessed the power of the Mark of the Binding."
+},
+{
+"id": 2034,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_03",
+"en": "Like you, I yearn to depart this island. Once my cherished home, now a blighted land."
+},
+{
+"id": 2035,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_04",
+"en": "Know that you will have my support. Yet, a daunting task lies ahead."
+},
+{
+"id": 2036,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_05",
+"en": "Deeper within this very cavern, three Stone Tablets hold the knowledge of my people and this island."
+},
+{
+"id": 2037,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_14_Line_06",
+"en": "Should you find them, they shall illuminate the path to free it from its curse."
+},
+{
+"id": 2038,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_15_Line_00",
+"en": "You've made it."
+},
+{
+"id": 2039,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_15_Line_01",
+"en": "Behold, the three Stone Tablets."
+},
+{
+"id": 2040,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_15_Line_02",
+"en": "Calanthus once told me that they reveal the location of the three hidden Temples."
+},
+{
+"id": 2041,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_15_Line_03",
+"en": "Within each temple lies a key to understanding the curse that grips this island. But beware, only a Mark Keeper is able to read it."
+},
+{
+"id": 2042,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_15_Line_04",
+"en": "My friend, Calanthus... I wish you were here to share this sense of hope..."
+},
+{
+"id": 2043,
+"ns": "ST_NPC_OldFolks",
+"key": "Yonis_Dialogue_15_Line_05",
+"en": "Young Mark Keeper, I'm departing to the Ancient Crossroads ruins. I'll be more useful to you there."
+},
+{
+"id": 2044,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_00_Line_00",
+"en": "At last, young Marcus. You are finally here."
+},
+{
+"id": 2045,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_00_Line_01",
+"en": "I am Zinovia, elder seer of the Old Folk, and I'm in charge of greeting the last Mark Keeper."
+},
+{
+"id": 2046,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_00_Line_02",
+"en": "It has been so long that I began doubting my visions."
+},
+{
+"id": 2047,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_01_Line_00",
+"en": "Behold, the abyssal corruption has enveloped the entirety of the island."
+}
+]

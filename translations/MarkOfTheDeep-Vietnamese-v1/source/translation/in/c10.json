@@ -1,0 +1,188 @@
+[
+{
+"id": 752,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesFirstEncounterBLine01",
+"en": "Beautiful. Now we can get out of here."
+},
+{
+"id": 753,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesFirstEncounterBLine02",
+"en": "But first, I owe you one. I have a collection of items that can be useful to you... Take a look."
+},
+{
+"id": 754,
+"ns": "ST_GDC_Dialogues",
+"key": "PatchesFirstEncounterCLine",
+"en": "Glad to see you again, Rookie. Are you looking for something useful?"
+},
+{
+"id": 755,
+"ns": "ST_GDC_Dialogues",
+"key": "SailorsExhusted01Line",
+"en": "I'll be making me way to the ship now."
+},
+{
+"id": 756,
+"ns": "ST_GDC_Dialogues",
+"key": "SailorsExhusted02Line",
+"en": "I owe ye one for saving me skin."
+},
+{
+"id": 757,
+"ns": "ST_GDC_Dialogues",
+"key": "SailorsFirstEncounterLine",
+"en": "Ye have me thanks for the rescue, matey."
+},
+{
+"id": 758,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome010Description",
+"en": "This Biome was once the ceremonial place of the Old Folks and previous known as the Sacred Beach. It was in this place that the most significant religious events occurred, from masses to even sacrifices.\nSo, it was extremely easy for Takon to convince to bring people to this beach and make the Blood Ritual.\nIt was from this beach that the Leviathan entered the Island and was imprisoned. Because of it, the amount of Abyssal Corruption was\nextremely strong in this biome, transforming on the get go the whole vegetation into corals and  other marine invertebrates creatures.\nNowadays, this is the most damaged and scarred place in the Island."
+},
+{
+"id": 759,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome01Description",
+"en": "This Biome was home to the biggest harbor of the Island. This was the main harbor for the Old Folks. As time passed and the Old Folks entered the ancient war, and mostly after Takon became the Island's ruler, the harbor became military.\nThe main road in this biome passes through the Great Drawbridge, that comes from the Capital to the Harbor.\nNowadays both the road, the harbor and the builds alongside the road became ruins."
+},
+{
+"id": 760,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome02Description",
+"en": "This Biome is the center of the Island and was once the capital of the Old Folks. This place was connected with all roads in all biomes, making all directions always lead to the capital.\nBack then, the Old Folks civilization thrived the most in this place. Now the only thing left are ruins and ashes of their former glory. \nNowadays, the Leviathan is imprisoned in this place. Takon Erodus is also located in the Plateau, but petrified."
+},
+{
+"id": 761,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome03Description",
+"en": "This Biome is made up of four peaked mountains, the farthest of them is where the Old Folks kept all their treasures. After the ancient war, the road that connected\n the Plateau to the Peak Mountains was gone, making the way to the treasure way more difficult.\nBut this place does not find itself empty, because many years ago the Demon's Galley ship was sunk in the ocean and fell \nfrom up high into the island's Third Peak, the crew stayed there for centuries, and even now, they still control this area."
+},
+{
+"id": 762,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome04Description",
+"en": "This Biome is the main forest of the Island. It's environment is filled with the tallest and biggest tree in the whole region.\nHowever, it's also one of the scariest regions of the whole Island. It's filled with Plants and Beasts. But also, it's filled with exiled Abyssal Folks.\nAt the feet of the Vulcan, in a huge clearing, is the base of the Opposition. Though they are all transformed into Abyssal Creatures, and due to their \nstrong will to protect the Soul Jar, they were able to retain part of their sanity and are a peaceful folk."
+},
+{
+"id": 763,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome05Description",
+"en": "This Biome is a beach made entirely of jagged rocks and deep caves, it is also known to have a dangerous sea. For these reasons alone, the Old Folks have created a lighthouse to\n warn and help the incoming ships, but after the ancient war, with no one operating the lighthouse, this beach is now littered with shipwrecks.\nOne of those ships belonged to the Azure Fleet of the Imperial Navy, who after arriving on the island, manage to take shelter and survive in the caves, fortifying \nthem and staying away from the island's problems. However, over time they were affected by the Abyssal Corruption, now the only thing that remain is mindless Abyssal Creatures and Undeads."
+},
+{
+"id": 764,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome06Description",
+"en": "This Biome is the Quarry that the Old Folks used during the peak of their civilization. Since Takon, the exploration of the Quarry Intensified and the mountain now is almost destroyed.\nOn top of the Quarry, the Cultists kept a small but important garrison, with elite Cultists guards protecting the other half of the Capital Medallion."
+},
+{
+"id": 765,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome07Description",
+"en": "This Biome is a long time inactive Volcano. This place was used by the Old Folks to bow to their gods and beliefs.\nAfter the ancient war, the Opposition kept the Soul Jar in the Volcano. Now this place is inhospitable and it's entrance is protected by the Opposition.\nAfter Rookie managed to enter in this place, he destroyed the Soul Jar, this caused the volcano to erupt, affecting the entire Island in the process."
+},
+{
+"id": 766,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome08Description",
+"en": "This Biome is the most unexplored and uncharted Biome of the Island. Due to their inaccessible location and complex waterfall system, the Old Folks didn't try much effort to explore this area.\nHowever, these are not just any ordinary waterfalls. The main one is also the master shrine of the Island.\nNot long before Takon imprisoned the Leviathan, the Hermit Guru was able to create the Haven of the Free People, a place where the lucky ones that falls\n into this part of the Island can live free from fully transforming into Abyssal Creatures."
+},
+{
+"id": 767,
+"ns": "ST_GDC_MainMenu",
+"key": "Biome09Description",
+"en": "This Biome was once a beautiful place in the Island. It was the home of a prominent fishing village and the location of the Great Library.\nHowever, when Takon and the cultists started to rule over the Island, he knew that his long time friend, Faidon, were the leader of the Opposition against him. Fearing that Faidon \nwould use the Great Library knowledge to be able to stop him, Takon ordered the cultists to flood the region.\nNowadays, the remains of the Old Folks can be seeing sunken in the water, being able only to see the tip of the buildings.\nThe fishing village was a collateral of this plan. The ones that didn't become undead were transformed into Abyssal Creatures."
+},
+{
+"id": 768,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterAbyssalDescription",
+"en": "- What causes the Abyssal Corruption is the presence of Leviathan in the Island\n- The Abyssal Corruption affects all humanoids in the Island and over time they change into fish-man with affected brains\n- Humanoids that have a strong mind and/or strong power can retain their sanity\n- Those who have the Mark of the Deep are immune to the Abyssal Corruption\n- One way to slow down the effect of corruption is to get close to the shrines"
+},
+{
+"id": 769,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterAbyssalFolkName",
+"en": "Abyssal Old Folk"
+},
+{
+"id": 770,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterAbyssalHumanName",
+"en": "Abyssal Human"
+},
+{
+"id": 771,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterAbyssalName",
+"en": "Abyssal Creatures"
+},
+{
+"id": 772,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBeastName",
+"en": "Beast"
+},
+{
+"id": 773,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBeatrizDescription",
+"en": "She is the crew's Navigator and an officer who can be rescued. She is responsible for Rookie's map"
+},
+{
+"id": 774,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBeatrizName",
+"en": "Beatriz \"Beatriz\" de Contreras"
+},
+{
+"id": 775,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBlackeyeDescription",
+"en": "He is the crew's Carpenter and mentor to Rookie at the beginning of the game."
+},
+{
+"id": 776,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBlackeyeName",
+"en": "Daron \"Blackeye\" Fermanian"
+},
+{
+"id": 777,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBlacksmithDescription",
+"en": "He is the only Blacksmith left. He provides upgrades to Rookie's weapons"
+},
+{
+"id": 778,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterBlacksmithName",
+"en": "Yonis Thalanakos"
+},
+{
+"id": 779,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterCaptainDescription",
+"en": "He is the crew's Captain and Rookie's father. Responsible for the shipwreck that led the crew to be stuck in the Island. During the game he will be a boss fight"
+},
+{
+"id": 780,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterCaptainName",
+"en": "Captain James \"Cap'n\" Ramsey"
+},
+{
+"id": 781,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterCollectorDescription",
+"en": "He is the crew's Collector and a Quest giver."
+},
+{
+"id": 782,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterCollectorName",
+"en": "Ting the Collector"
+}
+]
