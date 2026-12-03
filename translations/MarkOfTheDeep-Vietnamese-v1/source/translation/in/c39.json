@@ -1,0 +1,320 @@
+[
+{
+"id": 2251,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_11_Line_01",
+"en": "That's where my crew, the Houfeng Pirates, have made their home, under the guidance Captain Sulen and the Guru."
+},
+{
+"id": 2252,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_11_Line_02",
+"en": "We call it the Haven of the Free People."
+},
+{
+"id": 2253,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_11_Line_03",
+"en": "Now, captain Sulen can be quite rigid, but she's known to show favor to those who show her the proper respect or tribute."
+},
+{
+"id": 2254,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_12_Line_00",
+"en": "You've discovered the Haven of the Free People and met Captain Sulen, I see."
+},
+{
+"id": 2255,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_12_Line_01",
+"en": "She's detained one of your crew?"
+},
+{
+"id": 2256,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_12_Line_02",
+"en": "That's not quite the freedom we boast about in the Haven of the Free People, is it?"
+},
+{
+"id": 2257,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_12_Line_03",
+"en": "But Captain Sulen is a woman of her word."
+},
+{
+"id": 2258,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_12_Line_04",
+"en": "If she insists on the Jade Crown as a condition for your comrade's release, then there's no other way around it."
+},
+{
+"id": 2259,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_13_Line_00",
+"en": "This creates an impasse I believe..."
+},
+{
+"id": 2260,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_13_Line_01",
+"en": "I vowed to personally deliver the Jade Crown to my Captain."
+},
+{
+"id": 2261,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_13_Line_02",
+"en": "Returning to the Houfeng Pirates without it would be a dishonor I couldn't bear."
+},
+{
+"id": 2262,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_13_Line_03",
+"en": "Yet, you need the crown to save your crewmate. We're at a crossroads, it seems."
+},
+{
+"id": 2263,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_14_Line_00",
+"en": "The Jade Crown... it exists! This is indeed the island from our legends!"
+},
+{
+"id": 2264,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_14_Line_01",
+"en": "I knew our quest wasn't in vain. My deepest thanks to you, young pirate."
+},
+{
+"id": 2265,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_14_Line_02",
+"en": "Now, as conversed before, may I ask you to hand over the crown?"
+},
+{
+"id": 2266,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_15_Line_00",
+"en": "I, Mei, the Collector, am holding the Jade Crown in my hands!"
+},
+{
+"id": 2267,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_15_Line_01",
+"en": "It's more than I ever hoped for. I can return to my crew with my honor intact."
+},
+{
+"id": 2268,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_15_Line_02",
+"en": "Thank you, young pirate. I understand the sacrifice you've made for me."
+},
+{
+"id": 2269,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_16_Line_00",
+"en": "I... comprehend your dilemma..."
+},
+{
+"id": 2270,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_16_Line_01",
+"en": "It is quite a valuable relic, and we are both pirates, so I understand."
+},
+{
+"id": 2271,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_16_Line_02",
+"en": "My quest is mine alone, and I shouldn't impose it upon you."
+},
+{
+"id": 2272,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_16_Line_03",
+"en": "But I am... hopeful you can change your mind in time..."
+},
+{
+"id": 2273,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_17_Line_00",
+"en": "Ah, young pirate... I'm relieved to hear you saved your crewmate."
+},
+{
+"id": 2274,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_17_Line_01",
+"en": "But now, I must find another way to redeem myself with the Houfeng crew."
+},
+{
+"id": 2275,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_17_Line_02",
+"en": "The legends were true, so perhaps there's another relic on this island that can restore my honor."
+},
+{
+"id": 2276,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_17_Line_03",
+"en": "I've rested enough. It's time for me to set out again. Stories mentioned valuable relics around the Royal Gardens."
+},
+{
+"id": 2277,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_17_Line_04",
+"en": "Farewell, and take care."
+},
+{
+"id": 2278,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_18_Line_00",
+"en": "I'll be here, waiting for your return."
+},
+{
+"id": 2279,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_18_Line_01",
+"en": "You'll be handsomely rewarded for this favor."
+},
+{
+"id": 2280,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_19_Line_00",
+"en": "I'll hand the Jade Crown to captain Sulen's hands now."
+},
+{
+"id": 2281,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_19_Line_01",
+"en": "Come visit when you can."
+},
+{
+"id": 2282,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_20_Line_00",
+"en": "I've rested enough. It's time for me to set out again."
+},
+{
+"id": 2283,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_21_Line_00",
+"en": "Ah, young Rookie! It's good to see you again. Perhaps you have reconsidered?"
+},
+{
+"id": 2284,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_21_Line_01",
+"en": "The Jade Crown is the key to restoring my standing with the Houfeng. Might you be willing to part with it this time?"
+},
+{
+"id": 2285,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_22_Line_00",
+"en": "Ah, Rookie! What a pleasant surprise to see you in these parts."
+},
+{
+"id": 2286,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_22_Line_01",
+"en": "As you can tell, I'm happily reunited with my crew, the Houfeng."
+},
+{
+"id": 2287,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_22_Line_02",
+"en": "This island, it was indeed the one from our legends."
+},
+{
+"id": 2288,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_22_Line_03",
+"en": "Your assistance in proving that was invaluable, and I am deeply grateful for it."
+},
+{
+"id": 2289,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_22_Line_04",
+"en": "Thank you, my friend."
+},
+{
+"id": 2290,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_23_Line_00",
+"en": "In the midst of this island's turmoil, you've been a guiding light."
+},
+{
+"id": 2291,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_23_Line_01",
+"en": "A pirate without his crew is akin to a ship without a compass."
+},
+{
+"id": 2292,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_23_Line_02",
+"en": "Your efforts not only aided me but also validated our long-held beliefs about this island."
+},
+{
+"id": 2293,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_23_Line_03",
+"en": "You've changed the destiny of this old explorer, and for that, I am forever indebted to you."
+},
+{
+"id": 2294,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_24_Line_00",
+"en": "See that pirate over there?"
+},
+{
+"id": 2295,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_24_Line_01",
+"en": "That is our leader, the formidable Captain Sulen."
+},
+{
+"id": 2296,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_24_Line_02",
+"en": "Oh, I assure you someone from your crew has heard of her deeds."
+},
+{
+"id": 2297,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_24_Line_03",
+"en": "Despite everything I've faced so I can rejoin the crew..."
+},
+{
+"id": 2298,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_24_Line_04",
+"en": "Not once did I doubt that she is an outstanding leader."
+},
+{
+"id": 2299,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_24_Line_05",
+"en": "Although we're all affected by the corruption, she led us to this paradise and set up camp for our crew."
+},
+{
+"id": 2300,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_25_Line_00",
+"en": "My gratitude to you remains boundless, Rookie"
+},
+{
+"id": 2301,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_25_Line_01",
+"en": "Should there be any way I can return the favor, do not hesitate to ask."
+},
+{
+"id": 2302,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_26_Line_00",
+"en": "You got me back to my crew and now you're helping everyone leave this damned place..."
+},
+{
+"id": 2303,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_26_Line_01",
+"en": "What are you? A gift from the gods?"
+}
+]

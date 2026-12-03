@@ -1,0 +1,386 @@
+[
+{
+"id": 2119,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_04",
+"en": "My crew got into a sort of disagreement. They ended up taking the life of our captain, Cornelius Stormwind, for betraying us."
+},
+{
+"id": 2120,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_05",
+"en": "However, I believe he didn't truly deserve such a fate."
+},
+{
+"id": 2121,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_06",
+"en": "I need your help to find his personal logs so I can prove his innocence. Would you mind looking around for those?"
+},
+{
+"id": 2122,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_01_Line_00",
+"en": "Such an awful story... Our captain went exploring, and on top of tragically watching his crewmates perish, he was considered to be a traitor."
+},
+{
+"id": 2123,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_01_Line_01",
+"en": "After an expedition, Cornelius got here with empty hands and grief from losing his mates..."
+},
+{
+"id": 2124,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_01_Line_02",
+"en": "It is just obvious the beasts around this place got them all!"
+},
+{
+"id": 2125,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_01_Line_03",
+"en": "The crew spared no effort on blaming our captain and taking his head. Led by that despicable man... Barnacle Bess!"
+},
+{
+"id": 2126,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_01_Line_04",
+"en": "Only thing left for me to do is prove it was nothing but an accident. That is what has been keeping me sane around this dreadful island."
+},
+{
+"id": 2127,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_02_Line_00",
+"en": "Pirate, I'd be in your debt if you helped me."
+},
+{
+"id": 2128,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_02_Line_01",
+"en": "I'm getting closer to proving my captain is innocent after all."
+},
+{
+"id": 2129,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_03_Line_00",
+"en": "Pirate, you're here! Tell me, did you get your hands on my captain's notes? We can be certain he never meant any harm, right?"
+},
+{
+"id": 2130,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_04_Line_00",
+"en": "Please, let me have them! I need to know what transpired."
+},
+{
+"id": 2131,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_04_Line_01",
+"en": "He... murdered them..."
+},
+{
+"id": 2132,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_04_Line_02",
+"en": "That... son of a darned wench. All that for some treasure..."
+},
+{
+"id": 2133,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_04_Line_03",
+"en": "Hasn't the Imperial Navy honor code meant anything to that man?"
+},
+{
+"id": 2134,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_05_Line_00",
+"en": "You haven't found anything? That is sad news..."
+},
+{
+"id": 2135,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_05_Line_01",
+"en": "After searching every inch of this place, if you found nothing... There must not be anything to find."
+},
+{
+"id": 2136,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_05_Line_02",
+"en": "What meaning is there to all this? What should I do now, after all my efforts were towards restoring my captain's honor..."
+},
+{
+"id": 2137,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_05_Line_03",
+"en": "The Ancient Crossroads you say? It is about time I leave this place."
+},
+{
+"id": 2138,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_05_Line_04",
+"en": "I guess some mysteries are bound to remain mysteries."
+},
+{
+"id": 2139,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_05_Line_05",
+"en": "You should just keep all other pages I've gathered as well. I'm putting this all behind me."
+},
+{
+"id": 2140,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_06_Line_00",
+"en": "Who knew I'd be glad to have trusted a pirate, in the end?"
+},
+{
+"id": 2141,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_06_Line_01",
+"en": "I will see you again at the Ancient Crossroads."
+},
+{
+"id": 2142,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_07_Line_00",
+"en": "Some mysteries are bound to remain mysteries forever. I can accept that."
+},
+{
+"id": 2143,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_07_Line_01",
+"en": "Every day we can always learn something new. I got to learn that some pirates aren't as bad as I thought, after all."
+},
+{
+"id": 2144,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_00_Line_00",
+"en": "State your business, stranger."
+},
+{
+"id": 2145,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_00_Line_01",
+"en": "This haven is a sanctuary for my crew, and I'll spare no effort in defending it against any threat."
+},
+{
+"id": 2146,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_00_Line_02",
+"en": "Make no mistake, any foul play on your part will be met with swift retribution."
+},
+{
+"id": 2147,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_00",
+"en": "So, you've come for the prisoner, have you?"
+},
+{
+"id": 2148,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_01",
+"en": "I suspected someone from his crew would eventually show up."
+},
+{
+"id": 2149,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_02",
+"en": "Everything has its price here, pirate."
+},
+{
+"id": 2150,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_03",
+"en": "To free your comrade, I'll accept a great sum of gold upfront."
+},
+{
+"id": 2151,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_04",
+"en": "Aye, it is the fair price, but I'll allow you pay to me in another way if gold is beyond your reach."
+},
+{
+"id": 2152,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_05",
+"en": "I seek the Jade Crown. It's a relic we've sought for years. If you don't have the gold, bringing the crown to us might be your only chance."
+},
+{
+"id": 2153,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_01_Line_06",
+"en": "There is no negotiation. Return here when you're ready to meet my terms."
+},
+{
+"id": 2154,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_02_Line_00",
+"en": "Ready to strike a bargain, pirate?"
+},
+{
+"id": 2155,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_02_Line_01",
+"en": "Will it be gold or the elusive Jade Crown you're offering?"
+},
+{
+"id": 2156,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_03_Line_00",
+"en": "Remarkable... I never imagined seeing such a fortune accumulated."
+},
+{
+"id": 2157,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_03_Line_01",
+"en": "I doubted your ability to pay, but a deal is a deal. Your comrade is yours to take back, pirate."
+},
+{
+"id": 2158,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_04_Line_00",
+"en": "I have no words... The Jade Crown, real and in my grasp. Handed over by a pirate, no less."
+},
+{
+"id": 2159,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_04_Line_01",
+"en": "I should've known better than to rely on the collector for this task."
+},
+{
+"id": 2160,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_04_Line_02",
+"en": "All that matters is that it is finally in my hands."
+},
+{
+"id": 2161,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_04_Line_03",
+"en": "Go on, your comrade is free to leave."
+},
+{
+"id": 2162,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_05_Line_00",
+"en": "So, your coffers aren't as deep as ours, or perhaps your mate isn't worth the gold to you."
+},
+{
+"id": 2163,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_05_Line_01",
+"en": "Either way, move on. Return when you're ready to seal the deal."
+},
+{
+"id": 2164,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_06_Line_00",
+"en": "Salutations. You're back so soon."
+},
+{
+"id": 2165,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_06_Line_01",
+"en": "I am glad you hold no grudge on our little arrangement. We're all pirates after all."
+},
+{
+"id": 2166,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_06_Line_02",
+"en": "May the fates cast their dice in your crew's favor from now on."
+},
+{
+"id": 2167,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_07_Line_00",
+"en": "I see, you're here for the captive. Took your crew long enough"
+},
+{
+"id": 2168,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_07_Line_01",
+"en": "Now, fellow pirate, you know how it works. You want him back, it'll cost you a lot of gold. Paid upfront. Deal?"
+},
+{
+"id": 2169,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_08_Line_00",
+"en": "Back again, I see."
+},
+{
+"id": 2170,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_08_Line_01",
+"en": "Well, the situation's changed. The Houfeng crew has already recovered the jade crown."
+},
+{
+"id": 2171,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_08_Line_02",
+"en": "With all honesty, I wasn't expecting you to find it. But I do admire the effort you put in the search."
+},
+{
+"id": 2172,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_08_Line_03",
+"en": "For the issue with your mate, the deal still stands. Pay our fee, and he's free. Now where's the gold?"
+},
+{
+"id": 2173,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_09_Line_00",
+"en": "The offer remains for the time being, in case you collect enough gold."
+},
+{
+"id": 2174,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_09_Line_01",
+"en": "Bear in mind we won't feed an extra mouth forever. Our priorities can change at any moment."
+},
+{
+"id": 2175,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_10_Line_00",
+"en": "I'm surprised you'd part with so much gold for one sailor."
+},
+{
+"id": 2176,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_10_Line_01",
+"en": "You must truly value your crew. I respect that."
+},
+{
+"id": 2177,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_10_Line_02",
+"en": "He is free to go."
+},
+{
+"id": 2178,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_11_Line_00",
+"en": "Pirates with empty pockets. What a sad story."
+},
+{
+"id": 2179,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_11_Line_01",
+"en": "Come back when you can afford to reclaim your crewmate."
+},
+{
+"id": 2180,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_12_Line_00",
+"en": "Keep in mind, pirate, you're under my watchful eye."
+},
+{
+"id": 2181,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_13_Line_00",
+"en": "...You expect me to believe this island is doomed?"
+},
+{
+"id": 2182,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_13_Line_01",
+"en": "That is preposterous. The Haven has been fine for hundreds of years."
+}
+]

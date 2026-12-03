@@ -1,0 +1,434 @@
+[
+{
+"id": 1848,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_04",
+"en": "I know... Over a thousand years with the face of a fish and I still cannot face the watery depths."
+},
+{
+"id": 1849,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_05",
+"en": "To a cook like me, it's a touchy situation."
+},
+{
+"id": 1850,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_06",
+"en": "You see, my favorite cooking pot, my diamond knife set, the spoons and ladles I got from my old mistress..."
+},
+{
+"id": 1851,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_07",
+"en": "They all lie scattered, sunk around the Fishing Village."
+},
+{
+"id": 1852,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_08",
+"en": "I really cannot go beyond shallow water. Just thinking about it makes me uneasy."
+},
+{
+"id": 1853,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_10_Line_09",
+"en": "Say... would you help your friend?"
+},
+{
+"id": 1854,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_12_Line_00",
+"en": "My cooking set lies somewhere around the Fishing Village. If anyone can find it, it is you, Rookie."
+},
+{
+"id": 1855,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_13_Line_00",
+"en": "My favorite pot! The diamond knife set! The ladles my mistress gave me!"
+},
+{
+"id": 1856,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_13_Line_01",
+"en": "I can't believe you really found them!"
+},
+{
+"id": 1857,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_13_Line_02",
+"en": "Thank you, Rookie. This means so much for this old cook."
+},
+{
+"id": 1858,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_13_Line_03",
+"en": "Now I feel properly qualified of cooking a meal for a crew like the Angry Mermaid."
+},
+{
+"id": 1859,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_14_Line_00",
+"en": "Thanks again, young friend. I'll see you back at the Ancient Crossroads."
+},
+{
+"id": 1860,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_15_Line_00",
+"en": "Tim Hippalos here in our midst? A former follower of Takon's cult?"
+},
+{
+"id": 1861,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_15_Line_01",
+"en": "That's quite unexpected. Hmmm. But now that I think of it, I remember him from the days before the Civil War."
+},
+{
+"id": 1862,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_15_Line_02",
+"en": "He never struck me as one who would fully embrace the cultists' ideology."
+},
+{
+"id": 1863,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_15_Line_03",
+"en": "Oh, I see. Being caught in the wrong place at the wrong time. That is more in line with the Tim I knew."
+},
+{
+"id": 1864,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_15_Line_04",
+"en": "Having him on our side could be invaluable, especially with his shipbuilding skills."
+},
+{
+"id": 1865,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_15_Line_05",
+"en": "We should do what we can to support him in his efforts to aid our escape."
+},
+{
+"id": 1866,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_16_Line_00",
+"en": "Didn't see you there, Rookie."
+},
+{
+"id": 1867,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_16_Line_01",
+"en": "I was just pondering what to cook for that Blackeye fellow. He seems like he could use a good meal."
+},
+{
+"id": 1868,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_17_Line_00",
+"en": "Are we going soon? I need to check if we have enough provisions, spices and all."
+},
+{
+"id": 1869,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_18_Line_00",
+"en": "Greetings, stranger. It seems fate has ensnared you on this island, much like it did me."
+},
+{
+"id": 1870,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_18_Line_01",
+"en": "It's curious how the Stone Tablet responds to your presence."
+},
+{
+"id": 1871,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_18_Line_02",
+"en": "Even now, its words elude me. I can't read it. Yet, I sense its significance, though my memories grow dim..."
+},
+{
+"id": 1872,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_18_Line_03",
+"en": "You can read its message? Ah, of course. It was foretold that one such as you would come."
+},
+{
+"id": 1873,
+"ns": "ST_NPC_OldFolks",
+"key": "Okiros_Dialogue_18_Line_04",
+"en": "That much, I recall."
+},
+{
+"id": 1874,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_00",
+"en": "Ah, what's this? Who might you be?"
+},
+{
+"id": 1875,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_01",
+"en": "You're no cultist, that's clear. Too small for that."
+},
+{
+"id": 1876,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_02",
+"en": "But you are different from the other little ones around here either."
+},
+{
+"id": 1877,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_03",
+"en": "Are you... not affected? Hmm..."
+},
+{
+"id": 1878,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_04",
+"en": "Doesn't matter."
+},
+{
+"id": 1879,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_05",
+"en": "Faidon's rule is to not sell goods to cultists."
+},
+{
+"id": 1880,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_00_Line_06",
+"en": "Since you are not one, would you like to trade?"
+},
+{
+"id": 1881,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_01_Line_00",
+"en": "A returning customer."
+},
+{
+"id": 1882,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_01_Line_01",
+"en": "Not something we see nowadays."
+},
+{
+"id": 1883,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_02_Line_00",
+"en": "Unbelievable. Still no gills or scales?"
+},
+{
+"id": 1884,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_02_Line_01",
+"en": "Has it been a hundred years yet?"
+},
+{
+"id": 1885,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_03_Line_00",
+"en": "How are you finding our accursed little island?"
+},
+{
+"id": 1886,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_03_Line_01",
+"en": "You'll grow accustomed to it in no time."
+},
+{
+"id": 1887,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_04_Line_00",
+"en": "Try not to die or turn into an abomination."
+},
+{
+"id": 1888,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_04_Line_01",
+"en": "You're the only customer I have left."
+},
+{
+"id": 1889,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_05_Line_00",
+"en": "Pleased to have been of service."
+},
+{
+"id": 1890,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_05_Line_01",
+"en": "Farewell for now, young one."
+},
+{
+"id": 1891,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_06_Line_00",
+"en": "Hmmm. Thank you for coming."
+},
+{
+"id": 1892,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_06_Line_01",
+"en": "Do come again. I'll stay here at for least another few hundred years."
+},
+{
+"id": 1893,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_07_Line_00",
+"en": "Nothing else to trade, I'm afraid."
+},
+{
+"id": 1894,
+"ns": "ST_NPC_OldFolks",
+"key": "OldFolkMerchant_Dialogue_07_Line_01",
+"en": "Do come again in a couple of decades. I'll have restocked by then."
+},
+{
+"id": 1895,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_00_Line_00",
+"en": "Greetings. Are you a bandit or a cultist?"
+},
+{
+"id": 1896,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_00_Line_01",
+"en": "Neither? I thought so. Move along."
+},
+{
+"id": 1897,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_01_Line_00",
+"en": "Welcome to our village."
+},
+{
+"id": 1898,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_01_Line_01",
+"en": "We'll keep an eye on you."
+},
+{
+"id": 1899,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_02_Line_00",
+"en": "You don't worship the Knower."
+},
+{
+"id": 1900,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_02_Line_01",
+"en": "You may stay. For now."
+},
+{
+"id": 1901,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_03_Line_00",
+"en": "Protecting this village is our duty."
+},
+{
+"id": 1902,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_03_Line_01",
+"en": "Small folks such as you are no threat."
+},
+{
+"id": 1903,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_04_Line_00",
+"en": "Small folks caught stealing."
+},
+{
+"id": 1904,
+"ns": "ST_NPC_OldFolks",
+"key": "OppositionVillager_Dialogue_04_Line_01",
+"en": "Small folks get punished."
+},
+{
+"id": 1905,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_00_Line_00",
+"en": "Our paths converge at last, Mark Keeper."
+},
+{
+"id": 1906,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_00_Line_01",
+"en": "All the chaos you've sown across this island... I must admit, it's been quite the spectacle."
+},
+{
+"id": 1907,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_00_Line_02",
+"en": "One cannot help but hear of your achievements in every whisper of the wind, every rustle of the leaves."
+},
+{
+"id": 1908,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_01_Line_00",
+"en": "They call you 'Rookie', don't they?"
+},
+{
+"id": 1909,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_01_Line_01",
+"en": "Hardly a fitting name for someone with such formidable power."
+},
+{
+"id": 1910,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_02_Line_00",
+"en": "Your deeds have not gone unnoticed, Mark Keeper."
+},
+{
+"id": 1911,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_02_Line_01",
+"en": "Defeating Faidon, shattering his enchantment, and releasing my disciples?"
+},
+{
+"id": 1912,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_02_Line_02",
+"en": "Your actions have freed me, reigniting our long-dormant plan."
+},
+{
+"id": 1913,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_02_Line_03",
+"en": "This island is but a speck in our grander scheme. The world beyond awaits the rise of Cult of the Deep."
+},
+{
+"id": 1914,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_03_Line_00",
+"en": "I extend you an invitation to join me in this conquest. Join the Cult and we shall escape this doomed rock unscathed."
+},
+{
+"id": 1915,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_03_Line_01",
+"en": "Decline, and you will perish alongside the rest, swallowed by the sea."
+},
+{
+"id": 1916,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_03_Line_02",
+"en": "Keep in mind, this invitation is for you alone. The others are insignificant."
+},
+{
+"id": 1917,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_04_Line_00",
+"en": "It appears you've chosen the path of foolishness."
+},
+{
+"id": 1918,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_04_Line_01",
+"en": "No matter how powerful you may think you are, you stand no chance against me."
+},
+{
+"id": 1919,
+"ns": "ST_NPC_OldFolks",
+"key": "Takon_Dialogue_05_Line_00",
+"en": "Persisting in this irrational defiance, Mark Keeper?"
+}
+]

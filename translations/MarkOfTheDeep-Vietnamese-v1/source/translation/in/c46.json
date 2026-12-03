@@ -1,0 +1,554 @@
+[
+{
+"id": 2575,
+"ns": "ST_Tutorial",
+"key": "TutorialTrinketDescription",
+"en": "Trinkets give perks to enhance Rookie's abilities, or even grant him new ones.\nThey can only be equipped in shrines, and can be consulted in Rookie's inventory.\n"
+},
+{
+"id": 2576,
+"ns": "ST_Tutorial",
+"key": "TutorialTrinketSlotDescription",
+"en": "Increases the slot number for trinkets, making it posssible to equip more trinkets at once."
+},
+{
+"id": 2577,
+"ns": "ST_Tutorial",
+"key": "TutorialTrinketSlotName",
+"en": "Trinket Slots"
+},
+{
+"id": 2578,
+"ns": "ST_UI",
+"key": "CameraPan",
+"en": "Camera Pan"
+},
+{
+"id": 2579,
+"ns": "ST_UI",
+"key": "ChangeFirearms",
+"en": "Change Firearms"
+},
+{
+"id": 2580,
+"ns": "ST_UI",
+"key": "ControllerKeyboard",
+"en": "Controller and Keyboard"
+},
+{
+"id": 2581,
+"ns": "ST_UI",
+"key": "Heal",
+"en": "Heal"
+},
+{
+"id": 2582,
+"ns": "ST_UI",
+"key": "HookShot",
+"en": "Hook Shot"
+},
+{
+"id": 2583,
+"ns": "ST_UI",
+"key": "Interaction",
+"en": "Interaction"
+},
+{
+"id": 2584,
+"ns": "ST_UI",
+"key": "MeleeAttack",
+"en": "Melee Attack"
+},
+{
+"id": 2585,
+"ns": "ST_UI",
+"key": "MoveDown",
+"en": "Move Down"
+},
+{
+"id": 2586,
+"ns": "ST_UI",
+"key": "MoveLeft",
+"en": "Move Left"
+},
+{
+"id": 2587,
+"ns": "ST_UI",
+"key": "MoveRight",
+"en": "Move Right"
+},
+{
+"id": 2588,
+"ns": "ST_UI",
+"key": "MoveUp",
+"en": "Move Up"
+},
+{
+"id": 2589,
+"ns": "ST_UI",
+"key": "Movement",
+"en": "Movement"
+},
+{
+"id": 2590,
+"ns": "ST_UI",
+"key": "Roll",
+"en": "Roll"
+},
+{
+"id": 2591,
+"ns": "ST_UI_HUD",
+"key": "BestTime",
+"en": "Fastest Run"
+},
+{
+"id": 2592,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_AbyssalIngot",
+"en": "Abyssal Ingot"
+},
+{
+"id": 2593,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_Cost",
+"en": "Cost"
+},
+{
+"id": 2594,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_DescriptionBlunderbuss",
+"en": "Upgrading the blunderbuss will boost its damage output."
+},
+{
+"id": 2595,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_DescriptionGrenade",
+"en": "Upgrading the grenade will boost its damage output."
+},
+{
+"id": 2596,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_DescriptionHandCannon",
+"en": "Upgrading the hand cannon will boost its damage output."
+},
+{
+"id": 2597,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_DescriptionHook",
+"en": "Upgrading Rookie's hook will amplify the damage dealt by both regular melee strikes and strong attacks."
+},
+{
+"id": 2598,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_DescriptionPistol",
+"en": "Upgrading the Flintlock will increase its damage."
+},
+{
+"id": 2599,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_Resources",
+"en": "Resources"
+},
+{
+"id": 2600,
+"ns": "ST_UI_HUD",
+"key": "BlacksmithScreen_Upgrade",
+"en": "Upgrade"
+},
+{
+"id": 2601,
+"ns": "ST_UI_HUD",
+"key": "BlunderbussUpgradeLevel2",
+"en": "Blunderbuss II"
+},
+{
+"id": 2602,
+"ns": "ST_UI_HUD",
+"key": "BlunderbussUpgradeLevel3",
+"en": "Blunderbuss III"
+},
+{
+"id": 2603,
+"ns": "ST_UI_HUD",
+"key": "BlunderbussUpgradeLevel4",
+"en": "Blunderbuss IV"
+},
+{
+"id": 2604,
+"ns": "ST_UI_HUD",
+"key": "Button_QuestionMarks",
+"en": "???"
+},
+{
+"id": 2605,
+"ns": "ST_UI_HUD",
+"key": "Button_Unknown",
+"en": "Unknown"
+},
+{
+"id": 2606,
+"ns": "ST_UI_HUD",
+"key": "Choice_Gold",
+"en": "Pay 5000 Gold"
+},
+{
+"id": 2607,
+"ns": "ST_UI_HUD",
+"key": "Choice_HowToPay",
+"en": "How will you free Joren?"
+},
+{
+"id": 2608,
+"ns": "ST_UI_HUD",
+"key": "Choice_JadeCrown",
+"en": "Give the Jade Crown"
+},
+{
+"id": 2609,
+"ns": "ST_UI_HUD",
+"key": "Choice_Leave",
+"en": "Leave"
+},
+{
+"id": 2610,
+"ns": "ST_UI_HUD",
+"key": "Choice_MeiJadeCrown",
+"en": "Give the Jade Crown to Mei?"
+},
+{
+"id": 2611,
+"ns": "ST_UI_HUD",
+"key": "Choice_No",
+"en": "No"
+},
+{
+"id": 2612,
+"ns": "ST_UI_HUD",
+"key": "Choice_OnlyJadeCrownSulen",
+"en": "Give the Jade Crown to Captain Sulen?"
+},
+{
+"id": 2613,
+"ns": "ST_UI_HUD",
+"key": "Choice_RolfNotes",
+"en": "Deliver Flint's journal notes to Rolf?"
+},
+{
+"id": 2614,
+"ns": "ST_UI_HUD",
+"key": "Choice_TellPatches",
+"en": "Tell Patches where Joren is?"
+},
+{
+"id": 2615,
+"ns": "ST_UI_HUD",
+"key": "Choice_Yes",
+"en": "Yes"
+},
+{
+"id": 2616,
+"ns": "ST_UI_HUD",
+"key": "ColiseumBlunderbussSkin",
+"en": "Golden Blunderbuss"
+},
+{
+"id": 2617,
+"ns": "ST_UI_HUD",
+"key": "ColiseumCannonSkin",
+"en": "Golden Hand Cannon"
+},
+{
+"id": 2618,
+"ns": "ST_UI_HUD",
+"key": "ColiseumChoices_HP",
+"en": "This option will give 4 Leviathan's Blood Fragments.\nGranting you 1 Leviathan's Blood Gem."
+},
+{
+"id": 2619,
+"ns": "ST_UI_HUD",
+"key": "ColiseumChoices_Potion",
+"en": "Potions recovers part of Rookie's HP gauge. After consuming it, the flask gets empty and can only be recovered when interacting with shrines. \nThis option gives you 1 Potion"
+},
+{
+"id": 2620,
+"ns": "ST_UI_HUD",
+"key": "ColiseumChoices_RecoverLifeDescription",
+"en": "Recovers Rookie's HP and Potions."
+},
+{
+"id": 2621,
+"ns": "ST_UI_HUD",
+"key": "ColiseumChoices_RecoverLifeName",
+"en": "Recover Life / Potions"
+},
+{
+"id": 2622,
+"ns": "ST_UI_HUD",
+"key": "ColiseumChoices_SP",
+"en": "This option will give 3 Soul Gem Fragments.\nGranting you 1 Soul Gem."
+},
+{
+"id": 2623,
+"ns": "ST_UI_HUD",
+"key": "ColiseumChooseOne",
+"en": "Choose One"
+},
+{
+"id": 2624,
+"ns": "ST_UI_HUD",
+"key": "ColiseumCurrent",
+"en": "Current"
+},
+{
+"id": 2625,
+"ns": "ST_UI_HUD",
+"key": "ColiseumFirearmSkins",
+"en": "Firearm Skins"
+},
+{
+"id": 2626,
+"ns": "ST_UI_HUD",
+"key": "ColiseumMortarSkin",
+"en": "Golden Grenade"
+},
+{
+"id": 2627,
+"ns": "ST_UI_HUD",
+"key": "ColiseumPistolSkin",
+"en": "Golden Pistol"
+},
+{
+"id": 2628,
+"ns": "ST_UI_HUD",
+"key": "ColiseumRunLong",
+"en": "Long Run"
+},
+{
+"id": 2629,
+"ns": "ST_UI_HUD",
+"key": "ColiseumRunMedium",
+"en": "Medium Run"
+},
+{
+"id": 2630,
+"ns": "ST_UI_HUD",
+"key": "ColiseumRunShort",
+"en": "Short Run"
+},
+{
+"id": 2631,
+"ns": "ST_UI_HUD",
+"key": "ColiseumSpecialSkins",
+"en": "Special Skins"
+},
+{
+"id": 2632,
+"ns": "ST_UI_HUD",
+"key": "ColiseumVictoryScreen",
+"en": "Run Completed"
+},
+{
+"id": 2633,
+"ns": "ST_UI_HUD",
+"key": "ColiseumVictoryScreen_Time",
+"en": "Final Time"
+},
+{
+"id": 2634,
+"ns": "ST_UI_HUD",
+"key": "Coliseum_CursesUsed",
+"en": "Curses Used"
+},
+{
+"id": 2635,
+"ns": "ST_UI_HUD",
+"key": "Coliseum_Disclaimer",
+"en": "Welcome to The Cursed Trials!\n\nIn this mode you will face the bosses of the game in multiple runs with diferent selections and orders and with each victory new Runs and Skins will be unlocked.\nThe Progression of the Trials is separated from the Main Game, with all base abilities and upgrades already unlocked."
+},
+{
+"id": 2636,
+"ns": "ST_UI_HUD",
+"key": "Coliseum_HookSkin",
+"en": "Golden Hook"
+},
+{
+"id": 2637,
+"ns": "ST_UI_HUD",
+"key": "Coliseum_NewRunUnlocked",
+"en": "New Run Unlocked"
+},
+{
+"id": 2638,
+"ns": "ST_UI_HUD",
+"key": "Coliseum_RookieSkin",
+"en": "Herald of Leviathan"
+},
+{
+"id": 2639,
+"ns": "ST_UI_HUD",
+"key": "Coliseum_Title",
+"en": "The Cursed Trials"
+},
+{
+"id": 2640,
+"ns": "ST_UI_HUD",
+"key": "CurrentTime",
+"en": "Current Time"
+},
+{
+"id": 2641,
+"ns": "ST_UI_HUD",
+"key": "Curse_Depletion_Description",
+"en": "Rookie's Firearms cost double to use."
+},
+{
+"id": 2642,
+"ns": "ST_UI_HUD",
+"key": "Curse_Depletion_Name",
+"en": "Curse of Depletion"
+},
+{
+"id": 2643,
+"ns": "ST_UI_HUD",
+"key": "Curse_Greediness_Description",
+"en": "Rookie movespeed decrease by 20% and 5% more with each equipped trinket"
+},
+{
+"id": 2644,
+"ns": "ST_UI_HUD",
+"key": "Curse_Greediness_Name",
+"en": "Curse of Greediness"
+},
+{
+"id": 2645,
+"ns": "ST_UI_HUD",
+"key": "Curse_Progression_Description",
+"en": "One of the upgrades from each Progression Room is removed from the Run."
+},
+{
+"id": 2646,
+"ns": "ST_UI_HUD",
+"key": "Curse_Progression_Name",
+"en": "Curse of Progression"
+},
+{
+"id": 2647,
+"ns": "ST_UI_HUD",
+"key": "Curse_Range_Description",
+"en": "Rookie's Hook range is decreased by half."
+},
+{
+"id": 2648,
+"ns": "ST_UI_HUD",
+"key": "Curse_Range_Name",
+"en": "Curse of Range"
+},
+{
+"id": 2649,
+"ns": "ST_UI_HUD",
+"key": "Curse_Strength_Description",
+"en": "Rookie takes double the damage."
+},
+{
+"id": 2650,
+"ns": "ST_UI_HUD",
+"key": "Curse_Strength_Name",
+"en": "Curse of Strength"
+},
+{
+"id": 2651,
+"ns": "ST_UI_HUD",
+"key": "Curse_Weakness_Description",
+"en": "Rookies deals half the damage"
+},
+{
+"id": 2652,
+"ns": "ST_UI_HUD",
+"key": "Curse_Weakness_Name",
+"en": "Curse of Weakness"
+},
+{
+"id": 2653,
+"ns": "ST_UI_HUD",
+"key": "Curses",
+"en": "Curses"
+},
+{
+"id": 2654,
+"ns": "ST_UI_HUD",
+"key": "DeathScreen_Text",
+"en": "Defeated"
+},
+{
+"id": 2655,
+"ns": "ST_UI_HUD",
+"key": "DeleteSaveScreen_Confirmation",
+"en": "Are you sure you want to delete Save Slot {0} ?"
+},
+{
+"id": 2656,
+"ns": "ST_UI_HUD",
+"key": "Delivered_Text",
+"en": "Delivered"
+},
+{
+"id": 2657,
+"ns": "ST_UI_HUD",
+"key": "DemoScreen_Text",
+"en": "This demo was just a sneak peak of Rookie's adventure. In the full version, you’ll find even more areas to explore, formidable bosses to defeat, and intriguing characters to meet.\n\nWe hope to see you there!"
+},
+{
+"id": 2658,
+"ns": "ST_UI_HUD",
+"key": "DemoScreen_Thankyouforplaying",
+"en": "Thank you for playing!"
+},
+{
+"id": 2659,
+"ns": "ST_UI_HUD",
+"key": "FlintlockUpgradeLevel1",
+"en": "Flintlock I"
+},
+{
+"id": 2660,
+"ns": "ST_UI_HUD",
+"key": "FlintlockUpgradeLevel2",
+"en": "Flintlock II"
+},
+{
+"id": 2661,
+"ns": "ST_UI_HUD",
+"key": "FlintlockUpgradeLevel3",
+"en": "Flintlock III"
+},
+{
+"id": 2662,
+"ns": "ST_UI_HUD",
+"key": "FlintlockUpgradeLevel4",
+"en": "Flintlock IV"
+},
+{
+"id": 2663,
+"ns": "ST_UI_HUD",
+"key": "GodMode_ActivateGodMode",
+"en": "Activate\nGod Mode"
+},
+{
+"id": 2664,
+"ns": "ST_UI_HUD",
+"key": "GodMode_Cancel",
+"en": "Cancel"
+},
+{
+"id": 2665,
+"ns": "ST_UI_HUD",
+"key": "GodMode_Warning",
+"en": "Achievements CANNOT be unlocked on save slots where God Mode is activated."
+},
+{
+"id": 2666,
+"ns": "ST_UI_HUD",
+"key": "GodMode_WarningNote",
+"en": "NOTE: Achievements CANNOT be unlocked on save slots where God Mode is activated."
+}
+]

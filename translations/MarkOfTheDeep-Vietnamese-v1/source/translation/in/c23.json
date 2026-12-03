@@ -1,0 +1,410 @@
+[
+{
+"id": 1160,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_09_Line_03",
+"en": "Joren's absence is eating him up inside."
+},
+{
+"id": 1161,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_09_Line_04",
+"en": "Let's hope he doesn't try anything foolish."
+},
+{
+"id": 1162,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_10_Line_00",
+"en": "Ah, you've found Rascal?"
+},
+{
+"id": 1163,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_10_Line_01",
+"en": "Having one of our most experienced and high-ranking officers with us is a boon."
+},
+{
+"id": 1164,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_10_Line_02",
+"en": "But remember, Rookie. Cassandra didn't earn the alias \"Rascal\" for nothing."
+},
+{
+"id": 1165,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_10_Line_03",
+"en": "As our purser, she's in charge of keeping track and dividing all our loot, expenses, and records."
+},
+{
+"id": 1166,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_10_Line_04",
+"en": "And in a crew of scoundrels, she has to be tough. Even Captain James treads carefully around her."
+},
+{
+"id": 1167,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_11_Line_00",
+"en": "I see Helen came back with three more sailors because of you."
+},
+{
+"id": 1168,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_11_Line_01",
+"en": "Nice work, lad. It's a real shame about Kenton. He had it coming, though."
+},
+{
+"id": 1169,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_11_Line_02",
+"en": "If you steal, don't get caught. The basics of the Pirate code."
+},
+{
+"id": 1170,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_11_Line_03",
+"en": "But running away and letting your mates take the fall? That's unforgivable."
+},
+{
+"id": 1171,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_11_Line_04",
+"en": "Rusty is our finest gunner. So might have a thing or two to help you out with your firearms."
+},
+{
+"id": 1172,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_12_Line_00",
+"en": "Blast it! Helen's alive but caged up?"
+},
+{
+"id": 1173,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_12_Line_01",
+"en": "That reckless Kenton... How could he leave his mates to be captured and take blame for his actions?"
+},
+{
+"id": 1174,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_12_Line_02",
+"en": "Rookie, I know you've got a lot on your plate, but don't forget about Rusty."
+},
+{
+"id": 1175,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_12_Line_03",
+"en": "She's not only our best gunner but also a key officer and a fine warrior."
+},
+{
+"id": 1176,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_12_Line_04",
+"en": "If we plan to survive this ordeal, we need her free and fighting alongside us."
+},
+{
+"id": 1177,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_13_Line_00",
+"en": "Rookie, you've found Joren!"
+},
+{
+"id": 1178,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_13_Line_01",
+"en": "That's fantastic – he's alive and well. But let's keep it under wraps for now."
+},
+{
+"id": 1179,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_13_Line_02",
+"en": "If Patches finds out his brother's imprisoned, nothing will stop him from charging off into danger."
+},
+{
+"id": 1180,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_13_Line_03",
+"en": "We can't afford to lose Patches to this island."
+},
+{
+"id": 1181,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_14_Line_00",
+"en": "I can't believe you told Patches about Joren's whereabouts..."
+},
+{
+"id": 1182,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_14_Line_01",
+"en": "This is a tragedy. Patches might be a formidable fighter, but he's also impulsive."
+},
+{
+"id": 1183,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_14_Line_02",
+"en": "We've got enough on our hands without having to worry if he'll leave the Ancient Crossroads."
+},
+{
+"id": 1184,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_14_Line_03",
+"en": "Let's just hope he keeps his wits with him."
+},
+{
+"id": 1185,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_15_Line_00",
+"en": "That blasted fool, Patches... he's just gone..."
+},
+{
+"id": 1186,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_15_Line_01",
+"en": "I just wish he'd been honest with us about him and Joren..."
+},
+{
+"id": 1187,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_15_Line_02",
+"en": "It must've been hard to keep this secret from the crew for all this time."
+},
+{
+"id": 1188,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_16_Line_00",
+"en": "Nice work, Rookie! Patches and Joren, both safe and sound."
+},
+{
+"id": 1189,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_16_Line_01",
+"en": "Two of our mightiest warriors rejoining the crew."
+},
+{
+"id": 1190,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_16_Line_02",
+"en": "This will lift the spirits of the others. A beacon of hope in these dark times."
+},
+{
+"id": 1191,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_17_Line_00",
+"en": "It is worse than I feared..."
+},
+{
+"id": 1192,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_17_Line_01",
+"en": "Ortega being dead. captain James' restless spirit roaming these lands."
+},
+{
+"id": 1193,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_17_Line_02",
+"en": "How will the Angry Mermaid crew ever recover from such a calamity?"
+},
+{
+"id": 1194,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_17_Line_03",
+"en": "Be that as it may, if we all perish, Ortega's sacrifice will have been for naught."
+},
+{
+"id": 1195,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_17_Line_04",
+"en": "Rookie, you must put the captain's ghost to rest."
+},
+{
+"id": 1196,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_17_Line_05",
+"en": "Avenge our fallen comrades for his treachery."
+},
+{
+"id": 1197,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_18_Line_00",
+"en": "I see you found Screech and Gavin around this place."
+},
+{
+"id": 1198,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_18_Line_01",
+"en": "Miro is ever the curious soul... And Gavin went along."
+},
+{
+"id": 1199,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_18_Line_02",
+"en": "Happy to hear they are back with us now."
+},
+{
+"id": 1200,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_19_Line_00",
+"en": "Hey there, Rookie."
+},
+{
+"id": 1201,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_19_Line_01",
+"en": "Just wanted to let you know I met that new... friend of yours."
+},
+{
+"id": 1202,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_19_Line_02",
+"en": "Guru, is it?"
+},
+{
+"id": 1203,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_19_Line_03",
+"en": "He sure is... 'chill', as he mentions a lot."
+},
+{
+"id": 1204,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_19_Line_04",
+"en": "Well, I'm sure more hands are always of help."
+},
+{
+"id": 1205,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_19_Line_05",
+"en": "Just be sure to keep on looking for our own crew as well, lad."
+},
+{
+"id": 1206,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_20_Line_00",
+"en": "It's a strange feeling, finding justice in captain James' demise."
+},
+{
+"id": 1207,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_20_Line_01",
+"en": "Never thought I'd see the day when I'd be relieved to hear of his passing."
+},
+{
+"id": 1208,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_20_Line_02",
+"en": "But he committed the worst crime a captain could ever do – sacrificing his own crew for selfish gains."
+},
+{
+"id": 1209,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_20_Line_04",
+"en": "The road ahead for the Angry Mermaid pirates seems dire, but we've weathered brutal storms before."
+},
+{
+"id": 1210,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_21_Line_00",
+"en": "Captain James Ramsey's ghost, finally put to rest."
+},
+{
+"id": 1211,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_21_Line_01",
+"en": "It's a burden lifted, but it doesn't erase the loss we've suffered."
+},
+{
+"id": 1212,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_21_Line_02",
+"en": "There's still a long journey ahead, my friend."
+},
+{
+"id": 1213,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_21_Line_03",
+"en": "Take some time to rest, Rookie. Then, together with the rest of the crew, we'll chart our course forward."
+},
+{
+"id": 1214,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_22_Line_00",
+"en": "I've been wracking my brain, wondering if we could ever manage to build a ship out of driftwood."
+},
+{
+"id": 1215,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_22_Line_01",
+"en": "And here you are, along with that odd looking man, securing us a seaworthy vessel!"
+},
+{
+"id": 1216,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_22_Line_02",
+"en": "I've had a word with him. Quite the character, he is. Seems to know his way around shipbuilding."
+},
+{
+"id": 1217,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_22_Line_03",
+"en": "Just make sure all the Angry Mermaid mates are accounted for."
+},
+{
+"id": 1218,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_22_Line_04",
+"en": "Their fate is in your hands now, Rookie."
+},
+{
+"id": 1219,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_23_Line_00",
+"en": "So, we're joining forces with another crew for our escape?"
+},
+{
+"id": 1220,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_23_Line_01",
+"en": "The Houfeng, legends in their own right, disappeared centuries ago, ancient as the sea itself."
+},
+{
+"id": 1221,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_23_Line_02",
+"en": "I've heard historic tales of captain Sulen, a mix of awe and dread."
+},
+{
+"id": 1222,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_23_Line_03",
+"en": "She was known for always putting her crew above all else. There's wisdom in that."
+},
+{
+"id": 1223,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_23_Line_04",
+"en": "It's not every day you get to meet sailors from a bygone era. This should be interesting."
+},
+{
+"id": 1224,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_23_Line_05",
+"en": "I wonder what old cap'n James would have thought of this..."
+},
+{
+"id": 1225,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_24_Line_00",
+"en": "Having an escape plan in place is a relief."
+},
+{
+"id": 1226,
+"ns": "ST_NPC_AngryMermaid",
+"key": "Blackeye_Dialogue_24_Line_01",
+"en": "Just make sure to stay in one piece until we're ready to cast off, Rookie. We need you leading the way."
+},
+{
+"id": 1227,
+"ns": "ST_NPC_AngryMermaid",
+"key": "CaptainJames_Dialogue_00_Line_00",
+"en": "You were not supposed to be standing."
+}
+]

@@ -1,0 +1,446 @@
+[
+{
+"id": 2740,
+"ns": "ST_UI_HUD",
+"key": "Inventory_CoatDescription",
+"en": "The Captain's Coat was a symbol of power and might among the Angry Mermaids. Passed to Captain James Ramsey from his former captain, he wore his coat with pride and became a legendary sailsman.\n\nThe Captain's Coat protects Rookie from harm, reducing the damage taken from enemies and hazards."
+},
+{
+"id": 2741,
+"ns": "ST_UI_HUD",
+"key": "Inventory_Journal",
+"en": "Journal"
+},
+{
+"id": 2742,
+"ns": "ST_UI_HUD",
+"key": "Inventory_Quests",
+"en": "Quests"
+},
+{
+"id": 2743,
+"ns": "ST_UI_HUD",
+"key": "Inventory_RookiesHook",
+"en": "Rookie's Hook"
+},
+{
+"id": 2744,
+"ns": "ST_UI_HUD",
+"key": "Inventory_ShrineEssences",
+"en": "Shrine Essences"
+},
+{
+"id": 2745,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_AbyssalIngot",
+"en": "Abyssal Ingots are needed to upgrade Rookie's Hook."
+},
+{
+"id": 2746,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_AbyssalOre",
+"en": "Abyssal Ores are needed to upgrade Rookie's Hook."
+},
+{
+"id": 2747,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_Blunderbuss",
+"en": "A powerful firearm capable of dealing great damage, effective at close range."
+},
+{
+"id": 2748,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_ExtraPotion",
+"en": "Gain an additional potion use."
+},
+{
+"id": 2749,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_ExtraTrinketSlot",
+"en": "Increases maximum trinket slots by {0}."
+},
+{
+"id": 2750,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_Grenade",
+"en": "Explosive weapons that are shot upwards, as an arch, and are able to hit enemies that are on different heights, or over walls."
+},
+{
+"id": 2751,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_HandCannon",
+"en": "Rookie's strongest firearm. The longer the shot is charged, the more damage it deals."
+},
+{
+"id": 2752,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_HealthFragment",
+"en": "\nGathering four Leviathan's Blood fragments will grant you a Leviathan's Blood Gem, that grants you more HP.\n"
+},
+{
+"id": 2753,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_JadeCrown",
+"en": "The legendary Jade Crown, that once was believed to be part of a legend from the Eastern Empires, was known as a gift to a lost civilization. Many pirate crews looked for it throught centuries but most never truly believed of its existence. \n\nThe most notorious pirate, Captain Sulen of the Houfeng crew, vanished in her search for the Jade Crown centuries ago. She vowed that her crew would only return home once they found the artifact to deliver it to her empress."
+},
+{
+"id": 2754,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_LostToy",
+"en": "A toy Kenton stole from the Hangman in the Opposition Village.\n\nThis toy once belonged to the Hangman's son, way before the cultists started to rule the Island. The HangMan, unable to remember what happened to his son, keeps this toy with him so that he will never forget him, while waiting for his return."
+},
+{
+"id": 2755,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_OkirosEq",
+"en": "A cooking pot, a knife set and spoons that belong to Okiros.\n\nSince the Blood Ritual and the downfall of the Old Folk civilization, Okiros has being searching for his cooking equipment. He vowed that he would cook again only when he found them."
+},
+{
+"id": 2756,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_OldJournalBeach",
+"en": "These are lost pages of a journal about the island. There might be some useful information."
+},
+{
+"id": 2757,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_OldJournalCaelen",
+"en": "These are lost journal pages about a warrior. There might be some useful information."
+},
+{
+"id": 2758,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_OldJournalGuru",
+"en": "These are lost pages of a journal written by an Old Folk. There might be some useful information about secrets of the island."
+},
+{
+"id": 2759,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_OldJournalHoufeng",
+"en": "These are lost pages of a journal left behind by some pirate. There might be some useful information on where to explore."
+},
+{
+"id": 2760,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_OldJournalPoem",
+"en": " This is a long lost poem with meaningful information about Mark Keepers. It might come in handy at some point."
+},
+{
+"id": 2761,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_PatchesRing",
+"en": "Patches and Joren's partnership has always been an inspiration to his fellow pirates — a testament to the notion that some souls are destined to be together.\nYet, reflecting on how their fate unfolded is truly terrifying. Patches went to unimaginable lengths to find his partner, and the knowledge that he carried a ring, planning to propose to Joren, is the most heart-wrenching part of all.\n\nThis island and its curse destroyed numerous lives, and it obliterated a relationship brimming with love and hope."
+},
+{
+"id": 2762,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_Pistol",
+"en": "The Flintlock pistol is Rookie's most basic firearm."
+},
+{
+"id": 2763,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_PotionStrength",
+"en": "Increases the healing effect from potions by 1."
+},
+{
+"id": 2764,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_Relic",
+"en": "Although cursed, this island holds many valuable treasures and relics. "
+},
+{
+"id": 2765,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_SoulFragment",
+"en": "\nGathering four Soul Gem fragments will grant you a Soul Gem, that grants you more SP.\n"
+},
+{
+"id": 2766,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_WeaponChunk",
+"en": "Weapon chunks are needed to upgrade firearms."
+},
+{
+"id": 2767,
+"ns": "ST_UI_HUD",
+"key": "ItemDescription_WeaponPart",
+"en": "Weapon parts are needed to upgrade firearms."
+},
+{
+"id": 2768,
+"ns": "ST_UI_HUD",
+"key": "Item_ExtraPotion",
+"en": "Extra Potion"
+},
+{
+"id": 2769,
+"ns": "ST_UI_HUD",
+"key": "Item_ExtraTrinketSlot",
+"en": "Extra Trinket Slot"
+},
+{
+"id": 2770,
+"ns": "ST_UI_HUD",
+"key": "Item_JadeCrown",
+"en": "Jade Crown"
+},
+{
+"id": 2771,
+"ns": "ST_UI_HUD",
+"key": "Item_LostToy",
+"en": "Lost Toy"
+},
+{
+"id": 2772,
+"ns": "ST_UI_HUD",
+"key": "Item_OkirosEq",
+"en": "Okiros' Cooking Equipment"
+},
+{
+"id": 2773,
+"ns": "ST_UI_HUD",
+"key": "Item_PatchesRing",
+"en": "Patches' Wedding Ring"
+},
+{
+"id": 2774,
+"ns": "ST_UI_HUD",
+"key": "Item_PotionStrength",
+"en": "Potion Strength"
+},
+{
+"id": 2775,
+"ns": "ST_UI_HUD",
+"key": "Item_Relic",
+"en": "Relic"
+},
+{
+"id": 2776,
+"ns": "ST_UI_HUD",
+"key": "Item_WeaponChunk",
+"en": "Weapon Chunk"
+},
+{
+"id": 2777,
+"ns": "ST_UI_HUD",
+"key": "Item_WeaponPart",
+"en": "Weapon Part"
+},
+{
+"id": 2778,
+"ns": "ST_UI_HUD",
+"key": "LoadingScreen_Loading",
+"en": "Loading"
+},
+{
+"id": 2779,
+"ns": "ST_UI_HUD",
+"key": "Map_Gondola",
+"en": "Gondola"
+},
+{
+"id": 2780,
+"ns": "ST_UI_HUD",
+"key": "Map_Map",
+"en": "Map"
+},
+{
+"id": 2781,
+"ns": "ST_UI_HUD",
+"key": "Menu_Credits",
+"en": "Credits"
+},
+{
+"id": 2782,
+"ns": "ST_UI_HUD",
+"key": "Menu_PressAnyKey",
+"en": "Press Any Button To Start"
+},
+{
+"id": 2783,
+"ns": "ST_UI_HUD",
+"key": "Menu_Settings",
+"en": "Settings"
+},
+{
+"id": 2784,
+"ns": "ST_UI_HUD",
+"key": "Menu_Start",
+"en": "Start"
+},
+{
+"id": 2785,
+"ns": "ST_UI_HUD",
+"key": "Mobile_EditControls_Apply",
+"en": "Apply"
+},
+{
+"id": 2786,
+"ns": "ST_UI_HUD",
+"key": "Mobile_EditControls_Confirmation",
+"en": "Changes not applied. Do you wish to apply all changes before leaving?"
+},
+{
+"id": 2787,
+"ns": "ST_UI_HUD",
+"key": "Mobile_EditControls_Edit Controls",
+"en": "Edit Controls"
+},
+{
+"id": 2788,
+"ns": "ST_UI_HUD",
+"key": "Mobile_EditControls_Joystyick",
+"en": "Static Joystick"
+},
+{
+"id": 2789,
+"ns": "ST_UI_HUD",
+"key": "Mobile_EditControls_Reset",
+"en": "Reset"
+},
+{
+"id": 2790,
+"ns": "ST_UI_HUD",
+"key": "Mobile_EditControls_Undo",
+"en": "Undo"
+},
+{
+"id": 2791,
+"ns": "ST_UI_HUD",
+"key": "Mobile_HUDText_Equip",
+"en": "Equip"
+},
+{
+"id": 2792,
+"ns": "ST_UI_HUD",
+"key": "Mobile_HUDText_MapPan",
+"en": "Move"
+},
+{
+"id": 2793,
+"ns": "ST_UI_HUD",
+"key": "Mobile_HUDText_MapZoom",
+"en": "Zoom"
+},
+{
+"id": 2794,
+"ns": "ST_UI_HUD",
+"key": "Mobile_HUDText_Unequip",
+"en": "Unequip"
+},
+{
+"id": 2795,
+"ns": "ST_UI_HUD",
+"key": "Mobile_ScreenPaused_AimOpacity",
+"en": "Aim Opacity"
+},
+{
+"id": 2796,
+"ns": "ST_UI_HUD",
+"key": "Mobile_ScreenPaused_LockFPS",
+"en": "Lock 30 FPS"
+},
+{
+"id": 2797,
+"ns": "ST_UI_HUD",
+"key": "Mobile_ScreenPaused_OutlineCharacters",
+"en": "Character's Outline"
+},
+{
+"id": 2798,
+"ns": "ST_UI_HUD",
+"key": "Mobile_ScreenPaused_Quality",
+"en": "Graphics Quality"
+},
+{
+"id": 2799,
+"ns": "ST_UI_HUD",
+"key": "Mobile_Travel",
+"en": "Travel"
+},
+{
+"id": 2800,
+"ns": "ST_UI_HUD",
+"key": "NewRun",
+"en": "New Run"
+},
+{
+"id": 2801,
+"ns": "ST_UI_HUD",
+"key": "QuestsScreen_Active",
+"en": "Active"
+},
+{
+"id": 2802,
+"ns": "ST_UI_HUD",
+"key": "QuestsScreen_Completed",
+"en": "Completed"
+},
+{
+"id": 2803,
+"ns": "ST_UI_HUD",
+"key": "QuestsScreen_Failed",
+"en": "Failed"
+},
+{
+"id": 2804,
+"ns": "ST_UI_HUD",
+"key": "QuitScreen_Confirmation",
+"en": "Are you sure you want to quit?"
+},
+{
+"id": 2805,
+"ns": "ST_UI_HUD",
+"key": "RunsCompleted",
+"en": "Runs Completed"
+},
+{
+"id": 2806,
+"ns": "ST_UI_HUD",
+"key": "RunsCursedCompleted",
+"en": "Cursed Runs Completed"
+},
+{
+"id": 2807,
+"ns": "ST_UI_HUD",
+"key": "RunsMostKilledBy",
+"en": "Most Killed By"
+},
+{
+"id": 2808,
+"ns": "ST_UI_HUD",
+"key": "RunsTried",
+"en": "Runs Tried"
+},
+{
+"id": 2809,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_Delete",
+"en": "Delete"
+},
+{
+"id": 2810,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_DeleteSaveSlot",
+"en": "Delete Save Slot"
+},
+{
+"id": 2811,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_GodModeDescription",
+"en": "- No achievements can be obtained.\n- The player will not take damage."
+},
+{
+"id": 2812,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_GodModeDescriptionSwitch",
+"en": "- The player will not take damage."
+},
+{
+"id": 2813,
+"ns": "ST_UI_HUD",
+"key": "SaveSlot_GodModeDescriptionTrophyPS",
+"en": "- No trophies can be obtained.\n- The player will not take damage."
+}
+]

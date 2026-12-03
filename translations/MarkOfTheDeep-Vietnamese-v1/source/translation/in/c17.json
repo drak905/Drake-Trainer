@@ -1,0 +1,134 @@
+[
+{
+"id": 924,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_LeviathanTemple",
+"en": "The Leviathan Temple, built by the Old Folk, once served as a sanctuary for their devotion to Leviathan. After the Stone Enchantment and the rise of the Mark Keepers, statues of these heroes, added by the Opposition, honor their powers, believed to stem from Leviathan's blessing. This integration of new guardians within the temple symbolizes the continuity of faith and protection against those who brought chaos to the island."
+},
+{
+"id": 925,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_Mausoleum",
+"en": "The Mausoleum stands as a timeless tribute to the departed. It was a place where the Old Folk could peacefully mourn those who have passed. As a sanctuary of remembrance in a land blessed by Leviathan, the Mausoleum stands as a testament to the enduring bond between the living and the dead."
+},
+{
+"id": 926,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OldFolkVault",
+"en": "During the era of peace among the Old Folk, treasure hunting was a common practice. With the onset of the civil war, the Opposition had to secure their relics. Fearing the Cult of the Deep's plundering, they sought a secure vault to safeguard their possessions effectively."
+},
+{
+"id": 927,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OldJournalBeach",
+"en": "This curse shall be the death of me. When it was just scales and barnacles, I was fine, but now I look like a full-fledged fish-beast.\n\nMy mind is failing, and I have begun to experience hallucinations. I swear I've seen crabs trying to pinch me.\n\nI always try to take walks to feel better, but somehow, I always end up at the same darned place: the Sacrificial Beach. The Ancient Crossroads were supposed to be more peaceful than the rest of this cursed island. Yet, whenever I venture too far south, I am reminded of that awful massacre...\n\nAlthough I work hard to maintain my sanity, I often wonder what the point is. Clearly, insanity has overtaken me, and I will never be myself again.\n\nOh, Faidon. Is fighting the corruption better than yielding to it? This endless struggle... is it worth it?"
+},
+{
+"id": 928,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OldJournalCaelen",
+"en": "During one of my walks across this land, I encountered a very interesting character. It had been a while since I last met those small people; still, most of them flee and scream right before becoming beasts themselves.\n\nThis man was different, though. He was interested in learning more about our people and our history. A fighter and a warrior, who even made friends with other Old Folk. He mentioned some names I hadn't heard in a while. He said he met some guy named Yonis... but also Faidon and Calanthus. It's great to know that there are some Mark Keepers who are still around.\n\nHe was heading toward some dark parts of the western ruins, though—places most people can't even reach. Still, he marched right into that area.\n\nHowever, I couldn't shake my concern as he ventured toward the darker corners of the western ruins. Rumors abound of a king crab lurking in that area, and I fear for his safety. I hope those rumors remain just that, as facing such a beast would be a formidable challenge for any warrior.\n\nI just hope nothing bad happens to him..."
+},
+{
+"id": 929,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OldJournalGuru",
+"en": "To anyone who reads this, I leave these words behind to my beloved ones.\n\nAs the drums of war grow louder, I must heed their call to safety. Know that my departure is not one of abandonment, but of necessity... and fear.\n\nI shall flee to a cave not so far away, over the waterfalls and across the forgotten passageway. Who knows what the future holds? For me, hopefully not death.\n\nRefuges sound lonely. Maybe someone will read this and come by, if I actually end up staying there for good.\n\nThat would be... cool."
+},
+{
+"id": 930,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OldJournalHoufeng",
+"en": "I couldn't really trust my captain when she said there was a refuge in such an odd place. Yet, after my crew and I rampaged across those rocks and valleys to reach that haven, I was only glad to be alive and well.\n\nStill, those waterfalls were driving me crazy. I couldn't spend one more minute there, regardless of how safe my crew and I were. I had to find a way to go home.\n\nAs I write this, scales are popping up on my skin, and breathing has become quite tough. I often wonder whether I should go back to that old passageway and cross that waterfall once again... But I don't think the Houfeng would ever accept someone who left them behind like that.\n\nI'm afraid my end is near. I shall leave this letter behind for whoever needs protection from this curse to find."
+},
+{
+"id": 931,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OldJournalPoem",
+"en": "Oh, Mark Keepers, your strength we implore,\nFrom Leviathan's realm, defend us once more.\nAgainst the cult's grasp, you hold great might,\nYour guidance essential to end their blight.\nWhen faced with a puzzle, its order profound,\nIn dire times, let our voices resound.\n\nEurydara leads, her shrines first to grace,\nThen Nereida's vortex, a comforting embrace.\nThe Fishermen's priest, Glaucus, in line,\nFollowed by Halcyon, his coins to shine.\nBound by Calanthus, the ties are tight,\nAnd Faidon, our leader, brings forth the light.\n\nMark Keepers, revered for your powerful plight,\nRemember this order on a cold, dark night."
+},
+{
+"id": 932,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_OppositionVillage",
+"en": "During the civil war, the Opposition sought refuge on the island, establishing their base near the volcano and encircled by the protective barrier of the Abyssal Woods to evade the cultists. Within the village, they concealed weaponry, trained, and strategized to counter the cult's advances. Presently, former members of the Opposition linger, haunted by the impending threat of succumbing to Abyssal corruption."
+},
+{
+"id": 933,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_RoyalGardens",
+"en": "Although still charming, the current state of the Royal Gardens lies in ruins compared to what it once was. The columns, arches, and topiary of the gardens were designed to captivate all who entered, yet the area became a tragic theater of the civil war that engulfed the island."
+},
+{
+"id": 934,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_TidalStronghold",
+"en": "The Tidal Stronghold, constructed by the Mark Keepers, once served as a barrier, keeping the unworthy at bay while granting passage to those deemed worthy of its protection. Beyond its walls lies the gateway to the Abyssal Woods, a realm reserved for those who prove their worth in trial. When the Civil War struck, the stronghold’s gates were sealed, denying passage amid the turmoil."
+},
+{
+"id": 935,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_TrueVault",
+"en": "Aware of the cultists' opportunistic nature, the Opposition couldn't risk leaving their prized possessions in the vulnerable Old Folk Vault. Thus, they established the highly restricted True Vault, aiming to prevent any access by the Cult of the Deep."
+},
+{
+"id": 936,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_UnderRuins",
+"en": "The under pathways, once vital conduits for the Old Folk to traverse the island, became battlegrounds during the civil war, torn apart by conflict between cultists and opposition forces. Now known as the under ruins, the area is infested with beasts and undead sealife, preying on any unfortunate wanderers who dare to tread its shattered corridors."
+},
+{
+"id": 937,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_Volcano",
+"en": "The island's volcano, devoid of any recorded volcanic activity, holds immense significance in Old Folk history. Within its depths rests Faidon's most prized possession, meticulously safeguarded and strongly secured by Faidon himself."
+},
+{
+"id": 938,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_WesternRuins",
+"en": "The Western Ruins bear witness to the Old Folk's legacy, their once-great architecture now weathered by time and war. Carvings on the walls narrate tales of heroes and struggles, serving as a silent testament to the civilization's past."
+},
+{
+"id": 939,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_Cathedral",
+"en": "Cathedral of The Deep"
+},
+{
+"id": 940,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_OldJournalBeach",
+"en": "Sacrificial beach"
+},
+{
+"id": 941,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_OldJournalCaelen",
+"en": "A Lost Warrior"
+},
+{
+"id": 942,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_OldJournalGuru",
+"en": "Across the Cascade"
+},
+{
+"id": 943,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_OldJournalHoufeng",
+"en": "Over the Waterfall"
+},
+{
+"id": 944,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_OldJournalPoem",
+"en": "The Old Poem"
+},
+{
+"id": 945,
+"ns": "ST_Journals_Biomes",
+"key": "EntryTitle_RoyalGardens",
+"en": "Royal Gardens"
+}
+]

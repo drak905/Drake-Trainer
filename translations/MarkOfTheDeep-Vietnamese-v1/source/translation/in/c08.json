@@ -1,0 +1,536 @@
+[
+{
+"id": 596,
+"ns": "ST_Demo_Gameplay",
+"key": "BadEndingDemoPanelDescription",
+"en": "You achieved the Bad ending of the Demo by rescuing less than 75% of the pirates of The Angry Mermaid.\n\nThank you for playing our Demo version\nWe hope you enjoyed it!"
+},
+{
+"id": 597,
+"ns": "ST_Demo_Gameplay",
+"key": "BadEndingDemoPanelName",
+"en": "Bad Ending"
+},
+{
+"id": 598,
+"ns": "ST_Demo_Gameplay",
+"key": "BestEndingDemoPanelDescription",
+"en": "Congratulations! \n\nYou achieved the Best ending of the Demo by rescuing all pirates of the Angry Mermaid on the island.\n\nThank you for playing our Demo version\nWe hope you enjoyed it!"
+},
+{
+"id": 599,
+"ns": "ST_Demo_Gameplay",
+"key": "BestEndingDemoPanelName",
+"en": "Best Ending"
+},
+{
+"id": 600,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithMaxUpgradeDescription",
+"en": "MAX DAMAGE ACHIEVED"
+},
+{
+"id": 601,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithMaxUpgradeName",
+"en": "MAXED"
+},
+{
+"id": 602,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenFirearmsUpgradeDescription",
+"en": "Increase Firearm's damage for:\n- Pistol\n- Blunderbuss\n- Cannon\n- Mortar"
+},
+{
+"id": 603,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenFirearmsUpgradeName",
+"en": "Firearms {0}"
+},
+{
+"id": 604,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenGoldName",
+"en": "Gold\n{CurrentGold}/{0}"
+},
+{
+"id": 605,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenHookUpgradeDescription",
+"en": "Increase Hook's damage for:\n- Melee Attack\n- Strong Attack"
+},
+{
+"id": 606,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenHookUpgradeName",
+"en": "Hook {0}"
+},
+{
+"id": 607,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenName",
+"en": "Blacksmith"
+},
+{
+"id": 608,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenResourceAbyssalName",
+"en": "Abyssal Ore"
+},
+{
+"id": 609,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenResourceLeviathanName",
+"en": "Leviathan Scale"
+},
+{
+"id": 610,
+"ns": "ST_Demo_Gameplay",
+"key": "BlacksmithScreenResourceNumbers",
+"en": "{AbyssalOre}{LeviathanScale}/{0}"
+},
+{
+"id": 611,
+"ns": "ST_Demo_Gameplay",
+"key": "ButtonBuyName",
+"en": "Buy"
+},
+{
+"id": 612,
+"ns": "ST_Demo_Gameplay",
+"key": "ButtonHookshotName",
+"en": "Hook"
+},
+{
+"id": 613,
+"ns": "ST_Demo_Gameplay",
+"key": "EndingPanelDescription",
+"en": "We hope you enjoyed it! You have finished the content of this pre-alpha build. Feel free to explore previous areas and uncover all secrets."
+},
+{
+"id": 614,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome10Name",
+"en": "The Abyssal Coast"
+},
+{
+"id": 615,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome1Button",
+"en": "B1-A1\n"
+},
+{
+"id": 616,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome1Name",
+"en": "The Desolated Beach"
+},
+{
+"id": 617,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome2Name",
+"en": "The Grand Plateau"
+},
+{
+"id": 618,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome3Name",
+"en": "The High Peaks"
+},
+{
+"id": 619,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome4Name",
+"en": "The Forsaken Woods"
+},
+{
+"id": 620,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome5Name",
+"en": "The Ship Graveyard"
+},
+{
+"id": 621,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome6Name",
+"en": "The Quarry"
+},
+{
+"id": 622,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome7Name",
+"en": "The Volcano"
+},
+{
+"id": 623,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome8Name",
+"en": "The Waterfalls"
+},
+{
+"id": 624,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiome9Name",
+"en": "The Swamp"
+},
+{
+"id": 625,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenBiomeChoice",
+"en": "Choose your Destination"
+},
+{
+"id": 626,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenDescription",
+"en": "Throughout the Target Game World, near Shrines, Rookie will find the same NPC, the Fast Travel NPC. \nHe allows Rookie to fast travel between Biomes. However, to unlock a Fast Travel, Rookie must first find and talk with the Fast Travel NPC of that Biome"
+},
+{
+"id": 627,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenDialogue",
+"en": "Hey kiddo, what's your destination?"
+},
+{
+"id": 628,
+"ns": "ST_Demo_Gameplay",
+"key": "FerrymanScreenName",
+"en": "Fast Travel NPC"
+},
+{
+"id": 629,
+"ns": "ST_Demo_Gameplay",
+"key": "InteractButtonName",
+"en": "Interact"
+},
+{
+"id": 630,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenAbyssalDescription",
+"en": "Abyssal Ore Description"
+},
+{
+"id": 631,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenBlunderbussDescription",
+"en": "Blunderbuss Description"
+},
+{
+"id": 632,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenCannonDescription",
+"en": "Cannon Description"
+},
+{
+"id": 633,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenChargeDescription",
+"en": "Charge Description"
+},
+{
+"id": 634,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenDescription01Name",
+"en": "Description"
+},
+{
+"id": 635,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenDictionaryDescription",
+"en": "Dictionary Description"
+},
+{
+"id": 636,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenDictionaryName",
+"en": "Dictionary"
+},
+{
+"id": 637,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenDiveDescription",
+"en": "Dive Description"
+},
+{
+"id": 638,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenGate01Description",
+"en": "Gate Flames 01 Description"
+},
+{
+"id": 639,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenGate01Name",
+"en": "Gate Flames 01"
+},
+{
+"id": 640,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenGate02Description",
+"en": "Gate Flames 02 Description"
+},
+{
+"id": 641,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenGate02Name",
+"en": "Gate Flames 02"
+},
+{
+"id": 642,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenGate03Description",
+"en": "Gate Flames 03 Description"
+},
+{
+"id": 643,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenGate03Name",
+"en": "Gate Flames 03"
+},
+{
+"id": 644,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenHealthFragmentsDescription",
+"en": "Health Fragment Description"
+},
+{
+"id": 645,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenHealthFragmentsName",
+"en": "Health Fragment"
+},
+{
+"id": 646,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenHookshotDescription",
+"en": "Hookshot Description"
+},
+{
+"id": 647,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItens01Name",
+"en": "Itens"
+},
+{
+"id": 648,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItens02LampButtonName",
+"en": "Lamp"
+},
+{
+"id": 649,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItensAbyssalButtonName",
+"en": "Abyssal Ore {0}"
+},
+{
+"id": 650,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItensCollectablesName",
+"en": "Collectables"
+},
+{
+"id": 651,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItensFirearmsLevelsName",
+"en": "Firearms Lv{0}"
+},
+{
+"id": 652,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItensGateIconsName",
+"en": "Gate Flames"
+},
+{
+"id": 653,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenItensLeviathanButtonName",
+"en": "Leviathan Scale {0}"
+},
+{
+"id": 654,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenJumpDescription",
+"en": "Jump Description"
+},
+{
+"id": 655,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenLampDescription",
+"en": "Lamp Description"
+},
+{
+"id": 656,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenLeviathanDescription",
+"en": "Leviathan Scale Description"
+},
+{
+"id": 657,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenMortarDescription",
+"en": "Mortar Description"
+},
+{
+"id": 658,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenName",
+"en": "Inventory"
+},
+{
+"id": 659,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenPistolDescription",
+"en": "Pistol Description"
+},
+{
+"id": 660,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenRookieHealthButtonName",
+"en": "Health Fragments {0}"
+},
+{
+"id": 661,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenRookieHookLevelButtonName",
+"en": "Hook Lv{0}"
+},
+{
+"id": 662,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenRookieSoulButtonName",
+"en": "Soul Fragments {0}"
+},
+{
+"id": 663,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenSoulFragmentsDescription",
+"en": "Soul Fragment Description"
+},
+{
+"id": 664,
+"ns": "ST_Demo_Gameplay",
+"key": "InventoryScreenSoulFragmentsName",
+"en": "Soul Fragment"
+},
+{
+"id": 665,
+"ns": "ST_Demo_Gameplay",
+"key": "MapLegendCrewName",
+"en": "Pirate Crew Hub"
+},
+{
+"id": 666,
+"ns": "ST_Demo_Gameplay",
+"key": "MapLegendName",
+"en": "Legend"
+},
+{
+"id": 667,
+"ns": "ST_Demo_Gameplay",
+"key": "MapLegendObjectiveName",
+"en": "Objective"
+},
+{
+"id": 668,
+"ns": "ST_Demo_Gameplay",
+"key": "MapLegendPlayerName",
+"en": "Player"
+},
+{
+"id": 669,
+"ns": "ST_Demo_Gameplay",
+"key": "MapLegendSoulName",
+"en": "Soul Essence"
+},
+{
+"id": 670,
+"ns": "ST_Demo_Gameplay",
+"key": "NormalEndingDemoPanelDescription",
+"en": "You achieved the Normal ending of the Demo by rescuing more than 75% of the pirates of The Angry Mermaid on the island.\n\nThank you for playing our Demo version\nWe hope you enjoyed it!"
+},
+{
+"id": 671,
+"ns": "ST_Demo_Gameplay",
+"key": "NormalEndingDemoPanelName",
+"en": "Normal Ending"
+},
+{
+"id": 672,
+"ns": "ST_Demo_Gameplay",
+"key": "PauseScreenResumeButton",
+"en": "Resume"
+},
+{
+"id": 673,
+"ns": "ST_Demo_Gameplay",
+"key": "StartDemoDisclaimer0Description",
+"en": "The Pre-Alpha Demo includes the following content:\n\n- The Flooded Ruins Biome\n- An array of diverse enemy types, including plants, beasts, skeletons, monsters and challenging boss fights. Each type of enemy is distinct from others in terms of abilities and behavior\n- A simplified progression tailored to the experience of this Demo, so with just a vertical slice you can experience the core of the game"
+},
+{
+"id": 674,
+"ns": "ST_Demo_Gameplay",
+"key": "StartDemoDisclaimer1Description",
+"en": "The Pre-Alpha Demo has up to 2 hours of gameplay to be completed\n\nAs the game is still in development, you may experience bugs or unfinished features/content. We hope you understand that, for the full game, all of these issues will be solved\n\nWe sincerely hope you enjoy your experience"
+},
+{
+"id": 675,
+"ns": "ST_Demo_Gameplay",
+"key": "TollDescription",
+"en": "A toll machine with the symbol of a door. Insert Gold?"
+},
+{
+"id": 676,
+"ns": "ST_Demo_Gameplay",
+"key": "TollNoButton",
+"en": "NO"
+},
+{
+"id": 677,
+"ns": "ST_Demo_Gameplay",
+"key": "TollNoGold",
+"en": "Insufficient Gold"
+},
+{
+"id": 678,
+"ns": "ST_Demo_Gameplay",
+"key": "TollPriceToPass",
+"en": "{0}G"
+},
+{
+"id": 679,
+"ns": "ST_Demo_Gameplay",
+"key": "TollYesButton",
+"en": "YES"
+},
+{
+"id": 680,
+"ns": "ST_Demo_Gameplay",
+"key": "TragicEndingDemoPanelDescription",
+"en": "You achieved the Tragic ending of the Demo by rescuing less than 25% of the pirates of The Angry Mermaid.\n\nThank you for playing our Demo version\nWe hope you enjoyed it!"
+},
+{
+"id": 681,
+"ns": "ST_Demo_Gameplay",
+"key": "TragicEndingDemoPanelName",
+"en": "Tragic Ending"
+},
+{
+"id": 682,
+"ns": "ST_Demo_Gameplay",
+"key": "TrinketsScreenCostName",
+"en": "Slot Cost"
+},
+{
+"id": 683,
+"ns": "ST_Demo_Gameplay",
+"key": "TrinketsScreenName",
+"en": "Trinkets"
+},
+{
+"id": 684,
+"ns": "ST_Demo_Gameplay",
+"key": "VendorControlerBuyButtonName",
+"en": "Press A to buy"
+}
+]

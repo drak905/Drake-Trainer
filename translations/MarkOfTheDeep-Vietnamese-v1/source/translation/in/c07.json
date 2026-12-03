@@ -1,0 +1,326 @@
+[
+{
+"id": 542,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue03Line01",
+"en": "What a beautiful Blunderbuss! Ye need a fancy name for her. This gun has a lower range but it packs a serious punch."
+},
+{
+"id": 543,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue03Line02",
+"en": "Get close to yer target, pull the trigger, blast away."
+},
+{
+"id": 544,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue04Line01",
+"en": "Janey Mac, is that a Hand Cannon? Who needs bullets when ye got cannon balls, eh?"
+},
+{
+"id": 545,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue04Line02",
+"en": "Now go blow some monster brains off!"
+},
+{
+"id": 546,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue05Line01",
+"en": "Such a kinky firearm. A Mortar? Cutie. Her name should be Marta. Obviously."
+},
+{
+"id": 547,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue05Line02",
+"en": "So while usin' Marta try not to blow up yer hands, ye hear?"
+},
+{
+"id": 548,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue06Line01",
+"en": "Ye haven't been acting the maggot, eh, Rookie?"
+},
+{
+"id": 549,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue06Line02",
+"en": "Those beauties. Such a collection ye got there, mate."
+},
+{
+"id": 550,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue06Line03",
+"en": "Remember to always have bullets to spare. Sometimes havin' the right weapon ready for the right situation makes it way less painful."
+},
+{
+"id": 551,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue07Line01",
+"en": "Oi, the crew is mostly back now. Let me guess, it was all ye, eh, Rookie?"
+},
+{
+"id": 552,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue07Line02",
+"en": "I'll start givin' out some guns right away. The ladies are ready and lookin' good."
+},
+{
+"id": 553,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue07Line03",
+"en": "I suggest you to buy these items before the crew take everthing for them."
+},
+{
+"id": 554,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue08Line01",
+"en": "Patches is gone, isn't he? That poor, wretched soul..."
+},
+{
+"id": 555,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue08Line02",
+"en": "Ye know it wasn't yer fault, now don't ye? If ye need someone to talk to, I'm here."
+},
+{
+"id": 556,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue08Line03",
+"en": "And before you go, consider take these items, maybe if you're stronger you will be able to not let something like that happen ever again"
+},
+{
+"id": 557,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue09Line01",
+"en": "Did ye see that? That massive volcano erupted."
+},
+{
+"id": 558,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue09Line02",
+"en": "Hahaha, silly. How can ye be behind such a destructive force of nature?"
+},
+{
+"id": 559,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyConditionalDialogue09Line03",
+"en": "Maybe my items helped you eh? want to buy more?"
+},
+{
+"id": 560,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhausted01Line",
+"en": "Don't forget to improve yer weapons if ye want to survive on this island. Just say the word and I can take a look at them."
+},
+{
+"id": 561,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhausted02Line",
+"en": "Ye got to be careful, now. Things are lookin' dire in the deeper parts of this island, better improve your weapons with my stuff."
+},
+{
+"id": 562,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhausted03Line",
+"en": "Keep on blastin' yer girls. Soon, we're outta here. Any need of improvin' yer guns in the meantime?"
+},
+{
+"id": 563,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhaustedRescuableLine",
+"en": "Thanks for the help, mate. I´ll meet ye at the Angry Mermaid."
+},
+{
+"id": 564,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhaustedVendor01Line",
+"en": "How about we improve yer guns?"
+},
+{
+"id": 565,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhaustedVendor02Line",
+"en": "Drop by later."
+},
+{
+"id": 566,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyExhaustedVendor04Line",
+"en": "Also, my items can make your firearms more powerful, want to have a look?"
+},
+{
+"id": 567,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyFirstEncounterALine01",
+"en": "Oi, Rookie! So glad to see yer bottoms!"
+},
+{
+"id": 568,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyFirstEncounterALine02",
+"en": "These grotesque creatures don't go down easily. Shirley's been workin' hard, but now she's stuck and in need of repair."
+},
+{
+"id": 569,
+"ns": "ST_Demo_Dialogues",
+"key": "RustyFirstEncounterALine03",
+"en": "Others waitin' at the Angry Mermaid? Aye, I'll be heading there. Come visit me when ye can."
+},
+{
+"id": 570,
+"ns": "ST_Demo_Dialogues",
+"key": "SailorExhaustedLine",
+"en": "Thanks again for saving me lad."
+},
+{
+"id": 571,
+"ns": "ST_Demo_Dialogues",
+"key": "SailorFirstEncounterLine",
+"en": "Thanks for saving me lad, I'm going to the HUB now."
+},
+{
+"id": 572,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue01Line01",
+"en": "Ye saved me right on time, hero. Blackeye did need the help, although he will say otherwise if ye ask."
+},
+{
+"id": 573,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue01Line02",
+"en": "What kind of oddities are ye discovering around this island? I've heard many, many stories."
+},
+{
+"id": 574,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue01Line03",
+"en": "I'm sure I can provide ye with some insight on anything mysterious ye find."
+},
+{
+"id": 575,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue02Line01",
+"en": "Marcus 'Rookie' Ramsey -- the young Hero of the Angry Mermaid, who saved his crewmates from oblivion and eternal suffering. Hmmm..."
+},
+{
+"id": 576,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue02Line02",
+"en": "I can improve it later. The thing is, people will know of yer doings boy. We finally have a crew again, and it's all thanks to ye."
+},
+{
+"id": 577,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue02Line03",
+"en": "Blackeye mentioned something, and I agree with him. We could definitely use yer courage now since the cap'n is nowhere to be found."
+},
+{
+"id": 578,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue03Line01",
+"en": "So the story of Izaac Patches has reached its tragic finale."
+},
+{
+"id": 579,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue03Line02",
+"en": "I will miss him. He had a heart of gold and fought like a rabid bear."
+},
+{
+"id": 580,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue03Line03",
+"en": "I'll write an ode to him. To the glory of Patches. Now, what should be the title?"
+},
+{
+"id": 581,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue04Line01",
+"en": "The bright rivers of molten lava. The bizarre beauty of extinction. Of sheer, relentless destruction."
+},
+{
+"id": 582,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue04Line02",
+"en": "Next chapter about the Hero of the Angry Mermaid: How to master a volcano."
+},
+{
+"id": 583,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue04Line03",
+"en": "How will it end? Ye tell me when we are back sailing."
+},
+{
+"id": 584,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue05Line01",
+"en": "Not Ortega... This can't be happening..."
+},
+{
+"id": 585,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue05Line02",
+"en": "The seas have lost one of their finest pirates today. A man worthy of his word. Courageous, bold, full of initiative."
+},
+{
+"id": 586,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue05Line04",
+"en": "We'll all miss him. Ye did good by bringing him, Rookie. Thank ye."
+},
+{
+"id": 587,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechConditionalDialogue05Line05",
+"en": "Would ye stay in silence here for a minute? In his honor."
+},
+{
+"id": 588,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechExhausted02Line02",
+"en": "Ye know, Ortega was my first friend in the crew. Always looking for trouble, stole from the rich and the poor alike, but always kept his word."
+},
+{
+"id": 589,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechExhausted02Line03",
+"en": "I'll have to put our adventures on paper. There were so many stories...."
+},
+{
+"id": 590,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechExhausted03Line",
+"en": "Aye, we're all lively and happy, but if one of these pirates start singing my songs wrong again they'll be walkin' the plank as soon as we set sail."
+},
+{
+"id": 591,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechExhaustedRescuableLine",
+"en": "Thanks again, boy. I'll join Blackeye at the Mermaid."
+},
+{
+"id": 592,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechFirstEncounterALine01",
+"en": "The brave pirate goes, on his adventure to save his shipmates from becoming atrocious humanoids on a forsaken little island that doesn't exist on any map."
+},
+{
+"id": 593,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechFirstEncounterALine02",
+"en": "My gratitude, Rookie. I don't think I would have survived had ye taken any longer."
+},
+{
+"id": 594,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechFirstEncounterALine03",
+"en": "Blackeye? Eh, I might as well join him then. Can't risk having him as the sole person hammering nails on the Angry Mermaid's hull."
+},
+{
+"id": 595,
+"ns": "ST_Demo_Dialogues",
+"key": "ScreechFirstEncounterALine04",
+"en": "Stop by when ye get the chance, young hero. And good luck finding the others."
+}
+]

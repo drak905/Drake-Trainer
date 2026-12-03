@@ -1,0 +1,638 @@
+[
+{
+"id": 161,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorEmrys",
+"en": "Sailor Emrys"
+},
+{
+"id": 162,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorFaelan",
+"en": "Sailor Faelan"
+},
+{
+"id": 163,
+"ns": "ST_Character_Names",
+"key": "CharacterName_ShantySailorGalega",
+"en": "Sailor Galega"
+},
+{
+"id": 164,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Takon",
+"en": "Takon Erodus"
+},
+{
+"id": 165,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Tim",
+"en": "Tim"
+},
+{
+"id": 166,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Yonis",
+"en": "Yonis"
+},
+{
+"id": 167,
+"ns": "ST_Character_Names",
+"key": "CharacterName_Zinovia",
+"en": "Zinovia"
+},
+{
+"id": 168,
+"ns": "ST_Common",
+"key": "Back",
+"en": "Back"
+},
+{
+"id": 169,
+"ns": "ST_Common",
+"key": "BestTime",
+"en": "Best_Time"
+},
+{
+"id": 170,
+"ns": "ST_Common",
+"key": "Biome",
+"en": "Biome"
+},
+{
+"id": 171,
+"ns": "ST_Common",
+"key": "Confirm",
+"en": "Confirm"
+},
+{
+"id": 172,
+"ns": "ST_Common",
+"key": "Continue",
+"en": "Continue"
+},
+{
+"id": 173,
+"ns": "ST_Common",
+"key": "Controllers",
+"en": "Controllers"
+},
+{
+"id": 174,
+"ns": "ST_Common",
+"key": "CurrentTime",
+"en": "Current_Time"
+},
+{
+"id": 175,
+"ns": "ST_Common",
+"key": "Game",
+"en": "Game"
+},
+{
+"id": 176,
+"ns": "ST_Common",
+"key": "Navigate",
+"en": "Navigate"
+},
+{
+"id": 177,
+"ns": "ST_Common",
+"key": "NewRun",
+"en": "New_Run"
+},
+{
+"id": 178,
+"ns": "ST_Common",
+"key": "Next",
+"en": "Next"
+},
+{
+"id": 179,
+"ns": "ST_Common",
+"key": "Play",
+"en": "Play"
+},
+{
+"id": 180,
+"ns": "ST_Common",
+"key": "Quit",
+"en": "Quit"
+},
+{
+"id": 181,
+"ns": "ST_Common",
+"key": "Return",
+"en": "Return"
+},
+{
+"id": 182,
+"ns": "ST_Common",
+"key": "Select",
+"en": "Select"
+},
+{
+"id": 183,
+"ns": "ST_Common",
+"key": "Soul",
+"en": "Soul"
+},
+{
+"id": 184,
+"ns": "ST_Common",
+"key": "Souls",
+"en": "Souls"
+},
+{
+"id": 185,
+"ns": "ST_Common",
+"key": "Stats",
+"en": "Stats"
+},
+{
+"id": 186,
+"ns": "ST_Common",
+"key": "TheGame",
+"en": "The Game"
+},
+{
+"id": 187,
+"ns": "ST_Credits",
+"key": "Credits_2DEffectsAnimation",
+"en": "2D Effects Animation"
+},
+{
+"id": 188,
+"ns": "ST_Credits",
+"key": "Credits_Animatic",
+"en": "Animatic"
+},
+{
+"id": 189,
+"ns": "ST_Credits",
+"key": "Credits_Animation",
+"en": "Animation"
+},
+{
+"id": 190,
+"ns": "ST_Credits",
+"key": "Credits_AnimationDirection",
+"en": "Animation Direction"
+},
+{
+"id": 191,
+"ns": "ST_Credits",
+"key": "Credits_AnimationKeys",
+"en": "Key Animation"
+},
+{
+"id": 192,
+"ns": "ST_Credits",
+"key": "Credits_Art2D",
+"en": "2D Art"
+},
+{
+"id": 193,
+"ns": "ST_Credits",
+"key": "Credits_ArtDirector",
+"en": "Art Direction"
+},
+{
+"id": 194,
+"ns": "ST_Credits",
+"key": "Credits_ArtTeam",
+"en": "Art Team"
+},
+{
+"id": 195,
+"ns": "ST_Credits",
+"key": "Credits_AudioDirector",
+"en": "Audio Director"
+},
+{
+"id": 196,
+"ns": "ST_Credits",
+"key": "Credits_BackgroundPaintings",
+"en": "Background Paintings"
+},
+{
+"id": 197,
+"ns": "ST_Credits",
+"key": "Credits_BrazilianPortuguese",
+"en": "Brazilian Portuguese"
+},
+{
+"id": 198,
+"ns": "ST_Credits",
+"key": "Credits_Chinese",
+"en": "Traditional and\nSimplified Chinese"
+},
+{
+"id": 199,
+"ns": "ST_Credits",
+"key": "Credits_CleanupColoring",
+"en": "Clean-up and Coloring"
+},
+{
+"id": 200,
+"ns": "ST_Credits",
+"key": "Credits_Collaborators",
+"en": "Collaborators"
+},
+{
+"id": 201,
+"ns": "ST_Credits",
+"key": "Credits_Comp",
+"en": "Compositing"
+},
+{
+"id": 202,
+"ns": "ST_Credits",
+"key": "Credits_ComposerSeaShanties",
+"en": "Composer Sea Shanties"
+},
+{
+"id": 203,
+"ns": "ST_Credits",
+"key": "Credits_CompositingDirector",
+"en": "Compositing Director"
+},
+{
+"id": 204,
+"ns": "ST_Credits",
+"key": "Credits_Composition",
+"en": "Composition"
+},
+{
+"id": 205,
+"ns": "ST_Credits",
+"key": "Credits_CompositionAndEditing",
+"en": "Composition and Editing"
+},
+{
+"id": 206,
+"ns": "ST_Credits",
+"key": "Credits_CrewFemale",
+"en": "Crew (Female)"
+},
+{
+"id": 207,
+"ns": "ST_Credits",
+"key": "Credits_CrewMale",
+"en": "Crew  (Male)"
+},
+{
+"id": 208,
+"ns": "ST_Credits",
+"key": "Credits_CutscenesAndAnimations",
+"en": "Cutscenes and Animations"
+},
+{
+"id": 209,
+"ns": "ST_Credits",
+"key": "Credits_DevelopedBy",
+"en": "Developed by:"
+},
+{
+"id": 210,
+"ns": "ST_Credits",
+"key": "Credits_English",
+"en": "English"
+},
+{
+"id": 211,
+"ns": "ST_Credits",
+"key": "Credits_ExecutiveProducer",
+"en": "Executive Producer"
+},
+{
+"id": 212,
+"ns": "ST_Credits",
+"key": "Credits_ExecutiveProduction",
+"en": "Executive Production"
+},
+{
+"id": 213,
+"ns": "ST_Credits",
+"key": "Credits_FemCharacters",
+"en": "Female Characters"
+},
+{
+"id": 214,
+"ns": "ST_Credits",
+"key": "Credits_French",
+"en": "French"
+},
+{
+"id": 215,
+"ns": "ST_Credits",
+"key": "Credits_Full2DAnim",
+"en": "2D Full Animation Director"
+},
+{
+"id": 216,
+"ns": "ST_Credits",
+"key": "Credits_GameDesignTeam",
+"en": "Game Design Team"
+},
+{
+"id": 217,
+"ns": "ST_Credits",
+"key": "Credits_GameDirector",
+"en": "Game Director"
+},
+{
+"id": 218,
+"ns": "ST_Credits",
+"key": "Credits_GameProducer",
+"en": "Game Producer"
+},
+{
+"id": 219,
+"ns": "ST_Credits",
+"key": "Credits_German",
+"en": "German"
+},
+{
+"id": 220,
+"ns": "ST_Credits",
+"key": "Credits_HeadOfProduction",
+"en": "Head of Production"
+},
+{
+"id": 221,
+"ns": "ST_Credits",
+"key": "Credits_Intervalacao",
+"en": "In-Betweens"
+},
+{
+"id": 222,
+"ns": "ST_Credits",
+"key": "Credits_Japanese",
+"en": "Japanese"
+},
+{
+"id": 223,
+"ns": "ST_Credits",
+"key": "Credits_Korean",
+"en": "Korean"
+},
+{
+"id": 224,
+"ns": "ST_Credits",
+"key": "Credits_Layout",
+"en": "Layout"
+},
+{
+"id": 225,
+"ns": "ST_Credits",
+"key": "Credits_LayoutsAnd",
+"en": "Layouts &"
+},
+{
+"id": 226,
+"ns": "ST_Credits",
+"key": "Credits_LayoutsBackgroundPaintings",
+"en": "Layouts and \nBackground Paintings"
+},
+{
+"id": 227,
+"ns": "ST_Credits",
+"key": "Credits_LineProduction",
+"en": "Line Production"
+},
+{
+"id": 228,
+"ns": "ST_Credits",
+"key": "Credits_Localization",
+"en": "Localization"
+},
+{
+"id": 229,
+"ns": "ST_Credits",
+"key": "Credits_LyricsSeaShanties",
+"en": "Lyrics Sea Shanties"
+},
+{
+"id": 230,
+"ns": "ST_Credits",
+"key": "Credits_MaleCharacters",
+"en": "Male Characters"
+},
+{
+"id": 231,
+"ns": "ST_Credits",
+"key": "Credits_MarketingSocial",
+"en": "Marketing & Social Media"
+},
+{
+"id": 232,
+"ns": "ST_Credits",
+"key": "Credits_MobileDevelopment",
+"en": "Mobile Development"
+},
+{
+"id": 233,
+"ns": "ST_Credits",
+"key": "Credits_MotionAnim",
+"en": "Motion Graphics"
+},
+{
+"id": 234,
+"ns": "ST_Credits",
+"key": "Credits_MotionCompositionDir",
+"en": "Motion Graphics and \nCompositing Director"
+},
+{
+"id": 235,
+"ns": "ST_Credits",
+"key": "Credits_MotionGraphicsAnd",
+"en": "Motion Graphics &"
+},
+{
+"id": 236,
+"ns": "ST_Credits",
+"key": "Credits_NarrativeDesigner",
+"en": "Narrative Designer"
+},
+{
+"id": 237,
+"ns": "ST_Credits",
+"key": "Credits_PoweredBy",
+"en": "Powered By:"
+},
+{
+"id": 238,
+"ns": "ST_Credits",
+"key": "Credits_Production",
+"en": "Production"
+},
+{
+"id": 239,
+"ns": "ST_Credits",
+"key": "Credits_ProductionAssistant",
+"en": "Production Assistant"
+},
+{
+"id": 240,
+"ns": "ST_Credits",
+"key": "Credits_ProductionManagment",
+"en": "Production Manager"
+},
+{
+"id": 241,
+"ns": "ST_Credits",
+"key": "Credits_ProductionSupervision",
+"en": "Supervising Producer"
+},
+{
+"id": 242,
+"ns": "ST_Credits",
+"key": "Credits_ProgrammingTeam",
+"en": "Programming Team"
+},
+{
+"id": 243,
+"ns": "ST_Credits",
+"key": "Credits_PromotionalTrailer",
+"en": "Promotional Trailer\n& Cutscene"
+},
+{
+"id": 244,
+"ns": "ST_Credits",
+"key": "Credits_QATeam",
+"en": "QA Team"
+},
+{
+"id": 245,
+"ns": "ST_Credits",
+"key": "Credits_RecordEngineer",
+"en": "Record Engineers"
+},
+{
+"id": 246,
+"ns": "ST_Credits",
+"key": "Credits_RecordingStudio",
+"en": "Recording Studio"
+},
+{
+"id": 247,
+"ns": "ST_Credits",
+"key": "Credits_Russian",
+"en": "Russian"
+},
+{
+"id": 248,
+"ns": "ST_Credits",
+"key": "Credits_SailorsAngryMermaid",
+"en": "Sailors - Angry Mermaid"
+},
+{
+"id": 249,
+"ns": "ST_Credits",
+"key": "Credits_SailorsHoufeng",
+"en": "Sailors - Houfeng"
+},
+{
+"id": 250,
+"ns": "ST_Credits",
+"key": "Credits_SeaShantyFemale",
+"en": "Siren's Melody (Female)"
+},
+{
+"id": 251,
+"ns": "ST_Credits",
+"key": "Credits_SeaShantyMale",
+"en": "Siren's Melody (Male)"
+},
+{
+"id": 252,
+"ns": "ST_Credits",
+"key": "Credits_SimplifiedChinese",
+"en": "Simplified Chinese"
+},
+{
+"id": 253,
+"ns": "ST_Credits",
+"key": "Credits_SoundDesign",
+"en": "Sound Design"
+},
+{
+"id": 254,
+"ns": "ST_Credits",
+"key": "Credits_SoundDesignAndComposer",
+"en": "Sound Design & Composer"
+},
+{
+"id": 255,
+"ns": "ST_Credits",
+"key": "Credits_SoundEngineer",
+"en": "Sound Engineer"
+},
+{
+"id": 256,
+"ns": "ST_Credits",
+"key": "Credits_Spanish",
+"en": "Spanish"
+},
+{
+"id": 257,
+"ns": "ST_Credits",
+"key": "Credits_SpecialThanks",
+"en": "Special Thanks"
+},
+{
+"id": 258,
+"ns": "ST_Credits",
+"key": "Credits_StoryboardAnimatic",
+"en": "Storyboard / Animatic"
+},
+{
+"id": 259,
+"ns": "ST_Credits",
+"key": "Credits_ThanksForPlaying",
+"en": "Thanks for playing!"
+},
+{
+"id": 260,
+"ns": "ST_Credits",
+"key": "Credits_ToEveryoneWhoPlayed",
+"en": "To everyone who played and supported us during development"
+},
+{
+"id": 261,
+"ns": "ST_Credits",
+"key": "Credits_ToFriendsAndFamily",
+"en": "To all of our family and friends"
+},
+{
+"id": 262,
+"ns": "ST_Credits",
+"key": "Credits_TraditionalChinese",
+"en": "Traditional Chinese"
+},
+{
+"id": 263,
+"ns": "ST_Credits",
+"key": "Credits_Turkish",
+"en": "Turkish"
+},
+{
+"id": 264,
+"ns": "ST_Credits",
+"key": "Credits_VODirection",
+"en": "Voice Over Direction "
+},
+{
+"id": 265,
+"ns": "ST_Credits",
+"key": "Credits_VOProducer",
+"en": "Voice Over Producer"
+},
+{
+"id": 266,
+"ns": "ST_Credits",
+"key": "Credits_VoiceActing",
+"en": "Voice Acting"
+}
+]

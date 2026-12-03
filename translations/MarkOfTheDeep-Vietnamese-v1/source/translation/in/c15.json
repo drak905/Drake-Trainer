@@ -1,0 +1,200 @@
+[
+{
+"id": 862,
+"ns": "ST_GDC_MainMenu",
+"key": "StoryFolksName",
+"en": "The Old Folks "
+},
+{
+"id": 863,
+"ns": "ST_GDC_MainMenu",
+"key": "StoryLeviathanDescription",
+"en": "When the Old Folks first appeared in the Island, they were a seafarer people. It's believed that the Leviathan chose them and blessed the Island so they could live there. \nSince then, the Leviathan became the patron god of the Old Folks.\n\nThe Blessing is known as the Mark of the Deep. Mostly rocks, rivers and waterfalls that has the Mark grants protection to the ones near it. This allowed their civilization to thrive and grow.\n\nThrough the Island, the Old Folks started to call and treat the locations with the Mark of the Deep as Shrines.\n\nAll Shrines were already there when they arrived. They can't explain, but even the smallest Shrine has water flowing from it. The Shrines that doesn't have the water aren't functional.\n\nThe biggest waterfall in the Island is in fact the master of all Shrines. Through magic or by natural means, it waters all others shrines through the Island. Also, the Master Shrine is the strongest one. \nBecause it's location is extremely hard to find, it was never discovered by the Old Folks."
+},
+{
+"id": 864,
+"ns": "ST_GDC_MainMenu",
+"key": "StoryMarkDescription",
+"en": "When Takon stole the powers from the Leviathan, he gained the Mark of the Deep. This made him extremely powerful, as he became a Soul Collector. \nHe became capable of absorbing the soul of defeated enemies and use it as powers of his own.\n\nThe same happened with Rookie. When Rookie inherited the Mark of the Deep he became immortal, always respawning at Shrines he found through the Island. Also, it gave him the power to use souls he collected."
+},
+{
+"id": 865,
+"ns": "ST_GDC_MainMenu",
+"key": "StoryMarkName",
+"en": "the Mark of the Deep"
+},
+{
+"id": 866,
+"ns": "ST_GDC_MainMenu",
+"key": "TheGameCharactersAndEnemiesButton",
+"en": "Character & Enemies"
+},
+{
+"id": 867,
+"ns": "ST_GDC_MainMenu",
+"key": "TheGameGameWorldButton",
+"en": "Game World"
+},
+{
+"id": 868,
+"ns": "ST_GDC_MainMenu",
+"key": "TheGameLoreButton",
+"en": "Lore"
+},
+{
+"id": 869,
+"ns": "ST_GDC_MainMenu",
+"key": "TheGameSectionDescription",
+"en": "In this section, we made a brief presentation about the game, showing more things that's not going to be on the demo."
+},
+{
+"id": 870,
+"ns": "ST_GDC_MainMenu",
+"key": "TheIslandDescription",
+"en": "The Island is the Game World of the Mark of the Deep. It's composed by 10 Biomes in total. Each Biome is unique in their visual, level experience and narrative elements."
+},
+{
+"id": 871,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Best_0",
+"en": " At last, the Angry Mermaid pirates reached the safety of the nearest port, exhausted but hopeful. United and triumphant, they rallied on the deck as a testament to their resilience and the ordeals they faced together on the island."
+},
+{
+"id": 872,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Best_1",
+"en": "The crew unanimously chose Marcus “Rookie” Ramsey as their new captain, recognizing his pivotal role in leading them through peril. His decisive actions and unwavering courage had been their salvation."
+},
+{
+"id": 873,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Best_2",
+"en": " In a final act of justice, Rookie avenged the crew by confronting and defeating their former captain, James Ramsey. Once revered as a legend across the oceans, he would now be remembered as the traitor who sacrificed his crew for pure selfishness."
+},
+{
+"id": 874,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Best_3",
+"en": " Eager to embark on new adventures across the seas, the Angry Mermaid Pirates pledged to honor their fallen comrades by pressing forward. With Rookie at the helm, they set sail into uncharted waters once more, their spirits buoyed by hope for the future."
+},
+{
+"id": 875,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Good_0",
+"en": " At last, the Angry Mermaid pirates reached the safety of the nearest port, their exhaustion palpable. As they rallied on the deck, their resilience was evident, yet the absence of familiar faces cast a gloomy shadow over their reunion."
+},
+{
+"id": 876,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Good_1",
+"en": "The unforgiving island had claimed many of their own, leaving a burden of grief and unspoken regrets. Memories of laughter and camaraderie, once the lifeblood of their voyages, were now tinged with sorrow."
+},
+{
+"id": 877,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Good_2",
+"en": "Despite the profound loss, the crew vowed to press on, to rebuild and replenish their ranks. The legacy of their fallen comrades would not only linger in their hearts but also inspire them for new adventures."
+},
+{
+"id": 878,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Good_3",
+"en": "Under the leadership of Marcus \"Rookie\" Ramsey, whose unwavering courage had been their salvation, the crew found solace. With Rookie at the helm, they set sail once more into uncharted waters, their spirits buoyed by the promise of better days ahead."
+},
+{
+"id": 879,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Worst_0",
+"en": "As the survivors of the Angry Mermaid found refuge in a secluded harbor, their weary forms bore little resemblance to the proud pirates they once were. Each pirate bore scars, not just on their bodies, but etched deep into their souls."
+},
+{
+"id": 880,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Worst_1",
+"en": "The unforgiving Island had claimed most of their own, leaving a heavy burden of grief and guilt on those who remained."
+},
+{
+"id": 881,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Worst_2",
+"en": "Under the dim harbor lights, the crew dispersed in silence, each lost in their own world of sorrow and regret."
+},
+{
+"id": 882,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Worst_3",
+"en": "Some drifted into the shadows, seeking to piece together what remained of their shattered lives. Others simply vanished into the foggy alleys, their futures uncertain, their stories left unfinished."
+},
+{
+"id": 883,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_Worst_4",
+"en": "Thus ended the tale of the Angry Mermaid pirates, their fates dissolved into obscurity. Their once fierce legacy now reduced to mere whispers of a forgotten past."
+},
+{
+"id": 884,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_sad_2",
+"en": "Despite the profound loss, the crew vowed to forge ahead, to rebuild and replenish their ranks. In the quiet moments that followed, each pirate carried with them the memories of those they had lost."
+},
+{
+"id": 885,
+"ns": "ST_Intro_Ending",
+"key": "Ending_AngryMermaids_sad_3",
+"en": "Their shared experiences, both joyous and tragic, fueled their enduring bond and an insatiable desire for new adventures on the high seas."
+},
+{
+"id": 886,
+"ns": "ST_Intro_Ending",
+"key": "Ending_LeavingTheIsland_Bad_0",
+"en": "Marcus \"Rookie\" Ramsey and the remaining few, ill-prepared to manage the cultist's ship, struggled relentlessly against the island's destruction, desperately attempting to avert their impending doom."
+},
+{
+"id": 887,
+"ns": "ST_Intro_Ending",
+"key": "Ending_LeavingTheIsland_Bad_1",
+"en": "Alongside their comrades and the Old Folk, they plunged into the unfathomable depths of the ocean's abyss.\nTheir destiny, obscured from sight, the Angry Mermaid pirates, became yet another forgotten tale of the sea."
+},
+{
+"id": 888,
+"ns": "ST_Intro_Ending",
+"key": "Ending_LeavingTheIsland_Good_0",
+"en": "Marcus \"Rookie\" Ramsey and the remaining survivors of the Angry Mermaid, navigating the vessel built to serve Takon's imperialistic desires, were able to dodge the Leviathan's wrath as the island perished at the sea."
+},
+{
+"id": 889,
+"ns": "ST_Intro_Ending",
+"key": "Ending_LeavingTheIsland_Good_1",
+"en": "They managed to escape the island, and soon they were sailing along the familiar waters of their own realm."
+},
+{
+"id": 890,
+"ns": "ST_Intro_Ending",
+"key": "Ending_MainStory_0",
+"en": "And thus, after eons of imprisonment had elapsed, The Cult of the Deep was finally vanquished, the ancient Sea God Leviathan was unshackled. "
+},
+{
+"id": 891,
+"ns": "ST_Intro_Ending",
+"key": "Ending_MainStory_1",
+"en": "In the act of shattering his chains, the deity eradicated the isle he once blessed and nurtured as his own."
+},
+{
+"id": 892,
+"ns": "ST_Intro_Ending",
+"key": "Ending_MainStory_2",
+"en": "The island and the remnants of the Old Folk's civilization vanished, swallowed by the sea, never to be seen again."
+},
+{
+"id": 893,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_Best_0",
+"en": "As millennia rolled by, the once-thriving civilization of the Old Folk faded into obscurity, their legacy overshadowed by the tyranny of the Cult of the Deep."
+},
+{
+"id": 894,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_Best_1",
+"en": "Yet, amidst the ruins of their former glory, a handful of Old Folk survived. Tim, the master carpenter; Yonis, the skilled blacksmith; Okiros, the culinary virtuoso; and Gyrgion, the wise guru, stood as living testaments of their culture's everlasting spirit."
+}
+]

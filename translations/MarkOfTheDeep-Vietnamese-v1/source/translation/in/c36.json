@@ -1,0 +1,428 @@
+[
+{
+"id": 2048,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_01_Line_01",
+"en": "Yet, you remain untouched, for you are a Mark Keeper."
+},
+{
+"id": 2049,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_02_Line_00",
+"en": "Pay no mind to me. I'm just a blind old crone. Cursed by Takon's wrath."
+},
+{
+"id": 2050,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_02_Line_01",
+"en": "The man who caused it all. The one I once called my brother."
+},
+{
+"id": 2051,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_02_Line_02",
+"en": "Should you feel desperate and lost, come to me. I shall guide you through the mists."
+},
+{
+"id": 2052,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_03_Line_00",
+"en": "Now you've seen firsthand the many ways the abyssal corruption affects the living and the dead."
+},
+{
+"id": 2053,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_03_Line_01",
+"en": "Your journey is far from over. Two temples still block your path."
+},
+{
+"id": 2054,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_03_Line_02",
+"en": "The path you tread is a dangerous one. At its end lies what your heart desires."
+},
+{
+"id": 2055,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_03_Line_03",
+"en": "Keep seeking, Marcus."
+},
+{
+"id": 2056,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_04_Line_00",
+"en": "Your actions taken up to this point are monumental."
+},
+{
+"id": 2057,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_04_Line_01",
+"en": "Each dark chapter you've endured has led you to this moment."
+},
+{
+"id": 2058,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_04_Line_02",
+"en": "The road ahead is most perilous. What waits you is not to be underestimated."
+},
+{
+"id": 2059,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_04_Line_03",
+"en": "Brace yourself for the utmost confrontation... for that is what you are destined to encounter."
+},
+{
+"id": 2060,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_05_Line_00",
+"en": "Freedom for the undeserving might seem like a mistake."
+},
+{
+"id": 2061,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_05_Line_01",
+"en": "Alas, destiny wrote this island's path counting on it."
+},
+{
+"id": 2062,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_05_Line_02",
+"en": "Do not be swayed by regret or linger in reflection over past choices. Each event unfolds as it must."
+},
+{
+"id": 2063,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_05_Line_03",
+"en": "Your path, Marcus, is one of confrontation, even against the one who share my blood."
+},
+{
+"id": 2064,
+"ns": "ST_NPC_OldFolks",
+"key": "Zinovia_Dialogue_05_Line_04",
+"en": "True freedom lies ahead, but only if you push yourself forward."
+},
+{
+"id": 2065,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_00_Line_00",
+"en": "Welcome. You look like no Houfeng."
+},
+{
+"id": 2066,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_00_Line_01",
+"en": "Do you have business here, pirate?"
+},
+{
+"id": 2067,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_00_Line_02",
+"en": "If the captain is standing still and you still have your head intact..."
+},
+{
+"id": 2068,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_00_Line_03",
+"en": "That means you're no threat to us."
+},
+{
+"id": 2069,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_00_Line_04",
+"en": "I can show you my goods, if you're interested."
+},
+{
+"id": 2070,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_01_Line_00",
+"en": "Welcome back, pirate."
+},
+{
+"id": 2071,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_01_Line_01",
+"en": "Are you looking for something in particular?"
+},
+{
+"id": 2072,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_02_Line_00",
+"en": "Yes, yes, come closer. How are you faring, pirate?"
+},
+{
+"id": 2073,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_02_Line_01",
+"en": "Feel free to browse my wares."
+},
+{
+"id": 2074,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_03_Line_00",
+"en": "You can go now. I have no time for idle chit-chat."
+},
+{
+"id": 2075,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_03_Line_01",
+"en": "Those trinkets won't sell themselves."
+},
+{
+"id": 2076,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_04_Line_00",
+"en": "Until we meet again."
+},
+{
+"id": 2077,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_04_Line_01",
+"en": "Don't forget where you get the best goods."
+},
+{
+"id": 2078,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_05_Line_00",
+"en": "Apologies, pirate."
+},
+{
+"id": 2079,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_05_Line_01",
+"en": "I'm afraid there is nothing more in stock."
+},
+{
+"id": 2080,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_00",
+"en": "Aye, Pirate!"
+},
+{
+"id": 2081,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_01",
+"en": "Word's been going around that you're the one who's charted an escape route for the Houfeng."
+},
+{
+"id": 2082,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_02",
+"en": "Our captain's got us all gearing up to set sail, told me to pack up my wares and all."
+},
+{
+"id": 2083,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_03",
+"en": "But seeing as you're the reason we've got this chance, I'll make an exception."
+},
+{
+"id": 2084,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_04",
+"en": "I'll keep my goods on offer. Just for you, though."
+},
+{
+"id": 2085,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_05",
+"en": "So, do me a favor and take a gander at what I've got."
+},
+{
+"id": 2086,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengMerchant_Dialogue_06_Line_06",
+"en": "Captain Sulen does not need to hear about this, deal?"
+},
+{
+"id": 2087,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_00_Line_00",
+"en": "Endless days of waterfalls and waves..."
+},
+{
+"id": 2088,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_00_Line_01",
+"en": "But hey, we've got the best seats to this eternal island getaway."
+},
+{
+"id": 2089,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_00_Line_02",
+"en": "Other crews weren't as lucky."
+},
+{
+"id": 2090,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_01_Line_00",
+"en": "Guarding this haven feels like an eternity. "
+},
+{
+"id": 2091,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_01_Line_01",
+"en": "The waterfalls never change, and neither does our duty as Houfeng. "
+},
+{
+"id": 2092,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_02_Line_00",
+"en": "Centuries come and go, and I can't help but wonder about the world beyond these waters."
+},
+{
+"id": 2093,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_02_Line_01",
+"en": "I'm not venturing out there, are you insane?"
+},
+{
+"id": 2094,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_02_Line_02",
+"en": "Safe and sound here is just fine by me."
+},
+{
+"id": 2095,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_03_Line_00",
+"en": "I can't help but reflect on our captain's wisdom."
+},
+{
+"id": 2096,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_03_Line_01",
+"en": "She led us to this sanctuary. Our own slice of paradise. She's truly a visionary leader."
+},
+{
+"id": 2097,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_04_Line_00",
+"en": "I miss the days of sailing and exploring."
+},
+{
+"id": 2098,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_04_Line_01",
+"en": "Sure, we're safe here, but how can we be free if we're stuck?"
+},
+{
+"id": 2099,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_05_Line_00",
+"en": "There was this one time, one of our crewmates just could not handle the monotony."
+},
+{
+"id": 2100,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_05_Line_01",
+"en": "Went mad. Started mimicking everyone. Broke his neck falling off a cliff..."
+},
+{
+"id": 2101,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_05_Line_02",
+"en": "This place is not for everyone."
+},
+{
+"id": 2102,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_06_Line_00",
+"en": "Over the years, I've grown too familiar with the waterfall's constant rhythm."
+},
+{
+"id": 2103,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_06_Line_01",
+"en": "The same sound, repeating endlessly. Over, and over, and over..."
+},
+{
+"id": 2104,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_06_Line_02",
+"en": "And over again..."
+},
+{
+"id": 2105,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_07_Line_00",
+"en": "The waterfall's roar echoes the despair within."
+},
+{
+"id": 2106,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_07_Line_01",
+"en": "Is there a point to it all, anymore?"
+},
+{
+"id": 2107,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_08_Line_00",
+"en": "I remember the glory days of the Houfeng – the gold, the power, the treasures."
+},
+{
+"id": 2108,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_08_Line_01",
+"en": "I've thought of searching for gold around this island. But then I remember it's not safe."
+},
+{
+"id": 2109,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_09_Line_00",
+"en": "We're going to leave this place. It's almost too good to be true. "
+},
+{
+"id": 2110,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_09_Line_01",
+"en": "Finally, I feel like a real pirate again! Ready to face the open seas. "
+},
+{
+"id": 2111,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_10_Line_00",
+"en": "Guarding this haven feels like an eternity."
+},
+{
+"id": 2112,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_10_Line_01",
+"en": "The waterfalls never change, and neither does our duty as Houfeng."
+},
+{
+"id": 2113,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_11_Line_00",
+"en": "We're going to leave this place. It's almost too good to be true."
+},
+{
+"id": 2114,
+"ns": "ST_NPC_Pirates",
+"key": "HoufengSailor_Dialogue_11_Line_01",
+"en": "Finally, I feel like a real pirate again! Ready to face the open seas."
+},
+{
+"id": 2115,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_00",
+"en": "Back off, you beast-- Wait, what's this now..."
+},
+{
+"id": 2116,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_01",
+"en": "A pirate? Oh dear... Usually I'm not one to be seen talking to pirates..."
+},
+{
+"id": 2117,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_02",
+"en": "Well, given the circumstances, I might ask you to lend me a hand."
+},
+{
+"id": 2118,
+"ns": "ST_NPC_Pirates",
+"key": "Rolf_Dialogue_00_Line_03",
+"en": "My name's Rolf, the first mate of my crew. I ended up here along with other Imperial Navy personnel."
+}
+]

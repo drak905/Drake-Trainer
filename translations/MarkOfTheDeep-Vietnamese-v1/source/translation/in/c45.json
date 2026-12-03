@@ -1,0 +1,374 @@
+[
+{
+"id": 2513,
+"ns": "ST_Trinkets",
+"key": "PowerAttackTrinketName",
+"en": "Dagger Necklace"
+},
+{
+"id": 2514,
+"ns": "ST_Trinkets",
+"key": "PowerfulGunnerTrinketDescription",
+"en": "When Rookie's HP is full, his firearms will deal 20% more damage.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2515,
+"ns": "ST_Trinkets",
+"key": "PowerfulGunnerTrinketName",
+"en": "Gunslinger's Holster"
+},
+{
+"id": 2516,
+"ns": "ST_Trinkets",
+"key": "SirensSkullCrownTrinketDescription",
+"en": "Greatly increases the amount of SP gained when striking with the hook. Can't equip with Skull Ring.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2517,
+"ns": "ST_Trinkets",
+"key": "SirensSkullCrownTrinketName",
+"en": "Siren's Skull Crown"
+},
+{
+"id": 2518,
+"ns": "ST_Trinkets",
+"key": "SirensSkullRingTrinketDescription",
+"en": "Increases the amount of SP gained when striking with the hook. Can't equip with Skull Crown.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2519,
+"ns": "ST_Trinkets",
+"key": "SirensSkullRingTrinketName",
+"en": "Siren's Skull Ring"
+},
+{
+"id": 2520,
+"ns": "ST_Trinkets",
+"key": "SoulMasterTrinketDescription",
+"en": "When Rookie's SP is full, his firearms will deal 20% more damage.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2521,
+"ns": "ST_Trinkets",
+"key": "SoulMasterTrinketName",
+"en": "Faidon's Collar "
+},
+{
+"id": 2522,
+"ns": "ST_Trinkets",
+"key": "SoulRecoveryTrinketDescription",
+"en": "Rookie gains SP when taking damage\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2523,
+"ns": "ST_Trinkets",
+"key": "SoulRecoveryTrinketName",
+"en": "Deep-Sea Medallion"
+},
+{
+"id": 2524,
+"ns": "ST_Trinkets",
+"key": "StrongDeflectTrinketDescription",
+"en": "Increases Rookie's deflect damage by 50%.\n\nTrinket slot cost: {0}"
+},
+{
+"id": 2525,
+"ns": "ST_Trinkets",
+"key": "StrongDeflectTrinketName",
+"en": "Pocket Mirror"
+},
+{
+"id": 2526,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesBlinkDescription",
+"en": "Mark of the Vortex allows Rookie to traverse through tidepools, being able to teleport from one to another."
+},
+{
+"id": 2527,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesBlinkInput",
+"en": "Input: LB / SHIFT"
+},
+{
+"id": 2528,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesBlinkName",
+"en": "Mark of the Vortex"
+},
+{
+"id": 2529,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesChargeDescription",
+"en": "After charging for a brief moment, Rookie bursts out with great speed, but lower maneuverability.\n\nPressing the charge or attack buttons while on charge for Rookie to stop moving, dealing damage to enemies around him."
+},
+{
+"id": 2530,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesChargeInput",
+"en": "Input: LT / L-CTRL"
+},
+{
+"id": 2531,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesChargeName",
+"en": "Mark of the Flow"
+},
+{
+"id": 2532,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesDiveDescription",
+"en": "Mark of the Rift allows Rookie to strike the ground.\n\nUsing the Mark of the Rift requires Rookie to attack while in mid air. As so, Rookie strikes the ground with great force, dealing area damage and breaking Abyssal Reefs."
+},
+{
+"id": 2533,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesDiveInput",
+"en": "Input: (on air) A / LMB"
+},
+{
+"id": 2534,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesDiveName",
+"en": "Mark of the Rift"
+},
+{
+"id": 2535,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesHookshotDescription",
+"en": "Mark of the Binding allows Rookie to throw his hook and latch onto walls and enemies, pulling him towards it.\n\nPressing the attack button during the effect of the Mark of the Binding, Rookie will generate a powerful slash upon arrival, dealing damage to enemies around him."
+},
+{
+"id": 2536,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesHookshotInput",
+"en": "Input: RT / E"
+},
+{
+"id": 2537,
+"ns": "ST_Tutorial",
+"key": "TutorialAbilitiesHookshotName",
+"en": "Mark of the Binding"
+},
+{
+"id": 2538,
+"ns": "ST_Tutorial",
+"key": "TutorialButton",
+"en": "ATTACK THE \nBUTTON TO \nACTIVATE \nMECHANICS"
+},
+{
+"id": 2539,
+"ns": "ST_Tutorial",
+"key": "TutorialDashDescription",
+"en": "The Mark of the Essence allows Rookie to roll through enemies and makes him completely invulnerable while rolling.\n\nAlso, the Mark of the Essence allows Rookie to pass through magical barriers."
+},
+{
+"id": 2540,
+"ns": "ST_Tutorial",
+"key": "TutorialDashName",
+"en": "Mark of the Essence"
+},
+{
+"id": 2541,
+"ns": "ST_Tutorial",
+"key": "TutorialDeathDescription",
+"en": "Even though Rookie dies, his powers allow him to respawn on the last shrine he interacted with.\nAlong with Rookie, all enemies respawn as well, except for Bosses and Arena Enemies."
+},
+{
+"id": 2542,
+"ns": "ST_Tutorial",
+"key": "TutorialDeathName",
+"en": "Mark of Resurrection"
+},
+{
+"id": 2543,
+"ns": "ST_Tutorial",
+"key": "TutorialDeflectDescription",
+"en": "Rookie now has the ability to deflect straight projectiles by attacking it with a basic attack or Strong Attack. The projectile will be deflected towards the direction in which Rookie's looking. If it hits an enemy, it deals damage."
+},
+{
+"id": 2544,
+"ns": "ST_Tutorial",
+"key": "TutorialDeflectName",
+"en": "Deflect"
+},
+{
+"id": 2545,
+"ns": "ST_Tutorial",
+"key": "TutorialFastTravelDescription",
+"en": "Eurydara uses the Mark of the Journey to take Rookie to different areas, due to her connection with shrines around the land. Rookie can only get to a shrine if he had previously interacted with it."
+},
+{
+"id": 2546,
+"ns": "ST_Tutorial",
+"key": "TutorialFastTravelName",
+"en": "Eurydara's Mark of the Journey"
+},
+{
+"id": 2547,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsBlunderbussDescriptiom",
+"en": "\nThe Blunderbuss is a close combat firearm.\nShooting requires SP, which can be replenished by hitting enemies and breakable objects."
+},
+{
+"id": 2548,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsBlunderbussInput",
+"en": "Input: B / RMB"
+},
+{
+"id": 2549,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsCannonDescription",
+"en": "Rookie's strongest firearm. The longer the shot is charged, the more damage it deals.\nShooting requires SP, which can be replenished by hitting enemies and breakable objects."
+},
+{
+"id": 2550,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsCannonName",
+"en": "Hand Cannon"
+},
+{
+"id": 2551,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsMortarDescription",
+"en": "Explosive weapons that are shot upwards, as an arch, and are able to hit targets that are on different heights, or over walls.\nShooting requires SP, which can be replenished by hitting enemies and breakable objects."
+},
+{
+"id": 2552,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsMortarName",
+"en": "Grenade"
+},
+{
+"id": 2553,
+"ns": "ST_Tutorial",
+"key": "TutorialFirearmsPistolName",
+"en": "Flintlock"
+},
+{
+"id": 2554,
+"ns": "ST_Tutorial",
+"key": "TutorialHPFragmentDescription",
+"en": "Gathering four Leviathan's Blood Fragments will increase your overall HP."
+},
+{
+"id": 2555,
+"ns": "ST_Tutorial",
+"key": "TutorialHPFragmentName",
+"en": "Leviathan's Blood Fragment"
+},
+{
+"id": 2556,
+"ns": "ST_Tutorial",
+"key": "TutorialHold",
+"en": "HOLD"
+},
+{
+"id": 2557,
+"ns": "ST_Tutorial",
+"key": "TutorialPickablesDescription",
+"en": "Pickables can be found around the island. Rookie's collected pickables can be consulted in his inventory."
+},
+{
+"id": 2558,
+"ns": "ST_Tutorial",
+"key": "TutorialPickablesName",
+"en": "Pickables"
+},
+{
+"id": 2559,
+"ns": "ST_Tutorial",
+"key": "TutorialPistolDescription",
+"en": "The Flintlock Pistol is Rookie's most basic firearm. While holding the button to aim, the crosshair turns blue for a short time. If the shot is released then, extra damage is dealt.\n\nShooting requires SP, which can be replenished by hitting enemies and breakable objects."
+},
+{
+"id": 2560,
+"ns": "ST_Tutorial",
+"key": "TutorialPotionDescription",
+"en": "Rookie recovers part of his HP gauge when drinking a potion. After consuming it, the flask gets empty and can only be recovered when interacting with shrines. "
+},
+{
+"id": 2561,
+"ns": "ST_Tutorial",
+"key": "TutorialPotionName",
+"en": "Potion"
+},
+{
+"id": 2562,
+"ns": "ST_Tutorial",
+"key": "TutorialProgressionRunDescription",
+"en": "The progression room is the place where the character progression such as HP and SP points, Potion and Trinkets can be acquired.\nTo leave the room it is necessary to interact and choose each of the three upgrades."
+},
+{
+"id": 2563,
+"ns": "ST_Tutorial",
+"key": "TutorialProgressionRunName",
+"en": "Progression Room"
+},
+{
+"id": 2564,
+"ns": "ST_Tutorial",
+"key": "TutorialSPFragmentDescription",
+"en": "Gathering three Soul Gem Fragments will increase your overall SPs."
+},
+{
+"id": 2565,
+"ns": "ST_Tutorial",
+"key": "TutorialSPFragmentName",
+"en": "Soul Gem Fragment"
+},
+{
+"id": 2566,
+"ns": "ST_Tutorial",
+"key": "TutorialSailorsDescription",
+"en": "Sailors are fellow Angry Mermaid pirates, that are lost throughout the island. After being found and rescued, they will go to the Survivor's Camp."
+},
+{
+"id": 2567,
+"ns": "ST_Tutorial",
+"key": "TutorialSailorsName",
+"en": "Sailors"
+},
+{
+"id": 2568,
+"ns": "ST_Tutorial",
+"key": "TutorialShrineDescription",
+"en": "When interacting with a new shrine, the interacted shrine is set as the new checkpoint, where Rookie will respawn whenever he dies. They restore Rookies's HP and potions, and make common enemies respawn."
+},
+{
+"id": 2569,
+"ns": "ST_Tutorial",
+"key": "TutorialShrineName",
+"en": "Shrine"
+},
+{
+"id": 2570,
+"ns": "ST_Tutorial",
+"key": "TutorialStrongAttack",
+"en": "TO USE\nSTRONG ATTACK"
+},
+{
+"id": 2571,
+"ns": "ST_Tutorial",
+"key": "TutorialStrongAttackDescription",
+"en": "This is a charged basic attack. Once released, Rookie spins around, dealing great damage."
+},
+{
+"id": 2572,
+"ns": "ST_Tutorial",
+"key": "TutorialStrongAttackName",
+"en": "Strong Attack"
+},
+{
+"id": 2573,
+"ns": "ST_Tutorial",
+"key": "TutorialToAttack",
+"en": "TO ATTACK"
+},
+{
+"id": 2574,
+"ns": "ST_Tutorial",
+"key": "TutorialToRoll",
+"en": "TO ROLL"
+}
+]

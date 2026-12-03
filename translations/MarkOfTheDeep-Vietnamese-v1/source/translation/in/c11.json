@@ -1,0 +1,350 @@
+[
+{
+"id": 783,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterFaidonDescription",
+"en": "He is the leader of the opposition and the one responsible for inprison Takon in the Island. He is one boss fight."
+},
+{
+"id": 784,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterFaidonName",
+"en": "Reverend Faidon Tolakos"
+},
+{
+"id": 785,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterFolkDescription",
+"en": "- They are a humanoid species native from the island\n\n- Their culture was heavily on mysticism, and the priesthood always had a strong role in their society\n\n- They are humanoids, but much bigger than humans\n\n- Their clothing and architecture are visually and aesthetically similar to that of the Greeks and Romans"
+},
+{
+"id": 786,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterFolkName",
+"en": "Old Folks"
+},
+{
+"id": 787,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterGhostName",
+"en": "Ghost"
+},
+{
+"id": 788,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterGhoulName",
+"en": "Ghoul"
+},
+{
+"id": 789,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterGuruDescription",
+"en": "He is a peacefull Old Folks that mentors Rookie."
+},
+{
+"id": 790,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterGuruName",
+"en": "Zitan Lorakis, Guru"
+},
+{
+"id": 791,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterHuntressDescription",
+"en": "She is a Huntress that is after a challange up to her abilities. She is a Boss fight"
+},
+{
+"id": 792,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterHuntressName",
+"en": "Avra Himetheia"
+},
+{
+"id": 793,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterIseultDescription",
+"en": "She is the crew's navigator and now the Farrywoman of the Island."
+},
+{
+"id": 794,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterIseultName",
+"en": "Iseult"
+},
+{
+"id": 795,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterJorenDescription",
+"en": "He is Patches Husbund and an officer who can be rescued."
+},
+{
+"id": 796,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterJorenName",
+"en": "Joren \"Cutthroat\" paddle"
+},
+{
+"id": 797,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterLeviathanDescription",
+"en": "- He is not an ordinary NPC\n\n- He is a elder divinity\n\n- Sway the fabric of reality\n\n- Collects and guide the souls of the dead to the afterlife\n\n- He is also known as the Soul Collector"
+},
+{
+"id": 798,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterOkirosDescription",
+"en": "He is a cook and acts as Rookie's mentor during the entire adventure."
+},
+{
+"id": 799,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterOkirosName",
+"en": "Okiros Athanakos"
+},
+{
+"id": 800,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterOrtegaDescription",
+"en": "He is the crew's First Mate, he will be the one to tell Rookie that the Captain \nis his father and after that he will sacrifice himself to give a new combat art for Rookie"
+},
+{
+"id": 801,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterOrtegaName",
+"en": "Eduardo \"Ortega\""
+},
+{
+"id": 802,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterPatchesDescription",
+"en": "He is the crew's Master Buccaneer and one of the Officers that can be rescued in the island. \nHe will provide upgrades to Rookie's melee combat"
+},
+{
+"id": 803,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterPatchesName",
+"en": "Izaac \"Patches\" Geerlink"
+},
+{
+"id": 804,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterPlantName",
+"en": "Plant"
+},
+{
+"id": 805,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRascalDescription",
+"en": "She is the crew's Treasurer. Your primary function is be a banker"
+},
+{
+"id": 806,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRascalName",
+"en": "Cassandra \"Rascal\" Neves"
+},
+{
+"id": 807,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRedlocksDescription",
+"en": "He is the Cartographer, leader of the crew and was the one who drew the Island's map."
+},
+{
+"id": 808,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRedlocksName",
+"en": "Caelen Redlocks"
+},
+{
+"id": 809,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRookieDescription",
+"en": "-Rookie is the main character and only playable character of the game\n\n-He's the youngest crew member of the Angry Mermaid Pirates\n\n-He gained the Marked of the Deep when the Captain died\n\n-He's the unknown son of the Captain James Ramsey\n\n-Rookie start very weak and with few abilities, but during the game, he will get stronger and skilled"
+},
+{
+"id": 810,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRookieLongName",
+"en": "Marcus “Rookie” Ramsey"
+},
+{
+"id": 811,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRustyDescription",
+"en": "She is the crew's Master Gunner and one of the Officers that can be rescued. She will provide upgrades for Rookie's firearms"
+},
+{
+"id": 812,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterRustyName",
+"en": "Helen \"Rusty\" Williams"
+},
+{
+"id": 813,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterScreechDescription",
+"en": "He is the crew's Scholar and one of the officers that can be rescued. His main function is to update information about creatures and island biomes."
+},
+{
+"id": 814,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterSeerDescription",
+"en": "She is a \"prophet\" and a friendly opposition member."
+},
+{
+"id": 815,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterSeerName",
+"en": "Zinovia the Seer"
+},
+{
+"id": 816,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterShekDescription",
+"en": "She is the crew's Captain and a Quest giver."
+},
+{
+"id": 817,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterShekName",
+"en": "Captain Sulan Shek"
+},
+{
+"id": 818,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterSkeletonName",
+"en": "Skeleton"
+},
+{
+"id": 819,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterTakonDescription",
+"en": "He is the leader of the Cult and the reason all the chaos happened. He is also the final boss."
+},
+{
+"id": 820,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterTakonName",
+"en": "High Priest Takon Erodus, the Knower"
+},
+{
+"id": 821,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterUndeadsDescription",
+"en": "- The Island is in a limbo, preventing anything from leaving it, even the dead\n- Humanoids that dies in the Island are now skeletons, ghosts and ghouls"
+},
+{
+"id": 822,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterUndeadsNames",
+"en": "Undeads"
+},
+{
+"id": 823,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterViktorDescription",
+"en": "He was the crew's Captain. He was put behind bars and abandoned by his own crew."
+},
+{
+"id": 824,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterViktorName",
+"en": "Captain Viktor Helbig"
+},
+{
+"id": 825,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterWadeDescription",
+"en": "He is the crew's First officer and a Quest giver."
+},
+{
+"id": 826,
+"ns": "ST_GDC_MainMenu",
+"key": "CharacterWadeName",
+"en": "Rolf Wade"
+},
+{
+"id": 827,
+"ns": "ST_GDC_MainMenu",
+"key": "CharactersAndEnemiesFaunaAndFloraButton",
+"en": "Fauna & Flora"
+},
+{
+"id": 828,
+"ns": "ST_GDC_MainMenu",
+"key": "CharactersAndEnemiesOldFolksFactionsButton",
+"en": "Old Folks Factions"
+},
+{
+"id": 829,
+"ns": "ST_GDC_MainMenu",
+"key": "CharactersAndEnemiesPirateCrewButton",
+"en": "Pirate Crew"
+},
+{
+"id": 830,
+"ns": "ST_GDC_MainMenu",
+"key": "CharactersAndEnemiesPirateFactionsButton",
+"en": "Pirate Factions"
+},
+{
+"id": 831,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionCultDescription",
+"en": "- They are extremists who seek divine power\n- Their leader is Takon Erodus\n- They are immortal unless the island's curse is broken\n- The Cultists of the Deep have become stones statues around the island\n- Later in the game, the Cultists are going to turn back into their natural form, becoming new enemies through the island"
+},
+{
+"id": 832,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionCultName",
+"en": "Cult of the Deep"
+},
+{
+"id": 833,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionDemonDescription",
+"en": "- They are a crew made of crooks and scoundrels\n- The Demon's Galley Crew ship got wrecked in the island hundreds of years ago\n- Their Captain name is Viktor Helbig\n- There was a riot and the crew split up in several places across the island\n- They can be found on Biome 3"
+},
+{
+"id": 834,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionDemonName",
+"en": "Demon's Galley Crew"
+},
+{
+"id": 835,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionHermitsDescription",
+"en": "- They have no side between the Cult and Opposition\n- They have a strong mind and/or strong will, it prevents them from losing their sanity against the abyssal corruption\n- They are Abyssal Creatures that will help Rookie during the game\n- Each Hermit has one specific objective"
+},
+{
+"id": 836,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionHermitsName",
+"en": "Hermits"
+},
+{
+"id": 837,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionHoufengDescription",
+"en": "- Houfeng's crew is made up of people from a distant civilization that had their ship pulled on the island hundreds of years ago\n- Their captain name is Sulan Shek\n- They discovered the Waterfall, there they found hermit Zitan and joined with his haven of the free people\n- They can be found on Biome 8"
+},
+{
+"id": 838,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionHoufengName",
+"en": "The Houfeng Crew"
+},
+{
+"id": 839,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionImperialDescription",
+"en": "- The Azure Fleet was a regiment of the Imperial Navy that disappeared a couple of hundred years before the game begins.\n- It was led by its captain and legendary imperial cartographer: Captain Caelen Redlocks\n- He drew the Island map. By finding it, Rookie can access it during the game\n- He also wrote the Old Folk's dictionary, giving a translation from their language to Rookie during the game\n- It's through a crew member called Tristan that the player have access to fast travel\n- They can be found in Biome 5"
+},
+{
+"id": 840,
+"ns": "ST_GDC_MainMenu",
+"key": "FactionImperialName",
+"en": "Azure Fleet of the Imperial Navy"
+}
+]

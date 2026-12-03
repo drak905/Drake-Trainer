@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 26 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 27 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">26</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">27</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">11</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">12</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -75,6 +75,7 @@
       tr_ghostsong: 'Font dự phòng sub-mesh của Unity TextMeshPro với bộ ký tự Latin mở rộng tùy chỉnh.',
       tr_guac: 'Thay atlas bitmap font và thay thế từ điển văn bản trong bộ nhớ.',
       tr_knightica: 'Plugin BepInEx thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch đủ 1.816 chuỗi (giao diện, Chỉ Huy, Binh Chủng, Vật Phẩm, Phép Thuật, Thế Giới & Bách Khoa) kèm bộ font Noto Sans SDF 134 ký tự. Không sửa file game nào.',
+      tr_motd: 'Gói Việt hóa thay thẻ ngôn ngữ tiếng Anh của game bằng bản dịch Việt: toàn bộ 3.221 chuỗi (giao diện, hội thoại, nhật ký, nhiệm vụ, vật phẩm), kèm font Cardo bổ sung 64 chữ cái tiếng Việt. Không cần UE4SS, không sửa file game nào.',
       tr_9years: 'Công cụ thay font BepInEx và bản dịch hội thoại cốt truyện hoàn chỉnh.',
       tr_voidwrought: 'Bộ chặn bảng bản địa hóa BepInEx và bộ nạp atlas font tiếng Việt.',
       tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
@@ -2393,6 +2394,111 @@
             "key": "F9",
             "effect": "Unlock All Commanders & Codex Entries (UnlockableDatabase)",
             "effect_vi": "Mở khóa toàn bộ Chỉ Huy & mục Bách khoa trong cơ sở dữ liệu"
+          }
+        ]
+      },
+      {
+        "id": "mark-of-the-deep",
+        "title": "Mark of the Deep",
+        "version": "v1.0.0",
+        "engine": "Unreal Engine 5",
+        "injection": "UE4SS Lua Mod (dwmapi.dll)",
+        "thumbnail": "assets/thumbnails/mark-of-the-deep.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/MarkOfTheDeep-Trainer-v1.zip",
+        "repoFolder": "trainers/27.Mark-of-the-Deep",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Metroidvania",
+          "Action-Adventure",
+          "Unreal Engine",
+          "UE4SS",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable UE4SS (v4.0.0) Lua trainer for Mark of the Deep (Epic Games build 2.3.6, single-player) with an in-game panel, one F-key per feature, and a Vietnamese language pack. No game file is changed; the installer finds the Epic install on any drive.",
+        "description_vi": "Trainer Lua dùng UE4SS (v4.0.0) cho Mark of the Deep (bản Epic Games 2.3.6, chơi một người) với bảng điều khiển trong game, mỗi tính năng một phím F và kèm gói Việt hóa. Không sửa file game nào; trình cài đặt tự tìm game Epic trên mọi ổ đĩa.",
+        "features": [
+          "God Mode (F1)",
+          "Add +5,000 Gold (F2)",
+          "Unlimited Money & Items (F3)",
+          "Unlimited Jump, press J (F4)",
+          "2x Move Speed (F5)",
+          "Show Full Map (F6)",
+          "Infinite SP / Soul (F7)",
+          "Full Heal (F8)",
+          "Unlock All Abilities, Firearms & Trinkets (F9)",
+          "Kill Nearby Enemies (F10)",
+          "In-game panel (F11 hides / shows)"
+        ],
+        "features_vi": [
+          "Bất tử (F1)",
+          "Cộng +5.000 vàng (F2)",
+          "Tiền & vật phẩm vô hạn (F3)",
+          "Nhảy không giới hạn, nhấn J (F4)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện toàn bộ bản đồ (F6)",
+          "SP / Linh hồn vô hạn (F7)",
+          "Hồi đầy máu (F8)",
+          "Mở khóa mọi kỹ năng, súng & trang sức (F9)",
+          "Hạ gục kẻ địch xung quanh (F10)",
+          "Bảng trong game (F11 ẩn / hiện)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F1",
+            "effect": "God Mode (all damage blocked, nothing written to the save)",
+            "effect_vi": "Bất tử (chặn mọi sát thương, không ghi gì vào file save)"
+          },
+          {
+            "key": "F2",
+            "effect": "Add +5,000 gold per press",
+            "effect_vi": "Cộng +5.000 vàng mỗi lần nhấn"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Money & Items (gold 99,999; ores, ingots, weapon parts and chunks 99)",
+            "effect_vi": "Tiền & vật phẩm vô hạn (vàng 99.999; quặng, thỏi, linh kiện và mảnh vũ khí 99)"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Jump: press J to jump again on the ground or in the air",
+            "effect_vi": "Nhảy không giới hạn: nhấn J để nhảy tiếp, cả trên mặt đất lẫn trên không"
+          },
+          {
+            "key": "F5",
+            "effect": "2x Character Move Speed",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2"
+          },
+          {
+            "key": "F6",
+            "effect": "Show Full Map (open the map to see every area and connection)",
+            "effect_vi": "Hiện toàn bộ bản đồ (mở bản đồ để thấy mọi khu vực và đường nối)"
+          },
+          {
+            "key": "F7",
+            "effect": "Infinite SP (Soul)",
+            "effect_vi": "SP (Linh hồn) vô hạn"
+          },
+          {
+            "key": "F8",
+            "effect": "Full Heal",
+            "effect_vi": "Hồi đầy máu"
+          },
+          {
+            "key": "F9",
+            "effect": "Unlock All Abilities, Firearms & Trinkets (saved by the game)",
+            "effect_vi": "Mở khóa mọi kỹ năng, súng và trang sức (game sẽ lưu lại)"
+          },
+          {
+            "key": "F10",
+            "effect": "Kill Nearby Enemies (radius 2,500)",
+            "effect_vi": "Hạ gục kẻ địch xung quanh (bán kính 2.500)"
+          },
+          {
+            "key": "F11",
+            "effect": "Hide / show the trainer panel",
+            "effect_vi": "Ẩn / hiện bảng trainer"
           }
         ]
       }

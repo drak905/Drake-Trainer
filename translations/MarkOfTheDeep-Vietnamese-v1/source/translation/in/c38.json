@@ -1,0 +1,410 @@
+[
+{
+"id": 2183,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_13_Line_02",
+"en": "Is this some kind of trick? Know that you won't be able to deceive me, pirate."
+},
+{
+"id": 2184,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_13_Line_03",
+"en": "Enough with this folly. The Houfeng won't leave until we've settled all our unfinished business."
+},
+{
+"id": 2185,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_14_Line_00",
+"en": "I knew it. You are in need of our sailing expertise for your little escape plan, aren't you?"
+},
+{
+"id": 2186,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_14_Line_01",
+"en": "Well, there's a price for our cooperation. We've been searching for a particular artifact – the Jade Crown."
+},
+{
+"id": 2187,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_14_Line_02",
+"en": "It's non-negotiable. We won't set sail without it."
+},
+{
+"id": 2188,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_14_Line_03",
+"en": "Do you have it or not?"
+},
+{
+"id": 2189,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_15_Line_00",
+"en": "Back again, Pirate? What's the matter this time?"
+},
+{
+"id": 2190,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_15_Line_01",
+"en": "A ship sailing out of this island?"
+},
+{
+"id": 2191,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_15_Line_02",
+"en": "A chance to go back to our lands... I haven't thought about this in a very long time."
+},
+{
+"id": 2192,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_15_Line_03",
+"en": "Thank you for bringing news to our crew. I'll lead my team to your camp."
+},
+{
+"id": 2193,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_15_Line_04",
+"en": "You're in for a display of the Houfeng's unmatched sailing skills."
+},
+{
+"id": 2194,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_16_Line_00",
+"en": "The Houfeng will gladly sail alongside the Angry Mermaids."
+},
+{
+"id": 2195,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_16_Line_01",
+"en": "May our combined fates be fortuitous."
+},
+{
+"id": 2196,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_17_Line_00",
+"en": "The ship you speak of may well be our final chance at salvation."
+},
+{
+"id": 2197,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_17_Line_01",
+"en": "The Houfeng have endured much to survive this long."
+},
+{
+"id": 2198,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_17_Line_02",
+"en": "Yet, an escape route would never be possible if we hadn't crossed paths with the Angry Mermaids."
+},
+{
+"id": 2199,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_17_Line_03",
+"en": "I'll get my crew ready for departure. We'll be here, awaiting your signal."
+},
+{
+"id": 2200,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_17_Line_04",
+"en": "This plan of yours better work, pirate."
+},
+{
+"id": 2201,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_18_Line_00",
+"en": "We're making swift preparations. The Houfeng will be set to sail at a moment's notice."
+},
+{
+"id": 2202,
+"ns": "ST_NPC_Pirates",
+"key": "Sulen_Dialogue_18_Line_01",
+"en": "It's fortunate our paths intertwined. Now do your part."
+},
+{
+"id": 2203,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_00_Line_00",
+"en": "Ah, pay me no mind."
+},
+{
+"id": 2204,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_00_Line_01",
+"en": "I will linger amidst these stones a little longer."
+},
+{
+"id": 2205,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_01_Line_00",
+"en": "Greetings, traveler. Your sane mind is a rare jewel around these parts."
+},
+{
+"id": 2206,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_01_Line_01",
+"en": "Tis a relief to encounter another face in these ruins who doesn't thirst for my blood."
+},
+{
+"id": 2207,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_01_Line_02",
+"en": "I am Mei, humble seeker of the secrets of the past. These ruins whisper, and I listen."
+},
+{
+"id": 2208,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_01_Line_03",
+"en": "A pleasure to cross paths with you, young pirate."
+},
+{
+"id": 2209,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_02_Line_00",
+"en": "This ancient Island holds many fascinating mysteries."
+},
+{
+"id": 2210,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_02_Line_01",
+"en": "Take a look at these statues, for a moment."
+},
+{
+"id": 2211,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_02_Line_02",
+"en": "Their silent gaze holds a thousand tales that remain untold."
+},
+{
+"id": 2212,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_02_Line_03",
+"en": "They stand frozen in time, eager to tell their stories to those who will hear."
+},
+{
+"id": 2213,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_03_Line_00",
+"en": "Now, who were the masons who constructed these pillars?"
+},
+{
+"id": 2214,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_03_Line_01",
+"en": "What fate befell them?"
+},
+{
+"id": 2215,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_03_Line_02",
+"en": "How many suns have set since these stones were laid?"
+},
+{
+"id": 2216,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_03_Line_03",
+"en": "Be careful out there. The beauty of these ruins hides the dangers they foster."
+},
+{
+"id": 2217,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_03_Line_04",
+"en": "May our paths cross again. It's been a delightful exchange of words."
+},
+{
+"id": 2218,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_04_Line_00",
+"en": "Thank you for your aid, young pirate."
+},
+{
+"id": 2219,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_04_Line_01",
+"en": "I'll be recuperating at the Ancient Crossroads."
+},
+{
+"id": 2220,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_04_Line_02",
+"en": "Do visit when you can. It seems our paths are intertwined..."
+},
+{
+"id": 2221,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_05_Line_00",
+"en": "Ah! It's you again..."
+},
+{
+"id": 2222,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_05_Line_01",
+"en": "I find myself in a bit of a predicament."
+},
+{
+"id": 2223,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_05_Line_02",
+"en": "I ventured here seeking answers but ended up more lost than ever."
+},
+{
+"id": 2224,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_05_Line_03",
+"en": "Your assistance is much appreciated."
+},
+{
+"id": 2225,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_05_Line_04",
+"en": "This stronghold is taking a toll on my mind..."
+},
+{
+"id": 2226,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_05_Line_05",
+"en": "I suppose I'll retreat to the Ancient Crossroads to gather my thoughts for a while."
+},
+{
+"id": 2227,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_06_Line_01",
+"en": "I'm in a bit of a bind here, as you can see."
+},
+{
+"id": 2228,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_06_Line_02",
+"en": "Lost and trapped... not my finest moment."
+},
+{
+"id": 2229,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_06_Line_05",
+"en": "I noticed a camp at the Ancient Crossroads. Perhaps I'll find refuge there for a time."
+},
+{
+"id": 2230,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_07_Line_00",
+"en": "I'm here in search of a particular artifact, one steeped in the legends of my people."
+},
+{
+"id": 2231,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_07_Line_01",
+"en": "Now, I am quite certain that, if it exists anywhere in this world, it's surely on this island."
+},
+{
+"id": 2232,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_07_Line_02",
+"en": "You will just have to trust me on that."
+},
+{
+"id": 2233,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_07_Line_03",
+"en": "But, well. I need to regain my strength before continuing my quest."
+},
+{
+"id": 2234,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_07_Line_04",
+"en": "Time, it seems, is one thing we have in abundance in this forsaken place."
+},
+{
+"id": 2235,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_08_Line_00",
+"en": "Ever since I arrived on this island, I've been drawn to what lies beyond this fortress."
+},
+{
+"id": 2236,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_08_Line_01",
+"en": "You've opened its gates, yet here I am, still unable to pass through."
+},
+{
+"id": 2237,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_08_Line_02",
+"en": "Perhaps Captain Sulen is right. Maybe I am just chasing shadows in the night."
+},
+{
+"id": 2238,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_08_Line_03",
+"en": "Doubt creeps in... Yet the quest remains."
+},
+{
+"id": 2239,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_09_Line_00",
+"en": "Greetings, pirate! I've been waiting for someone like you."
+},
+{
+"id": 2240,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_09_Line_01",
+"en": "I'm on a crucial mission, one I cannot accomplish alone."
+},
+{
+"id": 2241,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_09_Line_02",
+"en": "My people, the Houfeng Pirates, are in search of an ancient artifact on this island."
+},
+{
+"id": 2242,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_09_Line_03",
+"en": "We call it the Jade Crown, a symbol of ultimate power."
+},
+{
+"id": 2243,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_09_Line_04",
+"en": "I need your help to find it and return it to my crew."
+},
+{
+"id": 2244,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_10_Line_00",
+"en": "Legend has it that the Jade Crown was a gift to a race of giants, a symbol of friendship."
+},
+{
+"id": 2245,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_10_Line_01",
+"en": "But the historical records that mention these giants and their island home are muddled and contradictory."
+},
+{
+"id": 2246,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_10_Line_02",
+"en": "For centuries, our emperors have sent expeditions to reclaim this treasure, all in vain."
+},
+{
+"id": 2247,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_10_Line_03",
+"en": "The supposed location of the island never matched the charts."
+},
+{
+"id": 2248,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_10_Line_04",
+"en": "Over time, the tales of the Jade Crown and this lost civilization faded into myth."
+},
+{
+"id": 2249,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_10_Line_05",
+"en": "But I, Ting, the Collector, I have a deep belief we've finally found the right place."
+},
+{
+"id": 2250,
+"ns": "ST_NPC_Pirates",
+"key": "Ting_Dialogue_11_Line_00",
+"en": "Not far from here, in a cave in the north, there's a secret passage behind a waterfall."
+}
+]

@@ -1,0 +1,176 @@
+[
+{
+"id": 895,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_Best_2",
+"en": "Their prolonged ordeal on the cursed Isle was not for naught. Their staunch dedication had played a crucial role in aiding Rookie in his mission to liberate the Leviathan."
+},
+{
+"id": 896,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_Best_3",
+"en": "While the history of the Old Folk may fade into legend, the spirit of the four would endure, a testament to the unwavering will of those who defy the darkness in strive for a better tomorrow."
+},
+{
+"id": 897,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_OK_1",
+"en": "A scarce few of the Old Folk remained, their presence, a somber reminder of the countless souls sacrificed by the Knower in search of immortality."
+},
+{
+"id": 898,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_OK_2",
+"en": "Amidst the remnants of their once resplendent society, these survivors stood as solemn guardians of their fallen world. The solitude weighed heavily upon them, marking them as the final bearers of their people's legacy. "
+},
+{
+"id": 899,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_OK_3",
+"en": "In the dwindling twilight of their days, they wandered the desolate lands as solitary figures, the last remnants of a forgotten civilization."
+},
+{
+"id": 900,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OldFolks_OK_4",
+"en": "With no companions to share their burdens, they journeyed alone, carrying their lost heritage until their final breath."
+},
+{
+"id": 901,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_AllSaved_0",
+"en": "As for the other pirate crews that were adrift on the island of the Leviathan, some felt like mere weeks had passed, while others endured each grueling day. When Rookie welcomed them aboard, the surviving Houfeng had no inkling of what awaited them in the outside world, where eras had risen and fallen in their absence."
+},
+{
+"id": 902,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_AllSaved_1",
+"en": "Upon their return to the shores they once knew as home, the Houfeng found themselves as strangers in their own land. They were compelled to adapt to new traditions, a new culture, and a new way of life that their kin had embraced. Amidst the remnants of their shared history, they forged new alliances and bonds."
+},
+{
+"id": 903,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_AllSaved_2",
+"en": "While the Houfeng remained too proud to join the ranks of the Angry Mermaids, they hailed Rookie as their savior across generations. An enduring alliance was forged with him, ensuring that the Angry Mermaid would always find a welcome at the hearth of the Houfeng."
+},
+{
+"id": 904,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_AllSaved_3",
+"en": "Among the ranks of the Angry Mermaid, however, one centuries-old mariner found solace. Accustomed to the honor-bound environment of the legendary Azure Fleet of the Imperial Navy, Rolf pledged loyalty to Rookie. He remained a dedicated pirate until the end of his days. "
+},
+{
+"id": 905,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_RolfSaved_0",
+"en": "As for the other pirate crews that were adrift on the island of the Leviathan, some felt like mere weeks had passed, while others endured each grueling day."
+},
+{
+"id": 906,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_RolfSaved_1",
+"en": "Most chose not to follow Rookie aboard during his fateful escape, and thus their destinies were sealed when the island met its cataclysmic end."
+},
+{
+"id": 907,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_RolfSaved_2",
+"en": "Among the ranks of the Angry Mermaid, however, one centuries-old mariner found solace. Accustomed to the honor-bound environment of the legendary Imperial Navy, Rolf pledged loyalty to Rookie. He remained a dedicated pirate until the end of his days."
+},
+{
+"id": 908,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_Worst_1",
+"en": "Not one followed Rookie aboard during his fateful escape, and thus their destinies were sealed when the island met its cataclysmic end.\n\n"
+},
+{
+"id": 909,
+"ns": "ST_Intro_Ending",
+"key": "Ending_OtherCrews_Worst_2",
+"en": "Their names, their stories, their lives, erased out of history."
+},
+{
+"id": 910,
+"ns": "ST_Intro_Ending",
+"key": "Intro_Part_1",
+"en": "“In the relentless pursuit of immortality, humans have sailed boundless waters across the epochs. "
+},
+{
+"id": 911,
+"ns": "ST_Intro_Ending",
+"key": "Intro_Part_2",
+"en": "Like the explorers of old, we yearn for this fulfillment, as we covet the dances of the gods."
+},
+{
+"id": 912,
+"ns": "ST_Intro_Ending",
+"key": "Intro_Part_3",
+"en": "Always visible, yet perpetually out of reach.”"
+},
+{
+"id": 913,
+"ns": "ST_Intro_Ending",
+"key": "Intro_Part_4",
+"en": "- From the journals of Captain James Ramsey of the Angry Mermaid"
+},
+{
+"id": 914,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_AbyssalCoast",
+"en": "The coast of the island used to be a place for the Old Folk to dock their ships when coming back from expeditions in other lands. As a consequence of the civil war and Takon's blood ritual, the coast fell into devastation. Cultists ravaged the surrounding structures, staining the sea with the blood of innocents and leaving the area in ruins."
+},
+{
+"id": 915,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_AbyssalWoods",
+"en": "The Abyssal Woods stand as a chilling testament to the corruption's indiscriminate reach, even affecting plant life. Within its depths, once harmless flora turns bloodthirsty under the influence of corruption, posing a deadly threat to unwary travelers."
+},
+{
+"id": 916,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_AncientCrossroads",
+"en": "The ancient crossroads used to be a bustling hub of trade and community for the island's inhabitants. After the ravages of the civil war brought death and destruction to its once-thriving surroundings, it fell silent. The once-vibrant marketplace became desolate, now abandoned by the Old Folk who used to gather there. It is now an empty space, visited only by roaming animals and other beasts."
+},
+{
+"id": 917,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_Capital",
+"en": "The capital of the island, once a beacon of prosperity and culture inhabited by Leviathan worshipers, now bears the scars of conflict. Amidst its grand buildings and reminders of conflict, any wanderer can tell the land has gone through hardships. Takon, leader of the Cult of the Deep, has claimed a throne that was once Faidon's, as a symbol of power over the island."
+},
+{
+"id": 918,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_Cathedral",
+"en": "The Cathedral of the Deep, once filled with serenity and adorned with mesmerizing stained glass windows, lies in ruins following the civil war. Once a peaceful and cherished sanctuary for Old Folk devotion to Leviathan, it is now infested with lurking beasts hungry for blood, making it dangerous for anyone who ventures inside."
+},
+{
+"id": 919,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_FishingVillage",
+"en": "The Old Folk civilization relied on multiple economic pillars, including fishing, due to the rich sealife in the island bay. Fishermen established the Fishing Village near the shore for easier access to resources, with cooks and merchants also settling nearby for fresh fish. Today, remnants of these houses stand as silent reminders of the bustling community that once thrived there."
+},
+{
+"id": 920,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_FloodedRuins",
+"en": "Once bustling with grand structures and corridors, these ruins served as pathways for the Old Folk to access the sealife-rich shore and other amenities of the island. In the aftermath of the civil war, however, destruction reigns, with the remains of these structures now submerged underwater from the shore."
+},
+{
+"id": 921,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_ForgottenPassageway",
+"en": "The Forgotten Passageway, once a route to the High Peaks, became heavily guarded during the civil war to deter cultists. Presently, few successfully traverse it, as a vigilant mark keeper remains, ensuring its protection from intruders."
+},
+{
+"id": 922,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_HavenoftheFreePeople",
+"en": "The Haven of the Free People, untouched by Abyssal Corruption, shelters the master shrine, believed to be the source of nourishment for all other shrines across the land. Yet, amid blessings and mysteries, one can never be too certain about the true workings of this arcane sanctuary."
+},
+{
+"id": 923,
+"ns": "ST_Journals_Biomes",
+"key": "EntryDescription_HighPeaks",
+"en": "The High Peaks, the island's tallest and chilliest spot, once demanded cautious passage from the Old Folk to avoid freezing. Today, the cold is compounded by the threat of roaming beasts, requiring even greater vigilance from travelers."
+}
+]

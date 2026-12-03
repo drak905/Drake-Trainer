@@ -12,6 +12,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
+| **Unreal Engine 5** | Mark of the Deep | **UE4SS v4.0.0 Mod Loader** (`dwmapi.dll`) + Custom Lua mod; Vietnamese via override pak | UE4SS, Lua, repak, Unreal Engine 5 Reflection |
 | **Unreal Engine 4 (Native x64)** | Creature in the Well, [REDACTED] | **Native Proxy DLL / Guarded VTable Hook** | Ghidra, Capstone, PDB symbol dump, Cheat Engine |
 | **Chowdren (Construct-to-C++)** | Astral Ascent | **Native Proxy DLL** (`winmm.dll`) + Function cave hooks | Ghidra MCP, Cheat Engine, C |
 | **GameMaker Studio 2 (VM)** | Death's Gambit: Afterlife | **UTMT Bytecode Hook** + **xdelta3** binary delta patch | UndertaleModTool (UTMT CLI), CSX scripts, xdelta3 |
@@ -66,6 +67,13 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 * **Mechanism**:
   - Knightica compiles Unity `2022.3.62f2` with `activeInputHandler = 1` (New Input System only), so calling `UnityEngine.Input` throws `InvalidOperationException`. The trainer uses `Unity.InputSystem.Keyboard.current` and targets game simulation APIs directly (`CommanderData`, `TroopBehaviour`, `Currency`, `ItemData`, `ShopData`, `FormationData`, `TimeManager`, `CurrentWorld`, `UnlockableDatabase`).
   - Rather than patching Addressables `.bundle` archives on disk, the Vietnamese localization plugin appends a native `vi` `Locale` (`Tiếng Việt`) to `LocalesProvider.Locales`, serves cloned `StringTable` instances through `ITableProvider`, and registers four dynamic `TMP_FontAsset` fallbacks (Noto Sans Regular/Bold/SemiBold/BoldItalic) via `FontFallbackHandler`.
+
+### 2.7 Unreal Engine 5 UE4SS Lua Mod & Locres Override Pak
+* **Target Games**: *Mark of the Deep*.
+* **Mechanism**:
+  - UE4SS v4.0.0 runs on the shipping UE 5.6.1 executable with stock settings. The game ships its own cheat library (`BP_CheatFunctionLibrary`: `SetGold`, `SetAllAbilities`, `KillNearbyEnemies`, ...), which works when built with `StaticConstructObject`. The object is not rooted, so the trainer builds a fresh one per use to avoid a garbage-collection crash.
+  - God Mode pre-hooks `CoreGameInstance:DecreaseCurrentHP` and `UpdateCurrentHP`, so no flag is written into the save (the game's own God Mode flag is saved into the slot).
+  - The Vietnamese pack needs no Lua: the game's `en` `.locres` (version 3) is rewritten string by string and mounted through an override pak (`pakchunk99-Windows_P.pak`) together with a Cardo font that has the 64 missing Vietnamese letters added.
 
 ---
 

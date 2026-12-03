@@ -1,0 +1,440 @@
+[
+{
+"id": 2667,
+"ns": "ST_UI_HUD",
+"key": "GodMode_WarningNoteTrophyPS",
+"en": "NOTE: Trophies CANNOT be unlocked on save slots where God Mode is activated."
+},
+{
+"id": 2668,
+"ns": "ST_UI_HUD",
+"key": "GodMode_WarningTrophyPS",
+"en": "Trophies CANNOT be unlocked on save slots where God Mode is activated."
+},
+{
+"id": 2669,
+"ns": "ST_UI_HUD",
+"key": "GrenadeUpgradeLevel3",
+"en": "Grenade III"
+},
+{
+"id": 2670,
+"ns": "ST_UI_HUD",
+"key": "GrenadeUpgradeLevel4",
+"en": "Grenade IV"
+},
+{
+"id": 2671,
+"ns": "ST_UI_HUD",
+"key": "HUDAcquired_FlintsLog",
+"en": "Captain Cornelius' Journal Page Acquired"
+},
+{
+"id": 2672,
+"ns": "ST_UI_HUD",
+"key": "HUDBigHookTrinketAcquired",
+"en": "Big Hook Acquired"
+},
+{
+"id": 2673,
+"ns": "ST_UI_HUD",
+"key": "HUDComebackKnucklesTrinketAcquired",
+"en": "Urchin Knuckles Acquired"
+},
+{
+"id": 2674,
+"ns": "ST_UI_HUD",
+"key": "HUDCorsairsSturdyBootsTrinketAcquired",
+"en": "Corsair's Sturdy Boots Acquired"
+},
+{
+"id": 2675,
+"ns": "ST_UI_HUD",
+"key": "HUDEnchantedFlaskTrinketAcquired",
+"en": "Enchanted Flask Acquired"
+},
+{
+"id": 2676,
+"ns": "ST_UI_HUD",
+"key": "HUDFastAttacksTrinketAcquired",
+"en": "Duelist Talisman Acquired"
+},
+{
+"id": 2677,
+"ns": "ST_UI_HUD",
+"key": "HUDFocusedAttackTrinketAcquired",
+"en": "Siren's Pendant Acquired"
+},
+{
+"id": 2678,
+"ns": "ST_UI_HUD",
+"key": "HUDGiganticHookTrinketAcquired",
+"en": "Gigantic Hook Acquired"
+},
+{
+"id": 2679,
+"ns": "ST_UI_HUD",
+"key": "HUDLeaviathansBroochTrinketAcquired",
+"en": "Leviathan's Brooch Acquired"
+},
+{
+"id": 2680,
+"ns": "ST_UI_HUD",
+"key": "HUDLeaviathansCrestTrinketAcquired",
+"en": "Leviathan's Crest Acquired"
+},
+{
+"id": 2681,
+"ns": "ST_UI_HUD",
+"key": "HUDLuckyCoinTrinketAcquired",
+"en": "Lucky Coin Acquired"
+},
+{
+"id": 2682,
+"ns": "ST_UI_HUD",
+"key": "HUDMermaidScaleBandolierTrinketAcquired",
+"en": "Mermaid Scale Bandolier Acquired"
+},
+{
+"id": 2683,
+"ns": "ST_UI_HUD",
+"key": "HUDMobileWhirlwindTrinketAcquired",
+"en": "Buccaneer's Scabard Acquired"
+},
+{
+"id": 2684,
+"ns": "ST_UI_HUD",
+"key": "HUDPiratesMugTrinketAcquired",
+"en": "Pirate's Mug Acquired"
+},
+{
+"id": 2685,
+"ns": "ST_UI_HUD",
+"key": "HUDPlayer_NewQuestAdded",
+"en": "New Quest Added"
+},
+{
+"id": 2686,
+"ns": "ST_UI_HUD",
+"key": "HUDPlayer_QuestCompleted",
+"en": "Quest Completed"
+},
+{
+"id": 2687,
+"ns": "ST_UI_HUD",
+"key": "HUDPlayer_QuestUpdated",
+"en": "Quest Updated"
+},
+{
+"id": 2688,
+"ns": "ST_UI_HUD",
+"key": "HUDPlotArmorTrinketAcquired",
+"en": "Calanthus' Aegis Acquired"
+},
+{
+"id": 2689,
+"ns": "ST_UI_HUD",
+"key": "HUDPowederCarnageTrinketAcquired",
+"en": "Kraken's Gauntlet Acquired"
+},
+{
+"id": 2690,
+"ns": "ST_UI_HUD",
+"key": "HUDPowerAttackTrinketAcquired",
+"en": "Dagger Necklace Acquired"
+},
+{
+"id": 2691,
+"ns": "ST_UI_HUD",
+"key": "HUDPowerfulGunnerTrinketAcquired",
+"en": "Gunslinger's Holster Acquired"
+},
+{
+"id": 2692,
+"ns": "ST_UI_HUD",
+"key": "HUDShrineEssenceName",
+"en": "Shrine Essence"
+},
+{
+"id": 2693,
+"ns": "ST_UI_HUD",
+"key": "HUDSirensSkullCrownTrinketAcquired",
+"en": "Siren's Skull Crown Acquired"
+},
+{
+"id": 2694,
+"ns": "ST_UI_HUD",
+"key": "HUDSirensSkullRingTrinketAcquired",
+"en": "Siren's Skull Ring Acquired"
+},
+{
+"id": 2695,
+"ns": "ST_UI_HUD",
+"key": "HUDSoulMasterTrinketAcquired",
+"en": "Faidon's Collar Acquired"
+},
+{
+"id": 2696,
+"ns": "ST_UI_HUD",
+"key": "HUDSoulMasterTrinketName",
+"en": "Faidon's Collar"
+},
+{
+"id": 2697,
+"ns": "ST_UI_HUD",
+"key": "HUDSoulRecoveryTrinketAcquired",
+"en": "Deep-Sea Medallion Acquired"
+},
+{
+"id": 2698,
+"ns": "ST_UI_HUD",
+"key": "HUDStrongDeflectTrinketAcquired",
+"en": "Pocket Mirror Acquired"
+},
+{
+"id": 2699,
+"ns": "ST_UI_HUD",
+"key": "HUDText_HoldToSkip",
+"en": "Skip"
+},
+{
+"id": 2700,
+"ns": "ST_UI_HUD",
+"key": "HUDText_MaxedDescription",
+"en": "All the upgrades available have been purchased."
+},
+{
+"id": 2701,
+"ns": "ST_UI_HUD",
+"key": "HUDText_MaxedTitle",
+"en": "Maxed out"
+},
+{
+"id": 2702,
+"ns": "ST_UI_HUD",
+"key": "HUDText_Trinket",
+"en": "Trinket"
+},
+{
+"id": 2703,
+"ns": "ST_UI_HUD",
+"key": "HUDUpgraded_Binding",
+"en": "Mark of the Binding Upgraded"
+},
+{
+"id": 2704,
+"ns": "ST_UI_HUD",
+"key": "HUDUpgraded_Essence",
+"en": "Mark of the Essence Upgraded"
+},
+{
+"id": 2705,
+"ns": "ST_UI_HUD",
+"key": "HUDUpgraded_Flow",
+"en": "Mark of the Flow Upgraded"
+},
+{
+"id": 2706,
+"ns": "ST_UI_HUD",
+"key": "HUDUpgraded_Rift",
+"en": "Mark of the Rift Upgraded"
+},
+{
+"id": 2707,
+"ns": "ST_UI_HUD",
+"key": "HUD_AbilityAcquired_Title",
+"en": "Ability"
+},
+{
+"id": 2708,
+"ns": "ST_UI_HUD",
+"key": "HUD_Firearm_Title",
+"en": "Firearm"
+},
+{
+"id": 2709,
+"ns": "ST_UI_HUD",
+"key": "HUD_MarkAcquired_Title",
+"en": "Mark"
+},
+{
+"id": 2710,
+"ns": "ST_UI_HUD",
+"key": "HUD_QuestItem_Title",
+"en": "Quest Item"
+},
+{
+"id": 2711,
+"ns": "ST_UI_HUD",
+"key": "HandCannonUpgradeLevel3",
+"en": "Hand Cannon III"
+},
+{
+"id": 2712,
+"ns": "ST_UI_HUD",
+"key": "HandCannonUpgradeLevel4",
+"en": "Hand Cannon IV"
+},
+{
+"id": 2713,
+"ns": "ST_UI_HUD",
+"key": "HookUpgradeLevel1",
+"en": "Hook I"
+},
+{
+"id": 2714,
+"ns": "ST_UI_HUD",
+"key": "HookUpgradeLevel2",
+"en": "Hook II"
+},
+{
+"id": 2715,
+"ns": "ST_UI_HUD",
+"key": "HookUpgradeLevel3",
+"en": "Hook III"
+},
+{
+"id": 2716,
+"ns": "ST_UI_HUD",
+"key": "HookUpgradeLevel4",
+"en": "Hook IV"
+},
+{
+"id": 2717,
+"ns": "ST_UI_HUD",
+"key": "InputWarning",
+"en": "Input duplicated."
+},
+{
+"id": 2718,
+"ns": "ST_UI_HUD",
+"key": "Input_DkeyYbutton",
+"en": "D Key | Y Button"
+},
+{
+"id": 2719,
+"ns": "ST_UI_HUD",
+"key": "Input_LeftCtrl",
+"en": "Left Control"
+},
+{
+"id": 2720,
+"ns": "ST_UI_HUD",
+"key": "Input_LeftMB",
+"en": "Left Mouse Button"
+},
+{
+"id": 2721,
+"ns": "ST_UI_HUD",
+"key": "Input_LeftShift",
+"en": "Left Shift"
+},
+{
+"id": 2722,
+"ns": "ST_UI_HUD",
+"key": "Input_RightCtrl",
+"en": "Right Control"
+},
+{
+"id": 2723,
+"ns": "ST_UI_HUD",
+"key": "Input_RightMB",
+"en": "Right Mouse Button"
+},
+{
+"id": 2724,
+"ns": "ST_UI_HUD",
+"key": "Input_RightShift",
+"en": "Right Shift"
+},
+{
+"id": 2725,
+"ns": "ST_UI_HUD",
+"key": "Input_Spacebar",
+"en": "Spacebar"
+},
+{
+"id": 2726,
+"ns": "ST_UI_HUD",
+"key": "InventoryCaptainFlintsLog",
+"en": "Captain Cornelius' Journal Page"
+},
+{
+"id": 2727,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_Binding",
+"en": "Mark of the Binding allows Rookie to throws his hook and latch onto walls and enemies, pulling him towards it.\n\nPressing the attack button during the effect of the Mark of the Binding, Rookie will generate a powerful slash upon arrival, dealing damage to enemies around him."
+},
+{
+"id": 2728,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_BindingUpgraded",
+"en": "Greater Mark of the Binding allows Rookie to throws his hook and latch onto walls and enemies, pulling him towards it. While doing so, Rookie is invulnerable.\n\nPressing the attack button during the effect of the Mark of the Binding, Rookie will generate a powerful slash upon arrival, dealing damage to enemies around him."
+},
+{
+"id": 2729,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_EssenceUpgraded",
+"en": "The Mark of the Essence allows Rookie to roll through enemies and makes him completely invulnerable while rolling. When passing though an enemy, Rookie will cause damage.\n\nAlso, the Mark of the Essence allows Rookie to pass through magical barriers.\n"
+},
+{
+"id": 2730,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_FlowUpgraded",
+"en": "After charging for a brief moment, Rookie bursts out with great speed, but lower maneuverability.\n\nPressing the charge or attack buttons while on charge for Rookie to stop moving, dealing great damage to enemies around him."
+},
+{
+"id": 2731,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_Gold",
+"en": "Gold is the currency used by Rookie to buy items from merchants. It can be acquired by slaying enemies, and finding Gold Mines."
+},
+{
+"id": 2732,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_HealthFragment",
+"en": "Leviathan's blood is a famous gem among the Old Folks that is known for healing and blessing mark keepers. It is said that mark keepers who hold these stones are bound to live longer. \n\nGathering four Leviathan's Blood fragments will grant you a Leviathan's Blood Gem, that grants you more HP.\nAcquired Fragments: {0} / {1}"
+},
+{
+"id": 2733,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_Potion",
+"en": "Potions recovers part of Rookie's HP gauge. After consuming it, the flask gets empty and can only be recovered when interacting with shrines. \n\n\nPotion uses: {0} "
+},
+{
+"id": 2734,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_RiftUpgraded",
+"en": "Mark of the Rift allows Rookie to strike the ground.\n\nUsing the Mark of the Rift requires Rookie to attack while in mid air. As so, Rookie strikes the ground with immense force, dealing area damage and breaking Abyssal Reefs."
+},
+{
+"id": 2735,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_RookiesHook",
+"en": "When Rookie woke up on this island, he found himself impaled by this Hook. After somehow managing to survive, he started to use it as his weapon of choice."
+},
+{
+"id": 2736,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_ShrineEssences",
+"en": "Shrine Essences can be collected around the island to be further exchanged for rewards."
+},
+{
+"id": 2737,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_SoulFragment",
+"en": "Soul Gems are known for their ability to energize and give strength to whoever holds them. Some say this is just old folklore, still, many mark keepers said that having these gems with them made them feel empowered when in battle.\n\nGathering three Soul Gem fragments will grant you a Soul Gem, that grants you more SP.\nAcquired Fragments: {0} / {1}"
+},
+{
+"id": 2738,
+"ns": "ST_UI_HUD",
+"key": "InventoryDescription_StrongAttackUpgraded",
+"en": "This is a charged basic attack. Once released, Rookie spins around, dealing great damage. Since upgraded, the strong attack cannot be interrupted."
+},
+{
+"id": 2739,
+"ns": "ST_UI_HUD",
+"key": "Inventory_Coat",
+"en": "Captain James Ramsey's Coat"
+}
+]

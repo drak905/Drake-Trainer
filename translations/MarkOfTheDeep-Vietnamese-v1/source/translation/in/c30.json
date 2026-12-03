@@ -1,0 +1,452 @@
+[
+{
+"id": 1634,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_10_Line_05",
+"en": "It is the only hope for the remaining denizens of this place. It's a duty that now falls on you."
+},
+{
+"id": 1635,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_11_Line_00",
+"en": "You've shown true courage and resolve, Mark Keeper."
+},
+{
+"id": 1636,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_11_Line_01",
+"en": "While I may not be able to assist in every challenge you face, I can certainly help you navigate this vast island."
+},
+{
+"id": 1637,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_11_Line_02",
+"en": "For every shrine you rekindle, I will be alongside you."
+},
+{
+"id": 1638,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_11_Line_03",
+"en": "I can travel between all lit shrines instantly."
+},
+{
+"id": 1639,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_11_Line_04",
+"en": "The aid I will provide you is to take you with me to any shrine you've previously rekindled."
+},
+{
+"id": 1640,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_12_Line_00",
+"en": "Hello, Mark Keeper. What's our next destination?"
+},
+{
+"id": 1641,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_13_Line_00",
+"en": "Off on another adventure, I see. Where does your journey take you now?"
+},
+{
+"id": 1642,
+"ns": "ST_NPC_OldFolks",
+"key": "Eurydara_Dialogue_14_Line_00",
+"en": "Tell me, what shrine can I take you to?"
+},
+{
+"id": 1643,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_00_Line_00",
+"en": "(Indistinct muttering)"
+},
+{
+"id": 1644,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_02_Line_00",
+"en": "Someone stands behind me."
+},
+{
+"id": 1645,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_02_Line_01",
+"en": "Ah, another small person. Just like... uh, what was his name?"
+},
+{
+"id": 1646,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_02_Line_02",
+"en": "Wait, no. That seems like a while ago. Or yesterday?"
+},
+{
+"id": 1647,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_02_Line_03",
+"en": "Oh! Yes. His name was Caelen."
+},
+{
+"id": 1648,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_03_Line_00",
+"en": "I am Reverend Faidon Tolakus. High Priest of the Church of the Deep."
+},
+{
+"id": 1649,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_03_Line_01",
+"en": "As a Mark Keeper, my mission is to guard the Volcano Gates."
+},
+{
+"id": 1650,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_03_Line_02",
+"en": "Why? Well... Hmmm. Huh."
+},
+{
+"id": 1651,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_03_Line_03",
+"en": "That is a question I haven't thought in a long time. I'll have to read the Tablets again."
+},
+{
+"id": 1652,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_03_Line_04",
+"en": "Now... where are they now?"
+},
+{
+"id": 1653,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_03_Line_05",
+"en": "Curse you, Calanthus!"
+},
+{
+"id": 1654,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_04_Line_01",
+"en": "Oh! That's right. Curse you, Calanthus!"
+},
+{
+"id": 1655,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_04_Line_02",
+"en": "So you want to find the thief? Yes, I know where he went."
+},
+{
+"id": 1656,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_04_Line_03",
+"en": "He fled to the Exiled Woods with my Stone Tablets..."
+},
+{
+"id": 1657,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_04_Line_04",
+"en": "You just arrived on the Island and already want to die?"
+},
+{
+"id": 1658,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_04_Line_05",
+"en": "By all means then. Follow the road ahead and you might find Calanthus by the end of it."
+},
+{
+"id": 1659,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_05_Line_00",
+"en": "We send our brothers and sisters who can't resist the Abyssal Corruption to the Exiled Woods."
+},
+{
+"id": 1660,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_05_Line_01",
+"en": "There is nothing there but certain death."
+},
+{
+"id": 1661,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_06_Line_00",
+"en": "Be careful where you set foot around this island."
+},
+{
+"id": 1662,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_06_Line_01",
+"en": "Danger lurks in every corner."
+},
+{
+"id": 1663,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_07_Line_00",
+"en": "Ah, small folk. I have no time for idle chit-chat."
+},
+{
+"id": 1664,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_07_Line_01",
+"en": "Something is wrong in these parts."
+},
+{
+"id": 1665,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_07_Line_02",
+"en": "Hopefully it's not as serious as..."
+},
+{
+"id": 1666,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_07_Line_03",
+"en": "Ah... You're still lingering? Move along, I'm late for my prayers."
+},
+{
+"id": 1667,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_08_Line_00",
+"en": "Oh, Mighty Leviathan... Please hear my plea... We need your blessing once again..."
+},
+{
+"id": 1668,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_09_Line_00",
+"en": "Please, Leviathan, give us your blessing..."
+},
+{
+"id": 1669,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_09_Line_01",
+"en": "What to do...What to do...What to do...?"
+},
+{
+"id": 1670,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_10_Line_00",
+"en": "What ... What would that noise be?"
+},
+{
+"id": 1671,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_10_Line_01",
+"en": "By the sacred scales of the Holy Deep..."
+},
+{
+"id": 1672,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_11_Line_00",
+"en": "Almighty Leviathan, please heed my call..."
+},
+{
+"id": 1673,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_11_Line_01",
+"en": "Keep the cultists sealed in stone..."
+},
+{
+"id": 1674,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_12_Line_00",
+"en": "No... No! Something's deeply amiss!"
+},
+{
+"id": 1675,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_12_Line_01",
+"en": "Someone is purposely trying to awaken the cultists..."
+},
+{
+"id": 1676,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_12_Line_02",
+"en": "What action will spare the Soul Jar from being fractured?"
+},
+{
+"id": 1677,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_12_Line_03",
+"en": "By the Almighty Leviathan..."
+},
+{
+"id": 1678,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_13_Line_00",
+"en": "Hear me, Holy Opposition. The time for silent contemplation is over."
+},
+{
+"id": 1679,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_13_Line_01",
+"en": "We must rise to defend this island..."
+},
+{
+"id": 1680,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_13_Line_02",
+"en": "We must rise to defend the Soul Jar..."
+},
+{
+"id": 1681,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_13_Line_03",
+"en": "Takon and his disciples shall be stopped once more..."
+},
+{
+"id": 1682,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_14_Line_00",
+"en": "Rise, Holy Opposition. It is our solemn duty to fight against tyranny one last time..."
+},
+{
+"id": 1683,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_15_Line_00",
+"en": "You... What could you possibly be doing in these sacred grounds?"
+},
+{
+"id": 1684,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_15_Line_01",
+"en": "Is it you who's causing this utter chaos?"
+},
+{
+"id": 1685,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_15_Line_02",
+"en": "We've sacrificed so much to contain the cultists, to protect this island..."
+},
+{
+"id": 1686,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_15_Line_03",
+"en": "You can't fathom the trials my people have endured."
+},
+{
+"id": 1687,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_15_Line_04",
+"en": "And yet, here you are, a stranger in our holy land, recklessly threatening to undo the sacrifices of my people..."
+},
+{
+"id": 1688,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_16_Line_00",
+"en": "Your malice ends here."
+},
+{
+"id": 1689,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_16_Line_01",
+"en": "I am a servant of Leviathan, Guardian of the Mark Keepers!"
+},
+{
+"id": 1690,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_16_Line_02",
+"en": "As long as I draw breath, the cultists shall remain trapped in stone."
+},
+{
+"id": 1691,
+"ns": "ST_NPC_OldFolks",
+"key": "Faidon_Dialogue_16_Line_03",
+"en": "Return to your kin and yield to the Abyssal Corruption. That is your fate!"
+},
+{
+"id": 1692,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_00_Line_00",
+"en": "Ah... greetings, wanderer..."
+},
+{
+"id": 1693,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_00_Line_01",
+"en": "Welcome to the Haven of the Free People."
+},
+{
+"id": 1694,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_00_Line_02",
+"en": "Quite the name, am I right?"
+},
+{
+"id": 1695,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_00_Line_03",
+"en": "Sorry, I didn't catch your name..."
+},
+{
+"id": 1696,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_00_Line_05",
+"en": "That's cool."
+},
+{
+"id": 1697,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_00",
+"en": "For someone so small, you've got a restless spirit, eh, Rookie? My man, always on the move!"
+},
+{
+"id": 1698,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_01",
+"en": "You found this place but you aren't interested in chilling by the waterfalls?"
+},
+{
+"id": 1699,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_02",
+"en": "I sense it's time for you to embark on a journey of enlightenment."
+},
+{
+"id": 1700,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_03",
+"en": "Your call is to explore this island, seeking out shrine essences."
+},
+{
+"id": 1701,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_04",
+"en": "In doing so, you'll connect with the island's main essence. Its only essence."
+},
+{
+"id": 1702,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_05",
+"en": "These essences are part of something bigger than us. I mean. WAY bigger."
+},
+{
+"id": 1703,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_06",
+"en": "Hmmmm ... ahhhh ..."
+},
+{
+"id": 1704,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_01_Line_07",
+"en": "What was I just talking about?"
+},
+{
+"id": 1705,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_02_Line_00",
+"en": "Hmmm... ahh... are you here to join me in meditation?"
+},
+{
+"id": 1706,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_02_Line_01",
+"en": "Of course not. That would be quite the distraction."
+},
+{
+"id": 1707,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_02_Line_02",
+"en": "Go now, have your epic adventure and don't forget to snag some groovy shrine essences."
+},
+{
+"id": 1708,
+"ns": "ST_NPC_OldFolks",
+"key": "Guru_Dialogue_03_Line_00",
+"en": "Whoa, you snagged a shrine essence right there, Rookie!"
+}
+]
