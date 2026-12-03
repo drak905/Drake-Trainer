@@ -1,0 +1,68 @@
+Cris Tales (Cristales) — Reverse Engineering Evidence Log
+==========================================================
+Target Directory : E:\EpicGames\CrisTales
+Executable       : Cristales.exe (PE x64 0x8664)
+EXE Version      : 2019.4.9.5308042
+EXE SHA-256      : 648680A4BE8B1C81CC1C0E1BA64756ABE715E8980EC073AF70F2858D9EDEF6D9
+UnityPlayer SHA  : 0D1C5B318C1E77CBB845B77B65E7BCD5BD86248467267E1F02EA5D0E1D10DE2F
+Assembly-CSharp  : 4,598,784 bytes
+Assembly SHA-256 : DC7B6B220F486ACA03EE5BE35A80F2FD70FC38DAF58FF0C9A56C8EDBDF7C0DEE
+Engine / Route   : Unity 2019.4.9f1 Mono x64 -> Route A (BepInEx 5.4.23.3 x64 + HarmonyX)
+Input Backend    : UnityEngine.InputLegacyModule + Rewired (UnityEngine.Input works cleanly)
+
+[EV-01] Combat & God Mode / One-Hit Kill:
+  - Cristales.BattleManager.Units.RPGUnit
+    * faction (BattleFaction: NONE, PLAYER, NPCS)
+    * CalculateNetDamageToPlayer(int damage, RPGActionType instigator, Element damageElement, RTEResult attackerRTEResult, UnitID attackerID, bool ignoreDefense) -> Postfix zeroes result when GodMode
+    * CalculateNetDamageToNPC(...) -> Postfix amplifies damage to (maxHP + 99999) when OneHitKill & faction != PLAYER & instigator != CAPTURE
+    * Kill(...) -> Prefix skips kill when GodMode & faction == PLAYER
+    * ChangeHPFromAdventureMode(int hpDelta, ...) -> Prefix zeroes negative hpDelta when GodMode
+  - Cristales.BattleManager.Stats.StatsManager
+    * private RPGUnit _unit, private UnitBattleAttributes _coreUnitStatus
+    * ChangeHP(ref int amount, ...) -> Prefix prevents negative HP change for BattleFaction.PLAYER when GodMode
+    * ChangeMP(ref int amount, ...) -> Prefix prevents negative MP change for BattleFaction.PLAYER when InfiniteMpSyncro
+
+[EV-02] Syncro & Perfect RTE:
+  - SyncroValueManager (singleton via SyncroValueManager.instance / WasInstanced()):
+    * SpendSyncroPoints(int value) -> Prefix skips spend when InfiniteMpSyncro
+    * FullChargeSyncroBar(), SyncroServiceIsEnabled()
+  - Cristales.RTE.RTEManager:
+    * NotifyExcellentTimeWindowStarted(int unitId) -> Postfix triggers NotifyActionButtonPressed(unitId) for AutoPerfectRTE
+  - Cristales.RTE.RTEStandard:
+    * IRTEJudge.Judge() -> Postfix upgrades non-NONE result to RTEResult.EXCELLENT when AutoPerfectRTE
+
+[EV-03] Economy & Inventory (Gold + Unlimited Money & Items):
+  - Cristales.Inventory.InventoryManager (PersistentSingleton<InventoryManager>):
+    * AccountBalance / _availableCurrency (int), _articyInventory.Template.Global_Inventory_Data.Gold
+    * ModifyCurrency(int currency) -> adds currency, updates Articy Gold & fires BalanceChangedEvent (Prefix clamps negative spend to 0 when UnlimitedMoneyItems)
+    * GetBuyPrice(string itemTechnicalName, int quantity) -> Prefix returns 0 when UnlimitedMoneyItems (also prevents shop gray-out)
+    * BuyWeaponLevelUp(string character) -> Prefix tops _availableCurrency transiently if needed; ModifyCurrency(-price) is zeroed
+    * SellItem(string, int) -> guarded by static InSellItem flag so selling items still reduces quantity & adds gold
+    * DiscardItem(string) & RemoveItemFromArticyInventory(string, int) -> Prefix skips removal for BattleItem when UnlimitedMoneyItems && !InSellItem
+  - Cristales.Inventory.Item:
+    * Spend() -> Prefix returns true & skips decrement when UnlimitedMoneyItems && !InSellItem && (__instance is BattleItem)
+
+[EV-04] Movement, Encounters, Battle Rewards & Map/Chest ESP:
+  - Note: Cris Tales is a 2.5D NavMesh JRPG with no player jump mechanic (PlayerPhysics is unused prototype code).
+  - Cristales.SceneObjects.PlayerUnits.PlayerUnitMovement (NavMeshAgent):
+    * SetInputDisplacementDestination(Vector3 inputDirection) -> Postfix scales _navMeshAgent.speed & destination delta by MoveSpeedMult (only in MovementType.INPUT)
+  - Cristales.SceneObjects.PlayerUnits.MatiasMovement:
+    * SetInputDisplacementDestination(Vector3 direction) -> Postfix scales _navMeshAgent.speed by MoveSpeedMult
+  - DragonController:
+    * MovementActivated(float, float) -> Prefix/Postfix temporarily scales _speed by MoveSpeedMult
+  - BattleTrigger:
+    * Step() -> Prefix skips step counter when NoRandomEncounters
+  - EndBattleStatsScreen:
+    * ShowEndBattleStats(...) -> scales _expGained & ModifyCurrency during victory
+  - Cristales.BattleManager.Referees.VictoryCheat:
+    * MMEventPool<VictoryCheat>.Instance.GetEvent(true, BattleResult.VICTORY) triggers instant victory
+  - Map / Items / Chests ESP:
+    * Cristales.SceneObjects.NPCs.InteractibleChest (+ InteractibleChestDisappear): Box Animator ("open" bool), Colliders[0] active until opened
+    * Cristales.SceneObjects.NPCs.InteractibleObject, Cristales.SceneManager.ExplorationSceneChanger
+
+[EV-05] Localization & Fonts:
+  - Resources/loc_all objects_en (ArticyLocalizationPackage, pid=271884 in resources.assets): 58,883 total entries, filtered via multi-language diff (es/jp/ru/th/cs) down to 13,000 player-facing keys (9,951 unique English strings), preserving $Metadata and L10nDictionary .Key_* tokens.
+  - Resources/Subtitles/en/* (5 SRT TextAssets in resources.assets: OpeningCinematics, NarimEndCinematic, CathedralFallCinematic, TimeEmpressReveal, CreditsScene).
+  - Articy.Unity.ArticyLocalizationManager: SwitchLanguage / PackageLoaded / LocalizeInternal manage mLocalizedStrings.
+  - Cristales.LangLocalization.LocalizationManager + LanguageDictionaryFontAtlas: loads TMP_FontAsset per category and triggers ChangeLanguageEvent; ArticyUnitDirectory refreshes L10nDictionary and ActionData on OnLanguageChanged.
+  - Unity.TextMeshPro 2019.4 supports TMP_FontAsset.CreateFontAsset(Font, 90, 9, GlyphRenderMode.SDFAA, 2048, 2048, AtlasPopulationMode.Dynamic, true) for NotoSans fallback & font replacement (CtVi_{Regular,Bold,SemiBold,BoldItalic}, 229 glyphs each, 0 missing).

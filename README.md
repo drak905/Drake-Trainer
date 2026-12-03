@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-30%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-31%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -57,18 +57,20 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **28** | **[Rogue Legacy](trainers/28.Rogue-Legacy)** | .NET 4.0 x86 (FNA) | `RLModLoader` `AppDomainManager` + HarmonyX | In-Game Menu (`Insert`/`Home`), God Mode (`F1`), +50k Gold (`F2`), Unlimited Money/Mana/Weight (`F3`), Unlimited Jump & Air Dash (`F4`), Move Speed `1x`/`2x`/`3x` (`F5`), Full Map Reveal & Item ESP (`F6`), One-Hit Kill (`F7`), Unlock Blueprints & Runes (`F8`), Unlock All Abilities (`F9`), Full Heal / Max Manor / Kill Room | [View](trainers/28.Rogue-Legacy) |
 | **29** | **[Wonder Boy: The Dragon's Trap](trainers/29.Wonder-Boy-The-Dragons-Trap)** | Custom Engine (emulated Master System) | Native Proxy DLL (`winmm.dll`) + MinHook + ImGui DX11 | In-Game Menu (`F10`), God Mode (`F3`), Add Gold (`F4`), Unlimited Money & Items (`F5`), Unlimited Jump (`F6`), 2x Move Speed (`F7`), Reveal All Locations (`F11`), Get All 6 Stones (`F12`), One-Hit Kill (menu, experimental) | [View](trainers/29.Wonder-Boy-The-Dragons-Trap) |
 | **30** | **[Neon Abyss](trainers/30.Neon-Abyss)** | Unity 2018.4 Mono | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | In-Game Menu (`F8`), God Mode (`F1`), +1,000 Coins (`F2`), Unlimited Money & Items (`F3`), Unlimited Jump (`F4`), 2x Move Speed (`F5`), Show All Rooms & Items on Map (`F6`), Heal (`F7`), One-Hit Kill (`F9`); achievements are off while a feature is on | [View](trainers/30.Neon-Abyss) |
+| **31** | **[Cris Tales](trainers/31.Cris-Tales)** | Unity 2019.4 Mono | BepInEx 5.4.23.3 + HarmonyX (`winhttp.dll`) | In-Game Menu (`Insert`/`Home`), God Mode (`F1`), +50k Marbles (`F2`), Unlimited Money & Items (`F3`), Infinite MP & Max Syncro (`F4`), 1x/2x/3x Move Speed (`F5`), Show All Chests & Items ESP (`F6`), One-Hit Kill (`F7`), Auto Perfect RTE (`F8`), No Random Encounters (`F9`), Full Heal / Instant Win / 1x-5x EXP & Gold / +10 Items | [View](trainers/31.Cris-Tales) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 15 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 16 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
 | **Afterimage** | v3.1.0 | UE4SS RichTextBlock Hook & Runtime Dict | [translations/Afterimage-Vietnamese-v3.1](translations/Afterimage-Vietnamese-v3.1) |
 | **Astral Ascent** | v1.0.0 | Localisation Dictionary Replacement (13,808 entries, game 2.7.6) | [translations/AstralAscent-Vietnamese-v1](translations/AstralAscent-Vietnamese-v1) |
 | **Bō: Path of the Teal Lotus** | v1.0.0 | BepInEx Text Mesh Pro (TMP) Font Injection | [translations/Bo-Vietnamese-v1](translations/Bo-Vietnamese-v1) |
+| **Cris Tales** | v1.0.0 | BepInEx 5 Plugin (`ArticyLocalizationManager` overlay + `SubtitlesController`, 13,000 strings + 5 SRTs, 4x Noto Sans SDF fonts, `F10` toggle) | [translations/CrisTales-Vietnamese-v1](translations/CrisTales-Vietnamese-v1) |
 | **Dead Cells** | v1.0.0 | PAK Asset Injection & HashLink String Hook | [translations/DeadCells-Vietnamese-v1](translations/DeadCells-Vietnamese-v1) |
 | **Death's Gambit: Afterlife** | v1.0.0 | New Language Column in the Game's Own Table + Noto Serif Font (`xdelta3` patch) | [translations/DeathsGambit-Vietnamese-v1](translations/DeathsGambit-Vietnamese-v1) |
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
@@ -114,8 +116,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (45 packages)
-├── trainers/                          # Organized trainer projects (30 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (47 packages)
+├── trainers/                          # Organized trainer projects (31 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -145,13 +147,15 @@ Drake-Trainer/
 │   ├── 27.Mark-of-the-Deep/
 │   ├── 28.Rogue-Legacy/
 │   ├── 29.Wonder-Boy-The-Dragons-Trap/
-│   └── 30.Neon-Abyss/
+│   ├── 30.Neon-Abyss/
+│   └── 31.Cris-Tales/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (15 games)
+└── translations/                      # Preserved Vietnamese localization packs (16 games)
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
     ├── Bo-Vietnamese-v1/
+    ├── CrisTales-Vietnamese-v1/
     ├── DeadCells-Vietnamese-v1/
     ├── DeathsGambit-Vietnamese-v1/
     ├── GhostSong-Vietnamese-v1/

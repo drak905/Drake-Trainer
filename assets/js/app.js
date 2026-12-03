@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 30 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 31 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">30</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">31</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,12 +64,13 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">15</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">16</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
       tr_astral: 'Thay file văn bản của game bằng bản dịch tiếng Việt cho toàn bộ 13.808 mục: hội thoại, phép thuật, đặc quyền, menu và hướng dẫn. Có thể gỡ hoàn toàn.',
       tr_bo: 'Công cụ chèn font TextMeshPro có dấu tiếng Việt và từ điển chuỗi hội thoại.',
+      tr_cristales: 'Plugin BepInEx 5 + HarmonyX dịch đầy đủ 13.000 chuỗi Articy (9.951 câu tiếng Anh gốc) cùng toàn bộ 5 phụ đề phim SRT sang Tiếng Việt, tự dựng 4 font Noto Sans SDF 229 ký tự lúc chạy, bật mặc định khi vào game và nhấn F10 để chuyển nhanh Tiếng Việt ↔ English. Không sửa file game gốc và chạy song song cùng Trainer.',
       tr_deadcells: 'Chèn tài nguyên vào file PAK cùng bộ glyph bitmap font tiếng Việt tùy chỉnh.',
       tr_dg: 'Thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch toàn bộ 5.302 đoạn văn bản, kèm font tiếng Việt. Giọng nói và chữ vẽ trong hình ảnh vẫn là tiếng Anh.',
       tr_ghostsong: 'Font dự phòng sub-mesh của Unity TextMeshPro với bộ ký tự Latin mở rộng tùy chỉnh.',
@@ -129,7 +130,8 @@
         'Stealth-Action': 'Hành động lén lút', 'Action-Adventure': 'Hành động phiêu lưu',
         'Spellcasting': 'Phép thuật', 'Deckbuilder': 'Xây bộ bài', 'Action': 'Hành động',
         'Platformer': 'Đi cảnh', 'Run-and-Gun': 'Vừa chạy vừa bắn', 'Retro': 'Hoài cổ',
-        'Dungeon': 'Hầm ngục', 'Roguelike': 'Roguelike', 'Souls-like': 'Souls-like', 'Auto-Battler': 'Tự động chiến đấu', 'Strategy': 'Chiến thuật', 'In-Game Menu': 'Menu trong game'
+        'Dungeon': 'Hầm ngục', 'Roguelike': 'Roguelike', 'Souls-like': 'Souls-like', 'Auto-Battler': 'Tự động chiến đấu', 'Strategy': 'Chiến thuật', 'In-Game Menu': 'Menu trong game',
+        'JRPG': 'Nhập vai Nhật Bản', 'Time Travel': 'Du hành thời gian'
       }
     },
     en: {
@@ -2785,6 +2787,110 @@
             "key": "F9",
             "effect": "One-Hit Kill (hits on monsters deal 99999; bosses have scripted phases)",
             "effect_vi": "Hạ gục 1 đòn (đòn đánh vào quái gây 99999; boss có các pha theo kịch bản)"
+          }
+        ]
+      },
+      {
+        "id": "cris-tales",
+        "title": "Cris Tales",
+        "version": "v1.0.0",
+        "engine": "Unity 2019 Mono",
+        "injection": "BepInEx 5.4.23 + HarmonyX (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/cris-tales.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/CrisTales-Trainer-v1.zip",
+        "repoFolder": "trainers/31.Cris-Tales",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "JRPG",
+          "Turn-Based",
+          "Time Travel",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 + HarmonyX in-game trainer overlay (Insert/Home) and side chest/item intel radar for Cris Tales (Unity 2019.4.9f1 Mono x64, Epic/Steam/GOG, offline single-player), plus a complete 13,000-key + 5-SRT Vietnamese language pack with dynamic Noto Sans SDF fonts. Zero vanilla files modified; both packages coexist cleanly.",
+        "description_vi": "Trainer overlay trong game dùng BepInEx 5 + HarmonyX (Insert/Home) kèm bảng soi rương & vật phẩm trên bản đồ cho Cris Tales (Unity 2019.4.9f1 Mono x64, chơi offline một người), đi kèm gói Việt hóa hoàn chỉnh 13.000 chuỗi + 5 phụ đề phim với bộ font Noto Sans SDF. Không sửa bất kỳ file gốc nào và hoạt động song song với gói Việt hóa.",
+        "features": [
+          "In-Game Overlay Menu (Insert / Home, draggable OnGUI with party HP, Marbles & Syncro)",
+          "God Mode — Party Invincible (F1)",
+          "Add +50,000 Marbles / +10k / +100k Buttons (F2)",
+          "Unlimited Money & Consumable Items / Free Shop (F3)",
+          "Infinite MP & Max Syncro Gauge (F4)",
+          "Character & Dragon Move Speed 1x / 2x / 3x (F5; 2.5D NavMesh JRPG has no jump mechanic)",
+          "Show All Chests, Interactables & Exits ESP + Intel Window (F6)",
+          "One-Hit Kill Enemies Only (F7)",
+          "Auto Perfect Attack & Parry RTE Timing (F8)",
+          "No Random Encounters (F9) + Full Heal, Instant Win Battle, 1x/2x/5x EXP/Gold Rewards & +10 Owned Items"
+        ],
+        "features_vi": [
+          "Menu overlay trong game (Insert / Home, kéo thả tự do, hiện HP đội, Ngọc Bi & Syncro)",
+          "Bất tử toàn đội (F1)",
+          "Cộng +50.000 Ngọc Bi cùng nút +10k / +100k (F2)",
+          "Tiền & Vật phẩm vô hạn / Mua đồ miễn phí (F3)",
+          "MP vô hạn & Đầy thanh Syncro (F4)",
+          "Tốc độ di chuyển Nhân vật & Rồng 1x / 2x / 3x (F5; game NavMesh 2.5D không có cơ chế nhảy)",
+          "Hiện mọi Rương, Vật phẩm & Cửa ra ESP + Bảng Intel (F6)",
+          "Hạ gục kẻ địch một đòn (F7)",
+          "Tự động Đánh & Đỡ Đòn Hoàn Hảo RTE (F8)",
+          "Tắt chạm trán ngẫu nhiên (F9) + Hồi đầy, Thắng trận ngay, Nhân EXP/Vàng 1x/2x/5x & +10 Vật phẩm đang có"
+        ],
+        "hotkeys": [
+          {
+            "key": "Insert / Home",
+            "effect": "Toggle In-Game Trainer Overlay Menu",
+            "effect_vi": "Ẩn / hiện menu overlay trainer trong game"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (Blocks player combat damage, adventure HP loss & lethal hits; heals party on toggle)",
+            "effect_vi": "Bất tử (chặn mọi sát thương lên đội, sát thương bản đồ & đòn chí tử; hồi đầy máu khi bật)"
+          },
+          {
+            "key": "F2",
+            "effect": "Add +50,000 Marbles via InventoryManager.ModifyCurrency (+10k / +100k buttons in menu)",
+            "effect_vi": "Cộng +50.000 Ngọc Bi qua InventoryManager.ModifyCurrency (có thêm nút +10k / +100k trong menu)"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Money & Items (Zeroes buy prices & negative spends, preserves BattleItem stacks while keeping SellItem functional)",
+            "effect_vi": "Tiền & Vật phẩm vô hạn (miễn phí mua đồ, không trừ tiền và không hao vật phẩm chiến đấu khi dùng; vẫn bán đồ bình thường)"
+          },
+          {
+            "key": "F4",
+            "effect": "Infinite MP & Max Syncro Gauge",
+            "effect_vi": "MP vô hạn & Đầy thanh Syncro liên tục"
+          },
+          {
+            "key": "F5",
+            "effect": "Cycle Character & Dragon Move Speed (1x -> 2x -> 3x; note: Cris Tales is a 2.5D NavMesh JRPG with no jump mechanic)",
+            "effect_vi": "Đổi tốc độ di chuyển nhân vật & Rồng (1x -> 2x -> 3x; game JRPG NavMesh 2.5D không có cơ chế nhảy)"
+          },
+          {
+            "key": "F6",
+            "effect": "Show All Chests, Interactables & Exits on Map (World ESP labels + side Intel distance panel)",
+            "effect_vi": "Hiện toàn bộ Rương, Vật phẩm tương tác & Lối ra trên bản đồ (nhãn ESP + bảng khoảng cách)"
+          },
+          {
+            "key": "F7",
+            "effect": "One-Hit Kill on Enemies (Ignores capture actions)",
+            "effect_vi": "Hạ gục kẻ địch một đòn (trừ hành động thu phục)"
+          },
+          {
+            "key": "F8",
+            "effect": "Auto Perfect Attack & Parry (Forces RTEResult.EXCELLENT timing windows)",
+            "effect_vi": "Tự động căn thời gian Đánh & Đỡ đòn Hoàn Hảo (RTEResult.EXCELLENT)"
+          },
+          {
+            "key": "F9",
+            "effect": "No Random Encounters (Skips BattleTrigger.Step)",
+            "effect_vi": "Tắt chạm trán ngẫu nhiên khi di chuyển (BattleTrigger.Step)"
+          },
+          {
+            "key": "Menu / F10",
+            "effect": "Menu buttons: Full Heal Party, Instant Win Battle, 1x/2x/5x Rewards, +10 Owned Items; F10 (in VI Pack) toggles Tiếng Việt <-> English live",
+            "effect_vi": "Nút menu: Hồi đầy đội, Thắng trận ngay, Nhân EXP/Vàng 1x/2x/5x, +10 Vật phẩm đang có; F10 (Gói Việt hóa) đổi nhanh Tiếng Việt <-> English"
           }
         ]
       }

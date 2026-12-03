@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
@@ -29,7 +29,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 ## 2. In-Depth Injection Methodologies
 
 ### 2.1 BepInEx 5 + HarmonyX (`winhttp.dll` Doorstop)
-* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*, *Neon Abyss*.
+* **Target Games**: *Shogun Showdown*, *Bō: Path of the Teal Lotus*, *9 Years of Shadows*, *Ogu and the Secret Forest*, *Voidwrought*, *Knightica*, *Neon Abyss*, *Cris Tales*.
 * **Mechanism**:
   - The game executable loads Windows `winhttp.dll` dynamically on startup.
   - Placing a custom `winhttp.dll` (Unity Doorstop) in the game root diverts execution to BepInEx before the Mono runtime finishes initialization.
@@ -92,6 +92,12 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - A `winmm.dll` proxy forwards every export to `System32\winmm.dll`, hooks `IDXGISwapChain::Present` with MinHook and draws its own Dear ImGui menu (F10). Hotkeys are F3-F7 and F10-F12.
   - God Mode and Unlimited Gold also turn the game's `LIFE_SUB` and `GOLD_SUB` routines into `RET` in memory. Reveal Locations and Get All Stones write the savegame slot the same way the game's own debug cheats do. No game file is edited.
   - The Vietnamese pack needs no code: the game loads the Swedish overlay `bin_pc\strings\lang_04_sv.csv` as a language slot with its own name, code and font rows, so Vietnamese takes that slot together with two Dragon Viet Sans fonts (Josefin Sans VF, renamed under the SIL OFL).
+
+### 2.10 Unity 2019 Mono & Articy Localization Overlay (Cris Tales)
+* **Target Games**: *Cris Tales* (`Cristales.exe`, Unity `2019.4.9f1` Mono x64).
+* **Mechanism**:
+  - The trainer hooks 22 managed methods across `RPGUnit`, `StatsManager`, `SyncroValueManager`, `InventoryManager`, `Item`, `PlayerUnitMovement`, `MatiasMovement`, `DragonController`, `RTEManager`, `RTEStandard`, `BattleTrigger`, and `EndBattleStatsScreen`, plus renders a world-space ESP (`InteractibleChest`, `InteractibleObject`, `ExplorationSceneChanger`) and `OnGUI` window (`Insert`/`Home`). Because Cris Tales is a 2.5D NavMesh JRPG with no jump mechanic (`PlayerPhysics` is unused), exploration acceleration relies on NavMesh speed (`F5`) and encounter skip (`F9`).
+  - Cris Tales has no in-game Language tab in Options and loads `ArticyLocalizationPackage` (`loc_all objects_en`) at boot. Rather than rebuilding `resources.assets`, the Vietnamese plugin (`CrisTalesVietnamese.dll`) intercepts `ArticyLocalizationManager` (`SwitchLanguage`, `PackageLoaded`, `LocalizeInternal`) and `SubtitlesController.StartSubtitles`, overlays 13,000 player-facing Articy entries and 5 cinematic `.srt` subtitles cleanly in memory, generates 4 dynamic Noto Sans SDF fonts (`CtVi_{Regular,Bold,SemiBold,BoldItalic}`, 229 glyphs each), guards them from `LocalizationManager.CleanFonts()`, and supports live `F10` Tiếng Việt ↔ English switching. Both packages share BepInEx 5.4.23.3 via coexistence install manifests.
 
 ---
 
