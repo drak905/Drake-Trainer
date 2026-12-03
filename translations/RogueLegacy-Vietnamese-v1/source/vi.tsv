@@ -1,0 +1,1619 @@
+LOC_ID_ACTIVITY_1	Lâu đài đã bị chinh phục [x] lần trên toàn thế giới.
+LOC_ID_ACTIVITY_10	[x] quái vật đã bị tiêu diệt trên toàn thế giới.
+LOC_ID_ACTIVITY_11	đã tiêu diệt [x] quái vật
+LOC_ID_ACTIVITY_12	[x] gã hề đã bị đánh bại trên toàn thế giới.
+LOC_ID_ACTIVITY_13	[x] cái rắm đã được xì trên toàn thế giới.
+LOC_ID_ACTIVITY_14	đã phái [x] [y] tiến vào lâu đài.
+LOC_ID_ACTIVITY_15	[x] lâu đài ngẫu nhiên đã được tạo trên toàn thế giới.
+LOC_ID_ACTIVITY_2	đã chinh phục lâu đài [x] lần.
+LOC_ID_ACTIVITY_3	[x] vàng đã được dâng cho Charon trên toàn thế giới.
+LOC_ID_ACTIVITY_4	đã dâng [x] vàng cho Charon.
+LOC_ID_ACTIVITY_5	[x] anh hùng đã ngã xuống trước Lâu Đài trên toàn thế giới.
+LOC_ID_ACTIVITY_6	[x] anh hùng đã bị [y] hạ sát trên toàn thế giới.
+LOC_ID_ACTIVITY_7	[x] đã bị đánh bại [y] lần trên toàn thế giới.
+LOC_ID_ACTIVITY_8	gia tộc vĩ đại nhất đã đánh bại [x] với [y] người con
+LOC_ID_ACTIVITY_9	gia tộc vĩ đại nhất đã chinh phục lâu đài với [x] người con
+LOC_ID_BACK_TO_MENU_OPTIONS_1	Về Màn Hình Chính
+LOC_ID_BACK_TO_MENU_OPTIONS_2	Về Màn Hình Chính (bỏ qua hướng dẫn)
+LOC_ID_BACK_TO_MENU_OPTIONS_3	để Đổi Hồ Sơ
+LOC_ID_BACK_TO_MENU_OPTIONS_3_NEW	[Input:25] để Đổi Hồ Sơ ({0})
+LOC_ID_BLACKSMITH_SCREEN_1	Máu
+LOC_ID_BLACKSMITH_SCREEN_10	Phím mũi tên để điều hướng
+LOC_ID_BLACKSMITH_SCREEN_11	để điều hướng
+LOC_ID_BLACKSMITH_SCREEN_11_NEW	[Button:LeftStick] để điều hướng
+LOC_ID_BLACKSMITH_SCREEN_12	Chọn một danh mục
+LOC_ID_BLACKSMITH_SCREEN_13	Cần Bản Thiết Kế
+LOC_ID_BLACKSMITH_SCREEN_14	Thông Tin Mua Hàng
+LOC_ID_BLACKSMITH_SCREEN_15	Không có
+LOC_ID_BLACKSMITH_SCREEN_16	để mở khóa
+LOC_ID_BLACKSMITH_SCREEN_16_NEW	{0} để mở khóa
+LOC_ID_BLACKSMITH_SCREEN_2	Mana
+LOC_ID_BLACKSMITH_SCREEN_3	Sát Thương
+LOC_ID_BLACKSMITH_SCREEN_4	Ma Thuật
+LOC_ID_BLACKSMITH_SCREEN_5	Giáp
+LOC_ID_BLACKSMITH_SCREEN_6	Trọng Lượng
+LOC_ID_BLACKSMITH_SCREEN_7	Thuộc Tính Phụ:
+LOC_ID_BLACKSMITH_SCREEN_8	chọn/trang bị
+LOC_ID_BLACKSMITH_SCREEN_8_NEW	[Input:0] chọn/trang bị
+LOC_ID_BLACKSMITH_SCREEN_9	hủy/đóng menu
+LOC_ID_BLACKSMITH_SCREEN_9_NEW	[Input:2] hủy/đóng menu
+LOC_ID_CARNIVAL_BONUS_ROOM_1	Mục Tiêu Đã Phá
+LOC_ID_CARNIVAL_BONUS_ROOM_2	Mục Tiêu Còn Lại
+LOC_ID_CARNIVAL_BONUS_ROOM_3	Phần Thưởng
+LOC_ID_CARNIVAL_BONUS_ROOM_4	vàng
+LOC_ID_CASTLE_ENTRANCE_ROOM_OBJ_1	xem bản đồ bất cứ lúc nào
+LOC_ID_CHANGE_CONTROLS_OPTIONS_1	Đổi Điều Khiển
+LOC_ID_CHANGE_CONTROLS_OPTIONS_10	Lướt Phải
+LOC_ID_CHANGE_CONTROLS_OPTIONS_11	Tung Phép
+LOC_ID_CHANGE_CONTROLS_OPTIONS_12	Đặt Lại Điều Khiển
+LOC_ID_CHANGE_CONTROLS_OPTIONS_13	Nhấn Nút Bất Kỳ
+LOC_ID_CHANGE_CONTROLS_OPTIONS_14	Nhấn Phím Bất Kỳ
+LOC_ID_CHANGE_CONTROLS_OPTIONS_2	Lên
+LOC_ID_CHANGE_CONTROLS_OPTIONS_3	Xuống
+LOC_ID_CHANGE_CONTROLS_OPTIONS_4	Trái
+LOC_ID_CHANGE_CONTROLS_OPTIONS_5	Phải
+LOC_ID_CHANGE_CONTROLS_OPTIONS_6	Tấn Công
+LOC_ID_CHANGE_CONTROLS_OPTIONS_7	Nhảy
+LOC_ID_CHANGE_CONTROLS_OPTIONS_8	Đặc Biệt
+LOC_ID_CHANGE_CONTROLS_OPTIONS_9	Lướt Trái
+LOC_ID_CLASS_DESC_1	Anh hùng tiêu chuẩn của bạn. Món nào cũng khá ổn.
+LOC_ID_CLASS_DESC_10	Xe tăng di động. Anh hùng này chịu đòn cực lì.\nĐẶC BIỆT: Tiếng Hét Man Di.
+LOC_ID_CLASS_DESC_11	Anh hùng tốc độ. Gây sát thương cực lớn, nhưng không thể chí mạng.
+LOC_ID_CLASS_DESC_12	Anh hùng tốc độ. Gây sát thương cực lớn, nhưng không thể chí mạng.\nĐẶC BIỆT: Thuật Thế Thân.
+LOC_ID_CLASS_DESC_13	Anh hùng dành cho cao thủ. Đánh trúng kẻ địch để hồi mana.
+LOC_ID_CLASS_DESC_14	Anh hùng dành cho cao thủ. Đánh trúng kẻ địch để hồi mana.\nĐẶC BIỆT: Phép Cường Hóa.
+LOC_ID_CLASS_DESC_15	Hấp thụ sinh khí từ xác chết. Tăng Máu tối đa vĩnh viễn sau mỗi mạng hạ gục tới mức trần. Cực kỳ thông thái.
+LOC_ID_CLASS_DESC_16	Hấp thụ sinh khí từ xác chết. Tăng Máu tối đa vĩnh viễn sau mỗi mạng hạ gục tới mức trần. Cực kỳ thông thái.\nĐẶC BIỆT: Chuyển Đổi Máu.
+LOC_ID_CLASS_DESC_17	Bạn là người-rồng
+LOC_ID_CLASS_DESC_18	?????
+LOC_ID_CLASS_DESC_2	Anh hùng tiêu chuẩn của bạn. Món nào cũng khá ổn.\nĐẶC BIỆT: Khiên Hộ Vệ.
+LOC_ID_CLASS_DESC_3	Anh hùng liều lĩnh. Chỉ số thấp nhưng có thể tung đòn chí mạng kinh hoàng.
+LOC_ID_CLASS_DESC_4	Anh hùng liều lĩnh. Chỉ số thấp nhưng có thể tung đòn chí mạng kinh hoàng.\nĐẶC BIỆT: Hóa Sương Mù.
+LOC_ID_CLASS_DESC_5	Anh hùng dành cho kẻ tích trữ. Rất yếu, nhưng nhận thêm cực nhiều vàng.
+LOC_ID_CLASS_DESC_6	Anh hùng dành cho kẻ tích trữ. Rất yếu, nhưng nhận thêm cực nhiều vàng.\nĐẶC BIỆT: Đèn Đội Đầu Bình Thường.
+LOC_ID_CLASS_DESC_7	Pháp sư đầy uy lực. Mỗi lần hạ địch đều hồi mana cho bạn.
+LOC_ID_CLASS_DESC_8	Pháp sư đầy uy lực. Mỗi lần hạ địch đều hồi mana cho bạn.\nĐẶC BIỆT: Xoay Vòng Phép.
+LOC_ID_CLASS_DESC_9	Xe tăng di động. Anh hùng này chịu đòn cực lì.
+LOC_ID_CLASS_NAME_10_FEMALE	Nữ Hoàng Man Di
+LOC_ID_CLASS_NAME_10_MALE	Man Di Chúa
+LOC_ID_CLASS_NAME_11	Nhẫn Giả
+LOC_ID_CLASS_NAME_12	Hỏa Ảnh
+LOC_ID_CLASS_NAME_13_FEMALE	Đạo Chích Phép
+LOC_ID_CLASS_NAME_13_MALE	Đạo Chích Phép
+LOC_ID_CLASS_NAME_14_FEMALE	Kiếm Phép
+LOC_ID_CLASS_NAME_14_MALE	Kiếm Phép
+LOC_ID_CLASS_NAME_15	Pháp Sư Xác Sống
+LOC_ID_CLASS_NAME_16_FEMALE	Nữ Hoàng Xác Sống
+LOC_ID_CLASS_NAME_16_MALE	Vua Xác Sống
+LOC_ID_CLASS_NAME_17_FEMALE	Long Nhân
+LOC_ID_CLASS_NAME_17_MALE	Long Nhân
+LOC_ID_CLASS_NAME_18_FEMALE	Kẻ Phản Bội
+LOC_ID_CLASS_NAME_18_MALE	Kẻ Phản Bội
+LOC_ID_CLASS_NAME_1_FEMALE	Hiệp Sĩ
+LOC_ID_CLASS_NAME_1_MALE	Hiệp Sĩ
+LOC_ID_CLASS_NAME_2_FEMALE	Thánh Hiệp Sĩ
+LOC_ID_CLASS_NAME_2_MALE	Thánh Hiệp Sĩ
+LOC_ID_CLASS_NAME_3_FEMALE	Đạo Tặc
+LOC_ID_CLASS_NAME_3_MALE	Đạo Tặc
+LOC_ID_CLASS_NAME_4_FEMALE	Sát Thủ
+LOC_ID_CLASS_NAME_4_MALE	Sát Thủ
+LOC_ID_CLASS_NAME_5_FEMALE	Thợ Mỏ
+LOC_ID_CLASS_NAME_5_MALE	Thợ Mỏ
+LOC_ID_CLASS_NAME_6_FEMALE	Nữ Thám Hiểm Hang
+LOC_ID_CLASS_NAME_6_MALE	Thám Hiểm Hang
+LOC_ID_CLASS_NAME_7_FEMALE	Pháp Sư
+LOC_ID_CLASS_NAME_7_MALE	Pháp Sư
+LOC_ID_CLASS_NAME_8_FEMALE	Đại Pháp Sư
+LOC_ID_CLASS_NAME_8_MALE	Đại Pháp Sư
+LOC_ID_CLASS_NAME_9_FEMALE	Man Di
+LOC_ID_CLASS_NAME_9_MALE	Man Di
+LOC_ID_CLOUDSAVING_1	Mất kết nối tới "PSN", tính năng Lưu Chéo sẽ không khả dụng.
+LOC_ID_CLOUDSAVING_2	Bạn hiện chưa kết nối tới "PSN". Dữ liệu Lưu Chéo sẽ không được đồng bộ trực tuyến cho đến khi bạn kết nối lại.
+LOC_ID_CLOUDSAVING_3	Dữ liệu lưu trên máy của bạn cũ hơn dữ liệu Lưu Chéo hiện đã tải lên. Bạn có muốn tải lên dữ liệu lưu không? Nếu chọn ''KHÔNG'', dữ liệu Lưu Chéo hiện có trên mạng sẽ được tải xuống.
+LOC_ID_CLOUDSAVING_4	Dữ liệu lưu trên máy của bạn mới hơn dữ liệu Lưu Chéo hiện đã tải lên. Bạn có muốn tải xuống dữ liệu Lưu Chéo không? Nếu chọn ''KHÔNG'', dữ liệu lưu trên máy của bạn sẽ được tải lên làm dữ liệu Lưu Chéo.
+LOC_ID_CLOUDSAVING_5	Tính năng Lưu Chéo bị tắt trên tài khoản Sony Entertainment Network của bạn do giới hạn kiểm soát của phụ huynh
+LOC_ID_CLOUDSAVING_6	Đồng bộ hóa Lưu Chéo bị tắt trên tài khoản Sony Entertainment Network của bạn do giới hạn kiểm soát của phụ huynh.
+LOC_ID_CLOUDSAVING_7	Đồng bộ dữ liệu Lưu Chéo ngay
+LOC_ID_CLOUDSAVING_8	Lưu Chéo thành công
+LOC_ID_CLOUDSAVING_9	Tự động đồng bộ Lưu Chéo
+LOC_ID_COPYRIGHT_GENERIC	Bản quyền (C) 2013-2018, Cellar Door Games Inc.  
+LOC_ID_CREDITS_JAPAN	Bản địa hóa tiếng Nhật & Sản xuất bởi
+LOC_ID_CREDITS_QA	Đảm bảo chất lượng
+LOC_ID_CREDITS_SCREEN_1	Cảm ơn bạn đã chơi!
+LOC_ID_CREDITS_SCREEN_10	Mỹ thuật
+LOC_ID_CREDITS_SCREEN_11	Âm nhạc & Thiết kế Âm thanh
+LOC_ID_CREDITS_SCREEN_12	Âm nhạc
+LOC_ID_CREDITS_SCREEN_13	Tiếp thị & Cốt truyện
+LOC_ID_CREDITS_SCREEN_14	Thiết kế Âm thanh bổ sung
+LOC_ID_CREDITS_SCREEN_15	Mỹ thuật Phông nền bổ sung
+LOC_ID_CREDITS_SCREEN_16	Hỗ trợ Kinh doanh
+LOC_ID_CREDITS_SCREEN_17	Lời cảm ơn Siêu Đặc Biệt: Phiên bản Turbo
+LOC_ID_CREDITS_SCREEN_18	Đặc biệt cảm ơn
+LOC_ID_CREDITS_SCREEN_19	Lời cảm ơn thêm
+LOC_ID_CREDITS_SCREEN_2	Tổng Số Con Cháu
+LOC_ID_CREDITS_SCREEN_20	Chuyển hệ Mac/Linux bởi
+LOC_ID_CREDITS_SCREEN_21	Nhóm QA Mac/Linux
+LOC_ID_CREDITS_SCREEN_22	Cảm ơn tất cả người hâm mộ đã ủng hộ!
+LOC_ID_CREDITS_SCREEN_23	Bản địa hóa chính bởi
+LOC_ID_CREDITS_SCREEN_24	Bản địa hóa tiếng Trung & bổ sung bởi
+LOC_ID_CREDITS_SCREEN_25	Lập trình bổ sung
+LOC_ID_CREDITS_SCREEN_26	Chuyển thể bởi
+LOC_ID_CREDITS_SCREEN_3	Thời Gian Chơi
+LOC_ID_CREDITS_SCREEN_4	Nhấn
+LOC_ID_CREDITS_SCREEN_4_NEW	Nhấn [Input:0] để thoát
+LOC_ID_CREDITS_SCREEN_5	để thoát
+LOC_ID_CREDITS_SCREEN_6	Phát triển bởi
+LOC_ID_CREDITS_SCREEN_7	Thiết kế & Cốt truyện
+LOC_ID_CREDITS_SCREEN_8	Lập trình
+LOC_ID_CREDITS_SCREEN_9	Sản xuất
+LOC_ID_DEAD_ZONE_OPTIONS_1	Vùng Chết Cần Điều Khiển
+LOC_ID_DELETE_SAVE_OPTIONS_1	Xóa File Lưu
+LOC_ID_DIALOG_SCREEN_1	Có
+LOC_ID_DIALOG_SCREEN_2	Không
+LOC_ID_DIARY_1	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_10	Dù là con trưởng, ta chẳng phải đứa con được phụ vương sủng ái nhất. Ta luôn biết người định chẳng để lại cho ta thứ gì.
+LOC_ID_DIARY_100	...Và nhỡ ta nhận nhầm chúng thành quái vật thì sao?
+LOC_ID_DIARY_101	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_102	Mục Nhật Ký #17
+LOC_ID_DIARY_103	Chắc ta phát điên mất rồi. Ta tình cờ bắt gặp cả một hội chợ ngay bên trong lâu đài này. Có đủ cả một gã hề buồn bã và mọi thứ luôn.
+LOC_ID_DIARY_104	Gã đó hơi bị khốn nạn. Nhưng chắc ở cái chốn này thì cũng chẳng thể kén cá chọn canh bạn bè được.
+LOC_ID_DIARY_105	Ta lại thấy đói nữa rồi. May mà ta đã thủ sẵn thêm đùi gà. Ta tìm thấy mấy thứ này trong một chiếc đèn chùm.
+LOC_ID_DIARY_106	Lâu đài này... Đôi lúc ta tự hỏi liệu tất cả chuyện này có phải chỉ là một trò đùa lớn hay không.
+LOC_ID_DIARY_107	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_108	Mục Nhật Ký #18
+LOC_ID_DIARY_109	Ta đã đánh bại quái thú của tòa tháp, và một lần nữa ta cảm nhận được phòng ngai vàng suy yếu đi đôi phần sức mạnh.
+LOC_ID_DIARY_11	Nhưng nếu ta tìm được phương thuốc chữa trị, mọi thứ sẽ thay đổi.
+LOC_ID_DIARY_110	Cảm giác phấn khích từ chiến thắng này thật khiến người ta say mê! Ta chưa từng thấy mình tự tin, mạnh mẽ, và... hợp nơi này đến thế. Chỉ một chút nữa thôi, ta sẽ giành được phần thưởng xứng đáng!
+LOC_ID_DIARY_111	Sắp rồi! Ta sẽ khiến phụ vương phải tự hào!
+LOC_ID_DIARY_112	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_113	Mục Nhật Ký #19
+LOC_ID_DIARY_114	Ta đã đứng ngoài cổng hầm ngục lâu hơn mức ta muốn thừa nhận.
+LOC_ID_DIARY_115	Lòng dũng cảm của ta rốt cuộc cũng bị bào mòn, bởi ta đã thoáng thấy lũ quái vật bên dưới, và chúng khiến mọi trận chiến trước đây của ta trở nên nực cười.
+LOC_ID_DIARY_116	Ta phải cứng rắn lên. Ta phải tập trung. Dưới đó ánh sáng quá ít ỏi, ta sợ rằng mình có thể đánh mất chính bản thân.
+LOC_ID_DIARY_117	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_118	Mục Nhật Ký #20
+LOC_ID_DIARY_119	Ta từng nghĩ mình hiểu bóng tối là gì, nhưng ở dưới hầm ngục này, bóng tối có tiếng nói.
+LOC_ID_DIARY_12	Kẻ chiến thắng sẽ giành được không gì khác ngoài ngai vàng khi người băng hà!
+LOC_ID_DIARY_120	Nó gọi mời ta qua những song sắt, và từ sau các khúc ngoặt. Nó chế nhạo ta.
+LOC_ID_DIARY_121	Bóng tối đặc quánh đến mức gần như chạm vào được, và lũ ác thú nơi đây coi nó như nhà. Chúng di chuyển thoăn thoắt qua các hành lang, và đáng sợ hơn bất cứ thứ gì ta từng giao chiến.
+LOC_ID_DIARY_122	Ta phải thận trọng và chọn trận chiến thật khôn ngoan. Hung hăng lúc này có thể khiến ta mất mạng.
+LOC_ID_DIARY_123	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_124	Mục Nhật Ký #21
+LOC_ID_DIARY_125	Ta làm được rồi! Ta đã đánh bại chúa tể của hầm ngục! Giờ chỉ còn bước vào phòng ngai vàng nữa thôi.
+LOC_ID_DIARY_126	Sau việc này, đức vua sẽ vinh danh lòng quả cảm của ta và công nhận ta là người kế vị ngai vàng chính thống!
+LOC_ID_DIARY_127	Chứ không phải lũ em vô danh của ta!
+LOC_ID_DIARY_128	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_129	Mục Nhật Ký #22
+LOC_ID_DIARY_13	Ngay khi ta đăng cơ, vợ con ta sẽ được dọn về lại hoàng cung. Trở về kinh thành, nơi chúng ta một lần nữa được đối đãi với sự tôn kính xứng đáng!
+LOC_ID_DIARY_130	Ta ngồi đây hoàn tất những chuẩn bị cuối cùng. Tất cả những gì ngăn cách ta với chủ nhân lâu đài này chỉ còn là cánh cửa vàng.
+LOC_ID_DIARY_131	Trong người ta có một nỗi bồn chồn không sao dập tắt nổi. Đây là sợ hãi, hay là hãi-khích đây? Ta chỉ biết rằng hành trình của mình cuối cùng cũng sắp đi đến hồi kết.
+LOC_ID_DIARY_132	Ta gần như đã quên mất vì sao ban đầu mình bước vào lâu đài này, nhưng giờ ta đã nhớ ra rồi.
+LOC_ID_DIARY_133	Ta đã vượt qua các em mình, ta sẽ cứu đức vua, và rời khỏi lâu đài này như một người đàn ông vĩ đại hơn lúc bước vào. Gia đình ta sẽ nhận được vinh dự mà họ hoàn toàn xứng đáng.
+LOC_ID_DIARY_134	Giờ thì, ta bước vào phòng ngai vàng.
+LOC_ID_DIARY_135	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_136	Mục Nhật Ký #23
+LOC_ID_DIARY_137	Ta chưa từng biết kho báu nào nằm trong lâu đài này. Ta chỉ biết rằng nó sẽ chữa lành cho đức vua.
+LOC_ID_DIARY_138	Ai mà ngờ được thứ đó lại chính là suối nguồn tươi trẻ cơ chứ?
+LOC_ID_DIARY_139	Ta đã tưởng sẽ có một con quái vật đón tiếp mình trên bục ngai; một địch thủ sở hữu sức mạnh không thể tưởng tượng nổi. Ta từng hình dung mình sẽ phải dốc toàn lực mới hạ nổi hắn.
+LOC_ID_DIARY_14	Chúng ta sẽ không còn phải chịu đựng những lời đàm tiếu và gièm pha ti tiện của lũ anh em họ nữa. Các công tước khác sẽ phải cúi đầu mỗi khi ta đi qua! Nhưng ta lại nghĩ hơi xa quá rồi.
+LOC_ID_DIARY_140	Nhưng khi bước vào lâu đài và trông thấy phụ vương ta - đức vua - đang ngồi trên bục ngai với chiếc cốc trên tay, ta biết mọi thứ đã chấm hết.
+LOC_ID_DIARY_141	Người sẽ chẳng bao giờ chết...
+LOC_ID_DIARY_142	...và ta sẽ chẳng bao giờ là người thừa kế.
+LOC_ID_DIARY_143	Không lời nào diễn tả nổi cảm xúc của ta lúc này.
+LOC_ID_DIARY_144	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_145	Mục Nhật Ký #24
+LOC_ID_DIARY_146	..............................
+LOC_ID_DIARY_147	....
+LOC_ID_DIARY_148	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_149	Mục Nhật Ký #25
+LOC_ID_DIARY_15	Ta phải giữ rõ mục tiêu hàng đầu: Chinh phục lâu đài. Tìm thuốc chữa. Nhận phần thưởng.
+LOC_ID_DIARY_150	Hôm nay đánh dấu phần còn lại của cõi vĩnh hằng.
+LOC_ID_DIARY_151	Ta chưa từng biết kho báu nào nằm trong lâu đài này. Chỉ biết nó sẽ chữa khỏi bệnh cho đức vua.
+LOC_ID_DIARY_152	... Ai mà ngờ được thứ đó lại là suối nguồn tươi trẻ? Một huyền thoại ban cho con người sự sống bất tử.
+LOC_ID_DIARY_153	Khi nhìn xuống thi thể của đức vua, ta nhận ra một điều không thể tránh khỏi: con cái sẽ luôn phải gánh chịu tội lỗi của người cha.
+LOC_ID_DIARY_154	Ta bước vào lâu đài này như một kiếm sĩ, một vị cứu tinh...
+LOC_ID_DIARY_155	Nhưng tất cả những gì ta còn lại chỉ là di sản của một kẻ bất hảo.
+LOC_ID_DIARY_156	Ta có thể cảm nhận được cơn giận của ngươi, nhưng hãy biết rằng không phải ta là kẻ đã đẩy gia đình ngươi vào cảnh lụi bại.
+LOC_ID_DIARY_157	Ngay khoảnh khắc đức vua đặt chân vào lâu đài này, quốc khố hoàng gia đã bị Charon vét sạch. Gia đình ta - và mọi gia đình khác - đều mất hết hy vọng về một cuộc sống tốt đẹp hơn.
+LOC_ID_DIARY_158	Và trong tâm trí mình, ta chỉ thấy trước cảnh tuyệt vọng và nghèo đói tàn phá khắp đất nước. Chẳng còn gì để ta quay trở về nữa.
+LOC_ID_DIARY_159	Gửi các con của ta, và con cháu muôn đời của các con, nơi đây ta ngồi, bất động, bất tử, và chờ đợi các ngươi.
+LOC_ID_DIARY_16	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_160	Johannes
+LOC_ID_DIARY_161	Cái quái gì thế này? Ngươi đang... chế giễu ta đấy à?!
+LOC_ID_DIARY_162	Sau khi vô số thế hệ tổ tiên ngươi hy sinh mạng sống để đưa ngươi tới được đây, bước cuối cùng để thực thi thứ công lý rỗng tuếch của chúng. Vậy mà ngươi tới đây để chế giễu ta sao?
+LOC_ID_DIARY_163	Được thôi, ta sẽ tha cho sự ngu dốt của ngươi. Hãy bắt đầu nào!
+LOC_ID_DIARY_164	Johannes
+LOC_ID_DIARY_165	Sao ngươi lại muốn giao chiến với ta? Đã có bao nhiêu con trai con gái bỏ mạng trong những nỗ lực báo thù thảm hại của các ngươi rồi?
+LOC_ID_DIARY_166	Chính đức vua mới là kẻ mang lại tai họa cho đất nước các ngươi, không phải ta!
+LOC_ID_DIARY_167	Ông ta đã lừa dối chúng ta. Ông ta nói mình bị trọng thương, nhưng thực chất chỉ có thời gian mới đe dọa được ông ta thôi!
+LOC_ID_DIARY_168	Ông ta đẩy con cái mình vào cảnh đấu đá lẫn nhau, hy sinh tất cả chỉ để thỏa mãn dục vọng ích kỷ của bản thân, và cuối cùng bỏ mặc chúng ta tay trắng trơ trọi.
+LOC_ID_DIARY_169	Thế nên ta đã chọn lối đi duy nhất còn lại cho mình. Ta từ bỏ quân vương lẫn quốc gia...
+LOC_ID_DIARY_17	Mục Nhật Ký #3
+LOC_ID_DIARY_170	Và chọn cho mình một gia đình mới!
+LOC_ID_DIARY_171	Johannes
+LOC_ID_DIARY_172	Ngươi nghĩ mình đã hạ sát được ta sao?
+LOC_ID_DIARY_173	Ta đã sống hơn một nghìn năm, và ta sẽ còn sống thêm mười nghìn năm nữa!
+LOC_ID_DIARY_174	Alexander... Khidr... Ponce De Leon...
+LOC_ID_DIARY_175	Ta không phải người hùng đầu tiên chạm tới suối nguồn...
+LOC_ID_DIARY_176	Nhưng ta sẽ là kẻ cuối cùng!
+LOC_ID_DIARY_177	Suối Nguồn Tươi Trẻ
+LOC_ID_DIARY_178	...
+LOC_ID_DIARY_179	Ngươi đã đánh bại ta... Nhưng với cái giá nào chứ?
+LOC_ID_DIARY_18	Ta đã nộp đủ lộ phí và bước vào chính điện lâu đài. Tên ác quỷ Charon kia đã vơ vét sạch sành sanh mọi thứ ta mang theo làm tiền công.
+LOC_ID_DIARY_180	Ta có thể đã giết đức vua, nhưng chỉ sau khi ông ta phản bội thần dân của mình.
+LOC_ID_DIARY_181	Hãy tự hỏi xem thứ công lý nào đã được thực thi?
+LOC_ID_DIARY_182	Suy cho cùng tất cả chúng ta đều mang chung một tội lỗi. Hãy nhìn lại tổ tiên ngươi - đó chính là cái giá của lòng trung thành mù quáng.
+LOC_ID_DIARY_183	...
+LOC_ID_DIARY_184	...
+LOC_ID_DIARY_185	Mặt trời...
+LOC_ID_DIARY_186	Ta đã quên mất cảm giác ấy ra sao rồi...
+LOC_ID_DIARY_19	Hắn thậm chí còn cuỗm sạch cả rương riêng của ta! Ta đã để lại vợ con mình tay trắng chẳng còn gì.
+LOC_ID_DIARY_2	Mục Nhật Ký #1
+LOC_ID_DIARY_20	Hắn bảo đó là cái giá cho bất kỳ ai dám liều mạng tiến vào chốn sâu thẳm của lâu đài. Hắn bảo thế là công bằng.
+LOC_ID_DIARY_21	Công bằng bởi lẽ trong tất cả những kẻ từng bước vào, chưa một ai trở ra. Nhưng ta sẽ thay đổi điều đó.
+LOC_ID_DIARY_22	Ta sẽ giành chiến thắng! Không có kiếm sĩ nào vĩ đại hơn ta, kể cả trong số anh chị em của ta.
+LOC_ID_DIARY_23	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_24	Mục Nhật Ký #4
+LOC_ID_DIARY_25	Mọi thứ về lâu đài này đều kỳ quặc. Ta chẳng thể nào xác định được phương hướng, cũng chẳng có mặt trời hay sao trời để dẫn lối.
+LOC_ID_DIARY_26	Ta liên tục phải quay ngược lại đường cũ, và phải tỉ mỉ vẽ bản đồ hành trình kẻo lại đi lòng vòng.
+LOC_ID_DIARY_27	Những tấm bản đồ ta lục được từ xác của các nhà thám hiểm khác đều sai lệch đến kinh ngạc. Gần như thể họ đang vẽ một tòa lâu đài hoàn toàn khác vậy!
+LOC_ID_DIARY_28	Phải chăng nơi này tác động lên tâm trí con người...
+LOC_ID_DIARY_29	Hay những phiến đá thực sự đang dịch chuyển dưới chân ta?
+LOC_ID_DIARY_3	Phản nghịch! Một tên sát thủ đã đả thương phụ vương ta, đức vua!
+LOC_ID_DIARY_30	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_31	Mục Nhật Ký #5
+LOC_ID_DIARY_32	Ta không thể thoát ra qua cổng chính, nhưng điều đó chẳng đáng bận tâm. Ta quyết tâm theo đuổi sứ mệnh này và sẽ không lùi bước!
+LOC_ID_DIARY_33	Cho đến giờ chẳng có tấm bản đồ nào ta tìm được khớp với bản đồ của riêng ta.
+LOC_ID_DIARY_34	Tuy nhiên khi đối chiếu tất cả lại với nhau, ta tin mình đã phát hiện ra một quy luật mơ hồ. Hình như khu rừng luôn nằm ở phía bên phải; tòa tháp thì ở bên trên...
+LOC_ID_DIARY_35	Còn bên dưới? Chà, hy vọng ta sẽ không phải tự mình khám phá.
+LOC_ID_DIARY_36	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_37	Mục Nhật Ký #6
+LOC_ID_DIARY_38	Ta chưa bao giờ ưa bóng tối. Ta thích đối đầu với kẻ địch trên một bãi đất trống quang đãng hơn.
+LOC_ID_DIARY_39	Nhưng giờ đây ta phải dấn thân qua những hành lang tử thần tối om này, một tay bọc giáp đưa ra dò đường, tay kia đặt sẵn trên chuôi kiếm. Chẳng thể biết thứ kinh hoàng nào đang rình rập sau mỗi khúc ngoặt.
+LOC_ID_DIARY_4	Để lập lại trật tự cho vương quốc, người đã phái ta cùng các em lên đường thực hiện sứ mệnh cứu người. Chúng ta sẽ cùng tiến vào khu rừng bị nguyền rủa và bước chân vào Lâu Đài Hamson.
+LOC_ID_DIARY_40	Ta là kiếm sĩ vĩ đại nhất khắp cõi, vậy mà ngay cả ta cũng gặp khó khăn trong việc kìm chân lũ quỷ này.
+LOC_ID_DIARY_41	Các em ta nên biết ơn vì ta đã lao đi trước bọn chúng. Với chúng đó lại là một điều may mắn. Chúng chẳng đủ bản lĩnh để sống sót trong những đại sảnh này đâu.
+LOC_ID_DIARY_42	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_43	Mục Nhật Ký #7
+LOC_ID_DIARY_44	Trời vẫn còn đêm. Sau mỗi khung cửa sổ vẫn là vầng trăng u sầu ấy nhìn chằm chằm vào, nhưng ta thề mình đã ở đây ít nhất trọn một ngày thức trắng rồi.
+LOC_ID_DIARY_45	Chắc hẳn là do kích thích tố. Ta chưa bao giờ cảm thấy mình mạnh mẽ đến thế, nhưng đồng thời cũng đầy thử thách như vậy. Cảm giác lao xuyên qua từng căn phòng, chém gục hết kẻ địch này đến kẻ địch khác thật sảng khoái.
+LOC_ID_DIARY_46	Theo một cách nào đó, kẻ thù trong lâu đài này có cảm giác như được thiết kế riêng cho ta. Rèn luyện ta, dẫn dắt ta, dõi theo ta.
+LOC_ID_DIARY_47	Nghe có vẻ điên rồ, nhưng nếu lâu đài này bằng cách nào đó có thể cảm nhận được những kẻ bên trong nó, ta e rằng nó cũng mang ác ý. Nếu suy đoán của ta là đúng, bố cục của những đại sảnh này có thể đều là một cái bẫy, từng bước dồn ta vào chỗ chết.
+LOC_ID_DIARY_48	Ta phải luôn cảnh giác.
+LOC_ID_DIARY_49	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_5	Tòa lâu đài bị nguyền rủa này đã đứng sừng sững bên bìa rừng từ thuở hồng hoang, nhưng lời đồn kể rằng bên trong nó cất giữ một báu vật có thể chữa bách bệnh.
+LOC_ID_DIARY_50	Mục Nhật Ký #8
+LOC_ID_DIARY_51	Từ số lượng nhà thám hiểm bỏ mạng mà ta đi ngang qua trong những đại sảnh này, ta rút ra được các kết luận sau:
+LOC_ID_DIARY_52	1: Nhiều kẻ không mang đủ lương thực theo người. Ta đoán lắm kẻ đã chết đói. Bản thân ta cũng sắp cạn kiệt và sẽ phải tìm thêm tiếp tế.
+LOC_ID_DIARY_53	2: Nhiều kẻ bị mất quần áo, điều đó lý giải cho lũ xác sống mặc quần.
+LOC_ID_DIARY_54	3: Chưa một ai tiến xa được bằng ta, vì hơn một giờ qua ta chẳng bắt gặp thêm cái xác nào nữa.
+LOC_ID_DIARY_55	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_56	Mục Nhật Ký #9
+LOC_ID_DIARY_57	Cánh cửa dẫn vào phòng ngai vàng khiến ta phát điên mất! Phía sau nó là sự cứu rỗi của đức vua và phần thưởng của ta, thế nhưng nó cứ đứng im lìm giữa tiền sảnh lâu đài, trêu ngươi ta.
+LOC_ID_DIARY_58	Ta đã thử đẩy nó, đá nó, hét "Vừng Ơi Mở Ra", nhưng chẳng ăn thua gì.
+LOC_ID_DIARY_59	Trên cánh cửa có chạm nổi các biểu tượng, và một trong số đó trông hệt như con quái thú ta từng né tránh sâu hơn trong lâu đài. Phải chăng có mối liên hệ nào đó?
+LOC_ID_DIARY_6	Đêm nay ta sẽ xuất phát sớm hơn các em trai em gái mình, lặng lẽ lên đường thực hiện sứ mệnh trong lúc chúng còn say giấc.
+LOC_ID_DIARY_60	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_61	Mục Nhật Ký #10
+LOC_ID_DIARY_62	Những phù hiệu trên cửa lâu đài chính là manh mối! Ta đã hạ gục con quái thú khổng lồ khớp với một trong các biểu tượng ấy, và ta cảm thấy thứ gì đó vừa dịch chuyển sau cánh cửa phòng ngai vàng.
+LOC_ID_DIARY_63	Như thể trong một giấc mơ, ta nhìn thấy một phù hiệu trên cánh cửa phát sáng trong tâm trí mình.
+LOC_ID_DIARY_64	Thật sự là một trải nghiệm xuất thần.
+LOC_ID_DIARY_65	Ít nhất ta biết mình đang đi đúng hướng. Nhưng ta phải đẩy nhanh tốc độ, bởi đức vua có thể không qua khỏi vết thương bất cứ lúc nào...
+LOC_ID_DIARY_66	Nhưng trước tiên ta phải nghỉ ngơi đã. Ngày mai, ta sẽ tiến vào Khu Rừng.
+LOC_ID_DIARY_67	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_68	Mục Nhật Ký #11
+LOC_ID_DIARY_69	Khu rừng này chẳng giống bất cứ nơi nào ta từng thấy. Nó vừa thanh bình vừa rùng rợn. Ta đứng trên thảm cỏ xanh mướt, nhưng ngay bên cạnh là một vực thẳm há rộng sâu hun hút, chực chờ nuốt chửng lấy ta.
+LOC_ID_DIARY_7	Thất bại trong sứ mệnh này sẽ là nỗi ô nhục cho thanh danh của ta.
+LOC_ID_DIARY_70	Ta vẫn chưa nghe thấy tiếng hồi âm nào từ hòn đá ta ném xuống lúc nãy. Chỉ một bước sẩy chân thôi là cú rơi của ta sẽ kéo dài bất tận. Nghĩ tới thôi đã thấy rùng mình.
+LOC_ID_DIARY_71	Một cõi tối tăm vĩnh hằng còn đáng sợ hơn bất kỳ con quái thú nào ta từng giao đấu. Nếu rơi xuống đó, thứ gì sẽ giết ta trước? Cơn đói, hay chính bàn tay ta?
+LOC_ID_DIARY_72	Nói thêm bên lề, giờ ta đang tận dụng khe nứt trong rừng làm nhà vệ sinh riêng. Không biết liệu ta có đang ị sang một chiều không gian khác không nữa...
+LOC_ID_DIARY_73	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_74	Mục Nhật Ký #12
+LOC_ID_DIARY_75	Ta đã tìm ra giải pháp cho cơn đói của mình. Khu rừng sở hữu nguồn nấm ngon lành vô tận.
+LOC_ID_DIARY_76	Và bên trong mấy cây nấm này lại chứa đầy đùi gà! Cả tiền vàng, lẫn những lọ nước lấp lánh nữa... Lúc nãy ta đập vỡ một thân cây thì có cả một túi tiền rơi ra.
+LOC_ID_DIARY_77	Đôi lúc ta thấy mình như phát điên rồi.
+LOC_ID_DIARY_78	... Với lại, mặt trăng bị làm sao thế? Nó TO KHỦNG KHIẾP!
+LOC_ID_DIARY_79	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_8	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_80	Mục Nhật Ký #13
+LOC_ID_DIARY_81	Ta đã hạ sát quái thú của khu rừng, và ta cảm thấy phòng ngai vàng lại suy yếu thêm một lần nữa.
+LOC_ID_DIARY_82	Đến giờ những phỏng đoán của ta đều đã chứng minh là đúng. Mỗi cánh của lâu đài đều giam giữ một quái thú canh gác riêng. Phải chăng nơi đây được thiết kế như một bài thử thách ý chí? Nếu vậy thì ta không thể thất bại, bởi càng dấn thân sâu hơn, ta lại càng trở nên gan dạ hơn!
+LOC_ID_DIARY_83	Ngày mai ta sẽ càn quét tòa tháp. Ta đang trên đà thắng lớn.
+LOC_ID_DIARY_84	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_85	Mục Nhật Ký #14
+LOC_ID_DIARY_86	Ta đã quét sạch lũ quỷ trong các căn phòng này một cách có hệ thống trên hành trình tiêu diệt kẻ canh gác tiếp theo, nhưng ta đang mất dần khái niệm về thời gian... và cả những thứ khác nữa...
+LOC_ID_DIARY_87	Khi bước vào tòa tháp, ta cảm thấy thời gian như ngừng trôi. Hay chẳng qua đó là do chứng chóng mặt? Ta chưa bao giờ ưa độ cao... hay là có nhỉ?
+LOC_ID_DIARY_88	Ta thấy càng lúc càng khó nhớ lại quá khứ của mình...
+LOC_ID_DIARY_89	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_9	Mục Nhật Ký #2
+LOC_ID_DIARY_90	Mục Nhật Ký #15
+LOC_ID_DIARY_91	Ta nhớ mình từng là một nhà thám hiểm lừng danh. Võ nghệ của ta vượt xa tất cả các em trai mình. Chuyện đó ta dám chắc. Trong khi bọn chúng vùi đầu cả ngày vào đống sách vở mọt giấy, thì ta đã rong ruổi bên ngoài chém giết sơn tặc và quái vật.
+LOC_ID_DIARY_92	Ta luôn thắc mắc vì sao phụ vương lại thiên vị bọn chúng hơn ta? Trong truyện cổ tích chẳng phải lúc nào cũng ngược lại hay sao?
+LOC_ID_DIARY_93	Vận may mỉm cười với kẻ táo bạo. Chứ không phải lũ trí thức nhạt nhẽo... Đại loại thế.
+LOC_ID_DIARY_94	Chà, ta rất muốn xem mấy đứa em trai xoay xở đấu trí kiểu gì khi lưỡi kiếm của ta kề ngay trước mặt chúng!
+LOC_ID_DIARY_95	Nhật Ký Hoàng Tử
+LOC_ID_DIARY_96	Mục Nhật Ký #16
+LOC_ID_DIARY_97	Nhỡ đâu nhiều năm đã trôi qua kể từ lúc ta đặt chân vào bức tường thành này thì sao? Đúng là ta đang ngày càng thành thạo hơn trong việc dọn dẹp quái vật, nhưng cảm giác như cả một kỷ nguyên đã trôi qua vậy.
+LOC_ID_DIARY_98	Ta thậm chí còn quên mất mặt mũi người thân của mình trông ra sao.
+LOC_ID_DIARY_99	Nhỡ bọn chúng tưởng ta đã thất bại thì sao? Nhỡ một trong mấy đứa em trai đã nẫng tay trên phương thuốc trước ta thì sao?
+LOC_ID_DIARY_ENTRY_SCREEN_1	Mục #
+LOC_ID_DONATIONBOX_TEXT_1	Quyên góp {0} vàng và cường hóa vĩnh viễn bóng ma của bạn cho trùm này?\nSố Lần Cường Hóa: {1}
+LOC_ID_DONATIONBOX_TEXT_2	Hòm quyên góp đã đầy ứ rồi. Bóng ma của bạn không thể cường hóa thêm được nữa. Cảm ơn vì tiền nhé bồ tèo.
+LOC_ID_DONATIONBOX_TEXT_3	Bạn không đủ tiền quyên góp. Hãy quay lại khi đã kiếm thêm vàng nhé.
+LOC_ID_DONATIONBOX_TEXT_4	Bóng ma của bạn đã trở nên mạnh mẽ hơn!
+LOC_ID_DONATIONBOX_TITLE_1	Hòm Quyên Góp
+LOC_ID_DUNGEON_NAME_1	Lâu Đài Hamson
+LOC_ID_DUNGEON_NAME_2	Hầm Ngục Bóng Tối
+LOC_ID_DUNGEON_NAME_3	Rừng Abkhazia
+LOC_ID_DUNGEON_NAME_4	Tháp Maya
+LOC_ID_ENCHANTRESS_SCREEN_1	Chọn một danh mục
+LOC_ID_ENCHANTRESS_SCREEN_10	Cần Cổ Ngữ
+LOC_ID_ENCHANTRESS_SCREEN_11	Thông Tin Mua Hàng
+LOC_ID_ENCHANTRESS_SCREEN_12	để mở khóa
+LOC_ID_ENCHANTRESS_SCREEN_12_NEW	{0} để mở khóa
+LOC_ID_ENCHANTRESS_SCREEN_13	Cổ Ngữ
+LOC_ID_ENCHANTRESS_SCREEN_2	để đóng bản đồ
+LOC_ID_ENCHANTRESS_SCREEN_3	để căn giữa vào người chơi
+LOC_ID_ENCHANTRESS_SCREEN_4	để di chuyển bản đồ
+LOC_ID_ENCHANTRESS_SCREEN_5	Hướng Dẫn
+LOC_ID_ENCHANTRESS_SCREEN_6	chọn/trang bị
+LOC_ID_ENCHANTRESS_SCREEN_6_NEW	[Input:0] chọn/trang bị
+LOC_ID_ENCHANTRESS_SCREEN_7	hủy/đóng menu
+LOC_ID_ENCHANTRESS_SCREEN_7_NEW	[Input:2] hủy/đóng menu
+LOC_ID_ENCHANTRESS_SCREEN_8	Phím mũi tên để điều hướng
+LOC_ID_ENCHANTRESS_SCREEN_9	để điều hướng
+LOC_ID_ENCHANTRESS_SCREEN_9_NEW	[Button:LeftStick] để điều hướng
+LOC_ID_ENDING_ROOM_OBJ_1	Đã Bị Hạ
+LOC_ID_ENDING_ROOM_OBJ_2	Nhấn
+LOC_ID_ENDING_ROOM_OBJ_2_NEW	Nhấn [Input:0] để thoát
+LOC_ID_ENDING_ROOM_OBJ_3	để thoát
+LOC_ID_ENEMY_NAME_1	Bộ Xương
+LOC_ID_ENEMY_NAME_10	Bầy Nhầy Bạo Chúa
+LOC_ID_ENEMY_NAME_100	Ông Nội Tia Sét
+LOC_ID_ENEMY_NAME_101	Lãnh Chúa Tia Sét, Vua Xứ Sparkatonia
+LOC_ID_ENEMY_NAME_102	Quái Rương
+LOC_ID_ENEMY_NAME_103	Quái Rương Dỏm
+LOC_ID_ENEMY_NAME_104	Quái Rương Nghiền Ngấu
+LOC_ID_ENEMY_NAME_105	Rương Của Quý
+LOC_ID_ENEMY_NAME_106	Barbatos
+LOC_ID_ENEMY_NAME_107	Stolas
+LOC_ID_ENEMY_NAME_108	Berith
+LOC_ID_ENEMY_NAME_109	Amon
+LOC_ID_ENEMY_NAME_11	Herodotus
+LOC_ID_ENEMY_NAME_110	Focalor
+LOC_ID_ENEMY_NAME_111	Halphas
+LOC_ID_ENEMY_NAME_112	Neo Khidr
+LOC_ID_ENEMY_NAME_113	Alexander Đệ Tứ
+LOC_ID_ENEMY_NAME_114	Astrodotus
+LOC_ID_ENEMY_NAME_115	Ponce de Freon
+LOC_ID_ENEMY_NAME_116	Anh Em Brohannes
+LOC_ID_ENEMY_NAME_117	Ụ Pháo Tường
+LOC_ID_ENEMY_NAME_118	Kẻ Gác Cổng
+LOC_ID_ENEMY_NAME_119	Kẻ Vô Tận
+LOC_ID_ENEMY_NAME_12	Chùy Xích Tor
+LOC_ID_ENEMY_NAME_120	Kẻ Bị Lãng Quên
+LOC_ID_ENEMY_NAME_121	Kẻ Bị Ruồng Bỏ
+LOC_ID_ENEMY_NAME_122	Vệ Binh Canh Gác
+LOC_ID_ENEMY_NAME_123	Kẻ Phản Bội
+LOC_ID_ENEMY_NAME_124	Suối Nguồn
+LOC_ID_ENEMY_NAME_125	Berith & Halphas
+LOC_ID_ENEMY_NAME_126	Barbatos & Amon
+LOC_ID_ENEMY_NAME_127	Stolas & Focalor
+LOC_ID_ENEMY_NAME_13	Chùy Xích Tex
+LOC_ID_ENEMY_NAME_14	Chùy Xích Tus
+LOC_ID_ENEMY_NAME_15	Pantheon
+LOC_ID_ENEMY_NAME_16	Thổ Sư
+LOC_ID_ENEMY_NAME_17	Trọng Lực Sư
+LOC_ID_ENEMY_NAME_18	Địa Thuật Sư
+LOC_ID_ENEMY_NAME_19	Hỏa Thuật Sĩ
+LOC_ID_ENEMY_NAME_2	Ngài Xương
+LOC_ID_ENEMY_NAME_20	Viêm Thuật Sĩ
+LOC_ID_ENEMY_NAME_21	Nhật Thuật Sĩ
+LOC_ID_ENEMY_NAME_22	Nhật Pháp Sư
+LOC_ID_ENEMY_NAME_23	Sương Thuật Sĩ
+LOC_ID_ENEMY_NAME_24	Băng Thuật Sĩ
+LOC_ID_ENEMY_NAME_25	Hàn Băng Thuật Sĩ
+LOC_ID_ENEMY_NAME_26	Nguyệt Pháp Sư
+LOC_ID_ENEMY_NAME_27	Trinh Sát
+LOC_ID_ENEMY_NAME_28	Đồng Tử
+LOC_ID_ENEMY_NAME_29	Tiên Tri
+LOC_ID_ENEMY_NAME_3	Xương Sườn
+LOC_ID_ENEMY_NAME_30	Khidr
+LOC_ID_ENEMY_NAME_31	Cuồng Nộ
+LOC_ID_ENEMY_NAME_32	Thịnh Nộ
+LOC_ID_ENEMY_NAME_33	Phẫn Nộ
+LOC_ID_ENEMY_NAME_34	Alexander
+LOC_ID_ENEMY_NAME_35	Vệ Binh Cao
+LOC_ID_ENEMY_NAME_36	Vệ Binh Khổng Lồ
+LOC_ID_ENEMY_NAME_37	Vệ Binh Thiết Tháp
+LOC_ID_ENEMY_NAME_38	Cảnh Vệ
+LOC_ID_ENEMY_NAME_39	Cầu Gai
+LOC_ID_ENEMY_NAME_4	Hiệp Sĩ Sa Đọa
+LOC_ID_ENEMY_NAME_40	Thiết Gai
+LOC_ID_ENEMY_NAME_41	Ma Gai
+LOC_ID_ENEMY_NAME_42	Gai Nhọn
+LOC_ID_ENEMY_NAME_43	Hiệp Sĩ Xám
+LOC_ID_ENEMY_NAME_44	Nam Tước Xám
+LOC_ID_ENEMY_NAME_45	Đấu Sĩ Xám
+LOC_ID_ENEMY_NAME_46	Quán Quân Xám
+LOC_ID_ENEMY_NAME_47	Sói Quỷ
+LOC_ID_ENEMY_NAME_48	Hung Lang
+LOC_ID_ENEMY_NAME_49	Ác Lang Florgen
+LOC_ID_ENEMY_NAME_5	Tiên Phong Sa Đọa
+LOC_ID_ENEMY_NAME_50	Sói Quỷ Zorg
+LOC_ID_ENEMY_NAME_51	Xác Sống
+LOC_ID_ENEMY_NAME_52	Xác Sống Xương Xẩu
+LOC_ID_ENEMY_NAME_53	Xác Thần Vishnu
+LOC_ID_ENEMY_NAME_54	ZOMG Xác Sống
+LOC_ID_ENEMY_NAME_55	Energon
+LOC_ID_ENEMY_NAME_56	Mastertron
+LOC_ID_ENEMY_NAME_57	Voltron
+LOC_ID_ENEMY_NAME_58	Prime
+LOC_ID_ENEMY_NAME_59	Tiểu Nhẫn Giả
+LOC_ID_ENEMY_NAME_6	Lãnh Chúa Sa Đọa
+LOC_ID_ENEMY_NAME_60	Nhẫn Pháp Sư
+LOC_ID_ENEMY_NAME_61	Thượng Nhẫn
+LOC_ID_ENEMY_NAME_62	Đại Nhẫn Giả
+LOC_ID_ENEMY_NAME_63	Chồi Non
+LOC_ID_ENEMY_NAME_64	Yêu Cây
+LOC_ID_ENEMY_NAME_65	Quái Hoa
+LOC_ID_ENEMY_NAME_66	Than Quỷ
+LOC_ID_ENEMY_NAME_67	Hỏa Tinh
+LOC_ID_ENEMY_NAME_68	Liệt Diễm Tinh
+LOC_ID_ENEMY_NAME_69	Ponce de Leon
+LOC_ID_ENEMY_NAME_7	Botis
+LOC_ID_ENEMY_NAME_70	Bẫy Gai
+LOC_ID_ENEMY_NAME_71	Cung Thủ
+LOC_ID_ENEMY_NAME_72	Xạ Thủ
+LOC_ID_ENEMY_NAME_73	Thiện Xạ
+LOC_ID_ENEMY_NAME_74	Thần Tiễn
+LOC_ID_ENEMY_NAME_75	Johannes
+LOC_ID_ENEMY_NAME_76	Suối Nguồn
+LOC_ID_ENEMY_NAME_77	Suối Nguồn Tươi Trẻ
+LOC_ID_ENEMY_NAME_78	Tranh Diệt Vong
+LOC_ID_ENEMY_NAME_79	Chân Dung Diệt Vong
+LOC_ID_ENEMY_NAME_8	Quái Nhầy
+LOC_ID_ENEMY_NAME_80	Phong Cảnh Diệt Vong
+LOC_ID_ENEMY_NAME_81	Sallos
+LOC_ID_ENEMY_NAME_82	Plinky
+LOC_ID_ENEMY_NAME_83	Planky
+LOC_ID_ENEMY_NAME_84	Plonky
+LOC_ID_ENEMY_NAME_85	Ploo
+LOC_ID_ENEMY_NAME_86	Kentucky
+LOC_ID_ENEMY_NAME_87	Chiên Giòn
+LOC_ID_ENEMY_NAME_88	Gà Rán
+LOC_ID_ENEMY_NAME_89	Ngon Tuyệt
+LOC_ID_ENEMY_NAME_9	Nhầy Tinh
+LOC_ID_ENEMY_NAME_90	Hộp Vệ Binh
+LOC_ID_ENEMY_NAME_91	Hộp Vệ Binh XL
+LOC_ID_ENEMY_NAME_92	Hộp Vệ Binh 2000
+LOC_ID_ENEMY_NAME_93	Hộp Vệ Binh Gigasaur
+LOC_ID_ENEMY_NAME_94	Ngựa Không Đầu
+LOC_ID_ENEMY_NAME_95	Hắc Chiến Mã
+LOC_ID_ENEMY_NAME_96	Ác Mộng Mã
+LOC_ID_ENEMY_NAME_97	Ngựa Pony Bé Nhỏ
+LOC_ID_ENEMY_NAME_98	Tia Lửa Nhỏ
+LOC_ID_ENEMY_NAME_99	Ngài Tia Lửa
+LOC_ID_EQUIPMENT_ABILITY2_1	Nhảy Bật
+LOC_ID_EQUIPMENT_ABILITY2_10	Nguyền Rủa
+LOC_ID_EQUIPMENT_ABILITY2_11	Ân Điển
+LOC_ID_EQUIPMENT_ABILITY2_12	Phí Kiến Trúc Sư
+LOC_ID_EQUIPMENT_ABILITY2_13	Thưởng NG+
+LOC_ID_EQUIPMENT_ABILITY2_2	Lướt Nhanh
+LOC_ID_EQUIPMENT_ABILITY2_3	Hút Máu
+LOC_ID_EQUIPMENT_ABILITY2_4	Phi Thiên
+LOC_ID_EQUIPMENT_ABILITY2_5	Hút Mana
+LOC_ID_EQUIPMENT_ABILITY2_6	Cân Bằng
+LOC_ID_EQUIPMENT_ABILITY2_7	Phản Đòn
+LOC_ID_EQUIPMENT_ABILITY2_8	Tiền Thưởng
+LOC_ID_EQUIPMENT_ABILITY2_9	Thần Tốc
+LOC_ID_EQUIPMENT_ABILITY_1	Nhảy Bật
+LOC_ID_EQUIPMENT_ABILITY_10	Nguyền Rủa
+LOC_ID_EQUIPMENT_ABILITY_11	Ân Điển
+LOC_ID_EQUIPMENT_ABILITY_12	Phí Kiến Trúc Sư
+LOC_ID_EQUIPMENT_ABILITY_13	Thưởng NG+
+LOC_ID_EQUIPMENT_ABILITY_2	Lướt Nhanh
+LOC_ID_EQUIPMENT_ABILITY_3	Hút Máu
+LOC_ID_EQUIPMENT_ABILITY_4	Phi Thiên
+LOC_ID_EQUIPMENT_ABILITY_5	Hút Mana
+LOC_ID_EQUIPMENT_ABILITY_6	Cân Bằng
+LOC_ID_EQUIPMENT_ABILITY_7	Phản Đòn
+LOC_ID_EQUIPMENT_ABILITY_8	Tiền Thưởng
+LOC_ID_EQUIPMENT_ABILITY_9	Thần Tốc
+LOC_ID_EQUIPMENT_BASE_1	Cận Vệ
+LOC_ID_EQUIPMENT_BASE_10	Đồ Sát
+LOC_ID_EQUIPMENT_BASE_11	Hiền Triết
+LOC_ID_EQUIPMENT_BASE_12	Huyết
+LOC_ID_EQUIPMENT_BASE_13	Trừng Phạt
+LOC_ID_EQUIPMENT_BASE_14	Thánh
+LOC_ID_EQUIPMENT_BASE_15	Hắc Ám
+LOC_ID_EQUIPMENT_BASE_2	Bạc
+LOC_ID_EQUIPMENT_BASE_3	Hộ Vệ
+LOC_ID_EQUIPMENT_BASE_4	Đế Vương
+LOC_ID_EQUIPMENT_BASE_5	Hoàng Gia
+LOC_ID_EQUIPMENT_BASE_6	Hiệp Sĩ
+LOC_ID_EQUIPMENT_BASE_7	Thợ Săn
+LOC_ID_EQUIPMENT_BASE_8	Thiên Không
+LOC_ID_EQUIPMENT_BASE_9	Rồng
+LOC_ID_EQUIPMENT_BASE_FORMAT	{1} {0}
+LOC_ID_EQUIPMENT_CAT2_1	Kiếm
+LOC_ID_EQUIPMENT_CAT2_2	Áo Choàng
+LOC_ID_EQUIPMENT_CAT2_3	Giáp Tay
+LOC_ID_EQUIPMENT_CAT2_4	Mũ
+LOC_ID_EQUIPMENT_CAT2_5	Giáp Ngực
+LOC_ID_EQUIPMENT_CAT2_6	Không
+LOC_ID_EQUIPMENT_CAT_1	Kiếm
+LOC_ID_EQUIPMENT_CAT_2	Áo Choàng
+LOC_ID_EQUIPMENT_CAT_3	Giáp Tay
+LOC_ID_EQUIPMENT_CAT_4	Mũ
+LOC_ID_EQUIPMENT_CAT_5	Giáp Ngực
+LOC_ID_EQUIPMENT_CAT_6	Không
+LOC_ID_EQUIPMENT_DESC_1	Cho phép bạn nhảy trên không. Nhiều cổ ngữ cộng dồn giúp nhảy nhiều lần.
+LOC_ID_EQUIPMENT_DESC_10	Kẻ địch mạnh hơn, nhưng phần thưởng lớn hơn. Nhiều cổ ngữ cộng dồn làm kẻ địch càng mạnh hơn.
+LOC_ID_EQUIPMENT_DESC_11	Kẻ địch tăng cấp chậm hơn, dễ đánh hơn nhưng ít thưởng hơn. Nhiều cổ ngữ cộng dồn làm chúng tăng cấp càng chậm.
+LOC_ID_EQUIPMENT_DESC_2	Cho phép lướt nhanh đoạn ngắn. Nhiều cổ ngữ cộng dồn giúp lướt nhiều lần.
+LOC_ID_EQUIPMENT_DESC_3	Hạ gục kẻ địch sẽ hút máu của chúng. Nhiều cổ ngữ cộng dồn giúp hút nhiều máu hơn.
+LOC_ID_EQUIPMENT_DESC_4	Cho phép bay lượn. Nhiều cổ ngữ cộng dồn giúp bay lâu hơn.
+LOC_ID_EQUIPMENT_DESC_5	Hút mana từ kẻ địch bị hạ gục. Nhiều cổ ngữ cộng dồn giúp hút nhiều mana hơn.
+LOC_ID_EQUIPMENT_DESC_6	Hạ gục kẻ địch hồi cả Máu lẫn Mana. Nhiều cổ ngữ cộng dồn giúp hút nhiều Máu/Mana hơn.
+LOC_ID_EQUIPMENT_DESC_7	Phản lại sát thương nhận từ kẻ địch. Nhiều cổ ngữ cộng dồn tăng lượng sát thương phản lại.
+LOC_ID_EQUIPMENT_DESC_8	Tăng lượng vàng nhận được từ tiền xu. Nhiều cổ ngữ cộng dồn giúp nhận thêm nhiều vàng.
+LOC_ID_EQUIPMENT_DESC_9	Tăng tốc độ di chuyển cơ bản. Nhiều cổ ngữ cộng dồn giúp bạn chạy nhanh hơn nữa.
+LOC_ID_EQUIPMENT_INST_1	Nhấn
+LOC_ID_EQUIPMENT_INST_10	Kẻ địch mạnh hơn.
+LOC_ID_EQUIPMENT_INST_11	Kẻ địch tăng cấp chậm hơn.
+LOC_ID_EQUIPMENT_INST_1_NEW	Nhấn [Input:10] khi đang ở trên không.
+LOC_ID_EQUIPMENT_INST_1b	khi đang ở trên không.
+LOC_ID_EQUIPMENT_INST_2	hoặc
+LOC_ID_EQUIPMENT_INST_2_NEW	[Input:14] hoặc [Input:15] để lướt.
+LOC_ID_EQUIPMENT_INST_2b	để lướt.
+LOC_ID_EQUIPMENT_INST_3	Hạ gục kẻ địch để hồi máu.
+LOC_ID_EQUIPMENT_INST_4	Nhấn
+LOC_ID_EQUIPMENT_INST_4_NEW	Nhấn [Input:10] khi đang ở trên không.
+LOC_ID_EQUIPMENT_INST_4b	khi đang ở trên không.
+LOC_ID_EQUIPMENT_INST_5	Hạ gục kẻ địch để hồi mana.
+LOC_ID_EQUIPMENT_INST_6	Hạ gục kẻ địch để hồi máu và mana.
+LOC_ID_EQUIPMENT_INST_7	Phản sát thương lại kẻ địch.
+LOC_ID_EQUIPMENT_INST_8	Tiền xu cho nhiều vàng hơn.
+LOC_ID_EQUIPMENT_INST_9	Di chuyển nhanh hơn.
+LOC_ID_EQUIPMENT_SEC_1	Tỉ Lệ Chí Mạng
+LOC_ID_EQUIPMENT_SEC_10	Lướt Trên Không
+LOC_ID_EQUIPMENT_SEC_11	Đỡ Đòn
+LOC_ID_EQUIPMENT_SEC_12	Lơ Lửng
+LOC_ID_EQUIPMENT_SEC_13	Chém được đạn bay
+LOC_ID_EQUIPMENT_SEC_14	Bay Lượn
+LOC_ID_EQUIPMENT_SEC_15	Tốc Độ Di Chuyển
+LOC_ID_EQUIPMENT_SEC_16	Không
+LOC_ID_EQUIPMENT_SEC_2	Sát Thương Chí Mạng
+LOC_ID_EQUIPMENT_SEC_3	Hút Máu
+LOC_ID_EQUIPMENT_SEC_4	Thưởng Vàng
+LOC_ID_EQUIPMENT_SEC_5	Hút Mana
+LOC_ID_EQUIPMENT_SEC_6	Thưởng XP
+LOC_ID_EQUIPMENT_SEC_7	Không Kích
+LOC_ID_EQUIPMENT_SEC_8	Nhảy Trên Không
+LOC_ID_EQUIPMENT_SEC_9	Phản Sát Thương
+LOC_ID_EQUIPMENT_SHORT_1	Nhảy trên không
+LOC_ID_EQUIPMENT_SHORT_10	Nhận 60% tổng vàng trong lâu đài.
+LOC_ID_EQUIPMENT_SHORT_11	Tiền thưởng tăng thêm
+LOC_ID_EQUIPMENT_SHORT_11_NEW	Tiền thưởng tăng thêm {0}%
+LOC_ID_EQUIPMENT_SHORT_12	Kẻ địch khởi đầu
+LOC_ID_EQUIPMENT_SHORT_12_NEW	Kẻ địch khởi đầu cao hơn {0} cấp
+LOC_ID_EQUIPMENT_SHORT_12b	cấp cao hơn
+LOC_ID_EQUIPMENT_SHORT_13	Kẻ địch tăng cấp
+LOC_ID_EQUIPMENT_SHORT_13_NEW_A	Kẻ địch tăng cấp chậm hơn {0} đơn vị
+LOC_ID_EQUIPMENT_SHORT_13_NEW_B	Kẻ địch tăng cấp chậm hơn {0} đơn vị
+LOC_ID_EQUIPMENT_SHORT_13b	đơn vị chậm hơn
+LOC_ID_EQUIPMENT_SHORT_13c	đơn vị chậm hơn
+LOC_ID_EQUIPMENT_SHORT_1_NEW_A	Nhảy trên không {0} lần
+LOC_ID_EQUIPMENT_SHORT_1_NEW_B	Nhảy trên không {0} lần
+LOC_ID_EQUIPMENT_SHORT_1b	lần
+LOC_ID_EQUIPMENT_SHORT_1c	lần
+LOC_ID_EQUIPMENT_SHORT_2	Lướt tối đa
+LOC_ID_EQUIPMENT_SHORT_2_NEW_A	Lướt tối đa {0} lần
+LOC_ID_EQUIPMENT_SHORT_2_NEW_B	Lướt tối đa {0} lần
+LOC_ID_EQUIPMENT_SHORT_2b	lần
+LOC_ID_EQUIPMENT_SHORT_2c	lần
+LOC_ID_EQUIPMENT_SHORT_3	Hồi lại
+LOC_ID_EQUIPMENT_SHORT_3_NEW	Hồi {0} Máu mỗi lần hạ địch
+LOC_ID_EQUIPMENT_SHORT_3b	máu mỗi khi hạ gục
+LOC_ID_EQUIPMENT_SHORT_4	Bay trong
+LOC_ID_EQUIPMENT_SHORT_4_NEW_A	Bay trong {0} giây
+LOC_ID_EQUIPMENT_SHORT_4_NEW_B	Bay trong {0} giây
+LOC_ID_EQUIPMENT_SHORT_4b	giây
+LOC_ID_EQUIPMENT_SHORT_4c	giây
+LOC_ID_EQUIPMENT_SHORT_5	Hồi lại
+LOC_ID_EQUIPMENT_SHORT_5_NEW	Hồi {0} Mana mỗi lần hạ địch
+LOC_ID_EQUIPMENT_SHORT_5b	mana mỗi khi hạ gục
+LOC_ID_EQUIPMENT_SHORT_6	Mana Máu
+LOC_ID_EQUIPMENT_SHORT_7	Phản
+LOC_ID_EQUIPMENT_SHORT_7_NEW	Phản {0}% sát thương khi bị đánh trúng
+LOC_ID_EQUIPMENT_SHORT_7b	% sát thương khi bị đánh trúng
+LOC_ID_EQUIPMENT_SHORT_8	Mỗi đồng vàng rơi ra
+LOC_ID_EQUIPMENT_SHORT_8_NEW	Mỗi đồng vàng có giá trị hơn {0}%
+LOC_ID_EQUIPMENT_SHORT_8b	% giá trị hơn
+LOC_ID_EQUIPMENT_SHORT_9	Di chuyển
+LOC_ID_EQUIPMENT_SHORT_9_NEW	Di chuyển nhanh hơn {0}%
+LOC_ID_EQUIPMENT_SHORT_9b	% nhanh hơn
+LOC_ID_EXIT_ROGUE_LEGACY_OPTIONS_1	Thoát Rogue Legacy
+LOC_ID_GAME_OVER_BOSS_SCREEN_1	Nhấn
+LOC_ID_GAME_OVER_BOSS_SCREEN_1_NEW	Nhấn [Input:0] để tiếp tục
+LOC_ID_GAME_OVER_BOSS_SCREEN_2	để tiếp tục
+LOC_ID_GAME_OVER_BOSS_SCREEN_3	Ánh mặt trời... Ta đã quên mất cảm giác ấy ra sao...
+LOC_ID_GAME_OVER_BOSS_SCREEN_4	Lời Trăn Trối
+LOC_ID_GAME_OVER_BOSS_SCREEN_5	đã bị hạ gục bởi
+LOC_ID_GAME_OVER_BOSS_SCREEN_5_NEW	{0} đã bị {1} hạ gục
+LOC_ID_GAME_OVER_SCREEN_1	Nhấn
+LOC_ID_GAME_OVER_SCREEN_1_NEW	Nhấn [Input:0] để tiếp tục
+LOC_ID_GAME_OVER_SCREEN_2	để tiếp tục
+LOC_ID_GAME_OVER_SCREEN_3	đã bị hạ gục bởi
+LOC_ID_GAME_OVER_SCREEN_3_NEW	{0} đã bị {1} hạ gục
+LOC_ID_GAME_OVER_SCREEN_4	đã bị hạ gục bởi
+LOC_ID_GAME_OVER_SCREEN_4_NEW	{0} đã bị {1} hạ gục
+LOC_ID_GAME_OVER_SCREEN_5	đã bỏ mạng vì một phát đạn
+LOC_ID_GAME_OVER_SCREEN_5_NEW	{0} đã bỏ mạng vì một phát đạn
+LOC_ID_GAME_OVER_SCREEN_6	trượt chân và bị chông đâm xuyên
+LOC_ID_GAME_OVER_SCREEN_6_NEW	{0} trượt chân và bị chông đâm xuyên
+LOC_ID_GAME_OVER_SCREEN_7	đã bị hạ gục
+LOC_ID_GAME_OVER_SCREEN_7_NEW	{0} đã bị hạ gục
+LOC_ID_GAME_OVER_SCREEN_8	Lời Trăn Trối
+LOC_ID_GAME_OVER_SCREEN_8_NEW	-Lời Trăn Trối của {0}
+LOC_ID_GET_ITEM_SCREEN_1	để tiếp tục
+LOC_ID_GET_ITEM_SCREEN_1_NEW	[Input:0] để tiếp tục
+LOC_ID_GET_ITEM_SCREEN_2	Tăng Máu
+LOC_ID_GET_ITEM_SCREEN_3	Tăng Mana
+LOC_ID_GET_ITEM_SCREEN_4	Tăng Sức Mạnh
+LOC_ID_GET_ITEM_SCREEN_5	Tăng Sát Thương Phép
+LOC_ID_GET_ITEM_SCREEN_6	Tăng Giáp
+LOC_ID_GET_ITEM_SCREEN_7	Tăng Tải Trọng Tối Đa
+LOC_ID_GET_ITEM_SCREEN_8	Đã hoàn thành Huy Chương!
+LOC_ID_GET_ITEM_SCREEN_9	Bạn đã thu thập một mảnh Huy Chương!
+LOC_ID_HINT_1	Rừng Abkhazia luôn nằm ở phía bên phải Lâu Đài.
+LOC_ID_HINT_10	Cổ ngữ Phi Thiên cho phép bạn bay khi nhấn
+LOC_ID_HINT_10_NEW	Cổ ngữ Phi Thiên cho phép bạn bay khi nhấn [Input:10] lúc đang ở trên không.
+LOC_ID_HINT_10b	khi đang ở trên không.
+LOC_ID_HINT_11	Cổ ngữ Hút Máu và Hút Mana cực kỳ mạnh khi được cộng dồn.
+LOC_ID_HINT_12	Thành thạo các cổ ngữ di chuyển sẽ khiến bạn trở nên bá đạo.
+LOC_ID_HINT_13	Nhớ mở rộng dinh thự của bạn. Biết đâu lại hé lộ thêm nhiều kỹ năng mới đấy.
+LOC_ID_HINT_14	Mọi lớp nhân vật đều có thể nâng cấp để mở khóa kỹ năng đặc trưng riêng.
+LOC_ID_HINT_15	Kỹ năng riêng đã mở khóa có thể kích hoạt bằng
+LOC_ID_HINT_15_NEW	Kỹ năng riêng đã mở khóa có thể kích hoạt bằng [Input:13]
+LOC_ID_HINT_16	Hãy nâng cấp lớp nhân vật sớm để sở hữu những kỹ năng mạnh mẽ.
+LOC_ID_HINT_17	Nếu gặp khó khăn ở một căn phòng, hãy xem thử có thể đi vòng qua nó không.
+LOC_ID_HINT_18	Mua trang bị là cách nhanh nhất để tăng chỉ số của bạn.
+LOC_ID_HINT_19	Mua trang bị vừa rẻ hơn vừa linh hoạt hơn so với việc nâng chỉ số cơ bản.
+LOC_ID_HINT_2	Tháp Maya luôn nằm ở phía trên Lâu Đài.
+LOC_ID_HINT_20	Đáng lẽ bạn nên chọn đứa con kia.
+LOC_ID_HINT_21	Cổ ngữ rất mạnh. Hãy trang bị cổ ngữ ở chỗ Pháp Sư Phù Phép, và đừng quên dùng chúng đấy!
+LOC_ID_HINT_22	Hãy tìm hiểu kỹ đặc tính của từng phép thuật để phát huy tối đa sức mạnh.
+LOC_ID_HINT_23	Hãy canh đánh trúng kẻ địch gần đỉnh quỹ đạo của chiếc rìu để gây sát thương nhiều lần.
+LOC_ID_HINT_24	Đừng vội nhặt lại các quả cầu Hợp Lưu sau khi thi triển để tối đa hóa sát thương.
+LOC_ID_HINT_25	Hãy né luân xa lúc nó bay ngược về để gây được nhiều sát thương nhất.
+LOC_ID_HINT_26	Thà tốn mana để diệt địch còn hơn chịu sát thương oan.
+LOC_ID_HINT_27	Nắm bắt dấu hiệu ra đòn của kẻ địch là chìa khóa để sống sót trong lâu đài.
+LOC_ID_HINT_28	Bẫy chông kiểm tra nhịp tim để phân biệt kẻ sống với người chết.
+LOC_ID_HINT_29	Nhấn
+LOC_ID_HINT_29_NEW	Nhấn [Input:9] để mở bản đồ.
+LOC_ID_HINT_29b	để mở bản đồ.
+LOC_ID_HINT_3	Hầm Ngục Bóng Tối luôn nằm ở phía dưới Lâu Đài.
+LOC_ID_HINT_30	Rương Tiên chứa toàn bộ cổ ngữ trong game. Cổ ngữ sẽ giúp ích cho bạn rất nhiều đấy.
+LOC_ID_HINT_31	Nếu bạn lỡ hỏng thử thách phòng Rương Tiên, Kiến Trúc Sư có thể cho bạn cơ hội thứ hai.
+LOC_ID_HINT_32	Kiến Trúc Sư thu phí khá chát đối với những ai dùng dịch vụ của ông ta.
+LOC_ID_HINT_33	Trùm sẽ rơi ra rất nhiều vàng khi bị tiêu diệt.
+LOC_ID_HINT_34	Hãy chôn ta cùng đống tiền của ta.
+LOC_ID_HINT_35	Nếu bạn thấy quá khó, hãy thử trang bị cổ ngữ Ân Điển.
+LOC_ID_HINT_36	Trong phần cài đặt, bạn có thể bật Rơi Nhanh để chém xuống và tụt xuống bằng
+LOC_ID_HINT_36_NEW	Trong phần cài đặt, bạn có thể bật Rơi Nhanh để chém xuống và tụt xuống bằng [Input:18]
+LOC_ID_HINT_37	Kiến Trúc Sư rất hữu ích để luyện tập đánh trùm.
+LOC_ID_HINT_38	Hàng trang bị thứ ba thường đi kèm đánh đổi lớn. Hãy cẩn thận.
+LOC_ID_HINT_39	Một số cổ ngữ đặc biệt hiệu quả khi đối đầu với những con trùm nhất định.
+LOC_ID_HINT_4	Nếu bạn gặp khó khăn với một con trùm, hãy thử đổi sang các cổ ngữ khác.
+LOC_ID_HINT_40	Bạn nên luyện tập đánh trùm thông qua Kiến Trúc Sư.
+LOC_ID_HINT_41	Máu là một chỉ số cực kỳ quan trọng cần nâng.
+LOC_ID_HINT_42	Cổ ngữ Phản Đòn có thể gây sát thương lên cả những vật thể bất khả xâm phạm.
+LOC_ID_HINT_43	Kỹ năng riêng của lớp nhân vật rất mạnh nếu dùng đúng cách.
+LOC_ID_HINT_44	Một số lớp nhân vật có lợi thế hơn trước những con trùm nhất định.
+LOC_ID_HINT_5	Cổ ngữ Nhảy Bật cho phép bạn nhảy trên không bằng
+LOC_ID_HINT_5_NEW	Cổ ngữ Nhảy Bật cho phép bạn nhảy trên không bằng [Input:10]
+LOC_ID_HINT_6	Cổ ngữ Lướt Nhanh cho phép bạn lướt bằng [Input:PLAYER_DASHLEFT] hoặc [Input:PLAYER_DASHRIGHT]
+LOC_ID_HINT_6b	hoặc
+LOC_ID_HINT_7	Mỗi lớp nhân vật đều có ưu và nhược điểm. Hãy điều chỉnh lối chơi cho phù hợp.
+LOC_ID_HINT_8	Khám phá và tìm rương báu là cách tốt nhất để kiếm vàng.
+LOC_ID_HINT_9	Khu vực càng khó, phần thưởng càng hậu hĩnh.
+LOC_ID_INTRO_ROOM_OBJ_1	Bổn phận của ta là với gia tộc...
+LOC_ID_INTRO_ROOM_OBJ_2	Nhưng ta chỉ trung thành với chính bản thân mình.
+LOC_ID_ITEM_DROP_OBJ_1	vàng
+LOC_ID_ITEM_DROP_OBJ_2	máu đã hồi
+LOC_ID_ITEM_DROP_OBJ_3	mana đã hồi
+LOC_ID_ITEM_DROP_OBJ_4	Tăng Giáp
+LOC_ID_ITEM_DROP_OBJ_5	Tăng Máu Tối Đa
+LOC_ID_ITEM_DROP_OBJ_6	Tăng Mana Tối Đa
+LOC_ID_ITEM_DROP_OBJ_7	Tăng Tấn Công
+LOC_ID_ITEM_DROP_OBJ_8	Tăng Ma Thuật
+LOC_ID_ITEM_DROP_OBJ_9	Tăng Tải Trọng
+LOC_ID_JUKEBOX_BONUS_ROOM_1	Đang Phát
+LOC_ID_LEVEL_SCREEN_1	Đang Tiến Vào
+LOC_ID_LEVEL_SCREEN_2	Nhiệm Vụ Rương Tiên:
+LOC_ID_LEVEL_SCREEN_3	Đến chỗ rương trong 15 giây:
+LOC_ID_LEVEL_SCREEN_4	Thời Gian Còn Lại:
+LOC_ID_LEVEL_SCREEN_5	Hoàn Thành Nhiệm Vụ!
+LOC_ID_LEVEL_SCREEN_6	Nhiệm Vụ Thất Bại
+LOC_ID_LINEAGE_OBJ_1	Không Có Đặc Tính
+LOC_ID_LINEAGE_OBJ_10	Anh Hùng
+LOC_ID_LINEAGE_OBJ_10_NEW	{0} Anh Hùng
+LOC_ID_LINEAGE_OBJ_11	Thần Thánh
+LOC_ID_LINEAGE_OBJ_11_NEW	{0} Thần Thánh
+LOC_ID_LINEAGE_OBJ_12	Ngài
+LOC_ID_LINEAGE_OBJ_12_NEW	Ngài {0} {1}
+LOC_ID_LINEAGE_OBJ_13	Ngài Anh Hùng
+LOC_ID_LINEAGE_OBJ_14	Nữ Tước
+LOC_ID_LINEAGE_OBJ_14_NEW	Nữ Tước {0} {1}
+LOC_ID_LINEAGE_OBJ_15	Nữ Anh Hùng
+LOC_ID_LINEAGE_OBJ_2_FEMALE	vị
+LOC_ID_LINEAGE_OBJ_2_MALE	vị
+LOC_ID_LINEAGE_OBJ_3	Huyền Thoại
+LOC_ID_LINEAGE_OBJ_3_NEW	{0} Huyền Thoại
+LOC_ID_LINEAGE_OBJ_4	Vô Dụng
+LOC_ID_LINEAGE_OBJ_4_NEW	{0} Vô Dụng
+LOC_ID_LINEAGE_OBJ_5	Yếu Ớt
+LOC_ID_LINEAGE_OBJ_5_NEW	{0} Yếu Ớt
+LOC_ID_LINEAGE_OBJ_6	Kiên Định
+LOC_ID_LINEAGE_OBJ_6_NEW	{0} Kiên Định
+LOC_ID_LINEAGE_OBJ_7	Cường Tráng
+LOC_ID_LINEAGE_OBJ_7_NEW	{0} Cường Tráng
+LOC_ID_LINEAGE_OBJ_8	Hào Hiệp
+LOC_ID_LINEAGE_OBJ_8_NEW	{0} Hào Hiệp
+LOC_ID_LINEAGE_OBJ_9	Anh Dũng
+LOC_ID_LINEAGE_OBJ_9_NEW	{0} Anh Dũng
+LOC_ID_LINEAGE_SCREEN_1	để chọn con
+LOC_ID_LINEAGE_SCREEN_1_NEW	[Input:0] để chọn con
+LOC_ID_LINEAGE_SCREEN_2	để xem gia phả
+LOC_ID_LINEAGE_SCREEN_2_NEW	[Button:LeftStick] để xem gia phả
+LOC_ID_LINEAGE_SCREEN_3	Phím mũi tên để xem gia phả
+LOC_ID_LINEAGE_SCREEN_4	để đổi lứa con một lần
+LOC_ID_LINEAGE_SCREEN_4_NEW	[Input:9] để đổi lứa con một lần
+LOC_ID_LINEAGE_SCREEN_5	Lớp
+LOC_ID_LINEAGE_SCREEN_6	Đặc Tính
+LOC_ID_LINEAGE_SCREEN_7	Đặc Tính – Không
+LOC_ID_LINEAGE_SCREEN_8	Phép Thuật
+LOC_ID_LOADING_SCREEN_1	Đang Xây Dựng
+LOC_ID_LOADING_SCREEN_2	Đang Hói Đầu
+LOC_ID_LOADING_SCREEN_3	Đang Hoài Niệm
+LOC_ID_LOADING_SCREEN_4	Đang Kết Nối
+LOC_ID_MAP_SCREEN_1	để đóng bản đồ
+LOC_ID_MAP_SCREEN_10	Rương đã mở
+LOC_ID_MAP_SCREEN_11	Cổng Dịch Chuyển
+LOC_ID_MAP_SCREEN_12	Phòng Thưởng
+LOC_ID_MAP_SCREEN_1_NEW	[Input:9] để đóng bản đồ
+LOC_ID_MAP_SCREEN_2	để căn giữa nhân vật
+LOC_ID_MAP_SCREEN_2_NEW	[Input:0] để căn giữa nhân vật
+LOC_ID_MAP_SCREEN_3	Dùng phím mũi tên để di chuyển bản đồ
+LOC_ID_MAP_SCREEN_4	để di chuyển bản đồ
+LOC_ID_MAP_SCREEN_4_NEW	[Button:LeftStick] để di chuyển bản đồ
+LOC_ID_MAP_SCREEN_5	Chú Giải
+LOC_ID_MAP_SCREEN_6	Vị trí của bạn
+LOC_ID_MAP_SCREEN_7	Vị trí Trùm
+LOC_ID_MAP_SCREEN_8	Rương chưa mở
+LOC_ID_MAP_SCREEN_9	Rương Tiên
+LOC_ID_MUSICVOL_OPTIONS_1	Âm Lượng Nhạc
+LOC_ID_OPTIONS_LANGUAGE_CHINESE	Tiếng Trung
+LOC_ID_OPTIONS_LANGUAGE_ENGLISH	Tiếng Anh
+LOC_ID_OPTIONS_LANGUAGE_FRENCH	Tiếng Pháp
+LOC_ID_OPTIONS_LANGUAGE_GERMAN	Tiếng Đức
+LOC_ID_OPTIONS_LANGUAGE_POLISH	Tiếng Ba Lan
+LOC_ID_OPTIONS_LANGUAGE_PORTUGUESE	Tiếng Bồ Đào Nha (Brazil)
+LOC_ID_OPTIONS_LANGUAGE_RUSSIAN	Tiếng Nga
+LOC_ID_OPTIONS_LANGUAGE_SPANISH	Tiếng Tây Ban Nha
+LOC_ID_OPTIONS_LANGUAGE_TITLE	Ngôn Ngữ
+LOC_ID_OPTIONS_SCREEN_1	*Rơi Nhanh cho phép bạn tụt qua mép sàn và chém xuống khi \ntrên không bằng cách nhấn nút XUỐNG
+LOC_ID_OPTIONS_SCREEN_10	Độ Phân Giải
+LOC_ID_OPTIONS_SCREEN_11	Toàn Màn Hình
+LOC_ID_OPTIONS_SCREEN_12	Giảm Chất Lượng Shader
+LOC_ID_OPTIONS_SCREEN_13	Dùng Tay Cầm Dinput
+LOC_ID_OPTIONS_SCREEN_14	Bật Steam Cloud
+LOC_ID_OPTIONS_SCREEN_2	để duyệt tùy chọn
+LOC_ID_OPTIONS_SCREEN_2_NEW	[Button:LeftStick] để duyệt tùy chọn
+LOC_ID_OPTIONS_SCREEN_3	Phím mũi tên để duyệt tùy chọn
+LOC_ID_OPTIONS_SCREEN_4	để chọn mục
+LOC_ID_OPTIONS_SCREEN_4_NEW	[Input:0] để chọn mục
+LOC_ID_OPTIONS_SCREEN_5	để thoát tùy chọn
+LOC_ID_OPTIONS_SCREEN_5_NEW	[Input:2] để thoát tùy chọn
+LOC_ID_OPTIONS_SCREEN_6	Kích thước màn hình
+LOC_ID_OPTIONS_SCREEN_7	Trợ giúp
+LOC_ID_OPTIONS_SCREEN_8	*Cần khởi động lại trò chơi để thay đổi này có hiệu lực.
+LOC_ID_OPTIONS_SCREEN_9	*Cần bật hỗ trợ đám mây trên nền tảng Steam thì\ntính năng này mới hoạt động.
+LOC_ID_PAUSE_SCREEN_1	Lớp: 
+LOC_ID_PAUSE_SCREEN_2	Sức Mạnh: 
+LOC_ID_PAUSE_SCREEN_3	Ma Thuật: 
+LOC_ID_PAUSE_SCREEN_4	Giáp: 
+LOC_ID_PAUSE_SCREEN_5	Cấp: 
+LOC_ID_PAUSE_SCREEN_6	Máu: 
+LOC_ID_PAUSE_SCREEN_7	Tay cầm không dây Xbox One đã mất kết nối. Vui lòng kết nối lại.
+LOC_ID_PAUSE_SCREEN_8	?????
+LOC_ID_PLAYER_OBJ_1	vàng
+LOC_ID_PLAYER_OBJ_2	MP tối đa
+LOC_ID_PLAYER_OBJ_3	Máu tối đa
+LOC_ID_PLAYER_OBJ_4	MP tối đa đã chuyển hết. Cần cấp cao hơn.
+LOC_ID_PORTRAIT_TEXT_NEW_1	Full Metal Furies\nThời gian phát triển: 4 năm.\nNgày phát hành: 17 tháng 1, 2018
+LOC_ID_PORTRAIT_TEXT_NEW_2	Full Metal Furies đến từ tương lai! Đây là tựa game kế tiếp sau Rogue Legacy, và là trò chơi thứ mười chúng tôi từng làm. 
+LOC_ID_PORTRAIT_TEXT_NEW_3	 Sau RL, chúng tôi tự hứa sẽ không bao giờ làm game mà không lên kế hoạch nữa. Chúng tôi đã nói dối. Đáng nguyền rủa thay bản thân trong quá khứ! 
+LOC_ID_PORTRAIT_TEXT_NEW_4	Tựa game này cuối cùng trở thành một trong những dự án tham vọng nhất của chúng tôi, là sự pha trộn giữa game đánh đấm/chơi mạng/giải đố siêu cấp/ý tưởng disco tuổi mới lớn, càng chơi lâu càng lật ngược mọi định kiến truyền thống về thể loại đánh đấm. 
+LOC_ID_PORTRAIT_TEXT_NEW_5	Với 4 năm, FMF là trò chơi mất nhiều thời gian phát triển nhất của chúng tôi, và đáng buồn thay cũng mang lại doanh thu thuộc hàng thấp nhất trong các game của chúng tôi. (Trừ mấy game iOS làm âm tiền ra, đáng nguyền rủa thay bản thân trong quá khứ!) 
+LOC_ID_PORTRAIT_TEXT_NEW_6	Nhưng chúng tôi vẫn vô cùng tự hào về những gì mình tạo ra, và càng tự hào hơn về NHỮNG NGƯỜI BẠN ĐÃ ĐỒNG HÀNH TRÊN CHẶNG ĐƯỜNG NÀY. ÔIIIIIIIII!!! 
+LOC_ID_PRESENCE_1	Đang chọn người kế vị.
+LOC_ID_PRESENCE_10	đang xì hơi.
+LOC_ID_PRESENCE_11	Đang bị hói.
+LOC_ID_PRESENCE_2	Đang khám phá Lâu Đài
+LOC_ID_PRESENCE_3	Đang khám phá Tòa Tháp
+LOC_ID_PRESENCE_4	Đang khám phá Khu Rừng
+LOC_ID_PRESENCE_5	Đang khám phá Hầm Ngục
+LOC_ID_PRESENCE_6	Đang chiến đấu với [x]
+LOC_ID_PRESENCE_7	Đang trong trận chiến cuối đầy kịch tính
+LOC_ID_PRESENCE_8	Đang xem kết thúc.
+LOC_ID_PRESENCE_9	Đang sợ gà.
+LOC_ID_PROFILE_CARD_SCREEN_1	Máu
+LOC_ID_PROFILE_CARD_SCREEN_10	Phù Phép
+LOC_ID_PROFILE_CARD_SCREEN_11	để thoát
+LOC_ID_PROFILE_CARD_SCREEN_11_NEW	[Input:2] để thoát
+LOC_ID_PROFILE_CARD_SCREEN_12	Cấp
+LOC_ID_PROFILE_CARD_SCREEN_2	Mana
+LOC_ID_PROFILE_CARD_SCREEN_3	Giáp
+LOC_ID_PROFILE_CARD_SCREEN_4	Trọng Lượng
+LOC_ID_PROFILE_CARD_SCREEN_5	Sức Mạnh
+LOC_ID_PROFILE_CARD_SCREEN_6	Trí Tuệ
+LOC_ID_PROFILE_CARD_SCREEN_7	Tỉ Lệ Chí Mạng
+LOC_ID_PROFILE_CARD_SCREEN_8	Sát Thương Chí Mạng
+LOC_ID_PROFILE_CARD_SCREEN_9	Trang Bị
+LOC_ID_PROFILE_DESC_1	100% chỉ số cơ bản.
+LOC_ID_PROFILE_DESC_10	ĐẶC BIỆT: Tiếng Hét Man Di.\nMáu cực lớn. Sức Mạnh và MP thấp.
+LOC_ID_PROFILE_DESC_11	Sức Mạnh cực lớn, nhưng không thể đánh chí mạng.
+LOC_ID_PROFILE_DESC_11_NEW	Sức Mạnh cực lớn, nhưng không thể đánh chí mạng.\n+{0}% Tốc độ chạy. Máu và MP thấp.
+LOC_ID_PROFILE_DESC_11b	% Tốc độ chạy. Máu và MP thấp.
+LOC_ID_PROFILE_DESC_12	ĐẶC BIỆT: Thuật Thế Thân.\nSức Mạnh cực lớn, nhưng không thể đánh chí mạng.
+LOC_ID_PROFILE_DESC_12_NEW	ĐẶC BIỆT: Thuật Thế Thân.\nSức Mạnh cực lớn, nhưng không thể đánh chí mạng.\n+{0}% Tốc độ chạy. Máu và MP thấp.
+LOC_ID_PROFILE_DESC_12b	% Tốc độ chạy. Máu và MP thấp.
+LOC_ID_PROFILE_DESC_13	% sát thương gây ra được chuyển thành mana.\nSức Mạnh, Máu và MP thấp.
+LOC_ID_PROFILE_DESC_13_NEW	{0}% sát thương gây ra được chuyển thành mana.\nSức Mạnh, Máu và MP thấp.
+LOC_ID_PROFILE_DESC_14	ĐẶC BIỆT: Phép Cường Hóa.
+LOC_ID_PROFILE_DESC_14_NEW	ĐẶC BIỆT: Phép Cường Hóa.\n{0}% sát thương gây ra được chuyển thành mana.\nSức Mạnh, Máu và MP thấp.
+LOC_ID_PROFILE_DESC_14b	% sát thương gây ra được chuyển thành mana.\nSức Mạnh, Máu và MP thấp.
+LOC_ID_PROFILE_DESC_15	Hạ gục kẻ địch chuyển thành Máu tối đa.\nSức Mạnh, Máu và MP rất thấp. Trí Tuệ cao.
+LOC_ID_PROFILE_DESC_16	ĐẶC BIỆT: Chuyển Đổi Máu.\nHạ gục kẻ địch chuyển thành Máu tối đa.\nSức Mạnh, Máu và MP rất thấp. Trí Tuệ cao.
+LOC_ID_PROFILE_DESC_17	Bạn là người-rồng
+LOC_ID_PROFILE_DESC_18	?????
+LOC_ID_PROFILE_DESC_2	ĐẶC BIỆT: Khiên Hộ Vệ.\n100% chỉ số cơ bản.
+LOC_ID_PROFILE_DESC_3	% Tỉ lệ chí mạng
+LOC_ID_PROFILE_DESC_3_NEW	+{0}% Tỉ lệ chí mạng, +{1}% Sát thương chí mạng.\nMáu, MP và Sức Mạnh thấp.
+LOC_ID_PROFILE_DESC_3b	% Sát thương chí mạng.\nMáu, MP và Sức Mạnh thấp.
+LOC_ID_PROFILE_DESC_4	ĐẶC BIỆT: Hóa Sương Mù
+LOC_ID_PROFILE_DESC_4_NEW	ĐẶC BIỆT: Hóa Sương Mù\n+{0}% Tỉ lệ chí mạng, +{1}% Sát thương chí mạng.\nMáu, MP và Sức Mạnh thấp.
+LOC_ID_PROFILE_DESC_4b	% Tỉ lệ chí mạng
+LOC_ID_PROFILE_DESC_4c	% Sát thương chí mạng.\nMáu, MP và Sức Mạnh thấp.
+LOC_ID_PROFILE_DESC_5	% Lượng vàng nhặt được.\nRất yếu ở mọi chỉ số khác.
+LOC_ID_PROFILE_DESC_5_NEW	+{0}% Lượng vàng nhặt được.\nRất yếu ở mọi chỉ số khác.
+LOC_ID_PROFILE_DESC_6	ĐẶC BIỆT: Đèn Đội Đầu Bình Thường.
+LOC_ID_PROFILE_DESC_6_NEW	ĐẶC BIỆT: Đèn Đội Đầu Bình Thường.\n+{0}% Lượng vàng nhặt được.\nRất yếu ở mọi chỉ số khác.
+LOC_ID_PROFILE_DESC_6b	% Lượng vàng nhặt được.\nRất yếu ở mọi chỉ số khác.
+LOC_ID_PROFILE_DESC_7	Mỗi mạng hạ gục cho bạn
+LOC_ID_PROFILE_DESC_7_NEW	Mỗi mạng hạ gục cho bạn {0} mana.\nSức Mạnh và Máu thấp. Trí Tuệ và MP cao.
+LOC_ID_PROFILE_DESC_7b	mana.\nSức Mạnh và Máu thấp. Trí Tuệ và MP cao.
+LOC_ID_PROFILE_DESC_8	ĐẶC BIỆT: Xoay Vòng Phép.\nMỗi mạng hạ gục cho bạn
+LOC_ID_PROFILE_DESC_8_NEW	ĐẶC BIỆT: Xoay Vòng Phép.\nMỗi mạng hạ gục cho bạn {0} mana.\nSức Mạnh và Máu thấp. Trí Tuệ và MP cao.
+LOC_ID_PROFILE_DESC_8b	mana.\nSức Mạnh và Máu thấp. Trí Tuệ và MP cao.
+LOC_ID_PROFILE_DESC_9	Máu cực lớn. Sức Mạnh và MP thấp.
+LOC_ID_PROFILE_SEL_SCREEN_1	- BẮT ĐẦU DI SẢN MỚI -
+LOC_ID_PROFILE_SEL_SCREEN_10	NG+
+LOC_ID_PROFILE_SEL_SCREEN_2	để di chuyển
+LOC_ID_PROFILE_SEL_SCREEN_2_NEW	[Button:LeftStick] để di chuyển
+LOC_ID_PROFILE_SEL_SCREEN_3	Phím mũi tên để chọn hồ sơ
+LOC_ID_PROFILE_SEL_SCREEN_4	để chọn
+LOC_ID_PROFILE_SEL_SCREEN_4_NEW	[Input:0] để chọn
+LOC_ID_PROFILE_SEL_SCREEN_5	để thoát
+LOC_ID_PROFILE_SEL_SCREEN_5_NEW	[Input:2] để thoát
+LOC_ID_PROFILE_SEL_SCREEN_6	để xóa
+LOC_ID_PROFILE_SEL_SCREEN_6_NEW	[Input:26] để xóa
+LOC_ID_PROFILE_SEL_SCREEN_7_FEMALE	-
+LOC_ID_PROFILE_SEL_SCREEN_7_FEMALE_NEW	{0} - {1}
+LOC_ID_PROFILE_SEL_SCREEN_7_MALE	-
+LOC_ID_PROFILE_SEL_SCREEN_7_MALE_NEW	{0} - {1}
+LOC_ID_PROFILE_SEL_SCREEN_8_FEMALE	- Đã Khuất
+LOC_ID_PROFILE_SEL_SCREEN_8_FEMALE_NEW	{0} - Đã Khuất
+LOC_ID_PROFILE_SEL_SCREEN_8_MALE	- Đã Khuất
+LOC_ID_PROFILE_SEL_SCREEN_8_MALE_NEW	{0} - Đã Khuất
+LOC_ID_PROFILE_SEL_SCREEN_9	Cấp
+LOC_ID_QUICKDROP_OPTIONS_1	Bật Rơi Nhanh
+LOC_ID_QUICKDROP_OPTIONS_2	Không
+LOC_ID_QUICKDROP_OPTIONS_3	Có
+LOC_ID_RUNE_BASE_FORMAT	{1} {0}
+LOC_ID_SAVING_1	Dữ liệu lưu bị hỏng. Dữ liệu lưu sẽ bị xóa ngay bây giờ.
+LOC_ID_SAVING_2	Xung đột quyền sở hữu dữ liệu lưu. Dữ liệu lưu sẽ được đặt lại và tiến trình chơi sẽ bị mất.
+LOC_ID_SAVING_3	Bộ nhớ hệ thống không đủ dung lượng trống. Cần ít nhất thêm %i KB dung lượng trống. Xóa dữ liệu lưu khác và thử lại?
+LOC_ID_SAVING_4	Bạn có muốn thử lưu lại không?
+LOC_ID_SAVING_5	Không tắt hệ thống PlayStation®Vita khi biểu tượng sau đang hiển thị trên màn hình
+LOC_ID_SAVING_6	Không tắt hệ thống PlayStation®3 khi biểu tượng sau đang hiển thị trên màn hình
+LOC_ID_SAVING_7	Không tắt hệ thống PlayStation®4 khi biểu tượng sau đang hiển thị trên màn hình
+LOC_ID_SAVING_8	
+LOC_ID_SAVING_9	Tiến trình của bạn sẽ không được lưu trừ khi bạn đăng nhập.
+LOC_ID_SFXVOL_OPTIONS_1	Âm lượng hiệu ứng
+LOC_ID_SKILL_DESC_1	Cải thiện bài tập tim mạch. Trái tim khỏe hơn đồng nghĩa với lượng máu dồi dào hơn.
+LOC_ID_SKILL_DESC_10	Mở khóa lò rèn và tiếp cận kho trang bị xịn sò.
+LOC_ID_SKILL_DESC_11	Mở khóa Pháp Sư Phù Phép để tiếp cận các cổ ngữ ma thuật và sức mạnh của bà ta.
+LOC_ID_SKILL_DESC_12	Mở khóa Kiến Trúc Sư và có được khả năng khóa cứng sơ đồ lâu đài.
+LOC_ID_SKILL_DESC_13	Nâng cấp tải trọng giúp bạn mang được giáp xịn và nặng hơn.
+LOC_ID_SKILL_DESC_14	Tăng cường nội tạng theo cách tự nhiên để giảm sát thương phải chịu.
+LOC_ID_SKILL_DESC_15	Cải thiện kỹ năng vơ vét, nhặt được nhiều tiền đáng đồng tiền bát gạo hơn.
+LOC_ID_SKILL_DESC_16	Giảm phí qua đò của Charon bằng cách học mặc cả với chính thần chết.
+LOC_ID_SKILL_DESC_17	Thanh lọc đường ruột giúp hiệu quả hồi phục từ cả bình thuốc lẫn thịt tăng lên rõ rệt.
+LOC_ID_SKILL_DESC_18	Dùng sức mạnh khoa học để tạo ra cả một lứa con cái mới toanh. Chỉ là... đừng hỏi gì cả.
+LOC_ID_SKILL_DESC_19	Giải phóng sức mạnh của Pháp Sư Xác Sống! Một tồn tại mang tiềm năng khổng lồ.
+LOC_ID_SKILL_DESC_2	Tăng cường tuyến thượng thận và trở nên bất khả xâm phạm như Bane. Cuộc chơi bắt đầu thôi!
+LOC_ID_SKILL_DESC_20	Mở khóa kỹ năng của Thợ Mỏ và gây dựng gia sản cho dòng tộc.
+LOC_ID_SKILL_DESC_21	Mở khóa Đạo Chích Phép, và trở thành một pháp sư cận chiến.
+LOC_ID_SKILL_DESC_22	Mở khóa Nhẫn Giả, chiến binh nhanh nhẹn bậc nhất.
+LOC_ID_SKILL_DESC_23	Luyện tập căn bản để giảm lượng mana tiêu hao khi thi triển phép thuật.
+LOC_ID_SKILL_DESC_24	Biến các Hiệp Sĩ của bạn thành Thánh Hiệp Sĩ. Chiến binh tiên phong dũng mãnh.
+LOC_ID_SKILL_DESC_25	Đánh thức sức mạnh tiềm ẩn của Pháp Sư và hóa họ thành Đại Pháp Sư toàn năng.
+LOC_ID_SKILL_DESC_26	Học hắc thuật và biến Đạo Tặc thành Sát Thủ.
+LOC_ID_SKILL_DESC_27	Lấy bằng địa chất học và thăng cấp từ Thợ Mỏ lên Thám Hiểm Hang. Oách xà lách.
+LOC_ID_SKILL_DESC_28	Trở thành Man Di Chúa. Vua của những người tự do. Nghe vô lý hết sức.
+LOC_ID_SKILL_DESC_29	Phong vương cho những Pháp Sư Xác Sống quyền năng và biến họ thành Vua Xác Sống.
+LOC_ID_SKILL_DESC_3	Đánh thức bản năng loài mèo bên trong bạn, và né tránh cái chết. Đôi khi thôi.
+LOC_ID_SKILL_DESC_30	Trở thành thủ lĩnh ngôi làng và biến Nhẫn Giả thành Hỏa Ảnh. Tin tôi đi!
+LOC_ID_SKILL_DESC_31	Cưỡi trên những vòng xoáy ma thuật và biến Đạo Chích Phép thành Kiếm Phép.
+LOC_ID_SKILL_DESC_32	Nửa người, nửa ******, toàn tập bá đạo.
+LOC_ID_SKILL_DESC_33	HÍT THỞ NHANH \nBạn thở hổn hển suốt ngày. Dở tệ khi rình rập, nhưng rất tốt khi đi bộ! \n\nTăng tốc độ hồi thể lực tự nhiên.
+LOC_ID_SKILL_DESC_34	Bạn được truyền máu hổ từ nhỏ. Giờ bạn còn có khả năng phun máu hổ mỗi khi bị đâm. \nChạy tốn ít thể lực hơn.
+LOC_ID_SKILL_DESC_35	Bạn mang dòng máu Viking.  \n\nTăng thể lực khởi đầu.
+LOC_ID_SKILL_DESC_36	Bạn là người dậy sớm. Nếu lên cấp cũng giống như thức dậy vậy.\n Nhận thêm Máu và MP mỗi khi lên cấp.
+LOC_ID_SKILL_DESC_37	Bạn sinh ra với sức mạnh tuyệt đối nơi đầu ngón tay. \nMọi phép thuật gây thêm sát thương.
+LOC_ID_SKILL_DESC_38	Bạn sinh ra với nguồn năng lượng huyền bí cuồn cuộn trong huyết quản. Ái chà. \nPhép thuật tốn ít mana hơn khi thi triển.
+LOC_ID_SKILL_DESC_39	Chứng ám ảnh sạch sẽ cuối cùng cũng có ích. \nNhận được nhiều vàng hơn.
+LOC_ID_SKILL_DESC_4	Một phòng tập tử tế sẽ giúp bạn rèn luyện cơ tay và cơ mông săn chắc thực thụ.
+LOC_ID_SKILL_DESC_40	Theo luật định, giờ bạn là người đàn ông chuẩn mực nhất. \nSinh ra nhiều con cái hơn.
+LOC_ID_SKILL_DESC_41	Bố mẹ từng bảo học đãi vàng chẳng ích gì cho một nông dân. Giờ ai là người cười nào? \n Hiển thị các phòng kho báu ngay khi bắt đầu màn chơi.
+LOC_ID_SKILL_DESC_42	Chiến tranh là địa ngục. May mà bạn chưa từng tham chiến. \n Bắn ra nhiều đạn cối hơn.
+LOC_ID_SKILL_DESC_43	Từ nhỏ bạn đã có năng khiếu cho nổ tung mọi thứ. \n Bom có bán kính nổ lớn hơn.
+LOC_ID_SKILL_DESC_44	Ông cố của bạn là một người tuyết. Ông ấy chẳng dạy bạn được gì cả. \n Băng trùy xuyên qua nhiều kẻ địch hơn.
+LOC_ID_SKILL_DESC_45	Tâm hồn bạn tĩnh như Thiền. \n Hồi thể lực nhanh hơn khi đứng yên.
+LOC_ID_SKILL_DESC_46	KỸ NĂNG chung. Tăng tổng Thể lực.
+LOC_ID_SKILL_DESC_47	Bạn chiến đấu đầy tinh tế \n Đòn đánh tiêu hao ít hơn X% thể lực.
+LOC_ID_SKILL_DESC_48	KỸ NĂNG chung. Tăng Máu
+LOC_ID_SKILL_DESC_49	Bạn hút... máu. \n Hồi một lượng máu nhỏ sau mỗi đòn đánh.
+LOC_ID_SKILL_DESC_5	Phòng tập nhún gậy lò xo có cái hay của nó. Gây thêm sát thương khi chém xuống liên tiếp.
+LOC_ID_SKILL_DESC_50	Sống lại từ cõi chết, y như Chúa Giê-su. Nhưng bạn vẫn không phải Chúa Giê-su đâu. \n Hồi sinh một lần sau khi chết.
+LOC_ID_SKILL_DESC_51	Dọn sạch một căn phòng cũng giống như thanh lọc tâm trí. Tôi cũng chẳng hiểu sao lại thế. \nHồi máu mỗi khi dọn sạch hoàn toàn một phòng.
+LOC_ID_SKILL_DESC_52	Bản Đồ Học - Mỗi phần trăm bản đồ mở được cộng thêm 0,1 sát thương.
+LOC_ID_SKILL_DESC_53	KỸ NĂNG chung. Tăng Sát thương đòn đánh.
+LOC_ID_SKILL_DESC_54	Bạn là một kẻ thua cuộc cực kỳ, cực kỳ cay cú. \n Gây sát thương cực lớn lên toàn bộ kẻ địch trên màn hình khi chết.
+LOC_ID_SKILL_DESC_55	Bạn đã ngộ ra rằng đánh vào chỗ hiểm sẽ gây sát thương khủng khiếp. \n Đòn chí mạng gây thêm sát thương.
+LOC_ID_SKILL_DESC_56	KỸ NĂNG CHUNG.
+LOC_ID_SKILL_DESC_57	Ồ. Chúng nằm ở túi quần sau. \nNhận thêm 2 chìa khóa.
+LOC_ID_SKILL_DESC_58	Như phượng hoàng, bạn tái sinh từ đống tro tàn thảm hại của mình. \n Hồi phục toàn bộ Máu và MP.
+LOC_ID_SKILL_DESC_59	Nghỉ hưu và đầu tư tiền bạc khôn ngoan. Kết thúc lượt chơi sớm và nhận thưởng thêm vàng nhặt được.
+LOC_ID_SKILL_DESC_6	Tự mày mò điểm yếu của kẻ thù giúp bạn tung đòn hiểm hóc chết người.
+LOC_ID_SKILL_DESC_60	NỐC NỐC NỐC! \n Uống bình thuốc ngay lập tức.
+LOC_ID_SKILL_DESC_7	Luyện những cú đánh chí tử để còn chí tử hơn nữa. Kẻ địch sẽ chết không kịp ngáp.
+LOC_ID_SKILL_DESC_8	Lĩnh hội bí mật vũ trụ, để dùng nó kết liễu kẻ thù bằng phép thuật hiệu quả hơn.
+LOC_ID_SKILL_DESC_9	Rèn luyện ý chí tinh thần để mở rộng bể mana của bạn.
+LOC_ID_SKILL_INPUT_1	Nhấn
+LOC_ID_SKILL_INPUT_10	để tung phép cường hóa
+LOC_ID_SKILL_INPUT_11	để bá đạo.
+LOC_ID_SKILL_INPUT_18	Nhấn [Input:9] để xáo ngẫu nhiên con cái
+LOC_ID_SKILL_INPUT_2	để xáo ngẫu nhiên con cái
+LOC_ID_SKILL_INPUT_24	Nhấn [Input:13] để chặn mọi sát thương lao tới.
+LOC_ID_SKILL_INPUT_25	Nhấn [Input:13] để đổi phép
+LOC_ID_SKILL_INPUT_26	Nhấn [Input:13] để hóa thành sương mù
+LOC_ID_SKILL_INPUT_27	Nhấn [Input:13] để bật đèn đội đầu
+LOC_ID_SKILL_INPUT_28	Nhấn [Input:13] để tung tiếng hét uy lực hất văng gần như mọi thứ.
+LOC_ID_SKILL_INPUT_29	Nhấn [Input:13] để chuyển máu tối đa thành MP tối đa
+LOC_ID_SKILL_INPUT_3	để chặn mọi sát thương lao tới.
+LOC_ID_SKILL_INPUT_30	Nhấn [Input:13] để lướt chớp nhoáng
+LOC_ID_SKILL_INPUT_31	Nhấn [Input:13] để tung phép cường hóa
+LOC_ID_SKILL_INPUT_32	Nhấn [Input:10] để bá đạo.
+LOC_ID_SKILL_INPUT_4	để đổi phép
+LOC_ID_SKILL_INPUT_5	để hóa thành sương mù
+LOC_ID_SKILL_INPUT_6	để bật đèn đội đầu
+LOC_ID_SKILL_INPUT_7	để tung tiếng hét uy lực hất văng gần như mọi thứ.
+LOC_ID_SKILL_INPUT_8	để chuyển máu tối đa thành MP tối đa
+LOC_ID_SKILL_INPUT_9	để lướt chớp nhoáng
+LOC_ID_SKILL_INPUT_SPACE	 
+LOC_ID_SKILL_NAME_1	Tăng Máu
+LOC_ID_SKILL_NAME_10	Lò Rèn
+LOC_ID_SKILL_NAME_11	Pháp Sư Phù Phép
+LOC_ID_SKILL_NAME_12	Kiến Trúc Sư
+LOC_ID_SKILL_NAME_13	Tăng Tải Trọng
+LOC_ID_SKILL_NAME_14	Tăng Giáp
+LOC_ID_SKILL_NAME_15	Tăng Thu Vàng
+LOC_ID_SKILL_NAME_16	Mặc Cả
+LOC_ID_SKILL_NAME_17	Tăng Hiệu Quả Thuốc
+LOC_ID_SKILL_NAME_18	Xáo Ngẫu Nhiên Con
+LOC_ID_SKILL_NAME_19	Mở Khóa Pháp Sư Xác Sống
+LOC_ID_SKILL_NAME_2	Tăng Thời Gian Bất Tử
+LOC_ID_SKILL_NAME_20	Mở Khóa Thợ Mỏ
+LOC_ID_SKILL_NAME_21	Mở Khóa Đạo Chích Phép
+LOC_ID_SKILL_NAME_22	Mở Khóa Nhẫn Giả
+LOC_ID_SKILL_NAME_23	Giảm Hao Mana
+LOC_ID_SKILL_NAME_24	Nâng Cấp Hiệp Sĩ
+LOC_ID_SKILL_NAME_25	Nâng Cấp Pháp Sư
+LOC_ID_SKILL_NAME_26	Nâng Cấp Đạo Tặc
+LOC_ID_SKILL_NAME_27	Nâng Cấp Thợ Mỏ
+LOC_ID_SKILL_NAME_28	Nâng Cấp Man Di
+LOC_ID_SKILL_NAME_29	Nâng Cấp Pháp Sư Xác Sống
+LOC_ID_SKILL_NAME_3	Thách Thức Tử Thần
+LOC_ID_SKILL_NAME_30	Nâng Cấp Nhẫn Giả
+LOC_ID_SKILL_NAME_31	Nâng Cấp Đạo Chích Phép
+LOC_ID_SKILL_NAME_32	Thú Tính
+LOC_ID_SKILL_NAME_33	Thở Nhanh
+LOC_ID_SKILL_NAME_34	Sinh Ra Để Chạy
+LOC_ID_SKILL_NAME_35	Trái Tim Bền Bỉ
+LOC_ID_SKILL_NAME_36	Bứt Tốc Khởi Đầu
+LOC_ID_SKILL_NAME_37	Kiếm Phép
+LOC_ID_SKILL_NAME_38	Thuật Sĩ
+LOC_ID_SKILL_NAME_39	Kẻ Cầu Toàn
+LOC_ID_SKILL_NAME_4	Tăng Tấn Công
+LOC_ID_SKILL_NAME_40	Trời Phú Sung Túc
+LOC_ID_SKILL_NAME_41	Thợ Săn Kho Báu
+LOC_ID_SKILL_NAME_42	Bậc Thầy Pháo Cối
+LOC_ID_SKILL_NAME_43	Chuyên Gia Chất Nổ
+LOC_ID_SKILL_NAME_44	Băng Trùy
+LOC_ID_SKILL_NAME_45	Đại Sư Thiền
+LOC_ID_SKILL_NAME_46	Phổi Sắt
+LOC_ID_SKILL_NAME_47	Kiếm Sư
+LOC_ID_SKILL_NAME_48	Pháo Đài Di Động
+LOC_ID_SKILL_NAME_49	Ma Cà Rồng
+LOC_ID_SKILL_NAME_5	Tăng Chém Xuống
+LOC_ID_SKILL_NAME_50	Cơ Hội Thứ Hai
+LOC_ID_SKILL_NAME_51	Tâm Tĩnh Lặng
+LOC_ID_SKILL_NAME_52	Ninja Bản Đồ
+LOC_ID_SKILL_NAME_53	Lực Sĩ
+LOC_ID_SKILL_NAME_54	Kẻ Cảm Tử
+LOC_ID_SKILL_NAME_55	Man Di Chí Mạng
+LOC_ID_SKILL_NAME_56	Ảo Thuật Gia
+LOC_ID_SKILL_NAME_57	Bậc Thầy Chìa Khóa
+LOC_ID_SKILL_NAME_58	Chỉ Một Lần Duy Nhất
+LOC_ID_SKILL_NAME_59	Chuồn Về Sớm
+LOC_ID_SKILL_NAME_6	Tăng Tỉ Lệ Chí Mạng
+LOC_ID_SKILL_NAME_60	Nốc Thần Tốc
+LOC_ID_SKILL_NAME_7	Tăng Sát Thương Chí Mạng
+LOC_ID_SKILL_NAME_8	Tăng Ma Thuật
+LOC_ID_SKILL_NAME_9	Tăng Mana
+LOC_ID_SKILL_SCREEN_1	để mua/nâng cấp kỹ năng
+LOC_ID_SKILL_SCREEN_10	vàng để
+LOC_ID_SKILL_SCREEN_10_NEW	{0} vàng để {1}
+LOC_ID_SKILL_SCREEN_11	mở khóa
+LOC_ID_SKILL_SCREEN_12	nâng cấp
+LOC_ID_SKILL_SCREEN_13	tải trọng
+LOC_ID_SKILL_SCREEN_14	máu
+LOC_ID_SKILL_SCREEN_15	mana
+LOC_ID_SKILL_SCREEN_16	sức mạnh
+LOC_ID_SKILL_SCREEN_17	trí tuệ
+LOC_ID_SKILL_SCREEN_18	máu/mana
+LOC_ID_SKILL_SCREEN_19	Tối đa
+LOC_ID_SKILL_SCREEN_1_NEW	[Input:0] để mua/nâng cấp kỹ năng
+LOC_ID_SKILL_SCREEN_2	để ẩn biểu tượng
+LOC_ID_SKILL_SCREEN_20	giáp
+LOC_ID_SKILL_SCREEN_21	giây
+LOC_ID_SKILL_SCREEN_2_NEW	[Input:9] để ẩn biểu tượng
+LOC_ID_SKILL_SCREEN_3	để rời dinh thự
+LOC_ID_SKILL_SCREEN_3_NEW	[Input:2] để rời dinh thự
+LOC_ID_SKILL_SCREEN_4	để duyệt kỹ năng
+LOC_ID_SKILL_SCREEN_4_NEW	[Button:LeftStick] để duyệt kỹ năng
+LOC_ID_SKILL_SCREEN_5	Phím mũi tên để duyệt kỹ năng
+LOC_ID_SKILL_SCREEN_6	để hiện biểu tượng
+LOC_ID_SKILL_SCREEN_6_NEW	[Input:9] để hiện biểu tượng
+LOC_ID_SKILL_SCREEN_7	Hiện tại
+LOC_ID_SKILL_SCREEN_8	Nâng cấp
+LOC_ID_SKILL_SCREEN_9	Cấp
+LOC_ID_SKILL_UNLOCK_1	Thợ Rèn có thể chế tạo những trang bị tuyệt hảo nhất thế gian, biến bạn thành cỗ máy băm vằm bọn ác nhân chính hiệu.\nThu thập thêm bản thiết kế sẽ giúp ông ấy mở rộng kho vũ khí và giáp trụ đa dạng hơn nữa.
+LOC_ID_SKILL_UNLOCK_10	Nâng cấp Man Di thành MAN DI CHÚA! Học bí kỹ tiếng gầm loài gấu, và hét vào mặt mọi thứ cho tới khi chúng nổ tung.
+LOC_ID_SKILL_UNLOCK_11	Từ một Nhẫn Giả quèn vươn lên thành Hỏa Ảnh tối thượng! Làm chủ tuyệt kỹ trông như trúng đòn, nhưng phút chót lại âm thầm hóa thành khúc gỗ. May mà lúc nào bạn cũng thủ sẵn cả đống gỗ trong người.
+LOC_ID_SKILL_UNLOCK_12	Huấn luyện Đạo Tặc thành những Sát Thủ thực thụ. Vận dụng sức mạnh bóng tối để lén lút luồn lách qua hàng ngũ kẻ thù.
+LOC_ID_SKILL_UNLOCK_13	Bao nhiêu công đào bới đã biến Thợ Mỏ thành Thám Hiểm Hang! Giờ chiếc đèn xịn sò trên đầu bạn cuối cùng cũng có tác dụng rồi đấy! (Đùa thôi, chẳng tác dụng mấy đâu).
+LOC_ID_SKILL_UNLOCK_14	Biến Đạo Chích Phép của bạn thành Kiếm Phép, tự ban cho mình quyền năng triệu hồi các phép thuật cường hóa.\nThứ đó mà gọi là rìu á? ĐÂY mới là rìu này.
+LOC_ID_SKILL_UNLOCK_15	Nâng tầm Pháp Sư Xác Sống thành Vua Xác Sống, nắm giữ quyền năng của cả tâm trí LẪN thể xác! Chỉ với một nút bấm, chuyển hóa máu vĩnh viễn thành mana vĩnh viễn.
+LOC_ID_SKILL_UNLOCK_16	Bạn đã khám phá ra bí thuật thất truyền của loài rồng. Tuy không thể nhảy, nhưng bạn có thể bay lượn vô hạn và khạc những quả cầu lửa uy lực về phía kẻ thù.
+LOC_ID_SKILL_UNLOCK_17	Bạn đã khám phá ra bí thuật ẩn giấu chỉ Kẻ Phản Bội Johannes mới biết. Tất cả sẽ phải quỳ rạp trước uy lực của bạn!
+LOC_ID_SKILL_UNLOCK_2	Pháp Sư Phù Phép có thể cường hóa cơ thể bạn bằng các cổ ngữ ma thuật, giúp bạn xịn hơn, khỏe hơn, nhanh hơn, bật cao hơn.\nTìm thêm cổ ngữ để mở rộng vốn tài nghệ cải tạo cơ thể của bà ta.\n\nQuả cầu pha lê kia chỉ để làm màu thôi.
+LOC_ID_SKILL_UNLOCK_3	Kiến Trúc Sư có thể khóa cứng lâu đài và ngăn nó tự biến đổi cấu trúc.\n\nƯng ý bố cục một tòa lâu đài nào đó?\nKHÓA CỨNG NGAY!\nChỉ nhớ chuẩn bị đủ tiền trả phí cho ông ta thôi.
+LOC_ID_SKILL_UNLOCK_4	Nhẫn Giả. Chiến binh siêu nhanh, siêu chí mạng, đeo chiếc băng trán siêu ngầu. Họ không chịu đòn giỏi lắm, nhưng xả sát thương thì thốn tận rốn. Tin tôi đi!
+LOC_ID_SKILL_UNLOCK_5	Được rèn giũa nghệ thuật kiếm tiền nhiều hơn là giết quái. Thợ Mỏ thích hợp nhất để lùng sục rương báu khắp lâu đài và né tránh giao tranh.
+LOC_ID_SKILL_UNLOCK_6	Đạo Chích Phép hút mana từ kẻ địch mỗi khi đánh trúng. Điều đó giúp họ có nguồn mana vô tận ngay giữa trận chiến khốc liệt. Quẩy lên nào!
+LOC_ID_SKILL_UNLOCK_7	Bậc thầy của sự sống và cái chết. Pháp Sư Xác Sống sở hữu tiềm năng khổng lồ. Mỗi mạng hạ gục sẽ tăng máu tối đa vĩnh viễn cho họ (tới một giới hạn), biến họ thành những thực thể thực sự đáng gờm.
+LOC_ID_SKILL_UNLOCK_8	Thăng cấp Hiệp Sĩ thành Thánh Hiệp Sĩ. Qua quá trình khổ luyện khắc nghiệt, Thánh Hiệp Sĩ đã học được cách đỡ đòn từ mọi hướng.
+LOC_ID_SKILL_UNLOCK_9	Biến những Pháp Sư quèn thành Đại Pháp Sư. Thông thạo mọi bí thuật huyền học và thay đổi phép thuật ngay tức thì giữa trận.
+LOC_ID_SPECIAL_ITEM_TYPE_1	Nhẫn Của Hyperion
+LOC_ID_SPECIAL_ITEM_TYPE_10	Đồng Obol Của Ponce De Leon
+LOC_ID_SPECIAL_ITEM_TYPE_11	Đồng Obol Của Herodotus
+LOC_ID_SPECIAL_ITEM_TYPE_12	Đồng Obol Của Kẻ Phản Bội
+LOC_ID_SPECIAL_ITEM_TYPE_2	Giày Của Hermes
+LOC_ID_SPECIAL_ITEM_TYPE_3	Lời Nguyền Nhím Gai
+LOC_ID_SPECIAL_ITEM_TYPE_4	Đồng Obol Của Charon
+LOC_ID_SPECIAL_ITEM_TYPE_5	La Bàn Của Calypso
+LOC_ID_SPECIAL_ITEM_TYPE_6	Phúc Lành Của Helios
+LOC_ID_SPECIAL_ITEM_TYPE_7	Kính Cận Mọt Sách
+LOC_ID_SPECIAL_ITEM_TYPE_8	Đồng Obol Của Khidr
+LOC_ID_SPECIAL_ITEM_TYPE_9	Đồng Obol Của Alexander
+LOC_ID_SPELL_DESC_1	Phóng một con dao găm thẳng về phía trước.
+LOC_ID_SPELL_DESC_10	Triệu hồi một Đại Kiếm để bảo vệ bạn.
+LOC_ID_SPELL_DESC_11	Bao quanh bạn bằng vòng lửa hộ thân.
+LOC_ID_SPELL_DESC_12	Phóng ra những quả cầu nảy khắp mọi nơi.
+LOC_ID_SPELL_DESC_13	Bắn tia laser thổi bay bất cứ kẻ nào chạm phải.
+LOC_ID_SPELL_DESC_14	Bắn cầu lửa vào kẻ địch.
+LOC_ID_SPELL_DESC_15	Phóng liên hoàn một loạt dao găm.
+LOC_ID_SPELL_DESC_2	Ném một chiếc rìu khổng lồ theo đường vòng cung.
+LOC_ID_SPELL_DESC_3	Triệu hồi một quả bom phát nổ sau một lúc.
+LOC_ID_SPELL_DESC_4	Bật/tắt đóng băng toàn bộ kẻ địch trên màn hình.
+LOC_ID_SPELL_DESC_5	Đánh trúng toàn bộ kẻ địch trên màn hình. Tốn kém.
+LOC_ID_SPELL_DESC_6	Thả cái bóng xuống và dịch chuyển tức thời về phía nó.
+LOC_ID_SPELL_DESC_7	Phóng ra một dấu ấn để dịch chuyển bạn tới đó.
+LOC_ID_SPELL_DESC_8	Ném một luân đao bay vòng rồi quay lại chỗ bạn.
+LOC_ID_SPELL_DESC_9	Phóng những lưỡi hái bay ra từ phía trên đầu bạn.
+LOC_ID_SPELL_NAME_1	Rìu
+LOC_ID_SPELL_NAME_10	Katana
+LOC_ID_SPELL_NAME_11	Khiên Lá
+LOC_ID_SPELL_NAME_12	Hỗn Mang
+LOC_ID_SPELL_NAME_13	Tia Laser
+LOC_ID_SPELL_NAME_14	Lửa Rồng
+LOC_ID_SPELL_NAME_15	Phi Đao Liên Hoàn
+LOC_ID_SPELL_NAME_16	Lửa Rồng Neo
+LOC_ID_SPELL_NAME_2	Dao Găm
+LOC_ID_SPELL_NAME_3	Kích Nổ Cổ Ngữ
+LOC_ID_SPELL_NAME_4	Đồng Hồ Ngưng Đọng
+LOC_ID_SPELL_NAME_5	Bom Hạt Nhân
+LOC_ID_SPELL_NAME_6	Máy Dịch Chuyển Lượng Tử
+LOC_ID_SPELL_NAME_7	Dịch Chuyển Ấn
+LOC_ID_SPELL_NAME_8	Thập Tự Giá
+LOC_ID_SPELL_NAME_9	Tia Chớp
+LOC_ID_SPELL_TYPE_1	Dao Găm
+LOC_ID_SPELL_TYPE_10	Tường Kiếm
+LOC_ID_SPELL_TYPE_11	Khiên Lửa
+LOC_ID_SPELL_TYPE_12	Cầu Hợp Lưu
+LOC_ID_SPELL_TYPE_13	B.E.A.M
+LOC_ID_SPELL_TYPE_14	Lửa Rồng
+LOC_ID_SPELL_TYPE_15	Phi Đao Liên Hoàn
+LOC_ID_SPELL_TYPE_2	Rìu
+LOC_ID_SPELL_TYPE_3	Bom
+LOC_ID_SPELL_TYPE_4	Ngưng Đọng Thời Gian
+LOC_ID_SPELL_TYPE_5	Bão Quạ
+LOC_ID_SPELL_TYPE_6	Máy Dịch Chuyển Lượng Tử
+LOC_ID_SPELL_TYPE_7	Dịch Chuyển Ấn
+LOC_ID_SPELL_TYPE_8	Luân Đao
+LOC_ID_SPELL_TYPE_9	Lưỡi Hái
+LOC_ID_SPLASH_SCREEN_1	...Đang tải
+LOC_ID_TEXT_1	Thợ Rèn
+LOC_ID_TEXT_10	Ta từng là một Pháp Sư Phù Phép cực kỳ quyền năng. Nhưng một ngày nọ, lũ quái vật trong tòa lâu đài này đã xâm nhập vào giấc mơ của ta và đánh cắp hết tri thức.
+LOC_ID_TEXT_100	Không âm thanh
+LOC_ID_TEXT_101	Rương Tiên
+LOC_ID_TEXT_102	Sàn nhà là dung nham.
+LOC_ID_TEXT_103	Booyan
+LOC_ID_TEXT_104	Chào đằng ấy! Muốn thử tài khéo léo một chút không?\nChỉ có một cơ hội thôi, nhưng hoàn toàn miễn phí! Nếu thành công, tôi sẽ tặng một phần thưởng hậu hĩnh!
+LOC_ID_TEXT_105	Chỉ có một cơ hội thôi, nhưng hoàn toàn miễn phí! Nếu thành công, tôi sẽ tặng một phần thưởng hậu hĩnh!
+LOC_ID_TEXT_106	10 con dao găm để phá hủy 8 bia ngắm. Thử sức chút nhé?
+LOC_ID_TEXT_107	Booyan
+LOC_ID_TEXT_108	Rồi, cậu chơi đủ vui rồi đấy. Biến đi!
+LOC_ID_TEXT_109	Booyan
+LOC_ID_TEXT_11	Chúng phong ấn thứ tri thức ấy vào các cổ ngữ, và nếu không có những cổ ngữ đó, tay nghề của ta tệ hại vô cùng.
+LOC_ID_TEXT_110	Lâu rồi tôi mới thấy nhiều phát ném tới vậy kể từ lần cuối ghé quán rượu (hôm qua). Vì đã phá sạch mọi bia ngắm, tôi có chút quà mọn tặng cậu đây!
+LOC_ID_TEXT_111	Booyan
+LOC_ID_TEXT_112	Đến 8 bia ngắm mà cũng không ném trúng nổi à?\nXì. Chúc may mắn với phần còn lại của tòa lâu đài nhé.
+LOC_ID_TEXT_113	Xì. Chúc may mắn với phần còn lại của tòa lâu đài nhé.
+LOC_ID_TEXT_114	Booyan
+LOC_ID_TEXT_115	Chào đằng ấy! Hãy xem tài nghệ của cậu tới đâu nào.\nChỉ có một cơ hội thôi, nhưng hoàn toàn miễn phí! Nếu thành công, tôi sẽ tặng một phần thưởng hậu hĩnh!
+LOC_ID_TEXT_116	Chỉ có một cơ hội thôi, nhưng hoàn toàn miễn phí! Nếu thành công, tôi sẽ tặng một phần thưởng hậu hĩnh!
+LOC_ID_TEXT_117	Cậu có 5 chiếc rìu để phá hủy càng nhiều bia ngắm càng tốt. Để sót lại ít hơn 10 bia, tôi sẽ tặng cậu một phần thưởng đặc biệt. Thử sức chút nhé?
+LOC_ID_TEXT_118	Booyan
+LOC_ID_TEXT_119	Đỉnh quá! Cậu đã xoay xở chừa lại không quá 10 bia ngắm! Vì tôi chẳng còn đủ bia để mở sạp này nữa, thôi thì tặng luôn cho cậu đồ giấu riêng của tôi vậy.
+LOC_ID_TEXT_12	Xin đấy Anh Hùng, nếu ngươi tìm thấy bất kỳ cổ ngữ nào, hãy mang về cho ta, rồi ta sẽ bán lại cho ngươi để kiếm lời!
+LOC_ID_TEXT_120	Booyan
+LOC_ID_TEXT_121	Cậu để sót lại hơn 10 bia ngắm rồi.\nChắc là cậu không thèm phần thưởng đâu nhỉ. Hứ!
+LOC_ID_TEXT_122	Chắc là cậu không thèm phần thưởng đâu nhỉ. Hứ!
+LOC_ID_TEXT_123	???
+LOC_ID_TEXT_124	Chào nhà thám hiểm. Ta đến để trao cho ngươi cơ hội có một không hai trong đời đây!
+LOC_ID_TEXT_125	Yêu Tinh Keo Kiệt
+LOC_ID_TEXT_126	Chỉ với cái giá bèo bọt là 25% số vàng hiện có của ngươi, ta sẽ cho ngươi cơ hội mở 1 trong 3 chiếc rương.
+LOC_ID_TEXT_127	Một rương chứa gấp ba số tiền ngươi bỏ ra, còn hai rương kia thì trống rỗng.
+LOC_ID_TEXT_128	Yêu Tinh Bủn Xỉn
+LOC_ID_TEXT_129	Muốn thử vận may không?
+LOC_ID_TEXT_13	Kiến Trúc Sư
+LOC_ID_TEXT_130	???
+LOC_ID_TEXT_131	Chào nhà thám hiểm. Ta đến để trao cho ngươi cơ hội có một không hai trong đời đây!
+LOC_ID_TEXT_132	Yêu Tinh Keo Kiệt
+LOC_ID_TEXT_133	Chỉ với cái giá bèo bọt là 50% số vàng hiện có của ngươi, ta sẽ cho ngươi cơ hội mở 1 trong 3 chiếc rương.
+LOC_ID_TEXT_134	Một rương chứa gấp ba số tiền ngươi bỏ ra, còn hai rương kia thì trống rỗng.
+LOC_ID_TEXT_135	Yêu Tinh Bủn Xỉn
+LOC_ID_TEXT_136	Muốn thử vận may không?
+LOC_ID_TEXT_137	???
+LOC_ID_TEXT_138	Chào nhà thám hiểm. Ta đến để trao cho ngươi cơ hội có một không hai trong đời đây!
+LOC_ID_TEXT_139	Yêu Tinh Keo Kiệt
+LOC_ID_TEXT_14	Chàooooo Nhóc con!
+LOC_ID_TEXT_140	Chỉ với cái giá bèo bọt là 75% số vàng hiện có của ngươi, ta sẽ cho ngươi cơ hội mở 1 trong 3 chiếc rương.
+LOC_ID_TEXT_141	Một rương chứa gấp ba số tiền ngươi bỏ ra, còn hai rương kia thì trống rỗng.
+LOC_ID_TEXT_142	Yêu Tinh Bủn Xỉn
+LOC_ID_TEXT_143	Muốn thử vận may không?
+LOC_ID_TEXT_144	Yêu Tinh Bủn Xỉn
+LOC_ID_TEXT_145	Không đủ tiền à? Kém thế.
+LOC_ID_TEXT_146	Yêu Tinh Thắng Đểu
+LOC_ID_TEXT_147	Trong hộp có gì nào?
+LOC_ID_TEXT_148	KHÔNG CÓ GÌ HẾT!
+LOC_ID_TEXT_149	Đồ ngốc! Ngốcccccc quá đi mất!
+LOC_ID_TEXT_15	Muốn biết một sự thật thú vị không? Ta bị điênnnnn đấy!
+LOC_ID_TEXT_150	Yêu Tinh Thua Cay Cú
+LOC_ID_TEXT_151	Xì! Lần này ngươi ăn may thôi.
+LOC_ID_TEXT_152	Yêu Tinh Nóng Ruột
+LOC_ID_TEXT_153	Mở đại một rương đi chứ!
+LOC_ID_TEXT_154	Yêu Tinh Bủn Xỉn
+LOC_ID_TEXT_155	Xin lỗi ông bạn, mỗi người chỉ được mở một rương thôi.
+LOC_ID_TEXT_156	Nhà Phát Triển
+LOC_ID_TEXT_157	Don't **** Your Pants.\nThời gian phát triển: 2 ngày.\nNgày phát hành: 16 tháng 2, 2009
+LOC_ID_TEXT_158	Thời gian phát triển: 2 ngày.
+LOC_ID_TEXT_159	Ngày phát hành: 16 tháng 2, 2009
+LOC_ID_TEXT_16	Cái cần gạt này à? Chỉ cần kéo nhẹ một cái, ta có thể ngăn tòa lâu đài thay đổi hình dạng.
+LOC_ID_TEXT_160	Đây là tựa game đầu tiên chúng tôi từng làm, và hồi đó chúng tôi lấy tên là Decade Studios. Trong game, bạn phải ngăn một anh chàng không ị đùn ra quần chỉ bằng cách gõ chữ.
+LOC_ID_TEXT_161	Trò này ban đầu được thiết kế trên xe buýt, và chúng tôi quyết định làm xong vào cuối tuần. Nó thành công khá tốt.
+LOC_ID_TEXT_162	Tựa game có từ chửi thề trong tên, và chúng tôi từng định đổi tên cho thân thiện hơn. Nhưng rồi máu liều trỗi dậy nên chúng tôi quyết giữ nguyên lập trường.
+LOC_ID_TEXT_163	Phần lớn trò chơi xoay quanh việc tạo ra một game phiêu lưu chữ cho phép người chơi nhập bất cứ thứ gì họ muốn. Để làm được điều này, chúng tôi phải đoán trước những gì mọi người sẽ gõ.
+LOC_ID_TEXT_164	Chúng tôi giải quyết bằng 2 cách. Thứ nhất, giảm bớt số lựa chọn của người chơi (chỉ có một người đàn ông và một cánh cửa), và thứ hai, xây dựng hệ thống thành tựu để định hướng cho người chơi.
+LOC_ID_TEXT_165	Trò chơi xoay quanh hệ thống thành tựu chặt chẽ đến mức chúng tôi đưa thẳng nó vào tiến trình màn hình thua cuộc. Đó là một thay đổi nhỏ nhưng cực kỳ quan trọng.
+LOC_ID_TEXT_166	Nhà Phát Triển
+LOC_ID_TEXT_167	Band of Bears\nThời gian phát triển: 4 tháng.\nNgày phát hành: 6 tháng 8, 2009
+LOC_ID_TEXT_168	Thời gian phát triển: 4 tháng.
+LOC_ID_TEXT_169	Ngày phát hành: 6 tháng 8, 2009
+LOC_ID_TEXT_17	Nhờ vậy ngươi có thể trải qua y hệt những gì tổ tiên ngươi từng trải. Ngạc nhiênnnn chưa? Nên thế đi nhé.
+LOC_ID_TEXT_170	Đây là tựa game thứ hai chúng tôi từng thử sức, làm cho cuộc thi DreamBuildPlay 2009. Chúng tôi biết tin hơi muộn nên phải chạy nước rút đuổi theo mọi người.
+LOC_ID_TEXT_171	Thừa thắng xông lên sau thành công của DSYP, chúng tôi quyết định chơi lớn... lớn một cách ngu ngốc. Và thế là Cellar Door Games ra đời.
+LOC_ID_TEXT_172	Đã bắt tay vào một dự án vượt quá xa nguồn lực và chuyên môn, chúng tôi lại còn phải xoay sở với công việc toàn thời gian để nuôi game chạy. Thật sự khá thê thảm.
+LOC_ID_TEXT_173	Trò chơi có hệ thống B.E.A.R.S (Hệ thống Phòng Thích Ứng Tối Thiểu), giúp thay đổi căn phòng tùy theo số lượng người tham gia chơi.
+LOC_ID_TEXT_174	Hệ thống BEARS không chỉ chỉnh lại các con số mà còn thay đổi cả câu đố. Chúng tôi lọt vào Top 20, cũng khá ổn nhưng chưa đủ cao để giật giải nào.
+LOC_ID_TEXT_175	Cuối cùng thì thực tế (và lý trí) cũng kéo chúng tôi trở lại, khiến chúng tôi nhận ra phải hủy dự án này, hoặc ít nhất là tạm hoãn vô thời hạn.
+LOC_ID_TEXT_176	Con trùm bản demo thật sự ngầu phát khiếp.
+LOC_ID_TEXT_177	Nhà Phát Triển
+LOC_ID_TEXT_178	Tribal Tallies\nThời gian phát triển: 3 tháng.\nNgày phát hành: 23 tháng 11, 2009
+LOC_ID_TEXT_179	Thời gian phát triển: 3 tháng.
+LOC_ID_TEXT_18	Làm sao ta chế tạo được cỗ máy tuyệt vờiiiiiii này à? Bằng khoa họcccccc chứ sao! Và phép thuật nữa.
+LOC_ID_TEXT_180	Ngày phát hành: 23 tháng 11, 2009
+LOC_ID_TEXT_181	Tribal Tallies là dự án đầu tiên chúng tôi thực hiện sau nhiều tháng kể từ trải nghiệm kinh hoàng với Band of Bears.
+LOC_ID_TEXT_182	Nó giống một dự án thử nghiệm, để chúng tôi nhúng chân vào thị trường game iOS vì trước đó chưa từng làm game trên nền tảng di động.
+LOC_ID_TEXT_183	Ý tưởng game rất đơn giản: bạn chạm vào các con số theo thứ tự càng nhanh càng tốt.
+LOC_ID_TEXT_184	Để tăng phần thú vị, chúng tôi thêm vài chế độ chơi như chạm ngược thứ tự, ẩn số và chạm ghép cặp.
+LOC_ID_TEXT_185	Chúng tôi tưởng quy mô game khá vừa sức, nhưng cuối cùng lại tốn nhiều thời gian làm hơn dự kiến. Mà toàn bộ lại phải lập trình trên một chiếc máy hackintosh nữa chứ.
+LOC_ID_TEXT_186	Đó là một tựa game khá nhạt nhòa. Lẽ ra chúng tôi đã có thể làm tốt hơn, nhưng cả nhóm đều chọn giải pháp an toàn sau vụ Band of Bears.
+LOC_ID_TEXT_187	Nhà Phát Triển
+LOC_ID_TEXT_188	Q\nThời gian phát triển: 1 tháng.\nNgày phát hành: 18 tháng 3, 2010
+LOC_ID_TEXT_189	Thời gian phát triển: 1 tháng.
+LOC_ID_TEXT_19	... Chủ yếu là phép thuật.
+LOC_ID_TEXT_190	Ngày phát hành: 18 tháng 3, 2010
+LOC_ID_TEXT_191	Dự án thứ tư của chúng tôi. Sau Tribal Tallies, chúng tôi nghỉ làm game vài tháng để tập trung vào công việc toàn thời gian. Rồi lại thấy ngứa ngáy chân tay nên quyết định làm một game giải đố.
+LOC_ID_TEXT_192	Đến lúc này, phần lớn các nhà sáng lập ban đầu của Cellar Door Games đã rời đi để tìm cơ hội khác, còn những kẻ thừa thãi bị bỏ lại chính là đội ngũ tạo nên công ty ngày nay.
+LOC_ID_TEXT_193	Game dùng cơ chế xếp hàng chuỗi combo, buộc người chơi phải tính toán cách các ô gạch rơi xuống để tạo ra những chuỗi combo khổng lồ.
+LOC_ID_TEXT_194	Chúng tôi phát hành miễn phí nhưng cũng chẳng ma nào thèm tải. Sau thất bại của Band of Bears, Tribal Tallies và Q, chúng tôi đã chuẩn bị tinh thần gói ghém đồ đạc và đóng cửa công ty.
+LOC_ID_TEXT_195	Nhà Phát Triển
+LOC_ID_TEXT_196	My First Quantum Translocator\nThời gian phát triển: 1 tháng.\nNgày phát hành: 13 tháng 10, 2010
+LOC_ID_TEXT_197	Thời gian phát triển: 1 tháng.
+LOC_ID_TEXT_198	Ngày phát hành: 13 tháng 10, 2010
+LOC_ID_TEXT_199	My First Quantum Translocator ra đời khi công ty đang ở đáy vực sâu nhất. Sau 3 tựa game thất bại, chúng tôi gần như buông xuôi về mặt tinh thần và quyết định làm con game flash nhỏ xíu này cho vui.
+LOC_ID_TEXT_2	Chào mừng Anh Hùng.
+LOC_ID_TEXT_20	Nhưng tài nghệ của ta không miễn phí đâuuuuu. Nếu ta khóa lâu đài này lại, ta sẽ lấy 40% toànnnnn bộ số vàng ngươi kiếm được!
+LOC_ID_TEXT_200	Trong suốt quá trình phát triển, chúng tôi chẳng đặt kỳ vọng gì cả, làm cho vui là chính.
+LOC_ID_TEXT_201	Không cần phải nói, phản hồi dành cho game cực kỳ bùng nổ và đó là lý do duy nhất khiến Cellar Door Games còn tồn tại đến hôm nay. Khoảnh khắc tung ra MFQT, chúng tôi biết mình không thể quay đầu nữa rồi.
+LOC_ID_TEXT_202	Thú vị là hầu hết mọi người đều nghĩ game lấy cảm hứng từ Portal, nhưng sự tương đồng đó hoàn toàn là ngẫu nhiên.
+LOC_ID_TEXT_203	Thật ra trò chơi bắt nguồn từ một vị tướng mà chúng tôi từng nghĩ ra cho tựa game League of Legends.
+LOC_ID_TEXT_204	Thực tế thì những điểm giống nhau giữa Portal và MFQT chỉ mới xuất hiện sau khi chúng tôi thêm phần đồ họa và cốt truyện hoàn chỉnh vào game.
+LOC_ID_TEXT_205	Dù sao đi nữa, chúng tôi rất tự hào về tựa game này. Lối chơi mượt mà và cái kết cũng rất đẹp.
+LOC_ID_TEXT_206	Nhà Phát Triển
+LOC_ID_TEXT_207	I Have 1 Day\nThời gian phát triển: 1,5 tháng.\nNgày phát hành: 15 tháng 4, 2011
+LOC_ID_TEXT_208	Thời gian phát triển: 1,5 tháng.
+LOC_ID_TEXT_209	Ngày phát hành: 15 tháng 4, 2011
+LOC_ID_TEXT_21	
+LOC_ID_TEXT_210	Nếu bạn hỏi trong tất cả các game chúng tôi từng làm, đâu là tựa game yêu thích nhất, cả nhóm sẽ đồng thanh trả lời là I Have 1 Day.
+LOC_ID_TEXT_211	Hồi nhỏ chúng tôi lớn lên cùng những tựa game phiêu lưu kinh điển như Kings Quest và Monkey Island, nên đây thực sự là lời tri ân của chúng tôi dành cho những trải nghiệm tuyệt vời nhất thuở chơi game.
+LOC_ID_TEXT_212	Trò chơi xoay quanh câu đố siêu thời gian, nơi người chơi chỉ có đúng 24 giờ để phá đảo.
+LOC_ID_TEXT_213	Mỗi câu đố có nhiều cách giải khác nhau kèm theo cái giá về thời gian, buộc người chơi phải tính toán phương án tối ưu nhất để giải quyết mọi thứ.
+LOC_ID_TEXT_214	Một sự thật thú vị là cái kết thứ hai được thêm vào gần như vào phút chót, và nếu thiếu nó thì cả trò chơi chắc chắn sẽ tệ hại lắm.
+LOC_ID_TEXT_215	Nhà Phát Triển
+LOC_ID_TEXT_216	Villainous\nThời gian phát triển: 3 tháng.\nNgày phát hành: 15 tháng 4, 2011
+LOC_ID_TEXT_217	Thời gian phát triển: 3 tháng.
+LOC_ID_TEXT_218	Ngày phát hành: 15 tháng 4, 2011
+LOC_ID_TEXT_219	Villainous là một trong những nước đi mạo hiểm nhất mà chúng tôi từng thử sức.
+LOC_ID_TEXT_22	Ngươi có muốn khóa lâu đài và chỉ nhận 60% số vàng không?
+LOC_ID_TEXT_220	Ý tưởng ban đầu là game thủ thành đảo ngược, nghe thì có vẻ hay ho đấy, nhưng chúng tôi đã rất chật vật để biến chữ 'có thể hay' thành 'thực sự hay'.
+LOC_ID_TEXT_221	Hầu hết người chơi đều tưởng quá trình làm game diễn ra suôn sẻ tự nhiên, nhưng thực tế dự án này đầy rẫy căng thẳng và tranh cãi.
+LOC_ID_TEXT_222	Toàn bộ ý tưởng đã bị đập đi làm lại 3, 4 lần trước khi chúng tôi chốt được phiên bản cuối cùng.
+LOC_ID_TEXT_223	Trớ trêu thay, tính đến nay Villainous lại là một trong những tựa game thành công vang dội nhất của chúng tôi. Và cũng là tựa game đau thương nhất.
+LOC_ID_TEXT_224	Nhà Phát Triển
+LOC_ID_TEXT_225	Bullet Audyssey\nThời gian phát triển: 3,5 tháng.\nNgày phát hành: 29 tháng 11, 2011
+LOC_ID_TEXT_226	Thời gian phát triển: 3,5 tháng.
+LOC_ID_TEXT_227	Ngày phát hành: 29 tháng 11, 2011
+LOC_ID_TEXT_228	Bullet Audyssey là tựa game cuối cùng của chúng tôi ngay trước khi bắt tay vào làm Rogue Legacy.
+LOC_ID_TEXT_229	Là một game bắn đạn điên cuồng dựa trên nhịp điệu và bản đồ phách nhạc, Bullet Audyssey là tựa game thử thách kỹ thuật khó nhằn nhất mà chúng tôi từng làm (ừ, khó hơn cả Rogue Legacy luôn đấy).
+LOC_ID_TEXT_23	
+LOC_ID_TEXT_230	Chỉ để tạo ra một màn chơi thôi đã cần tới 3 trình biên tập chạy song song cùng lúc.
+LOC_ID_TEXT_231	Quá trình phát triển trò này cũng hơi khác thường, vì đòi hỏi phải lập kế hoạch trước rất kỹ để mọi thứ khớp với nhau.
+LOC_ID_TEXT_232	Là những kẻ cực kỳ ghét viết tài liệu thiết kế, điều này chẳng dễ chịu chút nào, nên chúng tôi đành ngồi bàn bạc chay toàn bộ game mất tầm... nửa ngày trời.
+LOC_ID_TEXT_233	Trò chơi cho phép người chơi hấp thụ đạn của địch để bắn ngược lại, và việc hấp thụ phải đúng vào nhịp phách khớp với bản nhạc đang phát.
+LOC_ID_TEXT_234	Những buổi chơi thử đầu tiên đúng là thảm họa, vì game quá khó và người chơi phát điên ngay trong phút đầu tiên.
+LOC_ID_TEXT_235	Mà nói 'những buổi chơi thử' cho oai chứ thật ra chỉ có 1 ông không thèm thích game bắn đạn. Nhưng thế vẫn đông hơn nhóm thử nghiệm thường lệ của chúng tôi rồi.
+LOC_ID_TEXT_236	Game bán chẳng chạy mấy khi ra mắt. Thế là chúng tôi có thêm tự tin để làm Rogue Legacy!
+LOC_ID_TEXT_237	Xác Nhận
+LOC_ID_TEXT_238	Hủy
+LOC_ID_TEXT_239	Cảnh Báo!
+LOC_ID_TEXT_24	Ngươi có muốn khóa lâu đài và chỉ nhận 60% số vàng không?
+LOC_ID_TEXT_240	Bạn có chắc muốn bắt đầu trò chơi mới không? Mọi dữ liệu lưu trước đó sẽ bị xóa sạch.
+LOC_ID_TEXT_241	Khôi Phục Điều Khiển
+LOC_ID_TEXT_242	Bạn có chắc muốn khôi phục lại thiết lập điều khiển mặc định không?
+LOC_ID_TEXT_243	
+LOC_ID_TEXT_244	Bạn có chắc muốn bắt đầu cuộc phiêu lưu mới với anh hùng đã chọn này không?
+LOC_ID_TEXT_245	Đã Đổi Độ Phân Giải
+LOC_ID_TEXT_246	Bạn có chắc muốn chạy ở độ phân giải này không?\n(Độ phân giải sẽ tự hoàn nguyên sau 10 giây)
+LOC_ID_TEXT_247	
+LOC_ID_TEXT_248	Xóa File Lưu
+LOC_ID_TEXT_249	Bạn có chắc muốn xóa file lưu của mình không?\n(Mọi kỹ năng, đặc tính, dòng dõi và trang bị sẽ bị xóa VĨNH VIỄN)
+LOC_ID_TEXT_25	Kiến Trúc Sư
+LOC_ID_TEXT_250	(Mọi kỹ năng, đặc tính, dòng dõi và trang bị sẽ bị xóa VĨNH VIỄN)
+LOC_ID_TEXT_251	Xóa File Lưu
+LOC_ID_TEXT_252	Bạn có CHẮC CHẮN TUYỆT ĐỐI không? (Không rút lại được đâu nhé)\n(Mọi kỹ năng, đặc tính, dòng dõi và trang bị sẽ bị xóa VĨNH VIỄN)
+LOC_ID_TEXT_253	(Mọi kỹ năng, đặc tính, dòng dõi và trang bị sẽ bị xóa VĨNH VIỄN)
+LOC_ID_TEXT_254	
+LOC_ID_TEXT_255	Bạn có chắc muốn thoát ra màn hình chính không? (Trạng thái hiện tại sẽ được lưu lại)
+LOC_ID_TEXT_256	
+LOC_ID_TEXT_257	Bạn có chắc muốn thoát Rogue Legacy không? (Trạng thái hiện tại sẽ được lưu lại)
+LOC_ID_TEXT_258	Lỗi Lưu Game
+LOC_ID_TEXT_259	Ôi không! Không hiểu sao file lưu của bạn đã bị hỏng mất rồi!
+LOC_ID_TEXT_26	Xin lỗi nhóc, hiện giờ chưa có lâu đài nào để xây đâu. Cái đinh vít này chỉ để làm cảnh thôi.
+LOC_ID_TEXT_260	Đang thử tải bản sao lưu của trò chơi. Hy vọng nó không kéo lùi tiến trình của bạn quá xa!
+LOC_ID_TEXT_261	Lỗi Lưu Game
+LOC_ID_TEXT_262	Có vẻ bản sao lưu của bạn cũng không hoạt động rồi. Vui lòng liên hệ: support@cellardoorgames.com
+LOC_ID_TEXT_263	Lỗi Lưu Game
+LOC_ID_TEXT_264	Trò chơi đã lưu thất bại 3 lần liên tiếp.
+LOC_ID_TEXT_265	Phần mềm diệt virus và các chương trình sao lưu thủ công có thể xung đột với file lưu. Vui lòng tắt các chương trình này trước khi chạy game.
+LOC_ID_TEXT_27	Kiến Trúc Sư
+LOC_ID_TEXT_28	Ông bạn ơi, lâu đài khóa sẵn rồi mà.
+LOC_ID_TEXT_29	Kiến Trúc Sư
+LOC_ID_TEXT_3	Có lẽ ngươi giúp được ta đấy. Ta từng là thợ rèn vĩ đại nhất khắp thiên hạ. Nhưng một ngày nọ, lũ quái vật trong tòa lâu đài này đã tấn công lò rèn và cuỗm sạch bản thiết kế của ta.
+LOC_ID_TEXT_30	Tận hưởng điiiiii! Biết đâu ngươi lại vớ được vài kho báuuuuu mà tổ tiên ngươi bỏ sót!
+LOC_ID_TEXT_31	Charon
+LOC_ID_TEXT_32	... Muốn qua cổng phải nộp lộ phí.
+LOC_ID_TEXT_33	
+LOC_ID_TEXT_34	(Đưa cho Charon toàn bộ số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_35	
+LOC_ID_TEXT_36	(Đưa cho Charon toàn bộ số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_37	
+LOC_ID_TEXT_38	(Đưa cho Charon 90% số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_39	
+LOC_ID_TEXT_4	Không có mấy bản thiết kế đó, ta chỉ rèn được dao nĩa với đồ lặt vặt thôi.
+LOC_ID_TEXT_40	(Đưa cho Charon 80% số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_41	
+LOC_ID_TEXT_42	(Đưa cho Charon 70% số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_43	
+LOC_ID_TEXT_44	(Đưa cho Charon 60% số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_45	
+LOC_ID_TEXT_46	(Đưa cho Charon 50% số tiền của bạn và tiến vào lâu đài?)
+LOC_ID_TEXT_47	Charon
+LOC_ID_TEXT_48	Ồ hô hô! Thì ra ngươi có đồng obol của ta. Ta sẽ cho ngươi qua miễn phí, nhưng chỉ một lần này thôi đấy.
+LOC_ID_TEXT_49	Charon
+LOC_ID_TEXT_5	Xin hãy mang về bất kỳ bản thiết kế nào ngươi tìm thấy, ta sẽ rèn ra những trang bị tuyệt đỉnh nhất từ trước tới nay. TUYỆT ĐỈNH NHẤT. 
+LOC_ID_TEXT_50	Ồ hô! Đây là một đồng obol rất đặc biệt đấy.
+LOC_ID_TEXT_51	Đưa nó cho ta, rồi ta sẽ để linh hồn ngươi đi qua những cánh cổng khác.
+LOC_ID_TEXT_52	(Đưa đồng Obol cho Charon để trả lộ phí?)
+LOC_ID_TEXT_53	Charon
+LOC_ID_TEXT_54	Ồ hô! Đây là một đồng obol rất đặc biệt đấy.
+LOC_ID_TEXT_55	Đưa nó cho ta, rồi ta sẽ để linh hồn ngươi đi qua những cánh cổng khác.
+LOC_ID_TEXT_56	(Đưa đồng Obol cho Charon để trả lộ phí?)
+LOC_ID_TEXT_57	Charon
+LOC_ID_TEXT_58	Ồ hô! Đây là một đồng obol rất đặc biệt đấy.
+LOC_ID_TEXT_59	Đưa nó cho ta, rồi ta sẽ để linh hồn ngươi đi qua những cánh cổng khác.
+LOC_ID_TEXT_6	... Tất nhiên là có tính phí.
+LOC_ID_TEXT_60	(Đưa đồng Obol cho Charon để trả lộ phí?)
+LOC_ID_TEXT_61	Charon
+LOC_ID_TEXT_62	Ồ hô! Đây là một đồng obol rất đặc biệt đấy.
+LOC_ID_TEXT_63	Đưa nó cho ta, rồi ta sẽ để linh hồn ngươi đi qua những cánh cổng khác.
+LOC_ID_TEXT_64	(Đưa đồng Obol cho Charon để trả lộ phí?)
+LOC_ID_TEXT_65	Charon
+LOC_ID_TEXT_66	Ồ... Ngươi không nên cầm đồng obol này đâu.
+LOC_ID_TEXT_67	Chuẩn bị tinh thần đi.
+LOC_ID_TEXT_68	(Đưa đồng Obol cho Charon để trả lộ phí?)
+LOC_ID_TEXT_69	Điện Thờ Tâm Linh
+LOC_ID_TEXT_7	Pháp Sư Phù Phép
+LOC_ID_TEXT_70	Bạn có muốn cầu nguyện xin trợ giúp không?
+LOC_ID_TEXT_71	Trùm Cuối
+LOC_ID_TEXT_72	Chào mừng Anh Hùng! Ngươi đi được tới tận đây cũng khá ấn tượng đấy. Nhưng tiếc thay, hành trình của ngươi đến đây là hết!
+LOC_ID_TEXT_73	Rương Tiên - Không Có Gì
+LOC_ID_TEXT_74	KHÔNG CÓ CHỮ
+LOC_ID_TEXT_75	Tiêu Diệt Hết Quái Vật
+LOC_ID_TEXT_76	
+LOC_ID_TEXT_77	Máu Thấp
+LOC_ID_TEXT_78	
+LOC_ID_TEXT_79	Không Được Nhìn
+LOC_ID_TEXT_8	Xin chào Anh Hùng.
+LOC_ID_TEXT_80	
+LOC_ID_TEXT_81	Cấm Nhảy
+LOC_ID_TEXT_82	
+LOC_ID_TEXT_83	Cấm Gây Tiếng Động
+LOC_ID_TEXT_84	
+LOC_ID_TEXT_85	Đừng Chạm Sàn
+LOC_ID_TEXT_86	
+LOC_ID_TEXT_87	Cấm Đánh Nhau
+LOC_ID_TEXT_88	
+LOC_ID_TEXT_89	Đến Chỗ Ta Kịp Lúc
+LOC_ID_TEXT_9	Cho ta mượn đôi tai ngươi một lát được không, ta đang cần ngươi giúp.
+LOC_ID_TEXT_90	
+LOC_ID_TEXT_91	Không Nhận Sát Thương
+LOC_ID_TEXT_92	
+LOC_ID_TEXT_93	Tìm Ta Đi
+LOC_ID_TEXT_94	
+LOC_ID_TEXT_95	Rương Tiên
+LOC_ID_TEXT_96	Đừng có nhìn ta!
+LOC_ID_TEXT_97	Rương Tiên
+LOC_ID_TEXT_98	Cấm Nhảy
+LOC_ID_TEXT_99	Rương Tiên
+LOC_ID_THRONE_ROOM_OBJ_1	Nhấn
+LOC_ID_THRONE_ROOM_OBJ_1_NEW	Nhấn [Input:12] để Tấn Công
+LOC_ID_THRONE_ROOM_OBJ_2	để Tấn Công
+LOC_ID_TITLE_SCREEN_1	để Đổi Ô Lưu
+LOC_ID_TITLE_SCREEN_2	Tiếp Tục Hành Trình
+LOC_ID_TITLE_SCREEN_3	Chọn Người Thừa Kế
+LOC_ID_TITLE_SCREEN_4	Bắt Đầu Di Sản
+LOC_ID_TRADEMARK_GENERIC	{0} là thương hiệu của Cellar Door Games Inc. Bảo lưu mọi quyền.
+LOC_ID_TRAINING_DUMMY_1	Hình Nhân Tập Luyện
+LOC_ID_TRAINING_DUMMY_10	ĐAU QUÁ ĐIIII
+LOC_ID_TRAINING_DUMMY_11	Hự
+LOC_ID_TRAINING_DUMMY_12	Ui da
+LOC_ID_TRAINING_DUMMY_13	ẶC
+LOC_ID_TRAINING_DUMMY_14	Tôi đầu hàng!
+LOC_ID_TRAINING_DUMMY_15	Có biết tập tạ không đấy?
+LOC_ID_TRAINING_DUMMY_16	Được rồi, cú đó đau đấy
+LOC_ID_TRAINING_DUMMY_17	Gãi ngứa à
+LOC_ID_TRAINING_DUMMY_18	Chỉ có thế thôi à?
+LOC_ID_TRAINING_DUMMY_19	Ngươi có biết nâng tạ chăng?
+LOC_ID_TRAINING_DUMMY_2	Trời ơi!
+LOC_ID_TRAINING_DUMMY_20	Thử hay đấy
+LOC_ID_TRAINING_DUMMY_21	Yếu xìu
+LOC_ID_TRAINING_DUMMY_22	Thử lại đi
+LOC_ID_TRAINING_DUMMY_3	Đau quá!
+LOC_ID_TRAINING_DUMMY_4	Đau thấu xương luôn
+LOC_ID_TRAINING_DUMMY_5	DỪNG LẠI!!
+LOC_ID_TRAINING_DUMMY_6	Tôi làm gì nên tội chứ?
+LOC_ID_TRAINING_DUMMY_7	TẠI SAO???
+LOC_ID_TRAINING_DUMMY_8	Đừng đánh tôi nữa
+LOC_ID_TRAINING_DUMMY_9	Sao ngươi nỡ làm thế?
+LOC_ID_TRAIT_DESC_1	Bạn không nhìn thấy màu sắc vì chứng đơn sắc.
+LOC_ID_TRAIT_DESC_10	Bạn gầy nhom nên ăn một đòn là bay vèo.
+LOC_ID_TRAIT_DESC_11	Bạn rất khó nhớ nổi mình đang ở đâu.
+LOC_ID_TRAIT_DESC_12	Thanh Máu và Mana của bạn bị tráo đổi cho nhau. Ai mà ngờ được chứ?
+LOC_ID_TRAIT_DESC_13	%#&@!
+LOC_ID_TRAIT_DESC_14	Tràn trề năng lượng! Bạn di chuyển nhanh hơn.
+LOC_ID_TRAIT_DESC_15	Phải. Dọn. Sạch. Nhà. Đập phá đồ đạc để hồi Mana.
+LOC_ID_TRAIT_DESC_16	Cơ bắp lúc nào cũng căng đét. Đòn đánh hất văng kẻ địch xa hơn.
+LOC_ID_TRAIT_DESC_17	Tay chân bạn yếu ớt. Kẻ địch sẽ không bị đẩy lùi.
+LOC_ID_TRAIT_DESC_18	Bạn không nhìn thấy chiều sâu 3D.
+LOC_ID_TRAIT_DESC_19	Ngay cả những anh hùng quả cảm nhất cũng có thể mắc hội chứng ruột kích thích.
+LOC_ID_TRAIT_DESC_2	Bạn thích các quý cô.
+LOC_ID_TRAIT_DESC_20	Chào mừng đến với thị trấn Nôn Mửa.
+LOC_ID_TRAIT_DESC_21	Không có tầm nhìn ngoại vi.
+LOC_ID_TRAIT_DESC_22	Bạn có tới hai bàn tay trái nên không thể tung phép cho tử tế.
+LOC_ID_TRAIT_DESC_23	Bệnh Động Mạch Ngoại Biên. Không có mạch ở chân.
+LOC_ID_TRAIT_DESC_24	Lũ gà làm bạn hoảng hồn.
+LOC_ID_TRAIT_DESC_25	Bạn có xu hướng LÀM QUÁ mọi chuyện.
+LOC_ID_TRAIT_DESC_26	Bạn bị điên rồi.
+LOC_ID_TRAIT_DESC_27	Cơ thể bạn cực kỳ dẻo dai.
+LOC_ID_TRAIT_DESC_28	Bạn ghi nhớ mọi thứ rõ mồn một.
+LOC_ID_TRAIT_DESC_29	Bạn nhớ nhung những ngày xưa tươi đẹp.
+LOC_ID_TRAIT_DESC_2b	Bạn mê các chàng trai.
+LOC_ID_TRAIT_DESC_3	Mọi thứ ở xa đều mờ mịt.
+LOC_ID_TRAIT_DESC_30	Vô cảm với cơn đau bẩm sinh. Chẳng biết đau là gì.
+LOC_ID_TRAIT_DESC_31	Bạn rất có tài. Chỉ có vài vấn đề nhỏ thôi.
+LOC_ID_TRAIT_DESC_32	Chẳng có cái thìa nĩa nào đâu.
+LOC_ID_TRAIT_DESC_33	Bạn làm vỡ đủ thứ trên đời.
+LOC_ID_TRAIT_DESC_34	Bạn dẫn điện cực kỳ tốt.
+LOC_ID_TRAIT_DESC_35	Tối om quá.
+LOC_ID_TRAIT_DESC_36	Bạn bị co giật cơ ngẫu nhiên.
+LOC_ID_TRAIT_DESC_37	Bạn chẳng thể phân biệt ai với ai.
+LOC_ID_TRAIT_DESC_4	Mọi thứ ở gần đều mờ mịt.
+LOC_ID_TRAIT_DESC_5	Bna gạp khố khắn khi đco cữh.
+LOC_ID_TRAIT_DESC_6	Bạn sinh ra để làm cầu thủ bóng rổ.
+LOC_ID_TRAIT_DESC_7	Bạn chẳng bao giờ đủ chiều cao chơi tàu lượn siêu tốc.
+LOC_ID_TRAIT_DESC_8	Đầu hói nhưng vẫn đẹp rạng ngời.
+LOC_ID_TRAIT_DESC_9	Bạn nặng ký quá mức nên kẻ địch chẳng thể hất lùi bạn.
+LOC_ID_TRAIT_PROF_1	Không thấy màu sắc.
+LOC_ID_TRAIT_PROF_10	Bị đánh là bay xa.
+LOC_ID_TRAIT_PROF_11	Bạn đang ở đâu thế?
+LOC_ID_TRAIT_PROF_12	Đổi chỗ Máu và Mana.
+LOC_ID_TRAIT_PROF_13	%#&@!
+LOC_ID_TRAIT_PROF_14	Di chuyển nhanh hơn.
+LOC_ID_TRAIT_PROF_15	Đập đồ để hồi Mana.
+LOC_ID_TRAIT_PROF_16	Đánh bay kẻ địch tít mù.
+LOC_ID_TRAIT_PROF_17	Không đẩy lùi được địch.
+LOC_ID_TRAIT_PROF_18	Không nhìn được 3D.
+LOC_ID_TRAIT_PROF_19	Bạn đánh rắm liên tục.
+LOC_ID_TRAIT_PROF_2	Bạn thích các quý cô.
+LOC_ID_TRAIT_PROF_20	Mọi thứ đảo lộn ngược.
+LOC_ID_TRAIT_PROF_21	Không có cảnh báo sớm.
+LOC_ID_TRAIT_PROF_22	Phép bắn ra từ sau lưng.
+LOC_ID_TRAIT_PROF_23	Không có mạch ở chân.
+LOC_ID_TRAIT_PROF_24	Bạn rất sợ gà.
+LOC_ID_TRAIT_PROF_25	Phóng đại sát thương nhận vào.
+LOC_ID_TRAIT_PROF_26	Thấy những thứ không có thật.
+LOC_ID_TRAIT_PROF_27	Xoay người được khi đang đánh.
+LOC_ID_TRAIT_PROF_28	Ghi nhớ vị trí kẻ địch.
+LOC_ID_TRAIT_PROF_29	Mọi thứ mang màu hoài cổ.
+LOC_ID_TRAIT_PROF_2b	Bạn mê các chàng trai.
+LOC_ID_TRAIT_PROF_3	Nhìn xa bị mờ.
+LOC_ID_TRAIT_PROF_30	Ẩn thanh máu.
+LOC_ID_TRAIT_PROF_31	Phép thuật ngẫu nhiên.
+LOC_ID_TRAIT_PROF_32	Chẳng có cái thìa nĩa nào đâu.
+LOC_ID_TRAIT_PROF_33	Phá đồ đạc và mất thăng bằng.
+LOC_ID_TRAIT_PROF_34	Bục nhảy luôn mở sẵn.
+LOC_ID_TRAIT_PROF_35	Màn hình tối om.
+LOC_ID_TRAIT_PROF_36	Co giật cơ ngẫu nhiên.
+LOC_ID_TRAIT_PROF_37	Không phân biệt được người.
+LOC_ID_TRAIT_PROF_4	Nhìn gần bị mờ.
+LOC_ID_TRAIT_PROF_5	Bna gạp khố khắn khi đco cữh.
+LOC_ID_TRAIT_PROF_6	Bạn to khổng lồ.
+LOC_ID_TRAIT_PROF_7	Bạn bé tí hon.
+LOC_ID_TRAIT_PROF_8	Bạn bị hói.
+LOC_ID_TRAIT_PROF_9	Không thể bị đẩy lùi.
+LOC_ID_TRAIT_TYPE_1	Mù Màu
+LOC_ID_TRAIT_TYPE_10	Tạng Gầy
+LOC_ID_TRAIT_TYPE_11	Alzheimer
+LOC_ID_TRAIT_TYPE_12	Tim Đảo Ngược
+LOC_ID_TRAIT_TYPE_13	Chửi Thề
+LOC_ID_TRAIT_TYPE_14	Tăng Động
+LOC_ID_TRAIT_TYPE_15	O.C.D.
+LOC_ID_TRAIT_TYPE_16	Thừa Hormone
+LOC_ID_TRAIT_TYPE_17	Nhược Cơ
+LOC_ID_TRAIT_TYPE_18	Mù Nổi 3D
+LOC_ID_TRAIT_TYPE_19	Ruột Kích Thích
+LOC_ID_TRAIT_TYPE_2	Đồng Tính
+LOC_ID_TRAIT_TYPE_20	Chóng Mặt
+LOC_ID_TRAIT_TYPE_21	Thị Lực Hẹp
+LOC_ID_TRAIT_TYPE_22	Hai Tay Trái
+LOC_ID_TRAIT_TYPE_23	P.A.D.
+LOC_ID_TRAIT_TYPE_24	Sợ Gà
+LOC_ID_TRAIT_TYPE_25	Bệnh Tưởng
+LOC_ID_TRAIT_TYPE_26	Hoang Tưởng
+LOC_ID_TRAIT_TYPE_27	Dẻo Dai
+LOC_ID_TRAIT_TYPE_28	Nhớ Như In
+LOC_ID_TRAIT_TYPE_29	Hoài Cổ
+LOC_ID_TRAIT_TYPE_3	Cận Thị
+LOC_ID_TRAIT_TYPE_30	C.I.P.
+LOC_ID_TRAIT_TYPE_31	Thiên Tài
+LOC_ID_TRAIT_TYPE_32	Người Được Chọn
+LOC_ID_TRAIT_TYPE_33	Hậu Đậu
+LOC_ID_TRAIT_TYPE_34	Nhạy Điện Từ
+LOC_ID_TRAIT_TYPE_35	Tăng Nhãn Áp
+LOC_ID_TRAIT_TYPE_36	Co Giật Cơ
+LOC_ID_TRAIT_TYPE_37	Mù Khuôn Mặt
+LOC_ID_TRAIT_TYPE_4	Viễn Thị
+LOC_ID_TRAIT_TYPE_5	Khó Đọc
+LOC_ID_TRAIT_TYPE_6	Khổng Lồ
+LOC_ID_TRAIT_TYPE_7	Tí Hon
+LOC_ID_TRAIT_TYPE_8	Hói Đầu
+LOC_ID_TRAIT_TYPE_9	Tạng Béo
+LOC_ID_TUTORIAL_CREDITS_TITLE_1	Phát Triển Bởi
+LOC_ID_TUTORIAL_CREDITS_TITLE_2	Thiết Kế
+LOC_ID_TUTORIAL_CREDITS_TITLE_3	Lập Trình
+LOC_ID_TUTORIAL_CREDITS_TITLE_4	Sản Xuất
+LOC_ID_TUTORIAL_CREDITS_TITLE_5	Mỹ Thuật
+LOC_ID_TUTORIAL_CREDITS_TITLE_6	Thiết Kế Âm Thanh & Âm Nhạc
+LOC_ID_TUTORIAL_CREDITS_TITLE_7	Âm Nhạc
+LOC_ID_TUTORIAL_CREDITS_TITLE_8	
+LOC_ID_TUTORIAL_ROOM_OBJ_1	Nhấn
+LOC_ID_TUTORIAL_ROOM_OBJ_10	Đánh Xuống thứ này
+LOC_ID_TUTORIAL_ROOM_OBJ_11	Nhấn [Input:11] để Nhảy
+LOC_ID_TUTORIAL_ROOM_OBJ_12	Giữ [Input:11] để Nhảy Cao Hơn
+LOC_ID_TUTORIAL_ROOM_OBJ_13	Nhấn [Input:12] để Tấn Công
+LOC_ID_TUTORIAL_ROOM_OBJ_14	Giữ [Input:19] và Nhấn [Input:11] để Rơi Xuống Bục
+LOC_ID_TUTORIAL_ROOM_OBJ_15	(Trên không) Giữ [Input:19] và Nhấn [Input:12] để Đánh Xuống
+LOC_ID_TUTORIAL_ROOM_OBJ_16	Nhấn [Input:10] để Nhảy
+LOC_ID_TUTORIAL_ROOM_OBJ_17	Giữ [Input:10] để Nhảy Cao Hơn
+LOC_ID_TUTORIAL_ROOM_OBJ_18	Nhấn [Input:12] để Tấn Công
+LOC_ID_TUTORIAL_ROOM_OBJ_19	Giữ [Input:18] và Nhấn [Input:10] để Rơi Xuống Bục
+LOC_ID_TUTORIAL_ROOM_OBJ_2	để Nhảy
+LOC_ID_TUTORIAL_ROOM_OBJ_20	(Trên không) Giữ [Input:18] và Nhấn [Input:12] để Đánh Xuống
+LOC_ID_TUTORIAL_ROOM_OBJ_3	Giữ
+LOC_ID_TUTORIAL_ROOM_OBJ_4	để Nhảy Cao Hơn
+LOC_ID_TUTORIAL_ROOM_OBJ_5	để Tấn Công
+LOC_ID_TUTORIAL_ROOM_OBJ_6	và Nhấn
+LOC_ID_TUTORIAL_ROOM_OBJ_7	để Rơi Xuống Bục
+LOC_ID_TUTORIAL_ROOM_OBJ_8	(Trên không) Giữ
+LOC_ID_TUTORIAL_ROOM_OBJ_9	để Đánh Xuống
+LOC_ID_UNLOCK_TRAITOR_OPTIONS	Mở Khóa Kẻ Phản Bội
+LOC_ID_UNLOCK_TRAITOR_OPTIONS_F	Mở Khóa Kẻ Phản Bội

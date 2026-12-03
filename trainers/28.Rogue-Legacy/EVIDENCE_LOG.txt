@@ -1,0 +1,18 @@
+[ROGUE LEGACY RE & VERIFICATION EVIDENCE LOG]
+Engine: Standalone .NET Framework 4.0 x86 (I386, ILOnly, Required32Bit) + FNA 22.3.0.0 + DS2DEngine + InputSystem
+Vanilla Hashes:
+  RogueLegacy.exe = FFB72F3AE0E7B6BDE5A7E67590D2AB32EBEBD26BA5982BFE1048B94652BE6103
+  DS2DEngine.dll  = 6876040B54C85526C0E8ACE781472334E17113EC2C845D018E2FB5584311F008
+  FNA.dll         = 143F5587EA1DFA7BA6EAF74275E5C374467714825AEE42998C0C84A26E73656F
+
+Evidence Branches (artifacts/roguelegacy/):
+  SUBAGENT-COMBAT-01       -> RogueCastle.PlayerObj.HitPlayer(GameObj), RogueCastle.EnemyObj.HitEnemy(int, Vector2, bool), PlayerObj.Update(GameTime)
+  SUBAGENT-ECONOMY-02      -> RogueCastle.PlayerStats.set_Gold(int), PlayerObj.get_MaxWeight(), PlayerObj.CurrentMana, PlayerStats.GetBlueprintArray/GetRuneArray, SkillSystem
+  SUBAGENT-MOVEMENT-03     -> RogueCastle.PlayerObj.get_TotalDoubleJumps, get_TotalAirDashes, m_doubleJumpCount, m_airDashCount, get_TotalMovementSpeed
+  SUBAGENT-MAP-04          -> RogueCastle.ProceduralLevelScreen.Update/Draw, RogueCastle.MapObj.AddAllRooms/DrawRenderTargets, ItemDropManager
+  SUBAGENT-LOCALIZATION-05 -> RogueCastle.Resources.LocStrings.resources (1619 entries), LocaleBuilder, LanguageOptionsObj, Game.LoadAllSpriteFonts/ChangeBitmapLanguage, TextObj/KeyIconTextObj
+
+Live Single-Process Verification (TRAINER_SELFTEST=1 + VI_SELFTEST=1):
+  Hooks Applied: Trainer 13/13 (failed=0) | Vietnamese 14/14 (failed=0)
+  Trainer Result: PASS_READY_FOR_HUMAN (ExitCode=0)
+  VI Result:      PASS (strings_loaded=1619, missing_glyph_count=0, measure_string_failures=0, dropdown_has_tieng_viet=true)

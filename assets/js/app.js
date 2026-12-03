@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 27 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 28 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">27</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">28</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">12</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">13</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -77,6 +77,7 @@
       tr_knightica: 'Plugin BepInEx thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch đủ 1.816 chuỗi (giao diện, Chỉ Huy, Binh Chủng, Vật Phẩm, Phép Thuật, Thế Giới & Bách Khoa) kèm bộ font Noto Sans SDF 134 ký tự. Không sửa file game nào.',
       tr_motd: 'Gói Việt hóa thay thẻ ngôn ngữ tiếng Anh của game bằng bản dịch Việt: toàn bộ 3.221 chuỗi (giao diện, hội thoại, nhật ký, nhiệm vụ, vật phẩm), kèm font Cardo bổ sung 64 chữ cái tiếng Việt. Không cần UE4SS, không sửa file game nào.',
       tr_9years: 'Công cụ thay font BepInEx và bản dịch hội thoại cốt truyện hoàn chỉnh.',
+      tr_roguelegacy: 'Plugin AppDomainManager + HarmonyX thêm Tiếng Việt vào Tùy chọn: dịch đủ 1.619 chuỗi LocStrings kèm 4 bộ font FNA Noto Sans dựng lúc chạy. Không sửa file game nào.',
       tr_voidwrought: 'Bộ chặn bảng bản địa hóa BepInEx và bộ nạp atlas font tiếng Việt.',
       tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
       tech_title: 'Kiến trúc dịch ngược',
@@ -2499,6 +2500,103 @@
             "key": "F11",
             "effect": "Hide / show the trainer panel",
             "effect_vi": "Ẩn / hiện bảng trainer"
+          }
+        ]
+      },
+      {
+        "id": "rogue-legacy",
+        "title": "Rogue Legacy",
+        "version": "v1.0.0",
+        "engine": ".NET 4.0 x86 (FNA)",
+        "injection": "RLModLoader AppDomainManager + HarmonyX",
+        "thumbnail": "assets/thumbnails/roguelegacy.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/RogueLegacy-Trainer-v1.zip",
+        "repoFolder": "trainers/28.Rogue-Legacy",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Roguelike",
+          "Platformer",
+          "Action",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable .NET 4.0 AppDomainManager + HarmonyX in-game overlay trainer with independent God Mode, +50k Gold boost, Infinite Money/Mana/Carry Weight, Unlimited Jump & Air Dash, 1x/2x/3x Move Speed, Full Map Reveal & Chest/Drop ESP, One-Hit Kill, and full Vietnamese localization coexistence.",
+        "description_vi": "Trainer overlay trong game dùng .NET 4.0 AppDomainManager + HarmonyX: Bất tử độc lập, +50.000 Vàng, Tiền/Mana/Tải trọng vô hạn, Nhảy & Lướt trên không vô hạn, Tốc độ di chuyển 1x/2x/3x, Mở toàn bản đồ & ESP Rương/Vật phẩm, Hạ gục 1 đòn và tương thích song song bản Việt hóa.",
+        "features": [
+          "In-Game Overlay Menu (Insert / Home, Draggable)",
+          "God Mode (F1 - Independent of One-Hit Kill)",
+          "Add +50,000 Gold (F2)",
+          "Unlimited Money, Infinite Mana & 9999 Carry Weight (F3)",
+          "Unlimited Double Jump & Air Dash (F4)",
+          "Character Move Speed Cycle 1x / 2x / 3x (F5)",
+          "Full Map Reveal, Chest/Enemy Markers & World Item ESP (F6)",
+          "One-Hit Kill on Enemies (F7)",
+          "Unlock All Blueprints & Runes (F8)",
+          "Unlock All Rune Abilities (F9) + Full Heal, Max Manor & Kill Room"
+        ],
+        "features_vi": [
+          "Menu overlay trong game (Insert / Home, kéo thả chuột)",
+          "Bất tử (F1 - tách biệt hoàn toàn khỏi One-Hit Kill)",
+          "Cộng +50.000 Vàng (F2)",
+          "Vàng vô hạn, Mana vô hạn & Tải trọng 9999 (F3)",
+          "Nhảy kép & Lướt trên không vô hạn (F4)",
+          "Tốc độ di chuyển nhân vật 1x / 2x / 3x (F5)",
+          "Mở toàn bộ bản đồ, Đánh dấu rương/địch & ESP Vật phẩm (F6)",
+          "Hạ gục kẻ địch một đòn (F7)",
+          "Mở khóa toàn bộ Bản Thiết Kế & Cổ Ngữ (F8)",
+          "Mở khóa toàn bộ Năng lực Cổ Ngữ (F9) + Hồi đầy, Max Lâu Đài & Dọn phòng"
+        ],
+        "hotkeys": [
+          {
+            "key": "Insert / Home",
+            "effect": "Toggle In-Game Trainer Overlay Menu",
+            "effect_vi": "Bật/tắt menu overlay trainer trong game"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (Blocks HitPlayer damage & knockback)",
+            "effect_vi": "Bất tử (chặn sát thương & đẩy lùi trong HitPlayer)"
+          },
+          {
+            "key": "F2",
+            "effect": "Add +50,000 Gold & refresh active shop/HUD text",
+            "effect_vi": "Cộng +50.000 Vàng & làm mới ngay HUD/cửa hàng"
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Gold (>= 999,999), Infinite Mana & Max Weight 9999",
+            "effect_vi": "Vàng vô hạn (>= 999.999), Mana vô hạn & Tải trọng tối đa 9999"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Double Jumps & Air Dashes",
+            "effect_vi": "Nhảy kép & Lướt trên không vô hạn"
+          },
+          {
+            "key": "F5",
+            "effect": "Cycle Character Move Speed (1x -> 2x -> 3x)",
+            "effect_vi": "Đổi tốc độ di chuyển nhân vật (1x -> 2x -> 3x)"
+          },
+          {
+            "key": "F6",
+            "effect": "Reveal All Rooms/Chests/Enemies & Draw World Item ESP",
+            "effect_vi": "Hiện toàn bộ phòng/rương/địch trên bản đồ & vẽ ESP vật phẩm rơi"
+          },
+          {
+            "key": "F7",
+            "effect": "One-Hit Kill on Enemies (9,999,999 dmg)",
+            "effect_vi": "Hạ gục kẻ địch một đòn (9.999.999 sát thương)"
+          },
+          {
+            "key": "F8",
+            "effect": "Unlock All Blueprints (5x15) & Runes (5x11)",
+            "effect_vi": "Mở khóa toàn bộ Bản Thiết Kế (5x15) & Cổ Ngữ (5x11)"
+          },
+          {
+            "key": "F9",
+            "effect": "Toggle Unlock All Rune Abilities (5x stacks)",
+            "effect_vi": "Bật/tắt mở khóa toàn bộ năng lực Cổ Ngữ (x5 cộng dồn)"
           }
         ]
       }

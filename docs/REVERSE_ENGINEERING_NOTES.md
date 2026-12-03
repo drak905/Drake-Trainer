@@ -21,6 +21,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Native AOT (64-bit)** | ScourgeBringer | **Static Module-Anchored Pointer Path** | Module Base Offset + Hardware Data Breakpoint |
 | **Construct 3 / WebView2** | Sol Cesto | **Chrome DevTools Protocol (CDP)** WebSocket Injector | Python websockets / CDP client, Web Worker hook |
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
+| **.NET Framework 4.0 x86 (FNA)** | Rogue Legacy | **`.NET AppDomainManager` (`RogueLegacy.exe.config`) + HarmonyX** | ILSpy, HarmonyX (`net20`), GDI+ `SpriteFont` rasterizer |
 
 ---
 
@@ -74,6 +75,13 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - UE4SS v4.0.0 runs on the shipping UE 5.6.1 executable with stock settings. The game ships its own cheat library (`BP_CheatFunctionLibrary`: `SetGold`, `SetAllAbilities`, `KillNearbyEnemies`, ...), which works when built with `StaticConstructObject`. The object is not rooted, so the trainer builds a fresh one per use to avoid a garbage-collection crash.
   - God Mode pre-hooks `CoreGameInstance:DecreaseCurrentHP` and `UpdateCurrentHP`, so no flag is written into the save (the game's own God Mode flag is saved into the slot).
   - The Vietnamese pack needs no Lua: the game's `en` `.locres` (version 3) is rewritten string by string and mounted through an override pak (`pakchunk99-Windows_P.pak`) together with a Cardo font that has the 64 missing Vietnamese letters added.
+
+### 2.8 .NET Framework 4.0 AppDomainManager + HarmonyX (FNA)
+* **Target Games**: *Rogue Legacy*.
+* **Mechanism**:
+  - Instead of modifying `RogueLegacy.exe` on disk, a custom `.NET Framework 4.0` x86 `AppDomainManager` (`RLModLoader.dll`) is configured via `RogueLegacy.exe.config`, resolving HarmonyX dependencies from `Mods\Core\` and loading `Mods\*.dll` before `FNA` game startup.
+  - Because `Game.PlayerStats.GodMode` couples player invulnerability to enemy one-hit kill (`9,999,999` damage), the trainer patches `PlayerObj.HitPlayer`, `EnemyObj.HitEnemy`, `PlayerStats.set_Gold`, `PlayerObj.TotalDoubleJumps`/`TotalAirDashes`/`TotalMovementSpeed`/`MaxWeight`, `MapObj.DrawRenderTargets`, and `ProceduralLevelScreen.Draw` independently via HarmonyX.
+  - Bundled XNA `.xnb` sprite fonts lack Vietnamese diacritics and have `DefaultCharacter = null`. The Vietnamese plugin extracts all 1,619 `LocStrings.resources` entries into embedded UTF-8 tables, rasterizes four Noto Sans `SpriteFont` atlases (`ViSmall`, `ViRegular`, `ViBold`, `ViLarge`) at runtime via `System.Drawing` + FNA's internal `SpriteFont` constructor, registers them in `SpriteFontArray.SpriteFontList`, and injects `Tiếng Việt` into `Options -> Language` cleanly.
 
 ---
 
