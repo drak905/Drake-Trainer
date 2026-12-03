@@ -1,0 +1,582 @@
+,,language_name,,Tiếng Việt
+,,language_name_lowercase,,tiếng việt
+,,language_name_english,,Vietnamese
+,,language_code,,vi-VN
+,,language_font_main_regular,,DragonVietSans-Regular.ttf
+,,language_font_main_medium,,DragonVietSans-SemiBold.ttf
+,,title_play,,chơi
+,,title_gallery,,thư viện
+,,title_options,,tùy chọn
+,,title_quit,,thoát
+,,title_xb1_start,,bắt đầu
+,,title_xb1_switch_profile_prompt,,Đổi hồ sơ
+,,title_xb1_please_wait,,vui lòng chờ
+,,title_xb1_username,,Đã đăng nhập: %(NAME)
+,,save_header_no,,LƯU %d
+,,save_header_date,,%(HOURS):%(MINUTES)
+,,save_newgame,,trò chơi mới
+,,save_empty,,trống
+,,save_newgame_prompt,,Tạo ô lưu mới
+,,save_delete_prompt,,Xóa ô lưu
+,,save_resume_prompt,,Tiếp tục
+,,save_select_slot,,CHỌN Ô LƯU
+,,save_select_difficulty,,CHỌN ĐỘ KHÓ
+,,save_select_difficulty_prompt,,Chọn độ khó
+,,save_select_hero,,CHỌN NHÂN VẬT
+,,save_select_hero_prompt,,Bắt đầu
+,,save_delete_confirm_title,,XÓA Ô LƯU?
+,,save_delete_confirm_desc,,Bạn chắc chắn muốn xóa ô lưu này? Toàn bộ tiến trình sẽ mất!
+,,save_delete_confirm_delete,,"có, xóa ô lưu này"
+,,save_delete_confirm_cancel,,"không, quay lại menu"
+,,save_delete_confirm_prompt,,Xác nhận
+,,password_input_title,,NHẬP MẬT KHẨU RETRO
+,,password_input_prompt,,Nhập mật khẩu retro
+,,password_input_desc,,"Bạn có thể chơi tiếp ván cũ bằng mật khẩu của bản 1989.
+Bạn cũng có thể nhận mật khẩu mới trong làng."
+,,password_input_validate_prompt,,Xác nhận mật khẩu
+,,move_prompt,,Di chuyển
+,,select_prompt,,Chọn
+,,enter_prompt,,Vào
+,,toggle_prompt,,Bật/tắt
+,,choose_prompt,,Chọn
+,,adjust_prompt,,Chỉnh
+,,back_prompt,,Quay lại
+,,continue_prompt,,Tiếp tục
+,,retry_prompt,,Thử lại
+,,yes_prompt,,Có
+,,no_prompt,,Không
+,,edit_prompt,,Sửa
+,,delete_prompt,,Xóa
+,,difficulty_0_name,,Dễ
+,,difficulty_0_desc,,"Cho người chơi thư giãn hoặc nhỏ tuổi!
+Quái vật dễ hạ hơn.
+Bạn có thêm bình thuốc hồi máu."
+,,difficulty_1_name,,Bình thường
+,,difficulty_1_desc,,"Độ khó bình thường. 
+Thử thách vừa phải cho đa số người chơi."
+,,difficulty_2_name,,Khó
+,,difficulty_2_desc,,"Cho nhà thám hiểm lão luyện!
+Quái vật khó hạ hơn.
+Bạn bị giới hạn thời gian."
+,,difficulty_3_name,,Cực khó
+,,difficulty_3_desc,,Không khuyến khích.
+,,hero_select_0,,Chàng trai
+,,hero_select_0_desc,,"Nhà thám hiểm kinh điển. Cậu đổi ván trượt lấy kiếm và khiên.
+Cậu lang thang khắp Monster Land để tìm Rồng Meka.
+(Kiểu tóc hoàn hảo)"
+,,hero_select_1,,Cô gái
+,,hero_select_1_desc,,"Cô đến để góp vui và cô rất nghiêm túc!
+Cô lang thang khắp Monster Land để tìm Rồng Meka.
+(Kiểu tóc hoàn hảo)"
+,,gallery_title,,THƯ VIỆN
+,,gallery_select_prompt,,Chọn
+,,gallery_view_prompt,,Xem
+,,gallery_date_fmt_year,,%(YEAR)
+,,gallery_date_fmt_yearmonth,,%(YEAR)/%(MONTH)
+,,gallery_category_illustrations,,Tranh minh họa
+,,gallery_category_characters,,Nhân vật
+,,gallery_category_character_design,,Thiết kế nhân vật
+,,gallery_category_character_dev,,Phát triển nhân vật
+,,gallery_category_character_anim,,Hoạt ảnh nhân vật
+,,gallery_category_monsters,,Quái vật
+,,gallery_category_dragons,,Rồng
+,,gallery_category_locations,,Địa điểm
+,,gallery_category_backgrounds,,Phông nền
+,,gallery_category_roughs,,Bản phác
+,,gallery_category_animations,,Hoạt ảnh
+,,gallery_category_audio_sessions,,Buổi thu âm
+,,gallery_category_trailers,,Trailer
+,,gallery_category_promotional_video,,Video quảng bá
+,,pause_title,,tạm dừng
+,,pause_resume,,tiếp tục
+,,pause_resume_prompt,,Tiếp tục
+,,pause_options,,tùy chọn
+,,pause_options_prompt,,Tùy chọn
+,,pause_return,,về màn hình chính
+,,pause_return_prompt,,Về màn hình chính
+,,pause_help,,trợ giúp
+,,pause_how_to_play,,cách chơi
+,,options_retro,,retro
+,,options_audio,,âm thanh
+,,options_video,,hình ảnh
+,,options_rumble,,rung
+,,options_settings,,cài đặt
+,,options_controls,,điều khiển
+,,options_language,,ngôn ngữ
+,,options_credits,,đội ngũ
+,,options_debug,,gỡ lỗi
+,,options_back,,quay lại
+,,options_rumble_rumble,,rung
+,,options_rumble_rumble_switch,,rung
+,,options_language_revert,,<ngôn ngữ mặc định>
+,,options_retro_retro_visuals,,hình ảnh retro
+,,options_retro_retro_music,,nhạc retro
+,,options_retro_retro_sfx,,hiệu ứng âm retro
+,,options_retro_retro_inventory,,túi đồ retro
+,,options_retro_retro,,retro
+,,options_retro_modern,,hiện đại
+,,options_retro_hide_icon,,ẩn biểu tượng
+,,options_retro_advanced,,cài đặt nâng cao
+,,options_retro_retro_effects,,hiệu ứng màn hình retro
+,,options_retro_opt_scanlines,,hiệu ứng vạch quét
+,,options_retro_opt_old_monitor,,hiệu ứng màn hình cũ
+,,options_retro_opt_monitor_curvature,,độ cong màn hình
+,,options_retro_opt_fm_unit,,bộ âm thanh FM
+,,options_audio_music_volume,,nhạc
+,,options_audio_sfx_volume,,hiệu ứng âm
+,,options_video_resolution,,độ phân giải
+,,options_video_game_resolution,,độ phân giải game
+,,options_video_fs_resolution,,độ phân giải toàn màn hình
+,,options_video_fs_resolution_desktop,,như màn hình nền
+,,options_video_backbuffer_resolution,,độ phân giải backbuffer
+,,options_video_display_mode,,chế độ hiển thị
+,,options_video_display_mode_fullscreen,,toàn màn hình
+,,options_video_display_mode_windowed,,cửa sổ
+,,options_video_display_mode_borderless,,không viền
+,,options_video_vsync,,đồng bộ dọc
+,,options_video_framerate_limiter,,giới hạn khung hình
+,,options_video_display_framerate,,hiện khung hình/giây
+,,options_video_display_21_9_borders,,hiện viền 21:9
+,,options_video_display_21_9_4_3_borders,,hiện viền 21:9 / 4:3
+,,options_video_screen_setup,,chỉnh màn hình
+,,options_controls_gamepad_icons,,biểu tượng tay cầm
+,,options_controls_gamepad_icons_steam,,Steam Controller
+,,options_controls_pause_when_unfocused,,tạm dừng khi mất tiêu điểm
+,,options_controls_allow_keyboard_when_unfocused,,cho dùng bàn phím khi mất tiêu điểm
+,,options_controls_allow_gamepad_when_unfocused,,cho dùng tay cầm khi mất tiêu điểm
+,,options_controls_settings,,cài đặt điều khiển
+,,options_controls_keyboard_settings,,cài đặt bàn phím
+,,options_controls_gamepad_settings,,cài đặt tay cầm
+,,options_controls_gamepad_number,,số tay cầm
+,,options_controls_gamepad_setup_controls,,điều khiển tay cầm
+,,options_controls_gamepad_desc_number,,tay cầm %(NO)
+,,options_controls_gamepad_desc_connected,,đã kết nối
+,,options_controls_gamepad_desc_disconnected,,mất kết nối
+,,options_controls_press_button_prompt,,"nhấn nút/hướng tay cầm cho [%(ACTION)], hoặc"
+,,options_controls_press_key_prompt,,"nhấn phím cho [%(ACTION)], hoặc"
+,,options_controls_press_key_prompt_b,,để hủy
+,,options_controls_reset_to_default,,<đặt lại mặc định>
+,,options_controls_mapping_edit_prompt,,sửa phím gán
+,,options_controls_mapping_delete_prompt,,xóa phím gán
+,,options_controls_mapping_none,,không có
+,,options_unknown,,không rõ
+,,controls_open_door,,mở cửa
+,,controls_move,,di chuyển
+,,controls_crouch,,cúi
+,,controls_pause,,tạm dừng
+,,controls_use_item,,dùng vật phẩm
+,,controls_select_item,,chọn vật phẩm
+,,controls_inventory,,túi đồ
+,,controls_jump,,nhảy
+,,controls_swim,,bơi
+,,controls_fly,,bay
+,,controls_grip,,bám
+,,controls_grip2,,bám tường
+,,controls_grip3,,bám tường ca-rô
+,,controls_attack,,tấn công
+,,controls_shield,,khiên
+,,controls_retro_visuals,,hình ảnh retro
+,,controls_retro_music,,nhạc retro
+,,controls_retro_audio,,âm thanh retro
+,,controls_retro_mode,,chế độ retro
+,,controls_map_up,,lên
+,,controls_map_down,,xuống
+,,controls_map_left,,trái
+,,controls_map_right,,phải
+,,controls_map_attack,,tấn công
+,,controls_map_jump,,nhảy / bay / bơi
+,,controls_map_item,,dùng vật phẩm
+,,controls_map_inventory,,túi đồ
+,,controls_map_pause,,tạm dừng
+,,controls_map_menu_enter,,menu: vào
+,,controls_map_menu_back,,menu: quay lại
+,,controls_map_item_prev,,chọn vật phẩm trước
+,,controls_map_item_next,,chọn vật phẩm sau
+,,controls_map_item_1,,chọn vật phẩm 1
+,,controls_map_item_2,,chọn vật phẩm 2
+,,controls_map_item_3,,chọn vật phẩm 3
+,,controls_map_item_4,,chọn vật phẩm 4
+,,controls_map_item_5,,chọn vật phẩm 5
+,,controls_map_retro_visuals,,hình ảnh retro
+,,controls_map_retro_audio,,âm thanh retro
+,,controls_source_button,,Nút %(NUMBER)
+,,controls_source_axis,,Trục %(NUMBER)
+,,screen_setup_desc,,"Chỉnh cỡ màn hình cho vừa màn hình của bạn.
+Đảm bảo thấy đủ các góc trắng."
+,,screen_setup_enlarge,,Phóng to
+,,screen_setup_shrink,,Thu nhỏ
+,,screen_setup_enter_prompt,,Vào
+,,screen_setup_cancel_prompt,,Hủy
+,,hero0_name_boy,,Hu-Man
+,,hero1_name_boy,,Người Thằn Lằn
+,,hero2_name_boy,,Người Chuột
+,,hero3_name_boy,,Người Cá Piranha
+,,hero4_name_boy,,Người Sư Tử
+,,hero5_name_boy,,Người Chim Ưng
+,,hero0_name_girl,,Hu-Girl
+,,hero1_name_girl,,Cô Thằn Lằn
+,,hero2_name_girl,,Cô Chuột
+,,hero3_name_girl,,Cô Cá Piranha
+,,hero4_name_girl,,Cô Sư Tử
+,,hero5_name_girl,,Cô Chim Ưng
+,,dragon0_name,,Rồng Meka
+,,dragon1_name,,Rồng Xác Ướp
+,,dragon2_name,,Rồng Zombie
+,,dragon3_name,,Rồng Thuyền Trưởng
+,,dragon4_name,,Rồng Daimyo
+,,dragon5_name,,Rồng Ma Cà Rồng
+,,sword0_name,,Kiếm Huyền Thoại
+,,sword0_desc,,Chất liệu làm nên huyền thoại.
+,,shield0_name,,Khiên Huyền Thoại
+,,shield0_desc,,Tên ngốc nào làm rơi nó trong mê cung.
+,,shield0_thanks,,May mà tôi đã bới đống đổ nát.
+,,armor0_name,,Giáp Huyền Thoại
+,,armor0_desc,,Gọi là Huyền Thoại có lý do cả.
+,,sword1_name,,Kiếm Ngà
+,,sword1_desc,,Kiếm ngà rẻ tiền. Chắc là bất hợp pháp.
+,,shield1_name,,Khiên Ngà
+,,shield1_desc,,"Khiên cơ bản, kiểu mộc mạc."
+,,armor1_name,,Giáp Ngà
+,,armor1_desc,,"Giáp cơ bản, đồ cũ."
+,,sword2_name,,Kiếm Mithril
+,,sword2_desc,,Thanh kiếm tốt nhất bạn mua nổi.
+,,sword2_thanks,,"Ừ thì, có thể không tốt nhất."
+,,shield2_name,,Khiên Mithril
+,,shield2_desc,,Nghe tiếng *keng* rất sướng tai.
+,,shield2_thanks,,Tôi chắc nó sẽ bền.
+,,armor2_name,,Giáp Mithril
+,,armor2_desc,,Giảm sát thương. Trông rất lòe loẹt.
+,,armor2_thanks,,Nhớ xem hướng dẫn giặt nhé.
+,,sword3_name,,Kiếm Shogun
+,,sword3_desc,,Đáng tin cậy. Sản xuất tại Nhật.
+,,sword3_thanks,,Cậu có con mắt tinh đời.
+,,shield3_name,,Khiên Shogun
+,,shield3_desc,,Đáng tin cậy. Sản xuất tại Nhật.
+,,shield3_thanks,,Cậu có con mắt tinh đời.
+,,armor3_name,,Giáp Lá Shogun
+,,armor3_desc,,Đáng tin cậy. Sản xuất tại Nhật.
+,,armor3_thanks,,Cậu đúng là người sành đồ.
+,,sword4_name,,Kiếm Pha Lê
+,,sword4_desc,,Làm từ Tourmaline Đỏ thời thượng.
+,,sword4_thanks,,Tôi bán như cho không đấy.
+,,shield4_name,,Khiên Pha Lê
+,,shield4_desc,,Làm từ Jasper Đỏ sang trọng.
+,,shield4_thanks,,Lẽ ra tôi phải lấy cậu đắt hơn.
+,,armor4_name,,Giáp Pha Lê
+,,armor4_desc,,Làm từ Thạch Anh Cam thanh nhã.
+,,armor4_thanks,,Nó thuộc bộ sưu tập riêng của tôi.
+,,sword5_name,,Kiếm Gaul
+,,sword5_desc,,Có sọc. Nhớ tích trữ đồ ma thuật.
+,,sword5_thanks,,Mẫu mới nhất đấy!
+,,shield5_name,,Khiên Hiệp Sĩ
+,,shield5_desc,,Hợp với loài có lông vũ.
+,,shield5_thanks,,Không phải cái khiên làm nên hiệp sĩ.
+,,armor5_name,,Giáp Goblin
+,,armor5_desc,,"Hóa trang thành goblin.
+Không hỏi han gì."
+,,armor5_thanks,,Mỗi người một sở thích...
+,,sword6_name,,Kiếm Cong Ma Thuật
+,,sword6_desc,,Cực kỳ ma thuật. Biến sao thành đá.
+,,shield6_name,,Khiên Nhảy Múa
+,,shield6_desc,,Rất vừa với loài gặm nhấm.
+,,shield6_thanks,,Dân xiếc đủ cỡ đều mê nó.
+,,armor6_name,,Giáp Samurai
+,,armor6_desc,,Các dải da sơn mài. Sáng bóng.
+,,armor6_thanks,,Mua khéo lắm.
+,,sword7_name,,Kiếm May Mắn
+,,sword7_desc,,Gặp may đi nào.
+,,sword7_thanks,,Lẽ ra tôi không nên bán nó cho cậu.
+,,shield7_name,,Khiên Thủy
+,,shield7_desc,,Hoàn hảo để lặn cho bảnh.
+,,shield7_thanks,,Trời mưa cũng không gỉ.
+,,armor7_name,,Giáp Rồng
+,,armor7_desc,,Có vảy và miễn nhiễm với dung nham.
+,,armor7_thanks,,Rồng cũng có thể nghiện thời trang.
+,,sword8_name,,Kiếm Muramasa
+,,sword8_desc,,Rèn vào thế kỷ 16.
+,,sword8_thanks,,Nó từng thuộc về một người nổi tiếng.
+,,shield8_name,,Khiên Bậc Thầy
+,,shield8_desc,,Viền lông xù. Phải tập mới thích.
+,,shield8_thanks,,Bàn chải bán riêng nhé.
+,,armor8_name,,Giáp Hoàng Tử
+,,armor8_desc,,Chinh phục trái tim và tâm trí.
+,,armor8_thanks,,Yêu đời thì sống lâu.
+,,sword9_name,,Kiếm Tasmania
+,,sword9_desc,,Bị linh hồn thú ám.
+,,sword9_thanks,,Cậu là khách đầu tiên của tôi.
+,,shield9_name,,Khiên Thiên Đường
+,,shield9_desc,,"Nhẹ tênh, làm từ những làn mây."
+,,shield9_thanks,,Tôi biết sớm muộn cũng bán được.
+,,armor9_name,,Giáp Hades
+,,armor9_desc,,Thiết kế cổ xưa dưới địa ngục. Chỉ dành cho người phàm.
+,,armor9_desc2,,"Nặng trịch, làm từ linh hồn bất tử."
+,,armor9_thanks,,"Chúc cậu trường thọ nhé, bạn hiền!"
+,,ring0_name,,Nhẫn Sấm Sét
+,,ring0_desc,,Sáng bóng. Phá khối đặc biệt.
+,,item30_name,,Cầu Lửa
+,,item30_desc_inventory,,Nhắm về phía trước.
+,,item31_name,,Lốc Xoáy
+,,item31_desc_inventory,,Nhắm xuống đất.
+,,item31_desc_inventory2,,Cơn lốc trên mặt đất.
+,,item32_name,,Mũi Tên
+,,item32_desc_inventory,,Bắn lên trên.
+,,item33_name,,Boomerang
+,,item33_desc_inventory,,Món đồ chơi kinh điển đã quay lại.
+,,item33_desc_shop,,Mua một cái là cậu sẽ quay lại mua thêm.
+,,item34_name,,Sấm Sét
+,,item34_desc_inventory,,Đánh mọi quái vật gần đó.
+,,item40_name,,Đá
+,,item40_name_long,,Đá Bùa
+,,item40_desc_inventory,,Gây ấn tượng với chủ tiệm thực dụng.
+,,item41_name,,Chìa
+,,item41_desc_inventory,,Mở cửa.
+,,item41_desc_shop,,"Chìa khóa này loại tốt nhất.
+Tự tay tôi làm đấy."
+,,item41_thanks,,"Chọn khéo lắm, nhìn y như thật!"
+,,item42_name,,Bình Thuốc
+,,item42_desc_inventory,,Hồi máu.
+,,item43_name,,Bình Chứa Tim
+,,item44_name,,Tim Lớn
+,,item45_name,,Tim Nhỏ
+,,item46_name,,Dấu Hỏi
+,,inventory_select_prompt,,Chọn
+,,inventory_close_prompt,,Đóng
+,,inventory_equip_prompt,,Trang bị
+,,inventory_unknown_desc,,???
+,,inventory_cat_items_title,,VẬT PHẨM
+,,inventory_cat_items_desc,,Vật phẩm dùng một lần và đặc biệt.
+,,inventory_cat_swords_title,,KIẾM
+,,inventory_cat_swords_desc,,Kiếm cộng điểm [b]tấn công[/b].
+,,inventory_cat_swords_desc_lizard,,Kiếm cộng điểm [b]tấn công[/b] lửa thằn lằn.
+,,inventory_cat_shields_title,,KHIÊN
+,,inventory_cat_shields_desc,,Khiên cộng điểm [b]phòng thủ[/b].
+,,inventory_cat_shields_desc_lizard,,Khiên cộng điểm [b]phòng thủ[/b] vảy thằn lằn.
+,,inventory_cat_armors_title,,GIÁP
+,,inventory_cat_armors_desc,,Giáp cộng điểm [b]phòng thủ[/b].
+,,inventory_cat_armors_desc_lizard,,Giáp cộng điểm [b]phòng thủ[/b] vảy thằn lằn.
+,,inventory_details_ap,,tấn công
+,,inventory_details_dp,,phòng thủ
+,,inventory_details_special,,đặc biệt
+,,intro_text_01,,Trước mặt bạn là [b]Monster Land[/b].
+,,intro_text_02,,"Vượt qua bao
+gian khổ, cuối
+cùng bạn đã vào
+[b]lâu đài Quái vật[/b]."
+,,intro_text_03,,"Mục tiêu của bạn
+là căn phòng của
+[b]con rồng[/b] đáng sợ."
+,,intro_text_04,,"[b]Nhưng[/b]
+bạn không hề
+biết rằng
+thực ra"
+,,intro_text_05,,"con rồng có
+sức mạnh
+niệm [b]lời nguyền[/b]
+lên kẻ thù."
+,,opening_text_00,,Và giờ đây...
+,,opening_text_01,,Hãy tiếp tục cuộc phiêu lưu của bạn...
+,,location_intro_000,,Hầm Ngục Cuối Cùng
+,,location_intro_010,,Ngôi Làng
+,,location_intro_022,,Bãi Biển
+,,location_intro_034,,Sa Mạc
+,,location_intro_053,,Hẻm Núi
+,,location_intro_067,,Rừng Rậm
+,,location_intro_080,,Dưới Lòng Đất
+,,location_intro_093,,Lâu Đài Cổ
+,,location_intro_101,,Đại Sảnh Kim Tự Tháp
+,,location_intro_108,,Tòa Tháp
+,,location_intro_119,,Xác Tàu Đắm
+,,location_intro_128,,Đền Daimyo
+,,location_intro_091,,Cung Điện Trên Mây
+,,location_intro_xx,,Vùng Chưa Biết
+,,location_intro_xx2,,Khu Vực Chưa Biết
+,,gameover_continue_prompt,,Tiếp tục
+,,gameover_hint_boss,,Gợi ý: Phải đánh vào đầu của Rồng.
+,,gameover_hint_boss_6,,Gợi ý: Phải đánh vào đầu của Rồng. Hoặc có thể là cái đầu còn lại.
+,,gameover_hint_early_key_restart,,"Gợi ý: Bạn sẽ không mất Trang bị, Vũ khí và Chìa Khóa khi chơi lại."
+,,gameover_hint_early_equipment,,Gợi ý: Nhà thám hiểm ơi! Hãy [b]mua trang bị phù hợp[/b] ở cửa hàng.
+,,gameover_hint_pig,,Gợi ý: Bối rối à? [b]Hãy tìm người bạn Lợn[/b] ở nhà thờ để được chỉ dẫn.
+,,game_help_open_door,,MỞ
+,,game_help_rotate,,XOAY
+,,tutorial_jump_prompt,,Nhảy
+,,tutorial_attack_prompt,,Tấn công
+,,game_hint_boss_meka,,Gợi ý: Phải đánh vào đầu của Rồng.
+,,game_hint_mouse_grip,,Gợi ý: Nhấn theo [b]hướng[/b] của bức tường ca-rô để [b]bám[/b] vào đó.
+,,shop_move_prompt,,Chọn
+,,shop_buy_prompt,,Mua
+,,shop_unknown_desc,,???
+,,shop_sold_out_desc,,Hết hàng
+,,shop_exit_desc,,Thoát
+,,shop_exit_prompt,,Thoát
+,,shop_inventory_prompt,,Túi đồ
+,,shop_password_prompt,,Mật khẩu retro
+,,hospital_cure_desc,,Chữa
+,,hospital_buy_prompt,,Mua
+,,hospital_cost_free,,Miễn phí
+,,pig_shop_thanks_fallback_00,,Cảm ơn cậu đã mua hàng!
+,,pig_shop_idle_00,,Tôi không rảnh cả ngày đâu.
+,,pig_shop_idle_01,,Cậu có định mua gì không?
+,,pig_shop_idle_soldout_00,,"Cậu có định mua gì không? Không à? Tốt, dù sao tôi cũng chẳng còn gì để bán."
+,,pig_shop_not_enough_stones_00,,"Không Đá Bùa, không bán."
+,,pig_shop_secret_00,,Tôi trốn ở đây để cửa hàng thành mốt. Kể bạn bè cậu nghe nhé!
+,,pig_password_00,,"Tôi phát mấy mã tổ tiên này cả chục năm rồi.
+Hãy chép cẩn thận nhé!"
+,,pig_password_01,,"Chắc cậu keo kiệt không muốn chơi lại từ đầu.
+Nhớ mật khẩu này, nó giúp cậu đỡ mất thời gian!"
+,,pig_chat_doors_00,,Làng này đầy cửa bí mật.
+,,pig_chat_doors_01,,"Những ngày nghỉ, tôi mở một cửa hàng bí mật dưới tầng hầm."
+,,pig_chat_lizard_00,,"Chà.
+Với bộ mặt đó, tôi mà là cậu thì giờ đã đi tìm thuốc giải rồi."
+,,pig_chat_lizard_01,,"Chà.
+Cái mặt đó... Cậu bị nguyền hay vừa thua cược vậy?"
+,,pig_chat_lizard_equipment,,Trang bị giúp tăng điểm [b]tấn công[/b] và [b]phòng thủ[/b] của cậu.
+,,pig_chat_lizard_heart1,,Làng này tràn đầy tình yêu; còn một [b]trái tim[/b] nữa để chinh phục.
+,,pig_chat_lizard_key1,,"Tôi không bao giờ để [b]chìa khóa[/b] dự phòng trong làng, vậy thì an toàn quá."
+,,pig_chat_lizard_heart2,,"Câu đố nhé, nhà vô địch: Buổi sáng, tôi uống bia. Buổi trưa, tôi mê chơi golf. Buổi tối, tôi gần như không ngồi nổi. Tôi là ai?"
+,,pig_chat_mouse_00,,Chào nhóc con. Dạo này cậu có thấy con thằn lằn xấu xí đó không?
+,,pig_chat_mouse_01,,Tôi mê những sinh vật nhỏ bé như cậu.
+,,pig_chat_mouse_02,,"Tôi chẳng nghĩ ra gì để nói, câu nào nghe cũng sến như phô mai."
+,,pig_chat_mouse_03,,"Tôi thấy một cái lỗ trong tương lai của cậu, nhóc chuột."
+,,pig_chat_ring_00,,"Nhẫn đẹp đấy!
+Nghe nói nhà bên cạnh cần sửa sang lại."
+,,pig_chat_piranha_00,,Mừng là lại gặp người cao bằng tôi. Chỗ này dạo gần đây như cái rạp xiếc.
+,,pig_chat_piranha_01,,"Chào mừng trở lại!
+Cậu làm tôi muốn che nốt con mắt còn lại."
+,,pig_chat_piranha_02,,Cậu nín thở được hơn 10 phút không?
+,,pig_chat_piranha_03,,"Từ đây tôi đã thấy tương lai của cậu.
+Không cần lại gần đâu."
+,,pig_chat_piranha_canyon,,"Mấy người cá các cậu cứ tụ tập ở bãi biển mãi.
+Không thấy háo hức muốn khám phá nơi khác sao?"
+,,pig_chat_piranha_dragonmail,,"Nếu không muốn bị chiên giòn, nhớ mặc [b]Giáp Rồng[/b] khi trời nóng lên."
+,,pig_chat_lion_00,,"Đúng là một chiến binh!
+Bờm, tiếng gầm, cả mùi nữa."
+,,pig_chat_lion_01,,"Ai xây cái hang ngầm này chắc mê cửa bí mật lắm.
+Cứ gõ khắp nơi nhé!"
+,,pig_chat_lion_02,,Sao cậu lúc nào cũng cầm kiếm kiểu đó vậy?
+,,pig_chat_hawk_00,,"Đôi cánh đó... bao điều để khám phá!
+Cậu không định cất cánh sao?"
+,,pig_chat_hawk_01,,Bá tước sẽ tiếp cậu ngay đây.
+,,pig_chat_hawk_02,,"Cậu thích mấy câu chơi chữ của tôi không?
+Phần lớn là tôi cứ tung cánh ứng biến thôi."
+,,pig_chat_hawk_03,,Cẩn thận với cái mỏ dài đó!
+,,pig_chat_hawk_04,,Tôi nghe nói bay thích lắm. Có thật không?
+,,pig_chat_hawk_vampire,,"Có một ma cà rồng lịch lãm sống trên trời. 
+Nếu bạn cậu bị nguyền, ông ấy có thể có cách giải."
+,,pig_chat_hawk_other,,Con chim đó cứ rụng lông khắp nơi.
+,,pig_chat_human_00,,"Lâu lắm rồi.
+Tôi tưởng cậu không bao giờ quay lại Monster Land nữa!"
+,,pig_chat_human_00_girl,,"Lâu lắm rồi.
+Tôi tưởng cậu không bao giờ quay lại Monster Land nữa!"
+,,pig_chat_human_01,,"Còn vài bí mật chưa ai kể, vài rương vàng đang chờ cậu mở..."
+,,pig_chat_human_01_girl,,"Còn vài bí mật chưa tỏ, còn vài rương vàng chưa mở..."
+,,pig_chat_human_02,,Cậu còn làm gì ở đây vậy?
+,,pig_chat_human_02_girl,,Cậu còn làm gì ở đây vậy?
+,,pig_chat_human_03,,"Chào mừng về nhà, nhà thám hiểm."
+,,pig_chat_human_03_girl,,"Chào mừng về nhà, nhà thám hiểm."
+,,pig_chat_stones_00,,"Tôi cứ nghe nói về mấy viên [b]đá bùa[/b] khó tìm đó, mà chẳng thấy đâu cả."
+,,pig_chat_stones_01,,"Ngày xưa, vài viên đá bùa chưa đủ làm tôi nể đâu."
+,,pig_chat_stones_02,,Chắc tôi nên nể cậu vì tìm được mấy viên đá bùa đó.
+,,pig_chat_stones_03,,"Ngày xưa, sáu viên đá bùa chưa đủ làm tôi nể đâu. Thôi, chúc mừng cậu!"
+,,nurse_chat_00,,"Trông cậu buồn cười quá.
+Mũi tiêm đầu tiên tôi mời."
+,,nurse_chat_01,,"Người tiếp theo.
+Tôi biết thế nào cậu cũng quay lại tiêm mà."
+,,nurse_chat_02,,"Nếu cậu sắp chết, tôi sẽ giúp."
+,,nurse_chat_03,,Mấy người thiết kế vẽ tôi như vậy đó. Đáng lẽ họ phải biết điều hơn.
+,,nurse_chat_full_00,,"Cậu khỏe quá, làm khách hàng tốt sao được."
+,,nurse_chat_pyramid_00,,Kim tự tháp chẳng hay ho để mở tiệm. Cứ như cái mộ vậy.
+,,nurse_chat_pyramid_01,,"Có, tôi có băng gạc. Ở đây nhiều xác ướp lắm."
+,,nurse_chat_canyon_00,,"Cậu cháy hết da, hay chỉ là mừng khi thấy tôi?"
+,,nurse_chat_canyon_01,,Có thể hơi rát một chút đấy.
+,,nurse_chat_underwater_00,,"Chữa cá cả ngày, tôi say sóng luôn rồi. Xin chào!"
+,,nurse_chat_rocky_00,,"Tôi biết, chỗ này chẳng hay ho để mở tiệm."
+,,nurse_chat_palace_00,,Khách của tôi ở đây rất đặc biệt. Chết rồi lại sống lại.
+,,nurse_thanks_00,,Luôn vui lòng phục vụ. Cứ bị thương rồi quay lại sớm nhé!
+,,nurse_thanks_01,,Chẳng ai chăm vết thương cho tôi. Tôi tự làm y tá của mình.
+,,nurse_thanks_02,,Bên ngoài cũng không tệ lắm đâu. Tôi tin cậu sẽ làm tốt.
+,,nurse_chat_lizard_00,,Tôi mê vảy và máu lạnh. Nghe như nhạc thịt vậy.
+,,nurse_chat_mouse_00,,Để tôi chăm mấy vết thương bé xíu của cậu.
+,,nurse_chat_hawk_00,,"Đôi cánh mỏng manh đó sinh ra để bay, không phải để đánh nhau."
+,,nurse_chat_human_00,,Tôi từng gặp cậu ở đâu chưa nhỉ?
+,,nurse_chat_hugirl_00,,Anh hùng trong game không còn là khuôn mẫu nữa... nhưng y tá trong game thì sao?
+,,ending_000,,"Hành trình dài đầy chiến đấu
+đã kết thúc."
+,,ending_001,,"Câu chuyện về những chiến công
+dũng cảm và anh hùng của bạn"
+,,ending_002,,"sẽ được truyền lại
+qua bao thế hệ
+mãi mãi về sau."
+,,ending_003,,"Ngủ ngon nhé, chiến binh dũng cảm."
+,,ending_003_girl,,"Ngủ ngon nhé, chiến binh dũng cảm."
+,,ending_004,,"Ngủ ngon, Monster Land..."
+,,ending_cast_human,,HU-MAN
+,,ending_cast_hugirl,,HU-GIRL
+,,ending_cast_lizard,,NGƯỜI THẰN LẰN
+,,ending_cast_mouse,,NGƯỜI CHUỘT
+,,ending_cast_piranha,,NGƯỜI CÁ PIRANHA
+,,ending_cast_lion,,NGƯỜI SƯ TỬ
+,,ending_cast_hawk,,NGƯỜI CHIM ƯNG
+,,save_error_title,,LỖI LƯU
+,,save_error_corrupted,,"Dữ liệu bị hỏng.
+Dữ liệu đã lưu sẽ bị xóa."
+,,save_error_not_enough_space,,Bộ nhớ hệ thống không đủ dung lượng trống.
+,,save_error_unknown,,Lỗi lưu không xác định.
+,,popup_xb1_controller,,Vui lòng chọn tay cầm.
+,,popup_xb1_user_change,,"Để chơi với tư cách %(NewPlayer), bạn phải thoát game.
+%(CurrentPlayer) sẽ mất tiến trình chưa lưu.
+Bạn muốn thoát game ngay?"
+,,xb1_press_button,,Nhấn %(BUTTON)
+,,xb1_ingame_presence_string,,%(HERO) đang chơi %(LOCATION).
+,,xb1_main_menu_presence_string,,Màn hình chính
+,,xb1_pause_presence_string,,Tạm dừng
+,,trophy_000_name,,Rồng Meka
+,,trophy_000_desc,,Đã hạ Rồng Meka.
+,,trophy_001_name,,Rồng Xác Ướp
+,,trophy_001_desc,,Đã hạ Rồng Xác Ướp.
+,,trophy_002_name,,Rồng Zombie
+,,trophy_002_desc,,Đã hạ Rồng Zombie.
+,,trophy_003_name,,Rồng Thuyền Trưởng
+,,trophy_003_desc,,Đã hạ Rồng Thuyền Trưởng.
+,,trophy_004_name,,Rồng Daimyo
+,,trophy_004_desc,,Đã hạ Rồng Daimyo.
+,,trophy_005_name,,Rồng Ma Cà Rồng
+,,trophy_005_desc,,Đã hạ Rồng Ma Cà Rồng.
+,,trophy_006_name,,Xứng đáng công sức
+,,trophy_006_desc,,Hoàn thành game (chế độ Khó).
+,,trophy_007_name,,Đá của Người Thằn Lằn
+,,trophy_007_desc,,Tìm thấy Đá Bùa ở nơi bí mật của Người Thằn Lằn.
+,,trophy_008_name,,Đá của Người Chuột
+,,trophy_008_desc,,Tìm thấy Đá Bùa ở nơi bí mật của Người Chuột.
+,,trophy_009_name,,Đá của Người Cá Piranha
+,,trophy_009_desc,,Tìm thấy Đá Bùa ở nơi bí mật của Người Cá Piranha.
+,,trophy_010_name,,Đá của Người Sư Tử
+,,trophy_010_desc,,Tìm thấy Đá Bùa ở nơi bí mật của Người Sư Tử.
+,,trophy_011_name,,Đá của Người Chim Ưng
+,,trophy_011_desc,,Tìm thấy Đá Bùa ở nơi bí mật của Người Chim Ưng.
+,,trophy_012_name,,Đá của Hu-Man
+,,trophy_012_desc,,Tìm thấy Đá Bùa ở nơi bí mật của Hu-Man.
+,,credits_000,,"[h1]Wonder Boy: The Dragon's Trap[/h1]
+%(VERSION)
+phát triển bởi Lizardcube
+phát hành bởi Dotemu
+game gốc của Sega / Westone"
+,,credits_071,,"[h4]Cần hỗ trợ, vui lòng liên hệ bộ phận chăm sóc khách hàng qua <support@dotemu.com>[/h4]"
+,,credits_072,,"
+
+
+
+
+
+
+[love] [h1]CẢM ƠN BẠN[/h1] [love]
+"
+,,credits_thankyou_02,,"Ngủ ngon nhé, chiến binh dũng cảm.
+Ngủ ngon, Monster Land..."
+,,credits_thankyou_02_girl,,"Ngủ ngon nhé, chiến binh dũng cảm.
+Ngủ ngon, Monster Land..."
+,,credits_hint_00,,Còn nhiều bí mật để mở khóa...
+,,credits_hint_01_boy,,[h4]Bạn có thể tiếp tục khám phá với Hu-Man![/h4]
+,,credits_hint_01_girl,,[h4]Bạn có thể tiếp tục khám phá với Hu-Girl![/h4]
+,,credits_hint_gallery_01,,Đã mở khóa mục thư viện mới!
+,,credits_hint_gallery_02,,Xem Thư viện để biết thêm nội dung!
+,,tech_support,,"Cần hỗ trợ, vui lòng liên hệ bộ phận chăm sóc khách hàng Dotemu qua <support@dotemu.com>."

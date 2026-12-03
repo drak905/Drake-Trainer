@@ -22,6 +22,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Construct 3 / WebView2** | Sol Cesto | **Chrome DevTools Protocol (CDP)** WebSocket Injector | Python websockets / CDP client, Web Worker hook |
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
 | **.NET Framework 4.0 x86 (FNA)** | Rogue Legacy | **`.NET AppDomainManager` (`RogueLegacy.exe.config`) + HarmonyX** | ILSpy, HarmonyX (`net20`), GDI+ `SpriteFont` rasterizer |
+| **Custom Engine (emulated Master System, DX11)** | Wonder Boy: The Dragon's Trap | **Native Proxy DLL** (`winmm.dll`) + MinHook on D3D11 `Present` + Dear ImGui; edits the emulated Z80 RAM in memory | zig c++, MinHook, Dear ImGui, trace logs |
 
 ---
 
@@ -82,6 +83,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - Instead of modifying `RogueLegacy.exe` on disk, a custom `.NET Framework 4.0` x86 `AppDomainManager` (`RLModLoader.dll`) is configured via `RogueLegacy.exe.config`, resolving HarmonyX dependencies from `Mods\Core\` and loading `Mods\*.dll` before `FNA` game startup.
   - Because `Game.PlayerStats.GodMode` couples player invulnerability to enemy one-hit kill (`9,999,999` damage), the trainer patches `PlayerObj.HitPlayer`, `EnemyObj.HitEnemy`, `PlayerStats.set_Gold`, `PlayerObj.TotalDoubleJumps`/`TotalAirDashes`/`TotalMovementSpeed`/`MaxWeight`, `MapObj.DrawRenderTargets`, and `ProceduralLevelScreen.Draw` independently via HarmonyX.
   - Bundled XNA `.xnb` sprite fonts lack Vietnamese diacritics and have `DefaultCharacter = null`. The Vietnamese plugin extracts all 1,619 `LocStrings.resources` entries into embedded UTF-8 tables, rasterizes four Noto Sans `SpriteFont` atlases (`ViSmall`, `ViRegular`, `ViBold`, `ViLarge`) at runtime via `System.Drawing` + FNA's internal `SpriteFont` constructor, registers them in `SpriteFontArray.SpriteFontList`, and injects `Tiếng Việt` into `Options -> Language` cleanly.
+
+### 2.9 Emulated Master System in a Custom Engine (Native winmm.dll Proxy)
+* **Target Games**: *Wonder Boy: The Dragon's Trap* (Epic Games build 1.03g, DX11 `wb.exe`).
+* **Mechanism**:
+  - The game runs the original Master System ROM inside an emulator. Life, gold, items and the hero object live in the emulated Z80 RAM, which the trainer finds from fixed addresses of this exact exe build (PE timestamp and image size are checked; any other build disables the trainer).
+  - A `winmm.dll` proxy forwards every export to `System32\winmm.dll`, hooks `IDXGISwapChain::Present` with MinHook and draws its own Dear ImGui menu (F10). Hotkeys are F3-F7 and F10-F12.
+  - God Mode and Unlimited Gold also turn the game's `LIFE_SUB` and `GOLD_SUB` routines into `RET` in memory. Reveal Locations and Get All Stones write the savegame slot the same way the game's own debug cheats do. No game file is edited.
+  - The Vietnamese pack needs no code: the game loads the Swedish overlay `bin_pc\strings\lang_04_sv.csv` as a language slot with its own name, code and font rows, so Vietnamese takes that slot together with two Dragon Viet Sans fonts (Josefin Sans VF, renamed under the SIL OFL).
 
 ---
 

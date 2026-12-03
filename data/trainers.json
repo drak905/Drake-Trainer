@@ -2098,5 +2098,97 @@
         "effect_vi": "Bật/tắt mở khóa toàn bộ năng lực Cổ Ngữ (x5 cộng dồn)"
       }
     ]
+  },
+  {
+    "id": "wonder-boy-dragons-trap",
+    "title": "Wonder Boy: The Dragon's Trap",
+    "version": "v1.0.0",
+    "engine": "Custom Engine (emulated Master System)",
+    "injection": "Native Proxy DLL (winmm.dll) + MinHook + ImGui DX11",
+    "thumbnail": "assets/thumbnails/wonder-boy-dragons-trap.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/WonderBoyDT-Trainer-v1.zip",
+    "repoFolder": "trainers/29.Wonder-Boy-The-Dragons-Trap",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Platformer",
+      "Action-Adventure",
+      "Metroidvania",
+      "Native C++",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable native winmm.dll proxy trainer with its own Dear ImGui menu (F10) for Wonder Boy: The Dragon's Trap (Epic Games build 1.03g, DX11 wb.exe, single-player), plus a Vietnamese language pack. It edits the running game's memory only and changes no game file; the installer finds the Epic install on any drive.",
+    "description_vi": "Trainer dùng DLL proxy winmm.dll gốc với menu Dear ImGui riêng (F10) cho Wonder Boy: The Dragon's Trap (bản Epic Games 1.03g, wb.exe DX11, chơi một người), kèm gói Việt hóa. Chỉ sửa bộ nhớ game đang chạy, không sửa file game nào; trình cài đặt tự tìm game Epic trên mọi ổ đĩa.",
+    "features": [
+      "In-game menu (F10)",
+      "God Mode (F3)",
+      "Add Gold (F4)",
+      "Unlimited Money & Items (F5)",
+      "Unlimited Jump (F6)",
+      "2x Move Speed (F7)",
+      "Reveal All Locations (F11)",
+      "Get All 6 Stones (F12)",
+      "One-Hit Kill (menu, experimental)"
+    ],
+    "features_vi": [
+      "Menu trong game (F10)",
+      "Bất tử (F3)",
+      "Cộng vàng (F4)",
+      "Tiền & vật phẩm vô hạn (F5)",
+      "Nhảy không giới hạn (F6)",
+      "Tốc độ di chuyển x2 (F7)",
+      "Mở toàn bộ địa điểm (F11)",
+      "Nhận đủ 6 viên đá (F12)",
+      "Hạ gục 1 đòn (trong menu, thử nghiệm)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F10",
+        "effect": "Open / close the trainer menu (mouse); every feature is also a checkbox or button there",
+        "effect_vi": "Mở / đóng menu trainer (dùng chuột); mọi tính năng cũng có trong menu"
+      },
+      {
+        "key": "F3",
+        "effect": "God Mode (hits do no damage, life stays full)",
+        "effect_vi": "Bất tử (bị đánh không mất máu, máu luôn đầy)"
+      },
+      {
+        "key": "F4",
+        "effect": "Add Gold (10,000 per press by default, max total 999,999)",
+        "effect_vi": "Cộng vàng (mặc định 10.000 mỗi lần, tổng tối đa 999.999)"
+      },
+      {
+        "key": "F5",
+        "effect": "Unlimited Money & Items (gold 999,999, free shopping, items stay at 99)",
+        "effect_vi": "Tiền & vật phẩm vô hạn (vàng 999.999, mua đồ miễn phí, vật phẩm luôn 99)"
+      },
+      {
+        "key": "F6",
+        "effect": "Unlimited Jump: press jump again in the air (every form)",
+        "effect_vi": "Nhảy không giới hạn: nhấn nhảy tiếp khi ở trên không (mọi dạng nhân vật)"
+      },
+      {
+        "key": "F7",
+        "effect": "2x Character Move Speed (monsters and music keep normal speed)",
+        "effect_vi": "Tốc độ di chuyển nhân vật x2 (quái và nhạc giữ tốc độ thường)"
+      },
+      {
+        "key": "F11",
+        "effect": "Reveal All Locations (the game has no item map, so this replaces Show All Items)",
+        "effect_vi": "Mở toàn bộ địa điểm (game không có bản đồ vật phẩm nên thay cho Hiện mọi vật phẩm)"
+      },
+      {
+        "key": "F12",
+        "effect": "Get All 6 Stones",
+        "effect_vi": "Nhận đủ 6 viên đá"
+      },
+      {
+        "key": "Menu",
+        "effect": "One-Hit Kill (experimental, not confirmed in play)",
+        "effect_vi": "Hạ gục 1 đòn (thử nghiệm, chưa xác nhận khi chơi)"
+      }
+    ]
   }
 ]
