@@ -1,0 +1,400 @@
+12	Window1_Text1	Oh boy, finally someone's here! Hello, I'm D.A.V.I.D.
+12	Window1_Text2	I've been trapped in this abandoned lab for so long
+12	Window1_Text2b	The scientists created an out of control sea monster...
+12	Window1_Text2c	...and then just left me here unable to see outside!?
+12	Window1_Text3	Would you be so kind as to help me open some more windows?
+12	Window1_Text4	Here I'll help you get started...
+12	Window2_Text1	Brilliant! This view is wonderful!!
+12	Window2_Text2	Please keep opening more windows for me....
+12	Window2_Text3	But be careful... the sea monster is around here somewhere
+12	Window3_Text1	360 degree views, this is INCREDIBLE!!
+12	Window3_Text2	Woo hoo! One more window to go
+12	Window4_Text1	Thank you, I was going a little crazy in there with no view
+12	Window4_Text2	Please take this shiny Orb as a thank you gift
+12	Scare_Text1	Oh no... The sea monster is back!?
+12	Scare_Text2	Agghhh!!
+12	Scare_Text3	Phew it's gone, that was a close one
+12	Cannon_Text1	Oh dear, the creature is back and madder than ever!
+12	Cannon_Text2	Please I need your help
+12	Cannon_Text3	Use this cannon to lure it towards the underwater mines
+12	BossDead_Text1	WOW, that was amazing. You saved me again!
+12	BossDead_Text2	Now I can enjoy my underwater view in peace
+12	BossDead_Text3	Thank you and good luck on your journey
+12	YellowKey	A yellow key! We should be able to open all yellow locks now!
+12	MiltonFindOrbs	Let's find some Orbs!
+12	Relic1	Ooo a lost Relic!
+12	MiltonSearchingText1	What is this place?
+12	MiltonSearchingText2	Let's find some more Orbs
+12	MiltonSearchingText3	Ooo hoo... we make a good team!
+12	MiltonSleep	ZZZzzzz... nap... time....
+12	DAVIDfinishedIdle	Glorious day isn’t it, just splendid!
+12	MiltonSymbolHint	I saw some symbols hidden around here, where were they again?
+12	MemorySecretBase	My photo from the first day I met Agnes at flight school
+12	Cannon_Milton1	Bombs away
+12	Cannon_Milton2	Tally-ho!
+12	Cannon_Milton3	Ka-plonk
+12	Cannon_David1	You got it!
+12	Relic1b	Legend has it they were lost centuries ago by a gang of pirates
+7	ProducedByApple	Produced by Apple.
+7	UnityLegalNotice	Unity and Unity logos are trademarks or registered trademarks of Unity Technologies or its affiliates in the U.S. and elsewhere, and are used under license.
+7	GameBy	A game by
+7	Title0	Lead programmer
+7	Name0_0	Jason Rawlings
+7	Title1	Producer
+7	Name1_0	Mark White
+7	Title2	Game design
+7	Name2_0	Jason Rawlings
+7	Name2_1	Mark White
+7	Title3	Concept art
+7	Name3_0	Jacqueline Nguyen
+7	Name3_1	Richard McBride
+7	Title4	Art direction
+7	Name4_0	Mark White
+7	Title5	Lead artist
+7	Name5_0	Jacqueline Nguyen
+7	Title6	Final scene art
+7	Name6_0	Richard McBride
+7	Title7	3D modelling
+7	Name7_0	Mohamed Chahin
+7	Name7_1	Richard McBride
+7	Title8	Programming
+7	Name8_0	Andrew Maxwell
+7	Title9	Tech art
+7	Name9_0	Richard McBride
+7	Name9_1	Pierre-Henri Barralis
+7	Title10	Character design
+7	Name10_0	Jacqueline Nguyen
+7	Title11	Character modelling
+7	Name11_0	Richard McBride
+7	Name11_1	Mohamed Chahin
+7	Title12	Character rigging
+7	Name12_0	Marlon Faria
+7	Title13	Character animation
+7	Name13_0	Marlon Faria
+7	Name13_1	Josh Trotter
+7	Title14	Sound design
+7	Name14_0	Richard McBride
+7	Name14_1	Jason Rawlings
+7	Name14_2	Andrew Maxwell
+7	Title15	Soundtrack
+7	Name15_0	Richard McBride
+7	Title16	Translation
+7	Name16_0	Synthesis
+7	Title17	Special thanks
+7	Name17_0	Roxy Gleeson
+7	Name17_1	Shae White
+7	Name17_2	Evelyn & Kaye
+7	Name17_3	Unity Technologies
+7	Name17_4	Trevor
+13	MiltonArrive	What's going on here?
+13	InhabitantHelp_Text1	Help... Help! 
+13	InhabitantThanks_Text1	Wow, thank you stranger, you saved us!
+13	InhabitantThanks_Text2	Welcome to Forest Island
+13	InhabitantThanks_Text3	Things are usually very peaceful around here...
+13	InhabitantThanks_Text4	...that was until the horrible creature showed up
+13	InhabitantThanks_Text5	Be safe... oh and here's an Orb to help on your way, tee hee! 
+13	InhabitantAhh_Text1	Agghhhhh!!!!
+13	TapMiltonFindOrbs_Text1	There's bound to be some more Orbs around here
+13	MiltonTrytoZap_Text1	Quickly, direct the water here to zap the creature!
+13	InhabitantThanksSpider_Text1	You did it! You got rid of the horrible creature!!
+13	InhabitantThanksSpider_Text2	Yay, woo hoo!! Our hero!
+13	SearchingEnd	Forest Island sure is a beautiful place
+13	MiltonYoga	I better stay limber for when the new island reveals itself!
+13	InhabitantPower1	I’m glad you’re here, the power's gone out on Forest Island
+13	InhabitantPower2	Do you think you could help me turn it back on?
+13	InhabitantPower3	I think this lever does something…
+13	InhabitantPower4	Amazing, the power is back on!  
+13	InhabitantPower5	I heard you’re looking for Orbs, here please take this for your help
+13	InhabitantAfterPowerStation1	Keep going, there's another here
+13	InhabitantAfterPowerStation2	Nearly there!
+13	InhabitantSheepGateLocked	Hrm, where did I leave that key?
+13	MemoryForest	I’ve got to get back home somehow
+13	InhrabitantRabbitGarden	Grrr, these pesky rabbits keep eating my garden
+13	InhabitantDoor	Hello!
+13	MiltonBeeHint	Hrm... what is this?
+13	MiltontoQuack1	Oh hello there, you startled me!
+13	InhabitantSheepSillyMe	Oh silly me, I've put the sheep in the wrong sides
+13	InhabitantSheepSillyMe2	Can you help me move the sheep to the correct pens?
+13	InhabitantSheepDone	You did it!
+13	InhabitantSheepDone2	Thank you, here please take this gift
+2	StartGame	Start game
+2	MainMenu	Main menu
+2	UserSignedOut	signed out
+2	NoController	No controller paired with
+2	Loading	Loading
+2	AppleStoreDemo	This version of Down in Bermuda has been created specifically for demonstration purposes
+2	GamepadRequired	Please connect a gamepad
+2	GamepadNotFound	No gamepad detected.\nPlease connect a gamepad to continue.
+2	ForcedUpdateMessage	Your progress was saved in a newer version of Down in Bermuda, please update to continue.
+2	ForcedUpdateIgnore	To continue using this version:
+2	DeviceOffline	This device is currently offline. Any existing cloud saves will not be available. Any game progress made may not be saved.
+2	Authenticating	Authenticating
+2	AuthenticationFailed	Authentication failed
+2	PleaseQuitAndTryAgain	Please quit the app and try again
+2	AlsoByYakAndCo	Also by Yak & Co
+2	ViewOnStore	View on store
+2	NintendoEShop	Nintendo eShop
+2	LoadErrorHeading	Loading Error!
+2	LoadErrorFilesLocked	The save files are locked or in use by another program.
+2	Retry	Retry
+2	Quit	Quit
+2	LoadErrorRestartDevice	If retry fails, try restarting your device.
+8	TrophySetDetails	Trophy set for Down in Bermuda
+8	PlatinumTrophy_Name	O Captain! My Captain!
+8	PlatinumTrophy_Desc	Unlock all other trophies to become Captain of the Universe
+8	Turtle_Onboarding_Name	Explorer
+8	Turtle_Onboarding_Desc	Pull up your explorer socks and complete the tutorial
+8	Turtle_CollectAllOrbs_Name	Orb Collector
+8	Turtle_CollectAllOrbs_Desc	Find all Orbs in the Turtle Island
+8	Turtle_100Percent_Name	Cowabunga!
+8	Turtle_100Percent_Desc	Complete all stats for Turtle Island
+8	SecretBase_CollectAllOrbs_Name	Secret Agent
+8	SecretBase_CollectAllOrbs_Desc	Find all Orbs in the Secret Base Island
+8	SecretBase_100Percent_Name	Super Sleuth
+8	SecretBase_100Percent_Desc	Complete all stats for Secret Base Island
+8	Forest_CollectAllOrbs_Name	Forager
+8	Forest_CollectAllOrbs_Desc	Find all Orbs in the Forest Island
+8	Forest_100Percent_Name	Hunter Gatherer
+8	Forest_100Percent_Desc	Complete all stats for Forest Island
+8	Shipwreck_CollectAllOrbs_Name	Landlubber
+8	Shipwreck_CollectAllOrbs_Desc	Find all Orbs in the Shipwreck Island
+8	Shipwreck_100Percent_Name	Here be treasure
+8	Shipwreck_100Percent_Desc	Complete all stats for Shipwreck Island
+8	Lava_CollectAllOrbs_Name	Magma!
+8	Lava_CollectAllOrbs_Desc	Find all Orbs in the Lava Island
+8	Lava_100Percent_Name	Master of Flames
+8	Lava_100Percent_Desc	Complete all stats for Lava Island
+8	Labyrinth_100Percent_Name	Crystal Clear
+8	Labyrinth_100Percent_Desc	Complete all stats for Labyrinth Island
+8	EscapeBermuda_Name	Escape Bermuda
+8	EscapeBermuda_Desc	Help Milton to escape the Bermuda
+8	EscapeMaster_Name	Escape Master
+8	EscapeMaster_Desc	Help Milton to escape the Bermuda without opening a single Star Map
+8	RelicMonument_Name	Relic Monument
+8	RelicMonument_Desc	Collect all Relics and then pay a visit to the Relic Monument
+8	SheepHerder_Name	Sheep Herder
+8	SheepHerder_Desc	Sort the sheep into their correct pens within 200 seconds of the gate opening
+8	TheKrakenChallenge_Name	The Kraken Challenge
+8	TheKrakenChallenge_Desc	Vanquish the Kraken in 7 shots of the cannon
+8	LiquidLevers_Name	Liquid Levers
+8	LiquidLevers_Desc	Solve the tricky orange liquid levers puzzle in Secret Base Island
+8	SkullMountain_Name	Skull Mountain
+8	SkullMountain_Desc	Unlock the mine cart in Shipwreck Island
+8	FireGod_Name	Fire God
+8	FireGod_Desc	Defeat the almighty Fire God and gain some new worshippers, Oonga Oonga!
+8	TileChampion_Name	Tile Champion
+8	TileChampion_Desc	Complete the tile sliding puzzle in Labyrinth Island within 14 moves
+8	PufferFishParty_Name	Puffer Fish Party
+8	PufferFishParty_Desc	Inflate any puffer fish 10 times
+8	BarrelBlast_Name	Barrel Blast
+8	BarrelBlast_Desc	Shoot 12 barrels in Secret Base Island
+8	QuackAttack_Name	Quack Attack
+8	QuackAttack_Desc	Open the door to Quack's hut three times
+8	CannonBlast_Name	Cannon Blast
+8	CannonBlast_Desc	Shoot 50 cannon balls in Shipwreck Island
+8	Hidden_Name	Hidden
+8	Hidden_Desc	Keep playing to uncover this hidden achievement
+5	Pan_Gamepad	Pan using d-pad
+5	Pan_Mouse	Pan using left click & drag
+5	Pan_Touch	Pan using a one finger drag
+5	Pan_Touch_Alt	Pan using a two finger drag
+5	Rotate_Gamepad	Rotate using L + R shoulder buttons
+5	Rotate_Mouse	Rotate using right click & drag
+5	Rotate_Touch	Rotate using a two finger drag
+5	Rotate_Touch_Alt	Rotate using two fingers
+5	Zoom_Touch_Alt	Pinch using two fingers to zoom
+5	Zoom_Mouse	Scroll mouse to zoom
+5	Zoom_Gamepad	Zoom using L2 + R2 trigger buttons
+5	Pause	Pause
+5	Interact	Interact
+5	Back	Back
+5	MoveCursor	Move cursor
+5	PanCamera	Pan camera
+5	RotateCamera	Rotate camera
+5	ZoomCamera	Zoom camera
+5	ZoomIn	Zoom in
+5	ZoomOut	Zoom out
+5	ZoomSensitivity	Zoom Sensitivity
+5	CursorSensitivity	Cursor Sensitivity
+5	CursorInvertY	Invert Cursor Y Axis
+5	ClickToInteract	Click to interact
+5	JoyCon	Joy-Con
+5	TouchScreen	Touch screen
+5	MultiplePlayStyles	Mulitple play styles use the same button configuration:
+5	Mouse	Mouse
+5	Gamepad	Gamepad
+5	Keyboard	Keyboard
+5	SwitchPan	Pan using directional buttons
+5	SwitchRotate	Rotate using L/R Buttons
+5	SwitchZoom	Zoom using ZL/ZR Buttons
+5	XboxOnePan	Pan using D-pad
+5	XboxOneRotate	Rotate using left bumper or right bumper
+5	XboxOneZoom	Zoom using left trigger or right trigger
+1	OK	OK
+1	Cancel	Cancel
+1	Error	Error
+1	AlertTitle	Whoops!
+1	ServerUnreachable	The server cannot be reached. Please try again later.
+1	PleaseWait	Please wait
+1	Yes	Yes
+1	No	No
+1	CloudConflict	Your save data on the cloud and on your device are different. Please choose which one to keep.
+1	Select	Select
+1	Keep	Keep
+1	Device	Device
+1	LastSaved	Saved
+1	Update	Update
+1	UpdateNow	Update now
+1	MapCollectedFirst	You've found a Star Map!!
+1	MapOpenedFirstTime	This will help find those pesky stars!
+1	MapCollectedSecond	Oh ho... another Star Map coming up
+1	MapExitHint	You found a Star, let’s go back so we can collect it
+1	Warning	Warning
+11	MiltonSlidePuzzle_Text1	Huh... who's there!?
+11	MiltonSlidePuzzle_Text2	Ohhhhh hello there
+11	MiltonSlidePuzzle_Text3	I'm glad you're here, I could do with some help
+11	MiltonSlidePuzzle_Text4	I’ve been trying to work this out for years...
+11	MiltonSlidePuzzle_Text5	Quite puzzling, maybe you can solve it?
+11	InstructionSlidePuzzle	Drag the tiles to slide them along the path
+11	MiltonSlidePuzzleComplete	Woo hoo, you did it!
+11	MiltonPointingTemple	Ooo what's that?
+11	MiltonRotatorHint	Hey... there's something back here
+11	Turtle01	*Yawwwnnnn*, it’s been so long since I’ve seen someone
+11	Milton01	Hi... I... I'm Milton
+11	Turtle02	Hi Milton, I'm Herman, I went in there for a nap and locked myself in, Ba Ha!
+11	Milton02	So you've been here for a while?
+11	Turtle03	Oh yes, about 563 years if I had to guess Ha Ha!
+11	Turtle03b	How about you?
+11	Milton03	I crash landed here and need to get back home, can you help me escape? 
+11	Turtle04	Of course! It's the least I can do after you rescued me
+11	Turtle05	Here take this Orb to get you started
+11	Turtle06	Orb Gates harbour special power, they allow you to travel between islands
+11	Turtle08	You can go through whenever you like... 
+11	Turtle08b	...but you need to find all Orbs first before the next island is revealed
+11	MiltonOneMoreOrb	One more Orb to find!
+11	Turtle09	Try that Star Monument over there, they usually contain something helpful
+11	Milton04	A few missing by the looks… they must be around here somewhere?
+11	Turtle10	Brilliant, now you’re getting the hang of this!
+11	Turtle11	That's it!! You've found all of the Orbs
+11	Turtle12	Good luck on your journey and come back any time!
+11	Turtle07	Oh and a word of warning... 
+11	TurtleLast	...most creatures in the Bermuda aren't as friendly as me
+11	Milton05	Thank you so much for all the help, I won't forget
+11	TurtleSnore	ZZZZzzzzz
+11	MiltonFIshingText	Ahh the serenity... 
+11	MemoryTurtle	My photos, they must be scattered all over the islands
+11	OrbsReadyAllDone	Let’s go through the Orb Gate
+11	IntroText	30 odd years later...
+11	LockTap	?
+11	TurtleFirstStar	That’s it, you found a star!
+11	MiltonNew01	Were you here all this time? It’s nice to finally meet someone
+11	MiltonNew02	I crash landed on this island quite some time ago... I think... it's all a bit hazy 
+11	MiltonNew03	Can you help me escape? I need to get back home
+11	TreasureChestDragHint	Try dragging the lid open!
+4	Sounds	Sounds
+4	Music	Music
+4	iCloud	Cloud Save
+4	Resolution	Resolution
+4	Controls	Controls
+4	Credits	Credits
+4	ResetProgress	Reset progress
+4	ResetSaveSlot	Reset current save slot
+4	ChangeSaveSlot	Change save slot
+4	AreYouSure	Are you sure?
+4	Privacy	Privacy
+99	GameName	Down in Bermuda
+99	GameNameDemo	Down in Bermuda (Demo)
+99	GameSubtitle	Explore • Uncover • Escape
+99	AppleTV_PrivacyPolicy	We do not collect and store any information on the player. For information on data stored by Apple services, please refer to Apple’s privacy policy: https://www.apple.com/privacy/
+99	AppStore_PromotionalText	Play Down in Bermuda with Apple Arcade, a game subscription service with 100+ groundbreaking new games.
+99	AppStore_Keywords	puzzle,adventure,point,click,escape,room,mystery,arcade,codes,solve,hidden,object,indie,rpg,family
+99	AppStore_Description	An unnatural storm leaves an adventurous aviator stranded for decades within the infamous Bermuda. Overcome creatures of the deep and unravel the islands secrets in search for a way back home.\r\n\r\nDown in Bermuda is a quirky adventure filled with puzzles to solve and mysteries to uncover. Our adventurous aviator Milton finds himself trapped in a time bubble deep inside the Bermuda and needs your help to escape. \r\n\r\nCrack codes, solve puzzles, collect magic orbs and escape each of the six unique islands, each one leading to the next on a quest for a way back home.\r\n\r\nFrom the studio who brought you the suave secret agent adventure Agent A: A puzzle in disguise.
+99	AppStore_SalePromo	On sale now, 70% off for limited time only!
+99	AppStore_MinorBugFixes	Minor bug fixes.
+99	Switch_WhatsNew	You can now play 25 new achievements. \n\nAlso includes some minor bug fixes.
+99	GameNameAgentA	Agent A: A puzzle in disguise
+99	AppStore_SupportLatestOS	Added support for the latest OS.
+10	WorldName_Turtle	Turtle Island
+10	WorldName_SecretBase	Secret Base Island
+10	WorldName_Forest	Forest Island
+10	WorldName_Shipwreck	Shipwreck Island
+10	WorldName_Lava	Lava Island
+10	WorldName_Labyrinth	Labyrinth Island
+10	WorldName_Relic	Relic Monument
+10	ComingSoon	Coming Soon
+10	NewIslandsComingSoon	New Islands Coming Soon
+10	SteamWishlist	Wishlist on Steam
+10	UnlockIslandDescription	This will allow you to skip ahead and play the story out of sequence. Would you like to unlock the next island early?
+10	UnlockButton	Unlock Next Island
+10	UnlockFullGame	Unlock full game
+14	Pirate_Text1	Ahoy me hearties, har har har
+14	Pirate_Text2	I'm Bermuda Bill Bottomsworth, the most famous pirate in Bermuda
+14	Pirate_Text3	Listen here bucko, I've not met a soul who can best old Bermuda Bill
+14	Pirate_Text4	Think you have what it takes to find my hidden treasure? Har har har!
+14	Pirate_Text5	I bet you can't find all of my treasure, har har!
+14	Pirate_Text6	Yarrr, beginners luck!! The others won't be that easy
+14	Pirate_Text7	Aye, even my parrot could have found that one, har har har
+14	Pirate_Text8	Ye scurvy landlubber, you'll never find 'em all 
+14	Pirate_Text9	Yarrr!! A pirate knows when he's met his match...
+14	Pirate_Text10	Here's a reward for a true Swashbuckler like you!
+14	Merperson_Text1	Oh dear, there's an old ship tangled in my seaweed farm
+14	Merperson_Text2	Would you be so kind as to help clear it for me?
+14	Merperson_Text3	Oh no!! Now there's a giant Kraken. Please help!
+14	Merperson_Text4	Oh yay!! I can return to my seaweed farm, thank you for making it safe
+14	MemoryShipwreck	I have a daughter... things are coming back to me. I must find my way home.
+14	Milton_Landing1	What is this place?
+14	Milton_Landing2	Oh it's you again, how did you get here?
+14	Milton_Landing3	Hmm I may need to learn how to speak duck...
+14	Quack_Landing1	QUACK!
+14	Milton_SkullTap	I wonder what's in there?
+14	Milton_StartTap	Better find some orbs!
+14	Milton_StarGateTap_Mid	I could get used to the pirate life
+14	Milton_Rollercoaster	Oooo some relics!
+14	Milton_EndTap	That roller coaster was fun!
+14	Merperson_TapScared	I can't return to my seaweed farm, I'm too scared of the giant Kraken
+16	Landing	Could this be the final island...?
+16	Memory_Finale	My family. I can see them so vividly now
+16	Turtle01	Who's woken me up?
+16	Milton01	I’m Milton
+16	Milton02	and this is Quack
+16	Turtle02	You don't seem like the usual creatures I see around here!?
+16	Milton03	I’m trying to get home to my family
+16	Turtle03	Let me guess, you want Sherman the Almighty’s help I take it Ba Ha?
+16	Milton04	Sherman...? Wait, do you know Herman?
+16	Turtle04	Perhaps... but the question is... how do you know Herman?
+16	Milton05	I helped him escape a temple he was trapped in
+16	Turtle05	Oh you’re THAT Milton, well why didn’t you say!
+16	Turtle06	My brother Herman is always getting himself into a pickle
+16	Turtle07	Here, take this key. Tortoises never forget a good deed you see
+16	Turtle08	The key will activate the towers, the final test to escape Bermuda! 
+16	Milton06	Escape Bermuda...
+16	Turtle09	Well what are you waiting for…
+16	Milton07	Thank you Sherman 
+16	Milton08	Say goodbye to Herman for me
+16	MiltonIdleSlider	Oh not this again, the last one took 30 years
+16	MiltonIdleTotems	Hrm...
+16	MiltonIdleMushrooms	The lights are flashing in a pattern
+16	MiltonIdleHex	I need to make a path through
+16	MiltonStarGate	The star symbol, there must be some more around here somewhere?
+16	MiltonTelescope	Five towers to solve, we're so close!
+16	PortalLockedSherman	The portal's not powering up, you need to collect all orbs on the other islands before you can escape Bermuda
+16	PortalLockedMilton	I need to collect all orbs on the other islands before I can escape Bermuda
+15	MiltonLand01	Goodness gracious me
+15	MiltonLand02	I have a feeling stars are going to be hard to come by here Quack!
+15	RockWarriors_NearBoss01	Oonga, what is this rock that crash landed?
+15	RockWarriors_NearBoss02	A gift from the skies, we must awaken the mighty god of fire!
+15	RockWarriors_NearBoss03	Oonga Oonga FIRE GOD!
+15	RockWarriors_NearBoss04	It is fortold that one day our fire god will awaken
+15	RockWarriors_NearBoss05	Agghhh what have we done...
+15	RockWarriors_NearBoss06	Quickly, stop the fire god before our huts burn down!
+15	RockWarriors_BossDead01	Oonga oonga, you saved us
+15	RockWarriors_BossDead02	Now we shall worship YOU all powerful one!
+15	LavaBoss_Sleeping01	Zzzzzzzzzz
+15	MiltonClick01	Things are heating up around here
+15	LavaBoss_Angry01	RRRAAAAARRRRRRRRRRRR
+15	LavaBoss_Angry02	WHO WOKE ME FROM MY SLUMBER?
+15	RockWarriors_NearPit	Oonga Oonga
+15	MiltonSeeSaw01	Wah hooooo!!
+15	MiltonSeeSaw02	*Cough* ooo look what we have here!
+15	WoodPlanks	Hmm... there's something down there
+15	Memory	Home. It's so much clearer now, we must be getting close!

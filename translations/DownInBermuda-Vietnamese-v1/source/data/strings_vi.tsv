@@ -1,0 +1,400 @@
+12	Window1_Text1	Ôi trời, cuối cùng cũng có người đến! Xin chào, tôi là D.A.V.I.D.
+12	Window1_Text2	Tôi bị mắc kẹt trong phòng thí nghiệm bỏ hoang này lâu lắm rồi
+12	Window1_Text2b	Các nhà khoa học đã tạo ra một con quái vật biển mất kiểm soát...
+12	Window1_Text2c	...rồi bỏ mặc tôi ở đây, không nhìn được ra bên ngoài!?
+12	Window1_Text3	Bạn có thể giúp tôi mở thêm vài cửa sổ không?
+12	Window1_Text4	Để tôi giúp bạn bắt đầu nhé...
+12	Window2_Text1	Tuyệt vời! Khung cảnh này thật đẹp!!
+12	Window2_Text2	Làm ơn hãy mở thêm cửa sổ cho tôi nữa nhé....
+12	Window2_Text3	Nhưng cẩn thận... con quái vật biển đang quanh quẩn đâu đó quanh đây
+12	Window3_Text1	Tầm nhìn 360 độ, thật không thể tin được!!
+12	Window3_Text2	Hoan hô! Còn một cửa sổ nữa thôi
+12	Window4_Text1	Cảm ơn bạn, ở trong đó mà không có cảnh nhìn làm tôi sắp phát điên rồi
+12	Window4_Text2	Xin nhận Quả Cầu lấp lánh này làm quà cảm ơn nhé
+12	Scare_Text1	Ôi không... Con quái vật biển quay lại rồi!?
+12	Scare_Text2	Áaaaa!!
+12	Scare_Text3	Phù, nó đi rồi, suýt chút nữa thì toi
+12	Cannon_Text1	Trời ơi, con quái vật lại quay về và còn giận dữ hơn trước!
+12	Cannon_Text2	Làm ơn, tôi cần bạn giúp
+12	Cannon_Text3	Dùng khẩu pháo này để dụ nó về phía những quả thủy lôi dưới nước
+12	BossDead_Text1	WOW, tuyệt quá. Bạn lại cứu tôi một lần nữa!
+12	BossDead_Text2	Giờ tôi có thể yên tâm ngắm cảnh dưới biển rồi
+12	BossDead_Text3	Cảm ơn bạn và chúc bạn thượng lộ bình an
+12	YellowKey	Một chiếc chìa khóa vàng! Giờ chúng ta có thể mở mọi ổ khóa màu vàng rồi!
+12	MiltonFindOrbs	Cùng tìm các Quả Cầu nào!
+12	Relic1	Ồ, một Di Vật bị thất lạc!
+12	MiltonSearchingText1	Đây là nơi nào vậy?
+12	MiltonSearchingText2	Cùng tìm thêm vài Quả Cầu nữa nào
+12	MiltonSearchingText3	Ồ hô... chúng ta là một đội tuyệt vời!
+12	MiltonSleep	ZZZzzzz... giờ... ngủ trưa....
+12	DAVIDfinishedIdle	Một ngày thật rực rỡ phải không, tuyệt vời quá!
+12	MiltonSymbolHint	Tôi thấy vài biểu tượng giấu quanh đây, chúng ở đâu nhỉ?
+12	MemorySecretBase	Bức ảnh chụp ngày đầu tiên tôi gặp Agnes ở trường bay
+12	Cannon_Milton1	Thả bom nào
+12	Cannon_Milton2	Xuất phát nào!
+12	Cannon_Milton3	Bùm bụp
+12	Cannon_David1	Được rồi đó!
+12	Relic1b	Nghe nói một băng cướp biển đã làm mất chúng từ nhiều thế kỷ trước
+7	ProducedByApple	Do Apple sản xuất.
+7	UnityLegalNotice	Unity and Unity logos are trademarks or registered trademarks of Unity Technologies or its affiliates in the U.S. and elsewhere, and are used under license.
+7	GameBy	Một trò chơi của
+7	Title0	Lập trình viên chính
+7	Name0_0	Jason Rawlings
+7	Title1	Nhà sản xuất
+7	Name1_0	Mark White
+7	Title2	Thiết kế game
+7	Name2_0	Jason Rawlings
+7	Name2_1	Mark White
+7	Title3	Phác thảo ý tưởng
+7	Name3_0	Jacqueline Nguyen
+7	Name3_1	Richard McBride
+7	Title4	Chỉ đạo nghệ thuật
+7	Name4_0	Mark White
+7	Title5	Họa sĩ chính
+7	Name5_0	Jacqueline Nguyen
+7	Title6	Nghệ thuật cảnh cuối
+7	Name6_0	Richard McBride
+7	Title7	Mô hình 3D
+7	Name7_0	Mohamed Chahin
+7	Name7_1	Richard McBride
+7	Title8	Lập trình
+7	Name8_0	Andrew Maxwell
+7	Title9	Kỹ thuật mỹ thuật
+7	Name9_0	Richard McBride
+7	Name9_1	Pierre-Henri Barralis
+7	Title10	Thiết kế nhân vật
+7	Name10_0	Jacqueline Nguyen
+7	Title11	Mô hình nhân vật
+7	Name11_0	Richard McBride
+7	Name11_1	Mohamed Chahin
+7	Title12	Dựng khung xương nhân vật
+7	Name12_0	Marlon Faria
+7	Title13	Hoạt họa nhân vật
+7	Name13_0	Marlon Faria
+7	Name13_1	Josh Trotter
+7	Title14	Thiết kế âm thanh
+7	Name14_0	Richard McBride
+7	Name14_1	Jason Rawlings
+7	Name14_2	Andrew Maxwell
+7	Title15	Nhạc nền
+7	Name15_0	Richard McBride
+7	Title16	Bản dịch
+7	Name16_0	Synthesis
+7	Title17	Lời cảm ơn đặc biệt
+7	Name17_0	Roxy Gleeson
+7	Name17_1	Shae White
+7	Name17_2	Evelyn & Kaye
+7	Name17_3	Unity Technologies
+7	Name17_4	Trevor
+13	MiltonArrive	Có chuyện gì ở đây vậy?
+13	InhabitantHelp_Text1	Cứu... Cứu với! 
+13	InhabitantThanks_Text1	Ôi, cảm ơn bạn lạ mặt, bạn đã cứu chúng tôi!
+13	InhabitantThanks_Text2	Chào mừng đến Đảo Rừng
+13	InhabitantThanks_Text3	Mọi thứ ở đây thường rất yên bình...
+13	InhabitantThanks_Text4	...cho đến khi sinh vật đáng sợ kia xuất hiện
+13	InhabitantThanks_Text5	Giữ an toàn nhé... à, đây là một Quả Cầu giúp bạn trên đường, hi hi! 
+13	InhabitantAhh_Text1	Áaaaaa!!!!
+13	TapMiltonFindOrbs_Text1	Chắc chắn còn vài Quả Cầu quanh đây nữa
+13	MiltonTrytoZap_Text1	Nhanh lên, dẫn nước đến đây để giật điện con quái vật!
+13	InhabitantThanksSpider_Text1	Bạn làm được rồi! Bạn đã tiêu diệt sinh vật đáng sợ đó!!
+13	InhabitantThanksSpider_Text2	Hoan hô, tuyệt vời!! Người hùng của chúng tôi!
+13	SearchingEnd	Đảo Rừng quả là một nơi tuyệt đẹp
+13	MiltonYoga	Tốt hơn là mình nên giữ dẻo dai để chờ hòn đảo mới lộ diện!
+13	InhabitantPower1	Tôi mừng vì bạn đến, đảo Rừng bị mất điện rồi
+13	InhabitantPower2	Bạn có thể giúp tôi bật điện lại không?
+13	InhabitantPower3	Tôi nghĩ cần gạt này có tác dụng gì đó…
+13	InhabitantPower4	Tuyệt vời, có điện lại rồi!  
+13	InhabitantPower5	Nghe nói bạn đang tìm Quả Cầu, xin nhận cái này để cảm ơn bạn đã giúp
+13	InhabitantAfterPowerStation1	Tiếp tục đi, còn một cái nữa ở đây
+13	InhabitantAfterPowerStation2	Sắp tới rồi!
+13	InhabitantSheepGateLocked	Hừm, mình để chìa khóa đó ở đâu nhỉ?
+13	MemoryForest	Bằng cách nào đó mình phải tìm đường về nhà
+13	InhrabitantRabbitGarden	Grừ, đám thỏ phiền phức này cứ ăn hết vườn của tôi
+13	InhabitantDoor	Xin chào!
+13	MiltonBeeHint	Hừm... đây là cái gì vậy?
+13	MiltontoQuack1	Ồ xin chào, bạn làm tôi giật mình đấy!
+13	InhabitantSheepSillyMe	Ôi, tôi ngốc quá, tôi nhốt cừu nhầm chuồng rồi
+13	InhabitantSheepSillyMe2	Bạn giúp tôi đưa đàn cừu về đúng chuồng được không?
+13	InhabitantSheepDone	Bạn làm được rồi!
+13	InhabitantSheepDone2	Cảm ơn bạn, xin nhận món quà này
+2	StartGame	Bắt đầu chơi
+2	MainMenu	Menu chính
+2	UserSignedOut	đã đăng xuất
+2	NoController	Chưa ghép tay cầm nào với
+2	Loading	Đang tải
+2	AppleStoreDemo	Phiên bản Down in Bermuda này được tạo riêng cho mục đích giới thiệu
+2	GamepadRequired	Vui lòng kết nối tay cầm
+2	GamepadNotFound	Không phát hiện tay cầm.\nVui lòng kết nối tay cầm để tiếp tục.
+2	ForcedUpdateMessage	Tiến trình của bạn đã được lưu ở phiên bản Down in Bermuda mới hơn, vui lòng cập nhật để tiếp tục.
+2	ForcedUpdateIgnore	Để tiếp tục dùng phiên bản này:
+2	DeviceOffline	Thiết bị này hiện đang ngoại tuyến. Mọi bản lưu trên đám mây sẽ không khả dụng. Tiến trình chơi có thể không được lưu.
+2	Authenticating	Đang xác thực
+2	AuthenticationFailed	Xác thực thất bại
+2	PleaseQuitAndTryAgain	Vui lòng thoát ứng dụng và thử lại
+2	AlsoByYakAndCo	Cũng của Yak & Co
+2	ViewOnStore	Xem trên cửa hàng
+2	NintendoEShop	Nintendo eShop
+2	LoadErrorHeading	Lỗi tải!
+2	LoadErrorFilesLocked	Các tệp lưu đang bị khóa hoặc đang được chương trình khác sử dụng.
+2	Retry	Thử lại
+2	Quit	Thoát
+2	LoadErrorRestartDevice	Nếu thử lại không được, hãy khởi động lại thiết bị.
+8	TrophySetDetails	Bộ cúp của Down in Bermuda
+8	PlatinumTrophy_Name	Ôi Thuyền trưởng! Thuyền trưởng của tôi!
+8	PlatinumTrophy_Desc	Mở khóa tất cả các cúp khác để trở thành Thuyền trưởng Vũ trụ
+8	Turtle_Onboarding_Name	Nhà thám hiểm
+8	Turtle_Onboarding_Desc	Xắn tay áo lên và hoàn thành phần hướng dẫn
+8	Turtle_CollectAllOrbs_Name	Người sưu tầm Quả Cầu
+8	Turtle_CollectAllOrbs_Desc	Tìm tất cả Quả Cầu trên Đảo Rùa
+8	Turtle_100Percent_Name	Cowabunga!
+8	Turtle_100Percent_Desc	Hoàn thành mọi chỉ số của Đảo Rùa
+8	SecretBase_CollectAllOrbs_Name	Điệp viên bí mật
+8	SecretBase_CollectAllOrbs_Desc	Tìm tất cả Quả Cầu trên Đảo Căn Cứ Bí Mật
+8	SecretBase_100Percent_Name	Thám tử siêu hạng
+8	SecretBase_100Percent_Desc	Hoàn thành mọi chỉ số của Đảo Căn Cứ Bí Mật
+8	Forest_CollectAllOrbs_Name	Người tìm kiếm
+8	Forest_CollectAllOrbs_Desc	Tìm tất cả Quả Cầu trên Đảo Rừng
+8	Forest_100Percent_Name	Thợ săn hái lượm
+8	Forest_100Percent_Desc	Hoàn thành mọi chỉ số của Đảo Rừng
+8	Shipwreck_CollectAllOrbs_Name	Dân đất liền
+8	Shipwreck_CollectAllOrbs_Desc	Tìm tất cả Quả Cầu trên Đảo Xác Tàu
+8	Shipwreck_100Percent_Name	Kho báu ở đây
+8	Shipwreck_100Percent_Desc	Hoàn thành mọi chỉ số của Đảo Xác Tàu
+8	Lava_CollectAllOrbs_Name	Dung nham!
+8	Lava_CollectAllOrbs_Desc	Tìm tất cả Quả Cầu trên Đảo Dung Nham
+8	Lava_100Percent_Name	Bậc thầy Ngọn Lửa
+8	Lava_100Percent_Desc	Hoàn thành mọi chỉ số của Đảo Dung Nham
+8	Labyrinth_100Percent_Name	Trong như pha lê
+8	Labyrinth_100Percent_Desc	Hoàn thành mọi chỉ số của Đảo Mê Cung
+8	EscapeBermuda_Name	Thoát khỏi Bermuda
+8	EscapeBermuda_Desc	Giúp Milton thoát khỏi Bermuda
+8	EscapeMaster_Name	Bậc thầy Đào thoát
+8	EscapeMaster_Desc	Giúp Milton thoát khỏi Bermuda mà không mở một Bản đồ Sao nào
+8	RelicMonument_Name	Tượng đài Di Vật
+8	RelicMonument_Desc	Thu thập tất cả Di Vật rồi đến thăm Tượng đài Di Vật
+8	SheepHerder_Name	Người chăn cừu
+8	SheepHerder_Desc	Xếp cừu vào đúng chuồng trong vòng 200 giây sau khi cổng mở
+8	TheKrakenChallenge_Name	Thử thách Kraken
+8	TheKrakenChallenge_Desc	Hạ gục Kraken bằng 7 phát đại bác
+8	LiquidLevers_Name	Cần gạt chất lỏng
+8	LiquidLevers_Desc	Giải câu đố cần gạt chất lỏng màu cam hóc búa ở Đảo Căn Cứ Bí Mật
+8	SkullMountain_Name	Núi Đầu Lâu
+8	SkullMountain_Desc	Mở khóa xe goòng ở Đảo Xác Tàu
+8	FireGod_Name	Thần Lửa
+8	FireGod_Desc	Đánh bại Thần Lửa toàn năng và có thêm những tín đồ mới, Oonga Oonga!
+8	TileChampion_Name	Nhà vô địch xếp ô
+8	TileChampion_Desc	Hoàn thành câu đố trượt ô ở Đảo Mê Cung trong 14 nước đi
+8	PufferFishParty_Name	Tiệc cá nóc
+8	PufferFishParty_Desc	Làm phồng bất kỳ con cá nóc nào 10 lần
+8	BarrelBlast_Name	Nổ thùng
+8	BarrelBlast_Desc	Bắn 12 thùng ở Đảo Căn Cứ Bí Mật
+8	QuackAttack_Name	Vịt tấn công
+8	QuackAttack_Desc	Mở cửa túp lều của Quack ba lần
+8	CannonBlast_Name	Đại bác nổ
+8	CannonBlast_Desc	Bắn 50 viên đạn pháo ở Đảo Xác Tàu
+8	Hidden_Name	Bí ẩn
+8	Hidden_Desc	Hãy tiếp tục chơi để khám phá thành tựu ẩn này
+5	Pan_Gamepad	Kéo bản đồ bằng phím điều hướng
+5	Pan_Mouse	Kéo bản đồ bằng cách nhấp chuột trái và kéo
+5	Pan_Touch	Kéo bản đồ bằng cách kéo một ngón tay
+5	Pan_Touch_Alt	Kéo bản đồ bằng cách kéo hai ngón tay
+5	Rotate_Gamepad	Xoay bằng nút vai L + R
+5	Rotate_Mouse	Xoay bằng cách nhấp chuột phải và kéo
+5	Rotate_Touch	Xoay bằng cách kéo hai ngón tay
+5	Rotate_Touch_Alt	Xoay bằng hai ngón tay
+5	Zoom_Touch_Alt	Chụm hai ngón tay để thu phóng
+5	Zoom_Mouse	Cuộn chuột để thu phóng
+5	Zoom_Gamepad	Thu phóng bằng nút cò L2 + R2
+5	Pause	Tạm dừng
+5	Interact	Tương tác
+5	Back	Quay lại
+5	MoveCursor	Di chuyển con trỏ
+5	PanCamera	Kéo camera
+5	RotateCamera	Xoay camera
+5	ZoomCamera	Thu phóng camera
+5	ZoomIn	Phóng to
+5	ZoomOut	Thu nhỏ
+5	ZoomSensitivity	Độ nhạy thu phóng
+5	CursorSensitivity	Độ nhạy con trỏ
+5	CursorInvertY	Đảo ngược trục Y của con trỏ
+5	ClickToInteract	Nhấp để tương tác
+5	JoyCon	Joy-Con
+5	TouchScreen	Màn hình cảm ứng
+5	MultiplePlayStyles	Nhiều kiểu chơi dùng chung một cấu hình nút:
+5	Mouse	Chuột
+5	Gamepad	Tay cầm
+5	Keyboard	Bàn phím
+5	SwitchPan	Kéo bản đồ bằng các nút định hướng
+5	SwitchRotate	Xoay bằng nút L/R
+5	SwitchZoom	Thu phóng bằng nút ZL/ZR
+5	XboxOnePan	Kéo bản đồ bằng D-pad
+5	XboxOneRotate	Xoay bằng nút vai trái hoặc nút vai phải
+5	XboxOneZoom	Thu phóng bằng cò trái hoặc cò phải
+1	OK	OK
+1	Cancel	Hủy
+1	Error	Lỗi
+1	AlertTitle	Ối chà!
+1	ServerUnreachable	Không thể kết nối đến máy chủ. Vui lòng thử lại sau.
+1	PleaseWait	Vui lòng chờ
+1	Yes	Có
+1	No	Không
+1	CloudConflict	Dữ liệu lưu trên đám mây và trên thiết bị của bạn khác nhau. Vui lòng chọn bản muốn giữ.
+1	Select	Chọn
+1	Keep	Giữ
+1	Device	Thiết bị
+1	LastSaved	Đã lưu
+1	Update	Cập nhật
+1	UpdateNow	Cập nhật ngay
+1	MapCollectedFirst	Bạn đã tìm thấy một Bản đồ Sao!!
+1	MapOpenedFirstTime	Nó sẽ giúp tìm những ngôi sao khó chịu đó!
+1	MapCollectedSecond	Ồ hô... lại một Bản đồ Sao nữa
+1	MapExitHint	Bạn đã tìm thấy một Ngôi Sao, quay lại để thu thập nó nào
+1	Warning	Cảnh báo
+11	MiltonSlidePuzzle_Text1	Hả... ai ở đó!?
+11	MiltonSlidePuzzle_Text2	Ồồồồ xin chào
+11	MiltonSlidePuzzle_Text3	Tôi mừng vì bạn đến, tôi đang cần chút giúp đỡ
+11	MiltonSlidePuzzle_Text4	Tôi đã cố giải cái này suốt nhiều năm rồi...
+11	MiltonSlidePuzzle_Text5	Khá là hóc búa, có lẽ bạn giải được chăng?
+11	InstructionSlidePuzzle	Kéo các ô để trượt chúng dọc theo đường đi
+11	MiltonSlidePuzzleComplete	Hoan hô, bạn làm được rồi!
+11	MiltonPointingTemple	Ồ, đó là cái gì vậy?
+11	MiltonRotatorHint	Này... có thứ gì đó ở phía sau đây
+11	Turtle01	*Ngáááp*, lâu lắm rồi mới thấy có người
+11	Milton01	Xin chào... Tôi... Tôi là Milton
+11	Turtle02	Chào Milton, tôi là Herman, tôi vào đó ngủ trưa rồi tự nhốt mình luôn, Ba Ha!
+11	Milton02	Vậy là bạn đã ở đây một thời gian rồi sao?
+11	Turtle03	Ồ phải, đoán chừng khoảng 563 năm, Ha Ha!
+11	Turtle03b	Còn bạn thì sao?
+11	Milton03	Tôi rơi xuống đây và cần về nhà, bạn giúp tôi thoát ra được không? 
+11	Turtle04	Tất nhiên rồi! Đó là điều tối thiểu tôi có thể làm sau khi bạn cứu tôi
+11	Turtle05	Đây, cầm Quả Cầu này để bắt đầu nhé
+11	Turtle06	Cổng Quả Cầu có sức mạnh đặc biệt, cho phép bạn đi lại giữa các đảo
+11	Turtle08	Bạn có thể đi qua bất cứ lúc nào bạn muốn... 
+11	Turtle08b	...nhưng trước hết bạn cần tìm tất cả Quả Cầu thì hòn đảo tiếp theo mới lộ diện
+11	MiltonOneMoreOrb	Còn một Quả Cầu nữa cần tìm!
+11	Turtle09	Thử đến Tượng đài Sao đằng kia xem, chúng thường chứa thứ gì đó hữu ích
+11	Milton04	Có vẻ thiếu vài cái… chắc chúng ở đâu đó quanh đây?
+11	Turtle10	Tuyệt vời, giờ bạn đã quen tay rồi!
+11	Turtle11	Đúng rồi!! Bạn đã tìm thấy tất cả Quả Cầu
+11	Turtle12	Chúc bạn thượng lộ bình an và cứ quay lại bất cứ lúc nào nhé!
+11	Turtle07	À và xin cảnh báo một câu... 
+11	TurtleLast	...hầu hết sinh vật ở Bermuda không thân thiện như tôi đâu
+11	Milton05	Cảm ơn bạn rất nhiều vì đã giúp đỡ, tôi sẽ không quên
+11	TurtleSnore	ZZZZzzzzz
+11	MiltonFIshingText	Ahh thật thanh bình... 
+11	MemoryTurtle	Những bức ảnh của tôi, chắc chúng rải rác khắp các hòn đảo
+11	OrbsReadyAllDone	Cùng đi qua Cổng Quả Cầu nào
+11	IntroText	Hơn 30 năm sau...
+11	LockTap	?
+11	TurtleFirstStar	Đúng rồi, bạn đã tìm thấy một ngôi sao!
+11	MiltonNew01	Bạn ở đây suốt thời gian qua sao? Thật vui cuối cùng cũng gặp được ai đó
+11	MiltonNew02	Tôi rơi xuống hòn đảo này đã khá lâu rồi... tôi nghĩ vậy... mọi thứ hơi mờ mịt 
+11	MiltonNew03	Bạn giúp tôi thoát khỏi đây được không? Tôi cần về nhà
+11	TreasureChestDragHint	Thử kéo nắp lên xem!
+4	Sounds	Âm thanh
+4	Music	Nhạc
+4	iCloud	Lưu đám mây
+4	Resolution	Độ phân giải
+4	Controls	Điều khiển
+4	Credits	Giới thiệu
+4	ResetProgress	Đặt lại tiến trình
+4	ResetSaveSlot	Đặt lại ô lưu hiện tại
+4	ChangeSaveSlot	Đổi ô lưu
+4	AreYouSure	Bạn có chắc không?
+4	Privacy	Quyền riêng tư
+99	GameName	Down in Bermuda
+99	GameNameDemo	Down in Bermuda (Bản demo)
+99	GameSubtitle	Khám phá • Giải mã • Thoát thân
+99	AppleTV_PrivacyPolicy	Chúng tôi không thu thập và lưu trữ bất kỳ thông tin nào về người chơi. Về dữ liệu được lưu bởi các dịch vụ của Apple, vui lòng xem chính sách quyền riêng tư của Apple: https://www.apple.com/privacy/
+99	AppStore_PromotionalText	Chơi Down in Bermuda với Apple Arcade, dịch vụ đăng ký trò chơi với hơn 100 tựa game đột phá mới.
+99	AppStore_Keywords	puzzle,adventure,point,click,escape,room,mystery,arcade,codes,solve,hidden,object,indie,rpg,family
+99	AppStore_Description	Một cơn bão kỳ lạ khiến một phi công thích phiêu lưu mắc kẹt suốt nhiều thập kỷ trong vùng Bermuda khét tiếng. Hãy vượt qua các sinh vật dưới đáy biển và khám phá bí mật của những hòn đảo để tìm đường trở về nhà.\r\n\r\nDown in Bermuda là cuộc phiêu lưu kỳ quặc đầy những câu đố cần giải và bí ẩn cần khám phá. Phi công Milton của chúng ta bị mắc kẹt trong một bong bóng thời gian sâu trong Bermuda và cần sự giúp đỡ của bạn để thoát ra. \r\n\r\nGiải mật mã, giải câu đố, thu thập Quả Cầu ma thuật và thoát khỏi từng hòn đảo trong sáu hòn đảo độc đáo, mỗi đảo dẫn đến đảo tiếp theo trên hành trình tìm đường về nhà.\r\n\r\nTừ studio đã mang đến cuộc phiêu lưu điệp viên bí mật lịch lãm Agent A: A puzzle in disguise.
+99	AppStore_SalePromo	Đang giảm giá, giảm 70% chỉ trong thời gian có hạn!
+99	AppStore_MinorBugFixes	Sửa một số lỗi nhỏ.
+99	Switch_WhatsNew	Giờ bạn có thể chơi 25 thành tựu mới. \n\nNgoài ra còn có một số bản sửa lỗi nhỏ.
+99	GameNameAgentA	Agent A: A puzzle in disguise
+99	AppStore_SupportLatestOS	Đã thêm hỗ trợ cho hệ điều hành mới nhất.
+10	WorldName_Turtle	Đảo Rùa
+10	WorldName_SecretBase	Đảo Căn Cứ Bí Mật
+10	WorldName_Forest	Đảo Rừng
+10	WorldName_Shipwreck	Đảo Xác Tàu
+10	WorldName_Lava	Đảo Dung Nham
+10	WorldName_Labyrinth	Đảo Mê Cung
+10	WorldName_Relic	Tượng đài Di Vật
+10	ComingSoon	Sắp ra mắt
+10	NewIslandsComingSoon	Các đảo mới sắp ra mắt
+10	SteamWishlist	Thêm vào danh sách ước trên Steam
+10	UnlockIslandDescription	Việc này cho phép bạn đi tắt và chơi câu chuyện không theo thứ tự. Bạn có muốn mở khóa hòn đảo tiếp theo sớm không?
+10	UnlockButton	Mở khóa đảo tiếp theo
+10	UnlockFullGame	Mở khóa bản đầy đủ
+14	Pirate_Text1	Ahoy các chiến hữu, har har har
+14	Pirate_Text2	Tôi là Bermuda Bill Bottomsworth, tên cướp biển nổi tiếng nhất vùng Bermuda
+14	Pirate_Text3	Nghe đây nhóc, ta chưa từng gặp ai đánh bại được Bermuda Bill già này
+14	Pirate_Text4	Nghĩ mình đủ giỏi để tìm kho báu giấu kín của ta à? Har har har!
+14	Pirate_Text5	Ta cá là ngươi không tìm hết được kho báu của ta đâu, har har!
+14	Pirate_Text6	Yarrr, vận may người mới thôi!! Mấy cái còn lại sẽ không dễ thế đâu
+14	Pirate_Text7	Ừ, đến con vẹt của ta cũng tìm ra cái đó, har har har
+14	Pirate_Text8	Đồ dân đất liền ngốc nghếch, ngươi không bao giờ tìm hết được đâu 
+14	Pirate_Text9	Yarrr!! Cướp biển biết khi nào gặp đối thủ xứng tầm...
+14	Pirate_Text10	Đây là phần thưởng cho một kiếm sĩ thực thụ như ngươi!
+14	Merperson_Text1	Ôi trời, có một con tàu cũ mắc vào trang trại rong biển của tôi
+14	Merperson_Text2	Bạn có thể giúp tôi dọn nó đi không?
+14	Merperson_Text3	Ôi không!! Giờ có một con Kraken khổng lồ. Làm ơn giúp với!
+14	Merperson_Text4	Hoan hô!! Tôi về lại trang trại rong biển được rồi, cảm ơn bạn!
+14	MemoryShipwreck	Tôi có một cô con gái... ký ức đang hiện về. Tôi phải tìm đường về nhà.
+14	Milton_Landing1	Đây là nơi nào vậy?
+14	Milton_Landing2	Ồ lại là bạn, sao bạn đến được đây vậy?
+14	Milton_Landing3	Hmm có lẽ mình cần học cách nói tiếng vịt...
+14	Quack_Landing1	QUACK!
+14	Milton_SkullTap	Không biết trong đó có gì nhỉ?
+14	Milton_StartTap	Tốt hơn là tìm vài Quả Cầu!
+14	Milton_StarGateTap_Mid	Mình có thể quen với cuộc sống cướp biển đấy
+14	Milton_Rollercoaster	Ồồồ vài Di Vật kìa!
+14	Milton_EndTap	Chuyến tàu lượn đó vui thật!
+14	Merperson_TapScared	Tôi không thể quay lại trang trại rong biển, tôi quá sợ con Kraken khổng lồ
+16	Landing	Đây có thể là hòn đảo cuối cùng không...?
+16	Memory_Finale	Gia đình tôi. Giờ tôi nhìn thấy họ thật rõ ràng
+16	Turtle01	Ai đánh thức ta dậy vậy?
+16	Milton01	Tôi là Milton
+16	Milton02	và đây là Quack
+16	Turtle02	Trông bạn không giống những sinh vật thường thấy quanh đây!?
+16	Milton03	Tôi đang cố gắng về nhà với gia đình
+16	Turtle03	Để tôi đoán, bạn muốn nhờ Sherman Toàn Năng giúp đỡ phải không, Ba Ha?
+16	Milton04	Sherman...? Khoan, bạn biết Herman sao?
+16	Turtle04	Có lẽ vậy... nhưng câu hỏi là... làm sao bạn biết Herman?
+16	Milton05	Tôi đã giúp anh ấy thoát khỏi một ngôi đền nơi anh ấy bị mắc kẹt
+16	Turtle05	Ồ, bạn chính là Milton đó sao, sao không nói sớm!
+16	Turtle06	Anh trai tôi Herman lúc nào cũng tự rước rắc rối vào thân
+16	Turtle07	Đây, cầm lấy chìa khóa này. Loài rùa không bao giờ quên ơn nghĩa, bạn thấy đấy
+16	Turtle08	Chìa khóa sẽ kích hoạt các tòa tháp, thử thách cuối cùng để thoát khỏi Bermuda! 
+16	Milton06	Thoát khỏi Bermuda...
+16	Turtle09	Vậy bạn còn chờ gì nữa…
+16	Milton07	Cảm ơn Sherman 
+16	Milton08	Cho tôi gửi lời tạm biệt đến Herman nhé
+16	MiltonIdleSlider	Ôi không, lại cái này nữa sao, lần trước mất tận 30 năm
+16	MiltonIdleTotems	Hừm...
+16	MiltonIdleMushrooms	Các ánh đèn đang nhấp nháy theo một quy luật
+16	MiltonIdleHex	Mình cần mở một con đường đi qua
+16	MiltonStarGate	Biểu tượng ngôi sao, chắc còn vài cái nữa quanh đây chứ?
+16	MiltonTelescope	Năm tòa tháp cần giải, chúng ta sắp tới rồi!
+16	PortalLockedSherman	Cổng dịch chuyển chưa chạy, bạn cần thu thập tất cả Quả Cầu ở các đảo khác trước khi thoát khỏi Bermuda
+16	PortalLockedMilton	Mình cần thu thập tất cả Quả Cầu ở các đảo khác trước khi thoát khỏi Bermuda
+15	MiltonLand01	Trời đất quỷ thần ơi
+15	MiltonLand02	Tôi có cảm giác ở đây sẽ khó kiếm sao lắm đấy Quack!
+15	RockWarriors_NearBoss01	Oonga, tảng đá rơi xuống này là gì vậy?
+15	RockWarriors_NearBoss02	Món quà từ bầu trời, chúng ta phải đánh thức vị thần lửa hùng mạnh!
+15	RockWarriors_NearBoss03	Oonga Oonga THẦN LỬA!
+15	RockWarriors_NearBoss04	Có lời tiên tri rằng một ngày thần lửa của chúng ta sẽ thức giấc
+15	RockWarriors_NearBoss05	Áaaa chúng ta đã làm gì thế này...
+15	RockWarriors_NearBoss06	Nhanh lên, ngăn thần lửa lại trước khi lều của chúng ta cháy rụi!
+15	RockWarriors_BossDead01	Oonga oonga, ngài đã cứu chúng tôi
+15	RockWarriors_BossDead02	Giờ chúng tôi sẽ thờ phụng NGÀI, đấng toàn năng!
+15	LavaBoss_Sleeping01	Zzzzzzzzzz
+15	MiltonClick01	Mọi thứ đang nóng lên quanh đây
+15	LavaBoss_Angry01	RRRAAAAARRRRRRRRRRRR
+15	LavaBoss_Angry02	AI ĐÃ ĐÁNH THỨC TA KHỎI GIẤC NGỦ?
+15	RockWarriors_NearPit	Oonga Oonga
+15	MiltonSeeSaw01	Wah hooooo!!
+15	MiltonSeeSaw02	*Khụ* ooo xem chúng ta có gì đây này!
+15	WoodPlanks	Hmm... có thứ gì đó ở dưới kia
+15	Memory	Nhà. Giờ mọi thứ rõ ràng hơn nhiều, chắc chúng ta sắp đến nơi rồi!
