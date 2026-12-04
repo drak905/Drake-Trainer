@@ -1051,3 +1051,20 @@ a {
   line-height: 1.6;
   margin-bottom: 1.25rem;
 }
+
+/* Game and test information in the detail window */
+.step-list.hidden, .uninstall-note.hidden { display: none; }
+.info-grid {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr;
+  gap: 0.35rem 1rem;
+  font-size: 0.85rem;
+}
+.info-label { color: var(--text-dim); font-weight: 600; }
+.info-value { color: var(--text-muted); line-height: 1.55; overflow-wrap: anywhere; }
+.info-value a { color: var(--primary); }
+.info-sub { margin: 1rem 0 0.35rem; font-size: 0.9rem; color: var(--text-main); }
+.info-list { padding-left: 1.25rem; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
+.info-pack-text { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0.75rem; }
+.info-pack-link { display: inline-block; text-decoration: none; }
+@media (max-width: 560px) { .info-grid { grid-template-columns: 1fr; } .info-label { margin-top: 0.4rem; } }

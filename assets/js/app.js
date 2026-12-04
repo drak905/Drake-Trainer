@@ -67,20 +67,20 @@
       trans_desc: '<span id="trans-count-desc">20</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
-      tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
-      tr_astral: 'Thay file văn bản của game bằng bản dịch tiếng Việt cho toàn bộ 13.808 mục: hội thoại, phép thuật, đặc quyền, menu và hướng dẫn. Có thể gỡ hoàn toàn.',
-      tr_bo: 'Công cụ chèn font TextMeshPro có dấu tiếng Việt và từ điển chuỗi hội thoại.',
+      tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
+      tr_astral: 'Thay file chữ tiếng Anh của game bằng bản dịch tiếng Việt cho toàn bộ 13.808 mục: hội thoại, phép thuật, đặc quyền, menu và hướng dẫn (file gốc được giữ thành .VANILLA). Danh sách ngôn ngữ nằm trong file exe nên ô English giờ hiện tiếng Việt: trong Options > Gameplay > Text Language hãy chọn English. Giọng nói, chữ trong hình ảnh và tên riêng vẫn là tiếng Anh. Làm cho game 2.7.6 (Epic). Chưa thử trong một phiên game thật (Epic chưa biết thư mục cài mới). Gỡ hoàn toàn được; Epic "Verify" sẽ trả lại tiếng Anh, khi đó hãy chạy lại Install.bat.',
+      tr_bo: 'Plugin BepInEx 5 thêm tiếng Việt vào menu ngôn ngữ của chính game: khoảng 3.100 chuỗi giao diện, vật phẩm, nhiệm vụ và truyện cùng đủ 1.857 câu thoại, vẽ bằng font Noto Sans (OFL) dựng lúc chạy. Chọn Options > Gameplay > Language > Tiếng Việt. Không sửa file game nào; dùng chung BepInEx với trainer. Làm và thử trên bản GOG 59597633621004325: tự kiểm thử 17/17 đạt và đã xem các màn hình chính trong game. Chưa kiểm từng dòng: mọi câu thoại và chữ của trùm / DLC.',
       tr_cristales: 'Plugin BepInEx 5 + HarmonyX dịch đầy đủ 13.000 chuỗi Articy (9.951 câu tiếng Anh gốc) cùng toàn bộ 5 phụ đề phim SRT sang Tiếng Việt, tự dựng 4 font Noto Sans SDF 229 ký tự lúc chạy, bật mặc định khi vào game và nhấn F10 để chuyển nhanh Tiếng Việt ↔ English. Không sửa file game gốc và chạy song song cùng Trainer.',
-      tr_deadcells: 'Chèn tài nguyên vào file PAK cùng bộ glyph bitmap font tiếng Việt tùy chỉnh.',
-      tr_dg: 'Thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch toàn bộ 5.302 đoạn văn bản, kèm font tiếng Việt. Giọng nói và chữ vẽ trong hình ảnh vẫn là tiếng Anh.',
-      tr_ghostsong: 'Font dự phòng sub-mesh của Unity TextMeshPro với bộ ký tự Latin mở rộng tùy chỉnh.',
-      tr_guac: 'Thay atlas bitmap font và thay thế từ điển văn bản trong bộ nhớ.',
-      tr_knightica: 'Plugin BepInEx thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: dịch đủ 1.816 chuỗi (giao diện, Chỉ Huy, Binh Chủng, Vật Phẩm, Phép Thuật, Thế Giới & Bách Khoa) kèm bộ font Noto Sans SDF 134 ký tự. Không sửa file game nào.',
-      tr_motd: 'Gói Việt hóa thay thẻ ngôn ngữ tiếng Anh của game bằng bản dịch Việt: toàn bộ 3.221 chuỗi (giao diện, hội thoại, nhật ký, nhiệm vụ, vật phẩm), kèm font Cardo bổ sung 64 chữ cái tiếng Việt. Không cần UE4SS, không sửa file game nào.',
-      tr_9years: 'Công cụ thay font BepInEx và bản dịch hội thoại cốt truyện hoàn chỉnh.',
-      tr_roguelegacy: 'Plugin AppDomainManager + HarmonyX thêm Tiếng Việt vào Tùy chọn: dịch đủ 1.619 chuỗi LocStrings kèm 4 bộ font FNA Noto Sans dựng lúc chạy. Không sửa file game nào.',
-      tr_voidwrought: 'Bộ chặn bảng bản địa hóa BepInEx và bộ nạp atlas font tiếng Việt.',
-      tr_wol: 'Plugin BepInEx thêm tiếng Việt vào danh sách ngôn ngữ: 1.948 đoạn văn bản riêng biệt (menu, phép thuật, di vật, trang phục, hội thoại). Không sửa file game nào.',
+      tr_deadcells: 'Thêm Tiếng Việt làm ngôn ngữ mới (tiếng Anh và các ngôn ngữ khác vẫn còn): 5.594 đoạn chữ (menu, vật phẩm, đột biến, kẻ địch, khu vực, hội thoại, truyện, DLC) và chữ cái tiếng Việt được thêm vào mọi font Latin. Ở màn hình tiêu đề chọn Options > Language > Tiếng Việt (game chỉ cho đổi ở màn hình tiêu đề). Trình cài vá deadcells.exe, thêm res1.pak và sao lưu bản lưu. Làm trên bản Epic 1.25.2Win-8b5231cd25. Đã thử cài / gỡ trên bản sao tệp game; chưa kiểm bằng cách chơi trọn một ván: chữ có vừa khung ở mọi bảng hay không.',
+      tr_dg: 'Thêm Tiếng Việt vào danh sách ngôn ngữ của chính game (Options > Language, mục cuối): dịch đủ 5.302 đoạn chữ, kèm font Noto Serif. Giọng nói (hơn 3.800 tệp âm thanh), chữ vẽ trong hình ảnh và số sát thương vẫn là tiếng Anh. Trình cài kiểm tra mã băm data.win và chọn đúng bước: chỉ Việt hóa, hoặc Việt hóa cùng trainer (Install.bat -WithTrainer). Bản Epic. Trình cài được kiểm chứng bằng mã băm tệp; không có ghi chép chạy thật. Sau khi cập nhật hoặc Epic "Verify", hãy chạy lại Install.bat.',
+      tr_ghostsong: 'Proxy winmm.dll thêm tiếng Việt vào bộ chọn ngôn ngữ của game (569 chuỗi giao diện và 5.261 mục thoại / chữ; font có sẵn của game đã đủ mọi chữ cái tiếng Việt). Trong Settings > Game chọn dòng Language và bấm mũi tên phải cho tới khi hiện Tiếng Việt (sau Korean). Nó dùng lại ô ngôn ngữ thứ 9 chưa dùng của game (tiếng Bồ Đào Nha). Không sửa file game nào. Làm cho bản 1.2.12b và đã thử trên bản GOG. Dùng chung được với trainer.',
+      tr_guac: 'Thêm Tiếng Việt làm ngôn ngữ thứ 7 (menu, hội thoại, hướng dẫn, thành tựu, màn hình tải, Move List). Chọn Options > Language. Gói chỉ chứa các tệp chênh lệch xdelta: chúng biến Game.exe và misc.dat của chính bạn thành tệp đã vá và chỉ khớp với bản Epic GuacSTCE_29-06-2023_16-43-23+66; trình cài dừng trước khi đổi gì nếu là bản khác. Đã xem trực tiếp: danh sách ngôn ngữ, màn hình chính, tạm dừng, tùy chọn, lưu và danh sách chiêu, cùng HUD. Dùng chung được với trainer. Chưa thử trên Windows tiếng Việt.',
+      tr_knightica: 'Plugin BepInEx thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: đủ 1.816 chuỗi (giao diện, Chỉ Huy, Binh Chủng, Vật Phẩm, Phép Thuật, Thế Giới và Bách Khoa) kèm bộ font Noto Sans SDF (134 ký tự có dấu). Trong Settings > Language hãy chọn Tiếng Việt. Không sửa file game nào. Tự kiểm thử đạt (8/8 hook, 6/6 bảng được nạp, 0 ký tự thiếu) và ảnh chụp xác nhận chữ hiển thị đúng. Bản Epic; dùng chung được với trainer.',
+      tr_motd: 'Thay bảng chữ tiếng Anh của game bằng bản dịch Việt: đủ 3.221 chuỗi (menu, hội thoại, nhật ký, nhiệm vụ, vật phẩm), cùng font Cardo được thêm 64 chữ cái tiếng Việt. Không cần UE4SS, không sửa file game nào. Hãy để Options > Gameplay > Language là English: gói thay chữ tiếng Anh bằng tiếng Việt. Ô chọn ngôn ngữ vẫn hiện English. Đã thử với game 2.3.6, chạy thẳng từ exe shipping; chưa thử khi mở từ Epic launcher và chữ hội thoại NPC. Sau khi game cập nhật hãy chạy lại Install.bat.',
+      tr_9years: 'Plugin BepInEx thêm tiếng Việt vào bộ chọn ngôn ngữ của chính game: 839 chuỗi giao diện và đủ 1.488 câu thoại (27 đoạn hội thoại). Chọn OPTIONS > GAME > LANGUAGE > Tiếng Việt (mục cuối), rồi di chuyển xuống dòng khác để xác nhận. Khi chọn tiếng Việt, font của game được đổi sang Noto Sans (OFL). Không sửa file game nào; dùng chung BepInEx với trainer. Làm và thử trên GOG v1.0.41: tự kiểm thử 17/17 đạt, đã xem các màn hình chính và một hộp thoại trong game. Chưa kiểm từng cái: mọi câu thoại và thẻ.',
+      tr_roguelegacy: 'Plugin AppDomainManager + HarmonyX thêm Tiếng Việt vào Options > Language (bật sẵn sau khi cài): đủ 1.619 chuỗi LocStrings, vẽ bằng 4 font FNA Noto Sans dựng lúc chạy (134 ký tự có dấu, 0 ký tự thiếu). Không sửa file game nào. Bản Epic v1.4.1e (32-bit). Dùng chung được với trainer: cả hai dùng chung RLModLoader.',
+      tr_voidwrought: 'Plugin BepInEx thêm tiếng Việt làm ngôn ngữ thứ 12: đủ 1.802 đoạn chữ (menu, HUD, hội thoại, truyện, nhật ký, di vật, credits), kèm font Noto Sans cho các nguyên âm chồng dấu. Trong Settings > Game > Language bấm mũi tên phải cho tới Tiếng Việt (mục cuối, sau Hungarian). Không sửa file game nào. Bản Epic Win.1.1.33: tự kiểm thử 13/13 đạt và đã chụp ảnh; chưa kiểm: từng câu thoại, và các nhãn rất chật có thể bị chen. Khi gỡ, ngôn ngữ đã lưu được đặt lại thành English.',
+      tr_wol: 'Plugin BepInEx thêm Tiếng Việt ngay sau English trong Options > Language (bấm mũi tên phải một lần từ English): 1.948 đoạn chữ riêng biệt (225 chữ menu / HUD, 204 phép thuật, 314 di vật, 18 trang phục, 192 hội thoại, 109 tên người nói). Không sửa file game nào, và menu gỡ lỗi Backspace vẫn dùng được (vẫn là tiếng Anh). Bản Epic; đã thử với cả Assembly-CSharp.dll có menu gỡ lỗi và bản gốc. Bản lưu không bao giờ ghi tiếng Việt: lựa chọn của bạn nằm trong một tệp cấu hình BepInEx.',
       tr_wbdt: 'Gói Việt hóa thay tệp ngôn ngữ Thụy Điển của game bằng bản dịch Việt: 514 chuỗi (menu, hội thoại, vật phẩm, mật khẩu), kèm hai font Dragon Viet Sans có đủ dấu tiếng Việt. Chọn tiếng việt trong Tùy chọn → Ngôn ngữ. Không sửa wb.exe.',
       tr_neon: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào menu ngôn ngữ của game: 2.631 mục dịch (menu, hội thoại, vật phẩm, mô tả), dùng một font Việt tạo lúc game chạy từ LiberationSans có sẵn trong game. Chọn TIẾNG VIỆT trong Options → Language. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được. Hãy mở game bằng Epic Games Launcher.',
       tr_etg: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào Options → Gameplay → Language: 5.920 đoạn dịch (menu, vật phẩm, kẻ địch, synergy, hội thoại), dùng một font Noto Sans dựng sẵn thành ảnh bitmap. Không cần mở app Epic để chạy game. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được.',
@@ -126,6 +126,16 @@
       web_req: (q) => `💡 Yêu cầu trainer "${q}" trên GitHub`,
       issue_title: 'Yêu cầu trainer',
       issue_body: (q) => 'Tên game: ' + q + '\nNền tảng: Steam / Epic / GOG\nEngine:\nTính năng mong muốn:\n',
+      info_h: 'Thông tin game và kiểm thử',
+      info_store: 'Cửa hàng',
+      info_store_tested: 'Đã thử trên',
+      info_steam: 'Trang cửa hàng Steam',
+      info_build: 'Bản game',
+      info_tested: 'Đã thử / chưa thử',
+      info_warn: 'Cần biết',
+      pack_h: 'Bản Việt hóa',
+      pack_dl: 'Tải bản Việt hóa (.zip) →',
+      uninstall_lbl: 'Để gỡ cài đặt:',
       tag_vi_labels: {
         'Has Translation': 'Có bản dịch', 'Turn-Based': 'Theo lượt', 'Adventure': 'Phiêu lưu',
         'Puzzle': 'Giải đố', 'Atmospheric': 'Đậm không khí', 'Surreal': 'Siêu thực',
@@ -149,6 +159,16 @@
       web_req: (q) => `💡 Request "${q}" Trainer on GitHub`,
       issue_title: 'Trainer Request',
       issue_body: (q) => 'Game Name: ' + q + '\nPlatform: Steam / Epic / GOG\nEngine:\nDesired Features:\n',
+      info_h: 'Game & test information',
+      info_store: 'Store',
+      info_store_tested: 'Tested on',
+      info_steam: 'Steam store page',
+      info_build: 'Game build',
+      info_tested: 'Tested / not tested',
+      info_warn: 'Good to know',
+      pack_h: 'Vietnamese language pack',
+      pack_dl: 'Download VI pack (.zip) →',
+      uninstall_lbl: 'To uninstall:',
       tag_vi_labels: {}
     }
   };
@@ -197,6 +217,7 @@
   const modalHotkeysTbody = document.getElementById('modal-hotkeys-tbody');
   const modalDownloadBtn = document.getElementById('modal-download-btn');
   const modalGithubBtn = document.getElementById('modal-github-btn');
+  const modalInfo = document.getElementById('modal-info');
 
   // Web Search Modal Elements
   const webSearchModal = document.getElementById('web-search-modal');
@@ -396,6 +417,51 @@
     return `https://github.com/drak905/Drake-Trainer/issues/new?title=${encodeURIComponent('[' + t('issue_title') + '] ' + q)}&body=${encodeURIComponent(t('issue_body')(q))}`;
   }
 
+  function liHtml(s) { return '<li>' + escapeHtml(s) + '</li>'; }
+
+  // Store, build, tested / not tested, warnings and the Vietnamese pack (all from data/trainers.json)
+  function renderInfo(trainer) {
+    const rows = [];
+    const store = [];
+    if (trainer.store) store.push(escapeHtml(t('info_store_tested')) + ' <strong>' + escapeHtml(trainer.store) + '</strong>');
+    if (trainer.steamUrl) store.push('<a href="' + escapeHtml(trainer.steamUrl) + '" target="_blank" rel="noopener">' + escapeHtml(t('info_steam')) + ' ↗</a>');
+    if (store.length) rows.push([t('info_store'), store.join(' · ')]);
+    const build = pick(trainer, 'gameBuild');
+    if (build) rows.push([t('info_build'), escapeHtml(build)]);
+    const tested = pick(trainer, 'tested');
+    if (tested) rows.push([t('info_tested'), escapeHtml(tested)]);
+    let body = '';
+    if (rows.length) {
+      body += '<div class="info-grid">' + rows.map(r => '<div class="info-label">' + escapeHtml(r[0]) + '</div><div class="info-value">' + r[1] + '</div>').join('') + '</div>';
+    }
+    const warns = pick(trainer, 'warnings');
+    if (warns && warns.length) {
+      body += '<h4 class="info-sub">' + escapeHtml(t('info_warn')) + '</h4><ul class="info-list">' + warns.map(liHtml).join('') + '</ul>';
+    }
+    let html = body ? '<div class="modal-section"><h3>ℹ️ ' + escapeHtml(t('info_h')) + '</h3>' + body + '</div>' : '';
+    if (trainer.pack) {
+      const ver = trainer.pack.version ? ' ' + escapeHtml(trainer.pack.version) : '';
+      html += '<div class="modal-section"><h3>🇻🇳 ' + escapeHtml(t('pack_h')) + ver + '</h3>' +
+        '<p class="info-pack-text">' + escapeHtml(pick(trainer.pack, 'summary')) + '</p>' +
+        '<a class="btn-card-primary info-pack-link" href="' + escapeHtml(trainer.pack.url) + '" target="_blank" rel="noopener">' + escapeHtml(t('pack_dl')) + '</a></div>';
+    }
+    modalInfo.innerHTML = html;
+  }
+
+  // Games that do not use Install.bat (Cheat Engine tables, scripts, xdelta patches) carry their own steps
+  function renderInstall(trainer) {
+    const steps = pick(trainer, 'install');
+    const un = pick(trainer, 'uninstall');
+    const custom = Array.isArray(steps) && steps.length > 0;
+    byId('modal-steps-default').classList.toggle('hidden', custom);
+    byId('modal-steps-custom').classList.toggle('hidden', !custom);
+    byId('modal-steps-custom').innerHTML = custom ? steps.map(liHtml).join('') : '';
+    byId('modal-uninstall-default').classList.toggle('hidden', !!un);
+    const cu = byId('modal-uninstall-custom');
+    cu.classList.toggle('hidden', !un);
+    cu.innerHTML = un ? '💡 <strong>' + escapeHtml(t('uninstall_lbl')) + '</strong> ' + escapeHtml(un) : '';
+  }
+
   // Open detail modal
   function openModal(trainer) {
     currentTrainer = trainer;
@@ -415,6 +481,9 @@
         <td>${escapeHtml(pick(h, 'effect'))}</td>
       </tr>
     `).join('');
+
+    renderInfo(trainer);
+    renderInstall(trainer);
 
     modalDownloadBtn.href = trainer.downloadUrl;
     modalGithubBtn.href = `https://github.com/drak905/Drake-Trainer/tree/main/${trainer.repoFolder}`;
@@ -529,60 +598,143 @@
         "description": "High-tier Unreal Engine 4 trainer with custom draggable HUD panel, item injection, and interactive minimap scanner.",
         "description_vi": "Trainer Unreal Engine 4 cao cấp với bảng HUD kéo thả được, chèn vật phẩm và bộ quét bản đồ thu nhỏ tương tác.",
         "features": [
-          "In-Game HUD Menu (Home)",
-          "God Mode (Survives Traps & Spikes)",
-          "Add +100 to All Bag Items (F2)",
-          "Unlimited Air Jumps (F3)",
-          "Unlimited Weapon Skills / MP (F4)",
-          "2x Movement Speed (F5)",
-          "Interactive Minimap Item Radar (PgUp)"
+          "God Mode (F1)",
+          "Add +100 to every bag item (F2)",
+          "Add +100,000 money (F10)",
+          "Unlimited Jump (F3)",
+          "Game Speed x2 (F4)",
+          "Infinite Dash (End)",
+          "Infinite Mana (F5)",
+          "One-Hit Kill (F6)",
+          "Full Heal (F7)",
+          "Map Item Markers (PageUp)",
+          "Reveal Full Map (Del)",
+          "Add +5 Talent Points (PageDown)",
+          "Minimap Camera (F12)"
         ],
         "features_vi": [
-          "Menu HUD trong game (Home)",
-          "Bất tử (sống sót qua bẫy và gai)",
+          "Bất tử (F1)",
           "Cộng +100 cho mọi vật phẩm trong túi (F2)",
-          "Nhảy trên không không giới hạn (F3)",
-          "Kỹ năng vũ khí / MP vô hạn (F4)",
-          "Tốc độ di chuyển x2 (F5)",
-          "Radar vật phẩm trên bản đồ thu nhỏ (PgUp)"
+          "Cộng +100.000 tiền (F10)",
+          "Nhảy không giới hạn (F3)",
+          "Tốc độ x2 (F4)",
+          "Lướt không giới hạn (End)",
+          "Mana vô hạn (F5)",
+          "Hạ gục một đòn (F6)",
+          "Hồi đầy máu (F7)",
+          "Đánh dấu vật phẩm trên bản đồ (PageUp)",
+          "Hiện toàn bộ bản đồ (Del)",
+          "Cộng +5 điểm thiên phú (PageDown)",
+          "Camera bản đồ nhỏ (F12)"
         ],
         "hotkeys": [
           {
-            "key": "Home",
-            "effect": "Toggle In-Game Trainer HUD",
-            "effect_vi": "Bật/tắt HUD trainer trong game"
+            "key": "F8",
+            "effect": "Collapse / expand the trainer panel",
+            "effect_vi": "Thu gọn / mở rộng bảng trainer"
           },
           {
             "key": "F1",
-            "effect": "God Mode (Invincible against hazards, traps, bosses)",
-            "effect_vi": "Bất tử (miễn nhiễm vật cản nguy hiểm, bẫy và trùm)"
+            "effect": "God Mode: The game's own Invincible flag stays on and HP is held at max. A hit, trap or fall that would take HP below 1 is rewritten to full HP.",
+            "effect_vi": "Bất tử: Cờ Invincible của game luôn bật và máu giữ ở mức tối đa. Đòn đánh, bẫy hoặc cú ngã làm máu xuống dưới 1 sẽ được ghi lại thành đầy máu."
           },
           {
             "key": "F2",
-            "effect": "Add +100 of every item in inventory bag (up to 999)",
-            "effect_vi": "Cộng +100 cho mọi vật phẩm trong túi đồ (tối đa 999)"
+            "effect": "Add +100 to every bag item: Adds 100 to every consumable and material you have or have had in the bag (a stack stops at 999). Saved with your game.",
+            "effect_vi": "Cộng +100 cho mọi vật phẩm trong túi: Cộng 100 cho mọi vật phẩm tiêu hao và nguyên liệu bạn đang có hoặc từng có trong túi (mỗi chồng tối đa 999). Được lưu vào bản lưu."
+          },
+          {
+            "key": "F10",
+            "effect": "Add +100,000 money: Adds to your real wallet. Saved with your game.",
+            "effect_vi": "Cộng +100.000 tiền: Cộng vào ví thật của bạn. Được lưu vào bản lưu."
           },
           {
             "key": "F3",
-            "effect": "Unlimited Air Jumps",
-            "effect_vi": "Nhảy trên không không giới hạn"
+            "effect": "Unlimited Jump: Press jump again in mid-air to jump again (Space, a rebound key or gamepad A).",
+            "effect_vi": "Nhảy không giới hạn: Bấm nhảy lần nữa khi đang ở trên không để nhảy tiếp (Space, phím đã gán lại hoặc nút A tay cầm)."
           },
           {
             "key": "F4",
-            "effect": "Infinite Weapon Skills & MP",
-            "effect_vi": "Kỹ năng vũ khí và MP vô hạn"
+            "effect": "Game Speed x2: Raises walk and run speed through the game's buff system. F9 cycles x2, x3, x4, x1.5.",
+            "effect_vi": "Tốc độ x2: Tăng tốc đi và chạy qua hệ thống buff của game. F9 đổi giữa x2, x3, x4, x1,5."
+          },
+          {
+            "key": "F9",
+            "effect": "Cycle the speed multiplier: x2.0, x3.0, x4.0, x1.5 (editable in config.lua).",
+            "effect_vi": "Đổi hệ số tốc độ: x2,0, x3,0, x4,0, x1,5 (sửa được trong config.lua)."
+          },
+          {
+            "key": "End",
+            "effect": "Infinite Dash: Refills the air dash constantly.",
+            "effect_vi": "Lướt không giới hạn: Luôn nạp đầy lượt lướt trên không."
           },
           {
             "key": "F5",
-            "effect": "2x Character Movement Speed",
-            "effect_vi": "Tốc độ di chuyển nhân vật x2"
+            "effect": "Infinite Mana: Mana is refilled constantly.",
+            "effect_vi": "Mana vô hạn: Mana luôn được nạp đầy."
           },
           {
-            "key": "PgUp",
-            "effect": "Map Item Markers (shows chests, pickups, NPCs on minimap)",
-            "effect_vi": "Đánh dấu vật phẩm trên bản đồ (hiện rương, vật phẩm nhặt và NPC trên bản đồ thu nhỏ)"
+            "key": "F6",
+            "effect": "One-Hit Kill: Enemies are held at 1 HP, bosses too. Off by default.",
+            "effect_vi": "Hạ gục một đòn: Kẻ địch bị giữ ở 1 máu, kể cả trùm. Mặc định tắt."
+          },
+          {
+            "key": "F7",
+            "effect": "Full Heal: Refills HP and mana once.",
+            "effect_vi": "Hồi đầy máu: Hồi đầy máu và mana một lần."
+          },
+          {
+            "key": "PageUp",
+            "effect": "Map Item Markers: Open the map (M) to see an icon on every chest, item and money crystal you have not collected yet.",
+            "effect_vi": "Đánh dấu vật phẩm trên bản đồ: Mở bản đồ (M) để thấy biểu tượng ở mọi rương, vật phẩm và tinh thể tiền bạn chưa nhặt."
+          },
+          {
+            "key": "Del",
+            "effect": "Reveal Full Map: Removes the fog of war on the map screen. Display only: exploration % and save data are untouched.",
+            "effect_vi": "Hiện toàn bộ bản đồ: Xóa sương mù trên màn hình bản đồ. Chỉ đổi hiển thị: % khám phá và bản lưu không đổi."
+          },
+          {
+            "key": "PageDown",
+            "effect": "Add +5 Talent Points: Spend them in Esc > Talent. Saved with your game.",
+            "effect_vi": "Cộng +5 điểm thiên phú: Tiêu trong Esc > Talent. Được lưu vào bản lưu."
+          },
+          {
+            "key": "F12",
+            "effect": "Minimap Camera: Cycles FOLLOW, REGION, OFF. A minimap in the bottom-right corner.",
+            "effect_vi": "Camera bản đồ nhỏ: Đổi vòng FOLLOW, REGION, OFF. Bản đồ nhỏ ở góc dưới bên phải."
+          },
+          {
+            "key": "Ins",
+            "effect": "Mouse mode: Shows the cursor so panel rows can be clicked and the title bar dragged.",
+            "effect_vi": "Chế độ chuột: Hiện con trỏ để bấm các dòng của bảng và kéo thanh tiêu đề."
           }
-        ]
+        ],
+        "store": "Steam",
+        "steamUrl": "https://store.steampowered.com/app/1701520",
+        "gameBuild": "Steam build 14404437, Unreal Engine 4.26, Windows x64",
+        "gameBuild_vi": "Bản Steam build 14404437, Unreal Engine 4.26, Windows x64",
+        "tested": "README: tested on Steam build 14404437. Test log (v1.0): self-test 7/7 passed, and live checks of god mode against real enemies, jump, one-hit kill and money in the Items menu. Later 1.x keys (End, Del, PageDown, F12) are described in the README; no separate test record in test log.",
+        "tested_vi": "README: đã thử trên bản Steam build 14404437. Nhật ký thử (v1.0): tự kiểm thử 7/7 đạt, cùng kiểm tra trực tiếp bất tử với kẻ địch thật, nhảy, hạ gục một đòn và tiền trong menu Items. Các phím 1.x sau này (End, Del, PageDown, F12) có mô tả trong README; nhật ký thử không có ghi chép kiểm thử riêng.",
+        "warnings": [
+          "Offline, single-player only.",
+          "Wait about 30 seconds after the game starts: the panel appears then.",
+          "Money, bag items and talent points you add are saved with your game.",
+          "Antivirus may flag dwmapi.dll (the standard UE4SS loader). It is a false positive.",
+          "F12 is used by the minimap: move the Steam screenshot key off F12."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình.",
+          "Chờ khoảng 30 giây sau khi game chạy: bảng trainer mới hiện.",
+          "Tiền, vật phẩm trong túi và điểm thiên phú bạn cộng sẽ được lưu vào bản lưu.",
+          "Phần mềm diệt virus có thể báo dwmapi.dll (bộ nạp UE4SS chuẩn). Đây là báo nhầm.",
+          "F12 dùng cho bản đồ nhỏ: hãy đổi phím chụp màn hình Steam khỏi F12."
+        ],
+        "pack": {
+          "version": "v3.1.0",
+          "url": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Afterimage-Vietnamese-v3.1.zip",
+          "summary": "UE4SS Lua mod that translates the game text live in memory (about 10,400 entries) and draws it with one thin Vietnamese serif font. No game file is modified. Keep Options > Game > Language on English: the pack translates from English and adds no entry to the language menu. Checked in game: title menu, profile select, options, pause menu (items, equipment, talents, quests, achievements). Not checked: story dialogue boxes. Quest log coverage is partial. Steam build.",
+          "summary_vi": "Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam."
+        }
       },
       {
         "id": "astral-ascent",
@@ -604,47 +756,99 @@
         "description": "Native proxy DLL injection unlocking the hidden internal developer debug/cheat menu and memory aura hooks. Supports game version 2.7.6 (and 2.7.1); the installer finds the game on any drive, including F:\\EpicGames.",
         "description_vi": "Chèn DLL proxy gốc để mở menu debug/cheat ẩn của nhà phát triển và các hook vùng nhớ. Hỗ trợ game phiên bản 2.7.6 (vẫn chạy với 2.7.1); trình cài đặt tự tìm game trên mọi ổ đĩa, kể cả F:\\EpicGames.",
         "features": [
-          "In-Game Debug/Cheat Menu (F1 / [ ])",
-          "God Mode (Infinite HP & Mana)",
-          "Unlimited Air Jumps",
-          "One-Hit Kill",
-          "Currency Modifiers (Quartz, Sun, Stars)"
+          "God Mode (F10)",
+          "Infinite Mana (F10)",
+          "Unlimited Jump (F10)",
+          "One-Hit Kill (F10)",
+          "Currencies (F10)",
+          "Max HP setter and Heal full (F10)",
+          "Editor for 123 numeric game variables (F10)"
         ],
         "features_vi": [
-          "Menu Debug/Cheat trong game (F1 / [ ])",
-          "Bất tử (HP và Mana vô hạn)",
-          "Nhảy trên không không giới hạn",
-          "Hạ gục chỉ với một đòn",
-          "Chỉnh tiền tệ (Quartz, Sun, Stars)"
+          "Bất tử (F10)",
+          "Mana vô hạn (F10)",
+          "Nhảy không giới hạn (F10)",
+          "Hạ gục một đòn (F10)",
+          "Tiền tệ (F10)",
+          "Đặt máu tối đa và hồi đầy máu (F10)",
+          "Trình sửa 123 biến số của game (F10)"
         ],
         "hotkeys": [
           {
-            "key": "F1 or [ / ]",
-            "effect": "Open In-Game Developer Debug/Cheat Menu",
-            "effect_vi": "Mở menu Debug/Cheat của nhà phát triển trong game"
+            "key": "F10",
+            "effect": "Show / hide the trainer panel: Use the game in windowed or borderless mode. Every row below is a button in this panel.",
+            "effect_vi": "Ẩn / hiện bảng trainer: Dùng game ở chế độ cửa sổ hoặc cửa sổ không viền. Mọi dòng bên dưới là nút trong bảng này."
           },
           {
-            "key": "1",
-            "effect": "Infinite HP",
-            "effect_vi": "HP vô hạn"
+            "key": "Panel: God Mode",
+            "effect": "God Mode: HP is locked at max. A single hit larger than max HP or an instant-death hazard can still kill.",
+            "effect_vi": "Bất tử: Máu bị khóa ở mức tối đa. Một đòn lớn hơn máu tối đa hoặc bẫy chết tức thì vẫn có thể giết bạn.",
+            "key_vi": "Bảng: Bất tử"
           },
           {
-            "key": "2",
-            "effect": "Auto Kill Enemies (One-Hit Kill)",
-            "effect_vi": "Tự động hạ gục kẻ địch (một đòn)"
+            "key": "Panel: Infinite Mana",
+            "effect": "Infinite Mana",
+            "effect_vi": "Mana vô hạn",
+            "key_vi": "Bảng: Mana vô hạn"
           },
           {
-            "key": "3",
-            "effect": "Infinite Mana Lock",
-            "effect_vi": "Khóa Mana vô hạn"
+            "key": "Panel: Unlimited Jump",
+            "effect": "Unlimited Jump: Unlimited air jumps.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy trên không không giới hạn.",
+            "key_vi": "Bảng: Nhảy không giới hạn"
           },
           {
-            "key": "4",
-            "effect": "Add 9,999 Quartz & Sun Crystals",
-            "effect_vi": "Cộng 9.999 Quartz và Sun Crystal"
+            "key": "Panel: One-Hit Kill",
+            "effect": "One-Hit Kill: Damage about x1000. Not verified against bosses.",
+            "effect_vi": "Hạ gục một đòn: Sát thương khoảng x1000. Chưa kiểm chứng với trùm.",
+            "key_vi": "Bảng: Hạ gục một đòn"
+          },
+          {
+            "key": "Panel: Currencies",
+            "effect": "Currencies: +1000 to all, set all to 99999, or infinite currency (pins the 6 currencies). Written into your save.",
+            "effect_vi": "Tiền tệ: +1000 cho tất cả, đặt tất cả thành 99999, hoặc tiền vô hạn (ghim 6 loại tiền). Được ghi vào bản lưu.",
+            "key_vi": "Bảng: Tiền tệ"
+          },
+          {
+            "key": "Panel: Max HP / Heal",
+            "effect": "Max HP setter and Heal full",
+            "effect_vi": "Đặt máu tối đa và hồi đầy máu",
+            "key_vi": "Bảng: Máu tối đa / Hồi máu"
+          },
+          {
+            "key": "Panel: Variables",
+            "effect": "Editor for 123 numeric game variables: Filter, set and lock values.",
+            "effect_vi": "Trình sửa 123 biến số của game: Lọc, đặt và khóa giá trị.",
+            "key_vi": "Bảng: Biến game"
           }
         ],
-        "translationName": "Vietnamese v1.0.0"
+        "translationName": "Vietnamese v1.0.0",
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/1280930",
+        "gameBuild": "Game 2.7.1 (full live test) and 2.7.6 (Epic update), Windows x64",
+        "gameBuild_vi": "Game 2.7.1 (đã thử trực tiếp đầy đủ) và 2.7.6 (bản cập nhật Epic), Windows x64",
+        "tested": "README: 2.7.1 fully tested live. On 2.7.6 the start-up check, the 5/5 hook patch and the HP / mana / currency self-test passed. Unlimited jump and one-hit kill were not yet seen on a real jump or hit in 2.7.6 (Test log: unlimited jump seen live earlier). One-hit kill against bosses is not verified.",
+        "tested_vi": "README: bản 2.7.1 đã thử trực tiếp đầy đủ. Trên 2.7.6, kiểm tra khởi động, vá 5/5 hook và tự kiểm thử máu / mana / tiền đều đạt. Nhảy không giới hạn và hạ gục một đòn chưa được thấy trên cú nhảy hay đòn đánh thật ở 2.7.6 (Nhật ký thử: nhảy không giới hạn đã thấy trực tiếp trước đó). Hạ gục một đòn với trùm chưa kiểm chứng.",
+        "warnings": [
+          "Start the game from the Epic Games launcher: starting the exe directly makes it exit at once.",
+          "A newer game update moves the addresses: the log then says \"unknown exe build\" and the trainer stays off.",
+          "Pinned currency and any value you set are written into your save: back up \"%USERPROFILE%\\Saved Games\\Astral Ascent\" first.",
+          "After a local save change Epic may show a cloud-sync conflict dialog; that choice is yours.",
+          "Epic \"Verify\" does not remove it by itself but may flag the extra winmm.dll."
+        ],
+        "warnings_vi": [
+          "Hãy mở game từ Epic Games launcher: chạy thẳng file exe thì game thoát ngay.",
+          "Bản cập nhật game mới hơn làm đổi địa chỉ: nhật ký sẽ báo \"unknown exe build\" và trainer sẽ tắt.",
+          "Tiền bị ghim và mọi giá trị bạn đặt đều ghi vào bản lưu: hãy sao lưu \"%USERPROFILE%\\Saved Games\\Astral Ascent\" trước.",
+          "Sau khi bản lưu cục bộ thay đổi, Epic có thể hiện hộp thoại xung đột đồng bộ đám mây; lựa chọn là của bạn.",
+          "Epic \"Verify\" không tự gỡ nó nhưng có thể báo tệp winmm.dll thừa."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/AstralAscent-Vietnamese-v1.zip",
+          "summary": "Replaces the game's English text file with a Vietnamese translation of all 13,808 entries: dialogue, spells, perks, menus and tutorials (the original is kept as .VANILLA). The game's language list is inside the exe, so the English slot now shows Vietnamese: in Options > Gameplay > Text Language choose English. Voices, text in pictures and names stay in English. Made for game 2.7.6 (Epic). Not tested in a live game session (Epic did not know the new install folder). Fully reversible; Epic \"Verify\" restores English, so run Install.bat again.",
+          "summary_vi": "Thay file chữ tiếng Anh của game bằng bản dịch tiếng Việt cho toàn bộ 13.808 mục: hội thoại, phép thuật, đặc quyền, menu và hướng dẫn (file gốc được giữ thành .VANILLA). Danh sách ngôn ngữ nằm trong file exe nên ô English giờ hiện tiếng Việt: trong Options > Gameplay > Text Language hãy chọn English. Giọng nói, chữ trong hình ảnh và tên riêng vẫn là tiếng Anh. Làm cho game 2.7.6 (Epic). Chưa thử trong một phiên game thật (Epic chưa biết thư mục cài mới). Gỡ hoàn toàn được; Epic \"Verify\" sẽ trả lại tiếng Anh, khi đó hãy chạy lại Install.bat."
+        }
       },
       {
         "id": "bo-path-of-the-teal-lotus",
@@ -667,53 +871,124 @@
         "description": "Seamless Harmony plugin offering spike-safe invulnerability, Daruma air-reset, and live collectible map overlay.",
         "description_vi": "Plugin Harmony mượt mà giúp miễn nhiễm gai nhọn, hồi Daruma khi ở trên không và hiện lớp phủ bản đồ vật phẩm thu thập theo thời gian thực.",
         "features": [
-          "God Mode (Hazard/Spike/Freeze Immune)",
-          "Unlimited Air Jump & Daruma Reset",
-          "One-Hit Kill (Tengu Duo Safe)",
-          "Infinite Tea / Kettle Healing",
-          "Add Fox Fire Currency",
-          "Kodama & Collectible Map Overlay (F2)"
+          "God Mode (F1)",
+          "Collectibles on map (F2)",
+          "Add Money (F3)",
+          "Infinite Money (F4)",
+          "Unlimited Jump (F5)",
+          "Speed x2 (F6)",
+          "One-Hit Kill (F7)",
+          "Infinite Tea (F8)",
+          "Full Heal (F9)",
+          "Infinite Items (F10)",
+          "Add Items (F11)",
+          "Return to safe ground (Home)"
         ],
         "features_vi": [
-          "Bất tử (miễn nhiễm nguy hiểm/gai/đóng băng)",
-          "Nhảy trên không không giới hạn và hồi Daruma",
-          "Hạ gục một đòn (an toàn với Tengu Duo)",
-          "Hồi máu bằng trà / ấm trà vô hạn",
-          "Cộng tiền Fox Fire",
-          "Lớp phủ bản đồ Kodama và vật phẩm thu thập (F2)"
+          "Bất tử (F1)",
+          "Vật phẩm thu thập trên bản đồ (F2)",
+          "Cộng tiền (F3)",
+          "Tiền vô hạn (F4)",
+          "Nhảy không giới hạn (F5)",
+          "Tốc độ x2 (F6)",
+          "Hạ gục một đòn (F7)",
+          "Trà vô hạn (F8)",
+          "Hồi đầy máu (F9)",
+          "Vật phẩm vô hạn (F10)",
+          "Cộng vật phẩm (F11)",
+          "Về chỗ đứng an toàn (Home)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode (Immune to damage, spikes, falls, ice)",
-            "effect_vi": "Bất tử (miễn nhiễm sát thương, gai, rơi, băng)"
+            "effect": "God Mode: No damage from enemies or projectiles, and traps are harmless.",
+            "effect_vi": "Bất tử: Không nhận sát thương từ kẻ địch hay đạn, bẫy vô hại."
           },
           {
             "key": "F2",
-            "effect": "Toggle Kodama & Collectible Map Overlay",
-            "effect_vi": "Bật/tắt lớp phủ bản đồ Kodama và vật phẩm thu thập"
+            "effect": "Collectibles on map: Toggles every collectible and quest item (and the Kodama) on the map.",
+            "effect_vi": "Vật phẩm thu thập trên bản đồ: Bật / tắt mọi vật phẩm thu thập và nhiệm vụ (kể cả Kodama) trên bản đồ."
           },
           {
             "key": "F3",
-            "effect": "Add +5,000 Fox Fire Currency",
-            "effect_vi": "Cộng +5.000 tiền Fox Fire"
+            "effect": "Add Money: Adds +10,000 fox flames (Kitsunebi) per press.",
+            "effect_vi": "Cộng tiền: Cộng +10.000 hỏa hồ (Kitsunebi) mỗi lần bấm."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Jump / Infinite Daruma Reset",
-            "effect_vi": "Nhảy không giới hạn / hồi Daruma vô hạn"
+            "effect": "Infinite Money: Keeps fox flames at 99,999 whenever you spend them.",
+            "effect_vi": "Tiền vô hạn: Giữ hỏa hồ ở mức 99.999 mỗi khi bạn tiêu."
           },
           {
             "key": "F5",
-            "effect": "One-Hit Kill (Boss-safe)",
-            "effect_vi": "Hạ gục một đòn (an toàn với trùm)"
+            "effect": "Unlimited Jump: Unlimited mid-air jumps.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy trên không không giới hạn."
           },
           {
             "key": "F6",
-            "effect": "Infinite Tea Kettle Healing",
-            "effect_vi": "Hồi máu bằng ấm trà vô hạn"
+            "effect": "Speed x2: Doubles run speed and glide speed.",
+            "effect_vi": "Tốc độ x2: Nhân đôi tốc độ chạy và lướt."
+          },
+          {
+            "key": "F7",
+            "effect": "One-Hit Kill: Every staff, Daruma or bat hit deals 9,999 damage to enemies and bosses. It can skip boss phase animations.",
+            "effect_vi": "Hạ gục một đòn: Mọi đòn gậy, Daruma hoặc dơi gây 9.999 sát thương cho kẻ địch và trùm. Có thể bỏ qua hoạt ảnh chuyển pha của trùm."
+          },
+          {
+            "key": "F8",
+            "effect": "Infinite Tea: Healing and Daruma cost no tea.",
+            "effect_vi": "Trà vô hạn: Hồi máu và Daruma không tốn trà."
+          },
+          {
+            "key": "F9",
+            "effect": "Full Heal: Restores health and tea once.",
+            "effect_vi": "Hồi đầy máu: Hồi đầy máu và trà một lần."
+          },
+          {
+            "key": "F10",
+            "effect": "Infinite Items: Keeps the 8 crafting / shop resources topped up.",
+            "effect_vi": "Vật phẩm vô hạn: Giữ 8 nguyên liệu chế tạo / cửa hàng luôn đầy."
+          },
+          {
+            "key": "F11",
+            "effect": "Add Items: Adds +99 of each of those resources per press (max 999).",
+            "effect_vi": "Cộng vật phẩm: Cộng +99 mỗi loại nguyên liệu đó cho mỗi lần bấm (tối đa 999)."
+          },
+          {
+            "key": "F12",
+            "effect": "Overlay: Show / hide the on-screen key list.",
+            "effect_vi": "Lớp hiển thị: Ẩn / hiện danh sách phím trên màn hình."
+          },
+          {
+            "key": "Home",
+            "effect": "Return to safe ground: Puts you back on the last solid ground you stood on.",
+            "effect_vi": "Về chỗ đứng an toàn: Đưa bạn về chỗ đất vững cuối cùng bạn đã đứng."
           }
-        ]
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/1614440",
+        "gameBuild": "GOG build 59597633621004325 (Unity Mono, Windows x64)",
+        "gameBuild_vi": "Bản GOG build 59597633621004325 (Unity Mono, Windows x64)",
+        "tested": "Test log (v1.0): self-test 9/9 passed; live checks of hotkeys, money display, speed and jump height. Not tested live against a real enemy hit (god mode and one-hit kill are covered by the hook self-test). Only the GOG build was tested; other builds of the same Unity-Mono version should work because hooks are by method name.",
+        "tested_vi": "Nhật ký thử (v1.0): tự kiểm thử 9/9 đạt; kiểm tra trực tiếp phím tắt, hiển thị tiền, tốc độ và độ cao nhảy. Chưa thử trực tiếp với đòn đánh của kẻ địch thật (bất tử và hạ gục một đòn được kiểm bằng tự kiểm thử hook). Mới thử trên bản GOG; các bản khác cùng phiên bản Unity-Mono nên chạy được vì hook theo tên phương thức.",
+        "warnings": [
+          "Offline, single-player only.",
+          "If the game saves while Infinite Money / Add Money is on, the save keeps those numbers: back up %USERPROFILE%\\AppData\\LocalLow\\Squid Shock Studios\\Bo\\ first.",
+          "One-Hit Kill can skip boss phase animations.",
+          "Antivirus can quarantine winhttp.dll: allow-list the game folder."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình.",
+          "Nếu game lưu khi Tiền vô hạn / Cộng tiền đang bật, bản lưu sẽ giữ các con số đó: hãy sao lưu %USERPROFILE%\\AppData\\LocalLow\\Squid Shock Studios\\Bo\\ trước.",
+          "Hạ gục một đòn có thể bỏ qua hoạt ảnh chuyển pha của trùm.",
+          "Phần mềm diệt virus có thể cách ly winhttp.dll: hãy thêm thư mục game vào danh sách cho phép."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Bo-Vietnamese-v1.zip",
+          "summary": "BepInEx 5 plugin that adds Vietnamese to the game's own language menu: about 3,100 UI, item, quest and lore texts and all 1,857 spoken dialogue lines, drawn with Noto Sans (OFL) fonts built at run time. Choose Options > Gameplay > Language > Tiếng Việt. No game file is modified; shares BepInEx with the trainer. Built and tested on the GOG build 59597633621004325: self-test 17/17 passed and the main screens were seen in game. Not checked line by line: every dialogue line and every boss / DLC text.",
+          "summary_vi": "Plugin BepInEx 5 thêm tiếng Việt vào menu ngôn ngữ của chính game: khoảng 3.100 chuỗi giao diện, vật phẩm, nhiệm vụ và truyện cùng đủ 1.857 câu thoại, vẽ bằng font Noto Sans (OFL) dựng lúc chạy. Chọn Options > Gameplay > Language > Tiếng Việt. Không sửa file game nào; dùng chung BepInEx với trainer. Làm và thử trên bản GOG 59597633621004325: tự kiểm thử 17/17 đạt và đã xem các màn hình chính trong game. Chưa kiểm từng dòng: mọi câu thoại và chữ của trùm / DLC."
+        }
       },
       {
         "id": "creature-in-the-well",
@@ -734,47 +1009,83 @@
         "description": "Direct XInput proxy DLL providing energy locking, instant weapon charging, and core overload mechanics.",
         "description_vi": "DLL proxy XInput trực tiếp, khóa năng lượng, nạp vũ khí tức thì và cơ chế quá tải lõi.",
         "features": [
-          "God Mode / Invincibility",
-          "Unlimited Energy",
-          "Instant Weapon Charge",
-          "One-Hit Core Overload",
-          "Add Energy & Orbs",
-          "Configurable INI Hotkeys"
+          "God Mode (F1)",
+          "Infinite Money (F2)",
+          "Add Money (F3)",
+          "Unlimited Dash (F4)",
+          "Speed x2 (F5)",
+          "One-Hit Kill (F6)",
+          "Full Heal (F7)"
         ],
         "features_vi": [
-          "Bất tử / Vô địch",
-          "Năng lượng vô hạn",
-          "Nạp vũ khí tức thì",
-          "Quá tải lõi chỉ với một đòn",
-          "Cộng năng lượng và quả cầu",
-          "Phím tắt cấu hình qua file INI"
+          "Bất tử (F1)",
+          "Tiền vô hạn (F2)",
+          "Cộng tiền (F3)",
+          "Lướt không giới hạn (F4)",
+          "Tốc độ x2 (F5)",
+          "Hạ gục một đòn (F6)",
+          "Hồi đầy máu (F7)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode (No damage from lasers or environmental turrets)",
-            "effect_vi": "Bất tử (không bị tia laser hay súng tháp trong môi trường gây sát thương)"
+            "effect": "God Mode: Health can never go down.",
+            "effect_vi": "Bất tử: Máu không bao giờ giảm."
           },
           {
             "key": "F2",
-            "effect": "Unlimited Energy Lock",
-            "effect_vi": "Khóa năng lượng vô hạn"
+            "effect": "Infinite Money: Temple Power (the currency) is never spent.",
+            "effect_vi": "Tiền vô hạn: Temple Power (tiền của game) không bao giờ bị tiêu."
           },
           {
             "key": "F3",
-            "effect": "Instant Max Weapon Charge",
-            "effect_vi": "Nạp đầy vũ khí tức thì"
+            "effect": "Add Money: +1000 Temple Power per press. Needs a loaded save slot.",
+            "effect_vi": "Cộng tiền: +1000 Temple Power mỗi lần bấm. Cần đã nạp một bản lưu."
           },
           {
             "key": "F4",
-            "effect": "One-Hit Core Overload",
-            "effect_vi": "Quá tải lõi chỉ với một đòn"
+            "effect": "Unlimited Dash: No dash cooldown and dashes can be chained. The game has no jump button, so this is its \"jump\". Not tried with a real dash input.",
+            "effect_vi": "Lướt không giới hạn: Không hồi chiêu lướt và có thể lướt liên tục. Game không có nút nhảy nên đây là \"nhảy\" của game. Chưa thử với thao tác lướt thật."
           },
           {
             "key": "F5",
-            "effect": "Add 50,000 Power Energy",
-            "effect_vi": "Cộng 50.000 năng lượng"
+            "effect": "Speed x2: Move speed and acceleration x2.",
+            "effect_vi": "Tốc độ x2: Tốc độ di chuyển và gia tốc x2."
+          },
+          {
+            "key": "F6",
+            "effect": "One-Hit Kill: Hero attack power 99999. Only the attack value was checked, not enemies dying in a fight.",
+            "effect_vi": "Hạ gục một đòn: Sức tấn công của nhân vật 99999. Mới kiểm tra giá trị tấn công, chưa kiểm tra kẻ địch chết trong trận."
+          },
+          {
+            "key": "F7",
+            "effect": "Full Heal: Health back to 100. Needs a loaded save slot.",
+            "effect_vi": "Hồi đầy máu: Máu về 100. Cần đã nạp một bản lưu."
+          },
+          {
+            "key": "F9",
+            "effect": "Cycle speed: x2 / x3 / x4 / x1.5.",
+            "effect_vi": "Đổi hệ số tốc độ: x2 / x3 / x4 / x1,5."
+          },
+          {
+            "key": "F12",
+            "effect": "Overlay: Show or hide the overlay.",
+            "effect_vi": "Lớp hiển thị: Ẩn hoặc hiện lớp hiển thị."
           }
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/852300",
+        "gameBuild": "Epic build 1.0.0-137001-1 (Unreal Engine 4, x64)",
+        "gameBuild_vi": "Bản Epic build 1.0.0-137001-1 (Unreal Engine 4, x64)",
+        "tested": "Test log: self-test 7/7 passed (save backed up and restored). README known limits: unlimited dash was not tried with a real dash input; one-hit kill only checked the hero attack value, not enemies dying in a fight.",
+        "tested_vi": "Nhật ký thử: tự kiểm thử 7/7 đạt (đã sao lưu và khôi phục bản lưu). Giới hạn trong README: lướt không giới hạn chưa thử với thao tác lướt thật; hạ gục một đòn mới kiểm tra giá trị tấn công, chưa kiểm tra kẻ địch chết trong trận.",
+        "warnings": [
+          "Offline, single-player only. Other game builds: the installer warns and the trainer skips any hook it cannot find.",
+          "Add money and Full heal need a loaded save slot."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình. Bản game khác: trình cài sẽ cảnh báo và trainer bỏ qua hook nào không tìm được.",
+          "Cộng tiền và Hồi đầy máu cần đã nạp một bản lưu."
         ]
       },
       {
@@ -798,46 +1109,96 @@
         "description": "Direct bytecode patcher for the HashLink VM bytecode structure, guaranteeing clean cell & gold locking.",
         "description_vi": "Trình vá bytecode trực tiếp cho cấu trúc bytecode của máy ảo HashLink, đảm bảo khóa Cells và vàng ổn định.",
         "features": [
-          "God Mode (No-Damage Lock)",
-          "Infinite Gold & Cells",
-          "Unlimited Jumps",
-          "One-Hit Kill",
-          "Instant Skill & Mutation Cooldowns"
+          "God Mode (F1)",
+          "Add money (F2)",
+          "Unlimited gold & cells (F3)",
+          "Unlimited Jumps (F4)",
+          "Speed x2 (F5)",
+          "Reveal map & items (F6)",
+          "Unlimited items (F7)",
+          "Full heal (F8)"
         ],
         "features_vi": [
-          "Bất tử (khóa không nhận sát thương)",
-          "Vàng và Cells vô hạn",
-          "Nhảy không giới hạn",
-          "Hạ gục một đòn",
-          "Hồi chiêu kỹ năng và đột biến tức thì"
+          "Bất tử (F1)",
+          "Cộng tiền (F2)",
+          "Vàng và cell vô hạn (F3)",
+          "Nhảy không giới hạn (F4)",
+          "Tốc độ x2 (F5)",
+          "Hiện bản đồ và vật phẩm (F6)",
+          "Vật phẩm vô hạn (F7)",
+          "Hồi đầy máu (F8)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "Toggle God Mode",
-            "effect_vi": "Bật/tắt Bất tử"
+            "effect": "God Mode: Attacks, traps and falls do not hit you; instant-kill calls are ignored; health is refilled if anything still gets through. Toggle.",
+            "effect_vi": "Bất tử: Đòn đánh, bẫy và cú ngã không trúng bạn; lệnh chết tức thì bị bỏ qua; máu được hồi nếu vẫn có gì lọt qua. Bật / tắt."
           },
           {
             "key": "F2",
-            "effect": "Infinite Gold (+100,000)",
-            "effect_vi": "Vàng vô hạn (+100.000)"
+            "effect": "Add money: +100,000 gold and +500 cells. One press.",
+            "effect_vi": "Cộng tiền: +100.000 vàng và +500 cell. Bấm một lần."
           },
           {
             "key": "F3",
-            "effect": "Infinite Cells (+1,000)",
-            "effect_vi": "Cells vô hạn (+1.000)"
+            "effect": "Unlimited gold & cells: Spending gold or cells does not lower them. Toggle.",
+            "effect_vi": "Vàng và cell vô hạn: Tiêu vàng hoặc cell không làm giảm. Bật / tắt."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Air Jumps",
-            "effect_vi": "Nhảy trên không không giới hạn"
+            "effect": "Unlimited Jumps: Jump again in mid-air as many times as you like. Toggle.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy tiếp trên không bao nhiêu lần tùy ý. Bật / tắt."
           },
           {
             "key": "F5",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "Speed x2: Running speed +100%. Toggle.",
+            "effect_vi": "Tốc độ x2: Tốc độ chạy +100%. Bật / tắt."
+          },
+          {
+            "key": "F6",
+            "effect": "Reveal map & items: Reveals the whole level map (rooms, items, chests, scrolls, exits, elites); runs again on each new level. Toggle.",
+            "effect_vi": "Hiện bản đồ và vật phẩm: Hiện toàn bộ bản đồ màn chơi (phòng, vật phẩm, rương, cuộn giấy, lối ra, tinh anh); chạy lại ở mỗi màn mới. Bật / tắt."
+          },
+          {
+            "key": "F7",
+            "effect": "Unlimited items: Health flasks never run out, ammo weapons never run dry and skills have no cooldown. Toggle.",
+            "effect_vi": "Vật phẩm vô hạn: Bình máu không cạn, vũ khí đạn không hết và kỹ năng không hồi chiêu. Bật / tắt."
+          },
+          {
+            "key": "F8",
+            "effect": "Full heal: Restores all health. One press.",
+            "effect_vi": "Hồi đầy máu: Hồi đầy máu. Bấm một lần."
+          },
+          {
+            "key": "F12",
+            "effect": "Trainer menu: Hides / shows the menu in the top-left corner.",
+            "effect_vi": "Menu trainer: Ẩn / hiện menu ở góc trên bên trái."
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/588650",
+        "gameBuild": "Epic build, version 35 (1.25.2Win-8b5231cd25)",
+        "gameBuild_vi": "Bản Epic, phiên bản 35 (1.25.2Win-8b5231cd25)",
+        "tested": "README test status: the patched game loads and reaches the title screen through the Epic launcher; Install.bat and Uninstall.bat were tested on a copy of the game files (install, already-installed, uninstall restores the original hashes); quitting from the title screen was tested before and after the quit fix. Not yet checked in a run: the effect of each F-key during gameplay, and how the menu looks in game.",
+        "tested_vi": "Tình trạng kiểm thử trong README: game đã vá chạy được và vào tới màn hình tiêu đề qua Epic launcher; Install.bat và Uninstall.bat đã thử trên bản sao tệp game (cài, đã cài, gỡ trả lại đúng mã băm gốc); thoát từ màn hình tiêu đề đã thử trước và sau bản sửa lỗi thoát. Chưa kiểm tra trong một ván chơi: tác dụng của từng phím F khi đang chơi, và menu trông thế nào trong game.",
+        "warnings": [
+          "Start the game from the Epic Games launcher: starting deadcells.exe directly makes it quit with \"Epic init failed\".",
+          "The installer patches deadcells.exe and libhl.dll (a quit fix) and backs up your saves and the originals. A game update or Epic \"Verify\" removes the trainer: run Install.bat again.",
+          "For another game version the installer rebuilds the patch and needs Python 3.8 or newer.",
+          "Gold, cells and items you get while a cheat is on are saved like normal progress."
+        ],
+        "warnings_vi": [
+          "Hãy mở game từ Epic Games launcher: chạy thẳng deadcells.exe thì game thoát với lỗi \"Epic init failed\".",
+          "Trình cài vá deadcells.exe và libhl.dll (bản sửa lỗi thoát game) và sao lưu bản lưu cùng tệp gốc. Cập nhật game hoặc Epic \"Verify\" sẽ gỡ trainer: hãy chạy lại Install.bat.",
+          "Với phiên bản game khác, trình cài tự dựng lại bản vá và cần Python 3.8 trở lên.",
+          "Vàng, cell và vật phẩm bạn nhận khi cheat đang bật được lưu như tiến trình bình thường."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/DeadCells-Vietnamese-v1.zip",
+          "summary": "Adds Tiếng Việt as a new language (English and the others stay): 5,594 texts (menus, items, mutations, enemies, biomes, dialogue, lore, DLC) and Vietnamese letters added to every Latin font. On the title screen choose Options > Language > Tiếng Việt (the game only allows this on the title screen). The installer patches deadcells.exe, adds res1.pak and backs up your saves. Made on the Epic build 1.25.2Win-8b5231cd25. Install / uninstall were tested on copies of the game files; not checked by playing a full run: text fit in every panel.",
+          "summary_vi": "Thêm Tiếng Việt làm ngôn ngữ mới (tiếng Anh và các ngôn ngữ khác vẫn còn): 5.594 đoạn chữ (menu, vật phẩm, đột biến, kẻ địch, khu vực, hội thoại, truyện, DLC) và chữ cái tiếng Việt được thêm vào mọi font Latin. Ở màn hình tiêu đề chọn Options > Language > Tiếng Việt (game chỉ cho đổi ở màn hình tiêu đề). Trình cài vá deadcells.exe, thêm res1.pak và sao lưu bản lưu. Làm trên bản Epic 1.25.2Win-8b5231cd25. Đã thử cài / gỡ trên bản sao tệp game; chưa kiểm bằng cách chơi trọn một ván: chữ có vừa khung ở mọi bảng hay không."
+        }
       },
       {
         "id": "deaths-gambit-afterlife",
@@ -906,7 +1267,47 @@
             "effect_vi": "Tức thì +99.999 Ultra Essence và tự động lưu"
           }
         ],
-        "translationName": "Vietnamese v1.0.0"
+        "translationName": "Vietnamese v1.0.0",
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/356650",
+        "gameBuild": "Epic build; the installer checks the exact data.win hash and refuses other builds",
+        "gameBuild_vi": "Bản Epic; trình cài kiểm tra đúng mã băm data.win và từ chối bản khác",
+        "tested": "Test log: the portable package and the Apply / Revert scripts were tested end to end (apply, re-apply, revert), and the xdelta round trip was hash-verified. v4.1 (Vietnamese-aware installer): installers proven by file hash only, no live run (test log 2026-12-02).",
+        "tested_vi": "Nhật ký thử: gói di động cùng các script Apply / Revert đã thử từ đầu đến cuối (áp dụng, áp dụng lại, hoàn tác) và xdelta đã kiểm chứng vòng đi-về bằng mã băm. v4.1 (trình cài biết bản Việt hóa): chỉ kiểm chứng bằng mã băm tệp, chưa chạy thật (nhật ký thử 02/12/2026).",
+        "warnings": [
+          "Needs about 1 GB free disk space while installing (488 MB backup of data.win plus a temp file).",
+          "A game update overwrites data.win: run Apply-Patch.ps1 again. Epic \"Verify\" also removes the trainer.",
+          "F5 (one-hit kill) is off by default because merchants and quest NPCs share the enemy data.",
+          "Windows SmartScreen or antivirus may flag xdelta3.exe: it is the unmodified official binary."
+        ],
+        "warnings_vi": [
+          "Cần khoảng 1 GB trống khi cài (bản sao lưu data.win 488 MB cộng một tệp tạm).",
+          "Cập nhật game ghi đè data.win: hãy chạy lại Apply-Patch.ps1. Epic \"Verify\" cũng gỡ trainer.",
+          "F5 (hạ gục một đòn) mặc định tắt vì thương nhân và NPC nhiệm vụ dùng chung dữ liệu với kẻ địch.",
+          "Windows SmartScreen hoặc phần mềm diệt virus có thể báo xdelta3.exe: đây là tệp chính thức chưa sửa."
+        ],
+        "install": [
+          "Download the ZIP and extract it anywhere.",
+          "Close the game.",
+          "Run Apply-Patch.ps1 (right-click > Run with PowerShell, or double-click Install.bat). If the game folder is not found, paste it when asked.",
+          "Wait for \"Done. Trainer v4 installed.\" Your original file is kept as data.win.VANILLA.",
+          "Start the game and use the keys above."
+        ],
+        "install_vi": [
+          "Tải tệp ZIP và giải nén ở bất kỳ đâu.",
+          "Tắt game.",
+          "Chạy Apply-Patch.ps1 (nhấp chuột phải > Run with PowerShell, hoặc nhấp đúp Install.bat). Nếu không tìm thấy thư mục game, hãy dán đường dẫn khi được hỏi.",
+          "Chờ dòng \"Done. Trainer v4 installed.\" Tệp gốc của bạn được giữ thành data.win.VANILLA.",
+          "Mở game và dùng các phím ở trên."
+        ],
+        "uninstall": "Run Revert-Patch.ps1 (restores data.win.VANILLA), or Uninstall.bat. Epic \"Verify\" also works. Saves are never touched.",
+        "uninstall_vi": "Chạy Revert-Patch.ps1 (khôi phục data.win.VANILLA) hoặc Uninstall.bat. Epic \"Verify\" cũng được. Bản lưu không bao giờ bị đụng tới.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DeathsGambit-Vietnamese-v1.zip",
+          "summary": "Adds Tiếng Việt to the game's own language list (Options > Language, last entry): all 5,302 texts translated, with a Noto Serif font. Voices (3,800+ audio files), text drawn inside pictures and damage numbers stay in English. The installer checks the data.win hash and picks the right step: Vietnamese alone, or Vietnamese plus the trainer (Install.bat -WithTrainer). Epic build. Installer proven by file hash; no live run is recorded. After an update or Epic \"Verify\", run Install.bat again.",
+          "summary_vi": "Thêm Tiếng Việt vào danh sách ngôn ngữ của chính game (Options > Language, mục cuối): dịch đủ 5.302 đoạn chữ, kèm font Noto Serif. Giọng nói (hơn 3.800 tệp âm thanh), chữ vẽ trong hình ảnh và số sát thương vẫn là tiếng Anh. Trình cài kiểm tra mã băm data.win và chọn đúng bước: chỉ Việt hóa, hoặc Việt hóa cùng trainer (Install.bat -WithTrainer). Bản Epic. Trình cài được kiểm chứng bằng mã băm tệp; không có ghi chép chạy thật. Sau khi cập nhật hoặc Epic \"Verify\", hãy chạy lại Install.bat."
+        }
       },
       {
         "id": "ghost-song",
@@ -929,72 +1330,113 @@
         "description": "Native version.dll proxy with MinHook and DX11 Present hook rendering a full Dear ImGui in-game menu.",
         "description_vi": "DLL proxy version.dll dùng MinHook và hook Present của DX11 để vẽ menu Dear ImGui đầy đủ trong game.",
         "features": [
-          "In-Game Dear ImGui Menu (Insert / F10)",
-          "God Mode",
-          "Infinite Nanites & Consumables",
-          "Unlimited Air Jumps",
-          "2x Move Speed",
-          "One-Hit Kill",
-          "Infinite Stamina & Spirit",
-          "Full Map & Icon Reveal"
+          "God Mode (F1)",
+          "Add Spirit (F2)",
+          "Infinite Spirit (F3)",
+          "Unlimited Jump (F4)",
+          "Move speed x2 (F5)",
+          "One-Hit Kill (F6)",
+          "Heal (F7)",
+          "Infinite Stamina (F8)",
+          "Show all on map (F9)",
+          "Give all items (F11)"
         ],
         "features_vi": [
-          "Menu Dear ImGui trong game (Insert / F10)",
-          "Bất tử",
-          "Nanite và vật tiêu hao vô hạn",
-          "Nhảy trên không không giới hạn",
-          "Tốc độ di chuyển x2",
-          "Hạ gục một đòn",
-          "Thể lực và Tinh thần vô hạn",
-          "Hiện toàn bộ bản đồ và biểu tượng"
+          "Bất tử (F1)",
+          "Cộng Spirit (F2)",
+          "Spirit vô hạn (F3)",
+          "Nhảy không giới hạn (F4)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hạ gục một đòn (F6)",
+          "Hồi máu (F7)",
+          "Thể lực vô hạn (F8)",
+          "Hiện tất cả trên bản đồ (F9)",
+          "Nhận mọi vật phẩm (F11)"
         ],
         "hotkeys": [
           {
-            "key": "Insert or F10",
-            "effect": "Toggle In-Game Dear ImGui Overlay Menu",
-            "effect_vi": "Bật/tắt menu overlay Dear ImGui trong game"
+            "key": "F10 / Insert",
+            "effect": "Show / hide the in-game menu: Dear ImGui menu drawn inside the game window; the menu can be switched to Vietnamese in its Settings.",
+            "effect_vi": "Ẩn / hiện menu trong game: Menu Dear ImGui vẽ ngay trong cửa sổ game; có thể đổi menu sang tiếng Việt trong mục Cài đặt của menu."
           },
           {
             "key": "F1",
-            "effect": "God Mode (No damage, cannot die)",
-            "effect_vi": "Bất tử (không nhận sát thương, không thể chết)"
+            "effect": "God Mode: Sets the game's own immortal flag and keeps health full.",
+            "effect_vi": "Bất tử: Bật cờ bất tử của chính game và giữ máu đầy."
           },
           {
             "key": "F2",
-            "effect": "Add Nanites (+10,000)",
-            "effect_vi": "Cộng Nanite (+10.000)"
+            "effect": "Add Spirit: Adds an amount (default 10000) of Spirit and raises the Spirit cap by the same amount.",
+            "effect_vi": "Cộng Spirit: Cộng một lượng Spirit (mặc định 10000) và nâng mức tối đa Spirit thêm đúng bấy nhiêu."
           },
           {
             "key": "F3",
-            "effect": "Infinite Nanites & Consumables Lock",
-            "effect_vi": "Khóa Nanite và vật tiêu hao vô hạn"
+            "effect": "Infinite Spirit: Cap 99999 and the balance kept full. Turning it off restores your original cap.",
+            "effect_vi": "Spirit vô hạn: Mức tối đa 99999 và số dư luôn đầy. Tắt đi sẽ trả lại mức tối đa ban đầu."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Air Jumps",
-            "effect_vi": "Nhảy trên không không giới hạn"
+            "effect": "Unlimited Jump: 99 extra air jumps. Turning it off restores the original value.",
+            "effect_vi": "Nhảy không giới hạn: 99 lần nhảy trên không thêm. Tắt đi sẽ trả lại giá trị ban đầu."
           },
           {
             "key": "F5",
-            "effect": "2x Movement Speed",
-            "effect_vi": "Tốc độ di chuyển x2"
+            "effect": "Move speed x2: Doubles run speed. Turning it off puts it back.",
+            "effect_vi": "Tốc độ di chuyển x2: Nhân đôi tốc độ chạy. Tắt đi sẽ trả lại như cũ."
           },
           {
             "key": "F6",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "One-Hit Kill: Any enemy that takes damage dies. Bosses with phases may behave oddly.",
+            "effect_vi": "Hạ gục một đòn: Kẻ địch nào nhận sát thương đều chết. Trùm có nhiều pha có thể hoạt động lạ."
+          },
+          {
+            "key": "F7",
+            "effect": "Heal: Health to maximum.",
+            "effect_vi": "Hồi máu: Máu về mức tối đa."
           },
           {
             "key": "F8",
-            "effect": "Infinite Stamina & Spirit",
-            "effect_vi": "Thể lực và Tinh thần vô hạn"
+            "effect": "Infinite Stamina: Stamina kept at maximum.",
+            "effect_vi": "Thể lực vô hạn: Thể lực luôn ở mức tối đa."
           },
           {
             "key": "F9",
-            "effect": "Reveal Entire Map with All Items & Save Stations",
-            "effect_vi": "Hiện toàn bộ bản đồ cùng mọi vật phẩm và điểm lưu"
+            "effect": "Show all on map: Unlocks every map chunk and redraws the map.",
+            "effect_vi": "Hiện tất cả trên bản đồ: Mở khóa mọi mảnh bản đồ và vẽ lại bản đồ."
+          },
+          {
+            "key": "F11",
+            "effect": "Give all items: Every item, like the game's own cheat. In the menu you must click twice (confirmation).",
+            "effect_vi": "Nhận mọi vật phẩm: Mọi vật phẩm, giống mã gian lận của chính game. Trong menu phải bấm hai lần (xác nhận)."
+          },
+          {
+            "key": "F12",
+            "effect": "Write diagnostics: Writes the game state to gs_trainer.log (useful for bug reports).",
+            "effect_vi": "Ghi chẩn đoán: Ghi trạng thái game vào gs_trainer.log (hữu ích khi báo lỗi)."
           }
-        ]
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/347800",
+        "gameBuild": "Retail build 1.2.12b (Unity 2020.3.36 IL2CPP, x64); tested on GOG",
+        "gameBuild_vi": "Bản bán lẻ 1.2.12b (Unity 2020.3.36 IL2CPP, x64); đã thử trên bản GOG",
+        "tested": "Test log (v2.0): self-test passed (PASS_READY_FOR_HUMAN, 4/4 hooks); live checks of the menu, hotkeys F10 / F1 / F2 / F3 / F5 / F6 / F9, the Vietnamese menu and coexistence with the Vietnamese pack. Not verified: the Steam build (installer path logic only), exclusive fullscreen, controller-only play with the menu open, and one-hit kill or speed on a real enemy in that session.",
+        "tested_vi": "Nhật ký thử (v2.0): tự kiểm thử đạt (PASS_READY_FOR_HUMAN, 4/4 hook); kiểm tra trực tiếp menu, phím F10 / F1 / F2 / F3 / F5 / F6 / F9, menu tiếng Việt và chạy cùng bản Việt hóa. Chưa kiểm chứng: bản Steam (chỉ kiểm logic tìm đường dẫn của trình cài), chế độ toàn màn hình độc quyền, chơi chỉ bằng tay cầm khi menu đang mở, và hạ gục một đòn hay tốc độ trên kẻ địch thật trong phiên đó.",
+        "warnings": [
+          "Single-player only. The trainer works only inside a running game (load a save or start a new game).",
+          "Add Spirit, Infinite Spirit and Give all items change your save: copy %USERPROFILE%\\AppData\\LocalLow\\Old Moon\\GhostSong\\SaveData first.",
+          "Antivirus may flag version.dll as \"DLL hijacking\": it is a false positive and the full source is included. Not compatible with another mod that ships version.dll."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng khi chơi một mình. Trainer chỉ hoạt động khi game đang chạy (nạp bản lưu hoặc bắt đầu game mới).",
+          "Cộng Spirit, Spirit vô hạn và Nhận mọi vật phẩm làm đổi bản lưu: hãy sao chép %USERPROFILE%\\AppData\\LocalLow\\Old Moon\\GhostSong\\SaveData trước.",
+          "Phần mềm diệt virus có thể báo version.dll là \"DLL hijacking\": đây là báo nhầm và có kèm mã nguồn đầy đủ. Không tương thích với mod khác cũng dùng version.dll."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/GhostSong-Vietnamese-v1.zip",
+          "summary": "Winmm.dll proxy that adds Vietnamese to the game's language selector (569 UI texts and 5,261 dialogue / text entries; the game's own fonts already have every Vietnamese letter). In Settings > Game select the Language row and press the right arrow until Tiếng Việt appears (after Korean). It takes over the game's unused Portuguese slot. No game file is modified. Made for build 1.2.12b and tested on the GOG build. Works with the trainer.",
+          "summary_vi": "Proxy winmm.dll thêm tiếng Việt vào bộ chọn ngôn ngữ của game (569 chuỗi giao diện và 5.261 mục thoại / chữ; font có sẵn của game đã đủ mọi chữ cái tiếng Việt). Trong Settings > Game chọn dòng Language và bấm mũi tên phải cho tới khi hiện Tiếng Việt (sau Korean). Nó dùng lại ô ngôn ngữ thứ 9 chưa dùng của game (tiếng Bồ Đào Nha). Không sửa file game nào. Làm cho bản 1.2.12b và đã thử trên bản GOG. Dùng chung được với trainer."
+        }
       },
       {
         "id": "guacamelee-stce",
@@ -1016,48 +1458,113 @@
         "description": "High-performance dinput8 proxy DLL hooking internal Luchador movement and currency routines. The uninstaller now also scans every drive to find the game.",
         "description_vi": "DLL proxy dinput8 hiệu năng cao, hook các hàm di chuyển của Luchador và hàm xử lý tiền tệ bên trong game. Trình gỡ cài đặt giờ cũng tự quét mọi ổ đĩa để tìm game.",
         "features": [
-          "God Mode / Invincible Luchador",
-          "Infinite Stamina",
-          "Unlimited Special Moves",
-          "Unlimited Air Jumps",
-          "Add Silver / Coins",
-          "One-Hit Kill"
+          "God Mode (F1)",
+          "Infinite Stamina (F2)",
+          "Add +10,000 Pesos (F3)",
+          "Unlimited Money (F4)",
+          "Unlimited Jump (F5)",
+          "Move Speed x2 (F6)",
+          "Show Entire Map + Items (F7)",
+          "One-Hit Kill (F8)",
+          "Infinite Intenso (F10)",
+          "Game debug menu (F11)"
         ],
         "features_vi": [
-          "Bất tử / Luchador vô địch",
-          "Thể lực vô hạn",
-          "Chiêu đặc biệt không giới hạn",
-          "Nhảy trên không không giới hạn",
-          "Cộng bạc / xu",
-          "Hạ gục một đòn"
+          "Bất tử (F1)",
+          "Thể lực vô hạn (F2)",
+          "Cộng +10.000 Peso (F3)",
+          "Tiền vô hạn (F4)",
+          "Nhảy không giới hạn (F5)",
+          "Tốc độ di chuyển x2 (F6)",
+          "Hiện toàn bộ bản đồ + vật phẩm (F7)",
+          "Hạ gục một đòn (F8)",
+          "Intenso vô hạn (F10)",
+          "Menu gỡ lỗi của game (F11)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode",
-            "effect_vi": "Bất tử"
+            "effect": "God Mode: No player takes damage (the game's own \"Players Invulnerable\" switch). Enemies are unaffected.",
+            "effect_vi": "Bất tử: Người chơi không nhận sát thương (công tắc \"Players Invulnerable\" của game). Kẻ địch không bị ảnh hưởng."
           },
           {
             "key": "F2",
-            "effect": "Add Coins (+10,000)",
-            "effect_vi": "Cộng xu (+10.000)"
+            "effect": "Infinite Stamina: Stamina / magic never runs out.",
+            "effect_vi": "Thể lực vô hạn: Thể lực / phép không bao giờ cạn."
           },
           {
             "key": "F3",
-            "effect": "Infinite Stamina & Special Moves",
-            "effect_vi": "Thể lực và chiêu đặc biệt vô hạn"
+            "effect": "Add +10,000 Pesos: Adds money through the game's own function (the game caps money at 100,000). Press repeatedly.",
+            "effect_vi": "Cộng +10.000 Peso: Cộng tiền qua hàm của game (game giới hạn tiền ở 100.000). Bấm nhiều lần."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Air Jumps",
-            "effect_vi": "Nhảy trên không không giới hạn"
+            "effect": "Unlimited Money: Fills your money to 100,000 and makes shops and upgrades cost nothing.",
+            "effect_vi": "Tiền vô hạn: Nạp tiền đầy 100.000 và làm cho cửa hàng, nâng cấp không tốn tiền."
           },
           {
             "key": "F5",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "Unlimited Jump: Jump again in mid-air as often as you like, even before the double jump is unlocked.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy tiếp trên không bao nhiêu lần tùy ý, kể cả khi chưa mở khóa nhảy đôi."
+          },
+          {
+            "key": "F6",
+            "effect": "Move Speed x2: Juan runs and walks twice as fast. F9 cycles x2, x3, x4.",
+            "effect_vi": "Tốc độ di chuyển x2: Juan chạy và đi nhanh gấp đôi. F9 đổi giữa x2, x3, x4."
+          },
+          {
+            "key": "F7",
+            "effect": "Show Entire Map + Items: Reveals the whole map of the area (rooms, chests, doors, collectibles). Press again to restore.",
+            "effect_vi": "Hiện toàn bộ bản đồ + vật phẩm: Hiện toàn bộ bản đồ khu vực (phòng, rương, cửa, vật sưu tầm). Bấm lần nữa để trả lại."
+          },
+          {
+            "key": "F8",
+            "effect": "One-Hit Kill: Every hit on an enemy does 1000x damage. Off by default. Tested in logic only, not on a live enemy. Avoid on multi-phase bosses.",
+            "effect_vi": "Hạ gục một đòn: Mỗi đòn lên kẻ địch gây sát thương gấp 1000 lần. Mặc định tắt. Mới kiểm tra bằng logic, chưa thử trên kẻ địch thật. Tránh dùng với trùm nhiều pha."
+          },
+          {
+            "key": "F9",
+            "effect": "Cycle speed: x2 / x3 / x4 for F6.",
+            "effect_vi": "Đổi hệ số tốc độ: x2 / x3 / x4 cho F6."
+          },
+          {
+            "key": "F10",
+            "effect": "Infinite Intenso: Keeps the Intenso (Devil Trigger) bar full.",
+            "effect_vi": "Intenso vô hạn: Giữ thanh Intenso (Devil Trigger) luôn đầy."
+          },
+          {
+            "key": "F11",
+            "effect": "Game debug menu: Unlocks the developers' hidden Debug Options entry in the pause menu.",
+            "effect_vi": "Menu gỡ lỗi của game: Mở mục Debug Options ẩn của nhà phát triển trong menu tạm dừng."
+          },
+          {
+            "key": "F12",
+            "effect": "Panel: Show / hide the key list (green = on).",
+            "effect_vi": "Bảng phím: Ẩn / hiện danh sách phím (xanh = bật)."
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/275390",
+        "gameBuild": "Epic build GuacSTCE_29-06-2023_16-43-23+66 (Game.exe 5,607,424 bytes, 32-bit)",
+        "gameBuild_vi": "Bản Epic GuacSTCE_29-06-2023_16-43-23+66 (Game.exe 5.607.424 byte, 32-bit)",
+        "tested": "README and test log: verified in the live game: money (+10,000 / 100,000 / free shops), unlimited jump, speed (13.6 to 25.1 units/s), full map reveal, god mode (synthetic hit test), hotkeys and overlay. One-hit kill is tested in logic only (no enemy was reachable in the test).",
+        "tested_vi": "Nhật ký thử và README: đã kiểm chứng trong game thật: tiền (+10.000 / 100.000 / cửa hàng miễn phí), nhảy không giới hạn, tốc độ (13,6 lên 25,1 đơn vị/giây), hiện toàn bộ bản đồ, bất tử (thử đòn đánh giả lập), phím tắt và lớp hiển thị. Hạ gục một đòn mới kiểm bằng logic (lúc thử không có kẻ địch nào để đánh).",
+        "warnings": [
+          "Single-player and local co-op only. Needs the 32-bit game build and Windows 10/11.",
+          "Cheats that give money or reveal the map change what the game writes to your save: back up Documents\\GuacameleeSTCE_EGS first.",
+          "Antivirus may warn about the unsigned dinput8.dll. If a key conflicts with a Steam / Epic overlay shortcut (F12), change it in GuacTrainer.ini."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng khi chơi một mình hoặc co-op cục bộ. Cần bản game 32-bit và Windows 10/11.",
+          "Cheat cộng tiền hoặc hiện bản đồ làm đổi dữ liệu game ghi vào bản lưu: hãy sao lưu Documents\\GuacameleeSTCE_EGS trước.",
+          "Phần mềm diệt virus có thể cảnh báo dinput8.dll chưa ký. Nếu phím trùng phím tắt của lớp phủ Steam / Epic (F12), hãy đổi trong GuacTrainer.ini."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Guacamelee-STCE-Vietnamese-v1.zip",
+          "summary": "Adds Tiếng Việt as a 7th language (menus, dialogue, tutorials, achievements, loading screen, Move List). Choose Options > Language. Only xdelta difference files are shipped: they turn your own Game.exe and misc.dat into the patched files and only fit the Epic build GuacSTCE_29-06-2023_16-43-23+66; the installer stops before changing anything on another build. Checked live: language list, main, pause, options, save and move-list screens and the HUD. Works with the trainer. Not tested on a Vietnamese Windows.",
+          "summary_vi": "Thêm Tiếng Việt làm ngôn ngữ thứ 7 (menu, hội thoại, hướng dẫn, thành tựu, màn hình tải, Move List). Chọn Options > Language. Gói chỉ chứa các tệp chênh lệch xdelta: chúng biến Game.exe và misc.dat của chính bạn thành tệp đã vá và chỉ khớp với bản Epic GuacSTCE_29-06-2023_16-43-23+66; trình cài dừng trước khi đổi gì nếu là bản khác. Đã xem trực tiếp: danh sách ngôn ngữ, màn hình chính, tạm dừng, tùy chọn, lưu và danh sách chiêu, cùng HUD. Dùng chung được với trainer. Chưa thử trên Windows tiếng Việt."
+        }
       },
       {
         "id": "gunslugs",
@@ -1078,70 +1585,85 @@
         "description": "Packr ClassLoader prepend adding a pixel-art HUD, level radar ESP, and fixing legacy Win10/11 fullscreen crashes.",
         "description_vi": "Chèn ClassLoader của Packr thêm HUD pixel art, radar ESP toàn màn và sửa lỗi crash toàn màn hình trên Windows 10/11.",
         "features": [
-          "Native Pixel HUD & Toasts",
           "God Mode (F1)",
-          "Add Money (F2)",
+          "Add +500 Coins (F2)",
           "Unlimited Money & Items (F3)",
-          "Unlimited Jump (F4)",
-          "2x Speed (F5)",
-          "Full Level Radar / ESP (F6)",
+          "Unlimited Jump (Jetpack) (F4)",
+          "Move Speed x2 (F5)",
+          "Show All Items on Map (ESP) (F6)",
           "One-Hit Kill (F7)",
-          "Weapon Cycle (F8)",
-          "Windows 11 Fullscreen Crash Fix"
+          "Cycle Weapon (F8)"
         ],
         "features_vi": [
-          "HUD pixel và thông báo gốc",
           "Bất tử (F1)",
-          "Cộng tiền (F2)",
+          "Cộng +500 xu (F2)",
           "Tiền và vật phẩm vô hạn (F3)",
-          "Nhảy không giới hạn (F4)",
-          "Tốc độ x2 (F5)",
-          "Radar / ESP toàn màn (F6)",
+          "Nhảy không giới hạn (Jetpack) (F4)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện mọi vật phẩm trên bản đồ (ESP) (F6)",
           "Hạ gục một đòn (F7)",
-          "Đổi vũ khí (F8)",
-          "Sửa lỗi crash toàn màn hình trên Windows 11"
+          "Đổi vũ khí (F8)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode",
-            "effect_vi": "Bất tử"
+            "effect": "God Mode: Freezes HP and armor at max (200), blocks damage and death, prevents the continue countdown.",
+            "effect_vi": "Bất tử: Giữ máu và giáp ở mức tối đa (200), chặn sát thương và cái chết, ngăn đếm ngược tiếp tục."
           },
           {
             "key": "F2",
-            "effect": "Add Money (+500)",
-            "effect_vi": "Cộng tiền (+500)"
+            "effect": "Add +500 Coins: Adds 500 coins to the active player and to the saved profile.",
+            "effect_vi": "Cộng +500 xu: Cộng 500 xu cho người chơi hiện tại và cho hồ sơ đã lưu."
           },
           {
             "key": "F3",
-            "effect": "Unlimited Money & Ammo Lock",
-            "effect_vi": "Khóa tiền và đạn vô hạn"
+            "effect": "Unlimited Money & Items: Keeps coins at 9999 or more, ammo full, continues at 9 or more and tactical items stocked.",
+            "effect_vi": "Tiền và vật phẩm vô hạn: Giữ xu từ 9999 trở lên, đạn đầy, số lần tiếp tục từ 9 trở lên và vật phẩm chiến thuật luôn đủ."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Jump",
-            "effect_vi": "Nhảy không giới hạn"
+            "effect": "Unlimited Jump (Jetpack): Infinite mid-air jumps and unlimited jetpack fuel.",
+            "effect_vi": "Nhảy không giới hạn (Jetpack): Nhảy trên không vô hạn và nhiên liệu jetpack không giới hạn."
           },
           {
             "key": "F5",
-            "effect": "2x Movement Speed",
-            "effect_vi": "Tốc độ di chuyển x2"
+            "effect": "Move Speed x2: Doubles horizontal speed while keeping control precise.",
+            "effect_vi": "Tốc độ di chuyển x2: Nhân đôi tốc độ ngang mà vẫn điều khiển chính xác."
           },
           {
             "key": "F6",
-            "effect": "Full-Level Radar Bar & Objective ESP",
-            "effect_vi": "Thanh radar toàn màn và ESP mục tiêu"
+            "effect": "Show All Items on Map (ESP): Draws colour-coded boxes and labels (coin, ammo, medkit, armor, pickup, shop).",
+            "effect_vi": "Hiện mọi vật phẩm trên bản đồ (ESP): Vẽ khung và nhãn theo màu (xu, đạn, hộp cứu thương, giáp, vật nhặt, cửa hàng)."
           },
           {
             "key": "F7",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "One-Hit Kill: Any enemy or boss dies as soon as it takes one point of damage.",
+            "effect_vi": "Hạ gục một đòn: Mọi kẻ địch hoặc trùm chết ngay khi nhận một điểm sát thương."
           },
           {
             "key": "F8",
-            "effect": "Cycle Next Weapon",
-            "effect_vi": "Đổi sang vũ khí kế tiếp"
+            "effect": "Cycle Weapon: Cycles through all 9 player weapons.",
+            "effect_vi": "Đổi vũ khí: Đổi qua cả 9 vũ khí của người chơi."
+          },
+          {
+            "key": "F9 / F10 / Ins",
+            "effect": "Show / hide the trainer menu: Compact overlay in the top-left corner.",
+            "effect_vi": "Ẩn / hiện menu trainer: Lớp hiển thị gọn ở góc trên bên trái."
           }
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/371890",
+        "gameBuild": "GOG / Packr Windows build by OrangePixel",
+        "gameBuild_vi": "Bản GOG / Packr cho Windows của OrangePixel",
+        "tested": "No test result is recorded for this trainer in its README or the project test log (the README only describes an optional self-test mode).",
+        "tested_vi": "Không có kết quả kiểm thử nào của trainer này trong README hoặc Nhật ký thử (README chỉ mô tả chế độ tự kiểm thử tùy chọn).",
+        "warnings": [
+          "gunslugs.exe and gunslugs.dat are not modified. The trainer is a JAR added in front of the game classpath through config.json (the original is kept as config.json.orig).",
+          "Includes an engine fix for the Windows 10/11 fullscreen crash."
+        ],
+        "warnings_vi": [
+          "gunslugs.exe và gunslugs.dat không bị sửa. Trainer là một tệp JAR được thêm vào đầu classpath của game qua config.json (bản gốc được giữ thành config.json.orig).",
+          "Có kèm bản sửa lỗi game sập khi toàn màn hình trên Windows 10/11."
         ]
       },
       {
@@ -1163,68 +1685,83 @@
         "description": "Zero-binary-modification Packr classpath injection with arcade HUD and full objective tracking radar.",
         "description_vi": "Chèn classpath Packr mà không sửa file nhị phân, kèm HUD kiểu máy arcade và radar theo dõi toàn bộ mục tiêu.",
         "features": [
-          "In-Game Pixel HUD",
           "God Mode (F1)",
-          "Add Coins (F2)",
-          "Unlimited Money & Ammo (F3)",
+          "Add +500 Coins (F2)",
+          "Unlimited Money & Items (F3)",
           "Unlimited Jump (F4)",
-          "2x Speed (F5)",
-          "Map Radar / Objective ESP (F6)",
+          "Move Speed x2 (F5)",
+          "Show All Items on Map (ESP) (F6)",
           "One-Hit Kill (F7)",
-          "Weapon Cycle (F8)"
+          "Cycle Weapon (F8)"
         ],
         "features_vi": [
-          "HUD pixel trong game",
           "Bất tử (F1)",
-          "Cộng xu (F2)",
-          "Tiền và đạn vô hạn (F3)",
+          "Cộng +500 xu (F2)",
+          "Tiền và vật phẩm vô hạn (F3)",
           "Nhảy không giới hạn (F4)",
-          "Tốc độ x2 (F5)",
-          "Radar bản đồ / ESP mục tiêu (F6)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện mọi vật phẩm trên bản đồ (ESP) (F6)",
           "Hạ gục một đòn (F7)",
           "Đổi vũ khí (F8)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode",
-            "effect_vi": "Bất tử"
+            "effect": "God Mode: Infinite HP, full adrenaline and a permanent heavy shield.",
+            "effect_vi": "Bất tử: Máu vô hạn, adrenaline đầy và khiên nặng vĩnh viễn."
           },
           {
             "key": "F2",
-            "effect": "Add Coins (+500)",
-            "effect_vi": "Cộng xu (+500)"
+            "effect": "Add +500 Coins: Adds 500 coins to the run and saves the gain to the profile.",
+            "effect_vi": "Cộng +500 xu: Cộng 500 xu cho ván chơi và lưu vào hồ sơ."
           },
           {
             "key": "F3",
-            "effect": "Unlimited Coins & Ammo Lock",
-            "effect_vi": "Khóa xu và đạn vô hạn"
+            "effect": "Unlimited Money & Items: Locks coins at 9999 or more, unlocks the Ammo Extender and refills weapon ammo.",
+            "effect_vi": "Tiền và vật phẩm vô hạn: Khóa xu từ 9999 trở lên, mở Ammo Extender và nạp đầy đạn vũ khí."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Air Jump",
-            "effect_vi": "Nhảy trên không không giới hạn"
+            "effect": "Unlimited Jump: Infinite mid-air jumps and continuous flight while jump is held.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy trên không vô hạn và bay liên tục khi giữ phím nhảy."
           },
           {
             "key": "F5",
-            "effect": "2x Movement Speed",
-            "effect_vi": "Tốc độ di chuyển x2"
+            "effect": "Move Speed x2: Doubles the horizontal speed cap and acceleration.",
+            "effect_vi": "Tốc độ di chuyển x2: Nhân đôi giới hạn tốc độ ngang và gia tốc."
           },
           {
             "key": "F6",
-            "effect": "Map Radar / Objective ESP",
-            "effect_vi": "Radar bản đồ / ESP mục tiêu"
+            "effect": "Show All Items on Map (ESP): Draws colour-coded boxes and labels around items and objectives.",
+            "effect_vi": "Hiện mọi vật phẩm trên bản đồ (ESP): Vẽ khung và nhãn theo màu quanh vật phẩm và mục tiêu."
           },
           {
             "key": "F7",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "One-Hit Kill: Sets hostile enemies, turrets, crates and bosses to 1 health.",
+            "effect_vi": "Hạ gục một đòn: Đặt kẻ địch, tháp pháo, thùng và trùm về 1 máu."
           },
           {
             "key": "F8",
-            "effect": "Cycle Weapon",
-            "effect_vi": "Đổi vũ khí"
+            "effect": "Cycle Weapon: Cycles through all primary and special weapons.",
+            "effect_vi": "Đổi vũ khí: Đổi qua mọi vũ khí chính và đặc biệt."
+          },
+          {
+            "key": "F9 / F10 / Ins",
+            "effect": "Hide / show the menu: Toggles the top-right trainer menu.",
+            "effect_vi": "Ẩn / hiện menu: Bật / tắt menu trainer ở góc trên bên phải."
           }
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/340750",
+        "gameBuild": "GOG / PC LibGDX build by OrangePixel",
+        "gameBuild_vi": "Bản GOG / PC LibGDX của OrangePixel",
+        "tested": "No test result is recorded for this trainer in its README or the project test log (the README only describes an optional self-test run by install.ps1 -SelfTest).",
+        "tested_vi": "Không có kết quả kiểm thử nào của trainer này trong README hoặc Nhật ký thử (README chỉ mô tả lần tự kiểm thử tùy chọn qua install.ps1 -SelfTest).",
+        "warnings": [
+          "Gunslugs2.exe and Gunslugs2.jar are not modified. The trainer JAR is added in front of the classpath through app\\Gunslugs2.json."
+        ],
+        "warnings_vi": [
+          "Gunslugs2.exe và Gunslugs2.jar không bị sửa. Tệp JAR của trainer được thêm vào đầu classpath qua app\\Gunslugs2.json."
         ]
       },
       {
@@ -1246,68 +1783,83 @@
         "description": "Injected directly ahead of encrypted game dat files, featuring full stealth item tracking and instant mission clears.",
         "description_vi": "Chèn trực tiếp trước các file dat được mã hóa của game, có theo dõi vật phẩm ẩn và hoàn thành nhiệm vụ tức thì.",
         "features": [
-          "Retro HUD & Menus",
           "God Mode (F1)",
-          "Add Money (F2)",
-          "Unlimited Items & Ammo (F3)",
+          "Add Money & Resources (F2)",
+          "Unlimited Money & Items (F3)",
           "Unlimited Jump (F4)",
-          "2x Speed (F5)",
-          "Full Level Map ESP (F6)",
+          "Move Speed x2 (F5)",
+          "Show All Items on Map (ESP) (F6)",
           "One-Hit Kill (F7)",
-          "Weapon Cycle (F8)"
+          "Cycle Weapon (F8)"
         ],
         "features_vi": [
-          "HUD và menu phong cách retro",
           "Bất tử (F1)",
-          "Cộng tiền (F2)",
-          "Vật phẩm và đạn vô hạn (F3)",
+          "Cộng tiền và tài nguyên (F2)",
+          "Tiền và vật phẩm vô hạn (F3)",
           "Nhảy không giới hạn (F4)",
-          "Tốc độ x2 (F5)",
-          "ESP bản đồ toàn màn (F6)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện mọi vật phẩm trên bản đồ (ESP) (F6)",
           "Hạ gục một đòn (F7)",
           "Đổi vũ khí (F8)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode",
-            "effect_vi": "Bất tử"
+            "effect": "God Mode: Toggle.",
+            "effect_vi": "Bất tử: Bật / tắt."
           },
           {
             "key": "F2",
-            "effect": "Add Money (+500)",
-            "effect_vi": "Cộng tiền (+500)"
+            "effect": "Add Money & Resources: +500 coins and +1 skill point per press.",
+            "effect_vi": "Cộng tiền và tài nguyên: +500 xu và +1 điểm kỹ năng mỗi lần bấm."
           },
           {
             "key": "F3",
-            "effect": "Unlimited Money & Items Lock",
-            "effect_vi": "Khóa tiền và vật phẩm vô hạn"
+            "effect": "Unlimited Money & Items: Toggle.",
+            "effect_vi": "Tiền và vật phẩm vô hạn: Bật / tắt."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Jump",
-            "effect_vi": "Nhảy không giới hạn"
+            "effect": "Unlimited Jump: Toggle.",
+            "effect_vi": "Nhảy không giới hạn: Bật / tắt."
           },
           {
             "key": "F5",
-            "effect": "2x Movement Speed",
-            "effect_vi": "Tốc độ di chuyển x2"
+            "effect": "Move Speed x2: Toggle.",
+            "effect_vi": "Tốc độ di chuyển x2: Bật / tắt."
           },
           {
             "key": "F6",
-            "effect": "Full Level Map ESP",
-            "effect_vi": "ESP bản đồ toàn màn"
+            "effect": "Show All Items on Map (ESP): Toggle.",
+            "effect_vi": "Hiện mọi vật phẩm trên bản đồ (ESP): Bật / tắt."
           },
           {
             "key": "F7",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "One-Hit Kill: Toggle.",
+            "effect_vi": "Hạ gục một đòn: Bật / tắt."
           },
           {
             "key": "F8",
-            "effect": "Weapon Cycle",
-            "effect_vi": "Đổi vũ khí"
+            "effect": "Cycle Weapon: Cycles through all 19 weapons.",
+            "effect_vi": "Đổi vũ khí: Đổi qua cả 19 vũ khí."
+          },
+          {
+            "key": "F9 / F10 / Ins",
+            "effect": "Trainer menu overlay: Show / hide, top-right corner.",
+            "effect_vi": "Lớp menu trainer: Ẩn / hiện, ở góc trên bên phải."
           }
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/1012360",
+        "gameBuild": "v1.0.10b (LibGDX / Packr desktop build)",
+        "gameBuild_vi": "v1.0.10b (bản desktop LibGDX / Packr)",
+        "tested": "Self-test report: PASS_READY_FOR_HUMAN, all 8 checks passed (god mode, add money, unlimited money and items, unlimited jump, speed x2, item ESP, one-hit kill, cycle weapon).",
+        "tested_vi": "Báo cáo tự kiểm thử: PASS_READY_FOR_HUMAN, cả 8 mục đều đạt (bất tử, cộng tiền, tiền và vật phẩm vô hạn, nhảy không giới hạn, tốc độ x2, ESP vật phẩm, hạ gục một đòn, đổi vũ khí).",
+        "warnings": [
+          "gunslugs3.exe and gunslugs3.dat are not modified. The uninstaller restores config.json from config.json.orig."
+        ],
+        "warnings_vi": [
+          "gunslugs3.exe và gunslugs3.dat không bị sửa. Trình gỡ khôi phục config.json từ config.json.orig."
         ]
       },
       {
@@ -1331,48 +1883,141 @@
         "description": "Harmony patches surviving darkness zones, curse traps, and element gates with instant light crystal boosting.",
         "description_vi": "Các bản vá Harmony giúp vượt qua vùng bóng tối, bẫy nguyền rủa và cổng nguyên tố, kèm tăng tinh thể ánh sáng tức thì.",
         "features": [
-          "God Mode (Darkness/Hazard Immune)",
-          "Infinite Armor & Shadow Gauge",
-          "Unlimited Jumps",
-          "Infinite Halberd Energy",
-          "Add Light Crystals (+10k)",
-          "One-Hit Kill"
+          "God Mode (F1)",
+          "Add Coins (F2)",
+          "Infinite Money (F3)",
+          "Unlimited Jump (F4)",
+          "Speed x2 (F5)",
+          "One-Hit Kill (F6)",
+          "Infinite Magic (F7)",
+          "Full Heal (F8)",
+          "Reveal Map (F10)",
+          "Items on Map (F11)",
+          "Unlimited Items (F12)",
+          "Walk Through Gates (Home)",
+          "Walk Through Walls (End)"
         ],
         "features_vi": [
-          "Bất tử (miễn nhiễm bóng tối/nguy hiểm)",
-          "Giáp và thanh Bóng tối vô hạn",
-          "Nhảy không giới hạn",
-          "Năng lượng Halberd vô hạn",
-          "Cộng Tinh thể ánh sáng (+10k)",
-          "Hạ gục một đòn"
+          "Bất tử (F1)",
+          "Cộng xu (F2)",
+          "Tiền vô hạn (F3)",
+          "Nhảy không giới hạn (F4)",
+          "Tốc độ x2 (F5)",
+          "Hạ gục một đòn (F6)",
+          "Phép vô hạn (F7)",
+          "Hồi đầy máu (F8)",
+          "Hiện bản đồ (F10)",
+          "Vật phẩm trên bản đồ (F11)",
+          "Vật phẩm vô hạn (F12)",
+          "Đi xuyên cổng (Home)",
+          "Đi xuyên tường (End)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode (Immune to all hazards and curses)",
-            "effect_vi": "Bất tử (miễn nhiễm mọi nguy hiểm và lời nguyền)"
+            "effect": "God Mode: No damage, no knock-back, cannot die from hits (enemies, projectiles, hazards). Toggle.",
+            "effect_vi": "Bất tử: Không nhận sát thương, không bị đẩy lùi, không chết vì đòn đánh (kẻ địch, đạn, bẫy). Bật / tắt."
           },
           {
             "key": "F2",
-            "effect": "Add Light Crystals (+10,000)",
-            "effect_vi": "Cộng Tinh thể ánh sáng (+10.000)"
+            "effect": "Add Coins: +1000 coins (the game caps coins at 9999). One press.",
+            "effect_vi": "Cộng xu: +1000 xu (game giới hạn xu ở 9999). Bấm một lần."
           },
           {
             "key": "F3",
-            "effect": "Infinite Armor & Halberd Energy",
-            "effect_vi": "Giáp và năng lượng Halberd vô hạn"
+            "effect": "Infinite Money: Coins are never spent (shops, upgrades, fast travel). Toggle.",
+            "effect_vi": "Tiền vô hạn: Xu không bao giờ bị tiêu (cửa hàng, nâng cấp, dịch chuyển nhanh). Bật / tắt."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Air Jumps",
-            "effect_vi": "Nhảy trên không không giới hạn"
+            "effect": "Unlimited Jump: Jump again in mid-air, even before Double Jump is unlocked. Toggle.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy tiếp trên không, kể cả khi chưa mở khóa Double Jump. Bật / tắt."
           },
           {
             "key": "F5",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "Speed x2: Walk and run speed multiplier. Toggle.",
+            "effect_vi": "Tốc độ x2: Hệ số tốc độ đi và chạy. Bật / tắt."
+          },
+          {
+            "key": "F6",
+            "effect": "One-Hit Kill: Every hit on a regular enemy deals 99999 damage. Bosses, mid-bosses and their parts are not affected. Toggle.",
+            "effect_vi": "Hạ gục một đòn: Mỗi đòn lên kẻ địch thường gây 99999 sát thương. Trùm, trùm phụ và các bộ phận của chúng không bị ảnh hưởng. Bật / tắt."
+          },
+          {
+            "key": "F7",
+            "effect": "Infinite Magic: The magic / shield bar and Apino shots never run out. Toggle.",
+            "effect_vi": "Phép vô hạn: Thanh phép / khiên và đạn Apino không bao giờ cạn. Bật / tắt."
+          },
+          {
+            "key": "F8",
+            "effect": "Full Heal: Restores health and magic. One press.",
+            "effect_vi": "Hồi đầy máu: Hồi đầy máu và phép. Bấm một lần."
+          },
+          {
+            "key": "F9",
+            "effect": "Show / hide overlay: Status panel in the top-left corner.",
+            "effect_vi": "Ẩn / hiện lớp hiển thị: Bảng trạng thái ở góc trên bên trái."
+          },
+          {
+            "key": "F10",
+            "effect": "Reveal Map: Every known room shows on the pause map. Toggle.",
+            "effect_vi": "Hiện bản đồ: Mọi phòng đã biết hiện trên bản đồ tạm dừng. Bật / tắt."
+          },
+          {
+            "key": "F11",
+            "effect": "Items on Map: Marks every uncollected item of every area on the pause map. Toggle.",
+            "effect_vi": "Vật phẩm trên bản đồ: Đánh dấu mọi vật phẩm chưa nhặt của mọi khu vực trên bản đồ tạm dừng. Bật / tắt."
+          },
+          {
+            "key": "F12",
+            "effect": "Unlimited Items: No currency or material is ever spent; notes and pieces are topped up to 99. Toggle.",
+            "effect_vi": "Vật phẩm vô hạn: Không tiền tệ hay nguyên liệu nào bị tiêu; ghi chú và mảnh được nạp lên 99. Bật / tắt."
+          },
+          {
+            "key": "Home",
+            "effect": "Walk Through Gates: Walk through closed gates; the gates stay closed and your save is not changed. Toggle.",
+            "effect_vi": "Đi xuyên cổng: Đi xuyên cổng đang đóng; cổng vẫn đóng và bản lưu không đổi. Bật / tắt."
+          },
+          {
+            "key": "End",
+            "effect": "Walk Through Walls: Walk through destructible crystal walls and fake walls without breaking them. Toggle.",
+            "effect_vi": "Đi xuyên tường: Đi xuyên tường tinh thể phá được và tường giả mà không phá chúng. Bật / tắt."
+          },
+          {
+            "key": "Delete",
+            "effect": "Unstick: Emergency: gives control back if a cutscene or boss outro left you unable to act.",
+            "effect_vi": "Gỡ kẹt: Khẩn cấp: trả lại điều khiển nếu cảnh phim hoặc đoạn kết trùm khiến bạn không hành động được."
+          },
+          {
+            "key": "Insert",
+            "effect": "Save diagnostics: Writes NysTrainer_diag.txt into the game folder.",
+            "effect_vi": "Ghi chẩn đoán: Ghi NysTrainer_diag.txt vào thư mục game."
           }
-        ]
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/1402120",
+        "gameBuild": "GOG v1.0.41 (Unity 2022.3.28 Mono, Windows x64)",
+        "gameBuild_vi": "GOG v1.0.41 (Unity 2022.3.28 Mono, Windows x64)",
+        "tested": "README: last verified on GOG v1.0.41 with a 12/12 self-test pass (god mode, one-hit kill, add money, infinite money, speed, unlimited jump, infinite magic, unlimited items, reveal map and more). Test log (v1): live checks of coins, speed and air jumps.",
+        "tested_vi": "README: kiểm chứng gần nhất trên GOG v1.0.41 với tự kiểm thử 12/12 đạt (bất tử, hạ gục một đòn, cộng tiền, tiền vô hạn, tốc độ, nhảy không giới hạn, phép vô hạn, vật phẩm vô hạn, hiện bản đồ và các mục khác). Nhật ký thử (v1): kiểm tra trực tiếp xu, tốc độ và nhảy trên không.",
+        "warnings": [
+          "Single-player / offline only.",
+          "Coins, notes and pieces you add live in the game wallet and are written to the save at the next save.",
+          "One-Hit Kill does not affect bosses, mid-bosses or their parts. If you get stuck after a boss, press Delete (Unstick).",
+          "Antivirus may quarantine winhttp.dll."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình.",
+          "Xu, ghi chú và mảnh bạn cộng nằm trong ví của game và được ghi vào bản lưu ở lần lưu kế tiếp.",
+          "Hạ gục một đòn không ảnh hưởng tới trùm, trùm phụ hay các bộ phận của chúng. Nếu bị kẹt sau trận trùm, hãy bấm Delete (Gỡ kẹt).",
+          "Phần mềm diệt virus có thể cách ly winhttp.dll."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/NineYearsOfShadows-Vietnamese-v1.zip",
+          "summary": "BepInEx plugin that adds Vietnamese to the game's own language selector: 839 UI texts and all 1,488 spoken dialogue lines (27 conversations). Choose OPTIONS > GAME > LANGUAGE > Tiếng Việt (last entry), then move to another row to confirm. While Vietnamese is on, the game fonts are switched to Noto Sans (OFL). No game file is modified; shares BepInEx with the trainer. Built and tested on GOG v1.0.41: self-test 17/17 passed and the main screens and a dialogue box were seen in game. Not checked one by one: every dialogue line and card.",
+          "summary_vi": "Plugin BepInEx thêm tiếng Việt vào bộ chọn ngôn ngữ của chính game: 839 chuỗi giao diện và đủ 1.488 câu thoại (27 đoạn hội thoại). Chọn OPTIONS > GAME > LANGUAGE > Tiếng Việt (mục cuối), rồi di chuyển xuống dòng khác để xác nhận. Khi chọn tiếng Việt, font của game được đổi sang Noto Sans (OFL). Không sửa file game nào; dùng chung BepInEx với trainer. Làm và thử trên GOG v1.0.41: tự kiểm thử 17/17 đạt, đã xem các màn hình chính và một hộp thoại trong game. Chưa kiểm từng cái: mọi câu thoại và thẻ."
+        }
       },
       {
         "id": "ogu-and-the-secret-forest",
@@ -1393,45 +2038,82 @@
         "description": "Lightweight Unity Mono BepInEx plugin unlocking infinite stamina rolls, heart locks, and insect currency injection.",
         "description_vi": "Plugin BepInEx nhẹ cho Unity Mono: lăn không tốn thể lực, khóa tim và thêm tiền tệ côn trùng.",
         "features": [
-          "God Mode (Infinite Hearts)",
-          "Infinite Stamina / Unlimited Roll",
-          "Unlimited Sprint & Jump",
-          "Add Bugs & Coins",
-          "One-Hit Kill"
+          "God Mode (F1)",
+          "Add Money (F2)",
+          "Infinite Money (F3)",
+          "Speed x2 (F4)",
+          "No Cooldowns (F5)",
+          "One-Hit Kill (F6)",
+          "Full Heal (F7)"
         ],
         "features_vi": [
-          "Bất tử (tim vô hạn)",
-          "Thể lực vô hạn / lăn không giới hạn",
-          "Chạy nước rút và nhảy không giới hạn",
-          "Cộng côn trùng và xu",
-          "Hạ gục một đòn"
+          "Bất tử (F1)",
+          "Cộng tiền (F2)",
+          "Tiền vô hạn (F3)",
+          "Tốc độ x2 (F4)",
+          "Không hồi chiêu (F5)",
+          "Hạ gục một đòn (F6)",
+          "Hồi đầy máu (F7)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode (Infinite Hearts)",
-            "effect_vi": "Bất tử (tim vô hạn)"
+            "effect": "God Mode: Ogu takes no damage. Toggle.",
+            "effect_vi": "Bất tử: Ogu không nhận sát thương. Bật / tắt."
           },
           {
             "key": "F2",
-            "effect": "Add Bugs & Currency (+5,000)",
-            "effect_vi": "Cộng côn trùng và tiền tệ (+5.000)"
+            "effect": "Add Money: +10,000 gold (the game caps it at 999,999). One press.",
+            "effect_vi": "Cộng tiền: +10.000 vàng (game giới hạn ở 999.999). Bấm một lần."
           },
           {
             "key": "F3",
-            "effect": "Infinite Stamina Lock",
-            "effect_vi": "Khóa thể lực vô hạn"
+            "effect": "Infinite Money: Gold locked at max and purchases cost nothing. Toggle.",
+            "effect_vi": "Tiền vô hạn: Vàng khóa ở mức tối đa và mua đồ không tốn tiền. Bật / tắt."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Jump / Sprint",
-            "effect_vi": "Nhảy / chạy nước rút không giới hạn"
+            "effect": "Speed x2: Walk, run and roll speed. Toggle.",
+            "effect_vi": "Tốc độ x2: Tốc độ đi, chạy và lăn. Bật / tắt."
           },
           {
             "key": "F5",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "No Cooldowns: Unlimited roll / dodge, hat skills and consumable cooldowns. The game is top-down with no jump button, so this is the equivalent of unlimited jump. Toggle.",
+            "effect_vi": "Không hồi chiêu: Lăn / né, kỹ năng mũ và hồi chiêu vật phẩm không giới hạn. Game nhìn từ trên xuống và không có nút nhảy, nên đây là bản tương đương của nhảy không giới hạn. Bật / tắt."
+          },
+          {
+            "key": "F6",
+            "effect": "One-Hit Kill: Enemies hit by Ogu die instantly. Toggle.",
+            "effect_vi": "Hạ gục một đòn: Kẻ địch bị Ogu đánh trúng chết ngay. Bật / tắt."
+          },
+          {
+            "key": "F7",
+            "effect": "Full Heal: One press.",
+            "effect_vi": "Hồi đầy máu: Bấm một lần."
+          },
+          {
+            "key": "F8",
+            "effect": "Show / hide overlay: Status overlay in the top-left corner.",
+            "effect_vi": "Ẩn / hiện lớp hiển thị: Lớp trạng thái ở góc trên bên trái."
           }
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/1985960",
+        "gameBuild": "v1.2.2 (Unity 2022.3.19 Mono, Windows x64, Epic build)",
+        "gameBuild_vi": "v1.2.2 (Unity 2022.3.19 Mono, Windows x64, bản Epic)",
+        "tested": "Test log (v1): self-test gates 1 to 4 passed live (HUD gold went 0 to 10000 after F2).",
+        "tested_vi": "Nhật ký thử (v1): các mốc tự kiểm thử 1 đến 4 đạt khi chạy thật (vàng trên HUD từ 0 lên 10000 sau F2).",
+        "warnings": [
+          "Single-player / offline only.",
+          "Gold changes are written to the save like normal gameplay: back up your save before using Infinite Money.",
+          "An Epic sign-in window may appear when OguForest.exe is started directly: close it, or start from the Epic Games launcher.",
+          "Antivirus may quarantine winhttp.dll."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình.",
+          "Thay đổi vàng được ghi vào bản lưu như khi chơi bình thường: hãy sao lưu bản lưu trước khi dùng Tiền vô hạn.",
+          "Cửa sổ đăng nhập Epic có thể hiện khi chạy thẳng OguForest.exe: hãy đóng nó, hoặc mở game từ Epic Games launcher.",
+          "Phần mềm diệt virus có thể cách ly winhttp.dll."
         ]
       },
       {
@@ -1455,72 +2137,121 @@
         "description_vi": "Plugin HarmonyX toàn diện: đưa hồi chiêu ô về 0, dùng thuốc vô hạn và hiện toàn bộ bản đồ khu vực ngay lập tức.",
         "features": [
           "God Mode (F1)",
-          "Infinite Money & Meta (F2)",
-          "Special Move Cooldown Lock (F3)",
-          "2x Character Move Distance (F4)",
-          "2x Game Speed (F5)",
-          "Infinite Consumable Potions (F6)",
-          "No Tile Cooldown (F7)",
-          "One-Hit Kill (F8)",
-          "Reveal Full Sector Map (F9)"
+          "Add Coins +100 (F2)",
+          "Infinite Money (F3)",
+          "Unlimited Special Move (F4)",
+          "Game Speed x2 (F5)",
+          "Move Distance x2 (F6)",
+          "One-Hit Kill (F7)",
+          "No Tile Cooldown (F8)",
+          "Infinite Consumables (F9)",
+          "Reveal Map (F10)",
+          "Full Heal (F11)",
+          "Add Meta Currency +100 (PageUp)",
+          "Give next consumable (PageDown)"
         ],
         "features_vi": [
           "Bất tử (F1)",
-          "Tiền và Meta vô hạn (F2)",
-          "Khóa hồi chiêu chiêu đặc biệt (F3)",
-          "Khoảng cách di chuyển nhân vật x2 (F4)",
+          "Cộng +100 xu (F2)",
+          "Tiền vô hạn (F3)",
+          "Chiêu đặc biệt không giới hạn (F4)",
           "Tốc độ game x2 (F5)",
-          "Thuốc tiêu hao vô hạn (F6)",
-          "Không hồi chiêu ô (F7)",
-          "Hạ gục một đòn (F8)",
-          "Hiện toàn bộ bản đồ khu vực (F9)"
+          "Quãng di chuyển x2 (F6)",
+          "Hạ gục một đòn (F7)",
+          "Ô bài không hồi chiêu (F8)",
+          "Vật phẩm tiêu hao vô hạn (F9)",
+          "Hiện bản đồ (F10)",
+          "Hồi đầy máu (F11)",
+          "Cộng +100 tiền meta (PageUp)",
+          "Nhận vật phẩm tiêu hao kế tiếp (PageDown)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode",
-            "effect_vi": "Bất tử"
+            "effect": "God Mode: The hero takes no damage (attacks, poison, collisions, HP-priced shop items). Toggle.",
+            "effect_vi": "Bất tử: Anh hùng không nhận sát thương (đòn đánh, độc, va chạm, món hàng tính bằng máu). Bật / tắt."
           },
           {
             "key": "F2",
-            "effect": "Infinite Coins & Meta Currency",
-            "effect_vi": "Xu và tiền Meta vô hạn"
+            "effect": "Add Coins +100: The game caps coins at 999. One press.",
+            "effect_vi": "Cộng +100 xu: Game giới hạn xu ở 999. Bấm một lần."
           },
           {
             "key": "F3",
-            "effect": "Unlimited Special Move (Dash/Jump)",
-            "effect_vi": "Chiêu đặc biệt không giới hạn (Lướt/Nhảy)"
+            "effect": "Infinite Money: Coins locked at 999 and every shop price (coins and meta currency) is free. Toggle.",
+            "effect_vi": "Tiền vô hạn: Xu khóa ở 999 và mọi giá cửa hàng (xu và tiền meta) đều miễn phí. Bật / tắt."
           },
           {
             "key": "F4",
-            "effect": "2x Character Move Distance",
-            "effect_vi": "Khoảng cách di chuyển nhân vật x2"
+            "effect": "Unlimited Special Move: The hero's special move (Wanderer swap, dashes, jumps) never goes on cooldown. Toggle.",
+            "effect_vi": "Chiêu đặc biệt không giới hạn: Chiêu đặc biệt của anh hùng (đổi chỗ của Wanderer, lướt, nhảy) không bao giờ hồi chiêu. Bật / tắt."
           },
           {
             "key": "F5",
-            "effect": "2x Game Speed",
-            "effect_vi": "Tốc độ game x2"
+            "effect": "Game Speed x2: Animations and enemy turns play twice as fast. Toggle.",
+            "effect_vi": "Tốc độ game x2: Hoạt ảnh và lượt của kẻ địch chạy nhanh gấp đôi. Bật / tắt."
           },
           {
             "key": "F6",
-            "effect": "Infinite Consumable Potions",
-            "effect_vi": "Thuốc tiêu hao vô hạn"
+            "effect": "Move Distance x2: The hero moves two cells per move action. Toggle.",
+            "effect_vi": "Quãng di chuyển x2: Anh hùng đi hai ô mỗi lần di chuyển. Bật / tắt."
           },
           {
             "key": "F7",
-            "effect": "No Tile Cooldown",
-            "effect_vi": "Không hồi chiêu ô"
+            "effect": "One-Hit Kill: Any enemy the hero hits dies (shields are stripped first). Toggle.",
+            "effect_vi": "Hạ gục một đòn: Kẻ địch nào bị anh hùng đánh trúng đều chết (khiên bị gỡ trước). Bật / tắt."
           },
           {
             "key": "F8",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "No Tile Cooldown: A played tile is recharged immediately. Toggle.",
+            "effect_vi": "Ô bài không hồi chiêu: Ô bài đã dùng được nạp lại ngay. Bật / tắt."
           },
           {
             "key": "F9",
-            "effect": "Reveal Entire Sector Map",
-            "effect_vi": "Hiện toàn bộ bản đồ khu vực"
+            "effect": "Infinite Consumables: Potions are not used up and can be used again. Toggle.",
+            "effect_vi": "Vật phẩm tiêu hao vô hạn: Thuốc không bị dùng hết và dùng lại được. Bật / tắt."
+          },
+          {
+            "key": "F10",
+            "effect": "Reveal Map: Removes the fog from every map location. Toggle.",
+            "effect_vi": "Hiện bản đồ: Xóa sương mù ở mọi địa điểm trên bản đồ. Bật / tắt."
+          },
+          {
+            "key": "F11",
+            "effect": "Full Heal: One press.",
+            "effect_vi": "Hồi đầy máu: Bấm một lần."
+          },
+          {
+            "key": "PageUp",
+            "effect": "Add Meta Currency +100: The unlock currency; saved with your profile.",
+            "effect_vi": "Cộng +100 tiền meta: Tiền mở khóa; được lưu vào hồ sơ."
+          },
+          {
+            "key": "PageDown",
+            "effect": "Give next consumable: Cycles through all 8 types; needs a free slot.",
+            "effect_vi": "Nhận vật phẩm tiêu hao kế tiếp: Đổi qua cả 8 loại; cần một ô trống."
+          },
+          {
+            "key": "Insert",
+            "effect": "Show / hide overlay",
+            "effect_vi": "Ẩn / hiện lớp hiển thị"
           }
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/2084000",
+        "gameBuild": "Build 1.0.2.3 (Unity 2021.3.45 Mono, Windows x64, Epic build)",
+        "gameBuild_vi": "Build 1.0.2.3 (Unity 2021.3.45 Mono, Windows x64, bản Epic)",
+        "tested": "README: last verified 2026-11-03 on the real game (Wanderer hero): 12 of 12 self-test checks passed, including one-hit kill on a live enemy (HP 2 to 0 from a 1-damage hit).",
+        "tested_vi": "README: kiểm chứng gần nhất ngày 03/11/2026 trên game thật (anh hùng Wanderer): đạt 12 trên 12 mục tự kiểm thử, gồm hạ gục một đòn trên kẻ địch thật (máu 2 xuống 0 từ đòn 1 sát thương).",
+        "warnings": [
+          "Single-player / offline only.",
+          "Coins and meta currency changes are written to your save like normal gameplay: back up your save folder before using Infinite Money.",
+          "Antivirus may quarantine winhttp.dll."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình.",
+          "Thay đổi xu và tiền meta được ghi vào bản lưu như khi chơi bình thường: hãy sao lưu thư mục bản lưu trước khi dùng Tiền vô hạn.",
+          "Phần mềm diệt virus có thể cách ly winhttp.dll."
         ]
       },
       {
@@ -1544,46 +2275,131 @@
         "description": "Harmony runtime hook for seamless ichor healing, unlimited air dashes, and void soul multiplication.",
         "description_vi": "Hook Harmony lúc chạy cho phép hồi máu bằng ichor liền mạch, lướt trên không không giới hạn và nhân đôi linh hồn hư không.",
         "features": [
-          "God Mode",
-          "Infinite Void Souls / Currency",
-          "Unlimited Air Jumps & Dash",
-          "Infinite Healing / Ichor",
-          "One-Hit Kill"
+          "God Mode (F1)",
+          "Add Money (F2)",
+          "Infinite Money + Items (F3)",
+          "Unlimited Jump (F4)",
+          "Speed x2 (F5)",
+          "One-Hit Kill (F6)",
+          "Full Heal (F7)",
+          "Infinite Flasks + Charges (F8)",
+          "Show Items (F9)",
+          "Reveal Whole Map (F10)",
+          "Noclip (F11)",
+          "Fill material / currency stacks (Home)",
+          "Unlock every relic and crest (End)"
         ],
         "features_vi": [
-          "Bất tử",
-          "Linh hồn hư không / tiền tệ vô hạn",
-          "Nhảy và lướt trên không không giới hạn",
-          "Hồi máu / Ichor vô hạn",
-          "Hạ gục một đòn"
+          "Bất tử (F1)",
+          "Cộng tiền (F2)",
+          "Tiền + vật phẩm vô hạn (F3)",
+          "Nhảy không giới hạn (F4)",
+          "Tốc độ x2 (F5)",
+          "Hạ gục một đòn (F6)",
+          "Hồi đầy máu (F7)",
+          "Bình và năng lượng vô hạn (F8)",
+          "Hiện vật phẩm (F9)",
+          "Hiện toàn bộ bản đồ (F10)",
+          "Xuyên vật cản (F11)",
+          "Nạp đầy nguyên liệu / tiền (Home)",
+          "Mở khóa mọi di vật và huy hiệu (End)"
         ],
         "hotkeys": [
           {
             "key": "F1",
-            "effect": "God Mode",
-            "effect_vi": "Bất tử"
+            "effect": "God Mode: No HP loss from any source. Spikes and pits still put you back on the last safe ground, like vanilla. Toggle.",
+            "effect_vi": "Bất tử: Không mất máu từ bất kỳ nguồn nào. Gai và hố vẫn đưa bạn về chỗ an toàn cuối cùng như game gốc. Bật / tắt."
           },
           {
             "key": "F2",
-            "effect": "Add Void Souls (+10,000)",
-            "effect_vi": "Cộng Linh hồn hư không (+10.000)"
+            "effect": "Add Money: +10,000 Ichor and +1,000 Trace Metal (clamped by the game's 99,999 cap). One press.",
+            "effect_vi": "Cộng tiền: +10.000 Ichor và +1.000 Trace Metal (bị giới hạn bởi mức tối đa 99.999 của game). Bấm một lần."
           },
           {
             "key": "F3",
-            "effect": "Infinite Ichor & Healing",
-            "effect_vi": "Ichor và hồi máu vô hạn"
+            "effect": "Infinite Money + Items: Every purchase, crafting cost, upgrade and cost check is free; Ichor and Trace Metal are kept at the cap. Toggle.",
+            "effect_vi": "Tiền + vật phẩm vô hạn: Mọi giao dịch mua, chi phí chế tạo, nâng cấp và kiểm tra chi phí đều miễn phí; Ichor và Trace Metal được giữ ở mức tối đa. Bật / tắt."
           },
           {
             "key": "F4",
-            "effect": "Unlimited Air Jumps & Dash",
-            "effect_vi": "Nhảy và lướt trên không không giới hạn"
+            "effect": "Unlimited Jump: Endless air jumps, even before you find Double Jump. Toggle.",
+            "effect_vi": "Nhảy không giới hạn: Nhảy trên không vô tận, kể cả khi chưa tìm được Double Jump. Bật / tắt."
           },
           {
             "key": "F5",
-            "effect": "One-Hit Kill",
-            "effect_vi": "Hạ gục một đòn"
+            "effect": "Speed x2: Run speed. PageUp cycles x2, x3, x4, x1.5. Toggle.",
+            "effect_vi": "Tốc độ x2: Tốc độ chạy. PageUp đổi giữa x2, x3, x4, x1,5. Bật / tắt."
+          },
+          {
+            "key": "F6",
+            "effect": "One-Hit Kill: Every hit on an enemy takes its remaining HP, so a boss dies on the first hit. Toggle.",
+            "effect_vi": "Hạ gục một đòn: Mỗi đòn lên kẻ địch lấy hết máu còn lại, nên trùm chết ngay đòn đầu. Bật / tắt."
+          },
+          {
+            "key": "F7",
+            "effect": "Full Heal: HP, heal flasks (Salt) and relic charges. One press.",
+            "effect_vi": "Hồi đầy máu: Máu, bình hồi máu (Salt) và năng lượng di vật. Bấm một lần."
+          },
+          {
+            "key": "F8",
+            "effect": "Infinite Flasks + Charges: Heal flasks and relic energy are never spent. Toggle.",
+            "effect_vi": "Bình và năng lượng vô hạn: Bình hồi máu và năng lượng di vật không bao giờ bị tiêu. Bật / tắt."
+          },
+          {
+            "key": "F9",
+            "effect": "Show Items: Markers for uncollected pickups, secrets and lore stones in the current room, with distance. Toggle.",
+            "effect_vi": "Hiện vật phẩm: Đánh dấu vật nhặt chưa lấy, bí mật và bia truyền thuyết trong phòng hiện tại, kèm khoảng cách. Bật / tắt."
+          },
+          {
+            "key": "F10",
+            "effect": "Reveal Whole Map: Uses the game's own map_complete. One press.",
+            "effect_vi": "Hiện toàn bộ bản đồ: Dùng map_complete của chính game. Bấm một lần."
+          },
+          {
+            "key": "F11",
+            "effect": "Noclip: Free-fly with the direction keys (the game's own debug noclip). Toggle.",
+            "effect_vi": "Xuyên vật cản: Bay tự do bằng phím di chuyển (noclip gỡ lỗi của chính game). Bật / tắt."
+          },
+          {
+            "key": "F12",
+            "effect": "Show / hide overlay",
+            "effect_vi": "Ẩn / hiện lớp hiển thị"
+          },
+          {
+            "key": "Home",
+            "effect": "Fill material / currency stacks: Fills all material and currency stacks to their cap (not upgrade levels or story counters). One press.",
+            "effect_vi": "Nạp đầy nguyên liệu / tiền: Nạp đầy mọi chồng nguyên liệu và tiền đến mức tối đa (không gồm cấp nâng cấp hay bộ đếm cốt truyện). Bấm một lần."
+          },
+          {
+            "key": "End",
+            "effect": "Unlock every relic and crest: Equip them in the menu. One press.",
+            "effect_vi": "Mở khóa mọi di vật và huy hiệu: Trang bị trong menu. Bấm một lần."
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/2014550",
+        "gameBuild": "Epic build Win.1.1.33 (Unity 2021.3.39 Mono, DirectX 11, Windows x64)",
+        "gameBuild_vi": "Bản Epic Win.1.1.33 (Unity 2021.3.39 Mono, DirectX 11, Windows x64)",
+        "tested": "Test log (v1): self-test 11/11 passed on a live save; real F-key presses and item markers were seen in game. Not verified live: one-hit kill and god mode against a real enemy hit, and the live noclip toggle.",
+        "tested_vi": "Nhật ký thử (v1): tự kiểm thử 11/11 đạt trên bản lưu thật; đã thấy phím F thật và dấu vật phẩm trong game. Chưa kiểm chứng trực tiếp: hạ gục một đòn và bất tử với đòn đánh của kẻ địch thật, và bật / tắt noclip trực tiếp.",
+        "warnings": [
+          "Single-player / offline only. Hotkeys only work while a save is loaded.",
+          "Money, materials, relics and the revealed map change your real data and are written at the next save. Epic cloud sync may ask which save to keep.",
+          "If a boss fight scripts phases from its HP, switch One-Hit Kill off for that fight.",
+          "An \"Epic Games sign-in\" window can pop up: that is the Epic overlay, not the trainer. Close it or start from the Epic launcher."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình. Phím tắt chỉ hoạt động khi đã nạp bản lưu.",
+          "Tiền, nguyên liệu, di vật và bản đồ đã hiện làm đổi dữ liệu thật và được ghi ở lần lưu kế tiếp. Đồng bộ đám mây Epic có thể hỏi giữ bản lưu nào.",
+          "Nếu trận trùm điều khiển các pha theo máu, hãy tắt Hạ gục một đòn trong trận đó.",
+          "Cửa sổ \"Epic Games sign-in\" có thể hiện lên: đó là lớp phủ Epic, không phải trainer. Hãy đóng nó hoặc mở game từ Epic launcher."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/releases/download/v1.0.0/Voidwrought-Vietnamese-v1.zip",
+          "summary": "BepInEx plugin that adds Vietnamese as a 12th language: all 1,802 game texts (menus, HUD, dialogue, lore, journal, relics, credits), with Noto Sans fonts for the stacked Vietnamese vowels. In Settings > Game > Language press Right until Tiếng Việt (last entry, after Hungarian). No game file is modified. Epic build Win.1.1.33: self-test 13/13 passed and screenshots were taken; not checked: every individual dialogue line, and very tight labels may crowd. Uninstall sets the saved language back to English.",
+          "summary_vi": "Plugin BepInEx thêm tiếng Việt làm ngôn ngữ thứ 12: đủ 1.802 đoạn chữ (menu, HUD, hội thoại, truyện, nhật ký, di vật, credits), kèm font Noto Sans cho các nguyên âm chồng dấu. Trong Settings > Game > Language bấm mũi tên phải cho tới Tiếng Việt (mục cuối, sau Hungarian). Không sửa file game nào. Bản Epic Win.1.1.33: tự kiểm thử 13/13 đạt và đã chụp ảnh; chưa kiểm: từng câu thoại, và các nhãn rất chật có thể bị chen. Khi gỡ, ngôn ngữ đã lưu được đặt lại thành English."
+        }
       },
       {
         "id": "wizard-of-legend",
@@ -1673,7 +2489,27 @@
             "effect_vi": "Mở khóa mọi phép thuật, di vật và áo choàng"
           }
         ],
-        "translationName": "Vietnamese v1.0.0"
+        "translationName": "Vietnamese v1.0.0",
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/445980",
+        "gameBuild": "Epic build (Unity Mono, x64); tested with Assembly-CSharp.dll SHA-256 31128C4F...E877 (debug menu) and 19DDE25A...E138 (original)",
+        "gameBuild_vi": "Bản Epic (Unity Mono, x64); đã thử với Assembly-CSharp.dll SHA-256 31128C4F...E877 (có menu gỡ lỗi) và 19DDE25A...E138 (gốc)",
+        "tested": "Test log: the patched Assembly-CSharp.dll was verified by re-decompiling (patched SHA-256 31128C4F...E877) and installed. No live play record for the individual debug-menu actions is in the README or the project test log.",
+        "tested_vi": "Nhật ký thử: Assembly-CSharp.dll đã vá được kiểm chứng bằng cách dịch ngược lại (SHA-256 sau vá 31128C4F...E877) và đã cài. README và nhật ký thử của dự án không có ghi chép chơi thử từng thao tác của menu gỡ lỗi.",
+        "warnings": [
+          "The installer replaces Assembly-CSharp.dll; the uninstaller restores your original. The Vietnamese pack does not touch this file, so both work together.",
+          "The debug menu is in English only."
+        ],
+        "warnings_vi": [
+          "Trình cài thay Assembly-CSharp.dll; trình gỡ khôi phục tệp gốc của bạn. Bản Việt hóa không đụng tới tệp này nên dùng chung được.",
+          "Menu gỡ lỗi chỉ có tiếng Anh."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/WizardOfLegend-Vietnamese-v1.zip",
+          "summary": "BepInEx plugin that adds Tiếng Việt right after English in Options > Language (press Right once from English): 1,948 distinct texts (225 menu / HUD texts, 204 spells, 314 relics, 18 outfits, 192 dialogs, 109 speaker names). No game file is modified, and the Backspace debug menu keeps working (it stays English). Epic build; tested with both the debug-menu and the original Assembly-CSharp.dll. The save never stores Vietnamese: your choice is kept in a BepInEx config file.",
+          "summary_vi": "Plugin BepInEx thêm Tiếng Việt ngay sau English trong Options > Language (bấm mũi tên phải một lần từ English): 1.948 đoạn chữ riêng biệt (225 chữ menu / HUD, 204 phép thuật, 314 di vật, 18 trang phục, 192 hội thoại, 109 tên người nói). Không sửa file game nào, và menu gỡ lỗi Backspace vẫn dùng được (vẫn là tiếng Anh). Bản Epic; đã thử với cả Assembly-CSharp.dll có menu gỡ lỗi và bản gốc. Bản lưu không bao giờ ghi tiếng Việt: lựa chọn của bạn nằm trong một tệp cấu hình BepInEx."
+        }
       },
       {
         "injection": "Mono Metadata Reflection (ee_resolve.lua)",
@@ -1741,7 +2577,34 @@
             "effect": "Level up at zero exp cost",
             "effect_vi": "Lên cấp mà không tốn EXP"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/1120810",
+        "gameBuild": "Unity Mono (Cheat Engine Lua script, no installer)",
+        "gameBuild_vi": "Unity Mono (script Lua cho Cheat Engine, không có trình cài)",
+        "tested": "README: damage immunity (TakeDamageFactor = 0) was verified in play. Not possible: unlimited jumps (the double-jump limit is enforced by the animation state machine, not a counter). Unresolved: after reaching level 30 HP stayed pinned at exactly 50% of max HP and writes were reverted.",
+        "tested_vi": "README: miễn nhiễm sát thương (TakeDamageFactor = 0) đã được kiểm chứng khi chơi. Không làm được: nhảy không giới hạn (giới hạn nhảy đôi do máy trạng thái hoạt ảnh quyết định, không phải một bộ đếm). Chưa giải quyết: sau khi đạt cấp 30, máu bị kẹt đúng ở 50% máu tối đa và các lần ghi đều bị hoàn lại.",
+        "warnings": [
+          "Needs Cheat Engine. Values are held by a script, so re-run it after any restart.",
+          "Single-player use only."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Giá trị được giữ bằng một script, nên hãy chạy lại sau mỗi lần khởi động lại.",
+          "Chỉ dùng khi chơi một mình."
+        ],
+        "install": [
+          "Install Cheat Engine, then start Eastern Exorcist and get into a level.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to EasternExorcist.exe.",
+          "Choose File > Execute Script and open ee_resolve.lua. One run resolves every address, applies the loadout and builds the cheat table with freezes.",
+          "Edit the settings at the top of ee_resolve.lua (damage, attack, soul reward, move speed factors) before running. Run it again after every restart."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, rồi mở Eastern Exorcist và vào một màn chơi.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào EasternExorcist.exe.",
+          "Chọn File > Execute Script và mở ee_resolve.lua. Một lần chạy sẽ tìm mọi địa chỉ, áp dụng thiết lập và dựng bảng cheat có đóng băng giá trị.",
+          "Sửa các thiết lập ở đầu ee_resolve.lua (hệ số sát thương, tấn công, thưởng linh hồn, tốc độ di chuyển) trước khi chạy. Chạy lại sau mỗi lần khởi động lại."
+        ],
+        "uninstall": "There is no installer and nothing is copied into the game folder. Uncheck the activation entry (or close Cheat Engine) to stop.",
+        "uninstall_vi": "Không có trình cài và không có gì được chép vào thư mục game. Bỏ chọn mục kích hoạt (hoặc đóng Cheat Engine) để dừng."
       },
       {
         "injection": "Static Singleton Root Keeper (Figment.CT)",
@@ -1799,7 +2662,36 @@
             "effect": "Widens field of view",
             "effect_vi": "Mở rộng tầm nhìn"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/493540",
+        "gameBuild": "Unity Mono (Cheat Engine table, no installer)",
+        "gameBuild_vi": "Unity Mono (bảng Cheat Engine, không có trình cài)",
+        "tested": "No test result is recorded in the README or the project test log for this table. The README describes the 3000 ms keeper that re-applies the settings after scene changes (it can take up to three seconds).",
+        "tested_vi": "README và nhật ký thử của dự án không ghi kết quả kiểm thử cho bảng này. README mô tả bộ giữ giá trị chạy mỗi 3000 ms để áp dụng lại thiết lập sau khi đổi cảnh (có thể mất tới ba giây).",
+        "warnings": [
+          "Needs Cheat Engine. In Cheat Engine open Settings > Extra and disable \"Query memory region routines\".",
+          "Attach to the game before activating the table, and deactivate it before switching to another process.",
+          "Single-player use only."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Trong Cheat Engine mở Settings > Extra và tắt \"Query memory region routines\".",
+          "Hãy gắn vào game trước khi kích hoạt bảng, và tắt bảng trước khi chuyển sang tiến trình khác.",
+          "Chỉ dùng khi chơi một mình."
+        ],
+        "install": [
+          "Install Cheat Engine, then start Figment and enter a level.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to Figment.exe.",
+          "Load Figment.CT (File > Load).",
+          "Tick \"Figment Trainer - Activate\". Three child entries appear: Camera Zoom-Out Addition, Character Speed Multiplier and No Damage."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, rồi mở Figment và vào một màn chơi.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào Figment.exe.",
+          "Nạp Figment.CT (File > Load).",
+          "Đánh dấu \"Figment Trainer - Activate\". Ba mục con sẽ hiện: Camera Zoom-Out Addition, Character Speed Multiplier và No Damage."
+        ],
+        "uninstall": "There is no installer and nothing is copied into the game folder. Uncheck the activation entry (or close Cheat Engine) to stop.",
+        "uninstall_vi": "Không có trình cài và không có gì được chép vào thư mục game. Bỏ chọn mục kích hoạt (hoặc đóng Cheat Engine) để dừng."
       },
       {
         "injection": "Mono Metadata Hook + Root-Motion Animator (f2_resolve.lua)",
@@ -1865,7 +2757,36 @@
             "effect": "Emergency stop / restore stock values",
             "effect_vi": "Dừng khẩn cấp / khôi phục giá trị gốc"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/1085220",
+        "gameBuild": "Unity Mono, game code in the \"Figment\" assembly (Cheat Engine Lua script, no installer)",
+        "gameBuild_vi": "Unity Mono, mã game nằm trong assembly \"Figment\" (script Lua cho Cheat Engine, không có trình cài)",
+        "tested": "No test result is recorded in the README or the project test log for this script. The README notes that raising Animator.speed is the only lever that changed movement speed, and that 2.0 is barely noticeable while 3.0 is clear.",
+        "tested_vi": "README và nhật ký thử của dự án không ghi kết quả kiểm thử cho script này. README ghi rằng chỉnh Animator.speed là cách duy nhất làm đổi tốc độ di chuyển, và 2,0 gần như không thấy rõ còn 3,0 thì rõ.",
+        "warnings": [
+          "Needs Cheat Engine. The game exe is \"Figment 2.exe\" (with a space).",
+          "Run the script again after a restart or a scene change. If Cheat Engine becomes sluggish, run f2_stop.lua (emergency stop).",
+          "Single-player use only."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Tệp chạy của game là \"Figment 2.exe\" (có dấu cách).",
+          "Hãy chạy lại script sau khi khởi động lại hoặc đổi cảnh. Nếu Cheat Engine bị chậm, hãy chạy f2_stop.lua (dừng khẩn cấp).",
+          "Chỉ dùng khi chơi một mình."
+        ],
+        "install": [
+          "Install Cheat Engine, then start Figment 2 and get into a level.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to \"Figment 2.exe\".",
+          "Choose File > Execute Script and open f2_resolve.lua. One run resolves everything and applies the settings at the top of the script.",
+          "Figment2.CT is only for manual tuning; the script does not need it."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, rồi mở Figment 2 và vào một màn chơi.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào \"Figment 2.exe\".",
+          "Chọn File > Execute Script và mở f2_resolve.lua. Một lần chạy sẽ tìm mọi thứ và áp dụng các thiết lập ở đầu script.",
+          "Figment2.CT chỉ để chỉnh tay; script không cần tới nó."
+        ],
+        "uninstall": "Run f2_stop.lua (stops the keeper and unfreezes everything). Nothing is copied into the game folder.",
+        "uninstall_vi": "Chạy f2_stop.lua (dừng bộ giữ giá trị và bỏ đóng băng mọi thứ). Không có gì được chép vào thư mục game."
       },
       {
         "injection": "PlayerHealthBar._pawn Reflection (jotun_resolve.lua)",
@@ -1930,7 +2851,34 @@
             "effect": "100 damage (was 55)",
             "effect_vi": "100 sát thương (gốc là 55)"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/323580",
+        "gameBuild": "Unity Mono (Cheat Engine Lua script, no installer)",
+        "gameBuild_vi": "Unity Mono (script Lua cho Cheat Engine, không có trình cài)",
+        "tested": "No test result is recorded in the README or the project test log for this script.",
+        "tested_vi": "README và nhật ký thử của dự án không ghi kết quả kiểm thử cho script này.",
+        "warnings": [
+          "Needs Cheat Engine. The cheat table holds heap addresses that go stale between sessions, so run the script again after any restart.",
+          "Single-player use only."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Bảng cheat giữ địa chỉ vùng nhớ sẽ hết hiệu lực giữa các phiên, nên hãy chạy lại script sau mỗi lần khởi động lại.",
+          "Chỉ dùng khi chơi một mình."
+        ],
+        "install": [
+          "Install Cheat Engine, then start Jotun and get in-game.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to Jotun.exe.",
+          "Choose File > Execute Script and open jotun_resolve.lua. One run resolves every address and applies the whole setup.",
+          "Jotun.CT can also be loaded for the table entries, but the script is the part that lasts."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, rồi mở Jotun và vào game.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào Jotun.exe.",
+          "Chọn File > Execute Script và mở jotun_resolve.lua. Một lần chạy sẽ tìm mọi địa chỉ và áp dụng toàn bộ thiết lập.",
+          "Cũng có thể nạp Jotun.CT để lấy các mục bảng, nhưng phần bền vững là script."
+        ],
+        "uninstall": "There is no installer and nothing is copied into the game folder. Uncheck the activation entry (or close Cheat Engine) to stop.",
+        "uninstall_vi": "Không có trình cài và không có gì được chép vào thư mục game. Bỏ chọn mục kích hoạt (hoặc đóng Cheat Engine) để dừng."
       },
       {
         "injection": "Guarded VTable Health-Write Hook (Redacted.CT)",
@@ -1986,7 +2934,36 @@
             "effect": "Monitors active currency balances",
             "effect_vi": "Theo dõi số dư các loại tiền đang dùng"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/2229940",
+        "gameBuild": "Unreal Engine 4, Redacted-Win64-Shipping.exe; table 1.3.0-dev1 (1.2.1 is the last fully gameplay-verified release)",
+        "gameBuild_vi": "Unreal Engine 4, Redacted-Win64-Shipping.exe; bảng 1.3.0-dev1 (1.2.1 là bản cuối được kiểm chứng đầy đủ khi chơi)",
+        "tested": "README: version 1.2.1 is the last fully gameplay-verified release; the table is now 1.3.0-dev1. No Damage and the 100x collected-item multiplier are verified hooks. One-Hit Kill is experimental and off by default, because the broad filter was found to block room progression. The currency group is read-only and still in development; the multiplier does not multiply the spendable wallet balance.",
+        "tested_vi": "README: bản 1.2.1 là bản cuối cùng được kiểm chứng đầy đủ khi chơi; bảng hiện là 1.3.0-dev1. No Damage và hệ số nhân vật phẩm thu thập x100 là các hook đã kiểm chứng. Hạ gục một đòn là thử nghiệm và mặc định tắt vì bộ lọc rộng đã làm chặn việc qua phòng. Nhóm tiền tệ chỉ đọc và vẫn đang phát triển; hệ số nhân không nhân số dư ví có thể tiêu.",
+        "warnings": [
+          "Needs Cheat Engine. Attach to Redacted-Win64-Shipping.exe, not to the small Redacted.exe launcher.",
+          "Repeat the steps every time the game or Cheat Engine restarts: process IDs and addresses are not stored in the table.",
+          "A game update may change module offsets for this verified build."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Hãy gắn vào Redacted-Win64-Shipping.exe, không gắn vào Redacted.exe nhỏ (trình khởi chạy).",
+          "Lặp lại các bước mỗi khi game hoặc Cheat Engine khởi động lại: ID tiến trình và địa chỉ không được lưu trong bảng.",
+          "Bản cập nhật game có thể làm đổi các offset module của bản đã kiểm chứng này."
+        ],
+        "install": [
+          "Install Cheat Engine, start REDACTED and enter the playable game world.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to Redacted-Win64-Shipping.exe (not Redacted.exe).",
+          "Load Redacted.CT and tick \"REDACTED Trainer - Activate\".",
+          "Leave No Damage Enabled, One-Hit Kill Disabled and Collected Item Multiplier at 100."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, mở REDACTED và vào thế giới chơi được.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào Redacted-Win64-Shipping.exe (không phải Redacted.exe).",
+          "Nạp Redacted.CT và đánh dấu \"REDACTED Trainer - Activate\".",
+          "Để No Damage là Enabled, One-Hit Kill là Disabled và Collected Item Multiplier là 100."
+        ],
+        "uninstall": "There is no installer and nothing is copied into the game folder. Uncheck the activation entry (or close Cheat Engine) to stop.",
+        "uninstall_vi": "Không có trình cài và không có gì được chép vào thư mục game. Bỏ chọn mục kích hoạt (hoặc đóng Cheat Engine) để dừng."
       },
       {
         "injection": "Persistent Mono Root Keeper (RiverCityGirls.CT)",
@@ -2058,7 +3035,32 @@
             "effect": "Caps all 4 character profile attributes",
             "effect_vi": "Tối đa cả 4 thuộc tính hồ sơ nhân vật"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/1049320",
+        "gameBuild": "64-bit Unity Mono build of RiverCityGirls.exe (Cheat Engine table, no installer)",
+        "gameBuild_vi": "Bản Unity Mono 64-bit của RiverCityGirls.exe (bảng Cheat Engine, không có trình cài)",
+        "tested": "No test result is recorded in the README or the project test log for this table. The README describes that it resolves classes and methods each time it is activated and restores the original method bytes when unchecked.",
+        "tested_vi": "README và nhật ký thử của dự án không ghi kết quả kiểm thử cho bảng này. README mô tả rằng bảng tìm lại lớp và phương thức mỗi lần kích hoạt và khôi phục byte phương thức gốc khi bỏ chọn.",
+        "warnings": [
+          "Needs Cheat Engine. The same table can be reused after restarting the game and Cheat Engine.",
+          "Ordinary inventory items are deliberately not duplicated (the game keeps them in a small slot list)."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Có thể dùng lại cùng một bảng sau khi khởi động lại game và Cheat Engine.",
+          "Vật phẩm trong túi thường cố ý không được nhân bản (game giữ chúng trong một danh sách ô nhỏ)."
+        ],
+        "install": [
+          "Install Cheat Engine, then start River City Girls and enter the game world.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to RiverCityGirls.exe.",
+          "Load RiverCityGirls.CT and tick \"River City Girls Trainer - Activate\"."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, rồi mở River City Girls và vào thế giới game.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào RiverCityGirls.exe.",
+          "Nạp RiverCityGirls.CT và đánh dấu \"River City Girls Trainer - Activate\"."
+        ],
+        "uninstall": "Untick the activation entry: it stops the timer, restores the original method bytes and the character-stat bonuses. Nothing is copied into the game folder.",
+        "uninstall_vi": "Bỏ chọn mục kích hoạt: nó dừng bộ đếm giờ, khôi phục byte phương thức gốc và các chỉ số nhân vật. Không có gì được chép vào thư mục game."
       },
       {
         "injection": "Static Module-Anchored Pointer Path (ScourgeBringer.CT)",
@@ -2122,7 +3124,32 @@
             "effect": "Uncapped stack injection (+5% per stack)",
             "effect_vi": "Chèn chồng buff không giới hạn (+5% mỗi chồng)"
           }
-        ]
+        ],
+        "steamUrl": "https://store.steampowered.com/app/1037020",
+        "gameBuild": "Native AOT build of ScourgeBringer.exe (Cheat Engine table, no installer)",
+        "gameBuild_vi": "Bản Native AOT của ScourgeBringer.exe (bảng Cheat Engine, không có trình cài)",
+        "tested": "README: the pointer path was verified across a restart (different process ID and heap addresses, same correct values). Buff stacks have no observed cap. Skill points persist between runs; buffs reset every run.",
+        "tested_vi": "README: đường dẫn con trỏ đã được kiểm chứng qua một lần khởi động lại (ID tiến trình và địa chỉ vùng nhớ khác, nhưng giá trị vẫn đúng). Số lớp buff chưa thấy giới hạn. Điểm kỹ năng được giữ giữa các ván; buff đặt lại mỗi ván.",
+        "warnings": [
+          "Needs Cheat Engine. Values change the live player object only; HP resets to the new run's values when a run starts.",
+          "Skill points are meta-progression and persist."
+        ],
+        "warnings_vi": [
+          "Cần Cheat Engine. Giá trị chỉ đổi đối tượng người chơi đang chạy; máu đặt lại theo ván mới khi bắt đầu ván.",
+          "Điểm kỹ năng là tiến trình meta và được giữ lại."
+        ],
+        "install": [
+          "Install Cheat Engine, then start ScourgeBringer.",
+          "Download and extract the ZIP. Open Cheat Engine and attach it to ScourgeBringer.exe.",
+          "Choose File > Load and open ScourgeBringer.CT. Every value resolves at once: no scanning, no script."
+        ],
+        "install_vi": [
+          "Cài Cheat Engine, rồi mở ScourgeBringer.",
+          "Tải và giải nén tệp ZIP. Mở Cheat Engine và gắn vào ScourgeBringer.exe.",
+          "Chọn File > Load và mở ScourgeBringer.CT. Mọi giá trị được tìm ngay: không cần quét, không cần script."
+        ],
+        "uninstall": "Nothing is installed: close Cheat Engine. Nothing is copied into the game folder.",
+        "uninstall_vi": "Không có gì được cài: chỉ cần đóng Cheat Engine. Không có gì được chép vào thư mục game."
       },
       {
         "injection": "Chrome DevTools Protocol (CDP) WebSocket Injector",
@@ -2188,7 +3215,37 @@
             "effect": "Instant room win",
             "effect_vi": "Thắng phòng ngay lập tức"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/2738490",
+        "gameBuild": "Construct 3 game in a WebView2 shell (SolCesto.exe); Epic Online Services DLL present",
+        "gameBuild_vi": "Game Construct 3 trong vỏ WebView2 (SolCesto.exe); có DLL Epic Online Services",
+        "tested": "README: the trainer works through the Chrome DevTools Protocol, because Cheat Engine finds nothing useful in SolCesto.exe. It re-asserts your loadout every second. The README says all 85 meta-progression unlocks (star upgrades, 7 characters, 10 talents) are already written into the game's own save.",
+        "tested_vi": "README: trainer hoạt động qua Chrome DevTools Protocol vì Cheat Engine không tìm được gì hữu ích trong SolCesto.exe. Nó áp dụng lại thiết lập của bạn mỗi giây. README ghi rằng cả 85 mục mở khóa meta (nâng cấp sao, 7 nhân vật, 10 thiên phú) đã được ghi sẵn vào bản lưu của game.",
+        "warnings": [
+          "Needs Python 3.10 or newer (no pip packages). Leave the console window open while you play: closing it stops the trainer.",
+          "PlaySolCesto.bat starts the game with a debug port (9222) for that launch only. If the game already runs with the port open, use StartTrainer.bat.",
+          "The README says not to write the \"actions\" variable: it never fires the door check and can wipe real progress."
+        ],
+        "warnings_vi": [
+          "Cần Python 3.10 trở lên (không cần gói pip). Hãy để cửa sổ console mở khi chơi: đóng nó là trainer dừng.",
+          "PlaySolCesto.bat mở game với một cổng gỡ lỗi (9222) chỉ cho lần chạy đó. Nếu game đang chạy sẵn với cổng đã mở, hãy dùng StartTrainer.bat.",
+          "README dặn không ghi biến \"actions\": nó không kích hoạt kiểm tra cửa và có thể xóa tiến trình thật."
+        ],
+        "install": [
+          "Install Python 3.10 or newer. Download and extract the ZIP anywhere.",
+          "Double-click PlaySolCesto.bat. It starts the game with the debug port, waits for it, then runs the trainer.",
+          "Leave the console window open while you play. If the game is already running with the port open, use StartTrainer.bat instead.",
+          "Edit the loadout at the top of solcesto_trainer.py if you want other values."
+        ],
+        "install_vi": [
+          "Cài Python 3.10 trở lên. Tải và giải nén tệp ZIP ở bất kỳ đâu.",
+          "Nhấp đúp PlaySolCesto.bat. Nó mở game cùng cổng gỡ lỗi, chờ cổng sẵn sàng rồi chạy trainer.",
+          "Để cửa sổ console mở trong khi chơi. Nếu game đã chạy sẵn với cổng mở, hãy dùng StartTrainer.bat.",
+          "Sửa thiết lập ở đầu solcesto_trainer.py nếu muốn giá trị khác."
+        ],
+        "uninstall": "Close the console window: the trainer stops. No game file is changed. meta_backup.json is a safety copy of the meta-progression save arrays.",
+        "uninstall_vi": "Đóng cửa sổ console: trainer dừng. Không tệp game nào bị đổi. meta_backup.json là bản sao an toàn của các mảng lưu tiến trình meta."
       },
       {
         "injection": "BepInEx 5.4.23 + HarmonyX (winhttp.dll)",
@@ -2305,6 +3362,22 @@
             "effect": "Force Save via Game SaveSystem",
             "effect_vi": "Lưu game cưỡng bức qua SaveSystem của game"
           }
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/468670",
+        "gameBuild": "SpeedBrawl.exe file version 2019.4.16.14703470 (Unity 2019.4.16 Mono, x64); the installer checks the build",
+        "gameBuild_vi": "SpeedBrawl.exe phiên bản 2019.4.16.14703470 (Unity 2019.4.16 Mono, x64); trình cài kiểm tra bản game",
+        "tested": "Test notes: loaded in the real game through the Epic Games Launcher, all 5 Harmony patches applied with no exceptions, overlay stable on the title screen. Live checks: Add Coins (105 to 100,105) and Infinite Coins (to 9,999,999) with the HUD updating, and Insert menu. The other features have no recorded live result.",
+        "tested_vi": "Ghi chú thử: đã chạy trong game thật qua Epic Games Launcher, cả 5 bản vá Harmony được áp dụng không lỗi, lớp hiển thị ổn định ở màn hình tiêu đề. Kiểm tra trực tiếp: Cộng xu (105 lên 100.105) và Xu vô hạn (lên 9.999.999) với HUD cập nhật, và menu Insert. Các tính năng khác không có kết quả kiểm tra trực tiếp được ghi lại.",
+        "warnings": [
+          "Offline / single-player only. The plugin tries to disable its patches in an online party, but that is a best-effort guard.",
+          "God Mode, Infinite Coins and Unlimited Items can change your save: back up %USERPROFILE%\\AppData\\LocalLow\\Double Stallion\\SpeedBrawl\\ first.",
+          "The installer sets ignore_disable_switch in doorstop_config.ini so the loader works when the Epic launcher starts the game (a launcher compatibility setting, not an anti-cheat bypass)."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng offline, chơi một mình. Plugin cố tắt các bản vá khi ở trong nhóm online, nhưng đây chỉ là biện pháp cố gắng hết sức.",
+          "Bất tử, Xu vô hạn và Vật phẩm vô hạn có thể làm đổi bản lưu: hãy sao lưu %USERPROFILE%\\AppData\\LocalLow\\Double Stallion\\SpeedBrawl\\ trước.",
+          "Trình cài đặt ignore_disable_switch trong doorstop_config.ini để bộ nạp hoạt động khi Epic launcher mở game (một thiết lập tương thích launcher, không phải vượt anti-cheat)."
         ]
       },
       {
@@ -2404,7 +3477,25 @@
             "effect": "Unlock All Commanders & Codex Entries (UnlockableDatabase)",
             "effect_vi": "Mở khóa toàn bộ Chỉ Huy & mục Bách khoa trong cơ sở dữ liệu"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/3093400",
+        "gameBuild": "Unity 2022.3.62f2 Mono x64 (Knightica.exe SHA-256 4266A9BC...EC6D)",
+        "gameBuild_vi": "Unity 2022.3.62f2 Mono x64 (Knightica.exe SHA-256 4266A9BC...EC6D)",
+        "tested": "Test notes: all 21 trainer hooks and 8 Vietnamese hooks patched with no error; the self-test report is PASS_READY_FOR_HUMAN (combat, economy, board, speed and map checks passed). Screenshots confirmed the overlay and the Vietnamese letters at the same time.",
+        "tested_vi": "Ghi chú thử: cả 21 hook của trainer và 8 hook Việt hóa được vá không lỗi; báo cáo tự kiểm thử là PASS_READY_FOR_HUMAN (đạt các mục chiến đấu, kinh tế, bàn cờ, tốc độ và bản đồ). Ảnh chụp xác nhận lớp hiển thị và chữ Việt hiện cùng lúc.",
+        "warnings": [
+          "Uses the New Input System. Works next to the Vietnamese pack: both share BepInEx 5.4.23.3."
+        ],
+        "warnings_vi": [
+          "Dùng Input System mới. Chạy cùng bản Việt hóa: cả hai dùng chung BepInEx 5.4.23.3."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Knightica-Vietnamese-v1.zip",
+          "summary": "BepInEx plugin that adds Tiếng Việt to the game's own language list: all 1,816 strings (UI, Commanders, Troops, Items, Spells, World and Codex) with a Noto Sans SDF font set (134 accented characters). In Settings > Language choose Tiếng Việt. No game file is modified. Self-test passed (8 of 8 hooks, 6 of 6 tables loaded, 0 missing glyphs) and a screenshot confirmed the letters. Epic build; works with the trainer.",
+          "summary_vi": "Plugin BepInEx thêm Tiếng Việt vào danh sách ngôn ngữ của chính game: đủ 1.816 chuỗi (giao diện, Chỉ Huy, Binh Chủng, Vật Phẩm, Phép Thuật, Thế Giới và Bách Khoa) kèm bộ font Noto Sans SDF (134 ký tự có dấu). Trong Settings > Language hãy chọn Tiếng Việt. Không sửa file game nào. Tự kiểm thử đạt (8/8 hook, 6/6 bảng được nạp, 0 ký tự thiếu) và ảnh chụp xác nhận chữ hiển thị đúng. Bản Epic; dùng chung được với trainer."
+        }
       },
       {
         "id": "mark-of-the-deep",
@@ -2509,7 +3600,27 @@
             "effect": "Hide / show the trainer panel",
             "effect_vi": "Ẩn / hiện bảng trainer"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/1933370",
+        "gameBuild": "Epic build 2.3.6 (Unreal Engine 5.6.1, unencrypted paks), UE4SS 4.0.0",
+        "gameBuild_vi": "Bản Epic 2.3.6 (Unreal Engine 5.6.1, file pak không mã hóa), UE4SS 4.0.0",
+        "tested": "Test notes: seen live in the game: F1 god mode, F2 add gold, F3 unlimited money and items (including a simulated shop spend), F4 jump, F5 speed x2, F6 full map (all 21 areas), F7 infinite SP, F8 full heal, F9 unlock abilities, firearms and trinkets, F10 kill nearby enemies (a BrokenGolem went from HP 192 to 0), F11 panel. Not tested: starting from the Epic launcher itself.",
+        "tested_vi": "Ghi chú thử: đã thấy trực tiếp trong game: F1 bất tử, F2 cộng vàng, F3 tiền và vật phẩm vô hạn (gồm cả một lần tiêu tiền cửa hàng giả lập), F4 nhảy, F5 tốc độ x2, F6 toàn bản đồ (cả 21 khu), F7 SP vô hạn, F8 hồi đầy máu, F9 mở khóa kỹ năng, súng và trang sức, F10 giết kẻ địch gần (một BrokenGolem từ 192 máu xuống 0), F11 bảng. Chưa thử: khởi động từ chính Epic launcher.",
+        "warnings": [
+          "Single-player only. F9 (unlock abilities, firearms, trinkets) is saved by the game.",
+          "Antivirus may flag the UE4SS loader DLL."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng khi chơi một mình. F9 (mở khóa kỹ năng, súng, trang sức) được game lưu lại.",
+          "Phần mềm diệt virus có thể báo DLL bộ nạp UE4SS."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/MarkOfTheDeep-Vietnamese-v1.zip",
+          "summary": "Replaces the game's English text table with Vietnamese: all 3,221 strings (menus, dialogue, journals, quests, items), plus the Cardo font with 64 added Vietnamese letters. No UE4SS and no game file is edited. Keep Options > Gameplay > Language on English: the pack replaces the English text. The language dropdown still reads English. Tested with game 2.3.6, started directly from the shipping exe; start from the Epic launcher and NPC dialogue text are not tested. After a game update run Install.bat again.",
+          "summary_vi": "Thay bảng chữ tiếng Anh của game bằng bản dịch Việt: đủ 3.221 chuỗi (menu, hội thoại, nhật ký, nhiệm vụ, vật phẩm), cùng font Cardo được thêm 64 chữ cái tiếng Việt. Không cần UE4SS, không sửa file game nào. Hãy để Options > Gameplay > Language là English: gói thay chữ tiếng Anh bằng tiếng Việt. Ô chọn ngôn ngữ vẫn hiện English. Đã thử với game 2.3.6, chạy thẳng từ exe shipping; chưa thử khi mở từ Epic launcher và chữ hội thoại NPC. Sau khi game cập nhật hãy chạy lại Install.bat."
+        }
       },
       {
         "id": "rogue-legacy",
@@ -2606,7 +3717,25 @@
             "effect": "Toggle Unlock All Rune Abilities (5x stacks)",
             "effect_vi": "Bật/tắt mở khóa toàn bộ năng lực Cổ Ngữ (x5 cộng dồn)"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/241600",
+        "gameBuild": "v1.4.1e (.NET Framework 4.0 x86, FNA 22.3.0.0)",
+        "gameBuild_vi": "v1.4.1e (.NET Framework 4.0 x86, FNA 22.3.0.0)",
+        "tested": "Test notes: all 13 Harmony hooks OK; the live self-test report is PASS_READY_FOR_HUMAN (combat, economy, movement and map checks passed), clean exit, and a screenshot showed the overlay and the Vietnamese title screen together.",
+        "tested_vi": "Ghi chú thử: cả 13 hook Harmony đều OK; báo cáo tự kiểm thử trực tiếp là PASS_READY_FOR_HUMAN (đạt các mục chiến đấu, kinh tế, di chuyển và bản đồ), thoát sạch, và ảnh chụp cho thấy lớp hiển thị cùng màn hình tiêu đề tiếng Việt.",
+        "warnings": [
+          "32-bit (x86) game. Works next to the Vietnamese pack: both share the RLModLoader."
+        ],
+        "warnings_vi": [
+          "Game 32-bit (x86). Chạy cùng bản Việt hóa: cả hai dùng chung RLModLoader."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/RogueLegacy-Vietnamese-v1.zip",
+          "summary": "AppDomainManager + HarmonyX plugin that adds Tiếng Việt to Options > Language (on by default after install): all 1,619 LocStrings strings, drawn with 4 FNA Noto Sans fonts built at run time (134 accented characters, 0 missing). No game file is modified. Epic build v1.4.1e (32-bit). Works with the trainer: both share the RLModLoader.",
+          "summary_vi": "Plugin AppDomainManager + HarmonyX thêm Tiếng Việt vào Options > Language (bật sẵn sau khi cài): đủ 1.619 chuỗi LocStrings, vẽ bằng 4 font FNA Noto Sans dựng lúc chạy (134 ký tự có dấu, 0 ký tự thiếu). Không sửa file game nào. Bản Epic v1.4.1e (32-bit). Dùng chung được với trainer: cả hai dùng chung RLModLoader."
+        }
       },
       {
         "id": "wonder-boy-dragons-trap",
@@ -2698,7 +3827,25 @@
             "effect": "One-Hit Kill (experimental, not confirmed in play)",
             "effect_vi": "Hạ gục 1 đòn (thử nghiệm, chưa xác nhận khi chơi)"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/543260",
+        "gameBuild": "Epic build 1.03g (wb.exe, DX11); the trainer disables itself on any other exe build",
+        "gameBuild_vi": "Bản Epic 1.03g (wb.exe, DX11); trainer tự tắt với bản exe khác",
+        "tested": "Test notes: seen live: F10 menu, F3 god mode against monster hits (hazards not confirmed), F4 add gold, F5 unlimited gold and items (shop buys left gold at 999,999), F6 unlimited jump (all six forms), F7 speed x2. F11 (reveal locations) and F12 (get all 6 stones) changed the save data, but the on-screen effect was not seen. One-hit kill (menu only) is experimental and not confirmed: no hit on a monster was achieved in the test. A TimeScale feature was removed because it did not work.",
+        "tested_vi": "Ghi chú thử: đã thấy trực tiếp: menu F10, F3 bất tử trước đòn của quái (bẫy / hazard chưa xác nhận), F4 cộng vàng, F5 vàng và vật phẩm vô hạn (mua đồ ở cửa hàng vẫn còn 999.999 vàng), F6 nhảy không giới hạn (cả sáu dạng), F7 tốc độ x2. F11 (hiện các địa điểm) và F12 (nhận cả 6 viên đá) có đổi dữ liệu lưu nhưng chưa thấy hiệu ứng trên màn hình. Hạ gục một đòn (chỉ trong menu) là thử nghiệm và chưa xác nhận: lúc thử chưa đánh trúng được con quái nào. Tính năng TimeScale đã bị bỏ vì không hoạt động.",
+        "warnings": [
+          "Single-player only. It edits the running game's memory and changes no game file. Antivirus may flag the winmm.dll proxy."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng khi chơi một mình. Nó sửa bộ nhớ của game đang chạy và không đổi tệp game nào. Phần mềm diệt virus có thể báo bản proxy winmm.dll."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/WonderBoyDT-Vietnamese-v1.zip",
+          "summary": "Replaces the game's Swedish language file with a Vietnamese translation of 514 strings (menus, dialogue, items, passwords), plus two Dragon Viet Sans fonts with the missing Vietnamese letters. Pick tiếng việt in Options → Language. wb.exe is not edited.",
+          "summary_vi": "Gói Việt hóa thay tệp ngôn ngữ Thụy Điển của game bằng bản dịch Việt: 514 chuỗi (menu, hội thoại, vật phẩm, mật khẩu), kèm hai font Dragon Viet Sans có đủ dấu tiếng Việt. Chọn tiếng việt trong Tùy chọn → Ngôn ngữ. Không sửa wb.exe."
+        }
       },
       {
         "id": "neon-abyss",
@@ -2792,7 +3939,27 @@
             "effect": "One-Hit Kill (hits on monsters deal 99999; bosses have scripted phases)",
             "effect_vi": "Hạ gục 1 đòn (đòn đánh vào quái gây 99999; boss có các pha theo kịch bản)"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/788100",
+        "gameBuild": "Epic build (Unity 2018.4 Mono)",
+        "gameBuild_vi": "Bản Epic (Unity 2018.4 Mono)",
+        "tested": "Test notes: tested live only in a scratch copy with a test-only launcher-check skip (not shipped). God mode was shown against contact hits only, not bullets, traps or a real shop purchase.",
+        "tested_vi": "Ghi chú thử: chỉ thử trực tiếp trong một bản sao thử nghiệm với bước bỏ qua kiểm tra launcher chỉ để thử (không đóng gói). Bất tử mới thấy với đòn va chạm, chưa thấy với đạn, bẫy hay một lần mua đồ thật.",
+        "warnings": [
+          "Start the game through the Epic Games Launcher: it quits otherwise. Achievements are switched off while any feature is on.",
+          "The trainer and the Vietnamese pack share one BepInEx core: install either alone or both, in any order."
+        ],
+        "warnings_vi": [
+          "Hãy mở game qua Epic Games Launcher: nếu không game sẽ thoát. Thành tựu bị tắt khi có tính năng nào đang bật.",
+          "Trainer và bản Việt hóa dùng chung một lõi BepInEx: cài riêng hoặc cả hai, theo thứ tự nào cũng được."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/NeonAbyss-Vietnamese-v1.zip",
+          "summary": "Adds TIẾNG VIỆT to the game's language menu: 2,631 translated terms (menus, dialogue, items, descriptions), with one Vietnamese font built at run time from the LiberationSans that ships with the game. Pick TIẾNG VIỆT in Options → Language. No game file is edited; it shares the BepInEx core with the trainer, so install either alone or both. Start the game through the Epic Games Launcher.",
+          "summary_vi": "Gói Việt hóa thêm mục TIẾNG VIỆT vào menu ngôn ngữ của game: 2.631 mục dịch (menu, hội thoại, vật phẩm, mô tả), dùng một font Việt tạo lúc game chạy từ LiberationSans có sẵn trong game. Chọn TIẾNG VIỆT trong Options → Language. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được. Hãy mở game bằng Epic Games Launcher."
+        }
       },
       {
         "id": "cris-tales",
@@ -2896,7 +4063,25 @@
             "effect": "Menu buttons: Full Heal Party, Instant Win Battle, 1x/2x/5x Rewards, +10 Owned Items; F10 (in VI Pack) toggles Tiếng Việt <-> English live",
             "effect_vi": "Nút menu: Hồi đầy đội, Thắng trận ngay, Nhân EXP/Vàng 1x/2x/5x, +10 Vật phẩm đang có; F10 (Gói Việt hóa) đổi nhanh Tiếng Việt <-> English"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/1079830",
+        "gameBuild": "Unity 2019.4.9f1 Mono x64 (Cristales.exe)",
+        "gameBuild_vi": "Unity 2019.4.9f1 Mono x64 (Cristales.exe)",
+        "tested": "Test log: live coexistence run in the game folder: trainer_selftest_report.json PASS_READY_FOR_HUMAN, 22 of 22 hooks OK, live InventoryManager change 0 to 10 to 0, plus a Vietnamese self-test. A sandbox install / uninstall round trip left 0 leftovers.",
+        "tested_vi": "Nhật ký thử: lần chạy cùng lúc trong thư mục game: trainer_selftest_report.json là PASS_READY_FOR_HUMAN, 22 trên 22 hook OK, InventoryManager thay đổi trực tiếp 0 lên 10 rồi về 0, kèm tự kiểm thử tiếng Việt. Vòng cài / gỡ trong môi trường thử không để lại tệp thừa nào.",
+        "warnings": [
+          "The game has no jump button, so F5 is a move speed. Works next to the Vietnamese pack: both share BepInEx 5.4.23.3."
+        ],
+        "warnings_vi": [
+          "Game không có nút nhảy nên F5 là tốc độ di chuyển. Chạy cùng bản Việt hóa: cả hai dùng chung BepInEx 5.4.23.3."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/CrisTales-Vietnamese-v1.zip",
+          "summary": "BepInEx 5 + HarmonyX plugin translating all 13,000 Articy strings (9,951 unique English texts) and 5 cinematic SRT subtitles with 4 runtime Noto Sans SDF fonts (229 glyphs), active by default with live F10 Tiếng Việt ↔ English toggle. Zero game files modified; coexists with the trainer.",
+          "summary_vi": "Plugin BepInEx 5 + HarmonyX dịch đầy đủ 13.000 chuỗi Articy (9.951 câu tiếng Anh gốc) cùng toàn bộ 5 phụ đề phim SRT sang Tiếng Việt, tự dựng 4 font Noto Sans SDF 229 ký tự lúc chạy, bật mặc định khi vào game và nhấn F10 để chuyển nhanh Tiếng Việt ↔ English. Không sửa file game gốc và chạy song song cùng Trainer."
+        }
       },
       {
         "id": "enter-the-gungeon",
@@ -2994,7 +4179,27 @@
             "effect": "Add 100 Hegemony Credits per press (saved permanently in your save file)",
             "effect_vi": "Cộng 100 Hegemony Credits mỗi lần nhấn (được lưu vĩnh viễn vào file save)"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/311690",
+        "gameBuild": "Epic build 2.1.9 (Unity 2017.4 Mono)",
+        "gameBuild_vi": "Bản Epic 2.1.9 (Unity 2017.4 Mono)",
+        "tested": "Not tested: co-op, contact damage and traps with God on, boss one-hit kill, pit respawn, using a blank, chest / lock with F3 keys, a real shop purchase, starting from the Epic launcher, and an install on a PC with a real Epic manifest.",
+        "tested_vi": "Chưa thử: co-op, sát thương va chạm và bẫy khi bật bất tử, hạ gục trùm bằng một đòn, hồi sinh khi rơi hố, dùng blank, rương / khóa với phím F3, một lần mua đồ thật, khởi động từ Epic launcher, và cài trên máy có manifest Epic thật.",
+        "warnings": [
+          "God mode was shown against enemy bullets only; contact hits and traps are not tested.",
+          "F10 adds Hegemony Credits and they stay in the save."
+        ],
+        "warnings_vi": [
+          "Bất tử mới thấy với đạn của kẻ địch; va chạm và bẫy chưa thử.",
+          "F10 cộng Hegemony Credits và chúng nằm lại trong bản lưu."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/EnterTheGungeon-Vietnamese-v1.zip",
+          "summary": "Adds TIẾNG VIỆT to Options → Gameplay → Language: 5,920 translated texts (menus, items, enemies, synergies, dialogue), with one Noto Sans font baked into a bitmap atlas. No Epic app is needed to start the game. No game file is edited; it shares the BepInEx core with the trainer, so install either alone or both.",
+          "summary_vi": "Gói Việt hóa thêm mục TIẾNG VIỆT vào Options → Gameplay → Language: 5.920 đoạn dịch (menu, vật phẩm, kẻ địch, synergy, hội thoại), dùng một font Noto Sans dựng sẵn thành ảnh bitmap. Không cần mở app Epic để chạy game. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được."
+        }
       },
       {
         "id": "20xx",
@@ -3072,7 +4277,27 @@
             "effect": "Menu language: Tiếng Việt / English",
             "effect_vi": "Ngôn ngữ của menu: Tiếng Việt / English"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/322110",
+        "gameBuild": "Epic build 1.42.13 (custom C++ engine, 32-bit, D3D9)",
+        "gameBuild_vi": "Bản Epic 1.42.13 (engine C++ riêng, 32-bit, D3D9)",
+        "tested": "Limits: God Mode against instant kills, pits and bosses; score upload with the trainer on; speed x2 with conveyors and boss rooms; F4 in 2-player; the Steam build; and the real-folder uninstall of the final DLL are not tested.",
+        "tested_vi": "Giới hạn: chưa thử Bất tử với đòn chết tức thì, hố và trùm; việc tải điểm lên khi bật trainer; tốc độ x2 với băng chuyền và phòng trùm; F4 khi chơi 2 người; bản Steam; và việc gỡ DLL cuối cùng trong thư mục game thật.",
+        "warnings": [
+          "Online score upload is not blocked. A TRAINER ON banner shows while a feature is on: do not submit scores from that run.",
+          "The installer checks the exe hash only and the uninstaller removes only its own files."
+        ],
+        "warnings_vi": [
+          "Việc tải điểm lên mạng không bị chặn. Biểu ngữ TRAINER ON hiện khi có tính năng đang bật: đừng gửi điểm từ ván đó.",
+          "Trình cài chỉ kiểm tra mã băm của exe và trình gỡ chỉ xóa các tệp của chính nó."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/20XX-Vietnamese-v1.zip",
+          "summary": "Replaces the game's Italian language with Tiếng Việt: 1,894 translated cells in 10 data files, plus 47 font atlases extended with 100 Vietnamese glyphs. Pick Tiếng Việt in Settings > Language (after Português). A backup is kept and Uninstall.bat restores the files by hash; Epic Verify also brings Italian back. Not seen in game: pickup text, shop, boss intro. Works together with the trainer.",
+          "summary_vi": "Gói Việt hóa thay ngôn ngữ Ý của game bằng tiếng Việt: 1.894 ô dịch trong 10 file dữ liệu, cùng 47 bảng font được thêm 100 ký tự có dấu. Chọn Tiếng Việt trong Settings > Language (sau Português). Có sao lưu và Uninstall.bat khôi phục theo mã băm; Epic Verify cũng trả lại tiếng Ý. Chưa xem trong game: chữ nhặt đồ, cửa hàng, giới thiệu boss. Dùng chung được với trainer."
+        }
       },
       {
         "id": "next-up-hero",
@@ -3185,7 +4410,27 @@
             "effect": "Unlock all 81 items (one press; they stay in the local save)",
             "effect_vi": "Mở khóa cả 81 vật phẩm (nhấn một lần; chúng được giữ lại trong save trên máy)"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/667810",
+        "gameBuild": "Epic build 1.0.5 (Unity 2017.1 Mono); the installer refuses any other build",
+        "gameBuild_vi": "Bản Epic 1.0.5 (Unity 2017.1 Mono); trình cài từ chối bản khác",
+        "tested": "Test log: live-tested in a scratch copy: everything except bosses and real combat hits (the damage methods were called by a test plugin). 24 of 24 sandbox install / uninstall tests passed. God Mode and One-Hit Kill were tested by calling the game's own damage method, not in real fights.",
+        "tested_vi": "Nhật ký thử: đã thử trực tiếp trong bản sao thử nghiệm: mọi thứ trừ trùm và đòn đánh thật (các phương thức sát thương được gọi bằng plugin thử). 24 trên 24 bài thử cài / gỡ trong môi trường thử đều đạt. Bất tử và Hạ gục một đòn được thử bằng cách gọi phương thức sát thương của game, không phải trong trận thật.",
+        "warnings": [
+          "OFFLINE ONLY: it works only in the game's own offline mode (press F12 on the title screen). Online it is off and changes nothing.",
+          "Tokens and items go into the local offline save, which the game may upload when you sign in later: use a save you do not mind about."
+        ],
+        "warnings_vi": [
+          "CHỈ OFFLINE: nó chỉ hoạt động ở chế độ offline của game (bấm F12 ở màn hình tiêu đề). Khi online nó tắt và không đổi gì.",
+          "Token và vật phẩm đi vào bản lưu offline cục bộ, game có thể tải lên khi bạn đăng nhập sau: hãy dùng bản lưu bạn không tiếc."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/NextUpHero-Vietnamese-v1.zip",
+          "summary": "Adds TIẾNG VIỆT as the game's 12th language: 1,436 translated text entries and one font family, Exo 2 (OFL license), for both of the game's text systems. On the title screen go to Options > LANGUAGE and pick TIẾNG VIỆT. No game file is edited; the installer checks the build 1.0.5 hashes; Uninstall.bat resets a saved Vietnamese language to English. Shares the BepInEx core with the trainer. Seen: title, Options, tutorial dialog, HUD, pause menu. Not seen: level-up cards, end screen, shop. The translation is machine-assisted and has not been read by a native speaker.",
+          "summary_vi": "Gói Việt hóa thêm TIẾNG VIỆT làm ngôn ngữ thứ 12 của game: 1.436 mục chữ được dịch, một họ font Exo 2 (giấy phép OFL) cho cả hai hệ chữ của game. Vào Options > LANGUAGE ở màn hình tiêu đề và chọn TIẾNG VIỆT. Không sửa file game nào; trình cài kiểm tra mã băm bản 1.0.5; Uninstall.bat đưa ngôn ngữ đã lưu về English. Dùng chung lõi BepInEx với trainer. Đã xem: tiêu đề, Options, hội thoại hướng dẫn, HUD, menu tạm dừng. Chưa xem: thẻ lên cấp, màn kết thúc, cửa hàng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+        }
       },
       {
         "id": "crashlands",
@@ -3284,7 +4529,29 @@
             "effect": "Teleport. Seen working live (the player moved)",
             "effect_vi": "Dịch chuyển. Đã thấy hoạt động trực tiếp (nhân vật đã di chuyển)"
           }
-        ]
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/391730",
+        "gameBuild": "Epic build v100.0.164.0 (GameMaker YYC, 64-bit); Vietnamese pack made for Crashlands v1.5.139",
+        "gameBuild_vi": "Bản Epic v100.0.164.0 (GameMaker YYC, 64-bit); bản Việt hóa làm cho Crashlands v1.5.139",
+        "tested": "Test notes: seen live in a new game on the tutorial ship: menu, God Mode, add resources, move speed x2, unlock recipes (game message only), teleport. Not tested: heal, unlimited items, no cooldown and reveal map (the tutorial ship has no damage and no usable items).",
+        "tested_vi": "Ghi chú thử: đã thấy trực tiếp trong game mới ở phi thuyền hướng dẫn: menu, Bất tử, thêm tài nguyên, tốc độ x2, mở khóa công thức (mới thấy thông báo của game), dịch chuyển. Chưa thử: hồi máu, vật phẩm vô hạn, không hồi chiêu và hiện bản đồ (phi thuyền hướng dẫn không có sát thương và không có vật phẩm dùng được).",
+        "warnings": [
+          "START THE GAME FROM THE EPIC GAMES LAUNCHER: a direct start of the exe exits at once. All features switch off in Hardcore saves.",
+          "Cheats change your save, and stats or achievements that the game syncs online may be raised: back up %LOCALAPPDATA%\\Crashlands first.",
+          "The trainer is a winmm.dll proxy, so antivirus may flag it."
+        ],
+        "warnings_vi": [
+          "HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER: chạy thẳng file exe thì game thoát ngay. Mọi tính năng tự tắt trong bản lưu Hardcore.",
+          "Gian lận làm đổi bản lưu, và thống kê hoặc thành tựu mà game đồng bộ lên mạng có thể bị tăng: hãy sao lưu %LOCALAPPDATA%\\Crashlands trước.",
+          "Trainer là một proxy winmm.dll nên phần mềm diệt virus có thể báo nó."
+        ],
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Crashlands-Vietnamese-v1.zip",
+          "summary": "Puts Tiếng Việt in the place of the game's Chinese (zh-CN) language: about 8,830 text units (86,000 words: menus, items, creatures, quests and all story dialogue) in 5 json files. Crashlands.exe and data.win are not changed, and Chinese is gone while the pack is installed. In the game open Settings > Interface > Language and press Right once to reach Tiếng Việt. Seen live (on a copy): main menu, settings, mode and difficulty screens, intro captions, about 40 opening dialogue lines, pause menu, character, quest and map panels. Not seen: item and creature tooltips, crafting, shops, bosses, later quests, sandbox and creative modes. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer.",
+          "summary_vi": "Gói Việt hóa đặt tiếng Việt vào chỗ của tiếng Trung (zh-CN) trong game: khoảng 8.830 đoạn chữ (86.000 từ: menu, vật phẩm, sinh vật, nhiệm vụ và toàn bộ hội thoại cốt truyện) trong 5 tệp json. Không sửa Crashlands.exe và data.win; khi đã cài, tiếng Trung sẽ không còn. Trong game vào Settings > Interface > Language rồi bấm mũi tên phải một lần để tới Tiếng Việt. Đã xem trực tiếp (trên bản sao): menu chính, cài đặt, màn chọn chế độ và độ khó, phụ đề mở đầu, khoảng 40 câu hội thoại đầu game, menu tạm dừng, bảng nhân vật, nhiệm vụ và bản đồ. Chưa xem: mô tả vật phẩm và sinh vật, chế tạo, cửa hàng, boss, nhiệm vụ về sau, chế độ sandbox và creative. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer."
+        }
       }
     ]/* FALLBACK-DATA-END */;
   }
