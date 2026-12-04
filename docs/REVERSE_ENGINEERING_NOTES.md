@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
@@ -114,6 +114,13 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The trainer is a 32-bit `dinput8.dll` proxy that forwards `DirectInput8Create` to `System32`, hooks D3D9 `Present` and `Reset` with MinHook and draws a keyboard-only Dear ImGui menu (F9). It checks the `20XX.exe` SHA-256 and switches itself off on any other build. No game file is edited, and the build uses `zig c++` only (no Visual Studio).
   - God Mode, energy, air jumps and speed work on the player entity (health and energy fields, the Box2D body and the jump velocity). A "TRAINER ON" banner lists the active features because the online score upload could not be blocked cleanly.
   - The Vietnamese pack needs no code. The game keeps every language in one column of its `data\*.bin` tables, so Vietnamese replaces the Italian column (same column count) and the picker name becomes "Tiếng Việt". The Prototype font has no Vietnamese marks, so 100 glyphs, composed from the game's own letters plus marks from a font already in the game folder, were added to all 47 `*_default.font` atlases. The installers check the exe hash and restore the original files by hash.
+
+### 2.13 Unity 2017.1 Mono, Offline Guard & Language Slot (Next Up Hero)
+* **Target Games**: *Next Up Hero* (Epic build 1.0.5, Unity `2017.1.3` Mono x64, TextMeshPro 1.0.55).
+* **Mechanism**:
+  - Stock BepInEx 5.4.23.3 x64 loads two net35 plugins side by side. The installers check `NextUpHero.exe` and `Assembly-CSharp.dll` by SHA-256 and refuse any other build, and share one BepInEx core through `NUH_core_manifest.txt` (added only when missing, removed only with the last plugin).
+  - The trainer (`NuhTrainer.dll`) patches the game's own health, token, dash, speed, camera and damage code with Harmony. It runs only when `PhotonNetwork.offlineMode`, `PlayFabManager.offlineModeActive` and no server are all true, so online it changes nothing. The game has no offline prompt, so the trainer starts the game's own offline connection routine by reflection (F12, or START without an Epic account ID). The game has no jump and no map: F5 keeps the dash meter full, F7 and F8 draw pickup markers and widen the camera.
+  - The Vietnamese plugin (`NuhVietnamese.dll`) adds `Vietnamese` to the I2 `LanguageSource` at run time (11 languages become 12) on the unused `SupportedLanguages.End` slot, with Harmony patches on `TitleScreenUI`. One OFL font family (Exo 2) serves `UnityEngine.UI.Text` (taken from the game's asset bundles) and pre-baked TextMeshPro SDF atlases replace the game's TMP fonts in place.
 
 ---
 

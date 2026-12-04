@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drake Trainer — High-Performance Game Trainers & In-Game Overlays</title>
-  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 33 games by Drake.">
+  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 34 games by Drake.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
         </div>
       </div>
       <div class="nav-links">
-        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">33</span>)</a>
-        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">18</span>)</a>
+        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">34</span>)</a>
+        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">19</span>)</a>
         <a href="#tech" class="nav-link" data-i18n="nav_arch">Architecture</a>
         <a href="https://github.com/drak905/Drake-Trainer/releases" target="_blank" class="nav-link" data-i18n="nav_downloads">Downloads</a>
         <a href="https://github.com/drak905/Drake-Trainer" target="_blank" class="btn-github">
@@ -47,7 +47,7 @@
       </div>
       <h1 class="hero-title" data-i18n-html="hero_title">High-Performance Game Trainers<br><span class="gradient-text">Engineered for Perfection</span></h1>
       <p class="hero-subtitle" data-i18n-html="hero_sub">
-        Preserving <span id="hero-count">33</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
+        Preserving <span id="hero-count">34</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
       </p>
 
       <!-- Search Bar -->
@@ -61,7 +61,7 @@
 
       <!-- Filter Chips -->
       <div class="filter-chips">
-        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">33</span>)</button>
+        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">34</span>)</button>
         <button class="chip" data-filter="Unity">Unity</button>
         <button class="chip" data-filter="Unreal" data-i18n="chip_unreal">Unreal Engine</button>
         <button class="chip" data-filter="Java">Java / LWJGL</button>
@@ -71,7 +71,7 @@
         <button class="chip" data-filter="Native" data-i18n="chip_native">Native AOT / C++</button>
         <button class="chip" data-filter="Construct" data-i18n="chip_construct">Construct 3 / CDP</button>
         <button class="chip" data-filter="Cheat Engine">Cheat Engine</button>
-        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">18</span>)</button>
+        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">19</span>)</button>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title" data-i18n="trans_title">Preserved Vietnamese Localization Packs</h2>
-        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">18</span> complete localization patches built alongside the reverse engineering suite</p>
+        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">19</span> complete localization patches built alongside the reverse engineering suite</p>
       </div>
     </div>
 
@@ -309,6 +309,16 @@
         <h4>20XX</h4>
         <p data-i18n="tr_20xx">Replaces the game's Italian language with Tiếng Việt: 1,894 translated cells in 10 data files, plus 47 font atlases extended with 100 Vietnamese glyphs. Pick Tiếng Việt in Settings > Language (after Português). A backup is kept and Uninstall.bat restores the files by hash; Epic Verify also brings Italian back. Not seen in game: pickup text, shop, boss intro. Works together with the trainer.</p>
         <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/20XX-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
+      </div>
+
+      <div class="trans-card">
+        <div class="trans-header">
+          <span class="trans-badge">Unity 2017</span>
+          <span class="trans-ver">v1.0.0</span>
+        </div>
+        <h4>Next Up Hero</h4>
+        <p data-i18n="tr_nuh">Adds TIẾNG VIỆT as the game's 12th language: 1,436 translated text entries and one font family, Exo 2 (OFL license), for both of the game's text systems. On the title screen go to Options > LANGUAGE and pick TIẾNG VIỆT. No game file is edited; the installer checks the build 1.0.5 hashes; Uninstall.bat resets a saved Vietnamese language to English. Shares the BepInEx core with the trainer. Seen: title, Options, tutorial dialog, HUD, pause menu. Not seen: level-up cards, end screen, shop. The translation is machine-assisted and has not been read by a native speaker.</p>
+        <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/NextUpHero-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
       </div>
     </div>
   </section>

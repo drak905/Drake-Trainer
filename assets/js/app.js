@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 33 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 34 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">33</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">34</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">18</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">19</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -85,6 +85,7 @@
       tr_neon: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào menu ngôn ngữ của game: 2.631 mục dịch (menu, hội thoại, vật phẩm, mô tả), dùng một font Việt tạo lúc game chạy từ LiberationSans có sẵn trong game. Chọn TIẾNG VIỆT trong Options → Language. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được. Hãy mở game bằng Epic Games Launcher.',
       tr_etg: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào Options → Gameplay → Language: 5.920 đoạn dịch (menu, vật phẩm, kẻ địch, synergy, hội thoại), dùng một font Noto Sans dựng sẵn thành ảnh bitmap. Không cần mở app Epic để chạy game. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được.',
       tr_20xx: 'Gói Việt hóa thay ngôn ngữ Ý của game bằng tiếng Việt: 1.894 ô dịch trong 10 file dữ liệu, cùng 47 bảng font được thêm 100 ký tự có dấu. Chọn Tiếng Việt trong Settings > Language (sau Português). Có sao lưu và Uninstall.bat khôi phục theo mã băm; Epic Verify cũng trả lại tiếng Ý. Chưa xem trong game: chữ nhặt đồ, cửa hàng, giới thiệu boss. Dùng chung được với trainer.',
+      tr_nuh: 'Gói Việt hóa thêm TIẾNG VIỆT làm ngôn ngữ thứ 12 của game: 1.436 mục chữ được dịch, một họ font Exo 2 (giấy phép OFL) cho cả hai hệ chữ của game. Vào Options > LANGUAGE ở màn hình tiêu đề và chọn TIẾNG VIỆT. Không sửa file game nào; trình cài kiểm tra mã băm bản 1.0.5; Uninstall.bat đưa ngôn ngữ đã lưu về English. Dùng chung lõi BepInEx với trainer. Đã xem: tiêu đề, Options, hội thoại hướng dẫn, HUD, menu tạm dừng. Chưa xem: thẻ lên cấp, màn kết thúc, cửa hàng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -3069,6 +3070,119 @@
             "key": "F11",
             "effect": "Menu language: Tiếng Việt / English",
             "effect_vi": "Ngôn ngữ của menu: Tiếng Việt / English"
+          }
+        ]
+      },
+      {
+        "id": "next-up-hero",
+        "title": "Next Up Hero",
+        "version": "v1.0.0",
+        "engine": "Unity 2017.1 Mono",
+        "injection": "BepInEx 5.4.23.3 + Harmony (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/next-up-hero.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/NextUpHero-Trainer-v1.zip",
+        "repoFolder": "trainers/34.Next-Up-Hero",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Action",
+          "Roguelike",
+          "Unity",
+          "BepInEx",
+          "Offline Only",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 + Harmony in-game trainer for Next Up Hero (Epic Games build 1.0.5, Unity 2017.1 Mono) with one F-key per feature and a menu on F9, plus a Vietnamese language pack. OFFLINE ONLY: it works only in the game's own offline mode (press F12 on the title screen, or click START when the game has no Epic account ID). Online it is off and changes nothing. The game has no jump and no map, so F5 is an unlimited dash and F7 / F8 are pickup markers and a wide camera. Tokens are the game's money. God Mode and One-Hit Kill were tested by calling the game's own damage method, not in real fights and not against bosses. Tokens and items go into the local offline save, which the game may upload to its server when you sign in later: use a save you do not mind about. No game file is changed; the installer refuses any other game build.",
+        "description_vi": "Trainer BepInEx 5 + Harmony chạy ngay trong game cho Next Up Hero (bản Epic Games 1.0.5, Unity 2017.1 Mono), mỗi tính năng một phím F và menu ở phím F9, kèm gói Việt hóa. CHỈ DÙNG OFFLINE: trainer chỉ hoạt động trong chế độ offline có sẵn của game (bấm F12 ở màn hình tiêu đề, hoặc bấm START khi game không có ID tài khoản Epic). Khi online nó tắt và không đổi gì. Game không có nút nhảy và không có bản đồ, nên F5 là lướt (dash) không giới hạn, F7 / F8 là đánh dấu vật phẩm và camera rộng. Token là tiền của game. Bất tử và Hạ gục 1 đòn mới được thử bằng cách gọi hàm tính sát thương của chính game, chưa thử trong trận đánh thật và chưa thử với boss. Token và vật phẩm được ghi vào save offline trên máy; game có thể tải save này lên máy chủ khi bạn đăng nhập sau này, nên hãy dùng save bạn không tiếc. Không sửa file game nào; trình cài từ chối mọi bản game khác.",
+        "features": [
+          "In-game menu (F9, Shift+F9 VI / EN)",
+          "God Mode (F1)",
+          "Heal (F2)",
+          "Add 1000 Tokens (F3)",
+          "Unlimited Tokens (F4)",
+          "Unlimited Dash (F5, the game has no jump)",
+          "2x Move Speed (F6)",
+          "Pickup Markers (F7, the game has no map)",
+          "Wide Camera (F8)",
+          "One-Hit Kill (F10)",
+          "Unlock All Items (F11)",
+          "Go Offline (F12)"
+        ],
+        "features_vi": [
+          "Menu trong game (F9, Shift+F9 VI / EN)",
+          "Bất tử (F1)",
+          "Hồi máu (F2)",
+          "Thêm 1000 token (F3)",
+          "Token không giới hạn (F4)",
+          "Lướt không giới hạn (F5, game không có nút nhảy)",
+          "Tốc độ di chuyển x2 (F6)",
+          "Đánh dấu vật phẩm (F7, game không có bản đồ)",
+          "Camera rộng (F8)",
+          "Hạ gục 1 đòn (F10)",
+          "Mở khóa mọi vật phẩm (F11)",
+          "Vào chế độ offline (F12)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F9",
+            "effect": "Show / hide the in-game trainer menu (Shift+F9 switches the menu between Vietnamese and English)",
+            "effect_vi": "Ẩn / hiện menu trainer trong game (Shift+F9 đổi menu giữa tiếng Việt và tiếng Anh)"
+          },
+          {
+            "key": "F12",
+            "effect": "Go offline (title screen). The trainer works only in the game's offline mode; online it is off and changes nothing",
+            "effect_vi": "Vào chế độ offline (màn hình tiêu đề). Trainer chỉ hoạt động ở chế độ offline của game; khi online nó tắt và không đổi gì"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (blocks damage taken; tested with the game's damage method, not in real fights or against bosses)",
+            "effect_vi": "Bất tử (chặn sát thương nhận vào; đã thử bằng hàm tính sát thương của game, chưa thử trong trận đánh thật hay với boss)"
+          },
+          {
+            "key": "F2",
+            "effect": "Heal to full (one press)",
+            "effect_vi": "Hồi đầy máu (nhấn một lần)"
+          },
+          {
+            "key": "F3",
+            "effect": "Add 1000 Prestige tokens and 1000 Grand tokens (one press; tokens are the game's money)",
+            "effect_vi": "Thêm 1000 token Prestige và 1000 token Grand (nhấn một lần; token là tiền của game)"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited tokens (the counts never go down while it is on)",
+            "effect_vi": "Token không giới hạn (số token không giảm khi đang bật)"
+          },
+          {
+            "key": "F5",
+            "effect": "Unlimited dash (the dash meter never empties; the game has no jump)",
+            "effect_vi": "Lướt (dash) không giới hạn (thanh dash không cạn; game không có nút nhảy)"
+          },
+          {
+            "key": "F6",
+            "effect": "2x Character Move Speed",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2"
+          },
+          {
+            "key": "F7",
+            "effect": "Pickup markers on tokens, items and chests (the game has no map)",
+            "effect_vi": "Đánh dấu token, vật phẩm và rương trên màn hình (game không có bản đồ)"
+          },
+          {
+            "key": "F8",
+            "effect": "Wide camera: zooms the camera out (the game has no map; use with F7)",
+            "effect_vi": "Camera rộng: kéo camera ra xa (game không có bản đồ; dùng cùng F7)"
+          },
+          {
+            "key": "F10",
+            "effect": "One-Hit Kill on enemies (tested with the game's damage method, not in real fights; bosses not tested)",
+            "effect_vi": "Hạ gục 1 đòn quái thường (đã thử bằng hàm tính sát thương của game, chưa thử trong trận đánh thật; boss chưa thử)"
+          },
+          {
+            "key": "F11",
+            "effect": "Unlock all 81 items (one press; they stay in the local save)",
+            "effect_vi": "Mở khóa cả 81 vật phẩm (nhấn một lần; chúng được giữ lại trong save trên máy)"
           }
         ]
       }

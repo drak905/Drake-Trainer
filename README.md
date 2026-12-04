@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-33%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-34%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -60,12 +60,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **31** | **[Cris Tales](trainers/31.Cris-Tales)** | Unity 2019.4 Mono | BepInEx 5.4.23.3 + HarmonyX (`winhttp.dll`) | In-Game Menu (`Insert`/`Home`), God Mode (`F1`), +50k Marbles (`F2`), Unlimited Money & Items (`F3`), Infinite MP & Max Syncro (`F4`), 1x/2x/3x Move Speed (`F5`), Show All Chests & Items ESP (`F6`), One-Hit Kill (`F7`), Auto Perfect RTE (`F8`), No Random Encounters (`F9`), Full Heal / Instant Win / 1x-5x EXP & Gold / +10 Items | [View](trainers/31.Cris-Tales) |
 | **32** | **[Enter the Gungeon](trainers/32.Enter-the-Gungeon)** | Unity 2017.4 Mono | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | In-Game Menu (`F8`), God Mode (`F1`), +500 Casings (`F2`), Unlimited Money & Items (`F3`), Unlimited Dodge-Roll Chain (`F4`, the game has no jump), 2x Move Speed (`F5`), Reveal Map (`F6`), Heal (`F7`), One-Hit Kill (`F9`), +100 Hegemony Credits kept in the save (`F10`); no Epic app needed to start | [View](trainers/32.Enter-the-Gungeon) |
 | **33** | **[20XX](trainers/33.20XX)** | Custom C++ Engine (32-bit, D3D9) | Native Proxy DLL (`dinput8.dll`) + MinHook + Dear ImGui | In-Game Menu (`F9`, keyboard only), God Mode (`F1`), Unlimited Energy (`F3`), Unlimited Jump / air jumps (`F4`), 2x Move Speed (`F5`), Refill Health & Energy (`F7`), Menu Language VI / EN (`F11`); money, items and one-hit kill are not in v1, the game has no map; online score upload is not blocked | [View](trainers/33.20XX) |
+| **34** | **[Next Up Hero](trainers/34.Next-Up-Hero)** | Unity 2017.1 Mono | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | **Offline only** (online the trainer is off; `F12` goes offline). In-Game Menu (`F9`, `Shift+F9` VI / EN), God Mode (`F1`), Heal (`F2`), Add 1000 Tokens (`F3`), Unlimited Tokens (`F4`), Unlimited Dash (`F5`, no jump in game), 2x Move Speed (`F6`), Pickup Markers (`F7`) + Wide Camera (`F8`) (no map in game), One-Hit Kill (`F10`), Unlock All Items (`F11`); God Mode and One-Hit Kill tested with the game's damage method only, not real fights or bosses; offline save may sync to the server later | [View](trainers/34.Next-Up-Hero) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 18 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 19 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -82,6 +83,7 @@ In addition to trainers, this repository preserves 18 complete Vietnamese langua
 | **Knightica** | v1.0.0 | BepInEx 5 Plugin (`LocalesProvider` + `ITableProvider` + Noto Sans SDF, 1,816 strings) | [translations/Knightica-Vietnamese-v1](translations/Knightica-Vietnamese-v1) |
 | **Mark of the Deep** | v1.0.0 | Override Pak (`pakchunk99-Windows_P.pak`) Replacing the `en` Locres (3,221 strings) + Cardo Font Extended with 64 Vietnamese Letters | [translations/MarkOfTheDeep-Vietnamese-v1](translations/MarkOfTheDeep-Vietnamese-v1) |
 | **Neon Abyss** | v1.0.0 | BepInEx 5 Plugin (I2 language `vi` added at run time + run-time TMP font from LiberationSans, 2,631 terms; shares the BepInEx core with the trainer) | [translations/NeonAbyss-Vietnamese-v1](translations/NeonAbyss-Vietnamese-v1) |
+| **Next Up Hero** | v1.0.0 | BepInEx 5 Plugin (I2 language `Vietnamese` added at run time as the 12th language, 1,436 terms) + Exo 2 font for UI.Text and pre-baked TextMeshPro atlases (hash-checked install and uninstall; shares the BepInEx core with the trainer) | [translations/NextUpHero-Vietnamese-v1](translations/NextUpHero-Vietnamese-v1) |
 | **9 Years of Shadows** | v1.0.0 | BepInEx Font Injector & UI String Table | [translations/NineYearsOfShadows-Vietnamese-v1](translations/NineYearsOfShadows-Vietnamese-v1) |
 | **Rogue Legacy** | v1.0.0 | `RLModLoader` AppDomainManager + 4x Runtime Noto Sans `SpriteFont` Builders (1,619 strings) | [translations/RogueLegacy-Vietnamese-v1](translations/RogueLegacy-Vietnamese-v1) |
 | **Voidwrought** | v1.0.0 | BepInEx Unity Localization Interceptor | [translations/Voidwrought-Vietnamese-v1](translations/Voidwrought-Vietnamese-v1) |
@@ -120,8 +122,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (51 packages)
-├── trainers/                          # Organized trainer projects (33 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (53 packages)
+├── trainers/                          # Organized trainer projects (34 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -154,10 +156,11 @@ Drake-Trainer/
 │   ├── 30.Neon-Abyss/
 │   ├── 31.Cris-Tales/
 │   ├── 32.Enter-the-Gungeon/
-│   └── 33.20XX/
+│   ├── 33.20XX/
+│   └── 34.Next-Up-Hero/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (18 games)
+└── translations/                      # Preserved Vietnamese localization packs (19 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -171,6 +174,7 @@ Drake-Trainer/
     ├── Knightica-Vietnamese-v1/
     ├── MarkOfTheDeep-Vietnamese-v1/
     ├── NeonAbyss-Vietnamese-v1/
+    ├── NextUpHero-Vietnamese-v1/
     ├── NineYearsOfShadows-Vietnamese-v1/
     ├── RogueLegacy-Vietnamese-v1/
     ├── Voidwrought-Vietnamese-v1/
