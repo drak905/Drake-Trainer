@@ -1,0 +1,322 @@
+[
+ {
+  "id": 221,
+  "vi": "Siêu Đấm Lướt"
+ },
+ {
+  "id": 222,
+  "vi": "TĂNG MẠNH sức mạnh\\ncủa Đấm Lướt"
+ },
+ {
+  "id": 223,
+  "vi": "Sức mạnh Đấm Lướt\\nđã lên Siêu cấp!"
+ },
+ {
+  "id": 224,
+  "vi": "Siêu Đập"
+ },
+ {
+  "id": 225,
+  "vi": "Tăng sức mạnh\\ncủa đòn Đập"
+ },
+ {
+  "id": 226,
+  "vi": "Sức mạnh đòn Đập\\nđã thành Siêu!"
+ },
+ {
+  "id": 227,
+  "vi": "Đập Tối Thượng"
+ },
+ {
+  "id": 228,
+  "vi": "TĂNG MẠNH sức mạnh\\ncủa đòn Đập"
+ },
+ {
+  "id": 229,
+  "vi": "Sức mạnh đòn Đập\\nđã Tối Thượng!"
+ },
+ {
+  "id": 230,
+  "vi": "Siêu Húc Đầu"
+ },
+ {
+  "id": 231,
+  "vi": "Tăng sức mạnh\\ncủa Húc Đầu"
+ },
+ {
+  "id": 232,
+  "vi": "Sức mạnh Húc Đầu\\nđã thành Siêu!"
+ },
+ {
+  "id": 233,
+  "vi": "Húc Đầu Tối Thượng"
+ },
+ {
+  "id": 234,
+  "vi": "TĂNG MẠNH sức mạnh\\ncủa Húc Đầu"
+ },
+ {
+  "id": 235,
+  "vi": "Sức mạnh Húc Đầu\\nđã Tối Thượng!"
+ },
+ {
+  "id": 236,
+  "vi": "IMPACTO FINAL!"
+ },
+ {
+  "id": 237,
+  "vi": "Chiêu Siêu khiến kẻ địch\\nNỔ TUNG khi bị hạ!"
+ },
+ {
+  "id": 238,
+  "vi": "Chưa có manh mối"
+ },
+ {
+  "id": 239,
+  "vi": "Tóm kẻ địch rồi\\nĐẬP xuống đất"
+ },
+ {
+  "id": 240,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKDOWN}+{B} để Đập Cọc"
+ },
+ {
+  "id": 241,
+  "vi": "Đập CỌOOOC!"
+ },
+ {
+  "id": 242,
+  "vi": "Học chiêu đấu vật mới\\nvà dùng chúng đi"
+ },
+ {
+  "id": 243,
+  "vi": "Tóm kẻ địch rồi\\nĐẬẬẬP xuống đất"
+ },
+ {
+  "id": 244,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKDOWN}+{B} để Đập CỌOOOC!"
+ },
+ {
+  "id": 245,
+  "vi": "Tóm kẻ địch rồi\\nquật ngược SUPLEX"
+ },
+ {
+  "id": 246,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKLEFT}+{B} để Suplex"
+ },
+ {
+  "id": 247,
+  "vi": "SUPLEEEEEX!"
+ },
+ {
+  "id": 248,
+  "vi": "Tóm kẻ địch rồi\\nquật SUPLEEEEEX"
+ },
+ {
+  "id": 249,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKLEFT}+{B} để SUPLEEEEEX!"
+ },
+ {
+  "id": 250,
+  "vi": "Tóm kẻ địch rồi\\nĐÁ văng đi"
+ },
+ {
+  "id": 251,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKRIGHT}+{B} để Das Boot"
+ },
+ {
+  "id": 252,
+  "vi": "Das BOOOOOT!"
+ },
+ {
+  "id": 253,
+  "vi": "Tóm kẻ địch rồi\\nĐÁÁÁ văng đi"
+ },
+ {
+  "id": 254,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKRIGHT}+{B} để Das BOOOOOT!"
+ },
+ {
+  "id": 255,
+  "vi": "Đá Tên Lửa"
+ },
+ {
+  "id": 256,
+  "vi": "Học những chiêu đấu vật mới\\nvà dùng chúng đi"
+ },
+ {
+  "id": 257,
+  "vi": "Tóm kẻ địch rồi\\nĐÁ thẳng lên trời"
+ },
+ {
+  "id": 258,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKUP}+{B} để Đá Tên Lửa"
+ },
+ {
+  "id": 259,
+  "vi": "ĐÁÁÁ TÊÊN LỬAAA!"
+ },
+ {
+  "id": 260,
+  "vi": "Tóm kẻ địch rồi\\nĐÁÁÁ thẳng lên trời"
+ },
+ {
+  "id": 261,
+  "vi": "Tóm kẻ địch rồi nhấn\\n{LSTICKUP}+{B} để ĐÁÁÁ TÊÊN LỬAAA!"
+ },
+ {
+  "id": 262,
+  "vi": "TÓM ĐƯỢC RỒI!"
+ },
+ {
+  "id": 263,
+  "vi": "Né đòn cận chiến của kẻ địch\\nđể có thể tóm chúng!"
+ },
+ {
+  "id": 264,
+  "vi": "1, 2, BÙM!"
+ },
+ {
+  "id": 265,
+  "vi": "Combo 3 đòn của bạn\\nsẽ BÙM mạnh hơn!"
+ },
+ {
+  "id": 266,
+  "vi": "Combo 3 đòn của bạn\\nđã BÙM mạnh hơn!"
+ },
+ {
+  "id": 267,
+  "vi": "ĐỨNG DẬY!"
+ },
+ {
+  "id": 268,
+  "vi": "Né khi ngã xuống đất\\nđể đứng dậy nhanh"
+ },
+ {
+  "id": 269,
+  "vi": "Né khi ngã xuống đất\\nđể đứng dậy nhanh "
+ },
+ {
+  "id": 270,
+  "vi": "Đòn Vàng"
+ },
+ {
+  "id": 271,
+  "vi": "Nhận vàng cho mỗi đòn sau\\ncombo 25 đòn"
+ },
+ {
+  "id": 272,
+  "vi": "Đòn Mạ Vàng"
+ },
+ {
+  "id": 273,
+  "vi": "Thưởng vàng nhân lên ở\\n25, 50, 100 đòn"
+ },
+ {
+  "id": 274,
+  "vi": "Chịu Đòn"
+ },
+ {
+  "id": 275,
+  "vi": "Chịu 3 đòn trước khi\\nthanh đòn đánh bị reset"
+ },
+ {
+  "id": 276,
+  "vi": "Đấm Nặng"
+ },
+ {
+  "id": 277,
+  "vi": "Chiêu đặc biệt tốn nửa\\nThể lực sau 50 đòn"
+ },
+ {
+  "id": 278,
+  "vi": "Bốc Lửa!"
+ },
+ {
+  "id": 279,
+  "vi": "Chiêu đặc biệt không tốn\\nThể lực sau 100 đòn"
+ },
+ {
+  "id": 280,
+  "vi": "Mỏ Sắt"
+ },
+ {
+  "id": 281,
+  "vi": "Tăng sức mạnh\\ncú mổ của bạn"
+ },
+ {
+  "id": 282,
+  "vi": "Sức mạnh cú mổ\\nđã được tăng"
+ },
+ {
+  "id": 283,
+  "vi": "Mổ Tốc Độ"
+ },
+ {
+  "id": 284,
+  "vi": "Tăng tốc độ\\nmổ của bạn"
+ },
+ {
+  "id": 285,
+  "vi": "Tốc độ mổ\\nđã được tăng"
+ },
+ {
+  "id": 286,
+  "vi": "Siêu Bắn Pollo"
+ },
+ {
+  "id": 287,
+  "vi": "Tăng sức mạnh\\ncủa Bắn Pollo"
+ },
+ {
+  "id": 288,
+  "vi": "Sức mạnh Bắn Pollo\\nđã thành Siêu!"
+ },
+ {
+  "id": 289,
+  "vi": "Bắn Pollo Tối Thượng"
+ },
+ {
+  "id": 290,
+  "vi": "TĂNG MẠNH sức mạnh\\ncủa Bắn Pollo"
+ },
+ {
+  "id": 291,
+  "vi": "Sức mạnh Bắn Pollo\\nđã Tối Thượng!"
+ },
+ {
+  "id": 292,
+  "vi": "Siêu Trượt Pollo"
+ },
+ {
+  "id": 293,
+  "vi": "Tăng sức mạnh\\ncủa Trượt Pollo"
+ },
+ {
+  "id": 294,
+  "vi": "Sức mạnh Trượt Pollo\\nđã thành Siêu!"
+ },
+ {
+  "id": 295,
+  "vi": "Trượt Pollo Tối Thượng"
+ },
+ {
+  "id": 296,
+  "vi": "TĂNG MẠNH sức mạnh\\ncủa Trượt Pollo"
+ },
+ {
+  "id": 297,
+  "vi": "Sức mạnh Trượt Pollo\\nđã Tối Thượng!"
+ },
+ {
+  "id": 298,
+  "vi": "MỔ-PÁC-TO FINAL!"
+ },
+ {
+  "id": 299,
+  "vi": "Đập vỡ cái thùng để mở khóa Huấn luyện viên Thể hình Chiến đấu"
+ },
+ {
+  "id": 300,
+  "vi": "Chooz'll này sẽ mở khóa Móc câu, Móc ngược và Đấm lướt."
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "id": 2160,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatCheck00 | ",
+  "en": "Well, I know that was a lot to take in.\\nDo you not not want me to say that all again?"
+ },
+ {
+  "id": 2161,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatConfirmed | ",
+  "en": "Okay... {WAVEY}Ahem...{/WAVEY}"
+ },
+ {
+  "id": 2162,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatCheck01 | ",
+  "en": "So you {WAVEY}don't{/WAVEY} want me not to tell you again?\\nOr you {WAVEY}do{/WAVEY}?\\nJust making sure."
+ },
+ {
+  "id": 2163,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatCheck02 | ",
+  "en": "Okay, really don't wanna belabour this, but I'm just\\nconfirming 100% that you seriously want\\nme to repeat the whole spiel again."
+ },
+ {
+  "id": 2164,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatCheckNes | ",
+  "en": "Nes"
+ },
+ {
+  "id": 2165,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatCheckYo | ",
+  "en": "Yo"
+ },
+ {
+  "id": 2166,
+  "ctx": "RPGTest | RPG_IntroNPC_RepeatCheck03 | ",
+  "en": "Haha, come on man, I don't\\nhave all day to chat here!\\pYou'll just have to wing it.\\nGood luck up there!"
+ },
+ {
+  "id": 2167,
+  "ctx": "RPGTest | RPG_IntroNPC_AfterIntro00 | ",
+  "en": "Really, I'm busy, you better get climbing."
+ },
+ {
+  "id": 2168,
+  "ctx": "RPGTest | RPG_IntroNPC_AfterVictory00 | ",
+  "en": "Thanks again!\\nThings sure are calm.\\pI better go check on my crops...?"
+ },
+ {
+  "id": 2169,
+  "ctx": "RPGTest | RPG_RandoNPC00_Before | ",
+  "en": "Could this be the end of our\\nquaint volcano-side town???"
+ },
+ {
+  "id": 2170,
+  "ctx": "RPGTest | RPG_RandoNPC00_After | ",
+  "en": "Normal village life is actually\\nnot that full of thrills.\\pMaybe I'll pick up an instrument!"
+ },
+ {
+  "id": 2171,
+  "ctx": "RPGTest | RPG_RandoNPC01_Before | ",
+  "en": "I love cats hahaha!"
+ },
+ {
+  "id": 2172,
+  "ctx": "RPGTest | RPG_RandoNPC01_After | ",
+  "en": "Back to my carefree childhood, I guess!"
+ },
+ {
+  "id": 2173,
+  "ctx": "RPGTest | RPG_BossIntro00 | ",
+  "en": "-- Oh! Uh, hey there.\\nWhat brings you all the way up here?"
+ },
+ {
+  "id": 2174,
+  "ctx": "RPGTest | RPG_BossIntro01 | ",
+  "en": "Quiet type, eh?\\pWell great! We love an audience!"
+ },
+ {
+  "id": 2175,
+  "ctx": "RPGTest | RPG_BossIntro02 | ",
+  "en": "We found this amazing place to jam up here.\\nThe acoustics are just incredible.\\nCheck it out!"
+ },
+ {
+  "id": 2176,
+  "ctx": "RPGTest | RPG_BossIntro03 | ",
+  "en": "... Why do you look so grumpy?\\nWere you even listening?"
+ },
+ {
+  "id": 2177,
+  "ctx": "RPGTest | RPG_BossIntro04 | ",
+  "en": "Wait a minute, where is our skeleton posse?\\pDid you destroy them all??\\pYOU'LL NEVER STOP OUR JAMS!!\\nDEFEND YOURSELF!"
+ },
+ {
+  "id": 2178,
+  "ctx": "RPGTest | RPG_BossDeath00 | ",
+  "en": "FINE!!! I'll stop!"
+ },
+ {
+  "id": 2179,
+  "ctx": "RPGTest | RPG_BossDeath01 | ",
+  "en": "{SHAKY}NOBODY SUPPORTS THE ARTS!!!{/SHAKY}"
+ },
+ {
+  "id": 2180,
+  "ctx": "RPGTest | RPG_BossDeathAfter | ",
+  "en": "Hey, while you're here,\\ncheck out my MusicCloud!"
+ },
+ {
+  "id": 2181,
+  "ctx": "RPGTest | RPG_OutroScene00 | ",
+  "en": "You were amazing!"
+ },
+ {
+  "id": 2182,
+  "ctx": "RPGTest | RPG_OutroScene01 | ",
+  "en": "Whoa, he did it??\\nAll those skeletons!"
+ },
+ {
+  "id": 2183,
+  "ctx": "RPGTest | RPG_OutroScene02 | ",
+  "en": "Peace and quiet at last!\\nThank you, Luchador!"
+ },
+ {
+  "id": 2184,
+  "ctx": "RPGTest | RPG_OutroScene03 | ",
+  "en": "Yeah... It is quiet, isn't it?"
+ },
+ {
+  "id": 2185,
+  "ctx": "RPGTest | RPG_OutroScene04 | ",
+  "en": "{wavey}Almost{/wavey} makes you miss those tunes\\ncoming down the mountainside..."
+ },
+ {
+  "id": 2186,
+  "ctx": "RPGTest | RPG_OutroScene05 | ",
+  "en": "Uh, I guess.\\nThey were pretty terrible.\\pAnyway thank you hero!\\nNow we can start to rebuild!"
+ },
+ {
+  "id": 2187,
+  "ctx": "RPGTest | RPG_CONVO_VILLAGER_2 | Default",
+  "en": "I'm really a bad\\nguy in disguise."
+ },
+ {
+  "id": 2188,
+  "ctx": "RPGTest | RPG_OUTOFTOWN | Default",
+  "en": "Well, things aren't going\\naccording to plan..."
+ },
+ {
+  "id": 2189,
+  "ctx": "RPGTest | RPG_ACTION_WEAKHIT | Default",
+  "en": "Hit Everyone"
+ },
+ {
+  "id": 2190,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA2_ChivoEntered00 | ",
+  "en": "Oh no, this isn't right at all!\\pThis feels about halfway there,\\nlike some sort of... purgatory.\\pBut it's definitely not\\nthe Darkest Timeline."
+ },
+ {
+  "id": 2191,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA2_Chivo00 | ",
+  "en": "Come on, it can't be much farther."
+ },
+ {
+  "id": 2192,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA2_Chivo01 | ",
+  "en": "How's your mother by the way?"
+ },
+ {
+  "id": 2193,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_PassiveDude00 | ",
+  "en": "Sup."
+ },
+ {
+  "id": 2194,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_PassiveDude01 | ",
+  "en": "*subtly inclines chin*"
+ },
+ {
+  "id": 2195,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesIntro00 | ",
+  "en": "EL PRESIDENTE HAS BEEN"
+ },
+ {
+  "id": 2196,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesIntro01 | ",
+  "en": "KIDNAPPED BY NINJAS."
+ },
+ {
+  "id": 2197,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesIntro02 | ",
+  "en": "ARE YOU A BAD ENOUGH"
+ },
+ {
+  "id": 2198,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesIntro03 | ",
+  "en": "HOMBRE TO RESCUE EL"
+ },
+ {
+  "id": 2199,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesIntro04 | ",
+  "en": "PRESIDENTE?"
+ },
+ {
+  "id": 2200,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesIntroAfter | ",
+  "en": "WOW, GUESS I'LL GO FIND\\nSOME BADDER HOMBRES"
+ },
+ {
+  "id": 2201,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesChivo00 | ",
+  "en": "Gah, no, come here Juan.\\nWe can't get sidetracked."
+ },
+ {
+  "id": 2202,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesChivo01 | ",
+  "en": "This is the *Baddest* Timeline, not the Darkest.\\nSorry, I'm a bit rusty with these portals.\\pI'm feeling good about this next jump, though.\\nÁndale!"
+ },
+ {
+  "id": 2203,
+  "ctx": "TimelineRifts | Intro_TimelineRiftA_BadDudesChivo02 | ",
+  "en": "{SHAKY}JUAN! No side quests!!\\nGet in here!!!{/SHAKY}"
+ },
+ {
+  "id": 2204,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo00 | ",
+  "en": "GOOD POSTURE unlocked!"
+ },
+ {
+  "id": 2205,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo01 | ",
+  "en": "STAIN RESISTANCE unlocked!"
+ },
+ {
+  "id": 2206,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo02 | ",
+  "en": "PAPERCUT IMMUNITY unlocked!"
+ },
+ {
+  "id": 2207,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo03 | ",
+  "en": "KEEN HINDSIGHT unlocked!"
+ },
+ {
+  "id": 2208,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo04 | ",
+  "en": "SPEED READING unlocked!"
+ },
+ {
+  "id": 2209,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo05 | ",
+  "en": "CLEAR SINUSES unlocked!"
+ },
+ {
+  "id": 2210,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo06 | ",
+  "en": "PERFECT NAME RECALL unlocked!"
+ },
+ {
+  "id": 2211,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo07 | ",
+  "en": "HOUSEPLANT PROFICIENCY unlocked!"
+ },
+ {
+  "id": 2212,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo08 | ",
+  "en": "BREATHABLE LUCHA MASK unlocked!"
+ },
+ {
+  "id": 2213,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo09 | ",
+  "en": "REFRESHING NAPS unlocked!"
+ },
+ {
+  "id": 2214,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo10 | ",
+  "en": "MIDAS TOUCH unlocked!"
+ },
+ {
+  "id": 2215,
+  "ctx": "TimelineRifts | TimeRiftB_FakeChoozo11 | ",
+  "en": "PREHENSILE TAIL unlocked!"
+ },
+ {
+  "id": 2216,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_Intro00 | ",
+  "en": "Hey, how do you like my car?\\nShe's a beaut, eh?\\pA real beaut."
+ },
+ {
+  "id": 2217,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_Intro01 | ",
+  "en": "Love to take her for a spin\\non a sunny day like this.\\pYep, just got her cleaned.\\nUm... for my dad. It's my dad's."
+ },
+ {
+  "id": 2218,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_Intro03 | ",
+  "en": "Nice day to just hang\\non the dock talkin' bout my car."
+ },
+ {
+  "id": 2219,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_Intro02 | ",
+  "en": "Well have a nice day now!"
+ },
+ {
+  "id": 2220,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_During | ",
+  "en": "Uh sir can you stop hitting that please!?"
+ },
+ {
+  "id": 2221,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_After | ",
+  "en": "M-my dad is gonna {SHAKY}freak{/SHAKY}!"
+ },
+ {
+  "id": 2222,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_FirstHit | ",
+  "en": "Uh"
+ },
+ {
+  "id": 2223,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_Busted00 | ",
+  "en": "Whoa, what are you doing!!"
+ },
+ {
+  "id": 2224,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_Busted01 | ",
+  "en": "Oh lord that's not gonna buff out."
+ },
+ {
+  "id": 2225,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_FullyBusted00 | ",
+  "en": "{SHAKY}NOOOOOOO!!!!{/SHAKY}"
+ },
+ {
+  "id": 2226,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner_FullyBusted01 | ",
+  "en": "Wow, Juan.\\nWhat came over you?"
+ },
+ {
+  "id": 2227,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_Intro00 | ",
+  "en": "...You're back."
+ },
+ {
+  "id": 2228,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_Intro01 | ",
+  "en": "Luchador... You know, I thought\\nabout it a lot.\\pAnd I think I should actually thank you\\nfor what you did."
+ },
+ {
+  "id": 2229,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_Intro02 | ",
+  "en": "With my dad's car a smoking wreck, I had no\\nchoice but to scrape together for one of my own, and really earn it.\\pIt took a lot of hard work, but now I'm\\nso proud to call this one mine.\\pMy sweet little lime...\\n...look at her over there, the belle of the ball..."
+ }
+]

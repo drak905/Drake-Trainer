@@ -1,0 +1,270 @@
+[
+ {
+  "id": 969,
+  "vi": "Khoan! Luchador! Đừng đi!"
+ },
+ {
+  "id": 970,
+  "vi": "Ưm, chắc tôi ở lại đây thêm chút nữa."
+ },
+ {
+  "id": 971,
+  "vi": "Nhấn {DPADDOWN} + {A} để nhảy xuống\\nqua các bệ đỡ."
+ },
+ {
+  "id": 972,
+  "vi": "Nhấn {RSTICKLEFT}\\{RSTICKRIGHT} hoặc {L2}\\nđể lăn né qua chướng ngại."
+ },
+ {
+  "id": 973,
+  "vi": "Nhấn {L2}\\nđể lăn né qua chướng ngại."
+ },
+ {
+  "id": 974,
+  "vi": "Nhấn {RSTICKLEFT}\\{RSTICKRIGHT} hoặc {L2}\\nđể né xuyên qua kẻ địch\\nvà đánh chúng từ phía sau."
+ },
+ {
+  "id": 975,
+  "vi": "Nhấn {L2}\\nđể né xuyên qua kẻ địch\\nvà đánh chúng từ phía sau."
+ },
+ {
+  "id": 976,
+  "vi": "Bạn cũng có thể né trên không!\\nNhấn {RSTICKLEFT}\\{RSTICKRIGHT} hoặc {L2} khi đang nhảy."
+ },
+ {
+  "id": 977,
+  "vi": "Bạn cũng có thể né trên không!\\nNhấn {L2} khi đang nhảy."
+ },
+ {
+  "id": 978,
+  "vi": "Nhấn và giữ {A}\\nđể nhảy cao."
+ },
+ {
+  "id": 979,
+  "vi": "Nhấn nhanh {A}\\nđể nhảy thấp."
+ },
+ {
+  "id": 980,
+  "vi": "Nhấn {A} để nhảy."
+ },
+ {
+  "id": 981,
+  "vi": "Nhấn {X} để tấn công."
+ },
+ {
+  "id": 982,
+  "vi": "Nhấn {X} để tấn công.\\nNhấn {L2} hoặc {RSTICKLEFT}/{RSTICKRIGHT} để né đòn của kẻ địch."
+ },
+ {
+  "id": 983,
+  "vi": "Lại gần điểm móc. Khi mũi tên\\nxuất hiện, nhấn {Y} để Đại Bàng Tăng Tốc."
+ },
+ {
+  "id": 984,
+  "vi": "Nhấn {DPADUP} + {B} khi đứng trên đất\\nhoặc giữa không trung để tung Móc Gà Trống."
+ },
+ {
+  "id": 985,
+  "vi": "Chiêu đặc biệt cần {RGBA(255,200,0,255)}Thể lực{/RGBA}.\\nHãy để mắt tới các Vòng Tròn Vàng\\ndưới thanh Máu của bạn."
+ },
+ {
+  "id": 986,
+  "vi": "Nhấn {DPADDOWN} + {A} để rơi xuống\\nqua các bệ đỡ hẹp."
+ },
+ {
+  "id": 987,
+  "vi": "Gà cũng biết né đó! \\n(Nhấn {RSTICKLEFT}\\{RSTICKRIGHT} hoặc {L2})"
+ },
+ {
+  "id": 988,
+  "vi": "Gà cũng biết né đó! \\n(Nhấn {L2})"
+ },
+ {
+  "id": 989,
+  "vi": "Cậu định vào Đền kiểu gì đây, Juan?"
+ },
+ {
+  "id": 990,
+  "vi": "Chúc may mắn trong đó nhé!!"
+ },
+ {
+  "id": 991,
+  "vi": "Chính là ta, El Muñeco!\\pVà cổ vật trong ngôi đền sẽ thuộc về ta!"
+ },
+ {
+  "id": 992,
+  "vi": "Được rồi Juan. Cậu xuống sức rồi, không đời nào\\nta nhảy qua được chỗ đó đâu.\\pTìm thêm vài sức mạnh trong đầm lầy này đi, nhanh lên!"
+ },
+ {
+  "id": 993,
+  "vi": "Đã mở khóa Móc Gà Trống!\\nNhấn {DPADUP} + {B} để tung cú đấm bay cao."
+ },
+ {
+  "id": 994,
+  "vi": "Bạn cũng có thể móc ngược giữa không trung.\\nNhảy bằng {A}, rồi nhấn {DPADUP} + {B}."
+ },
+ {
+  "id": 995,
+  "vi": "Đã mở khóa Nhảy Dê!\\nBạn có thể bám tường và bật nhảy khỏi đó."
+ },
+ {
+  "id": 996,
+  "vi": "Đã nhận Đấm Lướt!"
+ },
+ {
+  "id": 997,
+  "vi": "Dùng Móc Gà Trống ({DPADUP} + {B})\\nđể đập vỡ Khiên Đỏ."
+ },
+ {
+  "id": 998,
+  "vi": "Kẻ địch to xác không thể bị choáng.\\nDùng Né ({RSTICKLEFT}\\{RSTICKRIGHT} hoặc {L2})\\nđể tránh đòn của chúng."
+ },
+ {
+  "id": 999,
+  "vi": "Kẻ địch to xác không thể bị choáng.\\nDùng Né ({L2})\\nđể tránh đòn của chúng."
+ },
+ {
+  "id": 1000,
+  "vi": "Bạn cũng có thể né đạn của kẻ địch!"
+ },
+ {
+  "id": 1001,
+  "vi": "Dùng Đấm Lướt ({DPADLEFT}/{DPADRIGHT} + {B})\\nđể đập vỡ Khối Xanh."
+ },
+ {
+  "id": 1002,
+  "vi": "Nhấn ({DPADLEFT}/{DPADRIGHT} + {B}) để Đấm Lướt."
+ },
+ {
+  "id": 1003,
+  "vi": "Này. Có bao giờ cậu bắn Pollo rồi nghĩ... \\n\"sao mình không bắn thêm phát nữa nhỉ?\""
+ },
+ {
+  "id": 1004,
+  "vi": "Đoán xem? \\nCÓ THỂ ĐÓ!!"
+ },
+ {
+  "id": 1005,
+  "vi": "Đừng buồn nhé.\\nTôi cũng mất một lúc mới nghĩ ra, haha."
+ },
+ {
+  "id": 1006,
+  "vi": "Òa!! Cậu ra được rồi!!"
+ },
+ {
+  "id": 1007,
+  "vi": "Vô số con gà đã vào trong đó... \\nnhưng cậu là người đầu tiên quay về."
+ },
+ {
+  "id": 1008,
+  "vi": "Tôi đã thấy những cái đầu y như\\ncái này khắp nơi trên thế giới..."
+ },
+ {
+  "id": 1009,
+  "vi": "Không biết sẽ có chuyện gì\\nnếu khám phá hết chúng nhỉ?"
+ },
+ {
+  "id": 1010,
+  "vi": "Tám mươi năm trước, Gà từng thống trị trái đất\\nkhi khủng long còn lang thang khắp Mexico."
+ },
+ {
+  "id": 1011,
+  "vi": "Tổ tiên chúng ta đã thành thạo kỹ thuật\\nBắn Pollo, dùng để săn cá mập..."
+ },
+ {
+  "id": 1012,
+  "vi": "...những thời đơn giản, hỡi lữ khách."
+ },
+ {
+  "id": 1013,
+  "vi": "Hãy nhớ, ngươi sẽ là kẻ chiến thắng..."
+ },
+ {
+  "id": 1014,
+  "vi": "...chứ không phải món gà trong bữa tối."
+ },
+ {
+  "id": 1015,
+  "vi": "Chà chà. Thật bất ngờ\\nkhi gặp ngươi ở đây, Luchador."
+ },
+ {
+  "id": 1016,
+  "vi": "Đây là lối vào chuỗi thử thách khắc nghiệt.\\nNó chỉ dành cho những chiến binh mạnh nhất."
+ },
+ {
+  "id": 1017,
+  "vi": "Ngươi không thuộc về nơi này.\\nQuay lại đi nếu còn quý mạng."
+ },
+ {
+  "id": 1018,
+  "vi": "Ngươi...?\\n...ngươi thực sự vượt qua được..."
+ },
+ {
+  "id": 1019,
+  "vi": "Lần đầu ngươi đến nhà trọ, ta đã không tin\\n{SHAKY}ngươi{/SHAKY} lại là người hùng\\nđánh bại Calaca."
+ },
+ {
+  "id": 1020,
+  "vi": "Năm tháng không nhân từ với ngươi, Juan.\\nNhưng giờ thì..."
+ },
+ {
+  "id": 1021,
+  "vi": "...giờ ta thấy một tia sáng của\\nngười đàn ông mà ta từng mong đợi."
+ },
+ {
+  "id": 1022,
+  "vi": "Ta không nên dễ dàng khiếp sợ Salvador như thế.\\nTa nên tin ngươi hơn."
+ },
+ {
+  "id": 1023,
+  "vi": "Ngươi nói sao, đối thủ cũ?\\nChuyện cũ cho qua nhé?"
+ },
+ {
+  "id": 1024,
+  "vi": "Hứ!"
+ },
+ {
+  "id": 1025,
+  "vi": "Vậy thì để xem luchador này\\ncó mạnh như truyền thuyết không."
+ },
+ {
+  "id": 1026,
+  "vi": "Khoan, Juan... khoan đã!!"
+ },
+ {
+  "id": 1027,
+  "vi": "Chắc chắn ta có thể bỏ qua chuyện cũ mà..."
+ },
+ {
+  "id": 1028,
+  "vi": "Ngươi lúc nào cũng nhát như mèo."
+ },
+ {
+  "id": 1029,
+  "vi": "...gã mèo cùng dòng thời gian khác của ta.\\nMừng là gặp lại ngươi."
+ },
+ {
+  "id": 1030,
+  "vi": "Xử gã hết thời này thôi."
+ },
+ {
+  "id": 1031,
+  "vi": "Argh!!"
+ },
+ {
+  "id": 1032,
+  "vi": "Ngươi có thể là đối thủ xứng tầm, Luchador..."
+ },
+ {
+  "id": 1033,
+  "vi": "...nhưng bọn ta còn một bất ngờ cuối cùng..."
+ },
+ {
+  "id": 1034,
+  "vi": "...và giờ thì bí mật lộ tẩy rồi."
+ },
+ {
+  "id": 1035,
+  "vi": "...người của ta, ừm. Menschen từ chiều không gian khác.\\nMừng là ngươi đã đến."
+ }
+]

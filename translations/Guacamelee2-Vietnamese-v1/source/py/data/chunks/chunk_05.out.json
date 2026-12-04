@@ -1,0 +1,262 @@
+[
+ {
+  "id": 301,
+  "vi": "Đập vỡ cái thùng để mở khóa Huấn luyện viên Chiêu Siêu"
+ },
+ {
+  "id": 302,
+  "vi": "Chooz'll này sẽ mở khóa Đập."
+ },
+ {
+  "id": 303,
+  "vi": "Chooz'll này sẽ mở khóa Húc đầu."
+ },
+ {
+  "id": 304,
+  "vi": "Đập vỡ cái thùng để mở khóa Huấn luyện viên Vật Lộn Tóm"
+ },
+ {
+  "id": 305,
+  "vi": "Đập vỡ cái thùng để mở khóa Huấn luyện viên Combo Nation"
+ },
+ {
+  "id": 306,
+  "vi": "Chooz'll này sẽ mở khóa Sức mạnh Pollo và Bắn Pollo cấp một."
+ },
+ {
+  "id": 307,
+  "vi": "Đập vỡ cái thùng để mở khóa Huấn luyện viên Sức mạnh Pollo"
+ },
+ {
+  "id": 308,
+  "vi": "- Suy Nghĩ Vui Vẻ"
+ },
+ {
+  "id": 309,
+  "vi": "- Phá Đòn Hất Văng"
+ },
+ {
+  "id": 310,
+  "vi": "- Đại Bàng Xung Kích"
+ },
+ {
+  "id": 311,
+  "vi": "- Nổ Impacto"
+ },
+ {
+  "id": 312,
+  "vi": "- TÓM ĐƯỢC RỒI!"
+ },
+ {
+  "id": 313,
+  "vi": "Móc ngược"
+ },
+ {
+  "id": 314,
+  "vi": "Siêu Móc Ngược Tối Thượng"
+ },
+ {
+  "id": 315,
+  "vi": "Siêu Đấm Lướt Tối Thượng"
+ },
+ {
+  "id": 316,
+  "vi": "Đập"
+ },
+ {
+  "id": 317,
+  "vi": "Siêu Đập Tối Thượng"
+ },
+ {
+  "id": 318,
+  "vi": "Húc đầu"
+ },
+ {
+  "id": 319,
+  "vi": "Siêu Húc Đầu Tối Thượng"
+ },
+ {
+  "id": 320,
+  "vi": "Bắn Pollo"
+ },
+ {
+  "id": 321,
+  "vi": "Siêu Bắn Pollo Tối Thượng"
+ },
+ {
+  "id": 322,
+  "vi": "Siêu Trượt Pollo Tối Thượng"
+ },
+ {
+  "id": 323,
+  "vi": "{SHAKY}Hự{/SHAKY} - hà - {SHAKY}hự{/SHAKY} - hà\\p-- Ô, chào người lạ!\\nXin thứ lỗi, tôi đang tập cơ vai dở tay.\\pNào, cậu có muốn rèn luyện thể hình không?\\pKhông cần một bộ xương già như tôi nói, cậu cũng biết\\nnghe giảng thôi là chưa đủ -- phải tập, tập, tập!"
+ },
+ {
+  "id": 324,
+  "vi": "Mở Màn hình Kỹ năng bằng {TOGGLEMAP} để xem\\ncác bài tập tôi chuẩn bị cho cậu.\\pChẳng mấy chốc cậu sẽ {SHAKY}CUỒN CUỘN{/SHAKY} cơ bắp cho coi!"
+ },
+ {
+  "id": 325,
+  "vi": "Mm à, chào Juan.\\pTa là Uay Coco, hehe, và ngươi, ừm, sẽ\\ncần đến phép thuật của ta.\\pTa có thể dạy ngươi rút sức mạnh lớn hơn,\\naha, từ mm {WAVEY}chiêu đặc biệt{/WAVEY} của ngươi."
+ },
+ {
+  "id": 326,
+  "vi": "Hoàn thành, mm, các nhiệm vụ trong Màn hình Kỹ năng ({TOGGLEMAP}),\\nphải, và ta sẽ cho ngươi thấy sức mạnh lớn, mm ha."
+ },
+ {
+  "id": 327,
+  "vi": "Chà, giờ vẫn còn luchador bé tí thế này sao??\\pHứ, nhìn dáng đứng là biết cậu chẳng biết\\nsuplex xoáy bốn vòng là gì đâu.\\pCậu qua mặt được mấy bộ xương mục nát,\\nnhưng thiếu *kỹ thuật* thì đừng hòng trụ ở Lucha."
+ },
+ {
+  "id": 328,
+  "vi": "Vào Màn hình Kỹ năng và ta sẽ bắt đầu huấn luyện kỹ năng vật lộn\\ncho cậu. Cậu còn phải theo kịp nhiều thứ đấy."
+ },
+ {
+  "id": 329,
+  "vi": "Trông cậu bối rối. Chưa từng nghe tên tôi à?\\nThật vô lý!\\pTôi, Rooster Ramirez, không cần giới thiệu!\\nNiềm tự hào Pio City, Con Trai Vàng, khỏi xin ký!\\pLời tiên tri về {RGBA(255,255,0,255)}Quả Trứng Vàng{/rgba} đưa tôi tới.\\nCậu còn nhiều điều phải học để nó ứng nghiệm...\\pAi giỏi hơn tôi, mào đẹp nhất trường cấp ba,\\nđể dạy cậu đường lối {RGBA(255,255,0,255)}Quả Trứng Vàng{/rgba}!?\\pCậu sẽ là đệ tử hăng hái của tôi, padawan trẻ.  "
+ },
+ {
+  "id": 330,
+  "vi": "Đi xem các nhiệm vụ gà tôi đã giao\\ncho cậu trong Màn hình Kỹ năng đi.\\pBiết đâu chẳng bao lâu nữa cậu sẽ có huy chương bạc trên\\nngực, ha ha. (Khó đấy...)"
+ },
+ {
+  "id": 331,
+  "vi": "Huấn luyện FlameFace"
+ },
+ {
+  "id": 332,
+  "vi": "Vàng {TARGET_COUNT}"
+ },
+ {
+  "id": 333,
+  "vi": "Hạ vật thể"
+ },
+ {
+  "id": 334,
+  "vi": "Thu rương vàng: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 335,
+  "vi": "Thu rương vàng khi chơi Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 336,
+  "vi": "Thu rương tim: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 337,
+  "vi": "Thu rương tim khi chơi Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 338,
+  "vi": "Thu rương Thể lực: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 339,
+  "vi": "Thu rương Thể lực khi chơi Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 340,
+  "vi": "Hạ gục: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 341,
+  "vi": "Hạ kẻ địch khi chơi Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 342,
+  "vi": "Cạn Thể lực: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 343,
+  "vi": "Hoàn thành nhiệm vụ: {TEXT}"
+ },
+ {
+  "id": 344,
+  "vi": "Dùng Combo 3 đòn lên kẻ địch: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 345,
+  "vi": "Thực hiện chiêu {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 346,
+  "vi": "Thử thực hiện chiêu {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 347,
+  "vi": "Thực hiện combo {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 348,
+  "vi": "Thực hiện Combo {VALUE} đòn: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 349,
+  "vi": "Chạy: {COUNT}/{TARGET_COUNT} mét"
+ },
+ {
+  "id": 350,
+  "vi": "Bay: {COUNT}/{TARGET_COUNT} mét"
+ },
+ {
+  "id": 351,
+  "vi": "Phá khiên: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 352,
+  "vi": "Hồi sinh: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 353,
+  "vi": "Hồi sinh khi chơi Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 354,
+  "vi": "Né kẻ địch: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 355,
+  "vi": "Né rồi Tấn công bằng Jaguar: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 356,
+  "vi": "Ném kẻ địch bằng Coscorrona ở Đền Rắn: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 357,
+  "vi": "Mở khóa {TEXT}"
+ },
+ {
+  "id": 358,
+  "vi": "Hạ kẻ địch khi đầy máu: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 359,
+  "vi": "Hạ kẻ địch khi còn ít máu: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 360,
+  "vi": "Hạ kẻ địch bằng {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 361,
+  "vi": "Hạ kẻ địch chỉ bằng {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 362,
+  "vi": "Hạ kẻ địch dùng {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 363,
+  "vi": "Hạ kẻ địch một đòn bằng {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 364,
+  "vi": "Hạ gục bằng mọi người chơi Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 365,
+  "vi": "Hạ gục khi là Gà: {COUNT}/{TARGET_COUNT}"
+ }
+]

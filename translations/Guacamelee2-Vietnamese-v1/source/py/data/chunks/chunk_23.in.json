@@ -1,0 +1,297 @@
+[
+ {
+  "id": 1341,
+  "ctx": "Villachula | PinataEmporiumNew_End1 | ",
+  "en": "{WAVEY}Phew...{/WAVEY}"
+ },
+ {
+  "id": 1342,
+  "ctx": "Villachula | PinataEmporiumNew_End2 | ",
+  "en": "Luchador, we share a passion for smashin'.\\nYou've made this old man's heart sing."
+ },
+ {
+  "id": 1343,
+  "ctx": "Villachula | PinataEmporiumNew_End3 | ",
+  "en": "I want you to take what's in this chest.\\nCarry our love of piñatas wherever you go!!"
+ },
+ {
+  "id": 1344,
+  "ctx": "Villachula | PinataEmporiumNew_EndExtra1 | ",
+  "en": "Carry our love of piñatas wherever you go!!"
+ },
+ {
+  "id": 1345,
+  "ctx": "Villachula | DLC1_MunecoScene_Prompt | ",
+  "en": "Press {Y} to perform!"
+ },
+ {
+  "id": 1346,
+  "ctx": "Villachula | DLC1_MunecoScene_Line1 | ",
+  "en": "Hey, get off the stage!"
+ },
+ {
+  "id": 1347,
+  "ctx": "Villachula | DLC1_MunecoScene_Line2 | ",
+  "en": "Security! {SHAKY}SECURITY!!{/SHAKY}"
+ },
+ {
+  "id": 1348,
+  "ctx": "Villachula | DLC1_MunecoScene_Line3 | ",
+  "en": "Friends, friends! This is a celebration!"
+ },
+ {
+  "id": 1349,
+  "ctx": "Villachula | DLC1_MunecoScene_Line4 | ",
+  "en": "We should all be free to express our joy,\\nhowever the muse speaks through us!"
+ },
+ {
+  "id": 1350,
+  "ctx": "Villachula | DLC1_MunecoScene_Line5 | ",
+  "en": "Thank you for sharing this moment\\nwith us, strange clown!"
+ },
+ {
+  "id": 1351,
+  "ctx": "Desert | Desert_MolotovTut | ",
+  "en": "Dodge through fire!\\nPress {RSTICKLEFT}\\{RSTICKRIGHT} or {L2}"
+ },
+ {
+  "id": 1352,
+  "ctx": "Desert | Desert_MolotovTut_PC | ",
+  "en": "Dodge through fire!\\nPress {L2}"
+ },
+ {
+  "id": 1353,
+  "ctx": "Desert | Desert_DimSwapTut-01 | ",
+  "en": "Press {R2} to Swap Dimensions!"
+ },
+ {
+  "id": 1354,
+  "ctx": "Desert | Desert_DimSwapTut-02-MP | ",
+  "en": "Co-op Tip: {R2} Swaps Dimensions for ALL players.\\nUse {R1} to Swap only yourself"
+ },
+ {
+  "id": 1355,
+  "ctx": "Desert | UayChivo_UnlockDblJump-00 | ",
+  "en": "Viento\\nCantan las hojas,\\nbailan las peras en el peral;\\pgira la rosa,\\nrosa del viento, no del rosal."
+ },
+ {
+  "id": 1356,
+  "ctx": "Desert | UayChivo_UnlockDblJump-01 | ",
+  "en": "Nubes y nubes\\nflotan dormidas, algas del aire;\\ptodo el espacio, fuerza de nadie."
+ },
+ {
+  "id": 1357,
+  "ctx": "Desert | UayChivo_UnlockDblJump-02 | ",
+  "en": "Be the wind my friend, this is Double Jump!"
+ },
+ {
+  "id": 1358,
+  "ctx": "Desert | Desert_ZopeIntro-00 | ",
+  "en": "Fine, we'll play along with Salvador's little game for now, but let's\\nnot forget that stealing the {RGBA(255,255,0,255)}Golden Egg{/rgba} is the real goal here.\\nWe won't be henchmen for long!\\pI swear upon the cage that once imprisoned me\\nthat I will not allow my quest to be compromised!!\\p...LEAST of all by that neurotic musclehead!\\nThat guy should take a cough drop.\\nSometimes you are just way too nice, Cactuardo.\\pAnyways, I'll sneak through the golden toilets and let you in..."
+ },
+ {
+  "id": 1359,
+  "ctx": "Desert | Desert_ZopeIntro-01 | ",
+  "en": "Um, excuse me?\\nCan't you see we're plotting here?"
+ },
+ {
+  "id": 1360,
+  "ctx": "Desert | UayChivo_SlamUnlocked-00 | ",
+  "en": "Hey Juan-"
+ },
+ {
+  "id": 1361,
+  "ctx": "Desert | UayChivo_SlamUnlocked-01 | ",
+  "en": "It's about time you got here!"
+ },
+ {
+  "id": 1362,
+  "ctx": "Desert | UayChivo_SlamUnlocked-02 | ",
+  "en": "I've been waiting for {shaky}AGES{/shaky}!"
+ },
+ {
+  "id": 1363,
+  "ctx": "Desert | UayChivo_SlamUnlocked-03 | ",
+  "en": "Wait, I thought you had the next statue?\\nWhy are you yelling?"
+ },
+ {
+  "id": 1364,
+  "ctx": "Desert | UayChivo_SlamUnlocked-04 | ",
+  "en": "No, {WAVEY}I've{/WAVEY} got Frog Slam, you've got \"\"Butt\"\" something."
+ },
+ {
+  "id": 1365,
+  "ctx": "Desert | UayChivo_SlamUnlocked-05 | ",
+  "en": "Well, I ain't going nowhere!"
+ },
+ {
+  "id": 1366,
+  "ctx": "Desert | UayChivo_SlamUnlocked-06 | ",
+  "en": "Look guy, are you from the SLOW Timeline or what?"
+ },
+ {
+  "id": 1367,
+  "ctx": "Desert | UayChivo_SlamUnlocked-07 | ",
+  "en": "*Sniff* Are you from the MEAN Timeline!?"
+ },
+ {
+  "id": 1368,
+  "ctx": "Desert | UayChivo_SlamUnlocked-08 | ",
+  "en": "Yeah? What if I am? What are you going to do?\\nCry to your mommy?"
+ },
+ {
+  "id": 1369,
+  "ctx": "Desert | UayChivo_SlamUnlocked-08b | ",
+  "en": "*Sniff* *Sniff*\\nYeah maybe I will..."
+ },
+ {
+  "id": 1370,
+  "ctx": "Desert | UayChivo_SlamUnlocked-09 | ",
+  "en": "Alright buddy, you better listen up,\\nI don't want to repeat myself.\\pPress {LSTICKDOWN}+{B} in the air to Frog Slam.\\nGot it?"
+ },
+ {
+  "id": 1371,
+  "ctx": "Desert | UayChivo_SlamUnlocked-After | ",
+  "en": "For crying out loud,\\npress {LSTICKDOWN}+{B} in the {SHAKY}AIR{/SHAKY} to Frog Slam!"
+ },
+ {
+  "id": 1372,
+  "ctx": "Desert | Desert_SlamTut | ",
+  "en": "Press {LSTICKDOWN}+{B} in the air to Frog Slam!"
+ },
+ {
+  "id": 1373,
+  "ctx": "Desert | WhiteShieldTutorial | ",
+  "en": "Three {X} or {B} Attacks in a row\\n will break a {RGBA(255,255,255,255)White Shield.{/RGBA}\\nBe FAST! It regenerates!"
+ },
+ {
+  "id": 1374,
+  "ctx": "Desert | Desert_UayPekIntro-00 | ",
+  "en": "Uay Pek! I thought I smelled damp cabbages, but it's just\\na washed-up old dog-lady. You look worse than ever."
+ },
+ {
+  "id": 1375,
+  "ctx": "Desert | Desert_UayPekIntro-01 | ",
+  "en": "Chivo, my old nemesis slash greatest regret.\\nJust fresh from the HOPELESS LOSER Timeline?"
+ },
+ {
+  "id": 1376,
+  "ctx": "Desert | Desert_UayPekIntro-02 | ",
+  "en": "Well yes I was just there visiting YOUR MOM!"
+ },
+ {
+  "id": 1377,
+  "ctx": "Desert | Desert_UayPekIntro-03 | ",
+  "en": "Let's skip the formalities, Chivo - you know how much\\nI love your ugly face, but you already lost this one.\\pTake this as friendly advice: Stay out\\nof my way, and you won't get hurt."
+ },
+ {
+  "id": 1378,
+  "ctx": "Desert | Desert_UayPekIntro-04 | ",
+  "en": "This time is different... even\\nwith you having died 23 times..."
+ },
+ {
+  "id": 1379,
+  "ctx": "Desert | Desert_UayPekIntro-06 | ",
+  "en": "...24, you should know, Salvador is playing with too much power..."
+ },
+ {
+  "id": 1380,
+  "ctx": "Desert | Desert_UayPekIntro-07 | ",
+  "en": "And I have front row seats, darling!\\nLet's enjoy the chaos {shaky}together{/shaky}.\\pYou can't possibly tell me you're\\nnot a bit curious about witnessing--"
+ },
+ {
+  "id": 1381,
+  "ctx": "Desert | Desert_UayPekIntro-08 | ",
+  "en": "The end of the world?"
+ },
+ {
+  "id": 1382,
+  "ctx": "Desert | Desert_UayPekIntro-09 | ",
+  "en": "The beginning of a new chapter of the Mexiverse."
+ },
+ {
+  "id": 1383,
+  "ctx": "Desert | Desert_UayPekIntro-10 | ",
+  "en": "We're already in a new chapter! This is the sequel!\\nYou're even crazier than I remember!!!"
+ },
+ {
+  "id": 1384,
+  "ctx": "Desert | Desert_UayPekIntro-11 | ",
+  "en": "...Crazy like a goat...\\pOh, and Chivo... Lame Mentor Weekly called, they wanna\\noffer you a lifetime subscription for being extra lame."
+ },
+ {
+  "id": 1385,
+  "ctx": "Desert | Desert_UayPekIntro-12 | ",
+  "en": "Oh yeah, well, bad taste magazine called,\\nthey wanna see if you'd like to renew...\\p...She can't hear me."
+ },
+ {
+  "id": 1386,
+  "ctx": "Desert | VillachulaXtabay01 | ",
+  "en": "{WAVEY}Juan the Luchador?{/WAVEY} Alive!?\\pSo it's true."
+ },
+ {
+  "id": 1387,
+  "ctx": "Desert | VillachulaXtabay01b | ",
+  "en": "It's me, X'tabay, of course.\\nI know you recognize me, no one ever forgets my beauty!\\pAlthough this is the new me. Peaceful. Mindful..."
+ },
+ {
+  "id": 1388,
+  "ctx": "Desert | VillachulaXtabay02 | ",
+  "en": "You'd think things would be great without my ex, Calaca.\\nYes, I'm single... but..."
+ },
+ {
+  "id": 1389,
+  "ctx": "Desert | VillachulaXtabay02b | ",
+  "en": "...you and I can never be...\\nI'm too much for you."
+ },
+ {
+  "id": 1390,
+  "ctx": "Desert | VillachulaXtabay02c | ",
+  "en": "Follow me."
+ },
+ {
+  "id": 1391,
+  "ctx": "Desert | VillachulaXtabay03 | ",
+  "en": "I commissioned \"\"The Fall of Calaca\"\" from a local artist.\\nI like how he really captured the suffering."
+ },
+ {
+  "id": 1392,
+  "ctx": "Desert | VillachulaXtabay04 | ",
+  "en": "Salvador is the real deal, Juan...\\pHis fight with Calaca... I had never seen such amazing technique!\\nHis Rooster Uppercut could break ANY shield!\\pBut that Mask of his... It's killing him."
+ },
+ {
+  "id": 1393,
+  "ctx": "Desert | VillachulaXtabay05 | ",
+  "en": "Come, I have something that may help you..."
+ },
+ {
+  "id": 1394,
+  "ctx": "Desert | VillachulaXtabay06 | ",
+  "en": "Do you like my alebrije sanctuary?\\nThey're all rescues, you know."
+ },
+ {
+  "id": 1395,
+  "ctx": "Desert | VillachulaXtabay07 | ",
+  "en": "Although I'd like to think that..."
+ },
+ {
+  "id": 1396,
+  "ctx": "Desert | VillachulaXtabay08 | ",
+  "en": "THEY rescued ME."
+ },
+ {
+  "id": 1397,
+  "ctx": "Desert | VillachulaXtabay09 | ",
+  "en": "You'll need this if you intend to take on Salvador."
+ },
+ {
+  "id": 1398,
+  "ctx": "Desert | VillachulaXtabay10 | ",
+  "en": "I don't know if you'll actually stand a chance against him...\\nBut I wish you the best of luck, Juan."
+ },
+ {
+  "id": 1399,
+  "ctx": "Desert | VillachulaXtabay_After | ",
+  "en": "I wonder where Calaca is now..\\nDoes he ever think about me?"
+ }
+]

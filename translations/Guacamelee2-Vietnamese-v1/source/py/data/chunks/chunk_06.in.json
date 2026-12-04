@@ -1,0 +1,422 @@
+[
+ {
+  "id": 366,
+  "ctx": "Upgrades | GameFeat_UayPekLWKill | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill as Uay Pek in LW: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 367,
+  "ctx": "Upgrades | GameFeat_ComboThenKill | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill soon after combo {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 368,
+  "ctx": "Upgrades | GameFeat_ComboAdvancedUniqueCount | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Land unique advanced combos: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 369,
+  "ctx": "Upgrades | GameFeat_RunAsChicken | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Run as a chicken: {COUNT}/{TARGET_COUNT} meters"
+ },
+ {
+  "id": 370,
+  "ctx": "Upgrades | GameFeat_FlyAsChicken | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Fly as a chicken: {COUNT}/{TARGET_COUNT} meters"
+ },
+ {
+  "id": 371,
+  "ctx": "Upgrades | GameFeat_CompleteSkillTree | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Purchase all {TEXT} Skills: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 372,
+  "ctx": "Demo | GDCDemo_Salvador00 | ",
+  "en": "A \"shell\", like a TURTLE!?"
+ },
+ {
+  "id": 373,
+  "ctx": "Demo | GDCDemo_UayPek00 | ",
+  "en": "No, like a hard tortilla, but folded..."
+ },
+ {
+  "id": 374,
+  "ctx": "Demo | GDCDemo_Salvador01 | ",
+  "en": "FOOLS!"
+ },
+ {
+  "id": 375,
+  "ctx": "Demo | GDCDemo_UayPek01 | ",
+  "en": "Well... don't knock it 'til you've tried it --\\n*sniff*..."
+ },
+ {
+  "id": 376,
+  "ctx": "Demo | GDCDemo_UayPek02 | ",
+  "en": "What is that smell?"
+ },
+ {
+  "id": 377,
+  "ctx": "Demo | GDCDemo_Salvador02 | ",
+  "en": "Another luchador!?\\n{SHAKY}I CAN'T deal with this right now!{/SHAKY}"
+ },
+ {
+  "id": 378,
+  "ctx": "Demo | GDCDemo_UayPek03 | ",
+  "en": "I'll take care of it, Salvador."
+ },
+ {
+  "id": 379,
+  "ctx": "Demo | GDCDemo_UayPek04 | ",
+  "en": "All this talk of food is making me hungry..."
+ },
+ {
+  "id": 380,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Explaination01 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Explaination01"
+ },
+ {
+  "id": 381,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Heal01 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Heal01"
+ },
+ {
+  "id": 382,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive1 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive1"
+ },
+ {
+  "id": 383,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive2 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive2"
+ },
+ {
+  "id": 384,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive3 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive3"
+ },
+ {
+  "id": 385,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive4 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive4"
+ },
+ {
+  "id": 386,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive5 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive5"
+ },
+ {
+  "id": 387,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive6 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive6"
+ },
+ {
+  "id": 388,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive7 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive7"
+ },
+ {
+  "id": 389,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive8 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive8"
+ },
+ {
+  "id": 390,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive9 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive9"
+ },
+ {
+  "id": 391,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive10 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive10"
+ },
+ {
+  "id": 392,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive11 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive11"
+ },
+ {
+  "id": 393,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive12 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive12"
+ },
+ {
+  "id": 394,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive13 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive13"
+ },
+ {
+  "id": 395,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive14 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive14"
+ },
+ {
+  "id": 396,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive15 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive15"
+ },
+ {
+  "id": 397,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive16 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive16"
+ },
+ {
+  "id": 398,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive17 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive17"
+ },
+ {
+  "id": 399,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive18 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive18"
+ },
+ {
+  "id": 400,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive19 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive19"
+ },
+ {
+  "id": 401,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive20 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive20"
+ },
+ {
+  "id": 402,
+  "ctx": "SavePoint | IGF_Savepoint - Cave - Passive21 | Skeleton Tells No Save UpdatedV3: Unused.",
+  "en": "IGF_Savepoint - Cave - Passive21"
+ },
+ {
+  "id": 403,
+  "ctx": "SavePoint | TreasureHunter Treasure15 | TreadureHunter Quest",
+  "en": "You found fifteen treasures!?\\pI'm going to level with you...\\nmy Grandma can find ten in her sleep.\\pBut fifteen? Now that's impressive!"
+ },
+ {
+  "id": 404,
+  "ctx": "SavePoint | ComboMaster1 FirstTime | ComboMaster Quest UpdatedV3: Unused.",
+  "en": "ComboMaster1 FirstTime"
+ },
+ {
+  "id": 405,
+  "ctx": "SavePoint | ComboMaster1 No Chickens | ComboMaster Quest UpdatedV3: Unused.",
+  "en": "ComboMaster1 No Chickens"
+ },
+ {
+  "id": 406,
+  "ctx": "SavePoint | ComboMaster1 Intro | ComboMaster Quest UpdatedV3: Unused.",
+  "en": "ComboMaster1 Intro"
+ },
+ {
+  "id": 407,
+  "ctx": "SavePoint | ComboMaster1 SayNo | ComboMaster Quest UpdatedV3: Unused.",
+  "en": "ComboMaster1 SayNo"
+ },
+ {
+  "id": 408,
+  "ctx": "SavePoint | ComboMaster1 Reminder | ComboMaster Quest UpdatedV3: Unused.",
+  "en": "ComboMaster1 Reminder"
+ },
+ {
+  "id": 409,
+  "ctx": "SavePoint | ComboMaster1 Setup | ComboMaster Quest UpdatedV3: Unused.",
+  "en": "ComboMaster1 Setup"
+ },
+ {
+  "id": 410,
+  "ctx": "SavePoint | ComboSmash2 | ",
+  "en": "Boom!"
+ },
+ {
+  "id": 411,
+  "ctx": "SavePoint | ComboAirSmash2 | ",
+  "en": "Air Boom!"
+ },
+ {
+  "id": 412,
+  "ctx": "SavePoint | ComboSpecialUppercut2 | ",
+  "en": "Super Rooster Uppercut"
+ },
+ {
+  "id": 413,
+  "ctx": "SavePoint | ComboSpecialUppercut3 | ",
+  "en": "Super-Mega Rooster Uppercut"
+ },
+ {
+  "id": 414,
+  "ctx": "SavePoint | ComboSpecialSlam2 | ",
+  "en": "Super Frog Slam"
+ },
+ {
+  "id": 415,
+  "ctx": "SavePoint | ComboSpecialSlam3 | ",
+  "en": "Super-Mega Frog Slam"
+ },
+ {
+  "id": 416,
+  "ctx": "SavePoint | ComboSpecialHeadbutt2 | ",
+  "en": "Super KO Headbutt"
+ },
+ {
+  "id": 417,
+  "ctx": "SavePoint | ComboSpecialHeadbutt3 | ",
+  "en": "Super-Mega KO Headbutt"
+ },
+ {
+  "id": 418,
+  "ctx": "SavePoint | ComboSpecialWallRun | UpdatedV2",
+  "en": "Wall Climb"
+ },
+ {
+  "id": 419,
+  "ctx": "SavePoint | ComboSpecialDownThrow2 | ",
+  "en": "PILE DRIVEEERRR!"
+ },
+ {
+  "id": 420,
+  "ctx": "SavePoint | ComboSpecialForwardThrow2 | ",
+  "en": "DAS BOOOOOT!"
+ },
+ {
+  "id": 421,
+  "ctx": "SavePoint | ComboSpecialUpThrow | ",
+  "en": "Rocket Kick!"
+ },
+ {
+  "id": 422,
+  "ctx": "SavePoint | ComboSpecialUpThrow2 | ",
+  "en": "ROOOCKET KIIIIICK!"
+ },
+ {
+  "id": 423,
+  "ctx": "SavePoint | ComboPolloThrow1 | ",
+  "en": "Pollo Throw"
+ },
+ {
+  "id": 424,
+  "ctx": "SavePoint | ComboPolloSmash | ",
+  "en": "Pollo Smash"
+ },
+ {
+  "id": 425,
+  "ctx": "SavePoint | ComboPolloUppercut | ",
+  "en": "Pollo Uppercut"
+ },
+ {
+  "id": 426,
+  "ctx": "SavePoint | ComboPolloDownercut | ",
+  "en": "Pollo Downercut"
+ },
+ {
+  "id": 427,
+  "ctx": "SavePoint | ComboGiantChupacabra | ",
+  "en": "Chupacabra Gigante!!!"
+ },
+ {
+  "id": 428,
+  "ctx": "SavePoint | ComboKillPicolo | ",
+  "en": "Chaneque Cha-Nuked!!"
+ },
+ {
+  "id": 429,
+  "ctx": "SavePoint | ComboKillBarrel | ",
+  "en": "Barrel Blasted"
+ },
+ {
+  "id": 430,
+  "ctx": "SavePoint | ComboKillLeaper | ",
+  "en": "Leaper Grounded!!"
+ },
+ {
+  "id": 431,
+  "ctx": "SavePoint | ComboKillSkullFlyer | ",
+  "en": "Flyer Flattened!!"
+ },
+ {
+  "id": 432,
+  "ctx": "SavePoint | ComboKillPinataHead | ",
+  "en": "Pinata-Head Punched-Out!!!"
+ },
+ {
+  "id": 433,
+  "ctx": "SavePoint | ComboKillHeavyHand | ",
+  "en": "Clobber-Brute Crushed!!"
+ },
+ {
+  "id": 434,
+  "ctx": "SavePoint | ComboKillDodgeSkeleton | ",
+  "en": "Slicer Diced!!"
+ },
+ {
+  "id": 435,
+  "ctx": "SavePoint | ComboKillBabyPounder | ",
+  "en": "Pounder Put-Down!!"
+ },
+ {
+  "id": 436,
+  "ctx": "SavePoint | ComboKillGiantAlux | ",
+  "en": "Massive Alux Busted!!!"
+ },
+ {
+  "id": 437,
+  "ctx": "SavePoint | ComboKillGiantPounder | ",
+  "en": "Gigantic Pounder Denied!!"
+ },
+ {
+  "id": 438,
+  "ctx": "SavePoint | ComboKillMolotov | ",
+  "en": "Fire-Thrower Extinguished!!"
+ },
+ {
+  "id": 439,
+  "ctx": "SavePoint | ComboKillSlowPoke | ",
+  "en": "Slowpoke Slow-Slammed!!"
+ },
+ {
+  "id": 440,
+  "ctx": "SavePoint | ComboKillSuperSlowPoke | ",
+  "en": "Super-Slowpoke Out-Maneuvered!!!"
+ },
+ {
+  "id": 441,
+  "ctx": "SavePoint | ComboKillSniper | ",
+  "en": "Boneslinger Dis-Armed!!!"
+ },
+ {
+  "id": 442,
+  "ctx": "SavePoint | ComboKillTeleporter | ",
+  "en": "Teleporter Dematerialized!!"
+ },
+ {
+  "id": 443,
+  "ctx": "SavePoint | ComboKillShamanSpawner | ",
+  "en": "Shaman Despawned!!!"
+ },
+ {
+  "id": 444,
+  "ctx": "SavePoint | ComboKillBombFace | ",
+  "en": "BOMB-HEAD DROPPED!!!"
+ },
+ {
+  "id": 445,
+  "ctx": "SavePoint | ComboKillShamanEnrager | ",
+  "en": "Shaman Settled Down!!"
+ },
+ {
+  "id": 446,
+  "ctx": "SavePoint | ComboKillTunnelChaser | ",
+  "en": "Tunneller Excavated!!!"
+ },
+ {
+  "id": 447,
+  "ctx": "SavePoint | ComboKillMosquitoChupa | ",
+  "en": "Chupa-Diver Destroyed!!"
+ },
+ {
+  "id": 448,
+  "ctx": "SavePoint | ComboKillHammaSlamma | ",
+  "en": "Hammer-Slammer Out-Smarted!!!"
+ },
+ {
+  "id": 449,
+  "ctx": "SavePoint | ComboKillGreenElite | ",
+  "en": "Void-Skeleton Voided!!"
+ }
+]

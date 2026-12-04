@@ -1,0 +1,338 @@
+[
+ {
+  "id": 366,
+  "vi": "Hạ gục bằng Uay Pek ở Thế giới người sống: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 367,
+  "vi": "Hạ gục ngay sau combo {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 368,
+  "vi": "Tung combo nâng cao khác nhau: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 369,
+  "vi": "Chạy khi là gà: {COUNT}/{TARGET_COUNT} mét"
+ },
+ {
+  "id": 370,
+  "vi": "Bay khi là gà: {COUNT}/{TARGET_COUNT} mét"
+ },
+ {
+  "id": 371,
+  "vi": "Mua mọi Kỹ năng {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 372,
+  "vi": "Một cái \"vỏ\", như RÙA á!?"
+ },
+ {
+  "id": 373,
+  "vi": "Không, như bánh tortilla giòn, nhưng gập lại..."
+ },
+ {
+  "id": 374,
+  "vi": "ĐỒ NGỐC!"
+ },
+ {
+  "id": 375,
+  "vi": "Ờ... chưa thử thì đừng chê --\\n*hít hít*..."
+ },
+ {
+  "id": 376,
+  "vi": "Mùi gì thế nhỉ?"
+ },
+ {
+  "id": 377,
+  "vi": "Lại một luchador nữa!?\\n{SHAKY}TA KHÔNG xử lý nổi lúc này đâu!{/SHAKY}"
+ },
+ {
+  "id": 378,
+  "vi": "Để tôi lo vụ này, Salvador."
+ },
+ {
+  "id": 379,
+  "vi": "Nói chuyện đồ ăn nhiều làm tôi đói quá..."
+ },
+ {
+  "id": 380,
+  "vi": "IGF_Savepoint - Cave - Explaination01"
+ },
+ {
+  "id": 381,
+  "vi": "IGF_Savepoint - Cave - Heal01"
+ },
+ {
+  "id": 382,
+  "vi": "IGF_Savepoint - Cave - Passive1"
+ },
+ {
+  "id": 383,
+  "vi": "IGF_Savepoint - Cave - Passive2"
+ },
+ {
+  "id": 384,
+  "vi": "IGF_Savepoint - Cave - Passive3"
+ },
+ {
+  "id": 385,
+  "vi": "IGF_Savepoint - Cave - Passive4"
+ },
+ {
+  "id": 386,
+  "vi": "IGF_Savepoint - Cave - Passive5"
+ },
+ {
+  "id": 387,
+  "vi": "IGF_Savepoint - Cave - Passive6"
+ },
+ {
+  "id": 388,
+  "vi": "IGF_Savepoint - Cave - Passive7"
+ },
+ {
+  "id": 389,
+  "vi": "IGF_Savepoint - Cave - Passive8"
+ },
+ {
+  "id": 390,
+  "vi": "IGF_Savepoint - Cave - Passive9"
+ },
+ {
+  "id": 391,
+  "vi": "IGF_Savepoint - Cave - Passive10"
+ },
+ {
+  "id": 392,
+  "vi": "IGF_Savepoint - Cave - Passive11"
+ },
+ {
+  "id": 393,
+  "vi": "IGF_Savepoint - Cave - Passive12"
+ },
+ {
+  "id": 394,
+  "vi": "IGF_Savepoint - Cave - Passive13"
+ },
+ {
+  "id": 395,
+  "vi": "IGF_Savepoint - Cave - Passive14"
+ },
+ {
+  "id": 396,
+  "vi": "IGF_Savepoint - Cave - Passive15"
+ },
+ {
+  "id": 397,
+  "vi": "IGF_Savepoint - Cave - Passive16"
+ },
+ {
+  "id": 398,
+  "vi": "IGF_Savepoint - Cave - Passive17"
+ },
+ {
+  "id": 399,
+  "vi": "IGF_Savepoint - Cave - Passive18"
+ },
+ {
+  "id": 400,
+  "vi": "IGF_Savepoint - Cave - Passive19"
+ },
+ {
+  "id": 401,
+  "vi": "IGF_Savepoint - Cave - Passive20"
+ },
+ {
+  "id": 402,
+  "vi": "IGF_Savepoint - Cave - Passive21"
+ },
+ {
+  "id": 403,
+  "vi": "Cậu tìm được mười lăm kho báu á!?\\pTôi nói thật nhé...\\nbà tôi ngủ mà cũng tìm được mười cái.\\pNhưng mười lăm? Giờ thì ấn tượng đấy!"
+ },
+ {
+  "id": 404,
+  "vi": "ComboMaster1 FirstTime"
+ },
+ {
+  "id": 405,
+  "vi": "ComboMaster1 No Chickens"
+ },
+ {
+  "id": 406,
+  "vi": "ComboMaster1 Intro"
+ },
+ {
+  "id": 407,
+  "vi": "ComboMaster1 SayNo"
+ },
+ {
+  "id": 408,
+  "vi": "ComboMaster1 Reminder"
+ },
+ {
+  "id": 409,
+  "vi": "ComboMaster1 Setup"
+ },
+ {
+  "id": 410,
+  "vi": "Bùm!"
+ },
+ {
+  "id": 411,
+  "vi": "Bùm Trên Không!"
+ },
+ {
+  "id": 412,
+  "vi": "Siêu Móc Gà Trống"
+ },
+ {
+  "id": 413,
+  "vi": "Siêu Móc Gà Trống Tối Thượng"
+ },
+ {
+  "id": 414,
+  "vi": "Siêu Đập Ếch"
+ },
+ {
+  "id": 415,
+  "vi": "Siêu Đập Ếch Tối Thượng"
+ },
+ {
+  "id": 416,
+  "vi": "Siêu Húc Đầu KO"
+ },
+ {
+  "id": 417,
+  "vi": "Siêu Húc Đầu KO Tối Thượng"
+ },
+ {
+  "id": 418,
+  "vi": "Leo Tường"
+ },
+ {
+  "id": 419,
+  "vi": "ĐẬP CỌOOOC!"
+ },
+ {
+  "id": 420,
+  "vi": "DAS BOOOOOT!"
+ },
+ {
+  "id": 421,
+  "vi": "Đá Tên Lửa!"
+ },
+ {
+  "id": 422,
+  "vi": "ĐÁÁÁ TÊÊN LỬAAA!"
+ },
+ {
+  "id": 423,
+  "vi": "Ném Pollo"
+ },
+ {
+  "id": 424,
+  "vi": "Đập Pollo"
+ },
+ {
+  "id": 425,
+  "vi": "Móc Ngược Pollo"
+ },
+ {
+  "id": 426,
+  "vi": "Móc Xuống Pollo"
+ },
+ {
+  "id": 427,
+  "vi": "Chupacabra Gigante!!!"
+ },
+ {
+  "id": 428,
+  "vi": "Chaneque Tan Xác!!"
+ },
+ {
+  "id": 429,
+  "vi": "Thùng Nổ Tung"
+ },
+ {
+  "id": 430,
+  "vi": "Kẻ Nhảy Ngã Sấp!!"
+ },
+ {
+  "id": 431,
+  "vi": "Kẻ Bay Bẹp Dí!!"
+ },
+ {
+  "id": 432,
+  "vi": "Đầu Piñata Bay Màu!!!"
+ },
+ {
+  "id": 433,
+  "vi": "Gã Đập Bị Nghiền!!"
+ },
+ {
+  "id": 434,
+  "vi": "Kẻ Chém Bị Thái!!"
+ },
+ {
+  "id": 435,
+  "vi": "Kẻ Dộng Bị Hạ!!"
+ },
+ {
+  "id": 436,
+  "vi": "Alux Khổng Lồ Vỡ Vụn!!!"
+ },
+ {
+  "id": 437,
+  "vi": "Kẻ Dộng Khổng Lồ Bị Chặn!!"
+ },
+ {
+  "id": 438,
+  "vi": "Kẻ Phun Lửa Bị Dập!!"
+ },
+ {
+  "id": 439,
+  "vi": "Chậm Chạp Bị Đập Chậm!!"
+ },
+ {
+  "id": 440,
+  "vi": "Siêu Chậm Chạp Bị Qua Mặt!!!"
+ },
+ {
+  "id": 441,
+  "vi": "Xạ Thủ Xương Bị Tước Vũ Khí!!!"
+ },
+ {
+  "id": 442,
+  "vi": "Kẻ Dịch Chuyển Tan Biến!!"
+ },
+ {
+  "id": 443,
+  "vi": "Pháp Sư Bị Giải Triệu!!!"
+ },
+ {
+  "id": 444,
+  "vi": "ĐẦU BOM RƠI RỒI!!!"
+ },
+ {
+  "id": 445,
+  "vi": "Pháp Sư Hạ Hỏa!!"
+ },
+ {
+  "id": 446,
+  "vi": "Kẻ Đào Hầm Bị Moi Lên!!!"
+ },
+ {
+  "id": 447,
+  "vi": "Chupa Bổ Nhào Bị Diệt!!"
+ },
+ {
+  "id": 448,
+  "vi": "Kẻ Đập Búa Bị Đánh Bại!!!"
+ },
+ {
+  "id": 449,
+  "vi": "Xương Hư Vô Thành Hư Vô!!"
+ }
+]

@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1849,
+  "ctx": "Hell | Hell_FirstChickenScene04 | ",
+  "en": "Make haste!! Only you can stop this {RGBA(255,204,0,255)}menace{/RGBA} \\nbefore it destroys all we hold dear!"
+ },
+ {
+  "id": 1850,
+  "ctx": "Hell | Hell_SecondChickenScene01 | ",
+  "en": "Grave tidings, Chosen One. The {RGBA(255,204,0,255)}evil vulture{/RGBA}\\nhas been joined by the unstoppable {SHAKY}{RGBA(102,255,102,255)}Cactuardo{/RGBA}{/SHAKY}."
+ },
+ {
+  "id": 1851,
+  "ctx": "Hell | Hell_SecondChickenScene02 | ",
+  "en": "But fear not. We have prepared an \\n{RGBA(0,174,255,255)}{WAVEY}Ancient Weapon{/WAVEY}{/RGBA} to aid you in your battle."
+ },
+ {
+  "id": 1852,
+  "ctx": "Hell | Hell_SecondChickenScene03 | ",
+  "en": "The Prophecy will be fulfilled!\\nYou will deliver us from the \\n{RGBA(255,204,0,255)}Bird-who-must-not-be-named{/RGBA}! \\pPush on, Chosen One.\\nThe {RGBA(0,174,255,255)}{WAVEY}Ancient Weapon{/WAVEY}{/RGBA} is just ahead!"
+ },
+ {
+  "id": 1853,
+  "ctx": "Hell | Hell_LastChickenScene01 | ",
+  "en": "We have cornered the {RGBA(255,204,0,255)}evil vulture{/RGBA} and his {SHAKY}{RGBA(102,255,102,255)}abomination{/RGBA}{/SHAKY}... \\nbut the {RGBA(0,174,255,255)}{WAVEY}Ancient Weapon{/WAVEY}{/RGBA} has been misplaced!!"
+ },
+ {
+  "id": 1854,
+  "ctx": "Hell | Hell_LastChickenScene01b | ",
+  "en": "Our victory is hopeless without the {RGBA(0,174,255,255)}{WAVEY}Ancient Weapon{/WAVEY}{/RGBA}! \\nPerhaps it was dropped in a previous room??"
+ },
+ {
+  "id": 1855,
+  "ctx": "Hell | Hell_LastChickenScene02 | ",
+  "en": "...did you by chance encounter a large feather? \\n...bestowing great strength to all who touch it?"
+ },
+ {
+  "id": 1856,
+  "ctx": "Hell | Hell_LastChickenScene03 | ",
+  "en": "{SHAKY}Oh!!{/SHAKY} You found the {RGBA(0,174,255,255)}Ancient Weapon{/RGBA}??"
+ },
+ {
+  "id": 1857,
+  "ctx": "Hell | Hell_LastChickenScene04 | ",
+  "en": "Oh, you... used it already."
+ },
+ {
+  "id": 1858,
+  "ctx": "Hell | Hell_LastChickenScene05 | ",
+  "en": "...oh."
+ },
+ {
+  "id": 1859,
+  "ctx": "Hell | Hell_LastChickenScene06 | ",
+  "en": "Well, uh. Good luck? \\nRight through this hole please."
+ },
+ {
+  "id": 1860,
+  "ctx": "Hell | Hell_MustFightCactuardo | ",
+  "en": "Fearless Chosen One! You are confused!\\nThe {RGBA(255,204,0,255)}Bird-who-must-not-be-named{/RGBA} is\\nthrough the hole just in front of me!"
+ },
+ {
+  "id": 1861,
+  "ctx": "Hell | Hell_ChickenEggPassiveTutorial | ",
+  "en": "Press {B} to\\nlay an egg."
+ },
+ {
+  "id": 1862,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-00 | ",
+  "en": "Ha ha, that was a valiant attempt, Luchador!\\pBut you're in some SERIOUS trouble now,\\nbecause Cactuardo's JUST GETTING STARTED!!"
+ },
+ {
+  "id": 1863,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-01 | ",
+  "en": "Cactuardo, go body that fool!!"
+ },
+ {
+  "id": 1864,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-03 | ",
+  "en": "The Heavens be praised!\\nWe have finally recovered the {WAVEY}{RGBA(255,255,0,255)}Golden Egg{/RGBA}{/WAVEY}!"
+ },
+ {
+  "id": 1865,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-03b | ",
+  "en": "{WAVEY}{RGBA(255,255,0,255)}Golden Egg{/RGBA}{/WAVEY}!"
+ },
+ {
+  "id": 1866,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-04 | ",
+  "en": "Chosen One, if the-"
+ },
+ {
+  "id": 1867,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-05 | ",
+  "en": "*GASP*"
+ },
+ {
+  "id": 1868,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-05c | ",
+  "en": "T-this is fine...\\pIt's probably just a scratch."
+ },
+ {
+  "id": 1869,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-06 | ",
+  "en": "The... the {RGBA(255,255,0,255)}Egg{/RGBA} has CHOSEN you!!!\\nIt gave you a piece of the {RGBA(255,255,255,255)}Special Key{/RGBA}!"
+ },
+ {
+  "id": 1870,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-07 | ",
+  "en": "Chosen One, perhaps you are the One Who Will Find the {RGBA(255,255,255,255)}Pieces of the Key{/rgba}!!\\nHe who assembles the {RGBA(255,255,255,255)}SPECIAL KEY{/RGBA} shall open the {RGBA(255,255,255,255)}IMPORTANT DOOR{/RGBA}!!"
+ },
+ {
+  "id": 1871,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-07b | ",
+  "en": "We shall humbly bow before you, Chosen One,\\nfor we are not worthy of seeing you face-to-face."
+ },
+ {
+  "id": 1872,
+  "ctx": "Hell | Hell_ZopeEndFightOutro-08 | ",
+  "en": "Holy, holy, holy is the Chosen Almighty!"
+ },
+ {
+  "id": 1873,
+  "ctx": "Hell | Hell_ChickenGlideUnlockScene1 | ",
+  "en": "Don't give up, traveler. You are courageous, \\nand your power is growing."
+ },
+ {
+  "id": 1874,
+  "ctx": "Hell | Hell_ChickenGlideUnlockScene2 | ",
+  "en": "With our ancient Pollo Glide technique, \\nyou will gain mastery of the elements."
+ },
+ {
+  "id": 1875,
+  "ctx": "Hell | Hell_ChickenGlideUnlockScene3 | ",
+  "en": "Gravity's very hold on you will weaken. \\nYou will float on the air like a valiant leaf!"
+ },
+ {
+  "id": 1876,
+  "ctx": "Hell | Hell_ChickenGlideUnlockScene4 | ",
+  "en": "May the winds of bravery \\nbe ever under your wing!"
+ },
+ {
+  "id": 1877,
+  "ctx": "Hell | Hell_DiablitoReceptionist01_01 | ",
+  "en": "Do you have an appointment with Mr. Diablito?\\nHe's just upstairs doing his triple-checks of our paperwork.\\pI'm guessing this is about the repairs to the Shortcut Walkway?"
+ },
+ {
+  "id": 1878,
+  "ctx": "Hell | Hell_DiablitoReceptionist01_02 | ",
+  "en": "Actually, while you're here, can I get your opinion?"
+ },
+ {
+  "id": 1879,
+  "ctx": "Hell | Hell_DiablitoReceptionist01_03 | ",
+  "en": "On a scale of 1 to 5, 1 being Satisfactory, and 5 being Tortured,\\nHow do you feel about watermelon paintings?"
+ },
+ {
+  "id": 1880,
+  "ctx": "Hell | Hell_DiablitoReceptionist01_04 | ",
+  "en": "Thanks! Your input is most valuable to us."
+ },
+ {
+  "id": 1881,
+  "ctx": "Hell | Hell_DiablitoReceptionist01_05 | ",
+  "en": "Lovely day isn't it!"
+ },
+ {
+  "id": 1882,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_01 | ",
+  "en": "Sorry, Mr. Diablito is not available right now.\\nHe had to rush off to deal with a \"\"disturbance\"\"."
+ },
+ {
+  "id": 1883,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_02 | ",
+  "en": "Would you like to make an appointment?"
+ },
+ {
+  "id": 1884,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_03 | ",
+  "en": "Sure thing. I have the following dates available:"
+ },
+ {
+  "id": 1885,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_03a | ",
+  "en": "Thursday 20th"
+ },
+ {
+  "id": 1886,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_03b | ",
+  "en": "Friday the 13th"
+ },
+ {
+  "id": 1887,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_04 | ",
+  "en": "Thank you! I will let him know."
+ },
+ {
+  "id": 1888,
+  "ctx": "Hell | Hell_DiablitoReceptionist02_05 | ",
+  "en": "By the way, have you seen the movie \"\"The Devil Wears Prada\"\"?\\nIt is SO funny."
+ },
+ {
+  "id": 1889,
+  "ctx": "Hell | Hell_DiablitoIntro01 | ",
+  "en": "{wavey}Juan the Luchador!?{/wavey} Tostada?\\nI haven't seen you guys around in a WHILE!\\p...Or alive at all, for that matter, since Calaca killed you!\\nDeath doesn't always stick though, I get it."
+ },
+ {
+  "id": 1890,
+  "ctx": "Hell | Hell_DiablitoIntro02 | ",
+  "en": "Anyways, it is I, your old frenemy, chief executive of the underworld...\\nIt's me dudes, the {SHAKY}DEVIL{/SHAKY}!\\pI'm trapped in this bangin' rooster body\\nfor eternity, as you may remember.\\pSo, welcome to my domain!\\n...Or, {WAVEY}what's become of it{/WAVEY}, anyway. This is my desk now.\\pThings have not been going so well down here.\\nSalvador has disbanded ALL of our special committees.\\pNo one even fills out their paperwork properly anymore.\\nSomeone turned the Seventh Ring of {RGBA(255,0,0,255)}Hell{/RGBA} into a {SHAKY}SKATING RINK{/SHAKY}!!\\p{SHAKY}It's HORRIBLE{/SHAKY}!"
+ },
+ {
+  "id": 1891,
+  "ctx": "Hell | Hell_DiablitoIntro03 | ",
+  "en": "*Sigh* ...I assume you're trying to stop Salvador?\\nI don't blame you - best of luck, guys, {WAVEY}really{/WAVEY}.\\pYou have a lot of ground to cover if you plan to catch up to him, though.\\pA little bird told me that he already has TWO of the relics,\\nand is closing in on the third as we speak!"
+ },
+ {
+  "id": 1892,
+  "ctx": "Hell | Hell_DiablitoIntro04 | ",
+  "en": "The {RGBA(0,255,0,255)}Jade Relic{/RGBA}...? That's the one we gave Jaguar!\\pWe should hurry, he could be in trouble!"
+ },
+ {
+  "id": 1893,
+  "ctx": "Hell | Hell_DiablitoIntro05 | ",
+  "en": "Fly, my friends! Use the timeline rift just behind me."
+ },
+ {
+  "id": 1894,
+  "ctx": "Hell | Hell_DiablitoIntro06 | ",
+  "en": "I'm gonna be stuck here for a while\\ncorrecting all the mistakes on these papers."
+ },
+ {
+  "id": 1895,
+  "ctx": "Hell | Hell_MimicMimic01 | ",
+  "en": "Why did you punch me?\\nWhy are people ALWAYS punching me?\\pWhat, did someone ring the Bell of Awakening already?\\nCan't I have a siesta in peace without being needlessly pummeled?"
+ },
+ {
+  "id": 1896,
+  "ctx": "Hell | Hell_MimicMimic02 | ",
+  "en": "{WAVEY}Ohhh, thou art the Chosen Undead Chicken!?{/WAVEY}\\pWell {wavey}la di da{/wavey}, Sir Luchador. Perhaps thou hadst better hasten\\nthyself before Salvador ushers in the AGE OF DARKNESS!"
+ },
+ {
+  "id": 1897,
+  "ctx": "Hell | Hell_MimicMimic02b | ",
+  "en": "No, I do NOT have any gold!!\\pAlso: Seriously, you should probably get back to your mission.\\nThat Salvador dude has turned out to be a real JERK."
+ }
+]

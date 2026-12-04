@@ -1,0 +1,287 @@
+[
+ {
+  "id": 1103,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneA_Intro01c | ",
+  "en": "Down here!"
+ },
+ {
+  "id": 1104,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneA_Intro02 | ",
+  "en": "And I thought I had a \\n{WAVEY}thick skull{/WAVEY}...\\pSeriously, though. Watch your step.\\nA bunch of chickens just came through here...\\p...And apparently they missed\\nthe restroom on the way in."
+ },
+ {
+  "id": 1105,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneA_Intro03 | ",
+  "en": "Oh and they had a MAGICIAN with them-\\nI’ve never trusted those guys.\\pAnd so bossy! {WAVEY}ME{/WAVEY} pick a card?\\nWhy don’t {WAVEY}YOU{/WAVEY} pick a card!\\pAnyways, I’ve got no beef with luchadores.\\nMi templo es su templo."
+ },
+ {
+  "id": 1106,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneB_Hand01 | ",
+  "en": "If I knew company was comin', \\nI might've cleaned up some of this goo..."
+ },
+ {
+  "id": 1107,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneB_Hand02 | ",
+  "en": "Just ignore the mess. I'll give you a {WAVEY}hand{/WAVEY}."
+ },
+ {
+  "id": 1108,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneB_Hand03 | ",
+  "en": "Get it? \"\"Give you a hand\"\"...? \\nPretty good, right??"
+ },
+ {
+  "id": 1109,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneB_Hand04 | ",
+  "en": "...sheesh, tough crowd."
+ },
+ {
+  "id": 1110,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneB_DogeTut | ",
+  "en": "Press {RSTICKLEFT}\\{RSTICKRIGHT} or {L2}\\nto Dodge through Enemy Attacks!"
+ },
+ {
+  "id": 1111,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneB_DogeTut_PC | ",
+  "en": "Press {L2}\\nto Dodge through Enemy Attacks!"
+ },
+ {
+  "id": 1112,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneC_RibCageBattle01 | ",
+  "en": "Was that a Rooster Uppercut?? Nice!!"
+ },
+ {
+  "id": 1113,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneC_RibCageBattle02 | ",
+  "en": "WOAH!! Where were they hiding!? \\n...behind him...?? ...{SHAKY}inside{/SHAKY} of him...!?"
+ },
+ {
+  "id": 1114,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneE_SecondHand01 | ",
+  "en": "Hey, lemme give you a lift down."
+ },
+ {
+  "id": 1115,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneE_SecondHand02 | ",
+  "en": "It'll be a {WAVEY}joint{/WAVEY} effort!"
+ },
+ {
+  "id": 1116,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneE_SecondHand03 | ",
+  "en": "A \"\"joint\"\" effort? Nothing?"
+ },
+ {
+  "id": 1117,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneE_SecondHand04 | ",
+  "en": "Alright, back to the drawing board."
+ },
+ {
+  "id": 1118,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneF_EnemyStomp01 | ",
+  "en": "Hold on, I’ve always wanted to try something..."
+ },
+ {
+  "id": 1119,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneF_EnemyStomp02 | ",
+  "en": "Take a hike, squatters!"
+ },
+ {
+  "id": 1120,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneF_EnemyStomp03 | ",
+  "en": "Whew... that was a rush! \\nAbout time someone stood up to these guys!"
+ },
+ {
+  "id": 1121,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneF_EnemyStomp04 | ",
+  "en": "Or should I say stood {WAVEY}on{/WAVEY} them... hahaha!!"
+ },
+ {
+  "id": 1122,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneF_EnemyStomp05 | ",
+  "en": "You don't even need to laugh at that one. \\nI KNOW it was funny."
+ },
+ {
+  "id": 1123,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneF_PlayerStompJoke01 | ",
+  "en": "Hehe... Just kiddin'.\\pI had you going for a second, didn't I? "
+ },
+ {
+  "id": 1124,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco01 | ",
+  "en": "Don't look so glum, buddy. That other fella took a {SHAKY}{RGBA(255,255,0,255)}decoy{/RGBA}{/SHAKY} relic!"
+ },
+ {
+  "id": 1125,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco02 | ",
+  "en": "I just can't abide magicians... they're {WAVEY}suspicious{/WAVEY} folk."
+ },
+ {
+  "id": 1126,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco03 | ",
+  "en": "So maybe you don't laugh at my jokes. \\pMaybe you even groaned and rolled your eyes a few times.\\nThat's fine. At least you're honest!"
+ },
+ {
+  "id": 1127,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco04 | ",
+  "en": "You've earned the real {RGBA(0,255,0,255)}Relic{/RGBA}. \\nI'll let you through..."
+ },
+ {
+  "id": 1128,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco05 | ",
+  "en": "...oh. That's embarrassing. \\nI seem to be stuck."
+ },
+ {
+  "id": 1129,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco06 | ",
+  "en": "Just a rigor mortis flare-up. \\nIt'll pass in a few hours."
+ },
+ {
+  "id": 1130,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco06b | ",
+  "en": "...probably."
+ },
+ {
+  "id": 1131,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco07 | ",
+  "en": "We cannot afford to delay, traveler."
+ },
+ {
+  "id": 1132,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco08 | ",
+  "en": "I bestow upon you the Power of... Pollo. \\nMay it aid you in your quest."
+ },
+ {
+  "id": 1133,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco08b | ",
+  "en": "Do not be afraid..."
+ },
+ {
+  "id": 1134,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneI_PostMuneco09 | ",
+  "en": "Peck the grains of truth and justice, \\nand perhaps we shall meet again..."
+ },
+ {
+  "id": 1135,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneX_PelvisChest | ",
+  "en": "{SHAKY}Buddy!!{/SHAKY} Easy with the goods!!"
+ },
+ {
+  "id": 1136,
+  "ctx": "JadeTemple | JadeTemple_SkeletonGeneralConvo1 | ",
+  "en": "Hey while I’ve got you,\\nmind if I try out some fresh material? \\pYou might not guess it, \\nbut I'm really into live music. \\pI'd play you somethin' right now, \\nbut I've {WAVEY}misplaced my organ!{/WAVEY}"
+ },
+ {
+  "id": 1137,
+  "ctx": "JadeTemple | JadeTemple_SkeletonGeneralConvo2 | ",
+  "en": "I'm kidding, I'm kidding. \\nI haven't had an organ for years. \\pBesides, everyone knows a skeleton's favorite \\ninstrument is his {WAVEY}trom-BONE.{/WAVEY}"
+ },
+ {
+  "id": 1138,
+  "ctx": "JadeTemple | JadeTemple_SkeletonGeneralConvo3 | ",
+  "en": "I'd also love to start a band, but \\nI've got {WAVEY}no body to play with!{/WAVEY} \\pBut seriously, let me know if you\\nwant to jam sometime."
+ },
+ {
+  "id": 1139,
+  "ctx": "JadeTemple | JadeTemple_FinalDoorScene01 | ",
+  "en": "It smells like dancing and\\ncheap cologne in here...\\pWe must be close!"
+ },
+ {
+  "id": 1140,
+  "ctx": "JadeTemple | UayChivo_WallJumpUnlocked00 | ",
+  "en": "{SHAKY}POOOOOOOOOOOOOOOOOWEEEEEEEEEER!!!!!!\\nIN A STATUE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!{/SHAKY}"
+ },
+ {
+  "id": 1141,
+  "ctx": "JadeTemple | UayChivo_WallJumpUnlocked01 | ",
+  "en": "{SHAKY}WALL JUMP IS A POWER THAT IS SO POWERFUL\\nTHAT YOU CAN NOW CLING TO WALLS AND JUMP OFF OF THEM!!!!!\\nPOWERFULLY!!!{/SHAKY}"
+ },
+ {
+  "id": 1142,
+  "ctx": "JadeTemple | UayChivo_WallJumpUnlocked02 | ",
+  "en": "{SHAKY}PRESS {LSTICKLEFT}/{LSTICKRIGHT} TOWARDS A WALL TO HOLD ONTO IT!!!!!!!!!!!\\nPRESS {A} TO JUMP OFF!!!!!!!!!!!!!!!!!!!!!!!!{/SHAKY}\\p{SHAKY}P-P-P-P-P-P-POWER!!!!!!!!{/SHAKY}"
+ },
+ {
+  "id": 1143,
+  "ctx": "JadeTemple | UayChivo_WallJumpUnlocked_After | ",
+  "en": "{SHAKY}PRESS {LSTICKLEFT}/{LSTICKRIGHT} TOWARDS A WALL TO HOLD ONTO IT!!!!!!!!!!!\\nPRESS {A} TO JUMP OFF!!!!!!!!!!!!!!!!!!!!!!!!{/SHAKY}\\pThat's right."
+ },
+ {
+  "id": 1144,
+  "ctx": "JadeTemple | JadeTempleTutorialProjectileDodgeReminder | ",
+  "en": "Press {RSTICKLEFT}\\{RSTICKRIGHT} or {L2}\\nto Dodge through Enemy Projectiles!"
+ },
+ {
+  "id": 1145,
+  "ctx": "JadeTemple | JadeTempleTutorialProjectileDodgeReminder_PC | ",
+  "en": "Press {L2}\\nto Dodge through Enemy Projectiles!"
+ },
+ {
+  "id": 1146,
+  "ctx": "JadeTemple | Tutorial-WallJumpReinforce | ",
+  "en": "Press {LSTICKRIGHT} toward a wall to\\nhold onto it, and jump off with {A}"
+ },
+ {
+  "id": 1147,
+  "ctx": "JadeTemple | Tutorial-UndodgeableProjectiles | ",
+  "en": "White and Purple\\nattacks cannot be dodged."
+ },
+ {
+  "id": 1148,
+  "ctx": "JadeTemple | Tutorial-ChickenPower | ",
+  "en": "Press {L1} to turn into a chicken!"
+ },
+ {
+  "id": 1149,
+  "ctx": "JadeTemple | JuanChallengeChickenJade_01 | ",
+  "en": "The Chosen One, I think there's a piece\\nof the {RGBA(255,255,255,255)}Special Key{/RGBA} hidden somewhere in this area.\\pJust be prepared for the immense danger up ahead...\\nThe whole place is filled with lava!\\pIf I had gone any further, you'd be talking\\nto some fried chicken right now!"
+ },
+ {
+  "id": 1150,
+  "ctx": "JadeTemple | JuanChallengeChickenJade_01-DW | ",
+  "en": "Chosen One! Perfect timing. I think I smell a piece\\nof the {RGBA(255,255,255,255)}Special Key{/RGBA} somewhere nearby.\\pIt's exceedingly dangerous up ahead, though...\\nplease be careful!"
+ },
+ {
+  "id": 1151,
+  "ctx": "Villachula | VillachulaTostada-00 | ",
+  "en": "Villachula..."
+ },
+ {
+  "id": 1152,
+  "ctx": "Villachula | VillachulaTostada-01 | ",
+  "en": "Young Tostada remembers you and your tamales..."
+ },
+ {
+  "id": 1153,
+  "ctx": "Villachula | VillachulaTostada-02 | ",
+  "en": "Let's find this 'Alebrije Alegre'!"
+ },
+ {
+  "id": 1154,
+  "ctx": "Villachula | VillachulaNPC00-00 | ",
+  "en": "Welcome to {RGBA(255,153,0,255)}Villachula{/RGBA}!\\pMost intact town of all the land!"
+ },
+ {
+  "id": 1155,
+  "ctx": "Villachula | VillachulaNPC00-01 | ",
+  "en": "Tsk. Raining again.\\pIt's almost as if it rains every single day..."
+ },
+ {
+  "id": 1156,
+  "ctx": "Villachula | VillachulaNPC01-SeeJaguar00 | ",
+  "en": "You should drop by the posada if you get a chance."
+ },
+ {
+  "id": 1157,
+  "ctx": "Villachula | VillachulaNPC01-SeeJaguar01 | ",
+  "en": "The \"\"Pollo Gordo\"\" restaurant chain is popping up everywhere now...\\nCan't argue with that free breakfast though!"
+ },
+ {
+  "id": 1158,
+  "ctx": "Villachula | VillachulaNPC01-SeeXtabay | ",
+  "en": "Not gonna crash at the inn?\\pIf you'd like to meet some fun people,\\ncheck out X'tabay's house in the {RGBA(255,0,128,255)}Badlands{/RGBA}."
+ },
+ {
+  "id": 1159,
+  "ctx": "Villachula | VillachulaNPC01-Later | ",
+  "en": "Hello my chickens have fallen in\\nwith the wrong crowd.\\pCan you come scare them straight???"
+ }
+]

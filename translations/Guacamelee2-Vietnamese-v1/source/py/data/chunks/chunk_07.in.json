@@ -1,0 +1,382 @@
+[
+ {
+  "id": 450,
+  "ctx": "SavePoint | ComboKillYellowElite | ",
+  "en": "Void-Dasher Rifted!!"
+ },
+ {
+  "id": 451,
+  "ctx": "SavePoint | ComboKillRedElite | ",
+  "en": "Void-Thrower Nullified!!!"
+ },
+ {
+  "id": 452,
+  "ctx": "SavePoint | ComboKillChupaElite | ",
+  "en": "Void-Chupacabra Abolished!!"
+ },
+ {
+  "id": 453,
+  "ctx": "SavePoint | ComboKillUayHeart | ",
+  "en": "Uay-Heart Broken!!!"
+ },
+ {
+  "id": 454,
+  "ctx": "SavePoint | ComboKillMuneco | ",
+  "en": "El Muneco Mitigated!!!"
+ },
+ {
+  "id": 455,
+  "ctx": "SavePoint | ComboKillZope | ",
+  "en": "Zope Body Slammed!!!"
+ },
+ {
+  "id": 456,
+  "ctx": "SavePoint | ComboKillSalSnake | ",
+  "en": "Super Snake Splattered!!!"
+ },
+ {
+  "id": 457,
+  "ctx": "SavePoint | ComboKillCar | ",
+  "en": "Shiny Red Car Wrecked!!!"
+ },
+ {
+  "id": 458,
+  "ctx": "SavePoint | ComboKillMegaCalaca | ",
+  "en": "Calaca Crushed!!!"
+ },
+ {
+  "id": 459,
+  "ctx": "SavePoint | NPC_XTabay_2 | ",
+  "en": "For your kindness I have\\ngiven you the gift of changing between worlds.\\pUse {R2} to switch between the world\\nof the Dead and world of the Living.\\pHead towards the Tule Tree to continue your journey."
+ },
+ {
+  "id": 460,
+  "ctx": "Objectives | AgaveGetAvocado | Default",
+  "en": "Objective: Get the Avocados for Lupita"
+ },
+ {
+  "id": 461,
+  "ctx": "Objectives | PuebluchoGoDT | Default",
+  "en": "Objective: Enter the Portal and save the Mexiverse"
+ },
+ {
+  "id": 462,
+  "ctx": "Objectives | PuebluchoFindCouncil | Default",
+  "en": "Objective: Save the Mexiverse"
+ },
+ {
+  "id": 463,
+  "ctx": "Objectives | PuebluchoGoToJade | Default",
+  "en": "Objective: Find the Council"
+ },
+ {
+  "id": 464,
+  "ctx": "Objectives | PuebluchoGoToBoat | Default",
+  "en": "Objective: Find Mask Guardian Tostada in Los Manglares"
+ },
+ {
+  "id": 465,
+  "ctx": "Objectives | MangroveFindCouncil | Default",
+  "en": "Objective: Go to Pantanillo and seek out the Council"
+ },
+ {
+  "id": 466,
+  "ctx": "Objectives | MangroveGoToTemple | Default",
+  "en": "Objective: Go to the Templo de Jade and retrieve the Jade Relic"
+ },
+ {
+  "id": 467,
+  "ctx": "Objectives | MangroveHook | Default",
+  "en": "Objective: Find a way to reach the Jade Temple entrance"
+ },
+ {
+  "id": 468,
+  "ctx": "Objectives | MangroveTemple | Default",
+  "en": "Objective: Enter the Templo de Jade"
+ },
+ {
+  "id": 469,
+  "ctx": "Objectives | JadeGetTooth | Default",
+  "en": "Objective: Find the Jade Relic"
+ },
+ {
+  "id": 470,
+  "ctx": "Objectives | JadeMuneco | Default",
+  "en": "Objective: Defeat El Muñeco"
+ },
+ {
+  "id": 471,
+  "ctx": "Objectives | JadePostBoss | Default",
+  "en": "Objective: Return to the Council with the Jade Relic"
+ },
+ {
+  "id": 472,
+  "ctx": "Objectives | MangroveGetDashPunch | Default",
+  "en": "Objective: Enter Timeline Rift. Unlock Dash Punch."
+ },
+ {
+  "id": 473,
+  "ctx": "Objectives | MangroveDashPunchToVillachula | Default",
+  "en": "Objective: Bring the Relic to the Alebrije Alegre in Villachula"
+ },
+ {
+  "id": 474,
+  "ctx": "Objectives | VillachulaGoObsidian | Default",
+  "en": "Objective: Get to the Templo de Obsidiana through the Badlands"
+ },
+ {
+  "id": 475,
+  "ctx": "Objectives | VillachulaGotDimSwap | Default",
+  "en": "Objective: Use Dimension Swap to access the Templo de Obsidiana"
+ },
+ {
+  "id": 476,
+  "ctx": "Objectives | ObsidianGetRelic | Default",
+  "en": "Objective: Find the Obsidian Relic"
+ },
+ {
+  "id": 477,
+  "ctx": "Objectives | ObsidianGetRelic2 | Default",
+  "en": "Objective: Follow Uay Pek into the Obsidia Nada. Find the Relic."
+ },
+ {
+  "id": 478,
+  "ctx": "Objectives | ObsidianUayPek | Default",
+  "en": "Objective: Defeat Uay Pek"
+ },
+ {
+  "id": 479,
+  "ctx": "Objectives | ObsidianLeaveTemple | Default",
+  "en": "Objective: Get back to Jaguar in Villachula"
+ },
+ {
+  "id": 480,
+  "ctx": "Objectives | PrisonEscape | Default",
+  "en": "Objective: Find a way out of the Prison"
+ },
+ {
+  "id": 481,
+  "ctx": "Objectives | GetBackToCouncil | Default",
+  "en": "Objective: Get back to the Council"
+ },
+ {
+  "id": 482,
+  "ctx": "Objectives | StopSalvador | Default",
+  "en": "Objective: Find a way to stop Salvador"
+ },
+ {
+  "id": 483,
+  "ctx": "Objectives | GoThroughHell | Default",
+  "en": "Objective: Get to the Templo de la Serpiente, through el Infierno"
+ },
+ {
+  "id": 484,
+  "ctx": "Objectives | FindSnakeTempleEntrance | Default",
+  "en": "Objective: Find the path to the Templo de la Serpiente"
+ },
+ {
+  "id": 485,
+  "ctx": "Objectives | GoToCoastalNun | Default",
+  "en": "Objective: Speak to the Mother Superior to gain access to the Templo de la Serpiente"
+ },
+ {
+  "id": 486,
+  "ctx": "Objectives | EnterSnakeTemple | Default",
+  "en": "Objective: Get to the Templo de la Serpiente and stop Salvador"
+ },
+ {
+  "id": 487,
+  "ctx": "Objectives | CompleteSnakeTemple | Default",
+  "en": "Objective: Stop Salvador from entering El Otromundo"
+ },
+ {
+  "id": 488,
+  "ctx": "Objectives | SnakeTempleComplete | Default",
+  "en": "Objective: Follow Salvador into El Otromundo"
+ },
+ {
+  "id": 489,
+  "ctx": "Objectives | EnteredNother | Default",
+  "en": "Objective: Confront Salvador"
+ },
+ {
+  "id": 490,
+  "ctx": "Objectives | FightSalvador | Default",
+  "en": "Objective: Defeat Salvador and save the Mexiverse"
+ },
+ {
+  "id": 491,
+  "ctx": "Costumes | CostumeXtabay | ",
+  "en": "Xtabay"
+ },
+ {
+  "id": 492,
+  "ctx": "Costumes | CostumeCatrina | ",
+  "en": "Catrina"
+ },
+ {
+  "id": 493,
+  "ctx": "Costumes | DefaultDescription | ",
+  "en": "\\nA luchador hero.\\n\\nBehind the mask\\nlies the soul of a\\npunching poet."
+ },
+ {
+  "id": 494,
+  "ctx": "Costumes | UayChivoDescription | ",
+  "en": "\\nEat grass.\\n\\nKick butt as a goat."
+ },
+ {
+  "id": 495,
+  "ctx": "Costumes | UayChivoAttributes | ",
+  "en": "+ A magic goat"
+ },
+ {
+  "id": 496,
+  "ctx": "Costumes | XtabayDescription | ",
+  "en": "\\nLegendary Sorceress\\n\\nShe washes\\nher majestic\\nhair with\\nenemies' tears."
+ },
+ {
+  "id": 497,
+  "ctx": "Costumes | XtabayAttributes | ",
+  "en": "+ A witch"
+ },
+ {
+  "id": 498,
+  "ctx": "Costumes | PolloAttributes | ",
+  "en": "+ A chicken man"
+ },
+ {
+  "id": 499,
+  "ctx": "Costumes | JorgeCamposAttributes | ",
+  "en": "+ A soccer goalie!"
+ },
+ {
+  "id": 500,
+  "ctx": "Costumes | CatrinaDescription | ",
+  "en": "A skele-lady?"
+ },
+ {
+  "id": 501,
+  "ctx": "Costumes | CatrinaAttributes | ",
+  "en": "+ A skele-lady?"
+ },
+ {
+  "id": 502,
+  "ctx": "Costumes | CostumeUayPek | ",
+  "en": "Uay Pek"
+ },
+ {
+  "id": 503,
+  "ctx": "Costumes | UayPekDescription | ",
+  "en": "A magical skeleton dog"
+ },
+ {
+  "id": 504,
+  "ctx": "Costumes | UayPekAttributes | ",
+  "en": "+ Dead World: Life Leech\\n- Living World: Take\\n   More Damage"
+ },
+ {
+  "id": 505,
+  "ctx": "Costumes | CostumeMuneco | ",
+  "en": "Muñeco"
+ },
+ {
+  "id": 506,
+  "ctx": "Costumes | MunecoDescription | ",
+  "en": "A magician"
+ },
+ {
+  "id": 507,
+  "ctx": "Costumes | MunecoAttributes | ",
+  "en": "+ Fast Chicken Stamina\\n   Regen\\n- Slow Human Stamina\\n   Regen"
+ },
+ {
+  "id": 508,
+  "ctx": "Costumes | JaguarDescription | ",
+  "en": "An honorable warrior\\nAnd a cool cat\\nto boot."
+ },
+ {
+  "id": 509,
+  "ctx": "Costumes | JaguarAttributes | ",
+  "en": "+ More Dmg after a Dodge\\n- Less Dmg Grappling\\n- Salvador Hits Harder"
+ },
+ {
+  "id": 510,
+  "ctx": "Costumes | DonaChamoyaDescription | ",
+  "en": "Skeletal Trainer"
+ },
+ {
+  "id": 511,
+  "ctx": "Costumes | DonaChamoyaAttributes | ",
+  "en": "+ Faster Stam Regen\\n+ More Health Orbs\\n- Deal Less Damage"
+ },
+ {
+  "id": 512,
+  "ctx": "Costumes | FlameFaceDescription | ",
+  "en": "Cursed Cowboy"
+ },
+ {
+  "id": 513,
+  "ctx": "Costumes | FlameFaceAttributes | ",
+  "en": "+ Increase Hit Meter\\n   to Increase Damage\\n- Lower Base Damage"
+ },
+ {
+  "id": 514,
+  "ctx": "Costumes | CoscorronaDescription | ",
+  "en": "Grappler"
+ },
+ {
+  "id": 515,
+  "ctx": "Costumes | CoscorronaAttributes | ",
+  "en": "+ Thrown Enemies make\\n   Hit Enemies Grabbable\\n- Low Dmg Special Moves"
+ },
+ {
+  "id": 516,
+  "ctx": "Costumes | RamirezDescription | ",
+  "en": "Showboat"
+ },
+ {
+  "id": 517,
+  "ctx": "Costumes | RamirezAttributes | ",
+  "en": "+ More Dmg as Chicken\\n- Less Dmg as Human"
+ },
+ {
+  "id": 518,
+  "ctx": "Costumes | UayCocoDescription | ",
+  "en": "Goofy Wizard"
+ },
+ {
+  "id": 519,
+  "ctx": "Costumes | UayCocoAttributes | ",
+  "en": "+ Human Special Moves\\n   Cost Half Stamina\\n- Reduced Max Health"
+ },
+ {
+  "id": 520,
+  "ctx": "Costumes | CostumeSalvador | ",
+  "en": "Salvador"
+ },
+ {
+  "id": 521,
+  "ctx": "Costumes | SalvadorDescription | ",
+  "en": "Punchy Villain"
+ },
+ {
+  "id": 522,
+  "ctx": "Costumes | SalvadorAttributes | ",
+  "en": "+ Very High Damage\\n- Slow Stamina Regen"
+ },
+ {
+  "id": 523,
+  "ctx": "Costumes | CostumeSpiderMiller | ",
+  "en": "Shirtless Arachnid\\nPerson"
+ },
+ {
+  "id": 524,
+  "ctx": "Costumes | PortilloDescription | ",
+  "en": "\\n+ Shirtless\\n- None"
+ },
+ {
+  "id": 525,
+  "ctx": "Costumes | //FlameFaceDescription | ",
+  "en": "\\nHoly smokes your\\nface is on fire!\\n\\nWhy use your fists\\nwhen you can use a\\ngun?"
+ }
+]

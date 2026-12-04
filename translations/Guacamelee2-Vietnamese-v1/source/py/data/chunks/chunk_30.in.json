@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1751,
+  "ctx": "SnakeTemple | Snake_Ending02_04 | ",
+  "en": "Sure thing...\\nI'll create a portal for you now."
+ },
+ {
+  "id": 1752,
+  "ctx": "SnakeTemple | Snake_Ending02_05 | ",
+  "en": "{wavey}CABRA-CADABRA!{/wavey}\\nOne portal - coming up!"
+ },
+ {
+  "id": 1753,
+  "ctx": "SnakeTemple | Snake_Ending02_06 | ",
+  "en": "Uhh... My staff must be frozen.\\nLet me try turning it off and back on again, one sec."
+ },
+ {
+  "id": 1754,
+  "ctx": "SnakeTemple | Snake_Ending02_07 | ",
+  "en": "You restored the relics.\\nTimeline travel is impossible now!\\pHe's stuck..."
+ },
+ {
+  "id": 1755,
+  "ctx": "SnakeTemple | Snake_Ending02_09 | ",
+  "en": "...She's right..."
+ },
+ {
+  "id": 1756,
+  "ctx": "SnakeTemple | Snake_Ending02_09b | ",
+  "en": "I-I'm sorry... Juan..."
+ },
+ {
+  "id": 1757,
+  "ctx": "SnakeTemple | Snake_Ending02_10 | ",
+  "en": "Wait... so Juan will be stuck\\nin this timeline FOREVER!?"
+ },
+ {
+  "id": 1758,
+  "ctx": "SnakeTemple | Snake_Ending02_11 | ",
+  "en": "{WAVEY}Inside {RGBA(255,255,255,255)}El Otromundo{/RGBA} you can access ANY timeline.\\nBut I bet it's a craaaazy maze in there...{/WAVEY}\\p{WAVEY}...Technically, though...\\n{RGBA(255,255,255,255)}El Otromundo{/RGBA} ties ALL the timelines together...{/WAVEY}\\p{WAVEY}...ALL the timelines together...{/WAVEY}\\p{WAVEY}...ALL THE TIMELINES TOGETHER...{/WAVEY}"
+ },
+ {
+  "id": 1759,
+  "ctx": "SnakeTemple | Snake_Ending02_11b | ",
+  "en": "{WAVEY}Don’t spend so much time looking back...\\nyou'll miss what's in front...{/WAVEY}\\p{wavey}...The world looks different through a mask...{/wavey}\\pTAKE THE MASK OFF, JUAN!\\pIf you want to go home, you'll need to see clearly."
+ },
+ {
+  "id": 1760,
+  "ctx": "SnakeTemple | Snake_Ending02_12 | ",
+  "en": "Look, the portal is collapsing!\\pJuan... no...\\pDon't go back in!!\\n{shaky}You'll get lost forever!{/shaky}"
+ },
+ {
+  "id": 1761,
+  "ctx": "SnakeTemple | Snake_Ending02_13 | ",
+  "en": "Oh damn, I'm not from this timeline either!!"
+ },
+ {
+  "id": 1762,
+  "ctx": "SnakeTemple | Snake_AlebrijeEscape_01 | ",
+  "en": "{WAVEY}I'm FREEEEEEEEEEEEEEEE!!!!{/WAVEY}"
+ },
+ {
+  "id": 1763,
+  "ctx": "SnakeTemple | NameTitle\\n | Credits",
+  "en": "Luchadores"
+ },
+ {
+  "id": 1764,
+  "ctx": "SnakeTemple | NameList\\n | Credits",
+  "en": "Augusto \"El Cuxo\" Quijano\\nCal \"La Cal-abaza\" Janik-Jones\\nCass \"El Largo\" King\\nCassie \"La Mariposa\" Chui\\nChris \"El Gruñón\" Harvey\\nChris \"Legolas Feo\" McQuinn\\nDavid \"El Cabezonisto\" Rusak\\nGary \"Papá C\" Corriveau\\nGeorge \"El Pollo Furioso\" Degenkamp\\nGraham \"Huesos Delgados\" Smith\\nIan \"Chicken Boy\" Campbell\\nJesi \"JadeTenebrae\" McMulkin\\nJuan \"Huracán de Medio Metro\" Ruiz\\nMauricio \"El Cabra\" Castaño\\nMatheus \"El Perseverante\" Meneguette\\nMayuran \"La Última Piscina\" Thurairatnam\\nMichael \"El Jardinero\" Fattori\\nMichelle \"El Sombrero Picante\" Frey\\nNick \"La Barba\" Suttner\\nNoreen \"Madre de Gatos\" Rana\\nPenelope \"Sudamericana Amazónica\" Mayers\\nRyan \"El Baño\" MacLean\\nRyan \"Dios del Sonido\" Roth\\nSaffron \"Wayne the Rock Fronson\" Aurora\\nSean \"El Muñeco de Montreal\" Miller\\nSteele \"steelexia\" Xia\\nSteph \"El Papá Broma\" Goulet\\nStevenson \"Esqueleto Negro\" Padmore\\nTanya \"Qué Qué\" Kozak\\nThomas \"The Bird\" Young-Audet\\n"
+ },
+ {
+  "id": 1765,
+  "ctx": "SnakeTemple | ThanksTitle\\n | Credits",
+  "en": "Special Thanks"
+ },
+ {
+  "id": 1766,
+  "ctx": "SnakeTemple | ThanksList\\n\\n | Credits",
+  "en": "Kim Gibson and the OMDC, Gio Corsi, Shane Bettenhausen, Ryan Cash,\\nJordan Rosenberg & the Snowman Studios Team, Brian Silva, Dan \"Shoe\" Hsu,\\nJohn Kopp, Andrew Wong, Colin Moriarty, John Vega, Natalie Gausden,\\nChris Charla, Fabien Laine, Nate Ahearn, Mallory Mosner, Damon Baker,\\nKirk Scott, Greg Miller, Tom Giardino, Daemon Hatfield, Dan Adelman,\\nDavid Ortiz, Derek Lieu, Erik Suzuki, Jordan Saxe, Oscar Florez, C418,\\nJerry Belich, Scott Jones, Alex Josef, Alex Van Lepp, Plan of Attack,\\nSamantha Fraser, IndieBiz, HandEye Society, IGDA Toronto,\\neveryone from the original Guacamelee! team, Jean-Paul Amore\\nand the George Brown Game Designers, Friends,\\nall of our amazing Playtesters...\\nand the not-so-amazing ones too!\\n\\n\\nand our familias\\n"
+ },
+ {
+  "id": 1767,
+  "ctx": "SnakeTemple | Support\\n | Credits",
+  "en": "Made possible with the support of"
+ },
+ {
+  "id": 1768,
+  "ctx": "SnakeTemple | Libraries\\n\\n | Credits",
+  "en": "Guacamelee! 2 uses the Box2D library"
+ },
+ {
+  "id": 1769,
+  "ctx": "SnakeTemple | Audio\\n | Credits",
+  "en": "Audio engine powered by\\n\\nFMOD Studio (Firelight Technologies Pty Ltd)"
+ },
+ {
+  "id": 1770,
+  "ctx": "SnakeTemple | MusicTitle\\n | Credits",
+  "en": "Music"
+ },
+ {
+  "id": 1771,
+  "ctx": "SnakeTemple | MusicList\\n\\n | Credits",
+  "en": "Peter Chapman\\nRom di Prisco\\nMariachi Entertainment System"
+ },
+ {
+  "id": 1772,
+  "ctx": "SnakeTemple | Animations\\n | Credits",
+  "en": "Animations made with Harmony ToonBoom"
+ },
+ {
+  "id": 1773,
+  "ctx": "SnakeTemple | Chickens\\n\\n\\n\\n | Credits",
+  "en": "Production Chickens\\n\\nLaszlo, Dominguez, Chicky Parm-Parm\\n\\n\\n\\nIn Memoriam\\n\\nLaszlo, Dominguez, Chicky Parm-Parm\\n\\n\\n\\n\\n\\nJust joking...\\n\\nNo chickens were harmed in the production of Guacamelee! 2"
+ },
+ {
+  "id": 1774,
+  "ctx": "SnakeTemple | Animations2\\n | Credits",
+  "en": "and real-life animators"
+ },
+ {
+  "id": 1775,
+  "ctx": "MSE3 | E3_AttackMeBro | ",
+  "en": "Press {X} to Attack.\\nPress {L2} or use {RSTICKLEFT}/{RSTICKRIGHT} to Dodge."
+ },
+ {
+  "id": 1776,
+  "ctx": "MSE3 | E3_HookMeBro | ",
+  "en": "Tap {Y} to use an\\nEagle Boost."
+ },
+ {
+  "id": 1777,
+  "ctx": "MSE3 | E3_StickToMe | ",
+  "en": "Push against a wall\\nto stick to it!"
+ },
+ {
+  "id": 1778,
+  "ctx": "MSE3 | E3_SwapDimensions | ",
+  "en": "Press {R2} to Swap Dimensions."
+ },
+ {
+  "id": 1779,
+  "ctx": "MSE3 | E3_DropDown | ",
+  "en": "Press Down and {A} to drop\\nthrough a platforms."
+ },
+ {
+  "id": 1780,
+  "ctx": "MSE3 | E3_Jumper | ",
+  "en": "Press {A} to Jump!"
+ },
+ {
+  "id": 1781,
+  "ctx": "MSE3 | E3_UppercutGo | ",
+  "en": "Press {A} to Jump\\nand then {DPADUP} + {B} to Uppercut!"
+ },
+ {
+  "id": 1782,
+  "ctx": "MSE3 | E3_EagleBoost | ",
+  "en": "Press {Y} to Eagle Boost!"
+ },
+ {
+  "id": 1783,
+  "ctx": "MSE3 | E3_ChickensOnly | ",
+  "en": "Spread your wings, son.\\pPeck forth, for the\\ngrains of truth lie not.\\pAnd the spirit of the egg\\nis all, and nothing."
+ },
+ {
+  "id": 1784,
+  "ctx": "MSE3 | E3_ChickenShot | ",
+  "en": "Chickens used to rule the earth eighty\\nyears ago when dinosaurs roamed Mexico\\pOur ancestors mastered the Chicken Shot\\ntechnique, used to hunt sharks...\\p...simpler times, chosen one\\pRemember, thou shall be the winner winner\\pand not the chicken dinner."
+ },
+ {
+  "id": 1785,
+  "ctx": "MSE3 | E3_ChickenShotPassive | ",
+  "en": "Press Diagonal {LSTICK} + {B}\\nto execute a Chicken Shot."
+ },
+ {
+  "id": 1786,
+  "ctx": "MSE3 | E3_ElMunecoDoor | ",
+  "en": "Smells like cheap\\ncologne and dancing\\p No time to lose!"
+ },
+ {
+  "id": 1787,
+  "ctx": "MSE3 | E3_ChickenGlide | ",
+  "en": "Hold {A} while in the air\\nto Glide."
+ },
+ {
+  "id": 1788,
+  "ctx": "MSE3 | E3_ChickenFan | ",
+  "en": "Hold {A} to Glide Up while in an Air Current."
+ },
+ {
+  "id": 1789,
+  "ctx": "MSE3 | E3_PurpleBlock | ",
+  "en": "Use Chicken Shot to\\nSmash Purple Blocks."
+ },
+ {
+  "id": 1790,
+  "ctx": "MSE3 | E3_PlatformDropdown | ",
+  "en": "Press {LSTICKDOWN} and {A} to drop\\nthrough a thin platform!"
+ },
+ {
+  "id": 1791,
+  "ctx": "MSE3 | E3_BackToHuman | ",
+  "en": "Oh yeah I forgot to remind you --\\pYou can swap between Luchador and\\nChicken mode at will using {L1}!"
+ },
+ {
+  "id": 1792,
+  "ctx": "MSE3 | E3_ChickenHuman | ",
+  "en": "Swap between Luchador and Chicken\\nforms using {L1}"
+ },
+ {
+  "id": 1793,
+  "ctx": "MSE3 | E3_FightMeBro | ",
+  "en": "Press {X} to fight!\\nPress {L2} or use {RSTICKLEFT}/{RSTICKRIGHT} to Dodge."
+ },
+ {
+  "id": 1794,
+  "ctx": "MSE3 | E3_WallStick | ",
+  "en": "Push against a wall (Or conveyor belt)\\n to Grab onto it."
+ },
+ {
+  "id": 1795,
+  "ctx": "MSE3 | E3_ChickFight | ",
+  "en": "Chickens can fight too!\\nPress {X} to fight.\\nPress {L2} or use {RSTICKLEFT}/{RSTICKRIGHT} to Dodge."
+ },
+ {
+  "id": 1796,
+  "ctx": "MSE3 | E3Demo_Cabezon00 | ",
+  "en": "Juan! It's good to see you wearing the mask again.\\n(I'm impressed the tights still fit...)\\pYou better get back up to speed quick, 'cause\\nthat evil luchador Salvador isn't gonna just sit around.\\nHe's up to something shady, I know it."
+ },
+ {
+  "id": 1797,
+  "ctx": "MSE3 | E3Demo_MunecoSal00 | ",
+  "en": "Remember, Muñeco, this is BUSINESS, not show business.\\pWe don’t need any fancy stuff -- just get\\nin there and get me the Jade Tooth."
+ },
+ {
+  "id": 1798,
+  "ctx": "MSE3 | E3Demo_MunecoSal01 | ",
+  "en": "Of course, Salvador.\\nEfficiency shall be my watchword."
+ },
+ {
+  "id": 1799,
+  "ctx": "MSE3 | E3Demo_MunecoSal02 | ",
+  "en": "Ladieeees!"
+ }
+]

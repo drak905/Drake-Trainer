@@ -1,0 +1,297 @@
+[
+ {
+  "id": 1456,
+  "ctx": "Prison | Prison_WallRunTut | ",
+  "en": "While grabbing onto a wall in Human Form,\\npress {LStickUp}+{Y} to Wall Run!"
+ },
+ {
+  "id": 1457,
+  "ctx": "Prison | UayChivo_WallRunUnlocked00 | ",
+  "en": "Ah, there you are! Let me te-"
+ },
+ {
+  "id": 1458,
+  "ctx": "Prison | UayChivo_WallRunUnlocked00b | ",
+  "en": "Juan! I'm here to teach you KO Headbutt."
+ },
+ {
+  "id": 1459,
+  "ctx": "Prison | UayChivo_WallRunUnlocked01 | ",
+  "en": "Hey, you! Can I help you?"
+ },
+ {
+  "id": 1460,
+  "ctx": "Prison | UayChivo_WallRunUnlocked02 | ",
+  "en": "No, I'm good, just teaching Headbutt..."
+ },
+ {
+  "id": 1461,
+  "ctx": "Prison | UayChivo_WallRunUnlocked03 | ",
+  "en": "This is Wall Run."
+ },
+ {
+  "id": 1462,
+  "ctx": "Prison | UayChivo_WallRunUnlocked04 | ",
+  "en": "Oh... oh no... I'm in the wrong place again!!!"
+ },
+ {
+  "id": 1463,
+  "ctx": "Prison | UayChivo_WallRunUnlocked05 | ",
+  "en": "Yeah, you have to telewarp back and\\nmake a left at the Quantum Rupture Flux."
+ },
+ {
+  "id": 1464,
+  "ctx": "Prison | UayChivo_WallRunUnlocked06 | ",
+  "en": "Oh... see I went past it and took Insurgentes!"
+ },
+ {
+  "id": 1465,
+  "ctx": "Prison | UayChivo_WallRunUnlocked07 | ",
+  "en": "Yeah, no no, you went too far."
+ },
+ {
+  "id": 1466,
+  "ctx": "Prison | UayChivo_WallRunUnlocked08 | ",
+  "en": "Okay, well thanks."
+ },
+ {
+  "id": 1467,
+  "ctx": "Prison | UayChivo_WallRunUnlocked09 | ",
+  "en": "Where were we again?\\pOh yes, while grabbing onto a wall in Human Form,\\npress {LStickUp}+{Y} to run up."
+ },
+ {
+  "id": 1468,
+  "ctx": "Prison | UayChivo_WallRunUnlocked_After | ",
+  "en": "Remember to grab onto a wall in Human Form\\nbefore pressing {LStickUp}+{Y} to run up."
+ },
+ {
+  "id": 1469,
+  "ctx": "Prison | Tutorial_WallRunReinforce | ",
+  "en": "To Wall Run, Press {DPADUP} + {Y} \\nwhile grabbing a wall. \\n(Human Form only.)"
+ },
+ {
+  "id": 1470,
+  "ctx": "Prison | Prison_WallRunReminder | ",
+  "en": "Wall Run breaks red shields and blocks!\\nPress {LStickUp}+{Y} to Wall Run!"
+ },
+ {
+  "id": 1471,
+  "ctx": "Prison | FinalChickenChallenge_CantEnter01a | ",
+  "en": "First, you must vanquish the {RGBA(255,204,0,255)}Evil Vulture{/rgba} and\\nsave Chickendom, as foretold by the Prophecy.\\n{wavey}And we shall be forever grateful.{/wavey}\\p...But if you can ALSO assemble the {RGBA(255,255,255,255)}Special Key{/RGBA}, Chosen One,\\nI will help you open this {RGBA(255,255,255,255)}Important Door{/RGBA}!"
+ },
+ {
+  "id": 1472,
+  "ctx": "Prison | FinalChickenChallenge_CantEnter01b | ",
+  "en": "{RGBA(255,255,255,255)}Important Door...{/RGBA}"
+ },
+ {
+  "id": 1473,
+  "ctx": "Prison | FinalChickenChallenge_CantEnter02a | ",
+  "en": "Behind the {RGBA(255,255,255,255)}Important Door{/RGBA} lies the legendary\\n{RGBA(255,255,0,255)}SPECIAL MESSAGE{/RGBA}!"
+ },
+ {
+  "id": 1474,
+  "ctx": "Prison | FinalChickenChallenge_CantEnter02b | ",
+  "en": "{RGBA(255,255,0,255)}SPECIAL MESSAGE{/RGBA}!"
+ },
+ {
+  "id": 1475,
+  "ctx": "Prison | FinalChickenChallenge_CantEnter03a | ",
+  "en": "Remember to come back here if you manage\\nto find the {wavey}{RGBA(255,255,255,255)}Five Pieces of the Special Key{/RGBA}!{/wavey}"
+ },
+ {
+  "id": 1476,
+  "ctx": "Prison | FinalChickenChallenge_CantEnter03b | ",
+  "en": "{RGBA(255,255,255,255)}Special Key{/RGBA}!"
+ },
+ {
+  "id": 1477,
+  "ctx": "Prison | FinalChickenChallenge_Unlocked01a | ",
+  "en": "The -- the {RGBA(255,255,255,255)}Special Key{/RGBA}! It's {shaky}AMAZING{/shaky}!"
+ },
+ {
+  "id": 1478,
+  "ctx": "Prison | FinalChickenChallenge_Unlocked01b | ",
+  "en": "{RGBA(255,255,255,255)}Special Key{/RGBA}!!"
+ },
+ {
+  "id": 1479,
+  "ctx": "Prison | FinalChickenChallenge_Unlocked02a | ",
+  "en": "The Chosen One, let us use it to unlock\\nthe {RGBA(255,255,255,255)}Important Door{/RGBA} immediately!"
+ },
+ {
+  "id": 1480,
+  "ctx": "Prison | FinalChickenChallenge_Unlocked02b | ",
+  "en": "{RGBA(255,255,255,255)}Important Door{/RGBA}!"
+ },
+ {
+  "id": 1481,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter01a | ",
+  "en": "Behold! The {RGBA(255,255,255,255)}Important Door{/RGBA} has opened!\\nYou will be tested with a great challenge inside."
+ },
+ {
+  "id": 1482,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter01b | ",
+  "en": "Great Challenge!"
+ },
+ {
+  "id": 1483,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter02a | ",
+  "en": "If you best this challenge, you will receive the legendary\\n{RGBA(255,255,0,255)}{WAVEY}SPECIAL MESSAGE{/WAVEY}{/RGBA}!"
+ },
+ {
+  "id": 1484,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter02b | ",
+  "en": "{RGBA(255,255,0,255)}{WAVEY}SPECIAL MESSAGE{/WAVEY}{/RGBA}!"
+ },
+ {
+  "id": 1485,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter03a | ",
+  "en": "The Chosen One, I believe in your ability!\\nI'll be waiting for your triumphant return."
+ },
+ {
+  "id": 1486,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter03b | ",
+  "en": "Triumphant Return!!"
+ },
+ {
+  "id": 1487,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter04a | ",
+  "en": "Okay guys, seriously. It's starting to get annoying...\\nYou can give it a rest."
+ },
+ {
+  "id": 1488,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter04b | ",
+  "en": "Give it a rest!"
+ },
+ {
+  "id": 1489,
+  "ctx": "Prison | FinalChickenChallenge_CanEnter05a | ",
+  "en": "...Nevermind."
+ },
+ {
+  "id": 1490,
+  "ctx": "Prison | FinalChickenChallenge_GoddessMtg2 | ",
+  "en": "[{RGBA(255,255,0,255)}{WAVEY}SPECIAL MESSAGE{/WAVEY}{/RGBA} Obtained!]"
+ },
+ {
+  "id": 1491,
+  "ctx": "Prison | FinalChickenChallenge_Success01a | ",
+  "en": "By the Holy Egg from High Above - you have returned!\\nChosen One, did you receive the {RGBA(255,255,0,255)}{WAVEY}SPECIAL MESSAGE{/WAVEY}{/RGBA}??"
+ },
+ {
+  "id": 1492,
+  "ctx": "Prison | FinalChickenChallenge_Success02a | ",
+  "en": "What!?\\p...a most... puzzling...\\p'Take it easy on the gold'?"
+ },
+ {
+  "id": 1493,
+  "ctx": "Prison | FinalChickenChallenge_Success02b | ",
+  "en": "'Take it easy on the gold'!!"
+ },
+ {
+  "id": 1494,
+  "ctx": "Prison | FinalChickenChallenge_Success03a | ",
+  "en": "But... so...\\pShe {WAVEY}noticed{/WAVEY} the {RGBA(255,255,0,255)}gold{/RGBA}!!!\\nI will tell the others!"
+ },
+ {
+  "id": 1495,
+  "ctx": "Prison | FinalChickenChallenge_Success03b | ",
+  "en": "{WAVEY}SHE NOTICED\\nTHE {RGBA(255,255,0,255)}GOLD{/rgba}!{/WAVEY}"
+ },
+ {
+  "id": 1496,
+  "ctx": "Prison | FinalChickenChallenge_After01a | ",
+  "en": "More {RGBA(255,255,0,255)}gold{/RGBA}!!\\nWe need more {RGBA(255,255,0,255)}gold{/RGBA} on {WAVEY}EVERYTHING{/WAVEY}!!"
+ },
+ {
+  "id": 1497,
+  "ctx": "Prison | FinalChickenChallenge_After01b | ",
+  "en": "{RGBA(255,255,0,255)}{WAVEY}GOLD GOLD\\nGOOOOOOOOLD!!{/WAVEY}{/RGBA}"
+ },
+ {
+  "id": 1498,
+  "ctx": "Prison | Prison_VoidAppear01 | ",
+  "en": "{SHAKY}Oh no{/SHAKY}...\\pJuan, the sky... The black clouds...\\n...they're getting WORSE!"
+ },
+ {
+  "id": 1499,
+  "ctx": "Prison | Prison_VoidAppear02 | ",
+  "en": "I mean... I'm sure your family is alright...\\pThings can't be any worse there than in THIS timeline.\\p...Come on. Vamos."
+ },
+ {
+  "id": 1500,
+  "ctx": "Prison | Prison_GoldenToiletUnlock01 | ",
+  "en": "The Chosen One, we have decided to grant you\\npermission to use our {RGBA(255,255,0,255)}Golden Toilet{/RGBA}, should you\\never want to return to our headquarters.\\pReminder: For transportation ONLY."
+ },
+ {
+  "id": 1501,
+  "ctx": "Prison | Prison_GoldenToiletUnlock02 | ",
+  "en": "Don't forget, Chosen One!! The {RGBA(255,255,0,255)}Golden Toilet{/rgba}\\nis for transportation only!"
+ },
+ {
+  "id": 1502,
+  "ctx": "Prison | Prison_GoldenToiletUnlock02-old | ",
+  "en": "Nice moves vs. the bad guys back there, BTW."
+ },
+ {
+  "id": 1503,
+  "ctx": "Prison | Prison_GoldenToiletGuard01 | ",
+  "en": "Sorry Chosen One, this {RGBA(255,255,0,255)}Golden Toilet{/RGBA} is reserved for Chicken Illuminati only.\\pMaybe we will let you use it\\nif you prove yourself to be worthy.\\pAnd even then it's strictly for transportation,\\ndon't get any funny ideas."
+ },
+ {
+  "id": 1504,
+  "ctx": "Prison | Prison_IlluminatiExitScene01 | ",
+  "en": "Well, that was weird."
+ },
+ {
+  "id": 1505,
+  "ctx": "Prison | Prison_IlluminatiExitScene02 | ",
+  "en": "Alright, let's turn into chickens and find a way out of this\\nprison hotel through the sewage system to meet the different-\\ntimeline goat men in the swamp town."
+ },
+ {
+  "id": 1506,
+  "ctx": "Prison | Prison_ChickenThiefIntro_1 | ",
+  "en": "Pssst. Pally. Got a spoon?"
+ },
+ {
+  "id": 1507,
+  "ctx": "Prison | Prison_ChickenThiefDuctSneaking_1 | ",
+  "en": "They think they can put Clucks in the big house, eh.."
+ },
+ {
+  "id": 1508,
+  "ctx": "Prison | Prison_ChickenThiefDuctSneaking_2 | ",
+  "en": "...all for liftin' some lousy giggle juice..."
+ },
+ {
+  "id": 1509,
+  "ctx": "Prison | Prison_ChickenThiefDuctSneaking_3 | ",
+  "en": "...not like I was tryin' to bump somebody..."
+ },
+ {
+  "id": 1510,
+  "ctx": "Prison | Prison_ChickenThiefPaintedButtonArena_1 | ",
+  "en": "Thanks for the assist."
+ },
+ {
+  "id": 1511,
+  "ctx": "Prison | Prison_ChickenThiefPaintedButtonArena_2 | ",
+  "en": "No time to chum around, \\nwe can flap our gums later."
+ },
+ {
+  "id": 1512,
+  "ctx": "Prison | Prison_ChickenThiefPaintedButtonArena_3 | ",
+  "en": "Now let's make like a whistle and blow."
+ },
+ {
+  "id": 1513,
+  "ctx": "Prison | Prison_ChickenThief_FinishedArena1 | ",
+  "en": "Bravo, pally! \\nYou showed those crooks a lesson!"
+ },
+ {
+  "id": 1514,
+  "ctx": "Prison | Prison_ChickenThiefEscapedFromPrison_1 | ",
+  "en": "There's still a couple guard towers \\nbetween us and the scram."
+ }
+]

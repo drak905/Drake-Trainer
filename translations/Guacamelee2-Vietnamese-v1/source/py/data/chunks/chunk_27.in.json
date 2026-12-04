@@ -1,0 +1,277 @@
+[
+ {
+  "id": 1577,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-03 | ",
+  "en": "Oops."
+ },
+ {
+  "id": 1578,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-04 | ",
+  "en": "...I seem to have dropped my... ball.\\pCould you just roll that on back?"
+ },
+ {
+  "id": 1579,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-05 | ",
+  "en": "Sorry. Can't do."
+ },
+ {
+  "id": 1580,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-06 | ",
+  "en": "We did it!"
+ },
+ {
+  "id": 1581,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-07 | ",
+  "en": "Uh oh..."
+ },
+ {
+  "id": 1582,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-08 | ",
+  "en": "Dramatic Entrance."
+ },
+ {
+  "id": 1583,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-08b | ",
+  "en": "Hand over the {RGBA(186,65,255,255)}Relic{/rgba}, unworthy foes."
+ },
+ {
+  "id": 1584,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-09 | ",
+  "en": "It's Salvador!"
+ },
+ {
+  "id": 1585,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-10 | ",
+  "en": "And Muñeco!"
+ },
+ {
+  "id": 1586,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-11 | ",
+  "en": "Hand over the {RGBA(186,65,255,255)}Relic{/rgba}, unworthy fellas!"
+ },
+ {
+  "id": 1587,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-12 | ",
+  "en": "Damn it! -- Lost my train of thought."
+ },
+ {
+  "id": 1588,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-13 | ",
+  "en": "Or else, the dazzling power of..."
+ },
+ {
+  "id": 1589,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-14 | ",
+  "en": "Auugh! {WAVEY}Muñeco...{/WAVEY}"
+ },
+ {
+  "id": 1590,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-15 | ",
+  "en": "I'll distract 'em, boss! You punch 'em!"
+ },
+ {
+  "id": 1591,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-17 | ",
+  "en": "{SHAKY}Get. Out. Now.{/SHAKY}"
+ },
+ {
+  "id": 1592,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-18 | ",
+  "en": "But..."
+ },
+ {
+  "id": 1593,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-19 | ",
+  "en": "I don't need friends."
+ },
+ {
+  "id": 1594,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-20 | ",
+  "en": "Where was I...\\nHand over that {RGBA(186,65,255,255)}Relic{/rgba}!"
+ },
+ {
+  "id": 1595,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-21 | ",
+  "en": "What's a relic?"
+ },
+ {
+  "id": 1596,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-22 | ",
+  "en": "Fine. Then I'll take it by force."
+ },
+ {
+  "id": 1597,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-23 | ",
+  "en": "Come and get it!"
+ },
+ {
+  "id": 1598,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-24 | ",
+  "en": "Don't touch me!"
+ },
+ {
+  "id": 1599,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-25 | ",
+  "en": "Now to {RGBA(255,153,0,255)}Villachula{/RGBA} to collect the FINAL {RGBA(0,255,0,255)}Relic{/rgba}.\\nCome on Uay Pek."
+ },
+ {
+  "id": 1600,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-26 | ",
+  "en": "Bye chumps."
+ },
+ {
+  "id": 1601,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-27 | ",
+  "en": "Dramatic Exit."
+ },
+ {
+  "id": 1602,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-28 | ",
+  "en": "(Was I too harsh on Muñeco?)"
+ },
+ {
+  "id": 1603,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-29 | ",
+  "en": "What {WAVEY}else{/WAVEY} could go wrong?"
+ },
+ {
+  "id": 1604,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-30 | ",
+  "en": "*sigh*"
+ },
+ {
+  "id": 1605,
+  "ctx": "ObsidianTemple | Obsidian_SweeperLivingIntro_01 | ",
+  "en": "Who are you?\\nI'm the {RGBA(186,65,255,255)}Obsidian Temple{/rgba} caretaker.\\pMy brother used to work here with me, but since he passed away\\nI've been working here all by myself."
+ },
+ {
+  "id": 1606,
+  "ctx": "ObsidianTemple | Obsidian_SweeperLivingIntro_02 | ",
+  "en": "I don't know what your plans are here,\\nbut don't make a big mess, alright?\\pI've got enough work to do and\\nI don't need more dirty floors to sweep."
+ },
+ {
+  "id": 1607,
+  "ctx": "ObsidianTemple | Obsidian_SweeperLivingEast_01 | ",
+  "en": "I just got this new citrus floor cleaner.\\pMy brother used to use it a lot,\\nthe smell is really reminding me of him."
+ },
+ {
+  "id": 1608,
+  "ctx": "ObsidianTemple | Obsidian_SweeperLivingNorth_01 | ",
+  "en": "This temple is one of the hardest places I've ever had to clean.\\nThere's lava, gravity waves, and moving walls!\\pAnd don't even get me started on the green goo.\\nI don't even know where it's coming from!"
+ },
+ {
+  "id": 1609,
+  "ctx": "ObsidianTemple | Obsidian_SweeperLivingWest_01 | ",
+  "en": "I've been seeing footprints all over the walls since you arrived...\\nIt's so difficult for me to reach those places!\\pHow did you even get up there?"
+ },
+ {
+  "id": 1610,
+  "ctx": "ObsidianTemple | Obsidian_SweeperLivingEnding_01 | ",
+  "en": "Wait... is the Mexiverse going to end soon!?\\pI haven't even gotten to the North Wing yet...\\nI've gotta hurry it up!"
+ },
+ {
+  "id": 1611,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadIntro_01 | ",
+  "en": "I used to be one of the {RGBA(186,65,255,255)}Obsidian Temple{/rgba} caretakers here with my brother,\\nbut ever since I died I've been doing it alone.\\pI guess dying wasn't that bad of a thing. Now I can sweep the\\nDead World while my brother keeps the Living World clean."
+ },
+ {
+  "id": 1612,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadIntro_02 | ",
+  "en": "But you know what they say about clean temples?\\pNothing! My brother and I are so underappreciated!"
+ },
+ {
+  "id": 1613,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadEast_01 | ",
+  "en": "I was really confused when I first died,\\nbecause I had no idea what killed me.\\pWhen I met Diablito though, he explained to me that\\nit was because I inhaled too much citrus floor cleaner."
+ },
+ {
+  "id": 1614,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadNorth_01 | ",
+  "en": "You know, green goo is actually pretty useful.\\nSometimes I use it to mop the floors, works pretty well!"
+ },
+ {
+  "id": 1615,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadWest_01 | ",
+  "en": "It sounded like you smashed some piñatas back there...\\nConfetti is SO hard to get out of obsidian nooks and crannies!\\pI'm not mad though... I'm just a bit offended\\nyou had a fiesta and didn't invite me!"
+ },
+ {
+  "id": 1616,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadEnding_01 | ",
+  "en": "Oh yeah, if you ever get a chance to talk to that dead dog-lady,\\ncan you tell her to stop littering everywhere she goes?\\pI'm getting a little tired of scooping up after her."
+ },
+ {
+  "id": 1617,
+  "ctx": "ObsidianTemple | Obsidian_SweeperDeadWhiteRoom_01 | ",
+  "en": "Wow, today was exhausting!\\nI finally finished cleaning the area you just came through, it's spotless!\\pIt's so clean that you can't even see the walls, haha!\\nMy brother would be so proud of me."
+ },
+ {
+  "id": 1618,
+  "ctx": "ObsidianTemple | Obsidian_FallToHell-00 | ",
+  "en": "Those cacti might cushion our fall, Juan!"
+ },
+ {
+  "id": 1619,
+  "ctx": "ObsidianTemple | Obsidian_FallToHell-01 | ",
+  "en": "Finally. It's perfect. My tribute to justice will stand,\\ndefiant, for all to see. Forever!"
+ },
+ {
+  "id": 1620,
+  "ctx": "CoastalTown | CoastalTown_Tostada-00 | ",
+  "en": "It's so pretty here! Look at the waterfall!"
+ },
+ {
+  "id": 1621,
+  "ctx": "CoastalTown | CoastalTown_Tostada-01 | ",
+  "en": "If the world wasn't ending, this\\nwould be a great vacation spot.\\pI think the {RGBA(98,255,176,255)}Snake Temple{/RGBA} might be\\njust past that church."
+ },
+ {
+  "id": 1622,
+  "ctx": "CoastalTown | CoastalTown_Tostada-02 | ",
+  "en": "Let's get up there!"
+ },
+ {
+  "id": 1623,
+  "ctx": "CoastalTown | CoastalTown_NPCCabezon | ",
+  "en": "Dark times, mano. But check it:\\nI spent a lot more time reading about\\nthe timeline rifts and {RGBA(255,255,255,255)}El Otromundo{/RGBA}.\\pThere are actually an infinite number of timelines in existence!\\nCan you imagine an infinite number of MEs? It's wild!\\pInside {RGBA(255,255,255,255)}El Otromundo{/RGBA} you can access ANY timeline.\\nBut I bet it's a {wavey}craaaazy{/wavey} maze in there!\\p...Technically, though...\\n{RGBA(255,255,255,255)}El Otromundo{/RGBA} ties ALL the timelines together..."
+ },
+ {
+  "id": 1624,
+  "ctx": "CoastalTown | CoastalTown_NPCCabezon_After | ",
+  "en": "Good luck going into {RGBA(255,255,255,255)}El Otromundo{/RGBA}, my friend.\\nI'll be pulling for you from this end.\\pAnd if you meet other mes, please say hi to them for me.\\pThey'll know what I mean."
+ },
+ {
+  "id": 1625,
+  "ctx": "CoastalTown | CoastalTown_NPC-00 | ",
+  "en": "'Chava' was so beloved by the people in this town.\\pWe had no idea he was capable\\nof such terrible, careless destruction..."
+ },
+ {
+  "id": 1626,
+  "ctx": "CoastalTown | CoastalTown_NPC-01 | ",
+  "en": "I just spent my savings investing in a few properties around town\\nsince everyone is panicking and selling off cheap.\\pIf we survive, I’ll be rich!\\nAnd if we die, who cares? Win-win!"
+ },
+ {
+  "id": 1627,
+  "ctx": "CoastalTown | CoastalTown_NPC-02 | ",
+  "en": "This here is the chapel where Salvador grew up.\\nI hope I get to see him again soon. He's so handsome!"
+ },
+ {
+  "id": 1628,
+  "ctx": "CoastalTown | CoastalTown_NPC-03 | ",
+  "en": "Welcome to our fair town!\\nNow with ominous blobs of doom!"
+ },
+ {
+  "id": 1629,
+  "ctx": "CoastalTown | CoastalTown_NPC-04 | ",
+  "en": "{SHAKY}¡Camarón!\\n¡Cielo!\\n¡¡AHORA!!{/SHAKY}"
+ },
+ {
+  "id": 1630,
+  "ctx": "CoastalTown | CoastalTown_NPC-05 | ",
+  "en": "Salvador is the coolest.\\nHe's so dark and edgy...\\pI bet you his parents don't understand,\\nbut he totally doesn't care!"
+ },
+ {
+  "id": 1631,
+  "ctx": "CoastalTown | CoastalTown_NPC-06 | ",
+  "en": "Hello, Luchador. Looking for a safe place to rest?\\pPlease, visit the chapel here and let\\nthe Mother Superior tell you a tale."
+ }
+]

@@ -1,0 +1,347 @@
+[
+ {
+  "id": 1898,
+  "ctx": "Hell | JuanChallengeChickenHell_01 | ",
+  "en": "The Chosen One! I've been scouting in this area for a while,\\nand I believe there may be a {RGBA(255,255,255,255)}Special Key{/RGBA} Piece nearby!\\pPlease be careful though, the area is filled with\\nexploding monsters, magma, and chainsaws."
+ },
+ {
+  "id": 1899,
+  "ctx": "Hell | JuanChallengeChickenAfter_01 | ",
+  "en": "What happened, Chosen One!? Did you find a {RGBA(255,255,255,255)}Special Key Piece{/RGBA}??\\pI can't take the suspense!"
+ },
+ {
+  "id": 1900,
+  "ctx": "Hell | JuanChallengeChickenHell_01-DW | ",
+  "en": "Oh, Chosen One! I was just sitting in this spot,\\nwhen I suddenly got the feeling that a {RGBA(255,255,255,255)}Special Key Piece{/RGBA} may be nearby!\\pAre you feeling the same thing?\\nPlease be careful! It's filled with hazards out that way!"
+ },
+ {
+  "id": 1901,
+  "ctx": "Hell | JuanChallengeChickenAfter_01-DW | ",
+  "en": "Chosen One! You're back safely? What happened in there??"
+ },
+ {
+  "id": 1902,
+  "ctx": "Nother | SalvadorFight_Intro00 | ",
+  "en": "{SHAKY}*COUGH COUGH COUGH COUGH*{/SHAKY}"
+ },
+ {
+  "id": 1903,
+  "ctx": "Nother | SalvadorFight_Intro01 | ",
+  "en": "Finally, the {RGBA(30,255,30,255)}Sacred Guacamole{/rgba}-"
+ },
+ {
+  "id": 1904,
+  "ctx": "Nother | SalvadorFight_Intro03 | ",
+  "en": "I have given everything for this! Now you will witness\\nhow strong a luchador can {WAVEY}REALLY{/WAVEY} be!!!"
+ },
+ {
+  "id": 1905,
+  "ctx": "Nother | SalvadorFight_Intro04 | ",
+  "en": "{SHAKY}*COUGH COUGH*{/SHAKY}"
+ },
+ {
+  "id": 1906,
+  "ctx": "Nother | SalvadorFight_Intro05 | ",
+  "en": "It's just some saliva getting caught\\nin anticipation of this moment...\\pMy body will finally be able to sustain my full power!!!"
+ },
+ {
+  "id": 1907,
+  "ctx": "Nother | SalvadorFight_Intro06 | ",
+  "en": "I feel it... the power...\\nthe GODLY POWERS!!!\\pAnd the cilantro and lime too, very tasty.\\p{WAVEY}HA HA HA!!!!!{/WAVEY} My breathing...\\n...it's {shaky}CLEAR{/shaky} again!!"
+ },
+ {
+  "id": 1908,
+  "ctx": "Nother | SalvadorFight_Intro07 | ",
+  "en": "{SHAKY}C'MON JUAN!!!!\\nYOU WANNA GO??!!!!{/SHAKY}"
+ },
+ {
+  "id": 1909,
+  "ctx": "Nother | SalvadorFight_Intro08 | ",
+  "en": "IF YOU WANT TO {SHAKY}BE{/SHAKY} THE LUCHADOR...\\p{SHAKY}YOU HAVE TO BEAT THE LUCHADOR!!!!!{/SHAKY}"
+ },
+ {
+  "id": 1910,
+  "ctx": "Nother | SalvadorFight_MidFight01 | ",
+  "en": "I'm the BEST there is, Juan...\\nPasado, presente y futuro.\\pYou've gotten better..."
+ },
+ {
+  "id": 1911,
+  "ctx": "Nother | SalvadorFight_MidFight01b | ",
+  "en": "But you're still {WAVEY}nowhere close!{/WAVEY}"
+ },
+ {
+  "id": 1912,
+  "ctx": "Nother | SalvadorFight_MidFight02 | ",
+  "en": "Now bear witness to my {SHAKY}FINAL FORM!!!{/SHAKY}"
+ },
+ {
+  "id": 1913,
+  "ctx": "Nother | SalvadorFight_MidFight03 | ",
+  "en": "You can't stop me.\\pYou can't even hope to hurt me.\\pI have developed a {RGBA(157,0,160,255)}shield{/RGBA}\\nthat no MAN can break."
+ },
+ {
+  "id": 1914,
+  "ctx": "Nother | SalvadorFight_MidFight04 | ",
+  "en": "COME AND FIGHT ME!!"
+ },
+ {
+  "id": 1915,
+  "ctx": "Nother | SalvadorFight_MidFight04b | ",
+  "en": "DON'T BE A CHICKEN!!!!"
+ },
+ {
+  "id": 1916,
+  "ctx": "Nother | SalvadorFight_MidFight05 | ",
+  "en": "{SHAKY}WHAAAT!?!?{/SHAKY}\\pHow did you break\\nmy perfect defense!?\\pWell, no matter.\\pI've prepared another\\n{RGBA(255,160,0,255)}perfect defense{/rgba} you will not\\nso easily overcome!"
+ },
+ {
+  "id": 1917,
+  "ctx": "Nother | SalvadorFight_MidFight06 | ",
+  "en": "I WILL CRUSH YOU,\\nYOU LITTLE BIRD!!!!"
+ },
+ {
+  "id": 1918,
+  "ctx": "Nother | SalvadorFight_Outro00 | ",
+  "en": "Th-they begged me to give up the Mask...\\pBut how could I?\\pIt was a part of me!"
+ },
+ {
+  "id": 1919,
+  "ctx": "Nother | SalvadorFight_Outro01 | ",
+  "en": "I saved them!\\p{SHAKY}I SAVED THEM!!!{/SHAKY}"
+ },
+ {
+  "id": 1920,
+  "ctx": "Nother | SalvadorFight_Outro03 | ",
+  "en": "...I-It's just the... unfamiliar...\\ntaste of... {shaky}DEFEAT...{/shaky}"
+ },
+ {
+  "id": 1921,
+  "ctx": "Nother | DLC1_SallyVsJag_Line1 | ",
+  "en": "Why are you here, Javier?"
+ },
+ {
+  "id": 1922,
+  "ctx": "Nother | DLC1_SallyVsJag_Line1b | ",
+  "en": "I've reached the {RGBA(30,255,30,255)}Sacred Guacamole{/rgba}.\\n...you aren't needed."
+ },
+ {
+  "id": 1923,
+  "ctx": "Nother | DLC1_SallyVsJag_Line2 | ",
+  "en": "But I am needed,\\nby the friends I've betrayed."
+ },
+ {
+  "id": 1924,
+  "ctx": "Nother | DLC1_SallyVsJag_Line3 | ",
+  "en": "For the fate of the Mexiverse,\\nI have come to stop you!"
+ },
+ {
+  "id": 1925,
+  "ctx": "Nother | DLC1_SallyVsJag_Line4 | ",
+  "en": "Hah! {SHAKY}Stop me...?{/SHAKY}\\nI know all your weaknesses, Javier!"
+ },
+ {
+  "id": 1926,
+  "ctx": "Nother | DLC1_SallyVsJag_Line4b | ",
+  "en": "It is a matter of honor..."
+ },
+ {
+  "id": 1927,
+  "ctx": "Nother | DLC1_SallyVsJag_Line5 | ",
+  "en": "{SHAKY}Honor?!? Hahaha!!{SHAKY}"
+ },
+ {
+  "id": 1928,
+  "ctx": "Nother | DLC1_SallyVsJag_Line5b | ",
+  "en": "Here's your honor..."
+ },
+ {
+  "id": 1929,
+  "ctx": "Nother | DLC1_SallyVsJag_Line6 | ",
+  "en": "The honor of witnessing how strong\\na luchador can {WAVEY}REALLY{/WAVEY} be!!!"
+ },
+ {
+  "id": 1930,
+  "ctx": "Nother | DLC1_SallyVsJag_Line7 | ",
+  "en": "{SHAKY}C'MON, KITTY!!!!\\nYOU WANNA PLAY??!!!!{/SHAKY}"
+ },
+ {
+  "id": 1931,
+  "ctx": "Trophies | Status | Char limit: 127",
+  "en": "Status"
+ },
+ {
+  "id": 1932,
+  "ctx": "Trophies | TrophySet_Title | Char limit: 127",
+  "en": "Guacamelee! 2"
+ },
+ {
+  "id": 1933,
+  "ctx": "Trophies | TrophySet_Details | Char limit: 127",
+  "en": "Guacamelee! 2 - Trophy Set"
+ },
+ {
+  "id": 1934,
+  "ctx": "Trophies | Trophy_01_Title | Char limit: 127",
+  "en": "I Remember That Being Harder"
+ },
+ {
+  "id": 1935,
+  "ctx": "Trophies | Trophy_02_Title | Char limit: 127",
+  "en": "Re-resurrección"
+ },
+ {
+  "id": 1936,
+  "ctx": "Trophies | Trophy_02_Desc | Char limit: 1023",
+  "en": "Regain the mask"
+ },
+ {
+  "id": 1937,
+  "ctx": "Trophies | Trophy_03_Title | Char limit: 127",
+  "en": "Show's Over, Go Home"
+ },
+ {
+  "id": 1938,
+  "ctx": "Trophies | Trophy_03_Desc | Char limit: 1023",
+  "en": "Defeat El Muñeco"
+ },
+ {
+  "id": 1939,
+  "ctx": "Trophies | Trophy_04_Title | Char limit: 127",
+  "en": "Severed"
+ },
+ {
+  "id": 1940,
+  "ctx": "Trophies | Trophy_04_Desc | Char limit: 1023",
+  "en": "Defeat Uay Pek"
+ },
+ {
+  "id": 1941,
+  "ctx": "Trophies | Trophy_05_Title | Char limit: 127",
+  "en": "Prickly Pair"
+ },
+ {
+  "id": 1942,
+  "ctx": "Trophies | Trophy_05_Desc | Char limit: 1023",
+  "en": "Defeat Cactuardo and Zope"
+ },
+ {
+  "id": 1943,
+  "ctx": "Trophies | Trophy_06_Title | Char limit: 127",
+  "en": "Severed 2"
+ },
+ {
+  "id": 1944,
+  "ctx": "Trophies | Trophy_06_Desc | Char limit: 1023",
+  "en": "Defeat Uay Pek a second time"
+ },
+ {
+  "id": 1945,
+  "ctx": "Trophies | Trophy_07_Title | Char limit: 127",
+  "en": "Questionable Plumbing"
+ },
+ {
+  "id": 1946,
+  "ctx": "Trophies | Trophy_07_Desc | Char limit: 1023",
+  "en": "Discover the Pollo Illuminati's headquarters"
+ },
+ {
+  "id": 1947,
+  "ctx": "Trophies | Trophy_08_Title | Char limit: 127",
+  "en": "Santa Golpiza!"
+ },
+ {
+  "id": 1948,
+  "ctx": "Trophies | Trophy_08_Desc | Char limit: 1023",
+  "en": "Reach 150 on your hit-meter"
+ },
+ {
+  "id": 1949,
+  "ctx": "Trophies | Trophy_09_Title | Char limit: 127",
+  "en": "Grapple Expert"
+ },
+ {
+  "id": 1950,
+  "ctx": "Trophies | Trophy_09_Desc | Char limit: 1023",
+  "en": "Use all four of Coscorrona's special throws"
+ },
+ {
+  "id": 1951,
+  "ctx": "Trophies | Trophy_10_Title | Char limit: 127",
+  "en": "Juan Punch Man"
+ },
+ {
+  "id": 1952,
+  "ctx": "Trophies | Trophy_10_Desc | Char limit: 1023",
+  "en": "One-shot an enemy with\\na fully upgraded super move"
+ },
+ {
+  "id": 1953,
+  "ctx": "Trophies | Trophy_11_Title | Char limit: 127",
+  "en": "I Was Told There'd Be Candy"
+ },
+ {
+  "id": 1954,
+  "ctx": "Trophies | Trophy_11_Desc | Char limit: 1023",
+  "en": "Defeat a Piñataface"
+ },
+ {
+  "id": 1955,
+  "ctx": "Trophies | Trophy_12_Title | Char limit: 127",
+  "en": "Cluckstorm"
+ },
+ {
+  "id": 1956,
+  "ctx": "Trophies | Trophy_12_Desc | Char limit: 1023",
+  "en": "Kill 50 enemies as chicken"
+ },
+ {
+  "id": 1957,
+  "ctx": "Trophies | Trophy_13_Title | Char limit: 127",
+  "en": "The Floor Is..."
+ },
+ {
+  "id": 1958,
+  "ctx": "Trophies | Trophy_13_Desc | Char limit: 1023",
+  "en": "Eagle Boost from 10 different hook points\\nwithout touching the ground"
+ },
+ {
+  "id": 1959,
+  "ctx": "Trophies | Trophy_14_Title | Char limit: 127",
+  "en": "6-Piece Combo"
+ },
+ {
+  "id": 1960,
+  "ctx": "Trophies | Trophy_14_Desc | Char limit: 1023",
+  "en": "Juggle an enemy with 6 Chicken Shots or Slides\\nbefore it touches the ground."
+ },
+ {
+  "id": 1961,
+  "ctx": "Trophies | Trophy_15_Title | Char limit: 127",
+  "en": "He Looks Portable"
+ },
+ {
+  "id": 1962,
+  "ctx": "Trophies | Trophy_15_Desc | Char limit: 1023",
+  "en": "Find Juan and Lupita in the Darkest Timeline"
+ },
+ {
+  "id": 1963,
+  "ctx": "Trophies | Trophy_16_Title | Char limit: 127",
+  "en": "PERFECT"
+ },
+ {
+  "id": 1964,
+  "ctx": "Trophies | Trophy_16_Desc | Char limit: 1023",
+  "en": "Cleanse the Mexiverse of the vehicular menace"
+ },
+ {
+  "id": 1965,
+  "ctx": "Trophies | Trophy_17_Title | Char limit: 127",
+  "en": "Talented Player"
+ },
+ {
+  "id": 1966,
+  "ctx": "Trophies | Trophy_17_Desc | Char limit: 1023",
+  "en": "Dodge 10 enemies' attacks by rolling"
+ }
+]

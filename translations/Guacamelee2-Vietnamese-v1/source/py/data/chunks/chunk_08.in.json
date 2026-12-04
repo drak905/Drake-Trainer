@@ -1,0 +1,312 @@
+[
+ {
+  "id": 526,
+  "ctx": "Costumes | //FlameFaceAttributes | ",
+  "en": "+ Melee attacks steal life\\n- Stamina regenerates slowly"
+ },
+ {
+  "id": 527,
+  "ctx": "Costumes | UserCreatedDescription | ",
+  "en": "\\nA luchador hero created by you!\\n\\nOnly by using the power of thought can you add more information here!"
+ },
+ {
+  "id": 528,
+  "ctx": "Costumes | NoCostumeAttributesP1 | ",
+  "en": "Join game to\\nselect costume"
+ },
+ {
+  "id": 529,
+  "ctx": "Telenovela | PDFinal4 | Default",
+  "en": "Your words are as empty as your soul!\\nMankind ill needs a savior such as you!"
+ },
+ {
+  "id": 530,
+  "ctx": "Telenovela | CalacaFinal7 | Default",
+  "en": "What is a luchador? A miserable little pile of muscles!\\nBut enough talk! Have at you!"
+ },
+ {
+  "id": 531,
+  "ctx": "Telenovela | CalacaFinal9 | Default",
+  "en": "...but you are too late...\\n...for the Black Sun arrives!\\pCome, witness the merging of life and death,\\nand the beginning of MY NEW WORLD ORDER!"
+ },
+ {
+  "id": 532,
+  "ctx": "Telenovela | CalacaIntro01 | Default",
+  "en": "Juan!!!"
+ },
+ {
+  "id": 533,
+  "ctx": "Telenovela | CalacaIntro02 | Default",
+  "en": "How dare you interrupt my moment!"
+ },
+ {
+  "id": 534,
+  "ctx": "Telenovela | CalacaIntro03 | Default",
+  "en": "Your words are as empty as your soul, you UGLY CHARRO!\\nMankind ill needs a savior such as you!"
+ },
+ {
+  "id": 535,
+  "ctx": "Telenovela | CalacaIntro04 | Default",
+  "en": "What is a luchador? A miserable little pile of secrets!\\pBut enough talk! Have at you!"
+ },
+ {
+  "id": 536,
+  "ctx": "Telenovela | TemplateExample01 | ExampleNote Example line (note)",
+  "en": "Text_English\\nThis is a new line.\\p This is a new dialogue."
+ },
+ {
+  "id": 537,
+  "ctx": "Telenovela | Telenovela_Mansion01 | Entering Mansion",
+  "en": "Ahh! Victor! Something something skeletons in the house!"
+ },
+ {
+  "id": 538,
+  "ctx": "Telenovela | Telenovela_Mansion_OffSet | Mansion diretor",
+  "en": "No no! Stage left! \\p The scene is stage left!"
+ },
+ {
+  "id": 539,
+  "ctx": "Telenovela | Telenovela_Mansion_FinalScene01 | ",
+  "en": "Victor!?"
+ },
+ {
+  "id": 540,
+  "ctx": "Telenovela | Telenovela_Mansion_FinalScene02 | ",
+  "en": "Victor, tu... no eres Victor! Eres Juan!"
+ },
+ {
+  "id": 541,
+  "ctx": "Telenovela | Telenovela_Mansion_FinalScene03 | ",
+  "en": "Rosita is gone, she fell into the ocean years ago."
+ },
+ {
+  "id": 542,
+  "ctx": "Telenovela | Telenovela_Mansion_FinalScene04 | ",
+  "en": "No, \\p She didn't die, I know because...\\n I didn't die..."
+ },
+ {
+  "id": 543,
+  "ctx": "Telenovela | Telenovela_Mansion_FinalScene05 | ",
+  "en": "I am..\\p Rosita"
+ },
+ {
+  "id": 544,
+  "ctx": "Telenovela | CalacaUayChivo1a | ",
+  "en": "Juan, this way!\\nCalaca has captured Lupita!\\pHe's about to merge the worlds of the\\n{SHAKY}Living{/SHAKY} and the {SHAKY}Dead{/SHAKY}!"
+ },
+ {
+  "id": 545,
+  "ctx": "Telenovela | CalacaUayChivo1b | ",
+  "en": "This will be challenging for you EVEN IN YOUR PRIME!"
+ },
+ {
+  "id": 546,
+  "ctx": "Telenovela | CalacaUayChivo2 | ",
+  "en": "What are you waiting for?\\nTime waits for no luchador!"
+ },
+ {
+  "id": 547,
+  "ctx": "Telenovela | CalacaTostada | ",
+  "en": "Don't worry, Juan.\\nYou got this!"
+ },
+ {
+  "id": 548,
+  "ctx": "Telenovela | CalacaJaguar | ",
+  "en": "We've had our differences,\\nbut I believe in you, mi amigo.\\nFight fiercely."
+ },
+ {
+  "id": 549,
+  "ctx": "Telenovela | Intro_Daughter_01 | ",
+  "en": "Papá, are you looking\\nat your posters again?\\pIt's playtime!"
+ },
+ {
+  "id": 550,
+  "ctx": "Telenovela | Intro_Lupita_03 | ",
+  "en": "I picked up another fascinating\\nscientific journal on rifts today.\\pI think I'll dive into it a bit more\\nafter I put the kids to bed tonight."
+ },
+ {
+  "id": 551,
+  "ctx": "Telenovela | Intro_Lupita_04 | ",
+  "en": "Esperanza and Juanito brought in these\\nflowers from the field. Aren't they lovely?"
+ },
+ {
+  "id": 552,
+  "ctx": "Telenovela | Intro_Jaguar_01 | ",
+  "en": "Ah, Juan! The old hero emerges from his slumber?\\pI haven't seen you run since the great tortilla scare!\\nHow's the familia?"
+ },
+ {
+  "id": 553,
+  "ctx": "Telenovela | Intro_Jaguar_02 | ",
+  "en": "Avocados?\\pWell, you better hurry... I saw Fray Ayayay\\naround the vendor. He looked hungry."
+ },
+ {
+  "id": 554,
+  "ctx": "Telenovela | Intro_Jaguar_03 | ",
+  "en": "Seems like just yesterday when we were rivals and Calaca\\nwas defeated... How things have changed, mi amigo."
+ },
+ {
+  "id": 555,
+  "ctx": "Telenovela | Intro_Jaguar_04 | ",
+  "en": "As you know, my warrior's code compels me\\nto walk around town in full regalia."
+ },
+ {
+  "id": 556,
+  "ctx": "Telenovela | Intro_FamilyScene_01_01 | ",
+  "en": "Cielito, have you seen the kids?"
+ },
+ {
+  "id": 557,
+  "ctx": "Telenovela | Intro_FamilyScene_01_02 | ",
+  "en": "{SHAKY}*giggles*{/SHAKY}"
+ },
+ {
+  "id": 558,
+  "ctx": "Telenovela | Intro_FamilyScene_01_03 | ",
+  "en": "I guess I'm gonna have to eat\\n{WAVEY}ALL the ice cream myself!{/WAVEY}"
+ },
+ {
+  "id": 559,
+  "ctx": "Telenovela | Intro_FamilyScene_01_04 | ",
+  "en": "Hmm, I think they're calling my bluff."
+ },
+ {
+  "id": 560,
+  "ctx": "Telenovela | Intro_FamilyScene_01_05 | ",
+  "en": "I might actually eat all the ice cream."
+ },
+ {
+  "id": 561,
+  "ctx": "Telenovela | Intro_FamilyScene_02_01 | ",
+  "en": "I'm a tomato!\\p{SHAKY}Shhhh{/SHAKY}..."
+ },
+ {
+  "id": 562,
+  "ctx": "Telenovela | Intro_FamilyScene_03_01 | ",
+  "en": "Who's hungry for tacos!?"
+ },
+ {
+  "id": 563,
+  "ctx": "Telenovela | Intro_FamilyScene_03_02 | ",
+  "en": "Me, me!"
+ },
+ {
+  "id": 564,
+  "ctx": "Telenovela | Intro_FamilyScene_03_03 | ",
+  "en": "Well, they're almost ready.\\nEsperanza, Juanito, get off the table."
+ },
+ {
+  "id": 565,
+  "ctx": "Telenovela | Intro_FamilyScene_03_04 | ",
+  "en": "Oh no, we're all out of avocados!\\nYour father must've eaten them all.\\pJuan, maybe the market is still open!\\nDo you think you could pick some up?\\pI have to finish my dissertation."
+ },
+ {
+  "id": 566,
+  "ctx": "Telenovela | Intro_FamilyScene_03_05 | ",
+  "en": "Alright, who wants to play the {WAVEY}silence game?{/WAVEY}"
+ },
+ {
+  "id": 567,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_01_01 | ",
+  "en": "I can barely believe it, señores\\nUay Chivos. It was horrible!"
+ },
+ {
+  "id": 568,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_01_02 | ",
+  "en": "Please describe what happened."
+ },
+ {
+  "id": 569,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_01_03 | ",
+  "en": "I was just fixing up my bike when Salvador - you know,\\n{WAVEY}THE{/WAVEY} Salvador, the one that killed Calaca - showed up."
+ },
+ {
+  "id": 570,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_01_03b | ",
+  "en": "He had a gang of weirdos with him:\\nA magician, a dead dog-lady, a talking cactus..."
+ },
+ {
+  "id": 571,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_01 | ",
+  "en": "Hmm... The {RGBA(255,255,0,255)}Golden Relic{/RGBA}.\\nThis could mean trouble..."
+ },
+ {
+  "id": 572,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_02 | ",
+  "en": "Also, after Salvador took the relic, strange\\nblack things began to appear in the sky.\\pAnd the skeletons are becoming more frequent!\\n{WAVEY}No bones about it!{/WAVEY}"
+ },
+ {
+  "id": 573,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_03 | ",
+  "en": "Oh!! You're back, Chivo 24!\\nI didn't see you there. We were just--"
+ },
+ {
+  "id": 574,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_04 | ",
+  "en": "Wait...\\pPlease don't tell me that is the Juan..."
+ },
+ {
+  "id": 575,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_05 | ",
+  "en": "Yes... this is the last Juan left alive.\\nThe very Juan I told you about.\\pHe defeated Calaca in his timeline...\\nSaved Lupita... and SURVIVED!"
+ },
+ {
+  "id": 576,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_05b | ",
+  "en": "{WAVEY}WOW!{/WAVEY} {SHAKY}¡Increíble!{/SHAKY}"
+ },
+ {
+  "id": 577,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_06b | ",
+  "en": "{WAVEY}THIS{/WAVEY} is the Juan?"
+ },
+ {
+  "id": 578,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_07 | ",
+  "en": "Yes."
+ },
+ {
+  "id": 579,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_08 | ",
+  "en": "...Alright, well... only surviving Juan,\\nplease step forward."
+ },
+ {
+  "id": 580,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_09 | ",
+  "en": "Have you heard of the three legendary relics?"
+ },
+ {
+  "id": 581,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_10 | ",
+  "en": "Gasp!"
+ },
+ {
+  "id": 582,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_10b | ",
+  "en": "{WAVEY}¡Santa Marimorena!{/WAVEY}"
+ },
+ {
+  "id": 583,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_10c | ",
+  "en": "{SHAKY}Not the Mexiverse...{/SHAKY}"
+ },
+ {
+  "id": 584,
+  "ctx": "Telenovela | Intro_Pueblucho_CrowdScene_02_11 | ",
+  "en": "Juan, go and find Mask Guardian Tostada in the\\nmangrove swamp to the east, {RGBA(0,204,102,255)}Los Manglares{/RGBA}.\\pTostada will help you find the Sacred Mask.\\nYou're going to need it if you hope to stop Salvador!"
+ },
+ {
+  "id": 585,
+  "ctx": "Telenovela | Intro_Pueblucho_ChivoAfter_01_01 | ",
+  "en": "Juan, the fate of the Mexiverse is in your manos."
+ },
+ {
+  "id": 586,
+  "ctx": "Telenovela | Intro_Pueblucho_ChivoAfter_02_01 | ",
+  "en": "It's nice to see a living Juan again!!\\nHigh five buddy!"
+ },
+ {
+  "id": 587,
+  "ctx": "Telenovela | Intro_Pueblucho_ChivoAfter_03_01 | ",
+  "en": "Did that bad guy say something about salsa?"
+ }
+]

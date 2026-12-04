@@ -1,0 +1,352 @@
+[
+ {
+  "id": 2344,
+  "ctx": "DLC | DLCString_StayInAirSign | ",
+  "en": "Challenge 2:\\nExploder Elimination"
+ },
+ {
+  "id": 2345,
+  "ctx": "DLC | DLCString_StayInAirIntro | ",
+  "en": "Kill all 30 Exploders!"
+ },
+ {
+  "id": 2346,
+  "ctx": "DLC | DLCString_StayInAirKillCount | ",
+  "en": "Exploders Left:\\n%d"
+ },
+ {
+  "id": 2347,
+  "ctx": "DLC | DLCString_ImpactoDeFactoArena_Sign | ",
+  "en": "Challenge 3:\\nImpacto De Facto"
+ },
+ {
+  "id": 2348,
+  "ctx": "DLC | DLCString_ImpactoDeFactoArena | ",
+  "en": "Kill all the enemies\\nas fast as possible!"
+ },
+ {
+  "id": 2349,
+  "ctx": "DLC | DLCString_Round1 | ",
+  "en": "ROUND 1"
+ },
+ {
+  "id": 2350,
+  "ctx": "DLC | DLCString_Round2 | ",
+  "en": "ROUND 2"
+ },
+ {
+  "id": 2351,
+  "ctx": "DLC | DLCString_Round3 | ",
+  "en": "ROUND 3"
+ },
+ {
+  "id": 2352,
+  "ctx": "DLC | DLCString_Test_Bronze | ",
+  "en": "GOT BRONZE!!"
+ },
+ {
+  "id": 2353,
+  "ctx": "DLC | DLCString_Test_Silver | ",
+  "en": "GOT SILVER!!"
+ },
+ {
+  "id": 2354,
+  "ctx": "DLC | DLCString_Test_Gold | ",
+  "en": "GOT GOLD!!"
+ },
+ {
+  "id": 2355,
+  "ctx": "DLC | DLCString_Test_GO | ",
+  "en": "   GO!!"
+ },
+ {
+  "id": 2356,
+  "ctx": "DLC | ROOM %d | ",
+  "en": "RESULT"
+ },
+ {
+  "id": 2357,
+  "ctx": "DLC | DLC2String_nunSalvadorScene00a | ",
+  "en": "Is the music making me see things?"
+ },
+ {
+  "id": 2358,
+  "ctx": "DLC | DLC2String_nunSalvadorScene00 | ",
+  "en": "I haven't played that song in many years.\\nIt's making me see things..."
+ },
+ {
+  "id": 2359,
+  "ctx": "DLC | DLC2String_nunSalvadorScene01 | ",
+  "en": "...is it really you, Chava?"
+ },
+ {
+  "id": 2360,
+  "ctx": "DLC | DLC2String_nunSalvadorScene02 | ",
+  "en": "You broke my heart."
+ },
+ {
+  "id": 2361,
+  "ctx": "DLC | DLC2String_nunSalvadorScene03 | ",
+  "en": "I gave you a chance..."
+ },
+ {
+  "id": 2362,
+  "ctx": "DLC | DLC2String_nunSalvadorScene04 | ",
+  "en": "...but I couldn't give you peace."
+ },
+ {
+  "id": 2363,
+  "ctx": "DLC | DLC2String_nunSalvadorScene05 | ",
+  "en": "That, you must find for yourself."
+ },
+ {
+  "id": 2364,
+  "ctx": "DLC | DLC2String_purchaseCheck00 | ",
+  "en": "Welcome to the Proving Grounds, Juan.\\nIf you want in here, you'll have to pay your dues."
+ },
+ {
+  "id": 2365,
+  "ctx": "DLC | DLC2String_purchaseCheck01 | ",
+  "en": "So...\\n...would you like to, uh... pay your dues?"
+ },
+ {
+  "id": 2366,
+  "ctx": "DLC | DLC2String_purchaseCheck02 | ",
+  "en": "(Go to the PlayStation Store?)"
+ },
+ {
+  "id": 2367,
+  "ctx": "DLC | DLC2String_purchaseCheck02a | ",
+  "en": "(Go to the Nintendo eShop?)"
+ },
+ {
+  "id": 2368,
+  "ctx": "DLC | DLC2String_purchaseCheck02b | ",
+  "en": "(Go to the Microsoft Store?)"
+ },
+ {
+  "id": 2369,
+  "ctx": "DLC | DLC2String_purchaseCheck02c | ",
+  "en": "(Go to the Steam Store?)"
+ },
+ {
+  "id": 2370,
+  "ctx": "DLC | DLC2String_purchaseCheck02d | ",
+  "en": "(Go to the Epic Games Store?)"
+ },
+ {
+  "id": 2371,
+  "ctx": "DLC | DLC2String_purchaseOK00 | ",
+  "en": "Well, well.\\nYou've proven to be ready\\nfor the Proving Grounds."
+ },
+ {
+  "id": 2372,
+  "ctx": "DLC | DLC2String_purchaseOK01 | ",
+  "en": "Beyond is an ancient site,\\nwhere Luchadores compete for\\nthe attention of the gods."
+ },
+ {
+  "id": 2373,
+  "ctx": "DLC | DLC2String_purchaseOK02 | ",
+  "en": "We’ll see if you can prove yourself worthy!"
+ },
+ {
+  "id": 2374,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro00 | ",
+  "en": "I thought you'd never make it.\\nI have a business to run, you know."
+ },
+ {
+  "id": 2375,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro01 | ",
+  "en": "AAAAnnnyways.\\nThis is the Proving Grounds."
+ },
+ {
+  "id": 2376,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro02 | ",
+  "en": "Luchadores have come here since\\nancient times to compete in the Lucha Arts."
+ },
+ {
+  "id": 2377,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro03 | ",
+  "en": "The ones who mastered {WAVEY}EVERY{/WAVEY} challenge\\ngot to enter this big ol’ door and meet\\nTiempochtli, the God of Time."
+ },
+ {
+  "id": 2378,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro04 | ",
+  "en": "...but those luchadores were way better \\nthan you. I’m just here to watch you mess up."
+ },
+ {
+  "id": 2379,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro05 | ",
+  "en": "Buena suerte!"
+ },
+ {
+  "id": 2380,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro05a | ",
+  "en": "Ignore him, Juan.\\nHe's all shot and no powder."
+ },
+ {
+  "id": 2381,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro05b | ",
+  "en": "He's got a point, though...\\nIt's gonna take a LOT of work."
+ },
+ {
+  "id": 2382,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro06 | ",
+  "en": "So if we ace these tests\\nwe get to meet a god?"
+ },
+ {
+  "id": 2383,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro07 | ",
+  "en": "Sounds cool!\\nLet's do it!"
+ },
+ {
+  "id": 2384,
+  "ctx": "DLC | DLC2String_ProvingGroundsIntro08 | ",
+  "en": "You just have to prove yourself.\\nI know you can do it!"
+ },
+ {
+  "id": 2385,
+  "ctx": "DLC | DLC2String_coco_CostumeEarned | ",
+  "en": "Mmm, a delight to see you\\nearn a uh gold medal, Juan.\\pI look forward to awakening\\nyour full potential, mm ah."
+ },
+ {
+  "id": 2386,
+  "ctx": "DLC | DLC2String_coscoronna_CostumeEarned | ",
+  "en": "Alright, Juan! You got a gold medal!\\pWatching you master\\nthese moves is too awesome.\\pIt makes me wanna land a\\nspiral chokeslam on Salvador myself!"
+ },
+ {
+  "id": 2387,
+  "ctx": "DLC | DLC2String_chamoya_CostumeEarned | ",
+  "en": "See, Luchador?\\nTraining hard gets you the gold!\\pDon't stop now!\\nSore today, strong tomorrow!"
+ },
+ {
+  "id": 2388,
+  "ctx": "DLC | DLC2String_flameface_CostumeEarned | ",
+  "en": "Ay, caramba!\\nYou actually got a gold medal?\\pI hate to say it, but I\\nbetter stick around here a while...\\p...someone has to keep this\\ntiny success from going to your head."
+ },
+ {
+  "id": 2389,
+  "ctx": "DLC | DLC2String_rooster_CostumeEarned | ",
+  "en": "My disciple, you won a gold medal!\\nHow precious.\\pYou aren't used to the taste, but you'll\\nsoon hunger for the grains of glory.\\pPerhaps I'll leave a few\\nfor you to peck, ha-ha!"
+ },
+ {
+  "id": 2390,
+  "ctx": "DLC | DLC2String_FinalDoorScene_00 | ",
+  "en": "Juan, you've proven your\\nmastery of the Lucha Arts."
+ },
+ {
+  "id": 2391,
+  "ctx": "DLC | DLC2String_FinalDoorScene_01 | ",
+  "en": "Including grappling,\\nwhich is the toughest one!"
+ },
+ {
+  "id": 2392,
+  "ctx": "DLC | DLC2String_FinalDoorScene_02 | ",
+  "en": "Holy giblets!\\nI can’t believe you actually did it...\\n...the door’s opening!"
+ },
+ {
+  "id": 2393,
+  "ctx": "DLC | DLC2String_FinalDoorScene_03 | ",
+  "en": "Mm ha, you have proven yourself\\nworthy to uh be in the presence of gods, mmm."
+ },
+ {
+  "id": 2394,
+  "ctx": "DLC | DLC2String_FinalDoorScene_04 | ",
+  "en": "Most importantly, you’re\\nworthy to be in my presence as well."
+ },
+ {
+  "id": 2395,
+  "ctx": "DLC | DLC2String_FinalDoorScene_05 | ",
+  "en": "From now on, you may\\nlook me in the eye, my disciple."
+ },
+ {
+  "id": 2396,
+  "ctx": "DLC | DLC2String_FinalDoorScene_06 | ",
+  "en": "We couldn't have done it\\nwithout you, trainers!"
+ },
+ {
+  "id": 2397,
+  "ctx": "DLC | DLC2String_FinalDoorScene_07 | ",
+  "en": "{SHAKY}This is it, Juan.{/SHAKY}\\nAre you ready to meet a god??"
+ },
+ {
+  "id": 2398,
+  "ctx": "DLC | DLC2String_Tiempochtli00 | ",
+  "en": "{WAVEY}ZzzZzzZzz...{/WAVEY}"
+ },
+ {
+  "id": 2399,
+  "ctx": "DLC | DLC2String_Tiempochtli01 | ",
+  "en": "...uh... Señor Tiempochtli...?"
+ },
+ {
+  "id": 2400,
+  "ctx": "DLC | DLC2String_Tiempochtli02 | ",
+  "en": "{WAVEY}ZzzZz{/WAVEY}-- huh?"
+ },
+ {
+  "id": 2401,
+  "ctx": "DLC | DLC2String_Tiempochtli03 | ",
+  "en": "{WAVEY}*YAAAAAAAWWWN*{/WAVEY}"
+ },
+ {
+  "id": 2402,
+  "ctx": "DLC | DLC2String_Tiempochtli04 | ",
+  "en": "Who dares enter {RGBA(255,255,255,255)}El Otromundo{/RGBA}?\\nWho dares interrupt my sacred siesta!?"
+ },
+ {
+  "id": 2403,
+  "ctx": "DLC | DLC2String_Tiempochtli05 | ",
+  "en": "Oh mighty lord, I am\\nTostada, Guardian of the Mask!"
+ },
+ {
+  "id": 2404,
+  "ctx": "DLC | DLC2String_Tiempochtli05a | ",
+  "en": "This is my friend Juan, from..."
+ },
+ {
+  "id": 2405,
+  "ctx": "DLC | DLC2String_Tiempochtli06 | ",
+  "en": "{WAVEY}ZzzZzzZZZzz...{/WAVEY}"
+ },
+ {
+  "id": 2406,
+  "ctx": "DLC | DLC2String_Tiempochtli07 | ",
+  "en": "...{SHAKY}*AHEM*{/SHAKY}."
+ },
+ {
+  "id": 2407,
+  "ctx": "DLC | DLC2String_Tiempochtli08 | ",
+  "en": "{WAVEY}ZzzZz{/WAVEY}-- gruh?"
+ },
+ {
+  "id": 2408,
+  "ctx": "DLC | DLC2String_Tiempochtli09 | ",
+  "en": "What??\\nWhat do you {SHAKY}want????{/SHAKY}"
+ },
+ {
+  "id": 2409,
+  "ctx": "DLC | DLC2String_Tiempochtli10 | ",
+  "en": "Salvador has stolen the ancient relics.\\nWe desperately need to BEAT him!"
+ },
+ {
+  "id": 2410,
+  "ctx": "DLC | DLC2String_Tiempochtli12 | ",
+  "en": "...if I grant you what you seek,\\ndo you promise to {SHAKY}LEAVE?{/SHAKY}"
+ },
+ {
+  "id": 2411,
+  "ctx": "DLC | DLC2String_Tiempochtli13 | ",
+  "en": "Of course, my lord!"
+ },
+ {
+  "id": 2412,
+  "ctx": "DLC | DLC2String_Tiempochtli14 | ",
+  "en": "...good."
+ },
+ {
+  "id": 2413,
+  "ctx": "DLC | DLC2String_Tiempochtli15 | ",
+  "en": "I don't know why you want\\nto BE Salvador, but... here you go."
+ }
+]

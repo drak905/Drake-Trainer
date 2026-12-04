@@ -1,0 +1,402 @@
+[
+ {
+  "id": 221,
+  "ctx": "Upgrades | DederpDashPunch_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Mega Dash-Punch"
+ },
+ {
+  "id": 222,
+  "ctx": "Upgrades | DederpDashPunch_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "REALLY increase the\\nPower of your Dash-Punch"
+ },
+ {
+  "id": 223,
+  "ctx": "Upgrades | DederpDashPunch_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nDash-Punch is Mega!"
+ },
+ {
+  "id": 224,
+  "ctx": "Upgrades | SlaminSlamName | Keep translations <= 'Mindful Meditation'",
+  "en": "Super Slam"
+ },
+ {
+  "id": 225,
+  "ctx": "Upgrades | SlaminSlamDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase the Power\\nof your Slam"
+ },
+ {
+  "id": 226,
+  "ctx": "Upgrades | SlaminSlamPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nSlam is Super!"
+ },
+ {
+  "id": 227,
+  "ctx": "Upgrades | SlaminSlam_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Mega Slam"
+ },
+ {
+  "id": 228,
+  "ctx": "Upgrades | SlaminSlam_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "REALLY increase the\\nPower of your Slam"
+ },
+ {
+  "id": 229,
+  "ctx": "Upgrades | SlaminSlam_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nSlam is Mega!"
+ },
+ {
+  "id": 230,
+  "ctx": "Upgrades | HardenedHeadbuttName | Keep translations <= 'Mindful Meditation'",
+  "en": "Super Headbutt"
+ },
+ {
+  "id": 231,
+  "ctx": "Upgrades | HardenedHeadbuttDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase the Power\\nof your Headbutt"
+ },
+ {
+  "id": 232,
+  "ctx": "Upgrades | HardenedHeadbuttPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nHeadbutt is Super!"
+ },
+ {
+  "id": 233,
+  "ctx": "Upgrades | HardenedHeadbutt_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Mega Headbutt"
+ },
+ {
+  "id": 234,
+  "ctx": "Upgrades | HardenedHeadbutt_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "REALLY increase the\\nPower of your Headbutt"
+ },
+ {
+  "id": 235,
+  "ctx": "Upgrades | HardenedHeadbutt_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nHeadbutt is Mega!"
+ },
+ {
+  "id": 236,
+  "ctx": "Upgrades | FinalBlow | Keep translations <= 'Mindful Meditation'",
+  "en": "IMPACTO FINAL!"
+ },
+ {
+  "id": 237,
+  "ctx": "Upgrades | FinalBlowDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Super Moves cause Enemies\\nto EXPLODE when destroyed!"
+ },
+ {
+  "id": 238,
+  "ctx": "Upgrades | PileDriverClue | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "No Clue"
+ },
+ {
+  "id": 239,
+  "ctx": "Upgrades | PileDriverDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nDRIVE it into the ground"
+ },
+ {
+  "id": 240,
+  "ctx": "Upgrades | PileDriverPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKDOWN}+{B} for Pile Driver"
+ },
+ {
+  "id": 241,
+  "ctx": "Upgrades | PileDriver_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Pile DRIVEEERRR!"
+ },
+ {
+  "id": 242,
+  "ctx": "Upgrades | PileDriver_2Clue | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Learn new Wrestling Moves\\nand put them to use"
+ },
+ {
+  "id": 243,
+  "ctx": "Upgrades | PileDriver_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nDRIIIVE it into the ground"
+ },
+ {
+  "id": 244,
+  "ctx": "Upgrades | PileDriver_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKDOWN}+{B} for Pile DRIVEEERRR!"
+ },
+ {
+  "id": 245,
+  "ctx": "Upgrades | SuplexDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nSUPLEX it down"
+ },
+ {
+  "id": 246,
+  "ctx": "Upgrades | SuplexPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKLEFT}+{B} for Suplex"
+ },
+ {
+  "id": 247,
+  "ctx": "Upgrades | Suplex_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "SUPLEEEEEX!"
+ },
+ {
+  "id": 248,
+  "ctx": "Upgrades | Suplex_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nSUPLEEEEEX it down"
+ },
+ {
+  "id": 249,
+  "ctx": "Upgrades | Suplex_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKLEFT}+{B} for SUPLEEEEEX!"
+ },
+ {
+  "id": 250,
+  "ctx": "Upgrades | DasBootDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nBOOT it away"
+ },
+ {
+  "id": 251,
+  "ctx": "Upgrades | DasBootPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKRIGHT}+{B} for Das Boot"
+ },
+ {
+  "id": 252,
+  "ctx": "Upgrades | DasBoot_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Das BOOOOOT!"
+ },
+ {
+  "id": 253,
+  "ctx": "Upgrades | DasBoot_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nBOOOOOT it away"
+ },
+ {
+  "id": 254,
+  "ctx": "Upgrades | DasBoot_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKRIGHT}+{B} for Das BOOOOOT!"
+ },
+ {
+  "id": 255,
+  "ctx": "Upgrades | RocketKickName | Keep translations <= 'Mindful Meditation'",
+  "en": "Rocket Kick"
+ },
+ {
+  "id": 256,
+  "ctx": "Upgrades | RocketKickClue | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Learn those new Wrestling Moves\\nand put them to use"
+ },
+ {
+  "id": 257,
+  "ctx": "Upgrades | RocketKickDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nKICK it straight up"
+ },
+ {
+  "id": 258,
+  "ctx": "Upgrades | RocketKickPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKUP}+{B} for Rocket Kick"
+ },
+ {
+  "id": 259,
+  "ctx": "Upgrades | RocketKick_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "ROOOCKET KIIICK!"
+ },
+ {
+  "id": 260,
+  "ctx": "Upgrades | RocketKick_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy and\\nKIIICK it straight up"
+ },
+ {
+  "id": 261,
+  "ctx": "Upgrades | RocketKick_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Grab an Enemy then press\\n{LSTICKUP}+{B} for ROOOCKET KIIICK!"
+ },
+ {
+  "id": 262,
+  "ctx": "Upgrades | FastGrab | Keep translations <= 'Mindful Meditation'",
+  "en": "GOOOTCHA!"
+ },
+ {
+  "id": 263,
+  "ctx": "Upgrades | FastGrabDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Dodge an Enemy melee attack\\nto make them Grabbable!"
+ },
+ {
+  "id": 264,
+  "ctx": "Upgrades | ThreeHitWonder | Keep translations <= 'Mindful Meditation'",
+  "en": "1, 2, POW!"
+ },
+ {
+  "id": 265,
+  "ctx": "Upgrades | ThreeHitWonderDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Your 3 Hit Combo attack\\nwill be more POW-erful!"
+ },
+ {
+  "id": 266,
+  "ctx": "Upgrades | ThreeHitWonderPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Your 3 Hit Combo attack\\nis more POW-erful!"
+ },
+ {
+  "id": 267,
+  "ctx": "Upgrades | KnockbackBreaker | Keep translations <= 'Mindful Meditation'",
+  "en": "GET UP!"
+ },
+ {
+  "id": 268,
+  "ctx": "Upgrades | KnockbackBreakerDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Use Dodge when you hit the\\nground to get up quickly"
+ },
+ {
+  "id": 269,
+  "ctx": "Upgrades | KnockbackBreakerPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Use Dodge when you hit the\\nground to get up quickly "
+ },
+ {
+  "id": 270,
+  "ctx": "Upgrades | GoldHits | Keep translations <= 'Mindful Meditation'",
+  "en": "Gold Hits"
+ },
+ {
+  "id": 271,
+  "ctx": "Upgrades | GoldHitsDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Get gold for Hits after\\na 25 Hit Combo"
+ },
+ {
+  "id": 272,
+  "ctx": "Upgrades | GildedGoldHits | Keep translations <= 'Mindful Meditation'",
+  "en": "Gilded Gold Hits"
+ },
+ {
+  "id": 273,
+  "ctx": "Upgrades | GildedGoldHitsDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Gold rewards multiply at\\n25, 50, 100 Hits"
+ },
+ {
+  "id": 274,
+  "ctx": "Upgrades | ToughGuy | Keep translations <= 'Mindful Meditation'",
+  "en": "Tough Guy"
+ },
+ {
+  "id": 275,
+  "ctx": "Upgrades | ToughGuyDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Take 3 hits before your\\nHit Meter resets"
+ },
+ {
+  "id": 276,
+  "ctx": "Upgrades | HeavyHitter | Keep translations <= 'Mindful Meditation'",
+  "en": "Heavy Hitter"
+ },
+ {
+  "id": 277,
+  "ctx": "Upgrades | HeavyHitterDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Special Moves cost half\\nStamina after 50 Hits"
+ },
+ {
+  "id": 278,
+  "ctx": "Upgrades | OnFire | Keep translations <= 'Mindful Meditation'",
+  "en": "On Fire!"
+ },
+ {
+  "id": 279,
+  "ctx": "Upgrades | OnFireDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Special Moves cost no\\nStamina after 100 Hits"
+ },
+ {
+  "id": 280,
+  "ctx": "Upgrades | IronBeak | Keep translations <= 'Mindful Meditation'",
+  "en": "Iron Beak"
+ },
+ {
+  "id": 281,
+  "ctx": "Upgrades | IronBeakDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase your\\nPecking Power"
+ },
+ {
+  "id": 282,
+  "ctx": "Upgrades | IronBeakPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Your Pecking Power\\nhas been increased"
+ },
+ {
+  "id": 283,
+  "ctx": "Upgrades | SpeedPeck | Keep translations <= 'Mindful Meditation'",
+  "en": "Speed Peck"
+ },
+ {
+  "id": 284,
+  "ctx": "Upgrades | SpeedPeckDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase your\\nPecking Speed"
+ },
+ {
+  "id": 285,
+  "ctx": "Upgrades | SpeedPeckPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Pecking Speed\\nhas been increased"
+ },
+ {
+  "id": 286,
+  "ctx": "Upgrades | SuperShotName | Keep translations <= 'Mindful Meditation'",
+  "en": "Super Pollo Shot"
+ },
+ {
+  "id": 287,
+  "ctx": "Upgrades | SuperShotDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase the Power\\nof your Pollo Shot"
+ },
+ {
+  "id": 288,
+  "ctx": "Upgrades | SuperShotPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nPollo Shot is Super!"
+ },
+ {
+  "id": 289,
+  "ctx": "Upgrades | SuperShot_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Mega Pollo Shot"
+ },
+ {
+  "id": 290,
+  "ctx": "Upgrades | SuperShot_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "REALLY increase the Power\\nof your Pollo Shot"
+ },
+ {
+  "id": 291,
+  "ctx": "Upgrades | SuperShot_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nPollo Shot is Mega!"
+ },
+ {
+  "id": 292,
+  "ctx": "Upgrades | PowerSlideName | Keep translations <= 'Mindful Meditation'",
+  "en": "Super Pollo Slide"
+ },
+ {
+  "id": 293,
+  "ctx": "Upgrades | PowerSlideDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase the Power\\nof your Pollo Slide"
+ },
+ {
+  "id": 294,
+  "ctx": "Upgrades | PowerSlidePurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nPollo Slide is Super!"
+ },
+ {
+  "id": 295,
+  "ctx": "Upgrades | PowerSlide_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Mega Pollo Slide"
+ },
+ {
+  "id": 296,
+  "ctx": "Upgrades | PowerSlide_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "REALLY increase the Power\\nof your Pollo Slide"
+ },
+ {
+  "id": 297,
+  "ctx": "Upgrades | PowerSlide_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nPollo Slide is Mega!"
+ },
+ {
+  "id": 298,
+  "ctx": "Upgrades | ExplosiveDiveShot | Keep translations <= 'Mindful Meditation'",
+  "en": "IM-PECK-TO FINAL!"
+ },
+ {
+  "id": 299,
+  "ctx": "Upgrades | Trainer_00 | ",
+  "en": "Smash the Barrel to unlock the Fighting Fitness Trainer"
+ },
+ {
+  "id": 300,
+  "ctx": "Upgrades | AbilityUnlock_00 | ",
+  "en": "This Chooz'll will unlock Hook, Uppercut and Dashpunch."
+ }
+]

@@ -1,0 +1,217 @@
+[
+ {
+  "id": 1200,
+  "ctx": "Villachula | VillachulaNPC-PreBet02 | ",
+  "en": "I keep hearing everyone talking about solving a door!\\pBut WHICH door!? We have so many, and I’m\\nnot really sure where to start andOOOHHHHHH\\nI GET IT."
+ },
+ {
+  "id": 1201,
+  "ctx": "Villachula | VillachulaNPC-PreBet03 | ",
+  "en": "THAT was Salvador? Heh! Not so scary-looking\\nto me!\\pOh wait, that was just a cactus.\\nI should really see an optometrist."
+ },
+ {
+  "id": 1202,
+  "ctx": "Villachula | VillachulaNPC-PreBet04 | ",
+  "en": "I just saw Salvador in town!\\nHe had this look about him...\\pHe was walking with some real purpose\\nand determination. What is he after?"
+ },
+ {
+  "id": 1203,
+  "ctx": "Villachula | VillachulaNPC-PreBet05 | ",
+  "en": "I HATE that guy Salvador.\\p{WAVEY}Ooh, Salvador! So big and strong!\\nSo dark and MYSTERIOUS.{/WAVEY} \\pPfft. He's not so special.\\nWhy does HE get so much attention?"
+ },
+ {
+  "id": 1204,
+  "ctx": "Villachula | VillachulaNPC-PreBet06 | ",
+  "en": "Those creepy dark clouds started to thicken\\nnot long before Salvador showed up.\\pSomething tells me that\\nthat's not a coincidence..."
+ },
+ {
+  "id": 1205,
+  "ctx": "Villachula | VillachulaNPC-PreBet07 | ",
+  "en": "Salvador is strong and all, but I miss Calaca.\\nThat guy had {WAVEY}style{/WAVEY}.\\pA black sombrero? Such a badass!"
+ },
+ {
+  "id": 1206,
+  "ctx": "Villachula | VillachulaNPC-PreBet08 | ",
+  "en": "Look, I’m as cultured as the next person,\\nbut melting clocks and domesticated anteaters?\\nI just don’t get it.\\pWait, which Salvador are we talking about?"
+ },
+ {
+  "id": 1207,
+  "ctx": "Villachula | VillachulaNPC-PreBet09 | ",
+  "en": "I always wondered why they don't hire huge\\nguys like Salvador to play goalkeeper.\\pYou can't fake out a brick wall, dude!"
+ },
+ {
+  "id": 1208,
+  "ctx": "Villachula | VillachulaNPC-PreBet10 | ",
+  "en": "Mmmmm. That big dark sky blob\\nlooks like a barbecued chicken.\\p...Maybe I'm just really hungry."
+ },
+ {
+  "id": 1209,
+  "ctx": "Villachula | VillachulaNPC-PreBet11 | ",
+  "en": "Oh, no. One of my strings snapped, and I'm playing again tonight!\\nWhere can I get some catgut in a hurry?"
+ },
+ {
+  "id": 1210,
+  "ctx": "Villachula | VillachulaNPC-PreBet12 | ",
+  "en": "I heard X'tabay keeps these...\\n'strange creatures' as pets.\\pI wonder what creatures she's keeping.\\nSloths? Ostriches, maybe? How would she even get those?"
+ },
+ {
+  "id": 1211,
+  "ctx": "Villachula | VillachulaNPC-PreBet13 | ",
+  "en": "If Salvador harms any of our cacti...\\pHe'll be receiving a very\\nsternly-worded letter."
+ },
+ {
+  "id": 1212,
+  "ctx": "Villachula | VillachulaNPC-PreBet14 | ",
+  "en": "Some cacti can live to\\nbe up to around 300 years old.\\pFascinating, isn't it?\\n...Hey did you just nod off for a second?"
+ },
+ {
+  "id": 1213,
+  "ctx": "Villachula | VillachulaNPC-PreBet15 | ",
+  "en": "That Salvador looks like a\\nreally strong fighter.\\pD'you think he'd spar with me if I asked?"
+ },
+ {
+  "id": 1214,
+  "ctx": "Villachula | VillachulaNPC-PreBet16 | ",
+  "en": "Wow everyone seems to {wavey}adore{/wavey} this new salve that's going around,\\nit must be really rejuvinating. Hmm."
+ },
+ {
+  "id": 1215,
+  "ctx": "Villachula | VillachulaNPC-PreBet17 | ",
+  "en": "Who was that big, scary guy in the poncho?\\pHe headed into the inn with some kind of...\\nskeletal dog lady? Am I imagining things?"
+ },
+ {
+  "id": 1216,
+  "ctx": "Villachula | VillachulaNPC-PreBet18 | ",
+  "en": "I'm a little shaken up, Salvador\\njust walked RIGHT past me.\\pI was so startled I almost dropped my trumpet."
+ },
+ {
+  "id": 1217,
+  "ctx": "Villachula | VillachulaNPC-PreBet19 | ",
+  "en": "That was Salvador just now!\\pWow, the town hasn't seen something this exciting\\nsince the accidental fireworks show of '88."
+ },
+ {
+  "id": 1218,
+  "ctx": "Villachula | VillachulaNPCDead-PreBet08 | ",
+  "en": "...\\pIs it just me, or did the spooky\\nblack blobs get bigger and closer?\\p...Rad."
+ },
+ {
+  "id": 1219,
+  "ctx": "Villachula | VillachulaNPCDead-Prebet11 | ",
+  "en": "Hmm. That's a strange sight...\\nAre those... black holes out in the distance?"
+ },
+ {
+  "id": 1220,
+  "ctx": "Villachula | VillachulaNPCDead01-00 | ",
+  "en": "When I died, my guitar came with me.\\nWe're very close."
+ },
+ {
+  "id": 1221,
+  "ctx": "Villachula | VillachulaGetChickenShot-00 | ",
+  "en": "Hey {wavey}whoah{/wavey} there buddy, slow down!!\\pAre you the luchador that found the {RGBA(0,255,0,255)}Jade Relic{/RGBA}!?\\nI've been asked to direct you to the Alebrije Alegre.\\nIt's behind you - up the stairs."
+ },
+ {
+  "id": 1222,
+  "ctx": "Villachula | VillachulaGetChickenShot-01 | ",
+  "en": "You look ready.\\nFYI the {RGBA(255,0,128,255)}Badlands{/RGBA} are just west of here."
+ },
+ {
+  "id": 1223,
+  "ctx": "Villachula | VillachulaVoidNPC00 | ",
+  "en": "I’ve got two words for you, Luchador:\\nDuck and cover.\\pJust hole up in a doorway or under\\na desk and you’ll be fiiiine."
+ },
+ {
+  "id": 1224,
+  "ctx": "Villachula | VillachulaVoidNPC01 | ",
+  "en": "Uh-uh. Nope. I don't have time for this\\napocalyptic void of doom business.\\pI have chores to do, a family to feed, and the latest\\nseason of \"\"The Young and the Wrestlers\"\" to catch up on."
+ },
+ {
+  "id": 1225,
+  "ctx": "Villachula | VillachulaVoidNPC02 | ",
+  "en": "*sigh* Esteban... I'll never get to\\ntell him how I really feel.\\pWhy didn't I confess when I had\\nthe chance? Now it's too late..."
+ },
+ {
+  "id": 1226,
+  "ctx": "Villachula | VillachulaVoidNPC03 | ",
+  "en": "My friend Gabriela is buried here.\\pIt may sound silly, but I feel her\\nclose to me whenever I visit..."
+ },
+ {
+  "id": 1227,
+  "ctx": "Villachula | VillachulaVoidNPC04 | ",
+  "en": "All of this 'end of the world' stuff that everyone's\\nfreaking out about is just a hoax.\\pReally, it's true. That guy on\\nthe TV said so. #fakevoidnews "
+ },
+ {
+  "id": 1228,
+  "ctx": "Villachula | VillachulaVoidNPC05 | ",
+  "en": "Oh, Luchador... I'm terrified...\\pWill we survive this?\\nWill... will my baby be okay...?\\pWhat if he's born with a tail, and all the kids\\n at school call him tailboy, and he can't get\\ninto a good college? I'm so worried!"
+ },
+ {
+  "id": 1229,
+  "ctx": "Villachula | VillachulaVoidNPC06 | ",
+  "en": "This is the end... isn't it?\\pI suppose everyone's time comes at some point...\\p*sniffle*... I just... didn't think my\\ntime would come so soon..."
+ },
+ {
+  "id": 1230,
+  "ctx": "Villachula | VillachulaVoidNPC07 | ",
+  "en": "I don't know if I have the heart to tell little sister\\nthat this very well may be the end of our family flower shop.\\pWe're not even going to GET the chance\\nto decide that we don't want to take over..."
+ },
+ {
+  "id": 1231,
+  "ctx": "Villachula | VillachulaVoidNPC08 | ",
+  "en": "I may be a little kid, but I'm smart enough to\\ntell that my family is panicking about something.\\pIt’s high fructose corn syrup, isn’t it?"
+ },
+ {
+  "id": 1232,
+  "ctx": "Villachula | VillachulaVoidNPC09 | ",
+  "en": "Do you think if I kick this ball high enough,\\nI might be able to blast away those dark clouds?\\p...I just really want the townspeople not to worry anymore."
+ },
+ {
+  "id": 1233,
+  "ctx": "Villachula | VillachulaVoidNPC10 | ",
+  "en": "Maybe I'll just spend the apocalypse here at the restaurant.\\pI wanna go out doing what I love most... \\nEating an ABSURD amount of nachos."
+ },
+ {
+  "id": 1234,
+  "ctx": "Villachula | VillachulaVoidNPC11 | ",
+  "en": "It looks like the end times are really here.\\nBut, 'the show must go on,' as they say.\\pSo maybe it's not really the end of times?\\nBreak a leg, Luchador. It's not over 'til it's over."
+ },
+ {
+  "id": 1235,
+  "ctx": "Villachula | VillachulaVoidNPC12 | ",
+  "en": "I think I might hole up inside\\nthe Alebrije Alegre for safety.\\pI'm hoping that if I lay low for a while,\\nthings will just blow over..."
+ },
+ {
+  "id": 1236,
+  "ctx": "Villachula | VillachulaVoidNPC13 | ",
+  "en": "Oh, Luchador. Are you not afraid?\\nit's dangerous in town right now!\\pMe? I'm thinking about how I might be able to save\\nsome of the town's cacti. They're precious, you know."
+ },
+ {
+  "id": 1237,
+  "ctx": "Villachula | VillachulaVoidNPC14 | ",
+  "en": "This does not look good for\\nour fair, cactus-y town...\\pWho will save us?? WHO WILL SAVE\\nOUR SWEET SPIKY GREEN BABIES?!?"
+ },
+ {
+  "id": 1238,
+  "ctx": "Villachula | VillachulaVoidNPC15 | ",
+  "en": "I'm gonna suplex these scary clouds\\nright outta the sky! Just you watch!\\p...Oh, who am I kidding...\\nI can't just wrestle all of my problems away...\\pUnless..."
+ },
+ {
+  "id": 1239,
+  "ctx": "Villachula | VillachulaVoidNPC16 | ",
+  "en": "So does this mean I don't\\nhave to do my homework for tomorrow?\\pSweeeeet."
+ },
+ {
+  "id": 1240,
+  "ctx": "Villachula | VillachulaVoidNPC17 | ",
+  "en": "Global voiding? Pfft.\\pIf our world is dying and I’m going to\\nget torn apart by timeline rifts, then why\\nam I so comfortable right NOW, smart guy?"
+ },
+ {
+  "id": 1241,
+  "ctx": "Villachula | VillachulaVoidNPC18 | ",
+  "en": "I'll be spending my last\\nmoments at the Mariachi Club...\\pThe band and I have decided we're\\ngoing to 'go down with the ship', so to speak."
+ },
+ {
+  "id": 1242,
+  "ctx": "Villachula | VillachulaVoidNPC19 | ",
+  "en": "I used to complain that nothing\\nexciting ever happens in this town.\\pI take it all back... I wish\\nwe could go back to the quiet days..."
+ }
+]

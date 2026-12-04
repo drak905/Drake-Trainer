@@ -1,0 +1,337 @@
+[
+ {
+  "id": 969,
+  "ctx": "MangroveSwamp | CoscorronaSis_2 | ",
+  "en": "Wait! Luchador! Don't go!"
+ },
+ {
+  "id": 970,
+  "ctx": "MangroveSwamp | CoscorronaSis_3 | ",
+  "en": "Uuuh, I think I'll stay here a while longer."
+ },
+ {
+  "id": 971,
+  "ctx": "MangroveSwamp | DownOneWay | ",
+  "en": "Press {DPADDOWN} + {A} to Jump down\\nthrough platforms."
+ },
+ {
+  "id": 972,
+  "ctx": "MangroveSwamp | DodgeVines | ",
+  "en": "Press {RSTICKLEFT}\\{RSTICKRIGHT} or {L2}\\nto Dodge Roll through hazards."
+ },
+ {
+  "id": 973,
+  "ctx": "MangroveSwamp | DodgeVines_PC | ",
+  "en": "Press {L2}\\nto Dodge Roll through hazards."
+ },
+ {
+  "id": 974,
+  "ctx": "MangroveSwamp | DodgeEnemies | ",
+  "en": "Press {RSTICKLEFT}\\{RSTICKRIGHT} or {L2}\\nto Dodge through Enemies\\nand hit them from behind."
+ },
+ {
+  "id": 975,
+  "ctx": "MangroveSwamp | DodgeEnemies_PC | ",
+  "en": "Press {L2}\\nto Dodge through Enemies\\nand hit them from behind."
+ },
+ {
+  "id": 976,
+  "ctx": "MangroveSwamp | DodgeInAir | ",
+  "en": "You can Dodge in the air too!\\nPress {RSTICKLEFT}\\{RSTICKRIGHT} or {L2} while Jumping."
+ },
+ {
+  "id": 977,
+  "ctx": "MangroveSwamp | DodgeInAir_PC | ",
+  "en": "You can Dodge in the air too!\\nPress {L2} while Jumping."
+ },
+ {
+  "id": 978,
+  "ctx": "MangroveSwamp | JumpHigh | ",
+  "en": "Press and hold {A}\\nto Jump High."
+ },
+ {
+  "id": 979,
+  "ctx": "MangroveSwamp | JumpLow | ",
+  "en": "Tap {A} quickly \\nto Jump Low."
+ },
+ {
+  "id": 980,
+  "ctx": "MangroveSwamp | Tutorial-JumpGeneral | ",
+  "en": "Press {A} to Jump."
+ },
+ {
+  "id": 981,
+  "ctx": "MangroveSwamp | Tutorial-AttackGeneral | ",
+  "en": "Press {X} to Attack."
+ },
+ {
+  "id": 982,
+  "ctx": "MangroveSwamp | Tutorial-AttackAndDodge | ",
+  "en": "Press {X} to Attack.\\nPress {L2} or {RSTICKLEFT}/{RSTICKRIGHT} to dodge enemy attacks."
+ },
+ {
+  "id": 983,
+  "ctx": "MangroveSwamp | Tutorial-HookReinforce | ",
+  "en": "Move near the hook point. When \\nthe arrow appears, press {Y} to Eagle Boost."
+ },
+ {
+  "id": 984,
+  "ctx": "MangroveSwamp | Tutorial-UppercutReinforce | ",
+  "en": "Press {DPADUP} + {B} while on the ground\\nor in midair to do a Rooster Uppercut."
+ },
+ {
+  "id": 985,
+  "ctx": "MangroveSwamp | Tutorial-Stamina | ",
+  "en": "Special Moves require {RGBA(255,200,0,255)}Stamina{/RGBA}.\\nKeep an eye on the Yellow Circles\\nunder your Health Bar."
+ },
+ {
+  "id": 986,
+  "ctx": "MangroveSwamp | Tutorial-1WayPlatforms | ",
+  "en": "Press {DPADDOWN} + {A} to drop \\nthrough narrow platforms."
+ },
+ {
+  "id": 987,
+  "ctx": "MangroveSwamp | Tutorial-ChickenDodge | ",
+  "en": "Chickens can dodge too! \\n(Press {RSTICKLEFT}\\{RSTICKRIGHT} or {L2})"
+ },
+ {
+  "id": 988,
+  "ctx": "MangroveSwamp | Tutorial-ChickenDodge_PC | ",
+  "en": "Chickens can dodge too! \\n(Press {L2})"
+ },
+ {
+  "id": 989,
+  "ctx": "MangroveSwamp | DemoCabezonPassive00 | ",
+  "en": "How are you going to get into the Temple, Juan?"
+ },
+ {
+  "id": 990,
+  "ctx": "MangroveSwamp | DemoCabezonPassive01 | ",
+  "en": "Good luck in there!!"
+ },
+ {
+  "id": 991,
+  "ctx": "MangroveSwamp | Demo_MunecoIntro00 | ",
+  "en": "It is I, El Muñeco!\\pAnd the relic in the temple shall be mine!"
+ },
+ {
+  "id": 992,
+  "ctx": "MangroveSwamp | Demo_TostadaIntro00 | ",
+  "en": "Okay Juan. You're out of shape and there's\\nno way we're making that jump.\\pLet's search the swamp for a couple more powers, and hurry!"
+ },
+ {
+  "id": 993,
+  "ctx": "MangroveSwamp | DemoRoosterUppercutUnlock | ",
+  "en": "Rooster Uppercut unlocked!\\nPress {DPADUP} + {B} for a high-flying punch."
+ },
+ {
+  "id": 994,
+  "ctx": "MangroveSwamp | DemoRoosterUppercutPlusJump | ",
+  "en": "You can also uppercut in midair.\\nJump with {A}, then {DPADUP} + {B}."
+ },
+ {
+  "id": 995,
+  "ctx": "MangroveSwamp | DemoGoatJumpUnlock | ",
+  "en": "Goat Jump unlocked!\\nYou can grab walls and jump off of them."
+ },
+ {
+  "id": 996,
+  "ctx": "MangroveSwamp | DashPunchUnlock | ",
+  "en": "Dash Punch Get!"
+ },
+ {
+  "id": 997,
+  "ctx": "MangroveSwamp | RedShieldTutorial | ",
+  "en": "Use Rooster Uppercut ({DPADUP} + {B})\\nto smash Red Shields."
+ },
+ {
+  "id": 998,
+  "ctx": "MangroveSwamp | HeavyHandTutorial | ",
+  "en": "Big Enemies can't be stunned.\\nUse Dodge ({RSTICKLEFT}\\{RSTICKRIGHT} or {L2})\\nto avoid their attacks."
+ },
+ {
+  "id": 999,
+  "ctx": "MangroveSwamp | HeavyHandTutorial_PC | ",
+  "en": "Big Enemies can't be stunned.\\nUse Dodge ({L2})\\nto avoid their attacks."
+ },
+ {
+  "id": 1000,
+  "ctx": "MangroveSwamp | DodgeProjectileTutorial | ",
+  "en": "You can also Dodge Enemy Projectiles!"
+ },
+ {
+  "id": 1001,
+  "ctx": "MangroveSwamp | DashPunchTutorial | ",
+  "en": "Use Dash-Punch ({DPADLEFT}/{DPADRIGHT} + {B})\\nto smash Blue Blocks."
+ },
+ {
+  "id": 1002,
+  "ctx": "MangroveSwamp | DashPunchTutorial2 | ",
+  "en": "Press ({DPADLEFT}/{DPADRIGHT} + {B}) to Dash-Punch."
+ },
+ {
+  "id": 1003,
+  "ctx": "MangroveSwamp | UnlockSecondChickenShot1 | ",
+  "en": "Hey. You ever do a Pollo Shot, and think... \\n\"why can't I just do another one?\""
+ },
+ {
+  "id": 1004,
+  "ctx": "MangroveSwamp | UnlockSecondChickenShot2 | ",
+  "en": "Well guess what? \\nYOU CAN!!"
+ },
+ {
+  "id": 1005,
+  "ctx": "MangroveSwamp | UnlockSecondChickenShot3 | ",
+  "en": "Don't feel bad.\\nIt took me a while to think of it too, haha."
+ },
+ {
+  "id": 1006,
+  "ctx": "MangroveSwamp | Mangrove_ShowChickenDungeonsOnMap1 | ",
+  "en": "Woah!! You made it out!!"
+ },
+ {
+  "id": 1007,
+  "ctx": "MangroveSwamp | Mangrove_ShowChickenDungeonsOnMap2 | ",
+  "en": "Countless chickens have gone in there... \\nbut you're the first to make it back."
+ },
+ {
+  "id": 1008,
+  "ctx": "MangroveSwamp | Mangrove_ShowChickenDungeonsOnMap3 | ",
+  "en": "I've found heads just like \\nthis one all around the world..."
+ },
+ {
+  "id": 1009,
+  "ctx": "MangroveSwamp | Mangrove_ShowChickenDungeonsOnMap4 | ",
+  "en": "I wonder if anything happens\\nif you explore them all?"
+ },
+ {
+  "id": 1010,
+  "ctx": "MangroveSwamp | Mangrove_ChickenShotUnlock1 | ",
+  "en": "Chickens used to rule the earth eighty \\nyears ago when dinosaurs roamed Mexico."
+ },
+ {
+  "id": 1011,
+  "ctx": "MangroveSwamp | Mangrove_ChickenShotUnlock2 | ",
+  "en": "Our ancestors mastered the Pollo Shot \\ntechnique, used to hunt sharks..."
+ },
+ {
+  "id": 1012,
+  "ctx": "MangroveSwamp | Mangrove_ChickenShotUnlock3 | ",
+  "en": "...simpler times, traveler."
+ },
+ {
+  "id": 1013,
+  "ctx": "MangroveSwamp | Mangrove_ChickenShotUnlock4 | ",
+  "en": "Remember, thou shall be the winner winner..."
+ },
+ {
+  "id": 1014,
+  "ctx": "MangroveSwamp | Mangrove_ChickenShotUnlock5 | ",
+  "en": "...and not the chicken dinner."
+ },
+ {
+  "id": 1015,
+  "ctx": "MangroveSwamp | JaguarX3_BeforeGauntlet1 | ",
+  "en": "Well, well. It's a surprise\\nto see you here, Luchador."
+ },
+ {
+  "id": 1016,
+  "ctx": "MangroveSwamp | JaguarX3_BeforeGauntlet2 | ",
+  "en": "This is the entrance to a gauntlet of trials.\\nIt's meant as a challenge for only the strongest warriors."
+ },
+ {
+  "id": 1017,
+  "ctx": "MangroveSwamp | JaguarX3_BeforeGauntlet3 | ",
+  "en": "It's not somewhere you belong.\\nYou should turn back if you value your life."
+ },
+ {
+  "id": 1018,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro1 | ",
+  "en": "You...?\\n...you actually made it..."
+ },
+ {
+  "id": 1019,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro2 | ",
+  "en": "When you first came to the posada,\\nI couldn't believe {SHAKY}you{/SHAKY} were the\\nhero who defeated Calaca."
+ },
+ {
+  "id": 1020,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro3 | ",
+  "en": "The years haven't been kind to you, Juan.\\nBut now..."
+ },
+ {
+  "id": 1021,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro4 | ",
+  "en": "...now, I see a glimmer of\\nthe man I expected."
+ },
+ {
+  "id": 1022,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro5 | ",
+  "en": "I shouldn't have been so easily cowed by Salvador.\\nI should have had more faith in you."
+ },
+ {
+  "id": 1023,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro6 | ",
+  "en": "What do you say, old rival?\\nAgua under the bridge?"
+ },
+ {
+  "id": 1024,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro7 | ",
+  "en": "Pah!"
+ },
+ {
+  "id": 1025,
+  "ctx": "MangroveSwamp | JaguarX3_FightIntro8 | ",
+  "en": "Then it's time to see if the\\nluchador is as strong as the legend."
+ },
+ {
+  "id": 1026,
+  "ctx": "MangroveSwamp | JaguarX3_SecondJagIntro1 | ",
+  "en": "Wait, Juan... wait!!"
+ },
+ {
+  "id": 1027,
+  "ctx": "MangroveSwamp | JaguarX3_SecondJagIntro2 | ",
+  "en": "Surely we can let bygones be bygones..."
+ },
+ {
+  "id": 1028,
+  "ctx": "MangroveSwamp | JaguarX3_SecondJagIntro3 | ",
+  "en": "You always were a scaredy cat."
+ },
+ {
+  "id": 1029,
+  "ctx": "MangroveSwamp | JaguarX3_SecondJagIntro4 | ",
+  "en": "...my feline from another timeline.\\nIt's good to see you."
+ },
+ {
+  "id": 1030,
+  "ctx": "MangroveSwamp | JaguarX3_SecondJagIntro5 | ",
+  "en": "Let's take care of this has-been."
+ },
+ {
+  "id": 1031,
+  "ctx": "MangroveSwamp | JaguarX3_ThirdJagIntro1 | ",
+  "en": "Argh!!"
+ },
+ {
+  "id": 1032,
+  "ctx": "MangroveSwamp | JaguarX3_ThirdJagIntro2 | ",
+  "en": "You may be a worthy opponent, Luchador..."
+ },
+ {
+  "id": 1033,
+  "ctx": "MangroveSwamp | JaguarX3_ThirdJagIntro3 | ",
+  "en": "...but we have one last surprise for you..."
+ },
+ {
+  "id": 1034,
+  "ctx": "MangroveSwamp | JaguarX3_ThirdJagIntro4 | ",
+  "en": "...and now the cat's out of the bag."
+ },
+ {
+  "id": 1035,
+  "ctx": "MangroveSwamp | JaguarX3_ThirdJagIntro5 | ",
+  "en": "...my, uh. Menschen from another dimension.\\nGlad you could make it."
+ }
+]

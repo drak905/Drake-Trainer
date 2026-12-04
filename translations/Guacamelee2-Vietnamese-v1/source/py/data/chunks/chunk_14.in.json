@@ -1,0 +1,267 @@
+[
+ {
+  "id": 866,
+  "ctx": "MangroveSwamp | //CouncilNPC07c | ",
+  "en": "I'm hungry. Where are we\\ngoing for lunch today?"
+ },
+ {
+  "id": 867,
+  "ctx": "MangroveSwamp | //CouncilNPC09c | ",
+  "en": "All this standing around sure makes me sleepy...\\pI need a nap. What's a goat\\ngotta do to get a hammock around here?"
+ },
+ {
+  "id": 868,
+  "ctx": "MangroveSwamp | CouncilNPC01d | ",
+  "en": "Hurry to the {RGBA(98,255,176,255)}Temple of the Snake{/RGBA}, Luchador!\\nStop Salvador's ritual!"
+ },
+ {
+  "id": 869,
+  "ctx": "MangroveSwamp | CouncilNPC02d | ",
+  "en": "I need a hug..."
+ },
+ {
+  "id": 870,
+  "ctx": "MangroveSwamp | CouncilNPC04d | ",
+  "en": "Hope you'll make good use of Forgetful Chivo's treasures! "
+ },
+ {
+  "id": 871,
+  "ctx": "MangroveSwamp | CouncilNPC06d | ",
+  "en": "I'm not saying this looks bad, but...\\p...This looks bad."
+ },
+ {
+  "id": 872,
+  "ctx": "MangroveSwamp | CouncilNPC08d | ",
+  "en": "*Ugly cries*"
+ },
+ {
+  "id": 873,
+  "ctx": "MangroveSwamp | //CouncilNPC00d | ",
+  "en": "You're cutting it close, Juan...\\nThere isn't a lot of time left."
+ },
+ {
+  "id": 874,
+  "ctx": "MangroveSwamp | //CouncilNPC03d | ",
+  "en": "So many regrets...\\pWill I ever take that vacation I wanted?\\nWill I never spend all day at an all-you-can-eat buffet?\\pWill I ever see Señor Bear-Bear ever again?"
+ },
+ {
+  "id": 875,
+  "ctx": "MangroveSwamp | //CouncilNPC05d | ",
+  "en": "Well, I'm going for burritos.\\nA {SHAKY}BIG{/SHAKY} burrito.\\pMight be my last meal...\\nmay as well make it a good one."
+ },
+ {
+  "id": 876,
+  "ctx": "MangroveSwamp | //CouncilNPC07d | ",
+  "en": "I'm holding onto hope that this will end well for us.\\nYOU'RE that hope, Juan! We're depending on you!"
+ },
+ {
+  "id": 877,
+  "ctx": "MangroveSwamp | //CouncilNPC09d | ",
+  "en": "This is a dream. I'm dreaming, right?\\pI'm gonna take a nap.\\nWake me up when it's over."
+ },
+ {
+  "id": 878,
+  "ctx": "MangroveSwamp | SwamptownNPC01 | ",
+  "en": "Looks like this Salvador guy could be\\nbig trouble, for all of us.\\pMake haste, Luchador!"
+ },
+ {
+  "id": 879,
+  "ctx": "MangroveSwamp | SwamptownNPC02 | ",
+  "en": "I gotta say... I'm a little disappointed.\\pI was told that there would be\\nsnacks provided at that meeting."
+ },
+ {
+  "id": 880,
+  "ctx": "MangroveSwamp | SwamptownNPC03 | ",
+  "en": "There sure are a lot of Uay Chivos\\nacross the different timelines.\\pOne thing's for sure, though:\\nI'm the real GOAT."
+ },
+ {
+  "id": 881,
+  "ctx": "MangroveSwamp | SwamptownNPC03b | ",
+  "en": "...Heh..."
+ },
+ {
+  "id": 882,
+  "ctx": "MangroveSwamp | SwamptownNPC04 | ",
+  "en": "I'm not gonna sugarcoat this, Luchador.\\nYou have your work cut out for you."
+ },
+ {
+  "id": 883,
+  "ctx": "MangroveSwamp | SwamptownNPC05 | ",
+  "en": "I hope it's not going to take long\\nto get back to my timeline.\\pI have an acupuncture appointment\\nI can't be late for..."
+ },
+ {
+  "id": 884,
+  "ctx": "MangroveSwamp | SwamptownNPC06 | ",
+  "en": "Hey, Juan! It's been a while, how sharp\\nare your fighting skills after all this time?\\pYou should talk to the loudmouth who runs the\\nFight-A-Torium near here, I bet he could give you a refresher."
+ },
+ {
+  "id": 885,
+  "ctx": "MangroveSwamp | SwamptownNPC07 | ",
+  "en": "You've gotta deliver the {RGBA(0,255,0,255)}Relic{/RGBA} to our ally in {RGBA(255,153,0,255)}Villachula{/RGBA}.\\nGit, Luchador!"
+ },
+ {
+  "id": 886,
+  "ctx": "MangroveSwamp | SwamptownNPC08 | ",
+  "en": "Hey, great job grabbing that relic!\\pJust don't get a big head about it...\\nYou don't want to end up like Cabezón."
+ },
+ {
+  "id": 887,
+  "ctx": "MangroveSwamp | SwamptownNPC09 | ",
+  "en": "Huh, you actually managed to pull it off...\\pUhh, I mean... We knew you could do it all along!"
+ },
+ {
+  "id": 888,
+  "ctx": "MangroveSwamp | SwamptownNPC10 | ",
+  "en": "Hurry to {RGBA(255,153,0,255)}Villachula{/RGBA}, Luchador!\\nTime's a-wasting!"
+ },
+ {
+  "id": 889,
+  "ctx": "MangroveSwamp | SwamptownNPC11 | ",
+  "en": "At this rate, we'll be able to recover all of the\\nrelics in no time, and get back to eating garbage!"
+ },
+ {
+  "id": 890,
+  "ctx": "MangroveSwamp | SwamptownNPC12 | ",
+  "en": "Wow, the {RGBA(0,255,0,255)}Jade Relic{/rgba}!\\nIt's even more majestic than I imagined..."
+ },
+ {
+  "id": 891,
+  "ctx": "MangroveSwamp | SwamptownNPC13 | ",
+  "en": "*Sigh* I guess that's it.\\nPack it up, time to go home..."
+ },
+ {
+  "id": 892,
+  "ctx": "MangroveSwamp | SwamptownNPC14 | ",
+  "en": "I can't believe Salvador managed to get\\nhis hands on all three relics...\\pWe're doomed! Game over, man!\\nGAME OVER!!"
+ },
+ {
+  "id": 893,
+  "ctx": "MangroveSwamp | SwamptownNPC15 | ",
+  "en": "*Sigh* I guess that's it.\\nSalvador managed to get his hands on all three relics...\\pAll hope is lost..."
+ },
+ {
+  "id": 894,
+  "ctx": "MangroveSwamp | SwamptownNPC16 | ",
+  "en": "All hope is lost...\\nOh, woe! Despair! Anguish! Agony!\\p...Too dramatic? Sorry...\\nI'll try to keep it together..."
+ },
+ {
+  "id": 895,
+  "ctx": "MangroveSwamp | SwamptownNPC17 | ",
+  "en": "This can't be! I'm too young\\nand handsome to die!!"
+ },
+ {
+  "id": 896,
+  "ctx": "MangroveSwamp | SwamptownNPC18 | ",
+  "en": "Y'know... things may look bleak, but Juan...\\pI have faith in you.\\pSave the Mexiverse, Luchador! Let's go!"
+ },
+ {
+  "id": 897,
+  "ctx": "MangroveSwamp | CouncilScene_02_01 | ",
+  "en": " Juan! You got the {RGBA(0,255,0,255)}Relic{/rgba}!\\pNow hurry, you must bring it to our\\nally at the Alebrije Alegre in {RGBA(255,153,0,255)}Villachula{/RGBA}.\\pHe'll be waiting for you.\\p...Though, to get there you'll need the Dash-Punch ability,\\nand there's only one known Dash-Punch statue left in all of the timelines..."
+ },
+ {
+  "id": 898,
+  "ctx": "MangroveSwamp | CouncilScene_02_02 | ",
+  "en": "Uay Chivo from the Timeline With All of the Statues!"
+ },
+ {
+  "id": 899,
+  "ctx": "MangroveSwamp | CouncilScene_02_03 | ",
+  "en": "Y...yes?"
+ },
+ {
+  "id": 900,
+  "ctx": "MangroveSwamp | CouncilScene_02_04 | ",
+  "en": "Your Choozo Statue collection contains\\nthe ONLY Dash-Punch statue left in all timelines.\\pYou will have to let Juan take it.\\nIt's for the greater good."
+ },
+ {
+  "id": 901,
+  "ctx": "MangroveSwamp | CouncilScene_02_05 | ",
+  "en": "What!? But... fine!\\pI guess I can spare ONE of my statues.\\pIt's stored in my basement where I keep a\\n{WAVEY}comprehensive Choozo Statue collection{/WAVEY}.\\pThey are still complete in-box, sealed, and in mint condition!\\nWash your hands before you enter, alright?"
+ },
+ {
+  "id": 902,
+  "ctx": "MangroveSwamp | CouncilScene_02_06 | ",
+  "en": "Open up the portal to the Timeline With All of the Statues!"
+ },
+ {
+  "id": 903,
+  "ctx": "MangroveSwamp | CouncilScene_02_07 | ",
+  "en": "Juan, hurry and find the Dash-Punch statue.\\nWe cannot afford to waste any more time!"
+ },
+ {
+  "id": 904,
+  "ctx": "MangroveSwamp | CouncilScene_02b_01 | ",
+  "en": "You're back, Juan.\\nHow did you like my Choozo Statue collection?"
+ },
+ {
+  "id": 905,
+  "ctx": "MangroveSwamp | CouncilScene_02b_02a | ",
+  "en": "It is no doubt the {WAVEY}largest collection{/WAVEY} of Choozo Statues\\nof ALL timelines, after all."
+ },
+ {
+  "id": 906,
+  "ctx": "MangroveSwamp | CouncilScene_02b_02b | ",
+  "en": "It is no doubt the {WAVEY}largest collection{/WAVEY} of Ch-"
+ },
+ {
+  "id": 907,
+  "ctx": "MangroveSwamp | CouncilScene_02b_04a | ",
+  "en": "Your breath smells {WAVEY}extraordinarily{/WAVEY} fresh... "
+ },
+ {
+  "id": 908,
+  "ctx": "MangroveSwamp | CouncilScene_02b_04b | ",
+  "en": "You blink faster than anyone I have ever met..."
+ },
+ {
+  "id": 909,
+  "ctx": "MangroveSwamp | CouncilScene_02b_05 | ",
+  "en": "D-Did you...?\\pNo..."
+ },
+ {
+  "id": 910,
+  "ctx": "MangroveSwamp | CouncilScene_02b_06 | ",
+  "en": "{SHAKY}NOOOOoooOOOooOoOOoooOoOOOOoOOOOoooO\\nOooOOOoOOoOOoOoOOoooooOoooOOoOOoOOoOOO\\nooOOOooooOOOooooOOooooOOOoooOoooOoOOoo\\nOooOoOoOOOoOOOooOOOooooOOOoOOoooOOOOoo!!!!!!!{/WAVEY}"
+ },
+ {
+  "id": 911,
+  "ctx": "MangroveSwamp | CouncilScene_02b_07 | ",
+  "en": "{SHAKY}MY PRECIOUS!!!!!!!!!!!!!!!!!!!!!!{/WAVEY}"
+ },
+ {
+  "id": 912,
+  "ctx": "MangroveSwamp | CouncilScene_02b_08 | ",
+  "en": "Anyways, Juan."
+ },
+ {
+  "id": 913,
+  "ctx": "MangroveSwamp | CouncilScene_02b_09 | ",
+  "en": "Excellent work. Now that you have Dash-Punch,\\ntake the {RGBA(0,255,0,255)}Jade Relic{/rgba} to our ally at the Alebrije Alegre in {RGBA(255,153,0,255)}Villachula{/RGBA}.\\pWe'll be in touch..."
+ },
+ {
+  "id": 914,
+  "ctx": "MangroveSwamp | CouncilScene_03_01 | ",
+  "en": "Good effort everyone!"
+ },
+ {
+  "id": 915,
+  "ctx": "MangroveSwamp | CouncilScene_03_01b | ",
+  "en": "Enjoy the apocalypse..."
+ },
+ {
+  "id": 916,
+  "ctx": "MangroveSwamp | CouncilScene_03_02 | ",
+  "en": "Sigh... This is truly the darkest timeline..."
+ },
+ {
+  "id": 917,
+  "ctx": "MangroveSwamp | CouncilScene_03_03 | ",
+  "en": "Juan... We tried, but I'm afraid it's too late.\\pIt's better to go home and spend the remaining hours with your loved ones...\\nSalvador got all the relics, the End has begun..."
+ },
+ {
+  "id": 918,
+  "ctx": "MangroveSwamp | CouncilScene_03_04 | ",
+  "en": "Well, I'm not leaving!\\nI'm not done with this fight!"
+ }
+]

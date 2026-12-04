@@ -1,0 +1,297 @@
+[
+ {
+  "id": 755,
+  "ctx": "Telenovela | Quest_WitchHouse_Woman04 | ",
+  "en": "Thanks Luchador!"
+ },
+ {
+  "id": 756,
+  "ctx": "Telenovela | Quest_WitchHouse_Kid06 | ",
+  "en": "I found a chest inside.\\nIt's yours if you want it mister lucha!"
+ },
+ {
+  "id": 757,
+  "ctx": "Telenovela | Quest_Dispute2_Man_0a | ",
+  "en": "My daughter hasn't been well for a long time."
+ },
+ {
+  "id": 758,
+  "ctx": "Telenovela | Quest_Dispute2_Man_0b | ",
+  "en": "She never goes out... \\nWhy has she become so reclusive!?"
+ },
+ {
+  "id": 759,
+  "ctx": "Telenovela | Quest_Dispute2_Man_0c | ",
+  "en": "If only I could do something... \\nLuchador, can you find out what's troubling her?"
+ },
+ {
+  "id": 760,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_0a | ",
+  "en": "My father passed away last year."
+ },
+ {
+  "id": 761,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_0b | ",
+  "en": "I just want to be alone, among his things. \\nBeing here, it's like... \\p...like he's still with me, somehow.\\nOh, to speak to him one more time..."
+ },
+ {
+  "id": 762,
+  "ctx": "Telenovela | Quest_Dispute2_Man_1a | ",
+  "en": "My poor girl said what!? \\nBut possessions are such fleeting things!"
+ },
+ {
+  "id": 763,
+  "ctx": "Telenovela | Quest_Dispute2_Man_1b | ",
+  "en": "Won't you tell her for me? \\nThat she doesn't need to spend her life \\nhere to keep me close...? "
+ },
+ {
+  "id": 764,
+  "ctx": "Telenovela | Quest_Dispute2_Man_1c | ",
+  "en": "Tell her a part of me is inside her, always! \\n Tell her to start living her life, and to be happy!"
+ },
+ {
+  "id": 765,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_2a | ",
+  "en": "Dad... dad said that? \\nYou spoke to him??"
+ },
+ {
+  "id": 766,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_2b | ",
+  "en": "...What am I saying, how would you have\\nspoken to my father!? That's impossible!"
+ },
+ {
+  "id": 767,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_2c | ",
+  "en": "I know you're just trying to cheer me up. \\nThank you anyways, Luchador."
+ },
+ {
+  "id": 768,
+  "ctx": "Telenovela | Quest_Dispute2_Man_3a | ",
+  "en": "She didn't believe you!?"
+ },
+ {
+  "id": 769,
+  "ctx": "Telenovela | Quest_Dispute2_Man_3b | ",
+  "en": "Please, tell her... \\ntell her..."
+ },
+ {
+  "id": 770,
+  "ctx": "Telenovela | Quest_Dispute2_Man_3c | ",
+  "en": "...oh, I don't know what to say!\\nTell her I don't know what to say."
+ },
+ {
+  "id": 771,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_4a | ",
+  "en": "Dad didn't know what to say...? \\nMaybe... maybe you {shaky}DID{/shaky} speak to him."
+ },
+ {
+  "id": 772,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_4b | ",
+  "en": "(He wasn't great with words...)"
+ },
+ {
+  "id": 773,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_4c | ",
+  "en": "I feel better now...\\pSigh. It won't be easy... but maybe it's time\\nfor me to face the world and start living again."
+ },
+ {
+  "id": 774,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_4d | ",
+  "en": "Thank you, Luchador."
+ },
+ {
+  "id": 775,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_4e | ",
+  "en": "Please take anything here that might help you in your quest.\\nPossessions are such fleeting things..."
+ },
+ {
+  "id": 776,
+  "ctx": "Telenovela | Quest_Dispute2_Man_5a | ",
+  "en": "I think I see the beginning of a smile \\nplaying across my daughter's face."
+ },
+ {
+  "id": 777,
+  "ctx": "Telenovela | Quest_Dispute2_Man_5b | ",
+  "en": "That is all because of you, Luchador. \\nThank you."
+ },
+ {
+  "id": 778,
+  "ctx": "Telenovela | Quest_Dispute2_Girl_Pushback | ",
+  "en": "That's quite far enough!"
+ },
+ {
+  "id": 779,
+  "ctx": "Telenovela | Agave_Honguito01 | ",
+  "en": "Wh-what?? YOU? NO!\\n{SHAKY}I thought you were dead!!{/SHAKY}"
+ },
+ {
+  "id": 780,
+  "ctx": "Telenovela | Agave_Honguito02 | ",
+  "en": "Th-this is my very last barrel,\\ndon't you {SHAKY}DARE{/SHAKY} hurt it!!"
+ },
+ {
+  "id": 781,
+  "ctx": "Telenovela | Agave_Honguito03 | ",
+  "en": "Woody Barrelson!!\\n{SHAKY}NOOOOOOOOO!!!{/SHAKY}"
+ },
+ {
+  "id": 782,
+  "ctx": "Telenovela | Agave_Honguito04 | ",
+  "en": "...Well. That was a thing you just did.\\nI guess you must REALLY like punching barrels..."
+ },
+ {
+  "id": 783,
+  "ctx": "Telenovela | Agave_Honguito05 | ",
+  "en": "...Huh.\\pHow do I...\\nget down from here..."
+ },
+ {
+  "id": 784,
+  "ctx": "Telenovela | Salvador has taken 1 of the 3 Relics\\ncreated by the God of  | Relics intro cutscene",
+  "en": "Salvador has taken one of the three relics\\ncreated by the God of Time"
+ },
+ {
+  "id": 785,
+  "ctx": "Telenovela | ...But disturbing thse Relics will cause\\nthe Timelines to t | Relics intro cutscene",
+  "en": "...But disturbing these relics could cause\\nthe timelines to collapse in on themselves!"
+ },
+ {
+  "id": 786,
+  "ctx": "Telenovela | Salvador could trigger...\\n | Relics intro cutscene",
+  "en": "Salvador's evil ambition may very well lead to..."
+ },
+ {
+  "id": 787,
+  "ctx": "Telenovela | ...THE END OF THE MEXIVERSE!\\n | Relics intro cutscene",
+  "en": "...THE END OF THE MEXIVERSE!"
+ },
+ {
+  "id": 788,
+  "ctx": "Telenovela | 7 Years Later\\n | ",
+  "en": "Seven years later"
+ },
+ {
+  "id": 789,
+  "ctx": "MangroveSwamp | Mangrove_Juan_Death01a | ",
+  "en": "Juan!?"
+ },
+ {
+  "id": 790,
+  "ctx": "MangroveSwamp | Mangrove_Juan_Death01b | ",
+  "en": "...It {WAVEY}IS{/WAVEY} you!\\pUay Chivo really did it, that crazy goat! It's me, Tostada.\\nGuardian of the Mask! Do you... remember me?\\pIt's {SHAKY}really{/SHAKY} strange to see you again.\\n{WAVEY}NICE{/WAVEY} moustache by the way. So THICK!"
+ },
+ {
+  "id": 791,
+  "ctx": "MangroveSwamp | Mangrove_Juan_Death02 | ",
+  "en": "We were so close to defeating Calaca\\nin this timeline, Juan..."
+ },
+ {
+  "id": 792,
+  "ctx": "MangroveSwamp | Mangrove_Juan_Death03 | ",
+  "en": "I swear, we won't make the same mistake with Salvador."
+ },
+ {
+  "id": 793,
+  "ctx": "MangroveSwamp | Mangrove_Juan_Death05 | ",
+  "en": "Just hold still and close your eyes,\\nthis will only take a second..."
+ },
+ {
+  "id": 794,
+  "ctx": "MangroveSwamp | Mangrove_Mask_01 | ",
+  "en": "SO sorry about killing you back there...\\nI had to get you to the World of the Dead.\\p{WAVEY}ANYWAY{/WAVEY}... look! Here it is!\\nIt's a bit tattered from the last adventure...\\p...But it's waiting for you, Juan. Go on...\\nBefore you turn into a skeleton!"
+ },
+ {
+  "id": 795,
+  "ctx": "MangroveSwamp | Mangrove_Mask_02 | ",
+  "en": "{WAVEY}THAT'S{/WAVEY} the Juan I remember!\\n(Although I kinda miss seeing the moustache...)\\pNow we just need to get you back\\nto the World of the Living.\\pThe Council can help with that - they're\\nfurther east, in {RGBA(153,204,51,255)}Pantanillo{/RGBA}, the swamp town.\\pLet's go, Juan! I'll be around if you need me."
+ },
+ {
+  "id": 796,
+  "ctx": "MangroveSwamp | SwampTown_TostadaTalk00 | ",
+  "en": "Okay, this is it..."
+ },
+ {
+  "id": 797,
+  "ctx": "MangroveSwamp | SwampTown_TostadaTalk01 | ",
+  "en": "{RGBA(153,204,51,255)}Pantanillo{/RGBA}. The Paris of the bog."
+ },
+ {
+  "id": 798,
+  "ctx": "MangroveSwamp | SwampTown_TostadaTalk02 | ",
+  "en": "There should be a portal back to the\\nliving world inside that giant tree trunk."
+ },
+ {
+  "id": 799,
+  "ctx": "MangroveSwamp | TostadaTalk00 | ",
+  "en": "Shhh I hear something..."
+ },
+ {
+  "id": 800,
+  "ctx": "MangroveSwamp | UayPekTalk00 | ",
+  "en": "Ah, at last! The sacred {RGBA(0,255,0,255)}Jade Temple{/RGBA}! Can you\\nsmell the mystic odor of dark magic!?"
+ },
+ {
+  "id": 801,
+  "ctx": "MangroveSwamp | UayPekTalk01 | ",
+  "en": "Once Salvador gets the {RGBA(0,255,0,255)}Jade Relic{/rgba}-"
+ },
+ {
+  "id": 802,
+  "ctx": "MangroveSwamp | UayPekTalk02 | ",
+  "en": "This is not one of your plays, Muñeco..."
+ },
+ {
+  "id": 803,
+  "ctx": "MangroveSwamp | UayPekTalk02-alt | ",
+  "en": "Anyways, I'm outta here."
+ },
+ {
+  "id": 804,
+  "ctx": "MangroveSwamp | UayPekTalk03 | ",
+  "en": "Ugh. Not another musical number."
+ },
+ {
+  "id": 805,
+  "ctx": "MangroveSwamp | MunecoTalk00 | ",
+  "en": "Oh, is {WAVEY}that{/WAVEY} what that funky smell is?"
+ },
+ {
+  "id": 806,
+  "ctx": "MangroveSwamp | MunecoTalk01 | ",
+  "en": "Say no more! I will retrieve the\\n{RGBA(0,255,0,255)}Relic{/rgba}!"
+ },
+ {
+  "id": 807,
+  "ctx": "MangroveSwamp | MunecoTalk01b | ",
+  "en": "And Salvador will be friends with me.\\n{WAVEY}Best Friends!!!!!!{/WAVEY}"
+ },
+ {
+  "id": 808,
+  "ctx": "MangroveSwamp | MunecoTalk02 | ",
+  "en": "Please, I {SHAKY}SHALL{/SHAKY} not fail. My lord of darkness shall not\\nbe relic-less as long as I, the amazing Muñeco...\\n...can tap dance... {WAVEY}5, 6, 7, 8{/WAVEY}!"
+ },
+ {
+  "id": 809,
+  "ctx": "MangroveSwamp | MunecoTalk03 | ",
+  "en": "Okay Muñeco."
+ },
+ {
+  "id": 810,
+  "ctx": "MangroveSwamp | MunecoTalk03b | ",
+  "en": "It's {SHAKY}SHOWTIME.{/SHAKY}"
+ },
+ {
+  "id": 811,
+  "ctx": "MangroveSwamp | TostadaTalk02 | ",
+  "en": "Looks like we have company! Let's find a way across."
+ },
+ {
+  "id": 812,
+  "ctx": "MangroveSwamp | MapReminderNPC00 | ",
+  "en": "You look like you've come from a\\nlong ways off, luchador.\\pThis swamp's an easy place to get lost.\\pIf you ever need to get your bearings,\\njust hit {TOGGLEMAP} to see where you're headed on the map.\\pGood luck."
+ },
+ {
+  "id": 813,
+  "ctx": "MangroveSwamp | UayChivoHook00 | ",
+  "en": "Heeeeeeey Juan, my {WAVEY}mannn{/WAVEY}.\\nIsn't this place raaaaadical?\\pYou probably had no idea, but I'm the Uay Chivo\\nfrom the {WAVEY}Grooooovy{/WAVEY} Timeline.\\pThe Uay Chivo from your timeline was busy,\\nso he asked us other Chivos to help you out.\\pHe said something about a statue...\\nand a magic powder... ?"
+ }
+]

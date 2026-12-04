@@ -1,0 +1,237 @@
+[
+ {
+  "id": 650,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic01a | ",
+  "en": "I didn't know Uay Pek was with Salvador...\\nI heard she died 100 years ago."
+ },
+ {
+  "id": 651,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic02 | ",
+  "en": "Wow! I finally met Salvador the Snake!\\pI had his poster when he beat Calaca.\\nHe was my favorite."
+ },
+ {
+  "id": 652,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic02_OLD | ",
+  "en": "We could use a tough guy like you around here.\\nThe attacks are getting worse lately.\\pIf we could reclaim the {RGBA(255,102,0,255)}Agave Fields{/RGBA},\\nwe'd at least be able to start exporting tequila again!"
+ },
+ {
+  "id": 653,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic03 | ",
+  "en": "He was coughing so much...\\pHonestly, I wasn't afraid of him,\\nbut I didn't wanna catch THAT cold."
+ },
+ {
+  "id": 654,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic03_OLD | ",
+  "en": "This is the first time Salvador and his\\nhenchmen have come here in person.\\pI've heard they do a lot worse in some places!\\nI could get used to this ... abstract new statue."
+ },
+ {
+  "id": 655,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic04 | ",
+  "en": "Hey buddy, don't risk your life going after them!\\nWe need to find help from outside the town...\\pYou should go see the Council --\\nthey'll know what to do about those Villains!\\pHead east, toward Los Manglares."
+ },
+ {
+  "id": 656,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic05 | ",
+  "en": "Hey, you look just like Juan the Agave Farmer,\\nexcept older! Did you know him?"
+ },
+ {
+  "id": 657,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic05a | ",
+  "en": "That weird Magician had a dancing chicken troupe with him.\\nDid I imagine that? It's been a weird day."
+ },
+ {
+  "id": 658,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic06 | ",
+  "en": "Salvador was alright when he was a TÉCNICO and beat Calaca,\\nbut I love him even more now as a RUDO.\\pHe's so badass.\\nI do hope he doesn't destroy Mexico though."
+ },
+ {
+  "id": 659,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic07 | ",
+  "en": "All this hoopla about Salvador,\\nSalvador this, Salvador that...\\pHello??\\nA talking Cactus just walked into town, people!"
+ },
+ {
+  "id": 660,
+  "ctx": "Telenovela | Intro_Townsfolk_LuchaCleanup | ",
+  "en": "Oh, where did all those injured luchadores go?\\pUm, they got better.\\nThe whole lot.\\pYep, they're probably all off\\nhaving a good wrestle somewhere."
+ },
+ {
+  "id": 661,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic08 | ",
+  "en": "Juan...? Juan Aguacate? You're alive??\\pI thought you died at\\nthe hands of Calaca years ago!"
+ },
+ {
+  "id": 662,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic09 | ",
+  "en": "There used to be a tequila maker\\nwho lived near here a long time ago...\\pYou look a lot like him.\\nYou could be his cousin!"
+ },
+ {
+  "id": 663,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic10 | ",
+  "en": "Wow, who knew that all this time,\\nthis town was hiding some kind of {WAVEY}magical artifact{/WAVEY}?\\pMakes you wonder, what kinds of\\nother secrets does this town hold...?"
+ },
+ {
+  "id": 664,
+  "ctx": "Telenovela | Intro_Townsfolk_Void01 | ",
+  "en": "Oh what the goodness!\\nWhat are these things floating in the sky!?\\pWe're all gonna die!!!\\nSometimes I wish I never left my room..."
+ },
+ {
+  "id": 665,
+  "ctx": "Telenovela | Intro_Townsfolk_Void02 | ",
+  "en": "Some poor soul touched\\nthe weird swirly black stuff...\\pAnd now he's gone... "
+ },
+ {
+  "id": 666,
+  "ctx": "Telenovela | Intro_Townsfolk_Void03 | ",
+  "en": "Fernando!! Fernando, where are you?\\pSeñor, have you seen my puppy?\\nOh, I'm so worried... Where could he be?\\nHe just up and disapperro’ed!"
+ },
+ {
+  "id": 667,
+  "ctx": "Telenovela | Intro_Townsfolk_Void04 | ",
+  "en": "Is this it? Are the end times really coming?\\pMy only regret is that I never completed my Luchadex.\\pHow am I supposed to wrestle 'em all \\nif 150 new ones come out every year...?"
+ },
+ {
+  "id": 668,
+  "ctx": "Telenovela | Intro_Townsfolk_Void09 | ",
+  "en": "*Sigh* Teresa... I'll never get to\\ntell her how I really feel.\\pWhy didn't I confess when I had\\nthe chance? Now it's too late..."
+ },
+ {
+  "id": 669,
+  "ctx": "Telenovela | Intro_Townsfolk_Void06 | ",
+  "en": "I keep pinching myself, hoping\\nto wake from this nightmare...\\pBut I'm a very sound sleeper."
+ },
+ {
+  "id": 670,
+  "ctx": "Telenovela | Intro_Townsfolk_Void07 | ",
+  "en": "All those luchadores ran off to\\nfind somewhere safe to hide.\\pSmart... I should probably do the same.\\nAnd you should, too!"
+ },
+ {
+  "id": 671,
+  "ctx": "Telenovela | Intro_Townsfolk_Void08 | ",
+  "en": "Juan! {shaky}¡Dios Mio!{/shaky}\\n{wavey}How are you still alive!?{/wavey}\\pDark times, mi amigo.\\pReminds me of when Damián Arturo was\\nplanning to elope with Esther Fernanda after her evil twin,\\nEstefanía Florinda planned to elope with Darío Andrés...\\pHow dare he!? How dare SHE!?\\n{wavey}Dark times...{/wavey}"
+ },
+ {
+  "id": 672,
+  "ctx": "Telenovela | Intro_Townsfolk_Void05 | ",
+  "en": "I’m sorry you have to see the town like this.\\nIt’s usually more pleasant, with a lot less... doom."
+ },
+ {
+  "id": 673,
+  "ctx": "Telenovela | Intro_Townsfolk_Void10 | ",
+  "en": "Is all hope lost? Please hold me, I'm so scared...\\nand your muscles are so brave..."
+ },
+ {
+  "id": 674,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead01 | ",
+  "en": "Juan?? The agave farmer?\\nYou're alive?? But you're here...\\pI... I must really need a nap."
+ },
+ {
+  "id": 675,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead02 | ",
+  "en": "Welcome to our humble town, traveller!\\pWe don't have much here,\\nbut please make yourself at home."
+ },
+ {
+  "id": 676,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead03 | ",
+  "en": "I sure hope I can a-void being swallowed\\nup by those strange holes in the sky!\\pAm I joking!? No, I’m deeply a-fraid\\nof the a-pocalypse!"
+ },
+ {
+  "id": 677,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead04 | ",
+  "en": "Hello, Luchador! Oh,\\ndon't mind the flooding, dear.\\pIt's always been like this.\\nKind of pleasant when you get used to it."
+ },
+ {
+  "id": 678,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead05 | ",
+  "en": "{SHAKY}What are THOOOSE??{/SHAKY}\\pWhat? Your boots? What are you talking about?\\nI'm talking about the spooky black things in the sky!"
+ },
+ {
+  "id": 679,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead06 | ",
+  "en": "Greetings, Luchador! Your kind sure\\nare a rare sight around here."
+ },
+ {
+  "id": 680,
+  "ctx": "Telenovela | Intro_Townsfolk_Dead07 | ",
+  "en": "Hey, that's a very convincing\\nJuan the Luchador costume!\\pYou even look like you're actually alive!\\nWow, cosplay has really come a long way."
+ },
+ {
+  "id": 681,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid01 | ",
+  "en": "Juan? What's happening? The black things are closing in on us...\\nI'm too young to die again..."
+ },
+ {
+  "id": 682,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid02 | ",
+  "en": "Woof. These clouds look bad.\\nBetter get inside, don't wanna get rained on."
+ },
+ {
+  "id": 683,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid03 | ",
+  "en": "Someone needs to to clear up those voids so we\\ncan get back to enjoying the constellations at night!\\pJosé the Chameleon, Hangman’s Noose,\\nthe Dance of the Seven Caballos..."
+ },
+ {
+  "id": 684,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid04 | ",
+  "en": "Hello, Luchador! Lovely day, isn't it?\\pThe dark stuff in the sky?\\nNothing to worry about! It'll pass."
+ },
+ {
+  "id": 685,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid05 | ",
+  "en": "Is it just as bad outside of town? I'm thinking\\nof leaving here and hiding out elsewhere...\\pI hear Hell isn’t too bad this time of year."
+ },
+ {
+  "id": 686,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid06 | ",
+  "en": "Hey, Luchador! What are you up to? Don't you\\nhave a home to be at? It's scary out here!"
+ },
+ {
+  "id": 687,
+  "ctx": "Telenovela | Intro_Townsfolk_DeadVoid07 | ",
+  "en": "Eh, I survived this long, I’m not afraid of a little weather.\\pWhat? I didn’t survive? How embarrassing..."
+ },
+ {
+  "id": 688,
+  "ctx": "Telenovela | Intro_Townsfolk_LuchadorPassive01 | ",
+  "en": "Someone stop him!\\nHe's going to destroy the statue!!"
+ },
+ {
+  "id": 689,
+  "ctx": "Telenovela | Intro_Townsfolk_LuchadorPassive02 | ",
+  "en": "I'm just sleepy."
+ },
+ {
+  "id": 690,
+  "ctx": "Telenovela | Intro_Townsfolk_LuchadorPassive03 | ",
+  "en": "How can someone be this powerful?\\nLike... is he the final boss or something!?"
+ },
+ {
+  "id": 691,
+  "ctx": "Telenovela | Intro_Pueblucho_Good_MansionBlocker01 | ",
+  "en": " Juan...\\n{WAVEY}Get over here.{/WAVEY}  "
+ },
+ {
+  "id": 692,
+  "ctx": "Telenovela | Intro_Pueblucho_Good_MansionBlocker02 | ",
+  "en": " {SHAKY}Don't even think about it!{/SHAKY} "
+ },
+ {
+  "id": 693,
+  "ctx": "Telenovela | Intro_AgaveBad_WarningMan00 | ",
+  "en": "Be careful, young man.\\pNobody's lived out here for years.\\nNothing left but dust and the odd esqueleto."
+ },
+ {
+  "id": 694,
+  "ctx": "Telenovela | Intro_AgaveBad_WarningMan01 | ",
+  "en": "Be careful, young man.\\pThe esqueletos have gotten more\\nrestless since the black clouds started rolling in."
+ },
+ {
+  "id": 695,
+  "ctx": "Telenovela | UnlockChickenFans1 | ",
+  "en": "Don't sweat it, kid. Everyone falls the first time."
+ },
+ {
+  "id": 696,
+  "ctx": "Telenovela | AgaveBad_SkelLupita01 | ",
+  "en": "{SHAKY}J-Juan!?{/SHAKY} Do my sockets deceive me?"
+ }
+]

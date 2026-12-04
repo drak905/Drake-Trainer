@@ -1,0 +1,307 @@
+[
+ {
+  "id": 2230,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_Intro03 | ",
+  "en": "So I guess I learned a valuable lesson.\\pThank you!"
+ },
+ {
+  "id": 2231,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_During | ",
+  "en": "You {SHAKY}don't have to do this!!{/SHAKY}"
+ },
+ {
+  "id": 2232,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_FirstHit | ",
+  "en": "Wait noooo!"
+ },
+ {
+  "id": 2233,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_Busted00 | ",
+  "en": "I never expected this!!"
+ },
+ {
+  "id": 2234,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_Busted01 | ",
+  "en": "Do dealerships take returns?"
+ },
+ {
+  "id": 2235,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_FullyBusted00 | ",
+  "en": "{SHAKY}NOOOOOOO!!!!{/SHAKY}\\pFine I'll just walk everywhere!!!"
+ },
+ {
+  "id": 2236,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_FullyBusted01 | ",
+  "en": "Well..."
+ },
+ {
+  "id": 2237,
+  "ctx": "TimelineRifts | TimeRiftC_CarOwner2_FullyBusted02 | ",
+  "en": "Probably, if you save the Mexiverse\\nyou'll still be a good person overall."
+ },
+ {
+  "id": 2238,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_InfiniteFlyTut | ",
+  "en": "Now you can Pollo Shot \\ninfinitely before landing!"
+ },
+ {
+  "id": 2239,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen1 | ",
+  "en": "Hi there, I'm the Holy Hen. \\nWhat's up?"
+ },
+ {
+  "id": 2240,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen2 | ",
+  "en": "Oh right, the special \\nmessage, the special key..."
+ },
+ {
+  "id": 2241,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen3 | ",
+  "en": "The message is..."
+ },
+ {
+  "id": 2242,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen4 | ",
+  "en": "Tell those chickens to \\n\"\"Take it easy on the gold.\"\""
+ },
+ {
+  "id": 2243,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen5 | ",
+  "en": "That's all. \\nTake it easy, okay?"
+ },
+ {
+  "id": 2244,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen6 | ",
+  "en": "Oh, and Juan..."
+ },
+ {
+  "id": 2245,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen7 | ",
+  "en": "Don't spend so much time looking back..."
+ },
+ {
+  "id": 2246,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen8 | ",
+  "en": "You'll miss what's in front."
+ },
+ {
+  "id": 2247,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen9 | ",
+  "en": "Oh, and..."
+ },
+ {
+  "id": 2248,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_HolyHen10 | ",
+  "en": "The world looks different\\nthrough a mask."
+ },
+ {
+  "id": 2249,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate1 | ",
+  "en": "The Prophecy was true!"
+ },
+ {
+  "id": 2250,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate2 | ",
+  "en": "The Chosen One!"
+ },
+ {
+  "id": 2251,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate3 | ",
+  "en": "The Chicken Messiah!"
+ },
+ {
+  "id": 2252,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate4 | ",
+  "en": "The fabled Man-Chicken!"
+ },
+ {
+  "id": 2253,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate5 | ",
+  "en": "The fabled Chicken-Man!"
+ },
+ {
+  "id": 2254,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate6 | ",
+  "en": "Rescuer of the {RGBA(255,255,0,255)}Golden Egg{/RGBA}!"
+ },
+ {
+  "id": 2255,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate7 | ",
+  "en": "Vanquisher of the {RGBA(255,204,0,255)}evil vulture{/RGBA}!"
+ },
+ {
+  "id": 2256,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate8 | ",
+  "en": "Opener of the Important Door!"
+ },
+ {
+  "id": 2257,
+  "ctx": "TimelineRifts | TimeRiftChickenEndgame_MonkCelebrate9 | ",
+  "en": "Saviour of chicken-kind!"
+ },
+ {
+  "id": 2258,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_01_01 | ",
+  "en": "Is that someone out there?\\nHelp me!"
+ },
+ {
+  "id": 2259,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_01_02 | ",
+  "en": "I trapped my family inside my house by accident!"
+ },
+ {
+  "id": 2260,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_01_03 | ",
+  "en": "Can you help us unlock\\nthe door from the outside?"
+ },
+ {
+  "id": 2261,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_Open | ",
+  "en": "Open!"
+ },
+ {
+  "id": 2262,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_Unlocking | ",
+  "en": "Starting Unlock..."
+ },
+ {
+  "id": 2263,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_Skip | ",
+  "en": "{Y} Unlock NOW"
+ },
+ {
+  "id": 2264,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_01a | ",
+  "en": "{Y} Unlock the {RGBA(168,104,7,255)}Wooden Door{/RGBA}"
+ },
+ {
+  "id": 2265,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_01b | ",
+  "en": "Would you like to unlock the {RGBA(168,104,7,255)}Wooden Door{/RGBA} NOW\\nby spending just {RGBA(255,216,0,255)}10 gold{/RGBA}?"
+ },
+ {
+  "id": 2266,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_01c | ",
+  "en": "{WAVEY}{RGBA(168,104,7,255)}Wooden Door{/RGBA} unlocked!{/WAVEY}"
+ },
+ {
+  "id": 2267,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_01d | ",
+  "en": "You don't have enough {RGBA(255,216,0,255)}gold{/RGBA}\\nto unlock the {RGBA(168,104,7,255)}Wooden Door{/RGBA} NOW!"
+ },
+ {
+  "id": 2268,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_02_01 | ",
+  "en": "Oh thank you so much for saving us!\\pWe'd like to reward you with\\nour family's abundant riches..."
+ },
+ {
+  "id": 2269,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_02_02 | ",
+  "en": "They're all just locked behind that door over there!"
+ },
+ {
+  "id": 2270,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_02_03 | ",
+  "en": "Yes, the reward that is rightfully yours is behind this door.\\nAll you have to do is open it and claim it for yourself!"
+ },
+ {
+  "id": 2271,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_02_04 | ",
+  "en": "Go ahead and claim your rightful reward!"
+ },
+ {
+  "id": 2272,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_02a | ",
+  "en": "{Y} Unlock the {RGBA(175,175,175,255)}Silver Door{/RGBA}"
+ },
+ {
+  "id": 2273,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_02b | ",
+  "en": "Would you like to unlock the {RGBA(175,175,175,255)}Silver Door{/RGBA} NOW\\nby spending just {RGBA(255,216,0,255)}100 gold{/RGBA}?"
+ },
+ {
+  "id": 2274,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_02c | ",
+  "en": "{WAVEY}{RGBA(175,175,175,255)}Silver Door{/RGBA} unlocked!{/WAVEY}"
+ },
+ {
+  "id": 2275,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_02d | ",
+  "en": "You don't have enough {RGBA(255,216,0,255)}gold{/RGBA}\\nto unlock the {RGBA(175,175,175,255)}Silver Door{/RGBA} NOW!"
+ },
+ {
+  "id": 2276,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_03_01 | ",
+  "en": "There it is!\\nOur family's abundant riches!\\pGo ahead and open it,\\neverything inside is rightfully yours now!\\pI wonder what will it contain?"
+ },
+ {
+  "id": 2277,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_03a | ",
+  "en": "{Y} Unlock the {RGBA(255,216,0,255)}Golden Chest{/RGBA}"
+ },
+ {
+  "id": 2278,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_03b | ",
+  "en": "Would you like to unlock the {RGBA(255,216,0,255)}Golden Chest{/RGBA} NOW\\nby spending just 250 {RGBA(255,216,0,255)}gold{/RGBA}?"
+ },
+ {
+  "id": 2279,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_03c | ",
+  "en": "{WAVEY}{RGBA(255,216,0,255)}Golden Chest{/RGBA} unlocked!{/WAVEY}"
+ },
+ {
+  "id": 2280,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_03d | ",
+  "en": "You don't have enough {RGBA(255,216,0,255)}gold{/RGBA}\\nto unlock the {RGBA(255,216,0,255)}Golden Chest{/RGBA} NOW!"
+ },
+ {
+  "id": 2281,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_04_01 | ",
+  "en": "What amazing luck you have!!\\nYou've gotten the {RGBA(78,118,222,255)}Legendary Chest{/RGBA}!!!\\pNow even {WAVEY}I{/WAVEY} cannot wait to see the rewards inside\\nthat rightfully belongs to you!"
+ },
+ {
+  "id": 2282,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_04a | ",
+  "en": "{Y} Unlock the {RGBA(78,118,222,255)}Legendary Chest{/RGBA}"
+ },
+ {
+  "id": 2283,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_04b | ",
+  "en": "Would you like to unlock the {RGBA(78,118,222,255)}Legendary Chest{/RGBA} NOW\\nby spending just 800 {RGBA(255,216,0,255)}gold{/RGBA}?"
+ },
+ {
+  "id": 2284,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_04c | ",
+  "en": "{RGBA(78,118,222,255)}Legendary Chest{/RGBA} unlocked!{/WAVEY}"
+ },
+ {
+  "id": 2285,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_04d | ",
+  "en": "You don't have enough {RGBA(255,216,0,255)}gold{/RGBA}\\nto unlock the {RGBA(78,118,222,255)}Legendary Chest{/RGBA} NOW!"
+ },
+ {
+  "id": 2286,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Prompt_04e | ",
+  "en": "Got 1 Gold!"
+ },
+ {
+  "id": 2287,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_05_01 | ",
+  "en": "Oh... that was a rather unlucky reward you got.\\pAlthough, we will humbly offer our family's abundant riches to you again\\nif we are ever trapped inside our house a second time!\\pWhy don't you try again next Tuesday?\\nYou might have better luck then."
+ },
+ {
+  "id": 2288,
+  "ctx": "TimelineRifts | TimelineRift_Microtransaction_Convo_Wife | ",
+  "en": "Thank you for saving us.\\pI hope you will accept our family's abundant riches\\nas a humble token of appreciation for your help."
+ },
+ {
+  "id": 2289,
+  "ctx": "TimelineRifts | TimelineRift_Meme_Entrance01 | ",
+  "en": "So you're intent on entering my {WAVEY}Dank Cave{/WAVEY}...\\pJuan, I am the {WAVEY}dankest{/WAVEY} Uay Chivo.\\pBecause of your persistence, I will now send you to {RGBA(255,0,0,255)}SUFFER{/RGBA}\\nin the most {WAVEY}unpleasantly moist{/WAVEY} place in all of the Mexiverse!!!"
+ },
+ {
+  "id": 2290,
+  "ctx": "TimelineRifts | TimelineRift_Meme_Entrance02 | ",
+  "en": "You've actually made it through all of them!?\\pAre you not full of {SHAKY}outrage{/SHAKY}? It seems not.\\nPerhaps you didn't see all nine of the memes??\\pIt seems that your meme tolerance is high, but don't get too cocky...\\nYou think dankness is your ally?\\pYou merely {WAVEY}adopted{/WAVEY} the dankness...\\nI was {SHAKY}BORN{/SHAKY} in it, {SHAKY}MOLDED{/SHAKY} by it!!\\pPeople around me couldn't stop pronouncing \"\"meme\"\" as \"\"{WAVEY}may-may{/WAVEY}\"\"\\nuntil I was already a {SHAKY}MAN{/SHAKY}!!!"
+ }
+]

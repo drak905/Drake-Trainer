@@ -1,0 +1,282 @@
+[
+ {
+  "id": 2414,
+  "ctx": "DLC | DLC2String_Tiempochtli16 | ",
+  "en": "...wait... this isn't--"
+ },
+ {
+  "id": 2415,
+  "ctx": "DLC | DLC2String_Tiempochtli17 | ",
+  "en": "{SHAKY}ZZZzZZZzZZZzzZZ!!{/SHAKY}"
+ },
+ {
+  "id": 2416,
+  "ctx": "DLC | DLC2String_Tiempochtli18 | ",
+  "en": "...uh..."
+ },
+ {
+  "id": 2417,
+  "ctx": "DLC | DLC2String_Tiempochtli19 | ",
+  "en": "...great. Thanks."
+ },
+ {
+  "id": 2418,
+  "ctx": "DLC | DLC2String_Tiempochtli_ConvoDone00 | ",
+  "en": "{SHAKY}ZzZZzZZZZZzZZZZzzZZZ!!!!!!{/SHAKY}"
+ },
+ {
+  "id": 2419,
+  "ctx": "DLC | DLC2String_Passive_UayChivo_Generic | ",
+  "en": "You may have access to the Proving Grounds,\\nbut that's the easy part!\\pYou've got a long way to go to\\nprove you belong here!"
+ },
+ {
+  "id": 2420,
+  "ctx": "DLC | DLC2String_Passive_UayChivo_AllGold | ",
+  "en": "You did it, Juan!\\nI'm proud to call myself your mentor.\\pBy the way, how's your mother?"
+ },
+ {
+  "id": 2421,
+  "ctx": "DLC | DLC2String_Passive_Rooster_Generic | ",
+  "en": "Only true contenders would dare walk here.\\nBut I, Rooster Ramirez, am the\\nonly one allowed to strut."
+ },
+ {
+  "id": 2422,
+  "ctx": "DLC | DLC2String_Passive_Rooster_AllGold | ",
+  "en": "Under my care, you've managed\\nto surpass all the challenges.\\pTruly, I impress even myself\\nwith my skills as a trainer."
+ },
+ {
+  "id": 2423,
+  "ctx": "DLC | DLC2String_Passive_Coscoronna_Generic | ",
+  "en": "Aah, Juan! I'm so excited!!\\nSee those doors down there?\\pThose are the legendary Grapple Trials!\\n{SHAKY}Aaaah!!{/SHAKY} I'm totally geeking out!"
+ },
+ {
+  "id": 2424,
+  "ctx": "DLC | DLC2String_Passive_Coscoronna_AllGold | ",
+  "en": "Wow! I can't believe you actually\\nconquered the Grapple Trials!\\pYou might be a little dimensionally-challenged,\\nbut you got it where it counts, Juan!"
+ },
+ {
+  "id": 2425,
+  "ctx": "DLC | DLC2String_Passive_Chamoya_Generic | ",
+  "en": "{SHAKY}Hup{/SHAKY} - hop - {SHAKY}hup{/SHAKY}!\\nJust keeping busy, pumping my pecs.\\pEven after death, I haven't\\nignored cardio's importance!\\p...even with cardiovascular\\nsystem deficiency..."
+ },
+ {
+  "id": 2426,
+  "ctx": "DLC | DLC2String_Passive_Chamoya_AllGold | ",
+  "en": "Way to go, Juan!!\\nI can hear your muscles crying from here.\\pYou've really turned my\\nhump day into a pump day!"
+ },
+ {
+  "id": 2427,
+  "ctx": "DLC | DLC2String_Passive_UayCoco_Generic | ",
+  "en": "Eheheh, mm. Proving yourself, ah, \\nworthy of a god's attention\\nwill be no simple matter, heh.\\pWe will need to draw deeply to,\\naha, awaken your latent powers..."
+ },
+ {
+  "id": 2428,
+  "ctx": "DLC | DLC2String_Passive_UayCoco_AllGold | ",
+  "en": "Ahmm, yessss!\\nA uh thrill to see such power used so well, eheh.\\pLet it continue to ah flow\\nthrough you, beheh!"
+ },
+ {
+  "id": 2429,
+  "ctx": "DLC | DLC2String_Passive_FlameFace_Generic | ",
+  "en": "Don't get too excited.\\n*I* can't even beat most of these challenges.\\pThe only thing this place is\\ngood for is setting off fireworks."
+ },
+ {
+  "id": 2430,
+  "ctx": "DLC | DLC2String_Passive_FlameFace_AllGold | ",
+  "en": "I still can't believe it. How'd you\\nclear all those challenges?\\pYou use some kinda cheat?? Seriously,\\nI've tried every one I can think of..."
+ },
+ {
+  "id": 2431,
+  "ctx": "DLC | DLC2String_chamoya_NoSkill_00 | ",
+  "en": "Woah, woah, WOOOOoooah!"
+ },
+ {
+  "id": 2432,
+  "ctx": "DLC | DLC2String_chamoya_NoSkill_01 | ",
+  "en": "You're not NEAR fit enough for this\\nChallenge. No chest, no test, Luchador!"
+ },
+ {
+  "id": 2433,
+  "ctx": "DLC | DLC2String_chamoya_NoSkill_02 | ",
+  "en": "Go MAX out ALL your\\nFitness Skills first! Then\\ncome back and we'll see..."
+ },
+ {
+  "id": 2434,
+  "ctx": "DLC | DLC2String_chamoya_GotSkill_00 | ",
+  "en": "Lookin' FIT, Luchador!"
+ },
+ {
+  "id": 2435,
+  "ctx": "DLC | DLC2String_chamoya_GotSkill_01 | ",
+  "en": "Now limber up and get in there!"
+ },
+ {
+  "id": 2436,
+  "ctx": "DLC | DLC2String_coco_NoSkill_00 | ",
+  "en": "Hmm, ha, hmm..."
+ },
+ {
+  "id": 2437,
+  "ctx": "DLC | DLC2String_coco_NoSkill_01 | ",
+  "en": "You are not yet, aha, super\\nenough for this Challenge."
+ },
+ {
+  "id": 2438,
+  "ctx": "DLC | DLC2String_coco_NoSkill_02 | ",
+  "en": "Come back once you have\\n mastered ALL your Special Moves.\\nHmm hmm ho..."
+ },
+ {
+  "id": 2439,
+  "ctx": "DLC | DLC2String_coco_GotSkill_00 | ",
+  "en": "Ehehe, I see you have\\ncompleted your, aha, training."
+ },
+ {
+  "id": 2440,
+  "ctx": "DLC | DLC2String_coco_GotSkill_01 | ",
+  "en": "You may proceed...\\nand may brute force be with you, mm ha."
+ },
+ {
+  "id": 2441,
+  "ctx": "DLC | DLC2String_coscorrona_NoSkill_00 | ",
+  "en": "You think you're ready to\\ntake on THIS challenge\\nwith THAT grip?"
+ },
+ {
+  "id": 2442,
+  "ctx": "DLC | DLC2String_coscorrona_NoSkill_01 | ",
+  "en": "You couldn't Grapple your\\nway out of a jar of salsa."
+ },
+ {
+  "id": 2443,
+  "ctx": "DLC | DLC2String_coscorrona_NoSkill_02 | ",
+  "en": "Get a grip on ALL your\\nWrestling Moves and then\\nMAYBE I'll let you through."
+ },
+ {
+  "id": 2444,
+  "ctx": "DLC | DLC2String_coscorrona_GotSkill_00 | ",
+  "en": "Whoa, look at those arms!\\nTalk about gains!"
+ },
+ {
+  "id": 2445,
+  "ctx": "DLC | DLC2String_coscorrona_GotSkill_01 | ",
+  "en": "Go on in there and\\nshow me what you got!"
+ },
+ {
+  "id": 2446,
+  "ctx": "DLC | DLC2String_ramirez_NoSkill_00 | ",
+  "en": "You bawk the bawk,\\nbut can you walk the walk?"
+ },
+ {
+  "id": 2447,
+  "ctx": "DLC | DLC2String_ramirez_NoSkill_01 | ",
+  "en": "No, I didn't think so."
+ },
+ {
+  "id": 2448,
+  "ctx": "DLC | DLC2String_ramirez_NoSkill_02 | ",
+  "en": "Come back here when ALL your\\nPollo Powers are up to scratch."
+ },
+ {
+  "id": 2449,
+  "ctx": "DLC | DLC2String_ramirez_GotSkill_00 | ",
+  "en": "Oh my, your Pollo Powers\\nare as good as I look.\\n...well, almost, ha ha."
+ },
+ {
+  "id": 2450,
+  "ctx": "DLC | DLC2String_ramirez_GotSkill_01 | ",
+  "en": "Get in there and strut your stuff!"
+ },
+ {
+  "id": 2451,
+  "ctx": "DLC | DLC2String_flameface_NoSkill_00 | ",
+  "en": "Hey hot shot."
+ },
+ {
+  "id": 2452,
+  "ctx": "DLC | DLC2String_flameface_NoSkill_01 | ",
+  "en": "Or should I say, NOT so hot.\\nYour head is too cool."
+ },
+ {
+  "id": 2453,
+  "ctx": "DLC | DLC2String_flameface_NoSkill_02 | ",
+  "en": "Come back when ALL your\\nFury Fighting Skills are fire."
+ },
+ {
+  "id": 2454,
+  "ctx": "DLC | DLC2String_flameface_GotSkill_00 | ",
+  "en": "Did it get hotter in here\\nor is that just me?"
+ },
+ {
+  "id": 2455,
+  "ctx": "DLC | DLC2String_flameface_GotSkill_01 | ",
+  "en": "Luchador, you are ON FIRE!\\nTry out this Challenge!"
+ },
+ {
+  "id": 2456,
+  "ctx": "DLC | DLCString_PoisonGauntlet_Sign | ",
+  "en": "Poison Bog Fog Jog"
+ },
+ {
+  "id": 2457,
+  "ctx": "DLC | DLCString_PoisonGauntlet | ",
+  "en": "Reach the end alive!\\n- Health drains rapidly\\n- Enemies and barrels fully restore health"
+ },
+ {
+  "id": 2458,
+  "ctx": "DLC | DLCString_PoisonGauntlet2 | ",
+  "en": "Reach the end alive!\\n- Health drains rapidly\\n- Enemies and barrels fully restore health\\n- Enemy Shields are Unbreakable"
+ },
+ {
+  "id": 2459,
+  "ctx": "DLC | DLCString_SharkHuntSign | ",
+  "en": "Shark Hunt"
+ },
+ {
+  "id": 2460,
+  "ctx": "DLC | DLCString_SharkHuntIntro | ",
+  "en": "Hunt as many sharks as you\\ncan in the time limit!\\n(G/S/B: sharks killed)"
+ },
+ {
+  "id": 2461,
+  "ctx": "DLC | DLCString_PachinkoSign | ",
+  "en": "Pa-Chick-O"
+ },
+ {
+  "id": 2462,
+  "ctx": "DLC | DLCString_PachinkoIntro | ",
+  "en": "Get eggs in baskets to open doors.\\nGo as fast as you can!\\n(G/S/B: par time)"
+ },
+ {
+  "id": 2463,
+  "ctx": "DLC | DLCString_WeightedPlatformSign | ",
+  "en": "The Floor Is Lava"
+ },
+ {
+  "id": 2464,
+  "ctx": "DLC | DLCString_WeightedPlatformIntro | ",
+  "en": "Survive as long as you can!\\nDon't let enemies sink\\nthe platform into lava."
+ },
+ {
+  "id": 2465,
+  "ctx": "DLC | DLC2String_coco_ChallengeIntro | ",
+  "en": "Earn a gold medal in any of my challenges,\\nand I'll join your team."
+ },
+ {
+  "id": 2466,
+  "ctx": "DLC | DLC2String_flameFaceOpen00 | ",
+  "en": "You think Tiempochtli is going to listen\\nto a weak little luchador like you?"
+ },
+ {
+  "id": 2467,
+  "ctx": "DLC | DLC2String_flameFaceOpen01 | ",
+  "en": "You're going to have to\\nprove yourself worthy first."
+ },
+ {
+  "id": 2468,
+  "ctx": "DLC | DLC2String_flameFaceOpen02 | ",
+  "en": "Go for the Gold!"
+ },
+ {
+  "id": 2469,
+  "ctx": "DLC | DLC2String_flameFaceOpen03 | ",
+  "en": "Get a Gold Medal in every challenge\\nto open the door up here."
+ }
+]
