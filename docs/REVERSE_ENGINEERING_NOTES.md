@@ -23,6 +23,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
 | **.NET Framework 4.0 x86 (FNA)** | Rogue Legacy | **`.NET AppDomainManager` (`RogueLegacy.exe.config`) + HarmonyX** | ILSpy, HarmonyX (`net20`), GDI+ `SpriteFont` rasterizer |
 | **Custom C++ Engine (32-bit, D3D9)** | 20XX | **Native Proxy DLL** (`dinput8.dll`) + **MinHook** on D3D9 `Present` / `Reset` + Dear ImGui; reads and writes the player object in memory; Vietnamese replaces the Italian column in the game's own `.bin` tables | zig c++, MinHook, Dear ImGui, Frida |
+| **GameMaker Studio 2 (YYC, 64-bit)** | Crashlands | **Native Proxy DLL** (`winmm.dll`) + **MinHook** on named script functions + Dear ImGui (D3D11); Vietnamese replaces the zh-CN slot in the game's own `.json` text files | zig c++, MinHook, Dear ImGui, Frida |
 | **Custom Engine (emulated Master System, DX11)** | Wonder Boy: The Dragon's Trap | **Native Proxy DLL** (`winmm.dll`) + MinHook on D3D11 `Present` + Dear ImGui; edits the emulated Z80 RAM in memory | zig c++, MinHook, Dear ImGui, trace logs |
 
 ---
@@ -121,6 +122,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - Stock BepInEx 5.4.23.3 x64 loads two net35 plugins side by side. The installers check `NextUpHero.exe` and `Assembly-CSharp.dll` by SHA-256 and refuse any other build, and share one BepInEx core through `NUH_core_manifest.txt` (added only when missing, removed only with the last plugin).
   - The trainer (`NuhTrainer.dll`) patches the game's own health, token, dash, speed, camera and damage code with Harmony. It runs only when `PhotonNetwork.offlineMode`, `PlayFabManager.offlineModeActive` and no server are all true, so online it changes nothing. The game has no offline prompt, so the trainer starts the game's own offline connection routine by reflection (F12, or START without an Epic account ID). The game has no jump and no map: F5 keeps the dash meter full, F7 and F8 draw pickup markers and widen the camera.
   - The Vietnamese plugin (`NuhVietnamese.dll`) adds `Vietnamese` to the I2 `LanguageSource` at run time (11 languages become 12) on the unused `SupportedLanguages.End` slot, with Harmony patches on `TitleScreenUI`. One OFL font family (Exo 2) serves `UnityEngine.UI.Text` (taken from the game's asset bundles) and pre-baked TextMeshPro SDF atlases replace the game's TMP fonts in place.
+
+### 2.14 GameMaker YYC Named-Script Hooks & zh-CN Slot (Crashlands)
+* **Target Games**: *Crashlands* (Epic build v1.5.139 / publish 100.0.164.0, GameMaker YYC, 64-bit).
+* **Mechanism**:
+  - A YYC build has no bytecode to patch, so the trainer is a `winmm.dll` proxy that forwards the real exports. At start it reads the exe's own table of named script functions and hooks the ones it needs by name with MinHook, so it does not depend on fixed addresses. A small fixed-address read for the god-mode flag is used only when the exe's PE timestamp and size match the supported build. The installer checks the `Crashlands.exe` SHA-256 and refuses any other build; no game file is edited.
+  - Every call into the game's own script functions runs on the game thread inside a hook, only while the player object is known. The overlay thread and the hotkey thread only set flags or post requests. The online functions of the game are never called, and every feature switches off in a Hardcore save.
+  - The game has no money and no jump, so "add resources" gives the item and amount chosen in the menu through the game's own item function, and "no cooldown" replaces the jump feature. The game exits at once when started outside the Epic launcher, so the README says to start it from Epic.
+  - The Vietnamese pack needs no code. The game ships one extra language (Chinese, zh-CN) as plain `.json` text files, so Vietnamese replaces that slot (5 files) and the picker name becomes "Tiếng Việt". The font the game already ships for Chinese draws all Vietnamese letters. The installers check the exe and `data.win` hashes, keep the 5 originals in a backup folder and restore them by hash.
 
 ---
 
