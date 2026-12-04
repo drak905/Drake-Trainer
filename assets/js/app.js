@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 34 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 35 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">34</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">35</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">19</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">20</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Hook rich-text động chống nhấp nháy ngôn ngữ, giao diện đa ngôn ngữ và dịch đầy đủ chuỗi nhiệm vụ.',
@@ -86,6 +86,7 @@
       tr_etg: 'Gói Việt hóa thêm mục TIẾNG VIỆT vào Options → Gameplay → Language: 5.920 đoạn dịch (menu, vật phẩm, kẻ địch, synergy, hội thoại), dùng một font Noto Sans dựng sẵn thành ảnh bitmap. Không cần mở app Epic để chạy game. Không sửa file game; dùng chung lõi BepInEx với trainer nên cài riêng hoặc cài cả hai đều được.',
       tr_20xx: 'Gói Việt hóa thay ngôn ngữ Ý của game bằng tiếng Việt: 1.894 ô dịch trong 10 file dữ liệu, cùng 47 bảng font được thêm 100 ký tự có dấu. Chọn Tiếng Việt trong Settings > Language (sau Português). Có sao lưu và Uninstall.bat khôi phục theo mã băm; Epic Verify cũng trả lại tiếng Ý. Chưa xem trong game: chữ nhặt đồ, cửa hàng, giới thiệu boss. Dùng chung được với trainer.',
       tr_nuh: 'Gói Việt hóa thêm TIẾNG VIỆT làm ngôn ngữ thứ 12 của game: 1.436 mục chữ được dịch, một họ font Exo 2 (giấy phép OFL) cho cả hai hệ chữ của game. Vào Options > LANGUAGE ở màn hình tiêu đề và chọn TIẾNG VIỆT. Không sửa file game nào; trình cài kiểm tra mã băm bản 1.0.5; Uninstall.bat đưa ngôn ngữ đã lưu về English. Dùng chung lõi BepInEx với trainer. Đã xem: tiêu đề, Options, hội thoại hướng dẫn, HUD, menu tạm dừng. Chưa xem: thẻ lên cấp, màn kết thúc, cửa hàng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
+      tr_crashlands: 'Gói Việt hóa đặt tiếng Việt vào chỗ của tiếng Trung (zh-CN) trong game: khoảng 8.830 đoạn chữ (86.000 từ: menu, vật phẩm, sinh vật, nhiệm vụ và toàn bộ hội thoại cốt truyện) trong 5 tệp json. Không sửa Crashlands.exe và data.win; khi đã cài, tiếng Trung sẽ không còn. Trong game vào Settings > Interface > Language rồi bấm mũi tên phải một lần để tới Tiếng Việt. Đã xem trực tiếp (trên bản sao): menu chính, cài đặt, màn chọn chế độ và độ khó, phụ đề mở đầu, khoảng 40 câu hội thoại đầu game, menu tạm dừng, bảng nhân vật, nhiệm vụ và bản đồ. Chưa xem: mô tả vật phẩm và sinh vật, chế tạo, cửa hàng, boss, nhiệm vụ về sau, chế độ sandbox và creative. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -3183,6 +3184,105 @@
             "key": "F11",
             "effect": "Unlock all 81 items (one press; they stay in the local save)",
             "effect_vi": "Mở khóa cả 81 vật phẩm (nhấn một lần; chúng được giữ lại trong save trên máy)"
+          }
+        ]
+      },
+      {
+        "id": "crashlands",
+        "title": "Crashlands",
+        "version": "v1.0.0",
+        "engine": "GameMaker Studio 2 (YYC, 64-bit)",
+        "injection": "Native Proxy DLL (winmm.dll) + MinHook + ImGui D3D11",
+        "thumbnail": "assets/thumbnails/crashlands.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Crashlands-Trainer-v1.zip",
+        "repoFolder": "trainers/35.Crashlands",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Action RPG",
+          "Crafting",
+          "GameMaker",
+          "Native C++",
+          "ImGui Overlay",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable in-game trainer for Crashlands (Epic Games build v100.0.164.0, GameMaker YYC, 64-bit): a single winmm.dll proxy with a menu on F10 and one F-key per feature. No game file is edited, and the installer refuses any other game build. START THE GAME FROM THE EPIC GAMES LAUNCHER (a direct start of the exe exits at once). Crashlands has no money and no jump, so F3 adds the item and amount you pick in the menu, and F5 is no cooldown. All features switch off in Hardcore saves. Seen working live in a new game on the tutorial ship: menu, God Mode, add resources, move speed x2, unlock recipes (game message only), teleport. NOT tested: heal, unlimited items, no cooldown and reveal map (the tutorial ship has no damage and no usable items). Cheats change your save, and stats or achievements that the game syncs online may be raised: use it at your own risk and back up %LOCALAPPDATA%\\Crashlands first. Single-player only.",
+        "description_vi": "Trainer chạy ngay trong game cho Crashlands (bản Epic Games v100.0.164.0, GameMaker YYC, 64-bit): một tệp winmm.dll duy nhất, menu ở phím F10 và mỗi tính năng một phím F. Không sửa file game nào, trình cài từ chối mọi bản game khác. HÃY KHỞI ĐỘNG GAME TỪ EPIC GAMES LAUNCHER (chạy thẳng file exe thì game thoát ngay). Crashlands không có tiền và không có nút nhảy, nên F3 thêm vật phẩm và số lượng bạn chọn trong menu, còn F5 là không hồi chiêu. Mọi tính năng tự tắt trong bản lưu Hardcore. Đã thấy hoạt động trực tiếp trong game mới ở phi thuyền hướng dẫn: menu, Bất tử, thêm tài nguyên, tốc độ x2, mở khóa công thức (mới thấy thông báo của game), dịch chuyển. CHƯA thử: hồi máu, vật phẩm vô hạn, không hồi chiêu và hiện bản đồ (phi thuyền hướng dẫn không có sát thương và không có vật phẩm dùng được). Gian lận làm thay đổi bản lưu, và thống kê hoặc thành tựu mà game đồng bộ lên mạng có thể bị tăng: tự chịu rủi ro và hãy sao lưu %LOCALAPPDATA%\\Crashlands trước. Chỉ dùng khi chơi một mình.",
+        "features": [
+          "In-game menu (F10)",
+          "God Mode (F1)",
+          "Heal (F2, not tested)",
+          "Add Resources (F3)",
+          "Unlimited Items (F4, not tested)",
+          "No Cooldown (F5, not tested; the game has no jump)",
+          "2x Move Speed (F6)",
+          "Reveal World Map (F7, not tested)",
+          "Unlock All Recipes (F8)",
+          "Teleport (F9)"
+        ],
+        "features_vi": [
+          "Menu trong game (F10)",
+          "Bất tử (F1)",
+          "Hồi máu (F2, chưa thử)",
+          "Thêm tài nguyên (F3)",
+          "Vật phẩm vô hạn (F4, chưa thử)",
+          "Không hồi chiêu (F5, chưa thử; game không có nút nhảy)",
+          "Tốc độ di chuyển x2 (F6)",
+          "Hiện bản đồ thế giới (F7, chưa thử)",
+          "Mở khóa mọi công thức (F8)",
+          "Dịch chuyển (F9)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F10",
+            "effect": "Show / hide the in-game trainer menu (Insert does the same). Seen working live",
+            "effect_vi": "Ẩn / hiện menu trainer trong game (phím Insert cũng được). Đã thấy hoạt động trực tiếp"
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode (the game's own invincibility). Seen working live",
+            "effect_vi": "Bất tử (dùng cơ chế bất tử của game). Đã thấy hoạt động trực tiếp"
+          },
+          {
+            "key": "F2",
+            "effect": "Heal. NOT tested live: the tutorial ship has no damage",
+            "effect_vi": "Hồi máu. CHƯA thử trực tiếp: phi thuyền hướng dẫn không có sát thương"
+          },
+          {
+            "key": "F3",
+            "effect": "Add resources: the item and amount chosen in the menu (the game has no money). Seen working live",
+            "effect_vi": "Thêm tài nguyên: vật phẩm và số lượng chọn trong menu (game không có tiền). Đã thấy hoạt động trực tiếp"
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited items (using, crafting and building do not use items up). NOT tested live",
+            "effect_vi": "Vật phẩm vô hạn (dùng, chế tạo, xây dựng không tốn vật phẩm). CHƯA thử trực tiếp"
+          },
+          {
+            "key": "F5",
+            "effect": "No cooldown for weapons, gadgets and healing items (the game has no jump). NOT tested live",
+            "effect_vi": "Không hồi chiêu cho vũ khí, gadget và vật phẩm hồi máu (game không có nút nhảy). CHƯA thử trực tiếp"
+          },
+          {
+            "key": "F6",
+            "effect": "2x Character Move Speed. Seen working live (run distance 56 px to 110 px for the same key hold)",
+            "effect_vi": "Tốc độ di chuyển nhân vật x2. Đã thấy hoạt động trực tiếp (quãng đường chạy từ 56 px lên 110 px với cùng thời gian giữ phím)"
+          },
+          {
+            "key": "F7",
+            "effect": "Reveal the world map. NOT tested live: the call ran, but the effect could not be seen on the tutorial ship",
+            "effect_vi": "Hiện bản đồ thế giới. CHƯA thử trực tiếp: lệnh đã chạy nhưng chưa thấy hiệu ứng trên phi thuyền hướng dẫn"
+          },
+          {
+            "key": "F8",
+            "effect": "Unlock all recipes. Only the game's message was seen; the recipe list was not checked",
+            "effect_vi": "Mở khóa mọi công thức. Mới thấy thông báo của game; chưa kiểm tra danh sách công thức"
+          },
+          {
+            "key": "F9",
+            "effect": "Teleport. Seen working live (the player moved)",
+            "effect_vi": "Dịch chuyển. Đã thấy hoạt động trực tiếp (nhân vật đã di chuyển)"
           }
         ]
       }

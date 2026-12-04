@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-34%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-35%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -61,12 +61,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **32** | **[Enter the Gungeon](trainers/32.Enter-the-Gungeon)** | Unity 2017.4 Mono | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | In-Game Menu (`F8`), God Mode (`F1`), +500 Casings (`F2`), Unlimited Money & Items (`F3`), Unlimited Dodge-Roll Chain (`F4`, the game has no jump), 2x Move Speed (`F5`), Reveal Map (`F6`), Heal (`F7`), One-Hit Kill (`F9`), +100 Hegemony Credits kept in the save (`F10`); no Epic app needed to start | [View](trainers/32.Enter-the-Gungeon) |
 | **33** | **[20XX](trainers/33.20XX)** | Custom C++ Engine (32-bit, D3D9) | Native Proxy DLL (`dinput8.dll`) + MinHook + Dear ImGui | In-Game Menu (`F9`, keyboard only), God Mode (`F1`), Unlimited Energy (`F3`), Unlimited Jump / air jumps (`F4`), 2x Move Speed (`F5`), Refill Health & Energy (`F7`), Menu Language VI / EN (`F11`); money, items and one-hit kill are not in v1, the game has no map; online score upload is not blocked | [View](trainers/33.20XX) |
 | **34** | **[Next Up Hero](trainers/34.Next-Up-Hero)** | Unity 2017.1 Mono | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | **Offline only** (online the trainer is off; `F12` goes offline). In-Game Menu (`F9`, `Shift+F9` VI / EN), God Mode (`F1`), Heal (`F2`), Add 1000 Tokens (`F3`), Unlimited Tokens (`F4`), Unlimited Dash (`F5`, no jump in game), 2x Move Speed (`F6`), Pickup Markers (`F7`) + Wide Camera (`F8`) (no map in game), One-Hit Kill (`F10`), Unlock All Items (`F11`); God Mode and One-Hit Kill tested with the game's damage method only, not real fights or bosses; offline save may sync to the server later | [View](trainers/34.Next-Up-Hero) |
+| **35** | **[Crashlands](trainers/35.Crashlands)** | GameMaker Studio 2 (YYC, 64-bit) | Native Proxy DLL (`winmm.dll`) + MinHook + Dear ImGui (D3D11) | In-Game Menu (`F10` / `Insert`), God Mode (`F1`), Add Resources (`F3`, the game has no money), 2x Move Speed (`F6`), Unlock All Recipes (`F8`, game message only seen), Teleport (`F9`) seen working; Heal (`F2`), Unlimited Items (`F4`), No Cooldown (`F5`, the game has no jump) and Reveal Map (`F7`) **not tested**; off in Hardcore saves; start the game from Epic; synced stats / achievements may be raised | [View](trainers/35.Crashlands) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 19 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 20 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -74,6 +75,7 @@ In addition to trainers, this repository preserves 19 complete Vietnamese langua
 | **Afterimage** | v3.1.0 | UE4SS RichTextBlock Hook & Runtime Dict | [translations/Afterimage-Vietnamese-v3.1](translations/Afterimage-Vietnamese-v3.1) |
 | **Astral Ascent** | v1.0.0 | Localisation Dictionary Replacement (13,808 entries, game 2.7.6) | [translations/AstralAscent-Vietnamese-v1](translations/AstralAscent-Vietnamese-v1) |
 | **Bō: Path of the Teal Lotus** | v1.0.0 | BepInEx Text Mesh Pro (TMP) Font Injection | [translations/Bo-Vietnamese-v1](translations/Bo-Vietnamese-v1) |
+| **Crashlands** | v1.0.0 | Chinese (zh-CN) Slot Replaced with Vietnamese in 5 Data `.json` Files (about 8,830 text units; hash-checked install and uninstall; machine-assisted text) | [translations/Crashlands-Vietnamese-v1](translations/Crashlands-Vietnamese-v1) |
 | **Cris Tales** | v1.0.0 | BepInEx 5 Plugin (`ArticyLocalizationManager` overlay + `SubtitlesController`, 13,000 strings + 5 SRTs, 4x Noto Sans SDF fonts, `F10` toggle) | [translations/CrisTales-Vietnamese-v1](translations/CrisTales-Vietnamese-v1) |
 | **Dead Cells** | v1.0.0 | PAK Asset Injection & HashLink String Hook | [translations/DeadCells-Vietnamese-v1](translations/DeadCells-Vietnamese-v1) |
 | **Death's Gambit: Afterlife** | v1.0.0 | New Language Column in the Game's Own Table + Noto Serif Font (`xdelta3` patch) | [translations/DeathsGambit-Vietnamese-v1](translations/DeathsGambit-Vietnamese-v1) |
@@ -122,8 +124,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (53 packages)
-├── trainers/                          # Organized trainer projects (34 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (55 packages)
+├── trainers/                          # Organized trainer projects (35 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -157,14 +159,16 @@ Drake-Trainer/
 │   ├── 31.Cris-Tales/
 │   ├── 32.Enter-the-Gungeon/
 │   ├── 33.20XX/
-│   └── 34.Next-Up-Hero/
+│   ├── 34.Next-Up-Hero/
+│   └── 35.Crashlands/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (19 games)
+└── translations/                      # Preserved Vietnamese localization packs (20 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
     ├── Bo-Vietnamese-v1/
+    ├── Crashlands-Vietnamese-v1/
     ├── CrisTales-Vietnamese-v1/
     ├── DeadCells-Vietnamese-v1/
     ├── DeathsGambit-Vietnamese-v1/
