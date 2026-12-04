@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1632,
+  "ctx": "CoastalTown | CoastalTown_NPC-07 | ",
+  "en": "Luchador, are you going after Salvador?\\nPlease, be careful. He has become exceedingly powerful.\\nYou can hear it in the rattle of his cough."
+ },
+ {
+  "id": 1633,
+  "ctx": "CoastalTown | CoastalTown_NPC-07b | ",
+  "en": "I saw a gathering of strange characters at the bridge.\\pA humanoid crocodile? Now I've seen everything!"
+ },
+ {
+  "id": 1634,
+  "ctx": "CoastalTown | CoastalTown_NPC-08 | ",
+  "en": "Please, Daniela, we can't keep doing this!"
+ },
+ {
+  "id": 1635,
+  "ctx": "CoastalTown | CoastalTown_NPCSkelMom | ",
+  "en": "My faithful puppy found me here\\nin the afterlife. Isn't that sweet?\\p{WAVEY}Who's a good boy?\\nYou are! Yes, you are!{/WAVEY}"
+ },
+ {
+  "id": 1636,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-00 | ",
+  "en": "You get the best view of the town from\\nthis spot right here. Isn't it lovely?\\nJust ignore the horrifying voids..."
+ },
+ {
+  "id": 1637,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-01 | ",
+  "en": "I love this town so much.\\nI couldn't imagine living forever anywhere else!"
+ },
+ {
+  "id": 1638,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-02 | ",
+  "en": "This cliffside is the best place to relax.\\nAhh... so perfectly tucked away from everyone else.\\pThey suspect nothing... heh heh..."
+ },
+ {
+  "id": 1639,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-03 | ",
+  "en": "Bring the meteor to the skeleton...\\nbring the meteor to the skeleton...\\pOh, sorry, that wasn’t meant for you.\\nI think I’m lost."
+ },
+ {
+  "id": 1640,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-04 | ",
+  "en": "This black smoke in the sky... Are we in danger too?\\nWill it harm us if we're already dead?\\pIt's definitely a bit... unnerving."
+ },
+ {
+  "id": 1641,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-05 | ",
+  "en": "I feel so at home here. The majestic\\nwaterfalls, the cozy small-town feel...\\pAhh. This is the good life."
+ },
+ {
+  "id": 1642,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-06 | ",
+  "en": "Hey, Luchador! Nice evening for a\\n{SHAKY}WRESTLE{/SHAKY}, isn't it?"
+ },
+ {
+  "id": 1643,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-07 | ",
+  "en": "Apparently this Salvador fella is a serious threat.\\pHow much damage could a single man possibly do...?"
+ },
+ {
+  "id": 1644,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-08 | ",
+  "en": "Oh, beans... We're out of\\ntortillas for tonight's dinner.\\pI wonder if I could send\\nCarlita to go get some..."
+ },
+ {
+  "id": 1645,
+  "ctx": "CoastalTown | CoastalTown_NPCSkel-09 | ",
+  "en": "I bet you're asking youself, 'How does he\\nplay trumpet if he has no lips?'\\pWell Luchador, to that I'd say:\\nMind your own business."
+ },
+ {
+  "id": 1646,
+  "ctx": "CoastalTown | CoastalTown_TempleGuardLiving01 | Default",
+  "en": "Sorry, but the {RGBA(98,255,176,255)}Temple of the Snake{/RGBA} is strictly off-limits to the public.\\pIt's crazy dangerous in there.\\nUnmaintained stairwells, deadly hover snakes...\\pIf you seriously need to get in, you better talk\\nto the Mother Superior in the chapel.\\nShe asked me to keep watch here."
+ },
+ {
+  "id": 1647,
+  "ctx": "CoastalTown | CoastalTown_TempleGuardDead01 | Default",
+  "en": "Are you looking to enter the {RGBA(98,255,176,255)}Temple of the Snake{/RGBA}?\\pIt's dangerous to go alone! You should get permission from\\nMother Superior if you really want to enter.\\pShe's in the chapel just behind you. "
+ },
+ {
+  "id": 1648,
+  "ctx": "CoastalTown | CoastalTown_TempleGuardLivingAfter01 | Default",
+  "en": "This bridge leads to the {RGBA(98,255,176,255)}Temple of the Snake{/rgba}.\\nGood luck, Luchador."
+ },
+ {
+  "id": 1649,
+  "ctx": "CoastalTown | CoastalTown_TempleGuardDeadAfter01 | Default",
+  "en": "The {RGBA(98,255,176,255)}Snake Temple{/rgba} is just behind me.\\nBest of luck in there buddy!"
+ },
+ {
+  "id": 1650,
+  "ctx": "CoastalTown | CoastalTown_LineupUayCoco | Default",
+  "en": "Ah, Juan, mm, I bestow upon you the blessing of the luck! AHA\\nYou are a SUPER mover, mm, aha!"
+ },
+ {
+  "id": 1651,
+  "ctx": "CoastalTown | CoastalTown_LineupCoscorrona | Default",
+  "en": "Say hello to Salvador for me, with a punch!"
+ },
+ {
+  "id": 1652,
+  "ctx": "CoastalTown | CoastalTown_LineupRamirez | Default",
+  "en": "My disciple, look at you! A champion! All my hard work has paid off.\\nI, Rooster Ramirez, thank you for your trust, Juan the Luchador"
+ },
+ {
+  "id": 1653,
+  "ctx": "CoastalTown | CoastalTown_LineupDonaChamoya | Default",
+  "en": "Why am I the only one here?\\nI thought we had a trainers’ rendezvous on the bridge!?\\pAnyways, remember all of the lessons I've taught you!\\nThey're more important than anybody else's."
+ },
+ {
+  "id": 1654,
+  "ctx": "CoastalTown | CoastalTown_LineupFlameface | Default",
+  "en": "You’re definitely going to die."
+ },
+ {
+  "id": 1655,
+  "ctx": "CoastalTown | CoastalTown_Nun-00 | ",
+  "en": "Salvador's ceremony is in the {RGBA(98,255,176,255)}Temple of the Snake{/RGBA}.\\nOur guard will allow you through.\\nIt's to the left."
+ },
+ {
+  "id": 1656,
+  "ctx": "CoastalTown | CoastalTown_Nun-01 | ",
+  "en": "The Mask is consuming him, Luchador...\\nDo what you must."
+ },
+ {
+  "id": 1657,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior00a | ",
+  "en": "Buenas tardes, Luchador.\\pThat mask you are wearing...\\nIt is truly special!\\pWe once had a mask like that here..."
+ },
+ {
+  "id": 1658,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior00b | ",
+  "en": "Come closer..."
+ },
+ {
+  "id": 1659,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior01 | ",
+  "en": "You've come to learn about Salvador."
+ },
+ {
+  "id": 1660,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior02 | ",
+  "en": "I remember..."
+ },
+ {
+  "id": 1661,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior03 | ",
+  "en": "He was just a sweet baby, left at my doorstep..."
+ },
+ {
+  "id": 1662,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior04 | ",
+  "en": "Looking for a better life."
+ },
+ {
+  "id": 1663,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior05 | ",
+  "en": "The promise I made that day..."
+ },
+ {
+  "id": 1664,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior06 | ",
+  "en": "I still haven't broken it..."
+ },
+ {
+  "id": 1665,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior07 | ",
+  "en": "That I would love him dearly\\nevery day of his life."
+ },
+ {
+  "id": 1666,
+  "ctx": "CoastalTown | CoastalTown_MotherSuperior08 | ",
+  "en": "Anyways, here's Wonderwall"
+ },
+ {
+  "id": 1667,
+  "ctx": "CoastalTown | CoastalTown_ChickenEggBlocker01 | ",
+  "en": "The Chosen One!\\pBehind me lies a portal which we believe contains one of the\\n{RGBA(255,255,255,255)}Special Key Pieces{/RGBA}...\\pHowever, The Prophecy says that the One worthy of\\nthe {RGBA(255,255,255,255)}Key{/RGBA} will be capable of laying eggs...\\pSo, Chosen One, you must demonstrate this for me\\nbefore I can let you through."
+ },
+ {
+  "id": 1668,
+  "ctx": "CoastalTown | CoastalTown_ChickenEggBlocker02 | ",
+  "en": "I-it's true!! Not only are you the Chosen One,\\nyou can even lay eggs!!\\pPlease, go on ahead through the portal\\nand find the {RGBA(255,255,255,255)}Key Piece{/RGBA} we believe is inside."
+ },
+ {
+  "id": 1669,
+  "ctx": "CoastalTown | CoastalTown_ChickenEggBlocker03 | ",
+  "en": "It is said that even if the One worthy of the {RGBA(255,255,255,255)}Key{/RGBA} is a\\nrooster, he will be powerful enough to lay eggs like a hen."
+ },
+ {
+  "id": 1670,
+  "ctx": "CoastalTown | CoastalTown_ChickenEggBlocker01-DW | ",
+  "en": "Chosen One!\\pI'm standing guard in front of a portal which we believe contains a\\n{RGBA(255,255,255,255)}Special Key Piece{/RGBA}...\\pHowever, according to The Prophecy, the One worthy of\\nthe {RGBA(255,255,255,255)}Key{/RGBA} will be capable of laying eggs...\\pChosen One, if you can show me that you're\\nable to do this, I shall let you pass."
+ },
+ {
+  "id": 1671,
+  "ctx": "CoastalTown | CoastalTown_ChickenEggBlocker02-DW | ",
+  "en": "Y-you did it!! A MIRACLE!!\\pPlease, head through this portal\\nand find the {RGBA(255,255,255,255)}Key Piece{/RGBA} we believe is inside!"
+ },
+ {
+  "id": 1672,
+  "ctx": "CoastalTown | CoastalTown_ChickenEggBlocker03-DW | ",
+  "en": "The Prophecy fortells that even if the One worthy of the {RGBA(255,255,255,255)}Key{/RGBA}\\nis a rooster, he will have the power to lay eggs like a hen."
+ },
+ {
+  "id": 1673,
+  "ctx": "CoastalTown | Pacman_QuestGiver01 | ",
+  "en": "Hi there, my name is Inatawi Urot.\\pI lost a lot of my coins down in a maze,\\nand I'm not really fit enough to get them back."
+ },
+ {
+  "id": 1674,
+  "ctx": "CoastalTown | Pacman_QuestGiver02 | ",
+  "en": "If you can go and successfully retrieve them,\\nthey'll be yours. What do you say?"
+ },
+ {
+  "id": 1675,
+  "ctx": "CoastalTown | Pacman_QuestGiver02b | ",
+  "en": "Alright. I'll be here if you ever change your mind."
+ },
+ {
+  "id": 1676,
+  "ctx": "CoastalTown | Pacman_QuestGiver03 | ",
+  "en": "You'll have 2 minutes to collect the coins\\nbefore you die for no apparent reason.\\pGood luck!"
+ },
+ {
+  "id": 1677,
+  "ctx": "CoastalTown | Pacman_QuestGiver04 | ",
+  "en": "Congratulations on collecting all the coins!\\nI hope you enjoyed it."
+ },
+ {
+  "id": 1678,
+  "ctx": "CoastalTown | PacmanTitle01 | ",
+  "en": "Collect All Coins\\nBefore Time Run Out!"
+ },
+ {
+  "id": 1679,
+  "ctx": "CoastalTown | PacmanTitle02 | ",
+  "en": "READY!"
+ },
+ {
+  "id": 1680,
+  "ctx": "CoastalTown | I made a promise that day\\n | Salvador backstory cutscene",
+  "en": "I made a promise that day"
+ }
+]

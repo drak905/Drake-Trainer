@@ -1,0 +1,312 @@
+[
+ {
+  "id": 1515,
+  "ctx": "Prison | Prison_ChickenThiefEscapedFromPrison_2 | ",
+  "en": "Should be cake for a guy like you. \\nFind me if you're in a pinch sometime, eh?"
+ },
+ {
+  "id": 1516,
+  "ctx": "Prison | Prison_ChickenThiefEscapedFromPrison_3 | ",
+  "en": "You did me a favor. \\nAnd Clucks don't forget a favor."
+ },
+ {
+  "id": 1517,
+  "ctx": "Prison | Prison_ChickenThiefEscapedFromPrison_4 | ",
+  "en": "See you in Zihuatanejo, pally!\\p...Or the funny papers.\\nWhichever I get to first."
+ },
+ {
+  "id": 1518,
+  "ctx": "Prison | Prison_ChickenSlideUnlockScene1 | ",
+  "en": "By the way... things are not going to get\\nany easier for you, Chosen One.\\pIn fact, I’m sorry to say - and I know this is unexpected -\\nthey might get even harder.\\pBut then, after a period of time,\\nthey will become easier again.\\pI apologize for this shocking revelation,\\nit is not usually the way of things.\\nBut these are dark times."
+ },
+ {
+  "id": 1519,
+  "ctx": "Prison | Prison_ChickenSlideUnlockScene2 | ",
+  "en": "Perhaps this power will aid you in \\nthe fight against our {RGBA(255,204,0,255)}enemies.{/RGBA}"
+ },
+ {
+  "id": 1520,
+  "ctx": "Prison | Prison_ChickenSlideUnlockScene3 | ",
+  "en": "We're all counting on you."
+ },
+ {
+  "id": 1521,
+  "ctx": "ObsidianTemple | Obsidian_StatueGuy-00 | ",
+  "en": "{SHAKY}CAREFUL!!!{/SHAKY}\\pDon't touch my statue!!"
+ },
+ {
+  "id": 1522,
+  "ctx": "ObsidianTemple | Obsidian_StatueGuy-01 | ",
+  "en": "...I'm sorry for snapping at you.\\pI've just been sculpting this thing for days.\\nIt's my masterpiece, a tribute to all that is good and just in the world.\\pIt represents the human spirit prevailing\\ndespite these dark times we live in."
+ },
+ {
+  "id": 1523,
+  "ctx": "ObsidianTemple | UayChivo_HeadbuttUnlocked-00 | ",
+  "en": "Press {B} to KO Headbutt."
+ },
+ {
+  "id": 1524,
+  "ctx": "ObsidianTemple | UayChivo_HeadbuttNoChivo_02 | ",
+  "en": "{WAVEY}HellooOOoooo?{/WAVEY}"
+ },
+ {
+  "id": 1525,
+  "ctx": "ObsidianTemple | UayChivo_HeadbuttNoChivo_03 | ",
+  "en": "Uay Chivo?"
+ },
+ {
+  "id": 1526,
+  "ctx": "ObsidianTemple | UayChivo_LostChivoAfter-00 | ",
+  "en": "Juan! There you are!!\\pI have some very bad news for you...\\nI got a bit lost during my timerift travels...\\pAnd when I finally arrived here,\\nthe KO Headbutt statue was gone!!!\\pThe villains must have stolen it!!"
+ },
+ {
+  "id": 1527,
+  "ctx": "ObsidianTemple | UayChivo_LostChivoAfter-01 | ",
+  "en": "Oh... you already have it?"
+ },
+ {
+  "id": 1528,
+  "ctx": "ObsidianTemple | UayChivo_LostChivoAfter-02 | ",
+  "en": "Well... I guess... you don't need me then.\\nOkay! Maybe I can find you another statue!"
+ },
+ {
+  "id": 1529,
+  "ctx": "ObsidianTemple | UayChivo_LostChivoAfter-03 | ",
+  "en": "Don't mind me.\\nI'm just contemplating the meaning of my existence."
+ },
+ {
+  "id": 1530,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-00 | ",
+  "en": "Salvador, I feel the power of the Obsidian, yes yes..."
+ },
+ {
+  "id": 1531,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-01 | ",
+  "en": "WHO ARE YOU CALLING AN AMPHIBIAN??!!!"
+ },
+ {
+  "id": 1532,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-02 | ",
+  "en": "Oh, did you say \"Obsidian\"???"
+ },
+ {
+  "id": 1533,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-03 | ",
+  "en": "You should get some rest..."
+ },
+ {
+  "id": 1534,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-04 | ",
+  "en": "{SHAKY}YOU{/SHAKY} SHOULD GET A VEST!!!"
+ },
+ {
+  "id": 1535,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-05 | ",
+  "en": "I'm fine... must be the carnitas I had earlier...\\ngetting stuck in there."
+ },
+ {
+  "id": 1536,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-06 | ",
+  "en": "Once we open the gate to {RGBA(255,255,255,255)}El Otromundo{/RGBA}, nothing will stop you..."
+ },
+ {
+  "id": 1537,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-07 | ",
+  "en": "Get me that {RGBA(30,255,30,255)}Guacamole{/RGBA}."
+ },
+ {
+  "id": 1538,
+  "ctx": "ObsidianTemple | Obsidian_UayPekAndSal-08 | ",
+  "en": "What a {WAVEY}beautiful{/WAVEY} day to be evil!\\pThis is definitely my most exciting life yet,\\nthose other 24 were basically a wash..."
+ },
+ {
+  "id": 1539,
+  "ctx": "ObsidianTemple | Obsidian_MunecoEncounter-00 | ",
+  "en": "Okay, so that golden rock was...\\p...just a rock."
+ },
+ {
+  "id": 1540,
+  "ctx": "ObsidianTemple | Obsidian_MunecoEncounter-01 | ",
+  "en": "And {WAVEY}Jaguar Javier{/WAVEY} has the {RGBA(0,255,0,255)}Jade Relic{/RGBA} now?"
+ },
+ {
+  "id": 1541,
+  "ctx": "ObsidianTemple | Obsidian_MunecoEncounter-02 | ",
+  "en": "I look like an {SHAKY}IDIOT{/SHAKY} Gertrude. NO, it's true."
+ },
+ {
+  "id": 1542,
+  "ctx": "ObsidianTemple | Obsidian_MunecoEncounter-03 | ",
+  "en": "Ladies, as you know, Salvador is still\\nangry and doesn't want to see us.\\pThat's why we have to sneak in and find the {RGBA(186,65,255,255)}Obsidian Relic{/rgba}\\n{WAVEY}before anyone even knows we're here!{/WAVEY}"
+ },
+ {
+  "id": 1543,
+  "ctx": "ObsidianTemple | Obsidian_MunecoEncounter-04 | ",
+  "en": "I'm going to need your help to pull this off.\\nLet's make magic!!"
+ },
+ {
+  "id": 1544,
+  "ctx": "ObsidianTemple | Obsidian_MunecoEncounter-05 | ",
+  "en": "Bawk!"
+ },
+ {
+  "id": 1545,
+  "ctx": "ObsidianTemple | Obsidian_UayPekEntersWhiteRoom-00 | ",
+  "en": "Thanks, sucker!"
+ },
+ {
+  "id": 1546,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossIntro-00 | ",
+  "en": "My my. How did you fumble your way in here, little man?"
+ },
+ {
+  "id": 1547,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossIntro-01 | ",
+  "en": "Good effort, but you're too late.\\pI command the darkest canine sorceries and dance effortlessly\\nbetween the Worlds of the Living and the Dead."
+ },
+ {
+  "id": 1548,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossIntro-02 | ",
+  "en": "But by all means, go ahead and {WAVEY}wrestle{/WAVEY} me... hahahaha!!"
+ },
+ {
+  "id": 1549,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-011 | ",
+  "en": "What's the matter\\nlittle Luchador?"
+ },
+ {
+  "id": 1550,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-012 | ",
+  "en": "Afraid to hit me?"
+ },
+ {
+  "id": 1551,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-021 | ",
+  "en": "You haven't given\\nup have you?"
+ },
+ {
+  "id": 1552,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-022 | ",
+  "en": "I mean, I know\\nit's hopeless but..."
+ },
+ {
+  "id": 1553,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-031 | ",
+  "en": "Aren't you going\\nto stop me?"
+ },
+ {
+  "id": 1554,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-032 | ",
+  "en": "I want you to\\nat least try!"
+ },
+ {
+  "id": 1555,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-041 | ",
+  "en": "Oh dear.\\nYou've given up!"
+ },
+ {
+  "id": 1556,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-042 | ",
+  "en": "There's really only\\none thing left for\\nyou now!"
+ },
+ {
+  "id": 1557,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-111 | ",
+  "en": "You show such spirit!"
+ },
+ {
+  "id": 1558,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-112 | ",
+  "en": "Such foolish,\\ndimwitted spirit!"
+ },
+ {
+  "id": 1559,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-121 | ",
+  "en": "{WAVEY}HA! HA! HA! HA!{/WAVEY}"
+ },
+ {
+  "id": 1560,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-122 | ",
+  "en": "Yes! {SHAKY}YES!{/SHAKY}\\n{WAVEY}That's it!{/WAVEY}"
+ },
+ {
+  "id": 1561,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-131 | ",
+  "en": "Your inadequacy\\nis on full and\\nglorious display!"
+ },
+ {
+  "id": 1562,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-132 | ",
+  "en": "I'm actually a\\nlittle {WAVEY}embarrassed{/WAVEY}\\nfor you."
+ },
+ {
+  "id": 1563,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-141 | ",
+  "en": "This is\\njust sad now."
+ },
+ {
+  "id": 1564,
+  "ctx": "ObsidianTemple | Obsidian_UayPekTauntTalk-142 | ",
+  "en": "Please, let me put\\nyou out of your misery."
+ },
+ {
+  "id": 1565,
+  "ctx": "ObsidianTemple | Obsidian_UayPekDinnerTalk-00 | ",
+  "en": "{SHAKY}ENOUGH!{/SHAKY}"
+ },
+ {
+  "id": 1566,
+  "ctx": "ObsidianTemple | Obsidian_UayPekDinnerTalk-01 | ",
+  "en": "I'm through toying with you, Luchador."
+ },
+ {
+  "id": 1567,
+  "ctx": "ObsidianTemple | Obsidian_UayPekDinnerTalk-02 | ",
+  "en": "It's been fun,\\pbut now it's time for {WAVEY}Lunchador{/WAVEY}...\\nand {SHAKY}you're{/SHAKY} invited!"
+ },
+ {
+  "id": 1568,
+  "ctx": "ObsidianTemple | Obsidian_UayPekDinnerTalk-03 | ",
+  "en": "You just stay\\nperfectly still for a second..."
+ },
+ {
+  "id": 1569,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBellyTalk-00 | ",
+  "en": "Don’t you hate it when a snack just makes you hungrier?\\nNow I really do need to get some lunch..."
+ },
+ {
+  "id": 1570,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBellyTalk-01 | ",
+  "en": "Ay caramba, these hunger pains are no joke!"
+ },
+ {
+  "id": 1571,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBellyTalk-02 | ",
+  "en": "{SHAKY}Gah{/SHAKY} -- wait -- what are you\\ndoing in there!?\\nYou're supposed to be food!"
+ },
+ {
+  "id": 1572,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBellyTalk-03 | ",
+  "en": "Okay, {WAVEY}Luchador{/WAVEY}, let's not do anything hasty here.\\nJust climb up my esophagus and we can talk about it..."
+ },
+ {
+  "id": 1573,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBellyTalk-04 | ",
+  "en": "{SHAKY}CURSE YOU!!{/SHAKY} CURSE YOU TO THE\\nDEEPEST REACHES OF {RGBA(255,255,255,255)}EL OTROMUNDO{/RGBA}!!!!"
+ },
+ {
+  "id": 1574,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-00 | ",
+  "en": "Woooo, let's do that again!"
+ },
+ {
+  "id": 1575,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-01 | ",
+  "en": "I'm okay, {WAVEY}thanks for asking{/WAVEY}."
+ },
+ {
+  "id": 1576,
+  "ctx": "ObsidianTemple | Obsidian_UayPekBossOutro-02 | ",
+  "en": "Although my precious headdress is destroyed.\\pBut at least I have the {RGBA(186,65,255,255)}Relic{/rgba}!\\nAhahaha!!"
+ }
+]

@@ -1,0 +1,307 @@
+[
+ {
+  "id": 74,
+  "ctx": "General | OLMECHEAD5_READYLINEB | Default",
+  "en": "Cilantro, let’s go!\\nCan I send you someplace?"
+ },
+ {
+  "id": 75,
+  "ctx": "General | OLMECHEAD6_READYLINEA | Default",
+  "en": "Pfft, why would I tell you my secret guac ingredient?\\nI will say this, however: Up the ante on those chiles\\nif you want to put a little pep in your step.\\pJalapeño, serrano, habanero, poblano, guajillo, pasilla...\\nI like to throw ‘em all in and ride the lightning!\\pSpeaking of which, can I give you a ride?"
+ },
+ {
+  "id": 76,
+  "ctx": "General | OLMECHEAD6_READYLINEB | Default",
+  "en": "Put some pep in your step!\\nCan I give you a ride?"
+ },
+ {
+  "id": 77,
+  "ctx": "General | OLMECHEAD7_READYLINEA | Default",
+  "en": "The secret ingredient to sacred guacamole?\\pOh Luchador, it was right there in front of you the whole time:\\nit’s love, of course. The pure, unadulterated love of...\\pBoy I really had you going there didn’t I?\\nIt’s corn, Luchador. The secret ingredient is corn.\\pMaize I take you somewhere?"
+ },
+ {
+  "id": 78,
+  "ctx": "General | OLMECHEAD7_READYLINEB | Default",
+  "en": "Corn love forever!\\nMaize I take you somewhere?"
+ },
+ {
+  "id": 79,
+  "ctx": "General | OLMECHEAD8_READYLINEA | Default",
+  "en": "Luchador! It’s about time.\\nMy brothers won’t shut up about you.\\pIf any of them knew the REAL secret ingredient in sacred guacamole,\\nthey’d probably be trying to conquer the Mexiverse\\ninstead of that jerk Salvador.\\pAnd the only thing tougher than muscle is stone.\\nSo let’s be thankful they’re a bunch of stationary wannabes.\\nAnd anyways: It’s sacred salt.\\pReady for a trip?"
+ },
+ {
+  "id": 80,
+  "ctx": "General | OLMECHEAD8_READYLINEB | Default",
+  "en": "The answer is always salt.\\nNow boarding, group Juan! Ready to fly?"
+ },
+ {
+  "id": 81,
+  "ctx": "General | OLMECHEAD9_READYLINEA | Default",
+  "en": "Secret ingredient, you ask?\\pWell, I like to throw a little diced nopales into my sacred\\nguacamole. Don’t worry about removing the spines or anything,\\nyour big stone cheeks are immune to them.\\pWhat? Your cheeks aren’t made of stone? FLESH!?\\nUh yeah you’d better cut the spines off first then! {wavey}¡Ay Caray!{/wavey}\\pWere you looking to go someplace?"
+ },
+ {
+  "id": 82,
+  "ctx": "General | OLMECHEAD9_READYLINEB | Default",
+  "en": "Don’t settle for nopa-less!\\nReady to blow this paleta stand?"
+ },
+ {
+  "id": 83,
+  "ctx": "General | Dbg | Context: Menu",
+  "en": "Dbg"
+ },
+ {
+  "id": 84,
+  "ctx": "General | Hold [T] and [S] +- 1000 | Context: in original CSV",
+  "en": "Hold {TRIANGLE} and {SQUARE}: +/- 1000"
+ },
+ {
+  "id": 85,
+  "ctx": "General | Shadows | Context: Menu",
+  "en": "Shadows"
+ },
+ {
+  "id": 86,
+  "ctx": "General | Velocity Blur | Context: Menu",
+  "en": "Velocity Blur"
+ },
+ {
+  "id": 87,
+  "ctx": "General | Ground Knee Slam | Context: GuacShop",
+  "en": "Pile Driver"
+ },
+ {
+  "id": 88,
+  "ctx": "General | BubbleInstructions | Context: Map",
+  "en": "Here Comes a New Challenger!\\n\\nWhile bubbled, hit {MENUCONFIRM}\\nclose to an ally to spawn in.\\n\\nFrom in-game, Press {L1} and {R1} together\\nto bubble at any time."
+ },
+ {
+  "id": 89,
+  "ctx": "General | BubbleInstructions_2 | Context: Map",
+  "en": "Here Comes a New Challenger!\\n\\nWhile bubbled, hit {MENUCONFIRM}\\nclose to an ally to spawn in.\\n\\nFrom in-game, Press {L2} and {L1} together\\nto bubble at any time."
+ },
+ {
+  "id": 90,
+  "ctx": "General | PDDaughterSaved | Context: WrapupScreen",
+  "en": "You got the good ending, chicken-man!"
+ },
+ {
+  "id": 91,
+  "ctx": "General | LevelEnd_DoReconnectPS3 | WrapupScreen UpdatedV2: Text Changed",
+  "en": "You are not connected to the\\nPlayStation™Network.\\nYou must be connected to upload\\nyour score. Connect now?"
+ },
+ {
+  "id": 92,
+  "ctx": "General | LevelEnd_DisconnectedPS3 | WrapupScreen UpdatedV2: Text Changed",
+  "en": "You have disconnected from PlayStation™Network.\\nYour score has not been uploaded.\\nReconnect and try again?"
+ },
+ {
+  "id": 93,
+  "ctx": "General | LevelEnd_ReconnectFailedPS3 | Leaderboards UpdatedV2: Text Changed",
+  "en": "Your attempt to connect to\\nPlayStation™Network has failed.\\nRetry?"
+ },
+ {
+  "id": 94,
+  "ctx": "General | Alex Smithers\\nAndrew Hoculik\\nAugusto Quijano\\nBen Thomas\\n | Context: Credits",
+  "en": "Alex \"\"Axila\"\" Smithers\\nAndrew \"\"Pirata Ridiculoso\"\" Hoculik\\nAugusto \"\"El Mexicano\"\" Quijano\\nBen \"\"El Gran Rojo\"\" Thomas"
+ },
+ {
+  "id": 95,
+  "ctx": "General | Chris Harvey\\nChris McQuinn\\nChris Stewart\\nDavid Cheung\\n | Context: Credits",
+  "en": "Chris \"\"El Grunon Un\"\" Harvey\\nChris \"\"Palo Palido\"\" McQuinn\\nChris \"\"El Fantasma\"\" Stewart\\nDavid \"\"Caballero Mecanico\"\" Cheung"
+ },
+ {
+  "id": 96,
+  "ctx": "General | David Rusak\\nGraham Smith\\nJason Canam\\nJay Edry\\n | Context: Credits",
+  "en": "David \"\"El Esquivador Constante\"\" Rusak\\nGraham \"\"La Jirafa\"\" Smith\\nJason \"\"Ataque del Tornillo\"\" Canam\\nJay \"\"El Animador\"\" Edry"
+ },
+ {
+  "id": 97,
+  "ctx": "General | Mathew Hijazi\\nMatthew Johns\\nMayuran Thurairatnam\\nMichelle | Context: Credits",
+  "en": "Mathew \"\"El Futuro Campeon\"\" Hijazi\\nMatthew \"\"El Million Peso Hombre\"\" Johns\\nMayuran \"\"El Partido Sasquatch\"\" Thurairatnam\\nMiche \"\"Muchacha Chido\"\" Frey"
+ },
+ {
+  "id": 98,
+  "ctx": "General | Peter Chapman\\nRom Di Prisco\\nRyan MacLean\\nStephane Goulet\\ | Context: Credits",
+  "en": "Peter \"\"La Cancion\"\" Chapman\\nRom \"\"El Musico Misterioso\"\" Di Prisco\\nRyan \"\"El Bano\"\" MacLean\\nStephane \"\"El Gran Artista\"\" Goulet"
+ },
+ {
+  "id": 99,
+  "ctx": "General | Tameka Small\\nTanya Kozak\\nTeddy Lee\\n | Context: Credits",
+  "en": "Tameka \"\"La Tormenta\"\" Small\\nTanya \"\"El Goooaaaaal\"\" Kozak\\nTeddy \"\"El Rete-o\"\" Lee"
+ },
+ {
+  "id": 100,
+  "ctx": "General | Localization by LocWorks\\n | Context: Credits",
+  "en": "Localization by Lionbridge Game Services"
+ },
+ {
+  "id": 101,
+  "ctx": "General | BASIC MOVES | Context: moves UpdatedV2: Text Changed",
+  "en": "BASIC MOVES"
+ },
+ {
+  "id": 102,
+  "ctx": "General | Goat Jump\\n | Context: moves UpdatedV2: Text Changed",
+  "en": "Wall Jump"
+ },
+ {
+  "id": 103,
+  "ctx": "General | HookMove | Context: moves",
+  "en": "Eagle Boost"
+ },
+ {
+  "id": 104,
+  "ctx": "General | Olmec's Headbutt\\n | Context: moves",
+  "en": "KO Headbutt"
+ },
+ {
+  "id": 105,
+  "ctx": "General | Dashing Derpderp\\n | Context: moves",
+  "en": "Dash-Punch"
+ },
+ {
+  "id": 106,
+  "ctx": "General | Goat Climb\\n | Context: moves",
+  "en": "Wall Run"
+ },
+ {
+  "id": 107,
+  "ctx": "General | Goat Fly\\n | Context: moves",
+  "en": "Wall Fly"
+ },
+ {
+  "id": 108,
+  "ctx": "General | SPECIAL CHICKEN MOVES | Context: moves",
+  "en": "SPECIAL CHICKEN MOVES"
+ },
+ {
+  "id": 109,
+  "ctx": "General | ChickenUpDive | Context: moves",
+  "en": "Pollo Shot Up"
+ },
+ {
+  "id": 110,
+  "ctx": "General | ChickenDownDive | Context: moves",
+  "en": "Pollo Shot Down"
+ },
+ {
+  "id": 111,
+  "ctx": "General | ChickenSlide | Context: moves",
+  "en": "Pollo Slide"
+ },
+ {
+  "id": 112,
+  "ctx": "General | ChickenEgg | Context: moves",
+  "en": "Pollo Huevo"
+ },
+ {
+  "id": 113,
+  "ctx": "General | WallGrabAction | Context: moves UpdatedV2: Text Changed",
+  "en": "{Y} or {LSTICKLEFT}/{LSTICKRIGHT} (Into Wall)"
+ },
+ {
+  "id": 114,
+  "ctx": "General | ChickenUpDiveAction | Context: moves",
+  "en": "{LSTICKDIAGUP}+{B} (Can be done in air)"
+ },
+ {
+  "id": 115,
+  "ctx": "General | ChickenDownDiveAction | Context: moves",
+  "en": "(In Air) {LSTICKDIAGDOWN}+{B} "
+ },
+ {
+  "id": 116,
+  "ctx": "General | ChickenSlideAction | Context: moves",
+  "en": "(On Ground) {LSTICKDIAGDOWN}+{B}"
+ },
+ {
+  "id": 117,
+  "ctx": "General | SuplexAction | Context: moves UpdatedV2: Text Changed",
+  "en": "(From Grapple) {LSTICKLEFT}+{B}"
+ },
+ {
+  "id": 118,
+  "ctx": "General | RocketKickAction | Context: moves",
+  "en": "(From Grapple) {LSTICKUP}+{B}"
+ },
+ {
+  "id": 119,
+  "ctx": "General | Select Area | ControlsScreen",
+  "en": "{LSTICK} Select Area"
+ },
+ {
+  "id": 120,
+  "ctx": "General | Select Area Kbd | ControlsScreen",
+  "en": "{KEY_ARROWPAD} Select Area"
+ },
+ {
+  "id": 121,
+  "ctx": "General | View Area-Map | ControlsScreen",
+  "en": "{MAPCHOOSE} View Area-Map"
+ },
+ {
+  "id": 122,
+  "ctx": "General | [Y] View Area-Map | ControlsScreen",
+  "en": "{Y} View Area-Map"
+ },
+ {
+  "id": 123,
+  "ctx": "General | Zoom In/Out | ControlsScreen",
+  "en": "{RSTICKUP}/{RSTICKDOWN} Zoom In/Out"
+ },
+ {
+  "id": 124,
+  "ctx": "General | Scroll Map | ControlsScreen UpdatedV4: Need all translations to be <= 20 chars, not",
+  "en": "{LSTICK} Scroll Map"
+ },
+ {
+  "id": 125,
+  "ctx": "General | Scroll Map Kbd | ControlsScreen UpdatedV4: Need all translations to be <= 20 chars, not",
+  "en": "{KEY_ARROWPAD} Scroll Map"
+ },
+ {
+  "id": 126,
+  "ctx": "General | [Y] View World Map | ControlsScreen",
+  "en": "{Y} View World Map"
+ },
+ {
+  "id": 127,
+  "ctx": "General | ConnectPSNPS3 | Context: Tooltip UpdatedV4: Google translate used here, worth double-c",
+  "en": "You must be connected to the\\nPlayStation™Network in order to\\naccess the leaderboards.\\nWould you like to connect?"
+ },
+ {
+  "id": 128,
+  "ctx": "General | ConnectPSNCloudPS3 | Context: Tooltip UpdatedV4: Google translate used here, worth double-c",
+  "en": "You must be connected to the\\nPlayStation™Network.\\nWould you like to connect?"
+ },
+ {
+  "id": 129,
+  "ctx": "General | Leaderboard_DisconnectedPS3 | Leaderboards UpdatedV4 - new, but all translations but portuguese shou",
+  "en": "Lost connection to the network!\\nYou must be connected to the\\nPlayStation™Network in order to\\naccess the leaderboards.\\nReconnect now?"
+ },
+ {
+  "id": 130,
+  "ctx": "General | Leaderboard_DisconnectedPS4 | Leaderboards",
+  "en": "You have been disconnected from PlayStation™Network.\\nReturning to the previous menu."
+ },
+ {
+  "id": 131,
+  "ctx": "General | SkipCutscene | needs update V6 - used Google Translate",
+  "en": "Hold {MENUCONFIRM} to Skip"
+ },
+ {
+  "id": 132,
+  "ctx": "General | [Y] Delete | Context: in original CSV",
+  "en": "{MENUY} Delete"
+ },
+ {
+  "id": 133,
+  "ctx": "General | [A] Confirm | Context: in original CSV",
+  "en": "{MENUCONFIRM} Confirm"
+ },
+ {
+  "id": 134,
+  "ctx": "General | OlmecsHeadbuttUpgradeDescription | Context: GuacShop",
+  "en": "Upgrades your KO Headbutt to do 50% more damage\\nand award an extra Combo point."
+ }
+]

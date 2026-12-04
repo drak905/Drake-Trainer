@@ -23,6 +23,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
 | **.NET Framework 4.0 x86 (FNA)** | Rogue Legacy | **`.NET AppDomainManager` (`RogueLegacy.exe.config`) + HarmonyX** | ILSpy, HarmonyX (`net20`), GDI+ `SpriteFont` rasterizer |
 | **Custom C++ Engine (32-bit, D3D9)** | 20XX | **Native Proxy DLL** (`dinput8.dll`) + **MinHook** on D3D9 `Present` / `Reset` + Dear ImGui; reads and writes the player object in memory; Vietnamese replaces the Italian column in the game's own `.bin` tables | zig c++, MinHook, Dear ImGui, Frida |
+| **DrinkBox native C++ engine (x64, Direct3D 11)** | Guacamelee! 2 | **Native Proxy DLL** (`dinput8.dll`) + **MinHook** + signature scan + the game's own console variables + Dear ImGui (D3D11); Vietnamese is a 10th language entry (exe patch + `misc.dat`) | zig c++, MinHook, Dear ImGui, Frida |
 | **GameMaker Studio 2 (YYC, 64-bit)** | Crashlands | **Native Proxy DLL** (`winmm.dll`) + **MinHook** on named script functions + Dear ImGui (D3D11); Vietnamese replaces the zh-CN slot in the game's own `.json` text files | zig c++, MinHook, Dear ImGui, Frida |
 | **Custom Engine (emulated Master System, DX11)** | Wonder Boy: The Dragon's Trap | **Native Proxy DLL** (`winmm.dll`) + MinHook on D3D11 `Present` + Dear ImGui; edits the emulated Z80 RAM in memory | zig c++, MinHook, Dear ImGui, trace logs |
 
@@ -130,6 +131,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - Every call into the game's own script functions runs on the game thread inside a hook, only while the player object is known. The overlay thread and the hotkey thread only set flags or post requests. The online functions of the game are never called, and every feature switches off in a Hardcore save.
   - The game has no money and no jump, so "add resources" gives the item and amount chosen in the menu through the game's own item function, and "no cooldown" replaces the jump feature. The game exits at once when started outside the Epic launcher, so the README says to start it from Epic.
   - The Vietnamese pack needs no code. The game ships one extra language (Chinese, zh-CN) as plain `.json` text files, so Vietnamese replaces that slot (5 files) and the picker name becomes "Tiếng Việt". The font the game already ships for Chinese draws all Vietnamese letters. The installers check the exe and `data.win` hashes, keep the 5 originals in a backup folder and restore them by hash.
+
+### 2.15 DrinkBox Console Variables & Language Slot (Guacamelee! 2)
+* **Target Games**: *Guacamelee! 2* (Epic build of 2023-07-07, `Game64.exe` x64, 7,563,776 bytes, Direct3D 11, no anti-cheat). Neither pack was run in the game: the game quits without an Epic login code, so every trainer key and every Vietnamese screen is untested.
+* **Mechanism**:
+  - The retail build still carries the developer console variables (for example the invincibility, infinite-mana and fly flags). The trainer is a `dinput8.dll` proxy that finds them at start-up by their registered names, and finds the money, speed, damage and map functions by byte signatures, so it does not depend on fixed addresses. Money and speed use MinHook detours; the map uses the game's own reveal routine. Epic Online Services is never called or hooked.
+  - The installers check the `Game64.exe` SHA-256 and refuse any other build. The trainer package changes no game file.
+  - Language files are UTF-16 tab-separated tables inside `misc.dat` (an archive that rebuilds byte for byte). Vietnamese fills the empty ChineseTraditional column (language id 7), so no shipped language is lost. The language menu is hard-coded to 9 entries, so `Game64.exe` gets one extra section that adds the 10th entry; every original address stays the same. The Latin `.fnt` bitmap fonts get the missing Vietnamese letters composited in.
+  - The pack ships xdelta files and a backup folder; install, re-install and uninstall were checked by hash on a throw-away folder only.
 
 ---
 

@@ -1,0 +1,257 @@
+[
+ {
+  "id": 2045,
+  "ctx": "SideQuests | KnockbackBreaker_Complete | ",
+  "en": "Check the Skills Screen to get the Knockback Breaker."
+ },
+ {
+  "id": 2046,
+  "ctx": "SideQuests | KnockbackBreaker_CompletePurchased | ",
+  "en": "Quickly Jump just as you hit the ground from a Knockback.\\nYou'll leap to your feet like a panther on fire."
+ },
+ {
+  "id": 2047,
+  "ctx": "SideQuests | PeacockFlightier_Prequest | ",
+  "en": "You don't know enough about Chicken Prowess yet.\\nCome back and see me when you're prepared."
+ },
+ {
+  "id": 2048,
+  "ctx": "SideQuests | PeacockFlightier_PickUp | ",
+  "en": "PeacockFlighter Get Quest"
+ },
+ {
+  "id": 2049,
+  "ctx": "SideQuests | PeacockFlightier_TurnIn | ",
+  "en": "Well done luchador!\\nCheck the Skills Screen to get the Peacock Flightier."
+ },
+ {
+  "id": 2050,
+  "ctx": "SideQuests | PeacockFlightier_Complete | ",
+  "en": "Check the Skills Screen to get the Peacock Flightier."
+ },
+ {
+  "id": 2051,
+  "ctx": "SideQuests | PeacockFlightier_CompletePurchased | ",
+  "en": "Now you can glide with twice the majesty, coming\\ndown to earth at a most stately pace indeed!"
+ },
+ {
+  "id": 2052,
+  "ctx": "SideQuests | EagleSurge_Prequest | ",
+  "en": "PLACEHOLDER"
+ },
+ {
+  "id": 2053,
+  "ctx": "SideQuests | EagleSurge_PickUp | ",
+  "en": "You defeat my Eagle Power Challenge,\\nand I'll show you how to soar with true power. "
+ },
+ {
+  "id": 2054,
+  "ctx": "SideQuests | EagleSurge_TurnIn | ",
+  "en": "Well done luchador!\\nCheck the Skills Screen to unlock the Eagle Surge Power."
+ },
+ {
+  "id": 2055,
+  "ctx": "SideQuests | EagleSurge_Complete | ",
+  "en": "Check the Skills Screen to unlock the Eagle Surge Power."
+ },
+ {
+  "id": 2056,
+  "ctx": "SideQuests | EagleSurge_CompletePurchased | ",
+  "en": "Double tap Y while using Eagle Power to perform an Eagle Surge."
+ },
+ {
+  "id": 2057,
+  "ctx": "SideQuests | FinalBlow_PickUp | ",
+  "en": "Conquer my Smash Challenge,\\nand I'll teach the ultimate killing blow! "
+ },
+ {
+  "id": 2058,
+  "ctx": "SideQuests | FinalBlow_TurnIn | ",
+  "en": "Well done luchador!\\nCheck the Skills Screen to unlock the Final Blow Power."
+ },
+ {
+  "id": 2059,
+  "ctx": "SideQuests | FinalBlow_Complete | ",
+  "en": "Check the Skills Screen to unlock the Final Blow Power."
+ },
+ {
+  "id": 2060,
+  "ctx": "SideQuests | FinalBlow_CompletePurchased | ",
+  "en": "You did it! You now have the Final Blow power!"
+ },
+ {
+  "id": 2061,
+  "ctx": "SideQuests | DodgeyDodger_PickUp | ",
+  "en": "You want to be Dodgier?\\nDefeat my Dodgey Dodger challenge!"
+ },
+ {
+  "id": 2062,
+  "ctx": "SideQuests | DodgeyDodger_TurnIn | ",
+  "en": "Well done luchador!\\nCheck the Skills Screen to unlock the FInal Blow Power."
+ },
+ {
+  "id": 2063,
+  "ctx": "SideQuests | DodgeyDodger_Complete | ",
+  "en": "Check the Skills Screen to unlock the Fast Dodge power."
+ },
+ {
+  "id": 2064,
+  "ctx": "SideQuests | DodgeyDodger_CompletePurchased | ",
+  "en": "You did it! You now have the Fast Dodge power!"
+ },
+ {
+  "id": 2065,
+  "ctx": "SideQuests | WellDog_Arf | ",
+  "en": "Arf!"
+ },
+ {
+  "id": 2066,
+  "ctx": "SideQuests | WellDog_PickUp | ",
+  "en": "Sir! {WAVEY}Please help!{/WAVEY}\\pMy careless puppy, Ricardo, was climbing on the well,\\nand he fell right in!\\pIt's dangerous down there, and also I miss him.\\nIf you don't mind jumping on down..."
+ },
+ {
+  "id": 2067,
+  "ctx": "SideQuests | WellDog_InProgress | ",
+  "en": "Did you find my careless puppy, Ricardo, yet?\\nHow's he doing down there?\\p{WAVEY}Ohhhh{/WAVEY}, I hope we can get him out soon!"
+ },
+ {
+  "id": 2068,
+  "ctx": "SideQuests | FlameFace_Mangrove_Intro01 | ",
+  "en": "{WAVEY}You again!?{/wavey} I remember you! How did you get back here!?\\pWhat? You thought you KILLED me? Haha, I wish.\\nNot with this curse of mine! I'll be here for eternity, muchacho.\\pAnyways, don't feel sorry for me. I've combined my\\ntwo greatest joys in life: Fighting, and dingy bars.\\pWhy don't you meet me inside? You look \\nlike a man in search of a drink.\\nAnd something to punch."
+ },
+ {
+  "id": 2069,
+  "ctx": "SideQuests | FlameFace_Mangrove_Blocking01 | ",
+  "en": "Juan... we've just met again after so many years!\\nHow can you run away like this?\\pCome meet me in my bar."
+ },
+ {
+  "id": 2070,
+  "ctx": "SideQuests | FlameFace_Mangrove_TrainingUnavailable01 | ",
+  "en": "Stop wasting my time and come back when\\nyou have some new powers we can work with!"
+ },
+ {
+  "id": 2071,
+  "ctx": "SideQuests | FlameFace_SecondIntro01 | ",
+  "en": "I own a chain of Fight-A-Toriums, okay?\\nYou're not the only one who gets around.\\pNow come in and learn something before I regret it."
+ },
+ {
+  "id": 2072,
+  "ctx": "SideQuests | FlameFaceCombatDoneAllTutorial_01 | ",
+  "en": "Now that I’ve taught you everything I know,\\nI’m just going to kick back and let the sweet void take me.\\pHopefully I’ll be around long enough to collect\\nthe insurance money on my Fight-A-Toriums..."
+ },
+ {
+  "id": 2073,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01a | ",
+  "en": "Isn't this a scenic place for our reunion, Juan?\\nMy interior decorator was really on fire.\\pAnyways, GET IN HERE PONCHO!"
+ },
+ {
+  "id": 2074,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01b | ",
+  "en": "I'm too disgusted to teach you anything else right now.\\nFind me again when you get stronger."
+ },
+ {
+  "id": 2075,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01_01 | ",
+  "en": "Why don't we start with something simple?\\pShow me how you'd punch this guy!"
+ },
+ {
+  "id": 2076,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01_02 | ",
+  "en": "I {WAVEY}GUESS{/WAVEY} you could call that a punch.\\nMore like being slapped with a soggy torta.\\pI bet you can't punch like that in the air, though!"
+ },
+ {
+  "id": 2077,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01_03 | ",
+  "en": "...I guess you can.\\pWell this time you'll have to smack him up there yourself."
+ },
+ {
+  "id": 2078,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01_04 | ",
+  "en": "I can see you getting tired. Probably too\\ntired to add a super move on there."
+ },
+ {
+  "id": 2079,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01_05 | ",
+  "en": "Okay that wasn't terrible, but now you have to try\\nit in reverse... You gotta be fast enough!\\n¡Ándale!"
+ },
+ {
+  "id": 2080,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_01_06 | ",
+  "en": "Okay, {WAVEY}jeez{/WAVEY}, we get it. You're a real fancy-pants\\nluchador... just finish him off already."
+ },
+ {
+  "id": 2081,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_02a-outside | ",
+  "en": "Ugh, you’re back ALREADY?\\pI’ve barely had time to put the place back together.\\nBut I suppose Poncho’s bones aren’t going to break themselves.\\pLet’s step inside..."
+ },
+ {
+  "id": 2082,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_02a | ",
+  "en": "I’ve been calling you a chicken for years,\\nglad to hear you've been living up to it.\\pNow shake those tail feathers and\\nsmack Poncho around a bit."
+ },
+ {
+  "id": 2083,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_02b | ",
+  "en": "I would say that was egg-cellent, but I still hate you."
+ },
+ {
+  "id": 2084,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_02b2 | ",
+  "en": "I would say that was egg-cellent, but I still hate you.\\pI have more training for you, though..."
+ },
+ {
+  "id": 2085,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_03a-outside | ",
+  "en": "I figured those extra pounds would be slowing you down more,\\nbut it looks like you’re ready for more learnin’.\\nCome on in."
+ },
+ {
+  "id": 2086,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_03a | ",
+  "en": "Okay, let’s make the most of that new\\ndash-punch of yours."
+ },
+ {
+  "id": 2087,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_03b | ",
+  "en": "Now dash on out of here before I change\\nmy mind about you."
+ },
+ {
+  "id": 2088,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_03b2 | ",
+  "en": "I would tell you to dash on out of here,\\nbut I still have more to teach you..."
+ },
+ {
+  "id": 2089,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_04a-outside | ",
+  "en": "Well if it isn’t the luchador I love to hate.\\nThough you know who I love to hate even more than you?\\pSalvador.\\pThat hulking specimen disrespected me,\\nand Flame Face don’t play that.\\pI’m gonna teach you how to cook his ganso."
+ },
+ {
+  "id": 2090,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_04a | ",
+  "en": "I’ll teach you to be a real slamma-jamma."
+ },
+ {
+  "id": 2091,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_04b | ",
+  "en": "...nicely done, much as I loathe to admit it. Now get lost."
+ },
+ {
+  "id": 2092,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_04b2 | ",
+  "en": "...nicely done, much as I loathe to admit it.\\nI still have more to teach you..."
+ },
+ {
+  "id": 2093,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_05a-outside | ",
+  "en": "You’ve been busy, luchador!\\nI mean, not as busy as me, obviously.\\pI don’t just wake up like this, y’know.\\nIt takes a whooole lot of matches and tequila\\nto sculpt these flames just right.\\pJust joking, I'm cursed by the devil to a\\nlife of searing pain.\\pOh, you want to learn some moves?\\nYeah I guess so, I’ll meet you inside."
+ },
+ {
+  "id": 2094,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_05a | ",
+  "en": "Headbutt time!\\pYou should be familiar with the concept from\\nlooking in the mirror, heh heh..."
+ },
+ {
+  "id": 2095,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_05b | ",
+  "en": "Nice 'butt.\\pI mean HEADBUTT, you narcissist!"
+ }
+]

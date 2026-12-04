@@ -1,0 +1,252 @@
+[
+ {
+  "id": 919,
+  "ctx": "MangroveSwamp | CouncilScene_03_05 | ",
+  "en": "Uay Chivo 24, Salvador is already in the {RGBA(98,255,176,255)}Snake Temple{/RGBA}!"
+ },
+ {
+  "id": 920,
+  "ctx": "MangroveSwamp | CouncilScene_03_05b | ",
+  "en": "It's hopeless! He will-"
+ },
+ {
+  "id": 921,
+  "ctx": "MangroveSwamp | CouncilScene_03_06 | ",
+  "en": "I only know one way to get to the {RGBA(98,255,176,255)}Snake Temple{/RGBA}."
+ },
+ {
+  "id": 922,
+  "ctx": "MangroveSwamp | CouncilScene_03_07 | ",
+  "en": "Through {SHAKY}{RGBA(255,0,0,255)}HELL{/RGBA} ITSELF{/SHAKY}!"
+ },
+ {
+  "id": 923,
+  "ctx": "MangroveSwamp | CouncilScene_03_08 | ",
+  "en": "Oh cool! We've been there before. Nice place."
+ },
+ {
+  "id": 924,
+  "ctx": "MangroveSwamp | CouncilScene_03_09 | ",
+  "en": "No time to waste!"
+ },
+ {
+  "id": 925,
+  "ctx": "MangroveSwamp | CouncilScene_03_10 | ",
+  "en": "Hey uh, if you guys are really not giving up, feel free to take the treasures left\\n behind by the Uay Chivo from the Forgetful Timeline. Just below me here."
+ },
+ {
+  "id": 926,
+  "ctx": "MangroveSwamp | CouncilScene_03b_01 | ",
+  "en": "Juan... what if there's no way to stop this..."
+ },
+ {
+  "id": 927,
+  "ctx": "MangroveSwamp | CouncilScene_03b_02 | ",
+  "en": "What if... we go through all of this and fail?"
+ },
+ {
+  "id": 928,
+  "ctx": "MangroveSwamp | CouncilScene_03b_03 | ",
+  "en": "And what if-"
+ },
+ {
+  "id": 929,
+  "ctx": "MangroveSwamp | CouncilScene_03b_04 | ",
+  "en": "You're right!\\pYou always know the right thing to say."
+ },
+ {
+  "id": 930,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC01 | ",
+  "en": "What's going on here? Where did\\nall of these Uay Chivos come from?\\pI had no idea he had so many relatives.\\nAre they having a family reunion...?"
+ },
+ {
+  "id": 931,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC02 | ",
+  "en": "Hey Mister! Be careful at the {RGBA(0,255,0,255)}Jade Temple{/RGBA}!\\pI heard there's a {WAVEY}HUUUGE-NORMOUS,\\nreal SCARY giant skeleton{/WAVEY} in it!"
+ },
+ {
+  "id": 932,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC03 | ",
+  "en": "Psst. Keep your eyes open for the Chicken Illuminati.\\pWhat's with that look? I'm serious!\\pThey're watching us, Luchador.\\nAlways watching..."
+ },
+ {
+  "id": 933,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC04 | ",
+  "en": "With all of these Uay Chivos suddenly visiting,\\nour little swamp town sure has become a lot more... crowded.\\pIt doesn't smell too good."
+ },
+ {
+  "id": 934,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC01b | ",
+  "en": "It seems the Uay Chivos are going to be here for a while.\\pWell, guess we should make the best of it.\\nShould I cook something? What do they like to eat...?"
+ },
+ {
+  "id": 935,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC02b | ",
+  "en": "Oh, Mister! You're back from the {RGBA(0,255,0,255)}Jade Temple{/RGBA}!\\p *Gasp!* Does that mean you met the {WAVEY}HUUUGE-NORMOUS,\\n real SCARY giant skeleton??{/WAVEY}\\pWoooow! Was he nice?? I wanna meet him!!"
+ },
+ {
+  "id": 936,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC03b | ",
+  "en": "Hey... Do you think they would let\\na human be a member of the Chicken Illuminati?\\pWhat's the application process like?\\nDo they have some sort of... initiation test?\\p...Asking for a friend."
+ },
+ {
+  "id": 937,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC04b | ",
+  "en": "*Sigh*... I guess the town's just overrun\\nwith magical goat-men now? Permanently?"
+ },
+ {
+  "id": 938,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC01c | ",
+  "en": "What's happening? Are we in danger?\\pShould we hide?"
+ },
+ {
+  "id": 939,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC02c | ",
+  "en": "Mister? I'm scared, what's going on?\\p is the {WAVEY}HUUUGE-NORMOUS, real SCARY\\ngiant skeleton{/WAVEY} in danger too?\\pPlease save him, mister!"
+ },
+ {
+  "id": 940,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC03c | ",
+  "en": "I'm holding onto hope that the Chicken Illuminati\\nwill save us from... whatever this is.\\pYep, any second now, they'll swoop in\\nand clear all of this right up.\\p...Aaaaaaaaany second now."
+ },
+ {
+  "id": 941,
+  "ctx": "MangroveSwamp | Swamptown_HumanNPC04c | ",
+  "en": "*Grumble* I tell ya, ever since all of those Uay Chivos\\nshowed up it's been nothing but problems...\\pIs this all their doing? They'd better\\nclean up this mess! *grumble grumble*"
+ },
+ {
+  "id": 942,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC01 | ",
+  "en": "Wow, we don't see a lot of luchadores around these parts!\\nWelcome to {RGBA(153,204,51,255)}Pantanillo{/RGBA}!"
+ },
+ {
+  "id": 943,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC02 | ",
+  "en": "Don't you just love the small-town\\nfeel of this place?\\pTucked away from the bustling city life...\\nAhh. So peaceful."
+ },
+ {
+  "id": 944,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC03 | ",
+  "en": "Well, aren't you a strange sight! A LIVING luchador\\nin the Dead World? You don't see that everyday!"
+ },
+ {
+  "id": 945,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC04 | ",
+  "en": "Why did the skeleton want a friend?\\pShe was feeling {WAVEY}bonely{/WAVEY}! Hah hah!\\n*sniff* ... I'm so bonely..."
+ },
+ {
+  "id": 946,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC05 | ",
+  "en": "Huh? A secret magical chicken society rules\\nthe Mexiverse from the shadows...?\\pWhat's next, killer piñatas?"
+ },
+ {
+  "id": 947,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC06 | ",
+  "en": "Don't go near the {RGBA(0,255,0,255)}Jade Temple{/RGBA}!\\pI hear a GARGANTUAN skeleton lives there.\\nIt's VERY scary."
+ },
+ {
+  "id": 948,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC01b | ",
+  "en": "Back again, Luchador?\\nYou sure seem to visit here often."
+ },
+ {
+  "id": 949,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC02b | ",
+  "en": "The weather has been so lovely lately.\\nHopefully it stays that way for a while!"
+ },
+ {
+  "id": 950,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC03b | ",
+  "en": "How's it going, Non-Skeleton Luchador?\\nDo anything exciting lately?"
+ },
+ {
+  "id": 951,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC04b | ",
+  "en": "How does an Italian skeleton greet you?\\p{WAVEY}Bone{/WAVEY}-giorno! Hoh hoh!"
+ },
+ {
+  "id": 952,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC05b | ",
+  "en": "Huh? You caught a glimpse of the Chicken Illuminati...?\\nAND a killer piñata???\\pWhat's next, the collapse of the Mexiverse?"
+ },
+ {
+  "id": 953,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC06b | ",
+  "en": "Did you meet the Jade Skeleton at the temple?\\pYeah, I was just messing with you before.\\nHe's actually a pretty nice guy.\\pWe hang out sometimes...\\nI'm going over there for board games later!\\nI think we’re going to play 'Skeletons of Catan'."
+ },
+ {
+  "id": 954,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC01c | ",
+  "en": "Luchador, what are you doing here?\\pIt's dangerous! Go home and hide!\\pOh, your home isn't in this timeline?\\nEesh, awkward..."
+ },
+ {
+  "id": 955,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC02c | ",
+  "en": "Oh, no. No, no. This won't do.\\pI have laundry to hang today.\\nGo away, clouds! Go! Shoo!"
+ },
+ {
+  "id": 956,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC03c | ",
+  "en": "These big blobs of darkness...\\pAre they dangerous to us?\\nI mean, we're already dead, sooo..."
+ },
+ {
+  "id": 957,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC04c | ",
+  "en": "I'd make a joke, but I'm a bit too frightened...\\nWhat are these big scary splotches in the sky?"
+ },
+ {
+  "id": 958,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC05c | ",
+  "en": "So I guess it is the apocalypse...\\p...\\p{SHAKY}PLEASE SAVE US!!!{/shaky}"
+ },
+ {
+  "id": 959,
+  "ctx": "MangroveSwamp | Swamptown_SkelNPC06c | ",
+  "en": "Do you think Jade Skeleton is safe? I'm really worried about him...\\pHe's not exactly quick on his feet..."
+ },
+ {
+  "id": 960,
+  "ctx": "MangroveSwamp | Chamoya_ConveyorActive01 | ",
+  "en": "Oh hi again! Come in, come in.\\nHere for some extracurricular cardio?\\pWell let's see you do a 4k on this ole treadmill!\\pWhat's that look?\\nYou want a reward?\\pFitness is its own reward!\\p...\\pAlright, alright,\\nI'll throw in some gold for ya.\\pNow show me what you got, young man!"
+ },
+ {
+  "id": 961,
+  "ctx": "MangroveSwamp | Chamoya_ConveyorActive02 | ",
+  "en": "You did it!!\\pNow that's what you GET\\nwhen you work up a SWEAT!"
+ },
+ {
+  "id": 962,
+  "ctx": "MangroveSwamp | Chamoya_ConveyorPassive01 | ",
+  "en": "Hmm... Your form needs some work, sweetheart."
+ },
+ {
+  "id": 963,
+  "ctx": "MangroveSwamp | Chamoya_ConveyorPassive02 | ",
+  "en": "Now {WAVEY}that's{/WAVEY} more like it!\\nWork those quads, Luchador!"
+ },
+ {
+  "id": 964,
+  "ctx": "MangroveSwamp | Chamoya_ConveyorPassive03 | ",
+  "en": "Just a little farther! C'mon now!\\n{SHAKY}Heel! Toe!\\nHeel! Toe!{/SHAKY}"
+ },
+ {
+  "id": 965,
+  "ctx": "MangroveSwamp | Chamoya_ConveyorPassive04 | ",
+  "en": "Hey! That's cheating!"
+ },
+ {
+  "id": 966,
+  "ctx": "MangroveSwamp | Coscorrona_QuestStart | ",
+  "en": "Ugh, my kid sister got herself\\ntrapped in the crawlspace again!\\pHey! You're pretty puny.\\p Think you could squeeze in\\nthere and get her out?"
+ },
+ {
+  "id": 967,
+  "ctx": "MangroveSwamp | Coscorrona_QuestFinish | ",
+  "en": "Hey sis, come down here!\\nI've got a few more moves to show you."
+ },
+ {
+  "id": 968,
+  "ctx": "MangroveSwamp | CoscorronaSis_1 | ",
+  "en": "You must be here to save me!"
+ }
+]

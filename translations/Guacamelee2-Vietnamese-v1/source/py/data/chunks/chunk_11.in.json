@@ -1,0 +1,292 @@
+[
+ {
+  "id": 697,
+  "ctx": "Telenovela | AgaveBad_SkelLupita02 | ",
+  "en": "Juan, honey, look! It's you!"
+ },
+ {
+  "id": 698,
+  "ctx": "Telenovela | AgaveBad_SkelLupita03 | ",
+  "en": "I... this is so surreal, I had forgotten what a\\nliving person looks like! You've grown... OLDER."
+ },
+ {
+  "id": 699,
+  "ctx": "Telenovela | AgaveBad_SkelLupita04 | ",
+  "en": "Look, Cielito, {WAVEY}aging{/WAVEY}, life's most\\nunderappreciated gift. How wonderful!"
+ },
+ {
+  "id": 700,
+  "ctx": "Telenovela | AgaveBad_SkelLupita05 | ",
+  "en": "Hi Lupita, hey Juan! My old buddies!\\nLook at this dynamic duo. Brings back old memories."
+ },
+ {
+  "id": 701,
+  "ctx": "Telenovela | AgaveBad_SkelLupita06 | ",
+  "en": "Hi, Tostada! You haven't visited us\\nin a while! Welcome back.\\pI hope the evil skeletons outside didn't\\ngive you too much trouble!"
+ },
+ {
+  "id": 702,
+  "ctx": "Telenovela | AgaveBad_SkelLupita07 | ",
+  "en": "What do you think of our home, Juan?\\nWhen I was alive I thought we might have\\na busy life here wrangling kids..."
+ },
+ {
+  "id": 703,
+  "ctx": "Telenovela | AgaveBad_SkelLupita08 | ",
+  "en": "But it's been nice this way too. Right Honey?"
+ },
+ {
+  "id": 704,
+  "ctx": "Telenovela | AgaveBad_SkelLupita08b | ",
+  "en": "But tell me about you! Do YOU have a family?\\pLet me bring out some snacks,\\nI wanna hear more about your kids!"
+ },
+ {
+  "id": 705,
+  "ctx": "Telenovela | //AgaveBad_SkelLupita09 | ",
+  "en": "We got married in that timeline too!?\\nCan't say I'm shocked."
+ },
+ {
+  "id": 706,
+  "ctx": "Telenovela | //AgaveBad_SkelLupita09b | ",
+  "en": "Let me bring out some snacks.\\nI wanna hear more about your kids!"
+ },
+ {
+  "id": 707,
+  "ctx": "Telenovela | AgaveBad_SkelLupita10 | ",
+  "en": "I'm sure they're alright, Juan. They sound very sweet.\\nAnd your Lupita loves you very much, I can tell."
+ },
+ {
+  "id": 708,
+  "ctx": "Telenovela | AgaveBad_SkelLupita11 | ",
+  "en": "One more limonade?\\nWhat about another mezcalito?"
+ },
+ {
+  "id": 709,
+  "ctx": "Telenovela | AgaveBad_SkelLupita12 | ",
+  "en": "Thanks for all your hospitality, Lupita,\\nbut we should really get going."
+ },
+ {
+  "id": 710,
+  "ctx": "Telenovela | AgaveBad_SkelLupita13 | ",
+  "en": "Oh right, the {wavey}End of the Mexiverse{/wavey} and all... haha.\\pWell, thanks for the visit!\\pJuan, if you're anything like MY Juan... and you ARE...\\ndon't dwell on all of this drama once it's over, okay?\\pTake stock of everything you have waiting\\nfor you at home... It sounds pretty special."
+ },
+ {
+  "id": 711,
+  "ctx": "Telenovela | AgaveBad_SkelLupita14 | ",
+  "en": "And Tostada: After you save the world, come back\\nfor dinner. I'll make tamales!"
+ },
+ {
+  "id": 712,
+  "ctx": "Telenovela | AgaveBad_SkelLupita15 | ",
+  "en": "My favorite! See you then, girl!"
+ },
+ {
+  "id": 713,
+  "ctx": "Telenovela | AgaveBad_SkelLupita_After | ",
+  "en": "It was really amazing to see you alive again Juan.\\nDon't give up, alright? I know you can do this.\\pGive the kids a big hug for me.\\nAnd if you ever get a chance,\\ncome back and visit us with {wavey}YOUR{/wavey} Lupita.\\pWe could go on a double date!"
+ },
+ {
+  "id": 714,
+  "ctx": "Telenovela | JuanReturn_01 | ",
+  "en": "Mamá, I don't think the\\nblack stuff is slowing down..."
+ },
+ {
+  "id": 715,
+  "ctx": "Telenovela | JuanReturn_02 | ",
+  "en": "Juanito, stop staring at it!"
+ },
+ {
+  "id": 716,
+  "ctx": "Telenovela | JuanReturn_03 | ",
+  "en": "Maybe if I carry the 2...\\n1... 9..."
+ },
+ {
+  "id": 717,
+  "ctx": "Telenovela | JuanReturn_03b | ",
+  "en": "YES! I GOT IT!"
+ },
+ {
+  "id": 718,
+  "ctx": "Telenovela | JuanReturn_04 | ",
+  "en": "What was that!?"
+ },
+ {
+  "id": 719,
+  "ctx": "Telenovela | JuanReturn_05d | ",
+  "en": "Papá!!"
+ },
+ {
+  "id": 720,
+  "ctx": "Telenovela | JuanReturn_06 | ",
+  "en": "Juan, I'm so relieved to see you!!\\pWe weren't sure what had happened...\\nThe voids have almost eaten the house!"
+ },
+ {
+  "id": 721,
+  "ctx": "Telenovela | JuanReturn_06b | ",
+  "en": "...You have to go back and stop this!"
+ },
+ {
+  "id": 722,
+  "ctx": "Telenovela | JuanReturn_07 | ",
+  "en": "I think Uay Chivo was making use of {shaky}instability{/shaky}\\nbetween timelines to create portals.\\nI’ve been trying to figure it out...\\pThis might be the right equation...\\nI'll just give this a try...\\p{wavey}...ABRA-CA-CABRA!?{/wavey}"
+ },
+ {
+  "id": 723,
+  "ctx": "Telenovela | JuanReturn_08 | ",
+  "en": "YES!! I-"
+ },
+ {
+  "id": 724,
+  "ctx": "Telenovela | JuanReturn_09 | ",
+  "en": "Oh no... It shrunk!"
+ },
+ {
+  "id": 725,
+  "ctx": "Telenovela | JuanReturn_10 | ",
+  "en": "Oh, I don't like that."
+ },
+ {
+  "id": 726,
+  "ctx": "Telenovela | JuanReturn_10b | ",
+  "en": "COOL!!"
+ },
+ {
+  "id": 727,
+  "ctx": "Telenovela | JuanReturn_11 | FIGS+PT+RU using outdated text, but it's acceptable",
+  "en": "I'm sorry that the fate of the world is on your\\nshoulders again, cielito... but I know you can do this."
+ },
+ {
+  "id": 728,
+  "ctx": "Telenovela | JuanReturn_12 | ",
+  "en": "We love you very much..."
+ },
+ {
+  "id": 729,
+  "ctx": "Telenovela | JuanReturn_13 | ",
+  "en": "So... come home soon, okay?\\nWe'll be here waiting for you."
+ },
+ {
+  "id": 730,
+  "ctx": "Telenovela | JuanReturn_14 | ",
+  "en": "Well... I GUESS I could get used to that."
+ },
+ {
+  "id": 731,
+  "ctx": "Telenovela | PuebGT_XtabayHouse01 | ",
+  "en": "Well look what the alebrije dragged in.\\nWhat, you don’t visit anymore, Juan?\\pAvocados? No, sorry. I don't have any...\\pFray might have some, up in the church.\\nGood luck tearing one away from him though!"
+ },
+ {
+  "id": 732,
+  "ctx": "Telenovela | PuebGT_XtabayHouse02 | ",
+  "en": "Been a while since you were in my house.\\nRemember wrestling in the basement that one time?"
+ },
+ {
+  "id": 733,
+  "ctx": "Telenovela | PuebGT_XtabayHouse02b | ",
+  "en": "...You were in better shape back then."
+ },
+ {
+  "id": 734,
+  "ctx": "Telenovela | PuebGT_XtabayHouse03 | ",
+  "en": "Say hello to Lupita for me, will you?"
+ },
+ {
+  "id": 735,
+  "ctx": "Telenovela | PuebGT_XtabayHouse01-old | ",
+  "en": "Hi Juan. What brings you here?\\pAvocados? No, sorry. I don't have any.\\nIsn't there a fruit vendor up by the church?"
+ },
+ {
+  "id": 736,
+  "ctx": "Telenovela | PuebGT_XtabayHouse02-old | ",
+  "en": "...You're still here? Don't get too comfortable.\\nI have a hair appointment I have to get to soon.\\pThese glorious locks require\\na lot of maintenance, you know."
+ },
+ {
+  "id": 737,
+  "ctx": "Telenovela | PuebGT_XtabayHouse03-old | ",
+  "en": "Well look what the alebrije dragged in.\\nWhat, you don't visit anymore, Juan?\\pDo I have to date another villain for you\\nto beat up before you'll come say hi, or what?\\pAvocados? No, sorry. I don't have any.\\nIsn't there a fruit vendor up by the church?"
+ },
+ {
+  "id": 738,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Begin01 | ",
+  "en": "Well, well. Didn't think I'd \\nsee you again this soon, pally."
+ },
+ {
+  "id": 739,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Begin02 | ",
+  "en": "The name's Houlihen. Clucks Houlihen. \\nThis is my secret room."
+ },
+ {
+  "id": 740,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Begin03 | ",
+  "en": "There's a big score at the other end \\nof this johnny... if you're the \\nkind of guy who doesn't mind dirty jobs."
+ },
+ {
+  "id": 741,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Begin04 | ",
+  "en": "Since I owe you one, why don't \\nyou grab the stash and we'll call it even?"
+ },
+ {
+  "id": 742,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Extra01 | ",
+  "en": "What'd I tell you? \\nClucks don't forget a favor."
+ },
+ {
+  "id": 743,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Extra02 | ",
+  "en": "Don't worry, pally. \\nI won't let slip that you went \\nthrough there."
+ },
+ {
+  "id": 744,
+  "ctx": "Telenovela | Quest_ChickenPlumbing_Extra03 | ",
+  "en": "We'll keep it between us, okay?"
+ },
+ {
+  "id": 745,
+  "ctx": "Telenovela | Quest_WitchHouse_Woman01 | ",
+  "en": "My poor baby ran into this... \\nthis {SHAKY}witch's house!!{/SHAKY} \\pI'd go in and get her, but... \\n{SHAKY}I'm too scared!!{/SHAKY}"
+ },
+ {
+  "id": 746,
+  "ctx": "Telenovela | Quest_WitchHouse_Woman02 | ",
+  "en": "Please, sir! {SHAKY}Find my baby!{/SHAKY}"
+ },
+ {
+  "id": 747,
+  "ctx": "Telenovela | Quest_WitchHouse_Kid01 | ",
+  "en": "Did my mother send you?\\nShe's so overprotective..."
+ },
+ {
+  "id": 748,
+  "ctx": "Telenovela | Quest_WitchHouse_Kid02 | ",
+  "en": "I just come here to take a break!"
+ },
+ {
+  "id": 749,
+  "ctx": "Telenovela | Quest_WitchHouse_Kid03 | ",
+  "en": "What else can happen to me? {wavey}I'm already dead!!{/wavey}"
+ },
+ {
+  "id": 750,
+  "ctx": "Telenovela | Quest_WitchHouse_Kid04 | ",
+  "en": "I guess I'll come out, it's not\\nlike I can hide for eternity."
+ },
+ {
+  "id": 751,
+  "ctx": "Telenovela | Quest_WitchHouse_KidPushBack1 | ",
+  "en": "Hi! Did my mom send you?"
+ },
+ {
+  "id": 752,
+  "ctx": "Telenovela | Quest_WitchHouse_KidPushBack2 | ",
+  "en": "Lead the way, mister lucha!"
+ },
+ {
+  "id": 753,
+  "ctx": "Telenovela | Quest_WitchHouse_Woman03 | ",
+  "en": "My child! {SHAKY}Are you okay?{/shaky}\\nYou had me so worried!"
+ },
+ {
+  "id": 754,
+  "ctx": "Telenovela | Quest_WitchHouse_Kid05 | ",
+  "en": "Yes mamá, I'm fine.\\nIt's nice in there!"
+ }
+]

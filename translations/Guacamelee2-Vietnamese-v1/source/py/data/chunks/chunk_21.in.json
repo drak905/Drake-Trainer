@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1243,
+  "ctx": "Villachula | VillachulaNPCDead-Void00 | ",
+  "en": "I always try and party like there's no tomorrow,\\nbut it’s harder to have the motivation when it’s true..."
+ },
+ {
+  "id": 1244,
+  "ctx": "Villachula | VillachulaNPCDead-Void01 | ",
+  "en": "Ahh... Shame about the weather...\\pWe were going to throw another fiesta tonight,\\nbut due to those dark clouds in the sky, we've cancelled it."
+ },
+ {
+  "id": 1245,
+  "ctx": "Villachula | VillachulaNPCDead-Void02 | ",
+  "en": "We cancelled tonight's party... Too bad.\\pI was looking forward to wilin' out with everyone."
+ },
+ {
+  "id": 1246,
+  "ctx": "Villachula | VillachulaNPCDead-Void03 | ",
+  "en": "Ugh! The weather is HORRID today!\\nThese gross clouds are really cramping my style."
+ },
+ {
+  "id": 1247,
+  "ctx": "Villachula | VillachulaNPCDead-Void04 | ",
+  "en": "I hope X'tabay has taken notice of the darkness closing in.\\nI'm not sure if us dead folk are going to be affected...\\pBut X'tabay is very much alive.\\nShe's definitely in danger."
+ },
+ {
+  "id": 1248,
+  "ctx": "Villachula | VillachulaNPCDead-Void05 | ",
+  "en": "Good thing we still have Honest Dead's around\\nin case we need extra supplies or shelter, right?"
+ },
+ {
+  "id": 1249,
+  "ctx": "Villachula | VillachulaNPCDead-Void06 | ",
+  "en": "This looming darkness gives me the heebie-jeebies.\\pI should probably see a doctor about that."
+ },
+ {
+  "id": 1250,
+  "ctx": "Villachula | VillachulaNPCDead-Void07a | ",
+  "en": "I was hosting some visitors in town yesterday,\\nwhen they started getting weird on me.\\p\"\"These violent cockfights have violent hens,\"\" said one. Then another\\ntold me to go \"\"rest in some cheap and seamless lumber.\"\"\\pWhen I looked confused, they just rode off\\nand told me they were off to find the maíz.\\nWe don’t even grow any!"
+ },
+ {
+  "id": 1251,
+  "ctx": "Villachula | VillachulaNPCDead-Void07b | ",
+  "en": "Bleep bloop bleep."
+ },
+ {
+  "id": 1252,
+  "ctx": "Villachula | VillachulaNPCDead-Void08 | ",
+  "en": "Dude, I'm really digging these...\\nominous, dark splotches of death.\\pCould be the inspiration for my next painting.\\nI'll call it... \"\"Existential Dread, Part 17\"\"."
+ },
+ {
+  "id": 1253,
+  "ctx": "Villachula | VillachulaNPCDead-Void09 | ",
+  "en": "This talk of the looming apocalypse\\nhas me feeling pretty nervous.\\pBut then I just think of sweet, skeletal puppies\\nand everything is right in the world again."
+ },
+ {
+  "id": 1254,
+  "ctx": "Villachula | VillachulaNPCDead-Void10 | ",
+  "en": "It's one of life's great mysteries, isn't it?\\nWhy ARE we here?\\pWe live simple lives of quiet desperation,\\non this pale azul dot. A mote of dust\\nsuspended in a sunbeam."
+ },
+ {
+  "id": 1255,
+  "ctx": "Villachula | VillachulaNPCDead-Void11 | ",
+  "en": "Usually, I have a lovely view\\nof {RGBA(0,204,102,255)}Los Manglares{/RGBA} from here...\\pBut it’s a lot less scenic since\\nthe growing void showed up..."
+ },
+ {
+  "id": 1256,
+  "ctx": "Villachula | VillachulaNPCDead-Void12 | ",
+  "en": "Y'know, I’m honestly not scared.\\pI’ve lived a good life, and an even better death.\\pI'm gonna head home, brew a warm cup\\nof te de tila, and do a crossword puzzle.\\nI can't think of anything more peaceful."
+ },
+ {
+  "id": 1257,
+  "ctx": "Villachula | VillachulaNPCDead-Void13 | ",
+  "en": "Mister, are the scary clouds\\ngonna hurt my flower bush?\\pMaybe if I put a blanket over them,\\nthey'll be safe?"
+ },
+ {
+  "id": 1258,
+  "ctx": "Villachula | VillachulaNPCDead-Void14 | ",
+  "en": "I'm thinking it might be wise to\\nstay inside until these black clouds blow over.\\pNow if only I could find my keys..."
+ },
+ {
+  "id": 1259,
+  "ctx": "Villachula | VillachulaJaguarIntro-00 | ",
+  "en": "...So, the rumors were true..."
+ },
+ {
+  "id": 1260,
+  "ctx": "Villachula | VillachulaJaguarIntro-01 | ",
+  "en": "{WAVEY}Juan the Luchador{/WAVEY} has returned from the dead!\\pOnly THIS time, fate finds us\\non the {shaky}same side{/shaky}, old rival."
+ },
+ {
+  "id": 1261,
+  "ctx": "Villachula | VillachulaJaguarIntro-02 | ",
+  "en": "You've done well so far, Juan!\\n...I see you brought the {RGBA(0,255,0,255)}Jade Relic{/rgba}."
+ },
+ {
+  "id": 1262,
+  "ctx": "Villachula | VillachulaJaguarIntro-02b | ",
+  "en": "...But we can't celebrate yet.\\nWe're facing a very dangerous man:\\n{WAVEY}Salvador{/WAVEY}, whose eyes burn like {SHAKY}fire{/SHAKY}...\\pIn this timeline, after Calaca killed you, Salvador defeated HIM.\\pSalvador's technique was impeccable...\\p...But he is no hero.\\nDarkness is overtaking him.\\pThe Council of Chivos and I are trying to stop him.\\nSalvador is probably looking for the {RGBA(186,65,255,255)}Obsidian Relic{/rgba} as we speak.\\pGo to the {RGBA(186,65,255,255)}Obsidian Temple{/RGBA}, through the {RGBA(255,0,128,255)}Badlands{/RGBA} to the west.\\nThe {RGBA(186,65,255,255)}Obsidian Relic{/RGBA} is somewhere inside the temple."
+ },
+ {
+  "id": 1263,
+  "ctx": "Villachula | VillachulaJaguarIntro-04 | ",
+  "en": "Kk, got it."
+ },
+ {
+  "id": 1264,
+  "ctx": "Villachula | VillachulaJaguarIntro-04-alt | ",
+  "en": "Got it. Now let's go find it!"
+ },
+ {
+  "id": 1265,
+  "ctx": "Villachula | VillachulaJaguarIntro-05 | ",
+  "en": "Good luck Juan... and thank you\\nfor delivering the {RGBA(0,255,0,255)}Jade Relic{/rgba}!\\nI promise to keep it safe here."
+ },
+ {
+  "id": 1266,
+  "ctx": "Villachula | VillachulaJaguarAfter-00 | ",
+  "en": "Hurry Juan! You must now seek out the {RGBA(186,65,255,255)}Obsidian Relic{/RGBA}.\\nI'll keep the {RGBA(0,255,0,255)}Jade Relic{/rgba} safe here."
+ },
+ {
+  "id": 1267,
+  "ctx": "Villachula | VillachulaJaguarAfter-01 | ",
+  "en": "Oh, my legs?\\pI had an unfortunate skiing accident in the Sierra Morena.\\nOtherwise I'd be fighting by your side, mi amigo."
+ },
+ {
+  "id": 1268,
+  "ctx": "Villachula | VillachulaJaguarBetrayal01 | ",
+  "en": "I hope we're not too late..."
+ },
+ {
+  "id": 1269,
+  "ctx": "Villachula | VillachulaJaguarBetrayal02 | ",
+  "en": "What.                          \\pWhat. The.                 \\pWhat. The. Infierno."
+ },
+ {
+  "id": 1270,
+  "ctx": "Villachula | VillachulaJaguarBetrayal03 | ",
+  "en": "The last {RGBA(0,255,0,255)}Relic{/rgba}, as promised,\\nLord Salvador."
+ },
+ {
+  "id": 1271,
+  "ctx": "Villachula | VillachulaJaguarBetrayal03b | ",
+  "en": "In all its beauty"
+ },
+ {
+  "id": 1272,
+  "ctx": "Villachula | VillachulaJaguarBetrayal04 | ",
+  "en": "Evil wins once more!"
+ },
+ {
+  "id": 1273,
+  "ctx": "Villachula | VillachulaJaguarBetrayal05 | ",
+  "en": "{shaky}QUIET!!!{/shaky}\\nNo one talk over my monologue!"
+ },
+ {
+  "id": 1274,
+  "ctx": "Villachula | VillachulaJaguarBetrayal06 | ",
+  "en": "Finally the gate to {RGBA(255,255,255,255)}El Otromundo{/RGBA} will open!"
+ },
+ {
+  "id": 1275,
+  "ctx": "Villachula | VillachulaJaguarBetrayal09 | ",
+  "en": "...Sunglasses."
+ },
+ {
+  "id": 1276,
+  "ctx": "Villachula | VillachulaJaguarBetrayal10 | ",
+  "en": "¿¿¿Que???"
+ },
+ {
+  "id": 1277,
+  "ctx": "Villachula | VillachulaJaguarBetrayal11 | ",
+  "en": "Initiating merging of the relics sequence!"
+ },
+ {
+  "id": 1278,
+  "ctx": "Villachula | Villachula_ChickenBumperTut | ",
+  "en": "Pollo Shot into Bumpers \\nto bounce off them!"
+ },
+ {
+  "id": 1279,
+  "ctx": "Villachula | VillachulaChickenShotTutorial | ",
+  "en": "As Chicken:\\nPress {LSTICKDIAGUP}+{B} or {LSTICKDIAGDOWN}+{B}\\nto Pollo Shot up or down!"
+ },
+ {
+  "id": 1280,
+  "ctx": "Villachula | VillachulaChickenDiveTutorial | ",
+  "en": "As Chicken:\\nPress {LSTICKDIAGDOWN}+{B} in the air\\nto Pollo Shot downwards!"
+ },
+ {
+  "id": 1281,
+  "ctx": "Villachula | UnlockChickenEgg1 | ",
+  "en": "Congratulations! \\nNow you can press {B} to lay an egg!"
+ },
+ {
+  "id": 1282,
+  "ctx": "Villachula | UnlockChickenEgg2 | ",
+  "en": "...what? No, the egg doesn't explode. \\nNo, you certainly can't throw it."
+ },
+ {
+  "id": 1283,
+  "ctx": "Villachula | UnlockChickenEgg3 | ",
+  "en": " \"\"What is it for?\"\" \\nWhat kind of questions are these? \\nIt's an egg!"
+ },
+ {
+  "id": 1284,
+  "ctx": "Villachula | UnlockChickenEgg4 | ",
+  "en": "If the miracle of birth isn't enough to \\nimpress you, you can just go. \\nThe exit is behind me."
+ },
+ {
+  "id": 1285,
+  "ctx": "Villachula | DeadShows_NPC0_Phase0 | ",
+  "en": "Hello, Luchador. {SHAKY}*cough*{/SHAKY} \\nDid you come to watch old Panchito perform? \\pSadly... I am not long for this world. \\nAnd worst of all, I am without my guitar...\\pI let Maria at El Pollo Gordo \\nborrow my guitar, but she hasn't returned it... \\pWhat will be the point of the next life if I {SHAKY}*cough*{/SHAKY} \\ncannot take the joy of music with me? \\pPlease, Luchador... \\ncan you see if she still has it?"
+ },
+ {
+  "id": 1286,
+  "ctx": "Villachula | DeadShows_NPC0_Phase1 | ",
+  "en": "I let Maria at El Pollo Gordo borrow my \\nprecious guitar, but she hasn't returned it... \\pPlease, Luchador... {SHAKY}*cough*{/SHAKY}\\ncan you see if she still has it?"
+ },
+ {
+  "id": 1287,
+  "ctx": "Villachula | DeadShows_NPC0_Phase2 | ",
+  "en": "Maria lent my guitar to Gabriela, did she...? \\nBut {SHAKY}*cough*{/SHAKY} Gabriela passed away last year... \\pI hope you can find my guitar... I don't wish to \\nwait until the next life to ask Gabriela what became of it..."
+ },
+ {
+  "id": 1288,
+  "ctx": "Villachula | DeadShows_NPC0_Phase3 | ",
+  "en": "Ah, my guitar was given to young Arturo? \\nA {SHAKY}*cough*{/SHAKY} {SHAKY}*cough*{/SHAKY} good-hearted lad... \\pHe likes to hang around the fountain. Perhaps \\nyou can find him there and get my guitar back...?"
+ }
+]

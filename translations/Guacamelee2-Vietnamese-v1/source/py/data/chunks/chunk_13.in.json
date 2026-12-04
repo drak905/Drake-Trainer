@@ -1,0 +1,262 @@
+[
+ {
+  "id": 814,
+  "ctx": "MangroveSwamp | UayChivoHook01 | ",
+  "en": "Oh wait, {WAVEY}POWER{/WAVEY}. That makes way more sense."
+ },
+ {
+  "id": 815,
+  "ctx": "MangroveSwamp | UayChivoHook02 | ",
+  "en": "Eagle something or other, for you to LEAP!\\nLike a frog or...\\pOh I got it... soar like an eagle, cool.\\nEagle Boost!\\pI love the Eagles."
+ },
+ {
+  "id": 816,
+  "ctx": "MangroveSwamp | TostadaHookAfter01 | ",
+  "en": "Yeah, man... eagles are pretty cool!\\pAnyways, Juan: Now maybe we'll be able to jump\\nhigh enough to reach the {RGBA(0,255,0,255)}Jade Temple{/RGBA} entrance!"
+ },
+ {
+  "id": 817,
+  "ctx": "MangroveSwamp | UayChivoHookAfter | ",
+  "en": "Whooooaaa, I saw you fly {wavey}sooo{/wavey} high!\\nYeah man, keep flying like an eagle!"
+ },
+ {
+  "id": 818,
+  "ctx": "MangroveSwamp | UayChivoUppercut_TEMP | ",
+  "en": "<Uppercut Unlocked!>\\n<Use {DPADUP} + {B} to Uppercut>"
+ },
+ {
+  "id": 819,
+  "ctx": "MangroveSwamp | UayChivoUppercut00 | ",
+  "en": "Juan! Tostada!\\pFinally! Dios mío, my butt was getting numb from hiding in that position!"
+ },
+ {
+  "id": 820,
+  "ctx": "MangroveSwamp | UayChivoUppercut01 | ",
+  "en": "You're really looking like a proper luchador now, Juan...\\nbut flashy garb means NOTHING without the fundamentals.\\pYou'll need to get reacquainted with the proper\\nmoves if you're going to face Salvador.\\pIn case you forgot, Choozo Statues hold the\\nsecrets of the ancient luchador techniques.\\pThe one you just RUDELY destroyed contained\\nthe legendary Rooster Uppercut.\\pRooster Uppercut breaks red blocks\\nand can be performed in the air...\\p...But if you use it too much, you'll tire\\nyourself out for a while. That’s what you get for\\n neglecting your training, man!"
+ },
+ {
+  "id": 821,
+  "ctx": "MangroveSwamp | UayChivoUppercut_After | ",
+  "en": "Go get 'em Juan.\\nUse {DPADUP} + {B} to perform the Rooster Uppercut.\\pI'll meet you in {RGBA(153,204,51,255)}Pantanillo{/RGBA}."
+ },
+ {
+  "id": 822,
+  "ctx": "MangroveSwamp | CouncilIntro01_01a | ",
+  "en": "Oh, thank goodness! It's so nice to finally see someBODY!"
+ },
+ {
+  "id": 823,
+  "ctx": "MangroveSwamp | CouncilIntro01_01b | ",
+  "en": "This portal here will lead you to the Living World.\\nGo ahead and jump right in when you're ready, the Council is waiting."
+ },
+ {
+  "id": 824,
+  "ctx": "MangroveSwamp | CouncilIntro01_02 | ",
+  "en": "Welcome back, Luchador! How's\\nyour hunt for the relics going?"
+ },
+ {
+  "id": 825,
+  "ctx": "MangroveSwamp | CouncilIntro01_03 | ",
+  "en": "Welcome back. *sigh*\\nBoy, things are looking scary..."
+ },
+ {
+  "id": 826,
+  "ctx": "MangroveSwamp | CouncilIntro00_1 | ",
+  "en": "*Chatter chatter*"
+ },
+ {
+  "id": 827,
+  "ctx": "MangroveSwamp | CouncilIntro00_2 | ",
+  "en": "*Murmur murmur*"
+ },
+ {
+  "id": 828,
+  "ctx": "MangroveSwamp | CouncilIntro00_3 | ",
+  "en": "*Jibber jabber*"
+ },
+ {
+  "id": 829,
+  "ctx": "MangroveSwamp | CouncilIntro00_4 | ",
+  "en": "*Babble babble*"
+ },
+ {
+  "id": 830,
+  "ctx": "MangroveSwamp | CouncilIntro00_5 | ",
+  "en": "*Yakkity Yak*"
+ },
+ {
+  "id": 831,
+  "ctx": "MangroveSwamp | CouncilIntro02_1 | ",
+  "en": "Juan!"
+ },
+ {
+  "id": 832,
+  "ctx": "MangroveSwamp | CouncilIntro02_2 | ",
+  "en": "Yo, Juan!"
+ },
+ {
+  "id": 833,
+  "ctx": "MangroveSwamp | CouncilIntro02_3 | ",
+  "en": "Mask Guardian Tostada!?"
+ },
+ {
+  "id": 834,
+  "ctx": "MangroveSwamp | CouncilIntro02_4 | ",
+  "en": "Welcome, Juan!"
+ },
+ {
+  "id": 835,
+  "ctx": "MangroveSwamp | CouncilIntro02_5 | ",
+  "en": "Yeah!! It's Juan!"
+ },
+ {
+  "id": 836,
+  "ctx": "MangroveSwamp | CouncilIntro03 | ",
+  "en": "Tostada, you made it, and WITH THE LUCHADOR!!\\n{SHAKY}AMAZING!!{/SHAKY}\\pJuan, we are the Council of Uay Chivos.\\nWelcome to our secret hideout.\\pWe think Salvador may be after the {RGBA(30,255,30,255)}Sacred Guacamole{/RGBA}.\\nLet me explain what that is...\\pLights please."
+ },
+ {
+  "id": 837,
+  "ctx": "MangroveSwamp | CouncilIntro03b | ",
+  "en": "We think that Salvador wants to {SHAKY}EAT{/SHAKY} the {RGBA(30,255,30,255)}Sacred Guacamole{/RGBA},\\nbecause he {WAVEY}believes{/WAVEY} it will give him godly powers and cure his sickness...\\pBut if he gets ahold of all the relics,\\nit will make the voids EVEN WORSE!\\pThe {RGBA(0,255,0,255)}Jade Relic{/rgba} should be inside the {RGBA(0,255,0,255)}Jade Temple{/RGBA}.\\nJuan... you need to get there before Salvador does!!"
+ },
+ {
+  "id": 838,
+  "ctx": "MangroveSwamp | CouncilNPC01 | ",
+  "en": "Quickly, Juan! To the {RGBA(0,255,0,255)}Jade Temple{/RGBA}!\\nTime is of the essence!\\pYou heard me! Scoot! Skidaddle!"
+ },
+ {
+  "id": 839,
+  "ctx": "MangroveSwamp | CouncilNPC02 | ",
+  "en": "Mmmm... {WAVEY}{RGBA(30,255,30,255)}Sacred Guacamole{/RGBA}{/WAVEY}!"
+ },
+ {
+  "id": 840,
+  "ctx": "MangroveSwamp | CouncilNPC04 | ",
+  "en": "Careful Juan. There are a lot of skeletons in the {RGBA(0,255,0,255)}Jade Temple{/RGBA}."
+ },
+ {
+  "id": 841,
+  "ctx": "MangroveSwamp | CouncilNPC06 | ",
+  "en": "That Mask Guardian Tostada sure is fearsome.\\pShe's got legs for days! Those POWERFUL KICKS!\\nI bet she could boot a piñata TO THE MOON!"
+ },
+ {
+  "id": 842,
+  "ctx": "MangroveSwamp | CouncilNPC08 | ",
+  "en": "Salvador the Snake is real scary. *shudder*\\nJust thinking about him rustles my jimmies..."
+ },
+ {
+  "id": 843,
+  "ctx": "MangroveSwamp | //CouncilNPC00 | ",
+  "en": "Mmm. I sure could use some\\ninfinite guacamole right now."
+ },
+ {
+  "id": 844,
+  "ctx": "MangroveSwamp | //CouncilNPC03 | ",
+  "en": "Onward, Luchador! Make haste, and godspeed!"
+ },
+ {
+  "id": 845,
+  "ctx": "MangroveSwamp | //CouncilNPC05 | ",
+  "en": "Man... of COURSE my old on-again,\\noff-again flame is behind this...\\p*Sigh* Oh, Uay Pek...\\nwhy did it have to be this way?"
+ },
+ {
+  "id": 846,
+  "ctx": "MangroveSwamp | //CouncilNPC07 | ",
+  "en": "Why haven't you left yet?\\nGet a move on, Luchador!"
+ },
+ {
+  "id": 847,
+  "ctx": "MangroveSwamp | //CouncilNPC09 | ",
+  "en": "So Salvador thinks that the\\n{RGBA(30,255,30,255)}Sacred Guacamole{/RGBA}\\nis gonna cure his sickness?\\pWah hah hah! What a dingus!"
+ },
+ {
+  "id": 848,
+  "ctx": "MangroveSwamp | CouncilNPC01b | ",
+  "en": "The {WAVEY}Timeline With All of the Statues{/WAVEY}?\\nThat Uay Chivo always boasts about how big his collection is."
+ },
+ {
+  "id": 849,
+  "ctx": "MangroveSwamp | CouncilNPC02b | ",
+  "en": "I've been to the {WAVEY}Timeline With All of the Statues{/WAVEY} before.\\nIt contains far more Choozo Statues than I ever imagined."
+ },
+ {
+  "id": 850,
+  "ctx": "MangroveSwamp | CouncilNPC04b | ",
+  "en": "Hurry, Juan!\\nWe're all waiting on you."
+ },
+ {
+  "id": 851,
+  "ctx": "MangroveSwamp | CouncilNPC06b | ",
+  "en": "I could NEVER go to the\\n{WAVEY}Timeline With All of the Statues{/WAVEY}.\\pHe uses this ridiculously strong air freshener,\\nand it always makes my allergies flare up something fierce."
+ },
+ {
+  "id": 852,
+  "ctx": "MangroveSwamp | CouncilNPC08b | ",
+  "en": "Hmm... the Uay Chivo from the Timeline With All of the Statues has\\nthe last Dash-Punch Choozo Statue...\\pMaybe that explains why the Juan from my timeline\\nnever made it out of the Temple of War..."
+ },
+ {
+  "id": 853,
+  "ctx": "MangroveSwamp | //CouncilNPC00b | ",
+  "en": "Too many statues!!\\nTOO MANY STATUES!!!"
+ },
+ {
+  "id": 854,
+  "ctx": "MangroveSwamp | //CouncilNPC03b | ",
+  "en": "Well, I guess you'd better go and\\nget it over with. Good luck, Luchador."
+ },
+ {
+  "id": 855,
+  "ctx": "MangroveSwamp | //CouncilNPC05b | ",
+  "en": "Yeesh... I'd rather stick a 'kick me' sign on Salvador's back\\nthan set foot into the {WAVEY}Timeline With All of the Statues{/WAVEY}..."
+ },
+ {
+  "id": 856,
+  "ctx": "MangroveSwamp | //CouncilNPC07b | ",
+  "en": "Come back safe, Luchador!\\nWe're depending on you."
+ },
+ {
+  "id": 857,
+  "ctx": "MangroveSwamp | //CouncilNPC09b | ",
+  "en": "You're being sent to the\\n{WAVEY}Timeline With All of the Statues{/WAVEY}??\\pWhat MADNESS is this??\\nWHO WILL THINK OF THE LUCHADORES??"
+ },
+ {
+  "id": 858,
+  "ctx": "MangroveSwamp | CouncilNPC01c | ",
+  "en": "Hey, Juan! Good job!\\p...I figured you might\\nlike some appreciation."
+ },
+ {
+  "id": 859,
+  "ctx": "MangroveSwamp | CouncilNPC02c | ",
+  "en": "Nice posture, Luchador!"
+ },
+ {
+  "id": 860,
+  "ctx": "MangroveSwamp | CouncilNPC04c | ",
+  "en": "Why are you loafing around in here, man?\\nYou have a Mexiverse to save!"
+ },
+ {
+  "id": 861,
+  "ctx": "MangroveSwamp | CouncilNPC06c | ",
+  "en": "Whew. I'm feeling sniffly just THINKING about\\nthe dust from the Timeline With All of the Statues.\\pJuan, bring me some tissues\\nnext time you visit?"
+ },
+ {
+  "id": 862,
+  "ctx": "MangroveSwamp | CouncilNPC08c | ",
+  "en": "At least now you have Dash-Punch.\\nWithout his collection, you'd probably be stuck here forever!"
+ },
+ {
+  "id": 863,
+  "ctx": "MangroveSwamp | //CouncilNPC00c | ",
+  "en": "Hey, welcome back, Juan!"
+ },
+ {
+  "id": 864,
+  "ctx": "MangroveSwamp | //CouncilNPC03c | ",
+  "en": "Good to see you back!"
+ },
+ {
+  "id": 865,
+  "ctx": "MangroveSwamp | //CouncilNPC05c | ",
+  "en": "How's progress, Luchador?"
+ }
+]

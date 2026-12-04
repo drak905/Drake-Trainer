@@ -1,0 +1,337 @@
+[
+ {
+  "id": 1036,
+  "ctx": "MangroveSwamp | JaguarX3_ThirdJagIntro6 | ",
+  "en": "Time to say goodbye, Juan."
+ },
+ {
+  "id": 1037,
+  "ctx": "MangroveSwamp | JaguarX3_FightOver1 | ",
+  "en": "I remember...\\n...that punch... the sweet familiar sting..."
+ },
+ {
+  "id": 1038,
+  "ctx": "MangroveSwamp | JaguarX3_FightOver2 | ",
+  "en": "...you win again, Juan.\\nThe fire still burns bright in your soul."
+ },
+ {
+  "id": 1039,
+  "ctx": "MangroveSwamp | JaguarX3_FightOver3 | ",
+  "en": "I've been a coward, and a fool.\\nMaybe... maybe you will be\\nable to defeat Salvador..."
+ },
+ {
+  "id": 1040,
+  "ctx": "MangroveSwamp | JaguarX3_FightOver4 | ",
+  "en": "...maybe there is still\\nhope for my timeline."
+ },
+ {
+  "id": 1041,
+  "ctx": "MangroveSwamp | JaguarX3_FightOver5 | ",
+  "en": "And mine!"
+ },
+ {
+  "id": 1042,
+  "ctx": "MangroveSwamp | JaguarX3_FightOver6 | ",
+  "en": "Good luck, Luchador. You'll need it..."
+ },
+ {
+  "id": 1043,
+  "ctx": "MangroveSwamp | Tiempochtli, the God of Time,\\nloved guacamole\\n | Council Briefing cutscene",
+  "en": "Tiempochtli, the God of Time,\\nloved guacamole above all else"
+ },
+ {
+  "id": 1044,
+  "ctx": "MangroveSwamp | He spent centuries\\nperfecting his recipe\\n | Council Briefing cutscene",
+  "en": "He spent centuries\\nperfecting his recipe"
+ },
+ {
+  "id": 1045,
+  "ctx": "MangroveSwamp | However, sadness overcame him\\nevery time he finished eating | Council Briefing cutscene",
+  "en": "However, sadness overcame him\\nevery time he finished eating a batch"
+ },
+ {
+  "id": 1046,
+  "ctx": "MangroveSwamp | Tiempochtli came up with an idea...\\n\"The Notherverse\"\\n\\n | Council Briefing cutscene",
+  "en": "Tiempochtli came up with an idea...\\n\"El Otromundo\""
+ },
+ {
+  "id": 1047,
+  "ctx": "MangroveSwamp | A place where all the time converged\\n | Council Briefing cutscene",
+  "en": "A place where all of time converged"
+ },
+ {
+  "id": 1048,
+  "ctx": "MangroveSwamp | That way he could eat the Guacamole\\nforever\\n | Council Briefing cutscene",
+  "en": "With guacamole in his past, present, and future,\\nhe'd never run out"
+ },
+ {
+  "id": 1049,
+  "ctx": "MangroveSwamp | Naturally, he was quite protective\\nof his recipe.\\n | Council Briefing cutscene",
+  "en": "Naturally, he was quite protective\\nof his recipe"
+ },
+ {
+  "id": 1050,
+  "ctx": "MangroveSwamp | Mortals were not allowed taste\\nhis Sacred Guacamole\\n | Council Briefing cutscene",
+  "en": "Mortals were not allowed to taste\\nhis Sacred Guacamole"
+ },
+ {
+  "id": 1051,
+  "ctx": "MangroveSwamp | So he hid the Key to the Nothervese\\ninside 3 Magic Relics\\n | Council Briefing cutscene",
+  "en": "So he hid the key to El Otromundo\\ninside three Magic Relics"
+ },
+ {
+  "id": 1052,
+  "ctx": "MangroveSwamp | And then he went to sleep\\n | Council Briefing cutscene",
+  "en": "And then he went to sleep"
+ },
+ {
+  "id": 1053,
+  "ctx": "JadeTemple | JadeTemple_SeeWhereSkullWas01 | ",
+  "en": "I sure hope the Jade Skull didn't just get yanked out of\\nthat huge, skull-shaped hole...\\p...'cause I think we were supposed to find its tooth."
+ },
+ {
+  "id": 1054,
+  "ctx": "JadeTemple | JadeTemple_SeeWhereSkullWas02 | ",
+  "en": "Let's ask these little cuties repairing the structure.\\nLet's ask them with our fists."
+ },
+ {
+  "id": 1055,
+  "ctx": "JadeTemple | JadeTemple_UppercutShieldIntro01 | ",
+  "en": "Uppercut the red shield to break it please."
+ },
+ {
+  "id": 1056,
+  "ctx": "JadeTemple | JadeTemple_DimensionWavesIntro01 | ",
+  "en": "Whoa -- these waves look like windows into another dimension!\\pIs that the {RGBA(112,128,144,255)}{WAVEY}World of the Dead{/WAVEY}{/RGBA} we're seeing!?"
+ },
+ {
+  "id": 1057,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntroNEW_01 | ",
+  "en": "Great job, girls. \\nWe'll keep them busy with those skeletons."
+ },
+ {
+  "id": 1058,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntroNEW_02 | ",
+  "en": "Especially the big one with the \\nunderdeveloped Funny Bone..."
+ },
+ {
+  "id": 1059,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntroNEW_03 | ",
+  "en": "But where is the {RGBA(0,255,0,255)}Jade Relic{/RGBA}!? \\nIt has to be here somewhere!"
+ },
+ {
+  "id": 1060,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro01 | ",
+  "en": "It has to be here somewhere!"
+ },
+ {
+  "id": 1061,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro02 | ",
+  "en": "Byuck!"
+ },
+ {
+  "id": 1062,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro03 | ",
+  "en": "I know the {RGBA(0,255,0,255)}Relic{/RGBA} doesn't have legs, Gertrude.\\pI really don't appreciate your sarcasm\\nright now. Take five, okay?"
+ },
+ {
+  "id": 1063,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro04 | ",
+  "en": "Byuck..."
+ },
+ {
+  "id": 1064,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro05 | ",
+  "en": "No, no, I'M sorry...\\nI'm under a {SHAKY}LOT{/SHAKY} of stress here!\\pIf I can't even steal an ancient relic,\\nwhat kind of friend am I?"
+ },
+ {
+  "id": 1065,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro06 | ",
+  "en": "Byuck byuck?"
+ },
+ {
+  "id": 1066,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro07 | ",
+  "en": "Good idea, Loretta. Donna will go stage right with you.\\nLet's split up to cover some ground.\\pBut, remember, girls...\\nLet's do it..."
+ },
+ {
+  "id": 1067,
+  "ctx": "JadeTemple | JadeTemple_MunecoIntro08 | ",
+  "en": "{WAVEY}In style!{/WAVEY}"
+ },
+ {
+  "id": 1068,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation01 | ",
+  "en": "Ha! We've got you now, hen!"
+ },
+ {
+  "id": 1069,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation02 | ",
+  "en": "BYUCK!"
+ },
+ {
+  "id": 1070,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation03 | ",
+  "en": "Was that a ... laughing byuck?"
+ },
+ {
+  "id": 1071,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation04 | ",
+  "en": "Thanks Gertrude, darling!\\nI see you found the intruders!\\pI know you were following me,\\nbut *I* was following *you*!"
+ },
+ {
+  "id": 1072,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation04b | ",
+  "en": "The {wavey}infamous{/wavey} luchador!\\nGertrude, you were right!"
+ },
+ {
+  "id": 1073,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation05 | ",
+  "en": "Well, if what you're after is the fabled {RGBA(0,255,0,255)}Relic{/RGBA}...\\nBad news buster, because I'M getting it.\\pAnd once I bring it back to Salvador,\\nI'll be the favorite!"
+ },
+ {
+  "id": 1074,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation06 | ",
+  "en": "Oh, Muñeco, you got the {RGBA(0,255,0,255)}Relic{/RGBA}!\\pNow that I'm the ruler of the Mexiverse, I'll need a best friend...\\nAnd I choose YOU!"
+ },
+ {
+  "id": 1075,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation07 | ",
+  "en": "Oh Salvador, haha..."
+ },
+ {
+  "id": 1076,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation07a | ",
+  "en": "You flatter me..."
+ },
+ {
+  "id": 1077,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation08 | ",
+  "en": "And girls, remember my sign and the song I wrote\\nfor this inevitable moment. Loretta on my 6..."
+ },
+ {
+  "id": 1078,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation09 | ",
+  "en": "Okay okay we'll rehearse AFTER we get the {RGBA(0,255,0,255)}Relic{/RGBA}!\\nNo time to waste - {wavey}5, 6, 7, 8{/wavey}..."
+ },
+ {
+  "id": 1079,
+  "ctx": "JadeTemple | JadeTemple_MunecoConfrontation10 | ",
+  "en": "{wavey}Oooh,{/wavey} a rehearsal!?\\pI really want to see their show now!"
+ },
+ {
+  "id": 1080,
+  "ctx": "JadeTemple | JadeTemple_BossIntro01 | ",
+  "en": "Harmony squaaaaaa"
+ },
+ {
+  "id": 1081,
+  "ctx": "JadeTemple | JadeTemple_BossIntro02 | ",
+  "en": "aaaaaaaaaa"
+ },
+ {
+  "id": 1082,
+  "ctx": "JadeTemple | JadeTemple_BossIntro03 | ",
+  "en": "aaaaaaawk!"
+ },
+ {
+  "id": 1083,
+  "ctx": "JadeTemple | JadeTemple_BossIntro04 | ",
+  "en": "Who's that!"
+ },
+ {
+  "id": 1084,
+  "ctx": "JadeTemple | JadeTemple_BossIntro05 | ",
+  "en": "Who's that?"
+ },
+ {
+  "id": 1085,
+  "ctx": "JadeTemple | JadeTemple_BossIntro06 | ",
+  "en": "Who's that who's that who's that?"
+ },
+ {
+  "id": 1086,
+  "ctx": "JadeTemple | JadeTemple_BossIntro07 | ",
+  "en": "IT'S MEEEEE!!!"
+ },
+ {
+  "id": 1087,
+  "ctx": "JadeTemple | JadeTemple_BossIntro08 | ",
+  "en": "El Muñeco!!"
+ },
+ {
+  "id": 1088,
+  "ctx": "JadeTemple | JadeTemple_BossIntro09 | ",
+  "en": "{SHAKY}GREAT{/shaky} job girls."
+ },
+ {
+  "id": 1089,
+  "ctx": "JadeTemple | JadeTemple_BossIntro10 | ",
+  "en": "Donna, remember, it's 'strut, strut, peck,\\nstrut,' not 'strut, peck, strut, strut.'"
+ },
+ {
+  "id": 1090,
+  "ctx": "JadeTemple | JadeTemple_BossIntro11 | ",
+  "en": "Loretta, love that zest!!\\pBut you gotta come in on the \"\"two and,\"\" not the two."
+ },
+ {
+  "id": 1091,
+  "ctx": "JadeTemple | JadeTemple_BossIntro12 | ",
+  "en": "Gertrude... you were perfect."
+ },
+ {
+  "id": 1092,
+  "ctx": "JadeTemple | JadeTemple_BossIntro13 | ",
+  "en": "Now take five.\\nTime to show this luchador some tricks."
+ },
+ {
+  "id": 1093,
+  "ctx": "JadeTemple | JadeTemple_BossOutro01 | ",
+  "en": "Ugh..."
+ },
+ {
+  "id": 1094,
+  "ctx": "JadeTemple | JadeTemple_BossOutro02 | ",
+  "en": "Didn't anyone ever tell you it's\\nrude to beat up a magician?"
+ },
+ {
+  "id": 1095,
+  "ctx": "JadeTemple | JadeTemple_BossOutro03 | ",
+  "en": "Anyway, while you fools were busy\\nclobbering me..."
+ },
+ {
+  "id": 1096,
+  "ctx": "JadeTemple | JadeTemple_BossOutro04 | ",
+  "en": " -- Gertrude was stealing the precious {RGBA(0,255,0,255)}Relic{/RGBA}!"
+ },
+ {
+  "id": 1097,
+  "ctx": "JadeTemple | JadeTemple_BossOutro05 | ",
+  "en": "So long, nerds!"
+ },
+ {
+  "id": 1098,
+  "ctx": "JadeTemple | JadeTemple_BossOutro06 | ",
+  "en": "... I also do birthdays."
+ },
+ {
+  "id": 1099,
+  "ctx": "JadeTemple | JadeTemple_BossOutro_TempLine01 | ",
+  "en": "There it is! The {SHAKY}{RGBA(0,255,0,255)}Jade Relic{/RGBA}{/SHAKY}!!"
+ },
+ {
+  "id": 1100,
+  "ctx": "JadeTemple | JadeTemple_BossOutro_TempLine03 | ",
+  "en": "Together again just like the old days,\\nlook out Salvador!"
+ },
+ {
+  "id": 1101,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneA_Intro01 | ",
+  "en": "Woah, watch where you're steppin'!"
+ },
+ {
+  "id": 1102,
+  "ctx": "JadeTemple | JadeTemple_SkeletonSceneA_Intro01b | ",
+  "en": "Yeah! I'm talkin' to you!"
+ }
+]

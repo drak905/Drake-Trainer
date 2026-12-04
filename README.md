@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-35%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-36%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -62,12 +62,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **33** | **[20XX](trainers/33.20XX)** | Custom C++ Engine (32-bit, D3D9) | Native Proxy DLL (`dinput8.dll`) + MinHook + Dear ImGui | In-Game Menu (`F9`, keyboard only), God Mode (`F1`), Unlimited Energy (`F3`), Unlimited Jump / air jumps (`F4`), 2x Move Speed (`F5`), Refill Health & Energy (`F7`), Menu Language VI / EN (`F11`); money, items and one-hit kill are not in v1, the game has no map; online score upload is not blocked | [View](trainers/33.20XX) |
 | **34** | **[Next Up Hero](trainers/34.Next-Up-Hero)** | Unity 2017.1 Mono | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | **Offline only** (online the trainer is off; `F12` goes offline). In-Game Menu (`F9`, `Shift+F9` VI / EN), God Mode (`F1`), Heal (`F2`), Add 1000 Tokens (`F3`), Unlimited Tokens (`F4`), Unlimited Dash (`F5`, no jump in game), 2x Move Speed (`F6`), Pickup Markers (`F7`) + Wide Camera (`F8`) (no map in game), One-Hit Kill (`F10`), Unlock All Items (`F11`); God Mode and One-Hit Kill tested with the game's damage method only, not real fights or bosses; offline save may sync to the server later | [View](trainers/34.Next-Up-Hero) |
 | **35** | **[Crashlands](trainers/35.Crashlands)** | GameMaker Studio 2 (YYC, 64-bit) | Native Proxy DLL (`winmm.dll`) + MinHook + Dear ImGui (D3D11) | In-Game Menu (`F10` / `Insert`), God Mode (`F1`), Add Resources (`F3`, the game has no money), 2x Move Speed (`F6`), Unlock All Recipes (`F8`, game message only seen), Teleport (`F9`) seen working; Heal (`F2`), Unlimited Items (`F4`), No Cooldown (`F5`, the game has no jump) and Reveal Map (`F7`) **not tested**; off in Hardcore saves; start the game from Epic; synced stats / achievements may be raised | [View](trainers/35.Crashlands) |
+| **36** | **[Guacamelee! 2](trainers/36.Guacamelee-2)** | DrinkBox native C++ engine (x64, Direct3D 11) | Native Proxy DLL (`dinput8.dll`) + MinHook + Dear ImGui (D3D11) | In-Game Menu (`F12` / `Insert`), God Mode (`F1`), Infinite Stamina (`F2`), Add Gold (`F3`), Unlimited Money (`F4`), Unlimited Jump (`F5`), Move Speed x2 (`F6` / `F9`), Show Whole Map (`F7`), One-Hit Kill (`F8`, off by default), Infinite Intenso (`F10`), Add Platinum (`F11`); **every key and the menu are not tested in the game** (needs the Epic login); start the game from Epic; achievements / leaderboard warning | [View](trainers/36.Guacamelee-2) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 20 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 21 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -81,6 +82,7 @@ In addition to trainers, this repository preserves 20 complete Vietnamese langua
 | **Death's Gambit: Afterlife** | v1.0.0 | New Language Column in the Game's Own Table + Noto Serif Font (`xdelta3` patch) | [translations/DeathsGambit-Vietnamese-v1](translations/DeathsGambit-Vietnamese-v1) |
 | **Enter the Gungeon** | v1.0.0 | BepInEx 5 Plugin (`TIẾNG VIỆT` as 12th language, 5,920 texts + bitmap Noto Sans font; shares the BepInEx core with the trainer) | [translations/EnterTheGungeon-Vietnamese-v1](translations/EnterTheGungeon-Vietnamese-v1) |
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
+| **Guacamelee! 2** | v1.0.0 | 10th Language Entry **Tiếng Việt** (Exe Patch + `misc.dat` Language Column + Font Glyphs; hash-checked install and uninstall; about 3,190 texts; machine-assisted; **not seen in the game**) | [translations/Guacamelee2-Vietnamese-v1](translations/Guacamelee2-Vietnamese-v1) |
 | **Guacamelee! STCE** | v1.0.0 | Bitmap Font Atlas Replacement & String Dict | [translations/Guacamelee-STCE-Vietnamese-v1](translations/Guacamelee-STCE-Vietnamese-v1) |
 | **Knightica** | v1.0.0 | BepInEx 5 Plugin (`LocalesProvider` + `ITableProvider` + Noto Sans SDF, 1,816 strings) | [translations/Knightica-Vietnamese-v1](translations/Knightica-Vietnamese-v1) |
 | **Mark of the Deep** | v1.0.0 | Override Pak (`pakchunk99-Windows_P.pak`) Replacing the `en` Locres (3,221 strings) + Cardo Font Extended with 64 Vietnamese Letters | [translations/MarkOfTheDeep-Vietnamese-v1](translations/MarkOfTheDeep-Vietnamese-v1) |
@@ -124,8 +126,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (55 packages)
-├── trainers/                          # Organized trainer projects (35 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (57 packages)
+├── trainers/                          # Organized trainer projects (36 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -160,10 +162,11 @@ Drake-Trainer/
 │   ├── 32.Enter-the-Gungeon/
 │   ├── 33.20XX/
 │   ├── 34.Next-Up-Hero/
-│   └── 35.Crashlands/
+│   ├── 35.Crashlands/
+│   └── 36.Guacamelee-2/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (20 games)
+└── translations/                      # Preserved Vietnamese localization packs (21 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -175,6 +178,7 @@ Drake-Trainer/
     ├── EnterTheGungeon-Vietnamese-v1/
     ├── GhostSong-Vietnamese-v1/
     ├── Guacamelee-STCE-Vietnamese-v1/
+    ├── Guacamelee2-Vietnamese-v1/
     ├── Knightica-Vietnamese-v1/
     ├── MarkOfTheDeep-Vietnamese-v1/
     ├── NeonAbyss-Vietnamese-v1/

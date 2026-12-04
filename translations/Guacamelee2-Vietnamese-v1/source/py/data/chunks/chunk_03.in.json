@@ -1,0 +1,432 @@
+[
+ {
+  "id": 135,
+  "ctx": "General | DashingDerpderpUpgradeDescription | Context: GuacShop",
+  "en": "Upgrades your Dash-Punch to do 50% more damage\\nand award an extra Combo point."
+ },
+ {
+  "id": 136,
+  "ctx": "General | ConnectXBL | Context: Tooltip You must be connected to\\nXbox Live in order to\\nacce",
+  "en": "Vous devez être connecté au\\nXbox Live pour accéder\\naux Classements. Voulez-vous vous connecter ?"
+ },
+ {
+  "id": 137,
+  "ctx": "General | MustConnectPSN | Context: Tooltip",
+  "en": "You must be connected to\\nPlayStation™Network in order to\\naccess this feature"
+ },
+ {
+  "id": 138,
+  "ctx": "General | ShadowOptionName | ",
+  "en": "Shadow Swap\\n(MP Only)"
+ },
+ {
+  "id": 139,
+  "ctx": "General | GrabHook | ",
+  "en": "Grab / Hook"
+ },
+ {
+  "id": 140,
+  "ctx": "General | WalkAway | ",
+  "en": "Walk Away"
+ },
+ {
+  "id": 141,
+  "ctx": "General | NPC - Vendor1 | ",
+  "en": "Change costume?"
+ },
+ {
+  "id": 142,
+  "ctx": "General | TRAINING_TITLE | ",
+  "en": "Training"
+ },
+ {
+  "id": 143,
+  "ctx": "General | SKILLS | ",
+  "en": "SKILLS"
+ },
+ {
+  "id": 144,
+  "ctx": "General | MAP | ",
+  "en": "MAP"
+ },
+ {
+  "id": 145,
+  "ctx": "General | WORLD | ",
+  "en": "WORLD"
+ },
+ {
+  "id": 146,
+  "ctx": "General | Player2_Unlocked | ",
+  "en": "Additional players may now join.\\n\\nPress {MENUCONFIRM} on Player 2's assigned \\ncontroller to play as Tostada."
+ },
+ {
+  "id": 147,
+  "ctx": "General | Player2_Unlocked_UWP | ",
+  "en": "Additional players may now join.\\n\\nAccess the Controls menu to assign\\na controller to Player 2."
+ },
+ {
+  "id": 148,
+  "ctx": "General | CostumeUnlocked | ",
+  "en": "Costume Unlocked: "
+ },
+ {
+  "id": 149,
+  "ctx": "General | OPEN | ",
+  "en": "OPEN"
+ },
+ {
+  "id": 150,
+  "ctx": "General | World Map | ",
+  "en": "World Map"
+ },
+ {
+  "id": 151,
+  "ctx": "General | Map Complete | ",
+  "en": "Map Complete"
+ },
+ {
+  "id": 152,
+  "ctx": "General | World Complete | ",
+  "en": "World Complete"
+ },
+ {
+  "id": 153,
+  "ctx": "General | Draw Lights | Context: Menu needs update V6 - used Google Translate",
+  "en": "Lighting"
+ },
+ {
+  "id": 154,
+  "ctx": "General | Draw Decals | Context: Menu needs update V6 - used Google Translate",
+  "en": "Decals"
+ },
+ {
+  "id": 155,
+  "ctx": "General | Performance | Context: Menu",
+  "en": "Performance"
+ },
+ {
+  "id": 156,
+  "ctx": "General | Medium | Context: Menu",
+  "en": "Medium"
+ },
+ {
+  "id": 157,
+  "ctx": "General | Custom | Context: Menu",
+  "en": "Custom"
+ },
+ {
+  "id": 158,
+  "ctx": "General | Auto | Context: Menu",
+  "en": "Auto"
+ },
+ {
+  "id": 159,
+  "ctx": "General | Window | Context: Menu",
+  "en": "Window"
+ },
+ {
+  "id": 160,
+  "ctx": "General | Full Window | Context: Menu",
+  "en": "Borderless Window"
+ },
+ {
+  "id": 161,
+  "ctx": "General | Screen Mode | Context: Menu",
+  "en": "Screen Mode"
+ },
+ {
+  "id": 162,
+  "ctx": "Upgrades | Trainer Unlock | ",
+  "en": "Trainer Unlocked"
+ },
+ {
+  "id": 163,
+  "ctx": "Upgrades | ViewUpgradeTip | Context: Map",
+  "en": "Press {TOGGLEMAP}"
+ },
+ {
+  "id": 164,
+  "ctx": "Upgrades | Skill Purchases Available | Context: Map",
+  "en": "Skill Purchases Available {TOGGLEMAP}"
+ },
+ {
+  "id": 165,
+  "ctx": "Upgrades | TRAINER1 | ",
+  "en": "THATONEGUY"
+ },
+ {
+  "id": 166,
+  "ctx": "Upgrades | TRAINER2 | ",
+  "en": "MUMMRA"
+ },
+ {
+  "id": 167,
+  "ctx": "Upgrades | [DPAD] Move | ",
+  "en": "{DPAD} Move"
+ },
+ {
+  "id": 168,
+  "ctx": "Upgrades | [X] Buy Upgrade | ",
+  "en": "{MENUCONFIRM} Purchase"
+ },
+ {
+  "id": 169,
+  "ctx": "Upgrades | Skill Discovered | ",
+  "en": "Skill Discovered"
+ },
+ {
+  "id": 170,
+  "ctx": "Upgrades | Purchase Unlock | ",
+  "en": "Purchase Unlock"
+ },
+ {
+  "id": 171,
+  "ctx": "Upgrades | New Purchase Available | ",
+  "en": "New Purchase Available"
+ },
+ {
+  "id": 172,
+  "ctx": "Upgrades | Trainer1 | Keep translations <= 'Rooster Ramirez'",
+  "en": "Doña Chamoya"
+ },
+ {
+  "id": 173,
+  "ctx": "Upgrades | Trainer1Location | ",
+  "en": "Pantanillo"
+ },
+ {
+  "id": 174,
+  "ctx": "Upgrades | Trainer2 | Keep translations <= 'Rooster Ramirez'",
+  "en": "Uay Coco"
+ },
+ {
+  "id": 175,
+  "ctx": "Upgrades | Trainer3 | Keep translations <= 'Rooster Ramirez'",
+  "en": "Coscorrona"
+ },
+ {
+  "id": 176,
+  "ctx": "Upgrades | Trainer4Location | ",
+  "en": "Flaming Tequila Bar"
+ },
+ {
+  "id": 177,
+  "ctx": "Upgrades | Trainer5 | Keep translations <= 'Rooster Ramirez'",
+  "en": "Rooster Ramirez"
+ },
+ {
+  "id": 178,
+  "ctx": "Upgrades | Trainer6 | ",
+  "en": "THIS TRAINER HAS BEEN FIRED"
+ },
+ {
+  "id": 179,
+  "ctx": "Upgrades | TreeName1 | ",
+  "en": "Chamoya\\nFitness"
+ },
+ {
+  "id": 180,
+  "ctx": "Upgrades | TreeName2 | ",
+  "en": " Special\\nMoves"
+ },
+ {
+  "id": 181,
+  "ctx": "Upgrades | TreeName3 | ",
+  "en": "Wrestling\\nMoves"
+ },
+ {
+  "id": 182,
+  "ctx": "Upgrades | TreeName4 | ",
+  "en": "Fury\\nFighting"
+ },
+ {
+  "id": 183,
+  "ctx": "Upgrades | TreeName5 | ",
+  "en": "Pollo\\nPowers"
+ },
+ {
+  "id": 184,
+  "ctx": "Upgrades | FightCategoryDescription | ",
+  "en": "Chamoya Fitness"
+ },
+ {
+  "id": 185,
+  "ctx": "Upgrades | WrestleCategoryDescription | ",
+  "en": " Special Moves"
+ },
+ {
+  "id": 186,
+  "ctx": "Upgrades | GrabbingCategoryDescription | ",
+  "en": "Wrestling Moves"
+ },
+ {
+  "id": 187,
+  "ctx": "Upgrades | ComboAbilitiesDescription | ",
+  "en": "Fury Fighting"
+ },
+ {
+  "id": 188,
+  "ctx": "Upgrades | PolloPowersDescription | ",
+  "en": "Pollo Powers"
+ },
+ {
+  "id": 189,
+  "ctx": "Upgrades | HeartyHealth | Keep translations <= 'Mindful Meditation'",
+  "en": "Mas Health"
+ },
+ {
+  "id": 190,
+  "ctx": "Upgrades | HeartyHealthDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase Health\\nby a full Heart"
+ },
+ {
+  "id": 191,
+  "ctx": "Upgrades | HeartyHealthPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Health was increased\\nby a full Heart"
+ },
+ {
+  "id": 192,
+  "ctx": "Upgrades | LifeLeach | Keep translations <= 'Mindful Meditation'",
+  "en": "Life Smasher"
+ },
+ {
+  "id": 193,
+  "ctx": "Upgrades | LifeLeachClue | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Train the Skills you have\\nalready Discovered"
+ },
+ {
+  "id": 194,
+  "ctx": "Upgrades | LifeLeachDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Killing Enemies\\nwill grant more Health"
+ },
+ {
+  "id": 195,
+  "ctx": "Upgrades | LifeLeachPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Killing Enemies\\nnow grants more Health"
+ },
+ {
+  "id": 196,
+  "ctx": "Upgrades | HeartyStamina | Keep translations <= 'Mindful Meditation'",
+  "en": "Mas Stamina"
+ },
+ {
+  "id": 197,
+  "ctx": "Upgrades | HeartyStaminaDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase Stamina\\nby a full Circle"
+ },
+ {
+  "id": 198,
+  "ctx": "Upgrades | HeartyStaminaPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Stamina was increased\\nby a full Circle"
+ },
+ {
+  "id": 199,
+  "ctx": "Upgrades | SuperStamina | Keep translations <= 'Mindful Meditation'",
+  "en": "Recovery Rapida"
+ },
+ {
+  "id": 200,
+  "ctx": "Upgrades | SuperStaminaDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Stamina will\\nregenerate faster"
+ },
+ {
+  "id": 201,
+  "ctx": "Upgrades | SuperStaminaPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Stamina now\\nregenerates faster"
+ },
+ {
+  "id": 202,
+  "ctx": "Upgrades | GoldLeach | Keep translations <= 'Mindful Meditation'",
+  "en": "Peso Pesado"
+ },
+ {
+  "id": 203,
+  "ctx": "Upgrades | GoldLeachClue | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Killing enemies will\\ngrant more Gold"
+ },
+ {
+  "id": 204,
+  "ctx": "Upgrades | GoldLeachPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Killing enemies now\\ngrants more Gold"
+ },
+ {
+  "id": 205,
+  "ctx": "Upgrades | Recharge | Keep translations <= 'Mindful Meditation'",
+  "en": "Mindful Meditation"
+ },
+ {
+  "id": 206,
+  "ctx": "Upgrades | RechargeClue | ",
+  "en": "Go visit the Happy Hermit in the\\n{RGBA(255,0,128,255)}Badlands{/RGBA}. He'll sort you out."
+ },
+ {
+  "id": 207,
+  "ctx": "Upgrades | RechargeDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Recharge Health and Stamina\\nPress {LSTICKDOWN} and Hold "
+ },
+ {
+  "id": 208,
+  "ctx": "Upgrades | UberStamina | ",
+  "en": "Unstoppable Luchador "
+ },
+ {
+  "id": 209,
+  "ctx": "Upgrades | UberStaminaDesc | ",
+  "en": "Stamina will\\nregenerate SUPER fast!"
+ },
+ {
+  "id": 210,
+  "ctx": "Upgrades | UberStaminaPurch | ",
+  "en": "Stamina now\\nregenerates SUPER fast!"
+ },
+ {
+  "id": 211,
+  "ctx": "Upgrades | UberUppercutName | Keep translations <= 'Mindful Meditation'",
+  "en": "Super Uppercut"
+ },
+ {
+  "id": 212,
+  "ctx": "Upgrades | UberUppercutClue | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "When you learn a new move\\nuse it on your Enemies"
+ },
+ {
+  "id": 213,
+  "ctx": "Upgrades | UberUppercutDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase the Power\\nof your Uppercut"
+ },
+ {
+  "id": 214,
+  "ctx": "Upgrades | UberUppercutPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nUppercut is Super!"
+ },
+ {
+  "id": 215,
+  "ctx": "Upgrades | UberUppercut_2Name | Keep translations <= 'Mindful Meditation'",
+  "en": "Mega Uppercut"
+ },
+ {
+  "id": 216,
+  "ctx": "Upgrades | UberUppercut_2Desc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "REALLY increase the\\nPower of your Uppercut"
+ },
+ {
+  "id": 217,
+  "ctx": "Upgrades | UberUppercut_2Purch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nUppercut is Mega!"
+ },
+ {
+  "id": 218,
+  "ctx": "Upgrades | DederpDashPunchName | Keep translations <= 'Mindful Meditation'",
+  "en": "Super Dash-Punch"
+ },
+ {
+  "id": 219,
+  "ctx": "Upgrades | DederpDashPunchDesc | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "Increase the Power\\nof your Dash-Punch"
+ },
+ {
+  "id": 220,
+  "ctx": "Upgrades | DederpDashPunchPurch | Keep each line <= 'Recharge Health and Stamina'. Max 2 lines.",
+  "en": "The Power of your\\nDash-Punch is Super!"
+ }
+]

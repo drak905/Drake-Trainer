@@ -1,0 +1,367 @@
+[
+ {
+  "id": 1,
+  "ctx": "General | StoreNX | Context: in original CSV",
+  "en": "Nintendo eShop"
+ },
+ {
+  "id": 2,
+  "ctx": "General | StorePS3 | Context: in original CSV",
+  "en": "PlayStation™Store"
+ },
+ {
+  "id": 3,
+  "ctx": "General | SwitchDoAdjustScreenSize | ",
+  "en": "Please adjust your video \\n\\n\\nUse {LSTICK} to adjust the image until\\n\\nthe arrows are completely visible\\n\\n\\nNote: Scaling affects only the TV\\n\\n\\nPress {MENUCONFIRM} to confirm"
+ },
+ {
+  "id": 4,
+  "ctx": "General | DoAdjustScreenSize | Korean and Chinese needed",
+  "en": "Please adjust your video \\n\\n\\nUse {DPAD} to adjust the image until\\n\\nthe arrows are completely visible\\n\\n\\nPress {MENUCONFIRM} to confirm"
+ },
+ {
+  "id": 5,
+  "ctx": "General | Vibration | Context: in original CSV",
+  "en": "Controller Vibration"
+ },
+ {
+  "id": 6,
+  "ctx": "General | Are you sure you want to enter the store?PS3 | Context: in original CSV",
+  "en": "Are you sure you want to enter the PlayStation™Store?"
+ },
+ {
+  "id": 7,
+  "ctx": "General | UWPSaveFailure | Context: in original CSV",
+  "en": "An error occurred while creating the save file.\\n\\nProgress will not be saved and no trophies will be unlocked during this play session."
+ },
+ {
+  "id": 8,
+  "ctx": "General | Press Start | Context: in original CSV",
+  "en": "Press {START}"
+ },
+ {
+  "id": 9,
+  "ctx": "General | 1Press Start | Context: in original CSV",
+  "en": "1p Press {START}"
+ },
+ {
+  "id": 10,
+  "ctx": "General | 2Press Start | Context: in original CSV",
+  "en": "2p Press {START}"
+ },
+ {
+  "id": 11,
+  "ctx": "General | 3Press Start | Context: in original CSV",
+  "en": "3p Press {START}"
+ },
+ {
+  "id": 12,
+  "ctx": "General | 4Press Start | Context: in original CSV",
+  "en": "4p Press {START}"
+ },
+ {
+  "id": 13,
+  "ctx": "General | GenPress Start | Context: in original CSV",
+  "en": "Press {FORCEDSTARTBUTTON} / {FORCEDENTERBUTTON}"
+ },
+ {
+  "id": 14,
+  "ctx": "General | Reviving | Context: waiting for player to respawn",
+  "en": "Reviving..."
+ },
+ {
+  "id": 15,
+  "ctx": "General | Control Move | Context: Control Screen UpdatedV4 (max 8 chars)",
+  "en": "{LSTICK} Move"
+ },
+ {
+  "id": 16,
+  "ctx": "General | Control Move Kbd | Context: Control Screen UpdatedV4 (max 8 chars)",
+  "en": "{KEY_ARROWPAD} Move"
+ },
+ {
+  "id": 17,
+  "ctx": "General | Map | Context: Control Screen UpdatedV4",
+  "en": "Map / Skills"
+ },
+ {
+  "id": 18,
+  "ctx": "General | 2-Player Bubble Desc_1 | Context: Control Screen",
+  "en": "Hold {L1}+{AXISY}"
+ },
+ {
+  "id": 19,
+  "ctx": "General | 2-Player Bubble Desc_2 | Context: Control Screen",
+  "en": "Hold {AXISX}+{R1}"
+ },
+ {
+  "id": 20,
+  "ctx": "General | Wall Grab Desc | Context: Control Screen",
+  "en": "Hold {Y} or {LSTICKLEFT}/{LSTICKRIGHT} (into the wall)"
+ },
+ {
+  "id": 21,
+  "ctx": "General | Age RestrictedPS3 | Context: Not old enough to access online mode",
+  "en": "Online service is disabled on your\\nPlayStation™Network account due to\\nparental control restrictions"
+ },
+ {
+  "id": 22,
+  "ctx": "General | Online Restrict Update | Context: Not allowed to access online options",
+  "en": "Online service is disabled due to\\na pending software update"
+ },
+ {
+  "id": 23,
+  "ctx": "General | PurchaseTip | Context: NewTooltips",
+  "en": "Congratulations on completing a level!\\nYou would have received a trophy if the game were unlocked.\\nWould you like to unlock the game and receive your trophy right now?"
+ },
+ {
+  "id": 24,
+  "ctx": "General | G2Map_MangroveSwamp | Context: Level Name",
+  "en": "Los Manglares"
+ },
+ {
+  "id": 25,
+  "ctx": "General | G2Map_MangroveSwamp.subtitle | Context: Level Name Label",
+  "en": "(Darkest Timeline)"
+ },
+ {
+  "id": 26,
+  "ctx": "General | G2Map_JadeTemple | Context: Level Name",
+  "en": "Templo de Jade"
+ },
+ {
+  "id": 27,
+  "ctx": "General | Battle_Calaca | Context: Level Name",
+  "en": "Seven Years Ago"
+ },
+ {
+  "id": 28,
+  "ctx": "General | G2Map_AgaveField_GoodTimeline.subtitle | Context: Level Name Label",
+  "en": "(Good Timeline)"
+ },
+ {
+  "id": 29,
+  "ctx": "General | G2Demo001_Swamp | Context: Level Name",
+  "en": "Mangrove Swamp"
+ },
+ {
+  "id": 30,
+  "ctx": "General | G2Demo001_Temple | Context: Level Name",
+  "en": "The Jade Temple"
+ },
+ {
+  "id": 31,
+  "ctx": "General | G2Map_Villachula | Context: Level Name",
+  "en": "Villachula"
+ },
+ {
+  "id": 32,
+  "ctx": "General | ProvingGrounds | Context: Level Name",
+  "en": "Proving Grounds"
+ },
+ {
+  "id": 33,
+  "ctx": "General | Map_AlebrijeGraveyard | Context: Level Name",
+  "en": "Alebrije Graveyard"
+ },
+ {
+  "id": 34,
+  "ctx": "General | G2Map_Hell | Context: Level Name",
+  "en": "Infierno"
+ },
+ {
+  "id": 35,
+  "ctx": "General | G2Map_CoastalTown | Context: Level Name",
+  "en": "Isla Bonita"
+ },
+ {
+  "id": 36,
+  "ctx": "General | Map_Tower | Context: Level Name",
+  "en": "Villachula Tower"
+ },
+ {
+  "id": 37,
+  "ctx": "General | G2Map_Badlands | Context: Level Name",
+  "en": "Badlands"
+ },
+ {
+  "id": 38,
+  "ctx": "General | G2Map_ObsidianTemple | Context: Level Name",
+  "en": "Templo de Obsidiana"
+ },
+ {
+  "id": 39,
+  "ctx": "General | G2Map_Obsidian_WhiteRoom | Context: Level Name",
+  "en": "Obsidia Nada"
+ },
+ {
+  "id": 40,
+  "ctx": "General | G2Map_SnakeTemple | Context: Level Name",
+  "en": "Templo de la Serpiente"
+ },
+ {
+  "id": 41,
+  "ctx": "General | Salvador_Battle | Context: Level Name",
+  "en": "El Otromundo"
+ },
+ {
+  "id": 42,
+  "ctx": "General | G2Map_Prison | Context: Level Name",
+  "en": "Prisión \"\"El Corazón\"\""
+ },
+ {
+  "id": 43,
+  "ctx": "General | G2Map_TimelineRift_Limbo | Context: Level Name Label",
+  "en": "Pueblimbo"
+ },
+ {
+  "id": 44,
+  "ctx": "General | G2Map_TimelineRift_Limbo.subtitle | Context: Level Name Label",
+  "en": "(Dark Timeline)"
+ },
+ {
+  "id": 45,
+  "ctx": "General | G2Map_TimelineRift_BadDudes | Context: Level Name Label",
+  "en": "Riviera City"
+ },
+ {
+  "id": 46,
+  "ctx": "General | G2Map_TimelineRift_BadDudes.subtitle | Context: Level Name Label",
+  "en": "(Baddest Timeline)"
+ },
+ {
+  "id": 47,
+  "ctx": "General | G2Map_TimelineRift_Memes | Context: Level Name Label",
+  "en": "The Heart of Dankness"
+ },
+ {
+  "id": 48,
+  "ctx": "General | G2Map_TimelineRift_Memes.subtitle | Context: Level Name Label",
+  "en": "(Dankest Timeline)"
+ },
+ {
+  "id": 49,
+  "ctx": "General | G2Map_TimelineRift_DashPunch.subtitle | Context: Level Name Label",
+  "en": "(The Timeline With All of the Statues)"
+ },
+ {
+  "id": 50,
+  "ctx": "General | G2Map_TimelineRift_Car | Context: Level Name Label",
+  "en": "Bonus Street"
+ },
+ {
+  "id": 51,
+  "ctx": "General | G2Map_TimelineRift_Car.subtitle | Context: Level Name Label",
+  "en": "(Fight Streeter Timeline)"
+ },
+ {
+  "id": 52,
+  "ctx": "General | G2Map_TimelineRiftMicrotransaction | Context: Level Name Label",
+  "en": "House of Doors"
+ },
+ {
+  "id": 53,
+  "ctx": "General | G2Map_TimelineRiftMicrotransaction.subtitle | Context: Level Name Label",
+  "en": "(Service-Based Platform Timeline)"
+ },
+ {
+  "id": 54,
+  "ctx": "General | G2Map_TimelineRift_TuleTreetops | Context: Level Name Label",
+  "en": "Tule Treetops Top"
+ },
+ {
+  "id": 55,
+  "ctx": "General | G2Map_TimelineRift_TuleTreetops.subtitle | Context: Level Name Label",
+  "en": "(Get Gud Timeline)"
+ },
+ {
+  "id": 56,
+  "ctx": "General | G2Map_TimelineRift_RPG.subtitle | Context: Level Name Label",
+  "en": "(Grindiest Timeline)"
+ },
+ {
+  "id": 57,
+  "ctx": "General | G2Map_TimelineRift_ChickenEndgame | Context: Level Name",
+  "en": "The Crucible"
+ },
+ {
+  "id": 58,
+  "ctx": "General | G2Map_TimelineRift_ChickenEndgame.subtitle | Context: Level Name",
+  "en": "(Timeline of the Chosen)"
+ },
+ {
+  "id": 59,
+  "ctx": "General | G2Map_TimelineRift_Car.level.label | Context: Level Name Label",
+  "en": "Timeline Rift"
+ },
+ {
+  "id": 60,
+  "ctx": "General | OLMEC_GENERAL_2 | Default",
+  "en": "Would you like to take a trip? I can\\ntransport you to my brothers."
+ },
+ {
+  "id": 61,
+  "ctx": "General | OLMEC_DISCOVERED | Default",
+  "en": "Wooahh! How long was I asleep?"
+ },
+ {
+  "id": 62,
+  "ctx": "General | OLMEC_DISCOVERED_GUACDREAMLINE | Default",
+  "en": "I was dreaming about that sacred guacamole,\\nI could really go for some... I can’t quite get\\nthe recipe right though.\\pIt’s always missing that special something..."
+ },
+ {
+  "id": 63,
+  "ctx": "General | OLMEC_DISCOVERED_B | Default",
+  "en": "Have you seen any of my brothers?\\nThere's a faint family resemblance.\\pIf you find any more of us, please wake them up too\\nso that we can transport you between us!"
+ },
+ {
+  "id": 64,
+  "ctx": "General | OLMEC_DISCOVERED_INGREDIENTLINE | Default",
+  "en": "And maybe ask them about the\\nsecret ingredient while you’re at it."
+ },
+ {
+  "id": 65,
+  "ctx": "General | OLMEC_DISCOVERED-2 | Default",
+  "en": "Please find my brothers!!\\pIf you do, we can transport you between us."
+ },
+ {
+  "id": 66,
+  "ctx": "General | OLMECHEAD1_READYLINEA | Default",
+  "en": "Would you like to take a trip?\\nSo hungry... I hope I have in-flight snacks..."
+ },
+ {
+  "id": 67,
+  "ctx": "General | OLMECHEAD2_READYLINEA | Default",
+  "en": "The secret ingredient in sacred guacamole?\\pWell, you didn’t hear it from me, buuuut it’s mango.\\nJust hedgehog it, chop the cubes off into your guac, and bam!\\pAnyways can I take you somewhere?"
+ },
+ {
+  "id": 68,
+  "ctx": "General | OLMECHEAD2_READYLINEB | Default",
+  "en": "Mmmm, mango. Can I take you somewhere?"
+ },
+ {
+  "id": 69,
+  "ctx": "General | OLMECHEAD3_READYLINEA | Default",
+  "en": "Hmm, SACRED guacamole you say?\\pWell, MY secret ingredient is grapefruit juice.\\nLemon and lime are for cowards.\\nIf you’re not puckering up, it’s not sacred.\\pHeaded somewhere?"
+ },
+ {
+  "id": 70,
+  "ctx": "General | OLMECHEAD3_READYLINEB | Default",
+  "en": "Pucker up, Luchador. Headed somewhere?"
+ },
+ {
+  "id": 71,
+  "ctx": "General | OLMECHEAD4_READYLINEA | Default",
+  "en": "KALE! Sorry, I just can’t stop talking about it.\\nI even added it to my sacred guacamole.\\pYou know about this stuff? It’s super healthy, not at all boring,\\nand no one is even a little bit sick of it showing up in everything.\\pYou in a traveling mood?\\nI bet they’ll have kale whenever you're going."
+ },
+ {
+  "id": 72,
+  "ctx": "General | OLMECHEAD4_READYLINEB | Default",
+  "en": "Leafy greens, Luchador.\\nLet’s roll?"
+ },
+ {
+  "id": 73,
+  "ctx": "General | OLMECHEAD5_READYLINEA | Default",
+  "en": "My secret guacamole ingredient?\\pHmm. I guess I would have to say lots of\\nextra cilantro, or coriander, or Chinese parsley.\\nIt’s all the same thing.\\pSure, it tastes like soap to some people, but to them I say:\\nYou are not worthy of my guacamole, mutants.\\pAnyways, can I send you someplace?"
+ }
+]

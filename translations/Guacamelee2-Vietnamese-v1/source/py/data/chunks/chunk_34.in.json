@@ -1,0 +1,392 @@
+[
+ {
+  "id": 1967,
+  "ctx": "Trophies | Trophy_18_Title | Char limit: 127",
+  "en": "You Survived"
+ },
+ {
+  "id": 1968,
+  "ctx": "Trophies | Trophy_18_Desc | Char limit: 1023",
+  "en": "Enter the Heart of Dankness... and return"
+ },
+ {
+  "id": 1969,
+  "ctx": "Trophies | Trophy_19_Title | Char limit: 127",
+  "en": "One Born Every Minute"
+ },
+ {
+  "id": 1970,
+  "ctx": "Trophies | Trophy_19_Desc | Char limit: 1023",
+  "en": "Open a loot box"
+ },
+ {
+  "id": 1971,
+  "ctx": "Trophies | Trophy_20_Title | Char limit: 127",
+  "en": "King of the Hill"
+ },
+ {
+  "id": 1972,
+  "ctx": "Trophies | Trophy_20_Desc | Char limit: 1023",
+  "en": "Defeat El Trio de la Montaña"
+ },
+ {
+  "id": 1973,
+  "ctx": "Trophies | Trophy_21_Title | Char limit: 127",
+  "en": "Special Delivery!"
+ },
+ {
+  "id": 1974,
+  "ctx": "Trophies | Trophy_21_Desc | Char limit: 1023",
+  "en": "Feed the hungry guard"
+ },
+ {
+  "id": 1975,
+  "ctx": "Trophies | Trophy_22_Title | Char limit: 127",
+  "en": "Combo Machine"
+ },
+ {
+  "id": 1976,
+  "ctx": "Trophies | Trophy_22_Desc | Char limit: 1023",
+  "en": "Complete all of Flame Face's challenges"
+ },
+ {
+  "id": 1977,
+  "ctx": "Trophies | Trophy_23_Title | Char limit: 127",
+  "en": "These are not fertilized"
+ },
+ {
+  "id": 1978,
+  "ctx": "Trophies | Trophy_23_Desc | Char limit: 1023",
+  "en": "Lay a dozen eggs"
+ },
+ {
+  "id": 1979,
+  "ctx": "Trophies | Trophy_24_Title | Char limit: 127",
+  "en": "Temple Raider"
+ },
+ {
+  "id": 1980,
+  "ctx": "Trophies | Trophy_24_Desc | Char limit: 1023",
+  "en": "Find 100% of the hidden items in a temple"
+ },
+ {
+  "id": 1981,
+  "ctx": "Trophies | Trophy_25_Title | Char limit: 127",
+  "en": "y cant guacamelee crawl"
+ },
+ {
+  "id": 1982,
+  "ctx": "Trophies | Trophy_25_Desc | Char limit: 1023",
+  "en": "Complete a Pollo challenge dungeon"
+ },
+ {
+  "id": 1983,
+  "ctx": "Trophies | Trophy_26_Title | Char limit: 127",
+  "en": "I have nothing left to teach you"
+ },
+ {
+  "id": 1984,
+  "ctx": "Trophies | Trophy_26_Desc | Char limit: 1023",
+  "en": "Fully purchase one trainer's skill tree"
+ },
+ {
+  "id": 1985,
+  "ctx": "Trophies | Trophy_27_Title | Char limit: 127",
+  "en": "One down..."
+ },
+ {
+  "id": 1986,
+  "ctx": "Trophies | Trophy_27_Desc | Char limit: 1023",
+  "en": "Complete a secret Chicken Key Challenge"
+ },
+ {
+  "id": 1987,
+  "ctx": "Trophies | Trophy_28_Title | Char limit: 127",
+  "en": "Very Special"
+ },
+ {
+  "id": 1988,
+  "ctx": "Trophies | Trophy_28_Desc | Char limit: 1023",
+  "en": "Open the Golden Door"
+ },
+ {
+  "id": 1989,
+  "ctx": "Trophies | Trophy_29_Title | Char limit: 127",
+  "en": "Talk to the Hend"
+ },
+ {
+  "id": 1990,
+  "ctx": "Trophies | Trophy_29_Desc | Char limit: 1023",
+  "en": "Receive the Holy Hen's message"
+ },
+ {
+  "id": 1991,
+  "ctx": "Trophies | Trophy_30_Title | Char limit: 127",
+  "en": "Moves Like Jaguar"
+ },
+ {
+  "id": 1992,
+  "ctx": "Trophies | Trophy_30_Desc | Char limit: 1023",
+  "en": "Defeat Jaguar(s)"
+ },
+ {
+  "id": 1993,
+  "ctx": "Trophies | Trophy_31_Title | Char limit: 127",
+  "en": "Luchonarrative Resonance"
+ },
+ {
+  "id": 1994,
+  "ctx": "Trophies | Trophy_31_Desc | Char limit: 1023",
+  "en": "Kill 1000 mean, nasty skeletons without families"
+ },
+ {
+  "id": 1995,
+  "ctx": "Trophies | Trophy_32_Title | Char limit: 127",
+  "en": "El Técnico Táctico"
+ },
+ {
+  "id": 1996,
+  "ctx": "Trophies | Trophy_32_Desc | Char limit: 1023",
+  "en": "Purchase all of the upgrades"
+ },
+ {
+  "id": 1997,
+  "ctx": "Trophies | Trophy_33_Title | Char limit: 127",
+  "en": "Mr. Worldwide"
+ },
+ {
+  "id": 1998,
+  "ctx": "Trophies | Trophy_34_Title | Char limit: 127",
+  "en": "Even Darkester"
+ },
+ {
+  "id": 1999,
+  "ctx": "Trophies | Trophy_34_Desc | Char limit: 1023",
+  "en": "Beat the game on Hard mode"
+ },
+ {
+  "id": 2000,
+  "ctx": "Trophies | Trophy_35_Title | Char limit: 127",
+  "en": "Nacho Libre"
+ },
+ {
+  "id": 2001,
+  "ctx": "Trophies | Trophy_35_Desc | Char limit: 1023",
+  "en": "Defeat Salvador"
+ },
+ {
+  "id": 2002,
+  "ctx": "Trophies | Trophy_36_Title | Char limit: 127",
+  "en": "Legend of the Timelines"
+ },
+ {
+  "id": 2003,
+  "ctx": "Trophies | Trophy_36_Desc | Char limit: 1023",
+  "en": "Reach the good ending (collect all keys)"
+ },
+ {
+  "id": 2004,
+  "ctx": "Trophies | Trophy_37_Title | Char limit: 127",
+  "en": "Cool Cat Counter Attack"
+ },
+ {
+  "id": 2005,
+  "ctx": "Trophies | Trophy_37_Desc | Char limit: 1023",
+  "en": "Dodge then Hit 15 Enemies as Jaguar"
+ },
+ {
+  "id": 2006,
+  "ctx": "Trophies | Trophy_38_Title | Char limit: 127",
+  "en": "Steal the Show"
+ },
+ {
+  "id": 2007,
+  "ctx": "Trophies | Trophy_38_Desc | Char limit: 1023",
+  "en": "Perform with the Dead Band at the\\nMariachi Club as El Muñeco"
+ },
+ {
+  "id": 2008,
+  "ctx": "Trophies | Trophy_39_Title | Char limit: 127",
+  "en": "Body Builder"
+ },
+ {
+  "id": 2009,
+  "ctx": "Trophies | Trophy_39_Desc | Char limit: 1023",
+  "en": "Defeat a Giant Skeleton as Uay Pek's Head"
+ },
+ {
+  "id": 2010,
+  "ctx": "Trophies | Trophy_40_Title | Char limit: 127",
+  "en": "Welcome to MY World"
+ },
+ {
+  "id": 2011,
+  "ctx": "Trophies | Trophy_40_Desc | Char limit: 1023",
+  "en": "Defeat 25 Enemies in the Living World as Uay Pek"
+ },
+ {
+  "id": 2012,
+  "ctx": "Trophies | Trophy_41_Title | Char limit: 127",
+  "en": "Jaguar's Redemption"
+ },
+ {
+  "id": 2013,
+  "ctx": "Trophies | Trophy_41_Desc | Char limit: 1023",
+  "en": "Defeat Salvador as Jaguar"
+ },
+ {
+  "id": 2014,
+  "ctx": "Trophies | Trophy_42_Title | Char limit: 127",
+  "en": "Slippery Snake"
+ },
+ {
+  "id": 2015,
+  "ctx": "Trophies | Trophy_42_Desc | Char limit: 1023",
+  "en": "Complete the Snakes in the Grass\\nChallenge without taking damage"
+ },
+ {
+  "id": 2016,
+  "ctx": "Trophies | Trophy_43_Title | Char limit: 127",
+  "en": "Explosion Therapy"
+ },
+ {
+  "id": 2017,
+  "ctx": "Trophies | Trophy_43_Desc | Char limit: 1023",
+  "en": "Kill 20 Exploders using Wall Fly while\\ncompleting the Exploder Elimination Challenge"
+ },
+ {
+  "id": 2018,
+  "ctx": "Trophies | Trophy_44_Title | Char limit: 127",
+  "en": "Snake Temple Throwdown"
+ },
+ {
+  "id": 2019,
+  "ctx": "Trophies | Trophy_44_Desc | Char limit: 1023",
+  "en": "Grab and Throw 50 Enemies\\nas Coscorrona in the Snake Temple"
+ },
+ {
+  "id": 2020,
+  "ctx": "Trophies | Trophy_45_Title | Char limit: 127",
+  "en": "Salvador’s Sister Act"
+ },
+ {
+  "id": 2021,
+  "ctx": "Trophies | Trophy_45_Desc | Char limit: 1023",
+  "en": "Visit the Mother Superior in\\nIsla Bonita as Salvador"
+ },
+ {
+  "id": 2022,
+  "ctx": "Trophies | Trophy_46_Title | Char limit: 127",
+  "en": "Bronze Champion"
+ },
+ {
+  "id": 2023,
+  "ctx": "Trophies | Trophy_46_Desc | Char limit: 1023",
+  "en": "Achieve a Bronze Medal for\\nall of Tiempochtli’s Challenges"
+ },
+ {
+  "id": 2024,
+  "ctx": "Trophies | Trophy_47_Title | Char limit: 127",
+  "en": "Silver Champion"
+ },
+ {
+  "id": 2025,
+  "ctx": "Trophies | Trophy_47_Desc | Char limit: 1023",
+  "en": "Achieve a Silver Medal for\\nall of Tiempochtli’s Challenges"
+ },
+ {
+  "id": 2026,
+  "ctx": "Trophies | Trophy_48_Title | Char limit: 127",
+  "en": "Let Sleeping Gods Lie"
+ },
+ {
+  "id": 2027,
+  "ctx": "Trophies | Trophy_48_Desc | Char limit: 1023",
+  "en": "Wake up Tiempochtli"
+ },
+ {
+  "id": 2028,
+  "ctx": "Trophies | Trophy_49_Title | Char limit: 127",
+  "en": "Chamoya’s Workout"
+ },
+ {
+  "id": 2029,
+  "ctx": "Trophies | Trophy_49_Desc | Char limit: 1023",
+  "en": "Complete the Workout Warrior Challenge as Chamoya"
+ },
+ {
+  "id": 2030,
+  "ctx": "Trophies | Trophy_00_Title | Char limit: 127",
+  "en": "Guacamastery"
+ },
+ {
+  "id": 2031,
+  "ctx": "Trophies | Trophy_00_Desc | Char limit: 1023",
+  "en": "Obtain every achievement\\nin the game"
+ },
+ {
+  "id": 2032,
+  "ctx": "Trophies | Trophy_00_DescIOS | Char limit: 1023",
+  "en": "Obtain every achievement in the game"
+ },
+ {
+  "id": 2033,
+  "ctx": "Trophies | AwardTip_DLC1 | Title of dlc1",
+  "en": "'Enemigos' Character Pack"
+ },
+ {
+  "id": 2034,
+  "ctx": "Trophies | AwardTip_DLC2 | Title of dlc2",
+  "en": "The Proving Grounds"
+ },
+ {
+  "id": 2035,
+  "ctx": "SideQuests | HappyThoughts_Prequest | ",
+  "en": "I could teach you a thing or two\\nabout Fighting Fitness.\\nBut I can sense you're not ready yet."
+ },
+ {
+  "id": 2036,
+  "ctx": "SideQuests | HappyThoughts_PickUp | ",
+  "en": "You need to mellow out luchador.\\nGo through that door behind me\\nand prove your devotion to peace."
+ },
+ {
+  "id": 2037,
+  "ctx": "SideQuests | HappyThoughts_InProgress | ",
+  "en": "You're not done yet!\\n Go through that door behind me\\nand own your inner-peace-monger."
+ },
+ {
+  "id": 2038,
+  "ctx": "SideQuests | HappyThoughts_TurnIn | ",
+  "en": "Well done luchador!\\nCheck the Skills Screen to get your calming new ability."
+ },
+ {
+  "id": 2039,
+  "ctx": "SideQuests | HappyThoughts_Complete | ",
+  "en": "Check the Skills Screen to get your calming new ability."
+ },
+ {
+  "id": 2040,
+  "ctx": "SideQuests | HappyThoughts_CompletePurchased | ",
+  "en": "Next time you're low on Health or Stamina,\\npress down to crouch.\\nThen...\\nWait for it..."
+ },
+ {
+  "id": 2041,
+  "ctx": "SideQuests | KnockbackBreaker_Prequest | ",
+  "en": "You don't know enough about Combo Fighting yet.\\nCome back and see me when you're prepared."
+ },
+ {
+  "id": 2042,
+  "ctx": "SideQuests | KnockbackBreaker_PickUp | ",
+  "en": "Knocked down? Get up faster!.\\nGo through that door behind me,\\nprove your tenacity and I'll show you how\\nto spring to your feet like a cat."
+ },
+ {
+  "id": 2043,
+  "ctx": "SideQuests | KnockbackBreaker_InProgress | ",
+  "en": "You're not done yet!\\n Go through that door behind me\\nand show me that your worthy."
+ },
+ {
+  "id": 2044,
+  "ctx": "SideQuests | KnockbackBreaker_TurnIn | ",
+  "en": "Well done luchador!\\nCheck the Skills Screen to get the Knockback Breaker."
+ }
+]

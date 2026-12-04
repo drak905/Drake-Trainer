@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1289,
+  "ctx": "Villachula | DeadShows_NPC0_Phase4and5 | ",
+  "en": "I'm dead now so I shoudn't be speaking."
+ },
+ {
+  "id": 1290,
+  "ctx": "Villachula | DeadShows_NPC1_PreQuest | ",
+  "en": "Miguel! Hurry up, that catering order has to be ready soon!"
+ },
+ {
+  "id": 1291,
+  "ctx": "Villachula | DeadShows_NPC1_QuestMoment | ",
+  "en": "What is it? Can't you see I'm busy here? \\pWhat's that...? Panchito's guitar? \\nWell, I... I let Gabriela borrow it. \\pBut she passed away last year. \\nThat reminds me... I should really visit her grave..."
+ },
+ {
+  "id": 1292,
+  "ctx": "Villachula | DeadShows_NPC1_PostQuestMomentHint | ",
+  "en": "I let Gabriela borrow Panchito's guitar, \\nbut she passed last year... \\n...I really should visit her grave..."
+ },
+ {
+  "id": 1293,
+  "ctx": "Villachula | DeadShows_NPC1_PostQuest | ",
+  "en": "Hurry up, Miguel!! \\nThese orders aren't going to make themselves!!"
+ },
+ {
+  "id": 1294,
+  "ctx": "Villachula | DeadShows_NPC2_PreQuest | ",
+  "en": "Hello, Luchador! Nice evening for a stroll, isn't it?"
+ },
+ {
+  "id": 1295,
+  "ctx": "Villachula | DeadShows_NPC2_QuestMoment | ",
+  "en": "Hmm? Oh, Pancho's Guitar...? \\nI let Arturo borrow it before I passed. \\pIf my memory serves, he likes \\nto hang out in town by the fountain."
+ },
+ {
+  "id": 1296,
+  "ctx": "Villachula | DeadShows_NPC2_PostQuestMomentHint | ",
+  "en": "I wonder if Arturo still has Panchito's guitar...? \\pIf my memory serves, he likes \\nto hang out in town by the fountain."
+ },
+ {
+  "id": 1297,
+  "ctx": "Villachula | DeadShows_NPC2_PostQuest | ",
+  "en": "I hope Panchito's guitar \\nmade it back to him safely."
+ },
+ {
+  "id": 1298,
+  "ctx": "Villachula | DeadShows_NPC3_PreQuest | ",
+  "en": "This is my favorite place to think.\\nYep, hangin' out down near the ol' dry fountain."
+ },
+ {
+  "id": 1299,
+  "ctx": "Villachula | DeadShows_NPC3_QuestMoment | ",
+  "en": "You've come looking for Panchito's Guitar? \\pWhat a coincidence! I was JUST at the Mariachi Club. \\nI went there to bring the guitar back to him."
+ },
+ {
+  "id": 1300,
+  "ctx": "Villachula | DeadShows_NPC3_PostQuest | ",
+  "en": "I'm glad Panchito got his guitar back. \\nI hope it brings him peace."
+ },
+ {
+  "id": 1301,
+  "ctx": "Villachula | DeadShows_BedsidePerson_QuestCompleteNO | ",
+  "en": "Panchito brought me so much joy through his music. \\nI'm happy to care for him in his final days. \\pWe've cancelled shows for the week, and the backstage \\nis off limits. I'm sure you understand."
+ },
+ {
+  "id": 1302,
+  "ctx": "Villachula | DeadShows_BedsidePerson_QuestMoment | ",
+  "en": "Oh, no! Luchador! You have come too late! \\pPanchito has just passed away... but he did so with \\na smile on his face, holding his beloved guitar. \\pHe left something for you backstage, to \\nthank you for your efforts. \\pI only wish you could see how \\nhappy you made him."
+ },
+ {
+  "id": 1303,
+  "ctx": "Villachula | DeadShows_BedsidePerson_QuestCompleteYES | ",
+  "en": "It makes me sad to know Panchito has gone... but \\nI know I'll see him perform again, someday."
+ },
+ {
+  "id": 1304,
+  "ctx": "Villachula | DeadShows_Patrons1_QuestCompleteNO | ",
+  "en": "When I was alive, I'd often come here to see \\nPanchito and his band play. They were legends! \\pRumor has it Panchito is almost ready to cross over... \\nand his bandmates are welcoming him to \\nthe land of the dead with a show. \\pI can't wait to see Panchito in action again!"
+ },
+ {
+  "id": 1305,
+  "ctx": "Villachula | DeadShows_Patrons1_QuestCompleteYES | ",
+  "en": "My goodness!! \\nThey sound even better \\nthan they did when I was alive! \\pDeath hasn't slowed Pancho down one bit!"
+ },
+ {
+  "id": 1306,
+  "ctx": "Villachula | DeadShows_Patrons2_QuestCompleteNO | ",
+  "en": "I wish Panchito would stop dragging his feet. \\nI've been waiting for the show to start for days!"
+ },
+ {
+  "id": 1307,
+  "ctx": "Villachula | DeadShows_Patrons2_QuestCompleteYES | ",
+  "en": "I've waited my entire afterlife to see \\nPanchito and his band perform! \\nIt was worth every moment!"
+ },
+ {
+  "id": 1308,
+  "ctx": "Villachula | DeadShows_Band_QuestCompleteNO | ",
+  "en": "We often performed here when we were alive... \\nwe were rather famous, as musicians go! \\pWe still play for our fans, but we just \\ndon't sound the same without our guitarist, Panchito. \\pWe've heard he's almost ready to pass on... \\nHow I long to see him and perform with him again!"
+ },
+ {
+  "id": 1309,
+  "ctx": "Villachula | DeadShows_Band_QuestCompleteYES | ",
+  "en": "Welcome back, Panchito! \\nHow wonderful to make music with you once more! \\pThank you for everything, Luchador!\\nWe’ll always remeeeeeember this."
+ },
+ {
+  "id": 1310,
+  "ctx": "Villachula | DeadShows_Band_QuestCompleteEXTRA | ",
+  "en": "I see you there, Señor Brett!\\nThis next one goes out to you!"
+ },
+ {
+  "id": 1311,
+  "ctx": "Villachula | DeadShows_ClubOwner_QuestCompleteNO | ",
+  "en": "Panchito and his band kept me in business for many years. \\pIf this is where he'd like to spend his \\nfinal days, the least I can do is oblige him."
+ },
+ {
+  "id": 1312,
+  "ctx": "Villachula | DeadShows_ClubOwner_QuestCompleteYES | ",
+  "en": "Farewell, old Panchito... may they treasure \\nyou in the next life as we did in this one."
+ },
+ {
+  "id": 1313,
+  "ctx": "Villachula | ShowMeYourMoves_Unimpressed1 | ",
+  "en": "Yeah... didn't think so."
+ },
+ {
+  "id": 1314,
+  "ctx": "Villachula | ShowMeYourMoves_Unimpressed2 | ",
+  "en": "Looks like you're \\nall talk and no guac."
+ },
+ {
+  "id": 1315,
+  "ctx": "Villachula | ShowMeYourMoves_Unimpressed3 | ",
+  "en": "Just another normie in a mask."
+ },
+ {
+  "id": 1316,
+  "ctx": "Villachula | ShowMeYourMoves_Phase0_Success | ",
+  "en": "Woah."
+ },
+ {
+  "id": 1317,
+  "ctx": "Villachula | ShowMeYourMoves_Phase1_Success | ",
+  "en": "Oooh."
+ },
+ {
+  "id": 1318,
+  "ctx": "Villachula | ShowMeYourMoves_Phase2_Success | ",
+  "en": "{WAVEY}Heeyy.{/WAVEY}"
+ },
+ {
+  "id": 1319,
+  "ctx": "Villachula | ShowMeYourMoves_Phase3_Success | ",
+  "en": "{SHAKY}WOW!!{/SHAKY}"
+ },
+ {
+  "id": 1320,
+  "ctx": "Villachula | ShowMeYourMoves_Phase0_Intro | ",
+  "en": "Ha. Nice belt. \\pEveryone loves luchadores now, \\nbut I was into them before they \\nwere a fashion statement. \\pHow about you, pops?"
+ },
+ {
+  "id": 1321,
+  "ctx": "Villachula | ShowMeYourMoves_Phase0_Initiate | ",
+  "en": "I bet you couldn't Uppercut your \\nway out of a wet paper bag."
+ },
+ {
+  "id": 1322,
+  "ctx": "Villachula | ShowMeYourMoves_Phase1_Intro | ",
+  "en": "Alright... that looked pretty good. But \\nUppercuts are peak mainstream. \\pI bet you've never even heard of a Dashing Derpderp."
+ },
+ {
+  "id": 1323,
+  "ctx": "Villachula | ShowMeYourMoves_Phase1_Initiate | ",
+  "en": "Think you can do one? Or do I have to \\ncall it a \"\"Dash-Punch\"\" for you?"
+ },
+ {
+  "id": 1324,
+  "ctx": "Villachula | ShowMeYourMoves_Phase2_Intro | ",
+  "en": "Okay. You know your groceries, daddy-o. \\nBut \"\"luchador\"\" isn't a label you wear. \\nIt's a way of life."
+ },
+ {
+  "id": 1325,
+  "ctx": "Villachula | ShowMeYourMoves_Phase2_Initiate | ",
+  "en": "If you're the real deal, then \\nyou'll be packing a killer Frog Slam."
+ },
+ {
+  "id": 1326,
+  "ctx": "Villachula | ShowMeYourMoves_Phase3_Intro | ",
+  "en": "{WAVEY}Heeyy.{/WAVEY} \\pI mean... not bad. \\pBut there's one more move that \\nonly a real luchador could pull off."
+ },
+ {
+  "id": 1327,
+  "ctx": "Villachula | ShowMeYourMoves_Phase3_Initiate | ",
+  "en": "Either you can do a KO Headbutt, or you can't. \\nAnd if you can't, you're just a wannabe."
+ },
+ {
+  "id": 1328,
+  "ctx": "Villachula | ShowMeYourMoves_Phase4_Victory | ",
+  "en": "{SHAKY}WOW!!{/SHAKY} Pops! I thought you were \\nplaying dress-up at first, but \\nyou're the real deal. \\pIt's been an honor watching you work. \\nMake yourself at home. Mi casa es su casa!"
+ },
+ {
+  "id": 1329,
+  "ctx": "Villachula | ShowMeYourMoves_Phase5_PostQuest | ",
+  "en": "It's an honor to be in the presence \\nof an actual luchador. \\pI'm totally putting this in my vlog."
+ },
+ {
+  "id": 1330,
+  "ctx": "Villachula | ShowMeYourMoves_Pushback | ",
+  "en": "Woah, pops! You aren't cool enough \\nto be stomping all over my house!"
+ },
+ {
+  "id": 1331,
+  "ctx": "Villachula | PinataEmporiumNew_Start1 | ",
+  "en": "Welcome to Pedro's Piñata Palace!!"
+ },
+ {
+  "id": 1332,
+  "ctx": "Villachula | PinataEmporiumNew_Start2 | ",
+  "en": "I'm Pedro, and I have a passion for two things:\\n{SHAKY}piñatas{/SHAKY} and {SHAKY}punching{/SHAKY}!!"
+ },
+ {
+  "id": 1333,
+  "ctx": "Villachula | PinataEmporiumNew_Start3 | ",
+  "en": "When the two pair... it's {SHAKY}PERFECTION{/SHAKY}!!"
+ },
+ {
+  "id": 1334,
+  "ctx": "Villachula | PinataEmporiumNew_Start4 | ",
+  "en": "Why, just look at your physique! It's like something out of mythology!\\nYou were positively {SHAKY}MADE{/SHAKY} to {SHAKY}pop piñatas!{/SHAKY}"
+ },
+ {
+  "id": 1335,
+  "ctx": "Villachula | PinataEmporiumNew_Start5 | ",
+  "en": "Luchador! {SHAKY}Sir!{/SHAKY}\\nYou {SHAKY}MUST{/SHAKY} indulge me!!"
+ },
+ {
+  "id": 1336,
+  "ctx": "Villachula | PinataEmporiumNew_Start6 | ",
+  "en": "Show me what I love to see more than anything!\\n{SHAKY}Pop these piñatas!!!{/SHAKY}"
+ },
+ {
+  "id": 1337,
+  "ctx": "Villachula | PinataEmporiumNew_Progress1 | ",
+  "en": "Magical! {SHAKY}Don't stop now!{/SHAKY}"
+ },
+ {
+  "id": 1338,
+  "ctx": "Villachula | PinataEmporiumNew_Progress2 | ",
+  "en": "Yes... {SHAKY}YES!!{/SHAKY}"
+ },
+ {
+  "id": 1339,
+  "ctx": "Villachula | PinataEmporiumNew_Progress3 | ",
+  "en": "{SHAKY}THIS IS WHAT I LIVE FOR!!!!!{/SHAKY}"
+ },
+ {
+  "id": 1340,
+  "ctx": "Villachula | PinataEmporiumNew_Blocker1 | ",
+  "en": "Luchador! {SHAKY}Sir!!{/SHAKY}\\nYou will not indulge me!?"
+ }
+]

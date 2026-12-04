@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1800,
+  "ctx": "MSE3 | E3Demo_MunecoSal03 | ",
+  "en": "Did you get all that?"
+ },
+ {
+  "id": 1801,
+  "ctx": "MSE3 | E3Demo_MunecoSal04 | ",
+  "en": "Salvador sounds kinda cross with us, huh?\\pI think we need to... {WAVEY}IMPRESS{/WAVEY} him."
+ },
+ {
+  "id": 1802,
+  "ctx": "MSE3 | E3Demo_MunecoSal05 | ",
+  "en": "You heard the man... time for BUSINESS!\\nMove out!"
+ },
+ {
+  "id": 1803,
+  "ctx": "MSE3 | E3_DodgeVines | ",
+  "en": "Press {RSTICKLEFT}/{RSTICKRIGHT} or {L2}\\nto Dodge Roll through hazards."
+ },
+ {
+  "id": 1804,
+  "ctx": "MSE3 | E3_DodgeEnemies | ",
+  "en": "Press {RSTICKLEFT}/{RSTICKRIGHT} or {L2}\\nto Dodge through Enemies\\nand hit them from behind."
+ },
+ {
+  "id": 1805,
+  "ctx": "MSE3 | E3_JumpHigh | ",
+  "en": "Tap and hold {A}\\nto Jump High."
+ },
+ {
+  "id": 1806,
+  "ctx": "MSE3 | E3_Tutorial-HookReinforce | ",
+  "en": "Press {Y} near a Hook Point\\nto swing from it."
+ },
+ {
+  "id": 1807,
+  "ctx": "MSE3 | Demo_ChickenHint | ",
+  "en": "{WAVEY}Byuck byuck...{/WAVEY}"
+ },
+ {
+  "id": 1808,
+  "ctx": "MSE3 | Demo_IntroLuchadors00 | ",
+  "en": "Help! He's too strong!"
+ },
+ {
+  "id": 1809,
+  "ctx": "MSE3 | Demo_IntroLuchadors01 | ",
+  "en": "{SHAKY}He stole the key to the {RGBA(0,255,0,255)}Relic{/RGBA} Room!{/SHAKY}"
+ },
+ {
+  "id": 1810,
+  "ctx": "MSE3 | Demo_MunecoGotKey-00 | ",
+  "en": "At last, the super secret sacred Key!"
+ },
+ {
+  "id": 1811,
+  "ctx": "MSE3 | Demo_MunecoGotKey-01 | ",
+  "en": "Byuck, byuck!"
+ },
+ {
+  "id": 1812,
+  "ctx": "MSE3 | Demo_MunecoGotKey-02 | ",
+  "en": "That's right, Gertrude darling.\\nThis opens the super secret sacred door!"
+ },
+ {
+  "id": 1813,
+  "ctx": "MSE3 | Demo_MunecoGotKey-03 | ",
+  "en": "And once we get into the super secret sacred room...\\pWe'll steal the super secret sacred {RGBA(0,255,0,255)}Relic{/RGBA}!"
+ },
+ {
+  "id": 1814,
+  "ctx": "MSE3 | Demo_MunecoGotKey-04a | ",
+  "en": "{WAVEY}Best Friends!!!!!!{/WAVEY}"
+ },
+ {
+  "id": 1815,
+  "ctx": "MSE3 | Demo_MunecoGotKey-06 | ",
+  "en": "It's showtime indeed!"
+ },
+ {
+  "id": 1816,
+  "ctx": "MSE3 | Demo_MunecoGotKey-07 | ",
+  "en": "We must get the {RGBA(0,255,0,255)}Relic{/RGBA} before he does!"
+ },
+ {
+  "id": 1817,
+  "ctx": "MSE3 | Demo_MunecoBossIntro-00 | ",
+  "en": "VERY good show, {WAVEY}thank you ladies{/WAVEY}"
+ },
+ {
+  "id": 1818,
+  "ctx": "Hell | Hell_AlanIntro00 | ",
+  "en": "Sorry, I can't let you through,\\nyou're not dead yet--\\pOh wait, you died seven years ago?\\pWe're still missing your C7-038 form,\\nand we need two passport-size photographs."
+ },
+ {
+  "id": 1819,
+  "ctx": "Hell | Hell_AlanIntro01 | ",
+  "en": "Sir. I {shaky}cannot{/shaky} let you pass until you provide me with\\nproperly completed paperwork.\\pI need a C7-038,\\nand two passport-size photographs."
+ },
+ {
+  "id": 1820,
+  "ctx": "Hell | Hell_ChickenGlidePassiveTutorial | ",
+  "en": "Hold {A} while in air as chicken to glide."
+ },
+ {
+  "id": 1821,
+  "ctx": "Hell | Hell_WallFlyPassiveTutorial | ",
+  "en": "Press {Y}+{LSTICKLEFT}/{LSTICKRIGHT} from a wall to Wall Fly."
+ },
+ {
+  "id": 1822,
+  "ctx": "Hell | Hell_PassingAlan00 | ",
+  "en": "I can't let you pass without the proper paperwork!\\pThis is a {wavey}restricted area!!{/wavey} We're dealing with a\\nCode-04 \"\"large plant with bird\"\" emergency here.\\pWhere is your C7-038 form,\\nand your two passport-size photographs?"
+ },
+ {
+  "id": 1823,
+  "ctx": "Hell | Hell_PassingAlan01 | ",
+  "en": "Wait a minute Alan, what do you even mean by a C7-038?\\pDo you mean the obsolete C7-038-A,\\nor the subsequent C7-038-C?"
+ },
+ {
+  "id": 1824,
+  "ctx": "Hell | Hell_PassingAlan02 | ",
+  "en": "W-what? I-I don't know!"
+ },
+ {
+  "id": 1825,
+  "ctx": "Hell | Hell_PassingAlan03 | ",
+  "en": "Then you're {SHAKY}FIRED!{/SHAKY} C7-038-C ya later!"
+ },
+ {
+  "id": 1826,
+  "ctx": "Hell | Hell_PassingAlan04 | ",
+  "en": "Huh!? {SHAKY}NOOOO!!!{/SHAKY}"
+ },
+ {
+  "id": 1827,
+  "ctx": "Hell | Hell_PassingAlan05 | ",
+  "en": "Sorry Juan, the quality of my employees has been shockingly poor lately.\\pPeople just aren't dying to be bureaucrats like they used to."
+ },
+ {
+  "id": 1828,
+  "ctx": "Hell | Hell_PassingAlanAfter00 | ",
+  "en": "Juan, we have some open positions I'd like to fill.\\pLet me know if you're interested in\\nan interview after you're done saving the world."
+ },
+ {
+  "id": 1829,
+  "ctx": "Hell | Hell_ShortcutRepairMan01 | ",
+  "en": "Hey buddy, this hallway is under repairs.\\pWe can't let anyone through outside of our\\nwork hours, and we don't start until 11.\\pYou can try the elevator shaft if you want...\\nit might go around..."
+ },
+ {
+  "id": 1830,
+  "ctx": "Hell | Hell_ShortcutRepairMan01a | ",
+  "en": "Buddy! The elevator shaft is right behind you."
+ },
+ {
+  "id": 1831,
+  "ctx": "Hell | Hell_ShortcutRepairMan01b | ",
+  "en": "The commute here is killing me! Two lakes of fire to cross,\\nbumper-to-bumper demons... I can’t believe\\nI signed on for eternity."
+ },
+ {
+  "id": 1832,
+  "ctx": "Hell | Hell_ShortcutRepairManB_01b | ",
+  "en": "{WAVEY}zzzzzzzzzzzzzz...{/WAVEY} *snrk*\\nHmm?... 5 more minutes, Mamá..."
+ },
+ {
+  "id": 1833,
+  "ctx": "Hell | Hell_ShortcutRepairManB_01c | ",
+  "en": "I don't... wanna... go to school...\\p...\\p {WAVEY}...zzzzzzzzzz...{/WAVEY}"
+ },
+ {
+  "id": 1834,
+  "ctx": "Hell | Hell_ShortcutRepairManC_01 | ",
+  "en": "Let me tell you, repairing this hallway\\nhas been one hell of a job!"
+ },
+ {
+  "id": 1835,
+  "ctx": "Hell | Hell_ShortcutRepairManC_01a | ",
+  "en": "Oh it's you again. I guess the shaft {WAVEY}DOESN'T{/wavey} go around!\\pWell buddy... you win some you lose some I guess!\\nYou can come through here now if you want.\\pPrepare to be blown away by the fruits of our labor,\\na true mechanical marvel."
+ },
+ {
+  "id": 1836,
+  "ctx": "Hell | Hell_WallflyRepairMan01 | ",
+  "en": "Hey bub. You tryin' to get around the construction?\\pI think you gotta go that way.\\nYeah... over that giant pool of lava,\\ndon't ask me how.\\pWatch yer toes!"
+ },
+ {
+  "id": 1837,
+  "ctx": "Hell | Hell_WallflyRepairMan02 | ",
+  "en": "Back so soon? Hah! Yeah right!\\nWhaddya gonna do... FLY?"
+ },
+ {
+  "id": 1838,
+  "ctx": "Hell | Hell_WallflyRepairMan03 | ",
+  "en": "...Oh."
+ },
+ {
+  "id": 1839,
+  "ctx": "Hell | Hell_WallflyRepairMan04 | ",
+  "en": "A flying luchador... Now I've seen everything."
+ },
+ {
+  "id": 1840,
+  "ctx": "Hell | Hell_BeachChicken01 | ",
+  "en": "Looking for the {RGBA(98,255,176,255)}Temple of the Snake{/RGBA}, Chosen One?\\pYou'll find {RGBA(2,188,197,255)}Isla Bonita{/RGBA} just past this inordinately long\\npool of water. Pass through there to get to the {RGBA(98,255,176,255)}Snake Temple{/RGBA}.\\pHave a safe flight!"
+ },
+ {
+  "id": 1841,
+  "ctx": "Hell | Hell_BeachChicken01_DW | ",
+  "en": "Heading to the {RGBA(98,255,176,255)}Temple of the Snake{/RGBA}, Chosen One?\\pYou must first go to {RGBA(2,188,197,255)}Isla Bonita{/RGBA}.\\nIt's just past this excessively lengthy body of water."
+ },
+ {
+  "id": 1842,
+  "ctx": "Hell | UayChivo_WallFlyUnlocked00 | ",
+  "en": "Hi Juan, it's nice to meet you,\\nI'm the Uay Chivo from the Therapist Timeline.\\pHow's the quest going? Wanna discuss your emotional state?"
+ },
+ {
+  "id": 1843,
+  "ctx": "Hell | UayChivo_WallFlyUnlocked01 | ",
+  "en": "Alright, so how is this whole adventure\\nthing striking you? Going okay?\\pConcerned about the fate of the Mexiverse, I see, I see.\\nUnderstandable.\\pAnd you must miss your family terribly with all this going on.\\pThat's true, saving all the timelines from obliteration\\nIS still kind of a way of taking care of them.\\pBut obviously you'd like to be there with them.\\pOh, yeah, I can see it being kinda troubling meeting\\nthe dead versions of you and Lupita.\\pYeah, they do seem like they're at peace now.\\nThey're doing well!\\pWell he's just a skull!!!\\nAnd it's perfectly normal to get a little out of shape after starting a family.\\nYou can still pull off this getup for sure.\\pOkay. I'm glad we had this chat.\\nNow let me teach you Wall Fly!"
+ },
+ {
+  "id": 1844,
+  "ctx": "Hell | UayChivo_WallFlyUnlocked02 | ",
+  "en": "I understand completely.\\nLet me just teach you Wall Fly then."
+ },
+ {
+  "id": 1845,
+  "ctx": "Hell | UayChivo_WallFlyUnlocked03 | ",
+  "en": "Press {Y}+{LSTICKLEFT}/{LSTICKRIGHT} from a wall\\n to fly great distances!"
+ },
+ {
+  "id": 1846,
+  "ctx": "Hell | UayChivo_WallFlyUnlocked_After | ",
+  "en": "To use Wall Fly,\\npress {Y}+{LSTICKLEFT}/{LSTICKRIGHT} from a wall.\\pNow you can just fly over your problems and ignore them!\\nThough maybe that isn’t so healthy..."
+ },
+ {
+  "id": 1847,
+  "ctx": "Hell | Hell_FirstChickenScene02 | ",
+  "en": "Chosen One!! Hearing our plea, you have come!\\nYour bravery is unmatched!"
+ },
+ {
+  "id": 1848,
+  "ctx": "Hell | Hell_FirstChickenScene03 | ",
+  "en": "The {RGBA(255,204,0,255)}Bird-who-must-not-be-named{/RGBA}\\nfled to these barrens with our\\nprecious {WAVEY}{RGBA(255,255,0,255)}Golden Egg{/RGBA}{/WAVEY}."
+ }
+]

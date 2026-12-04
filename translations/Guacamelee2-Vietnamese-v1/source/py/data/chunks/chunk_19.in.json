@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1160,
+  "ctx": "Villachula | VillachulaNPC02-00 | ",
+  "en": "We've been thinking about moving out to a\\nsmaller town for when the baby arrives.\\pNot that {RGBA(255,153,0,255)}Villachula{/RGBA} isn't beautiful, we just\\nthink we'd like to settle down somewhere quieter."
+ },
+ {
+  "id": 1161,
+  "ctx": "Villachula | VillachulaNPC03-SeeJaguar00 | ",
+  "en": "Have you heard there's a muscular cat-man\\nstaying in the posada??"
+ },
+ {
+  "id": 1162,
+  "ctx": "Villachula | VillachulaNPC03-SeeJaguar01 | ",
+  "en": "I didn't think they let you have animals in there."
+ },
+ {
+  "id": 1163,
+  "ctx": "Villachula | VillachulaNPC03-SeeXtabay | ",
+  "en": "Hey Luchador, have you met that sorceress a bit outside town?\\pYeah, she lives out in the desert.\\nThey're always singing and dancing over there."
+ },
+ {
+  "id": 1164,
+  "ctx": "Villachula | VillachulaNPC03-Later01 | ",
+  "en": "A lot of interesting characters come through this town."
+ },
+ {
+  "id": 1165,
+  "ctx": "Villachula | VillachulaNPC03-Later02 | ",
+  "en": "It's our remarkable aqueducts.\\nThey draw the eye."
+ },
+ {
+  "id": 1166,
+  "ctx": "Villachula | VillachulaNPC04 | ",
+  "en": "I find the rain to be quite refreshing.\\nIt's always so hot here."
+ },
+ {
+  "id": 1167,
+  "ctx": "Villachula | VillachulaNPC06 | ",
+  "en": "Have you ever looked at a cactus and\\nwondered... what it'd be like to hug one?\\p...No? Oh, uhh. Me neither."
+ },
+ {
+  "id": 1168,
+  "ctx": "Villachula | VillachulaNPC07 | ",
+  "en": "This flower shop has been owned and run by\\nmy family for four generations.\\pBut I'm not sure that I want to carry on the family business.\\nI kind of hope my little sister will want to take care of it instead...\\pBut she keeps making growling noises."
+ },
+ {
+  "id": 1169,
+  "ctx": "Villachula | VillachulaNPC08 | ",
+  "en": "My mamá and papá want me or my hermana to take\\nover the family business when we grow up.\\pBut I don't wanna. When I grow up, I wanna be something cool!\\nLike a toy maker! Or a wrestling coach!\\p...Or an ALLIGATOR!"
+ },
+ {
+  "id": 1170,
+  "ctx": "Villachula | VillachulaNPC09 | ",
+  "en": "I'm practicing to become a star soccer player!\\pI'd let you kick this ball around with me, but\\nI'm nervous you might launch it into space."
+ },
+ {
+  "id": 1171,
+  "ctx": "Villachula | VillachulaNPC10 | ",
+  "en": "This restaurant is holding its\\nmonthly tamal eating contest tonight.\\pAm I competing? You bet your sweet luchador tights!\\nWinner gets ten free tamales! Wish me luck!"
+ },
+ {
+  "id": 1172,
+  "ctx": "Villachula | VillachulaNPC11 | ",
+  "en": "I'm going to be playing here with\\nthe rest of my band tonight.\\pWill I be seeing you in the audience?\\nShould be a great time!"
+ },
+ {
+  "id": 1173,
+  "ctx": "Villachula | VillachulaNPC12 | ",
+  "en": "There's a mysterious woman who visits\\nhere from the {RGBA(255,0,128,255)}Badlands{/RGBA} sometimes.\\pThey say she's some kind of {WAVEY}witch{/WAVEY} or {WAVEY}sorceress{/WAVEY}..."
+ },
+ {
+  "id": 1174,
+  "ctx": "Villachula | VillachulaNPC13 | ",
+  "en": "I've been seeing these peculiar dark clouds lately.\\pHopefully it's just weird weather,\\nbut I'm having a strange feeling in my gut...\\pThough that may have been the Pepper Emporium."
+ },
+ {
+  "id": 1175,
+  "ctx": "Villachula | VillachulaNPC14 | ",
+  "en": "We {RGBA(255,153,0,255)}Villachula{/RGBA} townspeople are very proud\\nof our tall, beautiful cacti. Don't touch them!\\pOh, not because they're delicate\\nor anything. Just razor sharp."
+ },
+ {
+  "id": 1176,
+  "ctx": "Villachula | VillachulaNPC15 | ",
+  "en": "Hey! It's kinda nice to\\nsee a fellow luchador in town.\\pHow 'bout it, bud? Care for a test of strength?\\nYou're busy? Maybe some other time, then! "
+ },
+ {
+  "id": 1177,
+  "ctx": "Villachula | VillachulaNPC16 | ",
+  "en": "Maaaan... it's like it never stops raining.\\pI spent, like, FOREVER making my hair look\\nperfectly disheveled this morning, and the\\nrain just smoothed it right out. Ugh..."
+ },
+ {
+  "id": 1178,
+  "ctx": "Villachula | VillachulaNPC17 | ",
+  "en": "I wonder if there are any new restaurants in town?\\nHEY! DOES ANYONE KNOW ABOUT ANY NEW RESTAURANTS?"
+ },
+ {
+  "id": 1179,
+  "ctx": "Villachula | VillachulaNPC18 | ",
+  "en": "When I was a kid, I didn't expect\\nthat I'd be playing music for a living.\\pI always thought maybe I'd pilot giant robots\\nand fight huge space monsters."
+ },
+ {
+  "id": 1180,
+  "ctx": "Villachula | VillachulaNPC19 | ",
+  "en": "My basket makes a surprisingly effective parasol. Which is\\nhelpful, because it seems like it never stops raining here."
+ },
+ {
+  "id": 1181,
+  "ctx": "Villachula | VillachulaCabezon01_01 | ",
+  "en": "{wavey}Juan!{/wavey} I thought you were dead, buddy!\\pIt's me, Cabezón!\\p...So this can only mean one thing:\\nYou're from another timeline!\\nI KNEW things were getting weird around here.\\pI've always been intrigued by the idea of timeline rifts.\\nHow do they work? How are they created?\\pHow come they sometimes close immediately after entry,\\nyet other times stay open forever?\\pSeems pretty convenient.\\nIn any case, it's great to see you man!"
+ },
+ {
+  "id": 1182,
+  "ctx": "Villachula | VillachulaCabezon02_01 | ",
+  "en": "Juan, my man! Have you seen??\\nThe voids are all over the place now... It's becoming\\nmore and more dangerous to wander around.\\pI've been reading up on them, and it\\nseems they may be caused by a weakening\\nof the barriers between timelines.\\pThat's bad news, right!?\\pI'm gonna take my boat out for a spin and\\nthen get back to reading - I'll keep you\\nposted if I learn anything helpful."
+ },
+ {
+  "id": 1183,
+  "ctx": "Villachula | VillachulaNPCDead00 | ",
+  "en": "We're preparing for another fiesta tonight!\\pWe throw parties pretty often here.\\nNo responsibilities in the afterlife!"
+ },
+ {
+  "id": 1184,
+  "ctx": "Villachula | VillachulaNPCDead01 | ",
+  "en": "Should we decorate with the\\nblue or green streamers tonight?\\pOr... wait for it... aquamarine?"
+ },
+ {
+  "id": 1185,
+  "ctx": "Villachula | VillachulaNPCDead02 | ",
+  "en": "Uh oh, did I remember to invite Diego?\\pI forgot to add him to the guest list last time.\\nHe wasn't too happy about that."
+ },
+ {
+  "id": 1186,
+  "ctx": "Villachula | VillachulaNPCDead03 | ",
+  "en": "Another beautiful day.\\nAnd the market is bustling!"
+ },
+ {
+  "id": 1187,
+  "ctx": "Villachula | VillachulaNPCDead04 | ",
+  "en": "Have you met X'Tabay, the beautiful witch\\nwho lives in the {RGBA(255,0,128,255)}Badlands{/RGBA}?\\pShe visits town sometimes.\\nA lot of the items at this shop come from her."
+ },
+ {
+  "id": 1188,
+  "ctx": "Villachula | VillachulaNPCDead05 | ",
+  "en": "This store has been a historical\\nlandmark here for almost 70 years.\\pYeah, it's old now, but I love it!\\nSure would be a shame to see it torn down.\\pYep, a real shame."
+ },
+ {
+  "id": 1189,
+  "ctx": "Villachula | VillachulaNPCDead06 | ",
+  "en": "I love all of the neon signs in this town.\\nSo bright and vibrant! They make me feel alive...ish."
+ },
+ {
+  "id": 1190,
+  "ctx": "Villachula | VillachulaNPCDead07 | ",
+  "en": "My nephew told me some wild stories about\\na giant living cactus and a talking vulture...\\pHe says he saw them in the {RGBA(255,0,128,255)}Badlands{/RGBA}.\\nWhat a kidder! We all know cacti aren't alive."
+ },
+ {
+  "id": 1191,
+  "ctx": "Villachula | VillachulaNPCDead08 | ",
+  "en": "...\\pHuh? Oh, sorry. Just kinda spacing out\\nlooking at those... spooky black blobs in the sky.\\pMesmerizing. I'm into it."
+ },
+ {
+  "id": 1192,
+  "ctx": "Villachula | VillachulaNPCDead09 | ",
+  "en": "Omigosh, X'Tabay has SUCH. AWESOME. HAIR.\\pI wish MY hair were constantly\\nflowing in an unseen wind like hers. *sigh*"
+ },
+ {
+  "id": 1193,
+  "ctx": "Villachula | VillachulaNPCDead10 | ",
+  "en": "Hey... You ever wonder why we're here?\\nLike, why not 50 yards over in that direction?"
+ },
+ {
+  "id": 1194,
+  "ctx": "Villachula | VillachulaNPCDead11 | ",
+  "en": "This is my favorite balcony. You get\\na lovely view of {RGBA(0,204,102,255)}Los Manglares{/RGBA} from here."
+ },
+ {
+  "id": 1195,
+  "ctx": "Villachula | VillachulaNPCDead12 | ",
+  "en": "This is the quieter side of town.\\nNot so many rowdy parties being thrown here.\\pWe're more into silent mariachi."
+ },
+ {
+  "id": 1196,
+  "ctx": "Villachula | VillachulaNPCDead13 | ",
+  "en": "This bush has the nicest flowers\\nin the {WAVEY}whoooole{/WAVEY} town!\\pI would know. I water and care for it myself."
+ },
+ {
+  "id": 1197,
+  "ctx": "Villachula | VillachulaNPCDead14 | ",
+  "en": "Wuh-oh. I miiiight have accidentally\\nlocked myself out of my house.\\pDo you know any good locksmiths, Luchador?"
+ },
+ {
+  "id": 1198,
+  "ctx": "Villachula | VillachulaNPC-PreBet00 | ",
+  "en": "Did my eyes deceive me? Was that\\nSalvador the Snake that just passed by me?\\pWhoever that was, he beelined it\\nstraight for the Alebrije Alegre."
+ },
+ {
+  "id": 1199,
+  "ctx": "Villachula | VillachulaNPC-PreBet01 | ",
+  "en": "I caught a glimpse of a real scary-looking\\nfigure heading towards the Alebrije Alegre.\\pI'm talkin' REAL scary. It almost looked\\nfor a second like his eyes were made of fire...\\p...not his whole head or anything, that would just look silly."
+ }
+]

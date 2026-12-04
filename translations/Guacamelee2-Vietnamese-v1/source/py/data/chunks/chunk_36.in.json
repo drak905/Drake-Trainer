@@ -1,0 +1,322 @@
+[
+ {
+  "id": 2096,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_05b2 | ",
+  "en": "Nice 'butt.\\pI mean HEADBUTT, you narcissist!\\nMoving on..."
+ },
+ {
+  "id": 2097,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_06a-outside | ",
+  "en": "Sometimes I miss my old boss Calaca.\\nSure, he was evil. Sure, he kidnapped El Presidente’s daughter.\\nSure, he had a creepy little moustache.\\pBut did he deserve to die? Probably.\\nAnyways it looks like we have some things to catch up on,\\nhead inside."
+ },
+ {
+  "id": 2098,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_06a | ",
+  "en": "Float like a butterfly, slide like a chicken!\\nPollo slide time!"
+ },
+ {
+  "id": 2099,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_06b | ",
+  "en": "Now that you’ve got the basics down, come talk to me again\\nsometime if you want to get... extracurricular..."
+ },
+ {
+  "id": 2100,
+  "ctx": "SideQuests | FlameFaceCombatChallenge_01a-outside | ",
+  "en": "So let’s see, that’s six training sessions,\\nrental time in the bar, my consulting fee,\\nplus Poncho’s medical bills...\\pWhat, did you think this was all free?\\pAlright, tell you what: Bring me back a bite of that\\nsacred guacamole and we’ll call it even.\\nI hear that stuff kicks like a mule!"
+ },
+ {
+  "id": 2101,
+  "ctx": "SideQuests | FlameFaceCombatChallenge_01a | ",
+  "en": "I know you’ve made progress as a luchador,\\nbut I want to see your wild side.\\pShow me your best pollo moves!"
+ },
+ {
+  "id": 2102,
+  "ctx": "SideQuests | FlameFaceCombatChallenge_01b | ",
+  "en": "Alright that was pretty pecking awesome!\\pI've got one last challenge for you, when you’re ready."
+ },
+ {
+  "id": 2103,
+  "ctx": "SideQuests | FlameFaceCombatChallenge_02a-outside | ",
+  "en": "This is it luchador, the last thing I have to teach you!\\pI would say the student has surpassed the teacher,\\nbut I could still kick your butt blindfolded any day of the week.\\pWait what is that look... okay okay!\\nJeez! I was just kidding.\\pCool off for a few and I’ll see you inside."
+ },
+ {
+  "id": 2104,
+  "ctx": "SideQuests | FlameFaceCombatChallenge_02a | ",
+  "en": "Juan, this is the last challenge I have for you.\\nI know, so sad.\\pShow me your true mastery as a luchador!"
+ },
+ {
+  "id": 2105,
+  "ctx": "SideQuests | FlameFaceCombatChallenge_02b | ",
+  "en": "HOLY GIBLETS! You, hombre, are one badass luchador.\\nEven my cousin Grillby would be proud.\\pUntil next game! I’m going to go drink myself into oblivion."
+ },
+ {
+  "id": 2106,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter01 | ",
+  "en": "WAAAAAaaaaaait just a second!"
+ },
+ {
+  "id": 2107,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter01b | ",
+  "en": "I just remembered... You might have the moves,\\nbut there's one thing you'll never have...\\pMy mastery over the Hit-Streak Meter!"
+ },
+ {
+  "id": 2108,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter02 | ",
+  "en": "I just keep whacking stuff without stopping or getting hit,\\nand it starts adding up!\\pI can get a 49-hit combo!\\nMWAHAHAHA!"
+ },
+ {
+  "id": 2109,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter02b | ",
+  "en": "Hit enemies until you reach 25 on your Hit-Streak Meter."
+ },
+ {
+  "id": 2110,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter03 | ",
+  "en": "Okay.\\nNow, if you get hit b-"
+ },
+ {
+  "id": 2111,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter04 | ",
+  "en": "PONCHO!!!!!\\pYOU CANNOT ATTACK SOMEONE IN A CONVERSATION!!!\\nTHAT IS AGAINST THE LAW!!!\\pNOW GET OUT OF MY FLAMING FACE!!!"
+ },
+ {
+  "id": 2112,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter05 | ",
+  "en": "ANYWAYS, if you do ever get hit like that,\\nyour Hit-Streak Meter will reset."
+ },
+ {
+  "id": 2113,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter06 | ",
+  "en": "Now try and break my record of 49 Hits.\\nYou'll see, it's impossible."
+ },
+ {
+  "id": 2114,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter06b | ",
+  "en": "Hit enemies until you reach 50 on your Hit-Streak Meter."
+ },
+ {
+  "id": 2115,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter07 | ",
+  "en": "WHAT! {WAVEY}NOOOOO{/WAVEY}!!!\\pI don't know how you broke my record, Luchador.\\nYou must have been using power moves to get\\neven bigger numbers with each hit.\\pYou cheater.\\pNow get out of here, and don't even look\\nat the benefits you can get on my skill tree."
+ },
+ {
+  "id": 2116,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter_Reset | ",
+  "en": "You've lost your hit-streak!\\nKeep hitting enemies and don't get hit yourself."
+ },
+ {
+  "id": 2117,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_Quit01 | ",
+  "en": "Ready to give up already?"
+ },
+ {
+  "id": 2118,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter_UppercutHint | ",
+  "en": "Don't even THINK about using\\nRooster Uppercutt for extra combo points!!"
+ },
+ {
+  "id": 2119,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter_MoveCancelHint | ",
+  "en": "This next one is a quick one... you'll have to\\ninterrupt one power move with another!"
+ },
+ {
+  "id": 2120,
+  "ctx": "SideQuests | FlameFaceCombatTutorial_HitMeter_DodgeCancelHint | ",
+  "en": "You'll have to move fast here. Try\\ncancelling your power move with a roll!"
+ },
+ {
+  "id": 2121,
+  "ctx": "RPGTest | RPG_ACTION_HEAL | ",
+  "en": "Heal"
+ },
+ {
+  "id": 2122,
+  "ctx": "RPGTest | RPG_Battle_BossName | ",
+  "en": "El Trio de\\nla Montaña"
+ },
+ {
+  "id": 2123,
+  "ctx": "RPGTest | RPG_Battle_PlayerPhase | ",
+  "en": "Player turn"
+ },
+ {
+  "id": 2124,
+  "ctx": "RPGTest | RPG_Battle_EnemyPhase | ",
+  "en": "Enemy turn"
+ },
+ {
+  "id": 2125,
+  "ctx": "RPGTest | RPG_Battle_GreenSkelName | ",
+  "en": "Goon"
+ },
+ {
+  "id": 2126,
+  "ctx": "RPGTest | RPG_Battle_HeavyHandName | ",
+  "en": "Heavy\\nHand"
+ },
+ {
+  "id": 2127,
+  "ctx": "RPGTest | RPG_Battle_RedSkelName | ",
+  "en": "Chucker"
+ },
+ {
+  "id": 2128,
+  "ctx": "RPGTest | RPG_Battle_ThreeSwordName | ",
+  "en": "Stabber"
+ },
+ {
+  "id": 2129,
+  "ctx": "RPGTest | RPG_Victory | ",
+  "en": "Victory!"
+ },
+ {
+  "id": 2130,
+  "ctx": "RPGTest | RPG_VictoryExp | ",
+  "en": "You got %d experience points!"
+ },
+ {
+  "id": 2131,
+  "ctx": "RPGTest | RPG_Skill00 | ",
+  "en": "Quick Blink skill leveled up!"
+ },
+ {
+  "id": 2132,
+  "ctx": "RPGTest | RPG_Skill01 | ",
+  "en": "Charisma stat increased (+1)!"
+ },
+ {
+  "id": 2133,
+  "ctx": "RPGTest | RPG_Skill02 | ",
+  "en": "Menu Expertise increased (+1)!"
+ },
+ {
+  "id": 2134,
+  "ctx": "RPGTest | RPG_Skill03 | ",
+  "en": "Patience stat increased (+1)!"
+ },
+ {
+  "id": 2135,
+  "ctx": "RPGTest | RPG_Item00 | use translations obtained below",
+  "en": "You found: Bone Dust"
+ },
+ {
+  "id": 2136,
+  "ctx": "RPGTest | RPG_Item01 | use translations obtained below",
+  "en": "You found: Grave Sombrero x 2"
+ },
+ {
+  "id": 2137,
+  "ctx": "RPGTest | RPG_Item02 | use translations obtained below",
+  "en": "You found: Antidote x 4"
+ },
+ {
+  "id": 2138,
+  "ctx": "RPGTest | RPG_Item03 | use translations obtained below",
+  "en": "You found: Tattered Cloth x 5"
+ },
+ {
+  "id": 2139,
+  "ctx": "RPGTest | RPG_Item04 | use translations obtained below",
+  "en": "You found: Suspect Mushroom"
+ },
+ {
+  "id": 2140,
+  "ctx": "RPGTest | RPG_Item05 | use translations obtained below",
+  "en": "You found: Tattered Cloth x 23"
+ },
+ {
+  "id": 2141,
+  "ctx": "RPGTest | RPG_Item06 | use translations obtained below",
+  "en": "You found: Musical Instrument (smashed) x 3"
+ },
+ {
+  "id": 2142,
+  "ctx": "RPGTest | RPG_Item07 | use translations obtained below",
+  "en": "You found: XXL Poncho"
+ },
+ {
+  "id": 2143,
+  "ctx": "RPGTest | RPG_Item08 | use translations obtained below",
+  "en": "You found: Actual treasure"
+ },
+ {
+  "id": 2144,
+  "ctx": "RPGTest | RPG_Item_start | ",
+  "en": "You found: {TEXT}"
+ },
+ {
+  "id": 2145,
+  "ctx": "RPGTest | RPG_Item00_end | ",
+  "en": "Bone Dust"
+ },
+ {
+  "id": 2146,
+  "ctx": "RPGTest | RPG_Item01_end | ",
+  "en": "Grave Sombrero x 2"
+ },
+ {
+  "id": 2147,
+  "ctx": "RPGTest | RPG_Item02_end | ",
+  "en": "Antidote x 4"
+ },
+ {
+  "id": 2148,
+  "ctx": "RPGTest | RPG_Item03_end | ",
+  "en": "Tattered Cloth x 5"
+ },
+ {
+  "id": 2149,
+  "ctx": "RPGTest | RPG_Item04_end | ",
+  "en": "Suspect Mushroom"
+ },
+ {
+  "id": 2150,
+  "ctx": "RPGTest | RPG_Item05_end | ",
+  "en": "Tattered Cloth x 23"
+ },
+ {
+  "id": 2151,
+  "ctx": "RPGTest | RPG_Item06_end | ",
+  "en": "Musical Instrument (smashed) x 3"
+ },
+ {
+  "id": 2152,
+  "ctx": "RPGTest | RPG_Item07_end | ",
+  "en": "XXL Poncho"
+ },
+ {
+  "id": 2153,
+  "ctx": "RPGTest | RPG_Item08_end | ",
+  "en": "Actual treasure"
+ },
+ {
+  "id": 2154,
+  "ctx": "RPGTest | RPG_IntroNPC_Spiel00 | ",
+  "en": "You there!\\nPlease, if you can, help our humble town!"
+ },
+ {
+  "id": 2155,
+  "ctx": "RPGTest | RPG_IntroNPC_Spiel01 | ",
+  "en": "A shadowy figure was seen climbing the Sacred Mountain...\\pSome sort of shambling beast,\\nmaking horrific sounds..."
+ },
+ {
+  "id": 2156,
+  "ctx": "RPGTest | RPG_IntroNPC_Spiel02 | ",
+  "en": "That's when the troubles began.\\pThis volcano had not been active for centuries,\\nbut now our homes are being destroyed!"
+ },
+ {
+  "id": 2157,
+  "ctx": "RPGTest | RPG_IntroNPC_Spiel03 | ",
+  "en": "The Old Gods must be angry with us...\\nI fear they won't stop until those beasts are vanquished..."
+ },
+ {
+  "id": 2158,
+  "ctx": "RPGTest | RPG_IntroNPC_Spiel04 | ",
+  "en": "Unless someone can help us...\\nour town is toast."
+ },
+ {
+  "id": 2159,
+  "ctx": "RPGTest | RPG_IntroNPC_Spiel05 | ",
+  "en": "The path up the mountain is treacherous, though.\\nEspecially now.\\pIf you plan to brave it,\\njust please be careful."
+ }
+]

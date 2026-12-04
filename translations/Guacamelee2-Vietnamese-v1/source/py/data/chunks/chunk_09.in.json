@@ -1,0 +1,312 @@
+[
+ {
+  "id": 588,
+  "ctx": "Telenovela | Intro_Pueblucho_ChivoAfter_24_01 | ",
+  "en": "Don't worry Juan, I promise we'll get you back home\\nas soon as the relics are safe.\\p...\\pHow's your mother by the way?"
+ },
+ {
+  "id": 589,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Placeholder | ",
+  "en": "The mansion ruins are that way.\\nNo one is allowed to go there, for reasons."
+ },
+ {
+  "id": 590,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Man05_01 | ",
+  "en": "It's our hero, Juan!\\pI can never thank you enough\\nfor saving us in the last game!\\pCome dine at my restaurant someday, I'll hook you up.\\nOne free appetizer, on me..."
+ },
+ {
+  "id": 591,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Man05_02 | ",
+  "en": "Just not today though."
+ },
+ {
+  "id": 592,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Man06_01 | ",
+  "en": "Juan! Looking for avocados?\\nFray bought them all today, sorry.\\pMaybe you should go see him\\nin the church."
+ },
+ {
+  "id": 593,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman05_02 | ",
+  "en": "It's so strange...\\pI've been knitting for hours and I\\nfeel like this thing isn't getting any longer..."
+ },
+ {
+  "id": 594,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman02_02 | ",
+  "en": "Juan, so nice to see you out and about!\\nI know Lupita worries sometimes.\\pYou’ll have to bring the family over again\\nfor dinner sometime soon. My new tortilla soup\\nrecipe will knock your calcetines off!"
+ },
+ {
+  "id": 595,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman03_01 | ",
+  "en": "This house means so much to me.\\pIt was actually built by my great-great-\\pgreat-great-great-great-great-great\\ngreat-great-great-great-great-great\\pfriend Hector."
+ },
+ {
+  "id": 596,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman03_02 | ",
+  "en": "You sure you want to hear that whole thing again?"
+ },
+ {
+  "id": 597,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman04_03 | ",
+  "en": "Hello, hero! Just another\\npeaceful day in our beautiful town."
+ },
+ {
+  "id": 598,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman04_04 | ",
+  "en": "...Whoops. I've forgotten why\\nI was pacing back and forth here."
+ },
+ {
+  "id": 599,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman07_03 | ",
+  "en": "We don't see many luchadores\\naround these parts anymore.\\pI see you're still wearing your belt proudly\\nafter all these years, though!"
+ },
+ {
+  "id": 600,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman07_04 | ",
+  "en": "Nice to see it still fits you!\\p...Mostly."
+ },
+ {
+  "id": 601,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman09_01 | ",
+  "en": "Hey Juan, you wanted to buy some avocados?\\pYou might be able to find someone who\\nsells them up next to the church."
+ },
+ {
+  "id": 602,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman09_02 | ",
+  "en": "Sorry I need these ones."
+ },
+ {
+  "id": 603,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Woman09_03 | ",
+  "en": "These ones? Oh, no. Sorry. These are just\\nvery, very convincing sculptures of avocados."
+ },
+ {
+  "id": 604,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_01 | ",
+  "en": "Oh Juan, you'd like some avocados?\\pI had a full barrel earlier\\ntoday but I’m almost out.\\pTell you what: Get rid of the empty barrel for me\\nand I’ll give you a few from my private stash."
+ },
+ {
+  "id": 605,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_01b | ",
+  "en": "I would do it myself, but I'm sworn to a life of non-violence.\\nGive that barrel a good beating for me!"
+ },
+ {
+  "id": 606,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_01_bp1 | ",
+  "en": "It's cracking!"
+ },
+ {
+  "id": 607,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_01_bp2 | ",
+  "en": "{WAVEY}Keep going, hero!{/WAVEY}"
+ },
+ {
+  "id": 608,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_01_wrapup | ",
+  "en": "Sorry, I thought it'd be easier!\\pHere you go--"
+ },
+ {
+  "id": 609,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_02 | ",
+  "en": "I hope it's not the beginning of another disaster like last time!\\nThat would mean a whole new adventure, how exhausting!"
+ },
+ {
+  "id": 610,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_03 | ",
+  "en": "{SHAKY}¡Caramba!{/SHAKY} What was THAT?"
+ },
+ {
+  "id": 611,
+  "ctx": "Telenovela | Intro_Pueblucho_NPC_Fray_04 | ",
+  "en": "Juan, can you go see what's happening?!?"
+ },
+ {
+  "id": 612,
+  "ctx": "Telenovela | Intro_Pueblucho_PunchTut | ",
+  "en": "Press {X} to punch! "
+ },
+ {
+  "id": 613,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_Rando_01 | ",
+  "en": "Those weird black things just appeared!"
+ },
+ {
+  "id": 614,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_Rando_01b | ",
+  "en": "I wonder if those black things will disappear\\nif we can make a straight line of them?"
+ },
+ {
+  "id": 615,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_01 | ",
+  "en": "¡Ay no!"
+ },
+ {
+  "id": 616,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_02 | ",
+  "en": "Juan! One of those black things is on the town statue too!"
+ },
+ {
+  "id": 617,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_03 | ",
+  "en": "{SHAKY}¡Esqueletos!{/SHAKY}"
+ },
+ {
+  "id": 618,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_03b | ",
+  "en": "{WAVEY}Save us, Juan!{/WAVEY}"
+ },
+ {
+  "id": 619,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_04 | ",
+  "en": "{SHAKY}JUAN!{/SHAKY}\\pSorry about the skeletons...\\nI'm so glad I found you, man!\\pQuickly, we must travel to the 'Darkest Timeline'.\\nThe Mexiverse is in grave danger!!\\pPlease... there's no time to explain...\\nJump through this portal. I'll meet you on the other side."
+ },
+ {
+  "id": 620,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_06 | ",
+  "en": "...I guess you should go,\\nit sounds like they really need you.\\pWe'll be okay..."
+ },
+ {
+  "id": 621,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_07 | ",
+  "en": "Papá you broke a skeleton!"
+ },
+ {
+  "id": 622,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_08 | ",
+  "en": "Bring me back an alebrije, dad!"
+ },
+ {
+  "id": 623,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_09 | ",
+  "en": "Juan... be careful."
+ },
+ {
+  "id": 624,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_10 | ",
+  "en": "Esqueletos, here in town? And Uay Chivo...\\nThis is not good... what's happening?"
+ },
+ {
+  "id": 625,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_11 | ",
+  "en": "Maaaan. I wish -I- could\\nopen interdimensional portals..."
+ },
+ {
+  "id": 626,
+  "ctx": "Telenovela | Intro_Pueblucho_PortalScene_12 | ",
+  "en": "Be careful, Juan!\\nI'll handle these two esqueletitos..."
+ },
+ {
+  "id": 627,
+  "ctx": "Telenovela | Intro_ArriveBadPueblucho_Uay_01 | ",
+  "en": "This is it.\\nThe DARKEST Timeline.\\pThis way please."
+ },
+ {
+  "id": 628,
+  "ctx": "Telenovela | Intro_ArriveBadPueblucho_Uay_02 | ",
+  "en": "Good luck, Juan. I hope you can still make it\\nback to Lupita and the niños by dinner."
+ },
+ {
+  "id": 629,
+  "ctx": "Telenovela | Intro_StatueScene_Luch01 | ",
+  "en": "Whoa!"
+ },
+ {
+  "id": 630,
+  "ctx": "Telenovela | Intro_StatueScene_Luch02 | ",
+  "en": "{SHAKY}Aaaaaaa!!!!{/SHAKY}"
+ },
+ {
+  "id": 631,
+  "ctx": "Telenovela | Intro_StatueScene_Statue01 | ",
+  "en": "Careful, Boss,\\nthe top one is not a step!"
+ },
+ {
+  "id": 632,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02 | ",
+  "en": "The suspense is killing me... again!"
+ },
+ {
+  "id": 633,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02a | ",
+  "en": "Raauuuwrk."
+ },
+ {
+  "id": 634,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02b | ",
+  "en": "The bad guys win for once!\\nWhat a paradigm shift!"
+ },
+ {
+  "id": 635,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02c | ",
+  "en": "{SHAKY}GRAAUUUUGHBRLRLRLRRGH{/SHAKY}"
+ },
+ {
+  "id": 636,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02d | ",
+  "en": "What? No, {WAVEY}I'M{/WAVEY} the brains,\\nYOU'RE the muscle!"
+ },
+ {
+  "id": 637,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02e | ",
+  "en": "{SHAKY}BLRAAAAAAAARRRBBGHGH{/SHAKY}"
+ },
+ {
+  "id": 638,
+  "ctx": "Telenovela | Intro_StatueScene_Statue02f | ",
+  "en": "You can't be BOTH!!"
+ },
+ {
+  "id": 639,
+  "ctx": "Telenovela | Intro_StatueScene_Statue03 | ",
+  "en": "{SHAKY}SILENCE!!!{/SHAKY}\\p{SHAKY}I NEED TO PREPARE\\nMY MONOLOGUE!!!{/SHAKY}"
+ },
+ {
+  "id": 640,
+  "ctx": "Telenovela | Intro_StatueScene_Statue03a | ",
+  "en": "But first..."
+ },
+ {
+  "id": 641,
+  "ctx": "Telenovela | Intro_StatueScene_Statue04 | ",
+  "en": "Ahhhhh, the {RGBA(255,255,0,255)}Golden Relic{/rgba}!\\nSoon, I will reach the molcajete..."
+ },
+ {
+  "id": 642,
+  "ctx": "Telenovela | Intro_StatueScene_Statue04b | ",
+  "en": "...and its sacred contents will give me str-"
+ },
+ {
+  "id": 643,
+  "ctx": "Telenovela | Intro_StatueScene_Statue04c | ",
+  "en": "*cough cough*"
+ },
+ {
+  "id": 644,
+  "ctx": "Telenovela | Intro_StatueScene_Statue04d | ",
+  "en": "It's just some salsa stuck in my throat...\\pI'm still as strong as... EVER!!"
+ },
+ {
+  "id": 645,
+  "ctx": "Telenovela | Intro_StatueScene_Statue05 | ",
+  "en": "{SHAKY}*cough cough cough cough\\ncough cough cough cough*{/SHAKY}"
+ },
+ {
+  "id": 646,
+  "ctx": "Telenovela | Intro_StatueScene_After01 | ",
+  "en": "They're leaving!"
+ },
+ {
+  "id": 647,
+  "ctx": "Telenovela | Intro_StatueScene_After02 | ",
+  "en": "We have to find the Council."
+ },
+ {
+  "id": 648,
+  "ctx": "Telenovela | Intro_Townsfolk_Panicking01 | ",
+  "en": "Everybody panic!!"
+ },
+ {
+  "id": 649,
+  "ctx": "Telenovela | Intro_Townsfolk_NoPanic01 | ",
+  "en": "Juan!? {shaky}¡Dios Mio!{/shaky} Is that really you??\\pThis is all VERY bad...\\pI'm worried I might not get to see the\\nseries finale of All My Chickens!"
+ }
+]

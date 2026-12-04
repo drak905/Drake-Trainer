@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1681,
+  "ctx": "CoastalTown | This became home for \"\"Chava\"\"\\n | Salvador backstory cutscene",
+  "en": "This island became home for \"\"Chava\"\""
+ },
+ {
+  "id": 1682,
+  "ctx": "CoastalTown | He was always a determined kid\\n | Salvador backstory cutscene",
+  "en": "He was always a determined child"
+ },
+ {
+  "id": 1683,
+  "ctx": "CoastalTown | The waterfall was his favourite spot\\n | Salvador backstory cutscene",
+  "en": "The waterfall was his favorite spot"
+ },
+ {
+  "id": 1684,
+  "ctx": "CoastalTown | He wanted to become a strong luchador\\n | Salvador backstory cutscene",
+  "en": "He wanted to become a strong luchador"
+ },
+ {
+  "id": 1685,
+  "ctx": "CoastalTown | And he did become strong\\n | Salvador backstory cutscene",
+  "en": "And he did become strong"
+ },
+ {
+  "id": 1686,
+  "ctx": "CoastalTown | His technique was outstanding...\\n | Salvador backstory cutscene",
+  "en": "His technique was outstanding..."
+ },
+ {
+  "id": 1687,
+  "ctx": "CoastalTown | But I didn't think he was ready\\n | Salvador backstory cutscene",
+  "en": "But I didn't think he was ready"
+ },
+ {
+  "id": 1688,
+  "ctx": "CoastalTown | His spirit wasn't strong enough\\n | Salvador backstory cutscene",
+  "en": "His spirit wasn't strong enough"
+ },
+ {
+  "id": 1689,
+  "ctx": "CoastalTown | For the burden of the mask\\n | Salvador backstory cutscene",
+  "en": "For the burden of the Mask"
+ },
+ {
+  "id": 1690,
+  "ctx": "CoastalTown | His despair still weighs heavily on me\\n | Salvador backstory cutscene",
+  "en": "His despair still weighs heavily on me"
+ },
+ {
+  "id": 1691,
+  "ctx": "CoastalTown | Maybe the weave of fate\\n | Salvador backstory cutscene",
+  "en": "Perhaps I could have found a way..."
+ },
+ {
+  "id": 1692,
+  "ctx": "CoastalTown | gave me a chance to undo this\\n | Salvador backstory cutscene",
+  "en": "...perhaps I could have saved him"
+ },
+ {
+  "id": 1693,
+  "ctx": "CoastalTown | but I failed him\\n | Salvador backstory cutscene",
+  "en": "But I failed..."
+ },
+ {
+  "id": 1694,
+  "ctx": "CoastalTown | and darkness would eventually own him\\n | Salvador backstory cutscene",
+  "en": "...and darkness would eventually own him."
+ },
+ {
+  "id": 1695,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro00 | ",
+  "en": "Wait a minute, how did YOU get here?\\pTo be fair, I don't even know where \"here\" is... or who \"you\" are...\\nI think we probably took the wrong exit at that last intersection."
+ },
+ {
+  "id": 1696,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro01 | ",
+  "en": "Before you start spamming {X} on us, know this:\\nI really don't care what that brute Salvador is doing.\\p...But he's helping me get a leg up on the Chicken Illuminati.\\nSo if you're trying to stop him, you're impeding my plans."
+ },
+ {
+  "id": 1697,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro02 | ",
+  "en": "Cactuardo, do you still have the {RGBA(255,255,0,255)}Golden Egg{/rgba} in your belly?"
+ },
+ {
+  "id": 1698,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro03 | ",
+  "en": "{SHAKY}BBBARRRRLLLGGGHH{/SHAKY}"
+ },
+ {
+  "id": 1699,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro04 | ",
+  "en": "Good, good, we must keep it safe."
+ },
+ {
+  "id": 1700,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro05 | ",
+  "en": "{SHAKY}RRAAOUURGLLGGGGG{/SHAKY}"
+ },
+ {
+  "id": 1701,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro06 | ",
+  "en": "Yes, since these people are threatening\\nthe {RGBA(255,255,0,255)}Golden Egg{/rgba}, we must defeat them."
+ },
+ {
+  "id": 1702,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro07 | ",
+  "en": "{SHAKY}GYYYAARRRRRRHHHH{/SHAKY}"
+ },
+ {
+  "id": 1703,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro08 | ",
+  "en": "Hahah, hm, yes, let's do so quickly so we can\\nfind our way out of this damned place."
+ },
+ {
+  "id": 1704,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro00_OLD | ",
+  "en": "Oh, are you in a rush to get somewhere?"
+ },
+ {
+  "id": 1705,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro01_OLD | ",
+  "en": "Look, before you start pleading with us to see reason...\\pI really don't care what Salvador's doing.\\nHe's helping me get a leg up on the Chicken Illuminati.\\pSo if you're trying to stop him, you're impeding my plans..."
+ },
+ {
+  "id": 1706,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro02_OLD | ",
+  "en": "Cactuardo, what do we do with people who try to impede our plans?"
+ },
+ {
+  "id": 1707,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro04_OLD | ",
+  "en": "That's right, Cactuardo.\\nWe defeat them mercilessly."
+ },
+ {
+  "id": 1708,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro06_OLD | ",
+  "en": "Yes, also correct, we do it with humiliating ease."
+ },
+ {
+  "id": 1709,
+  "ctx": "SnakeTemple | Snake_CactuardoBattleIntro08_OLD | ",
+  "en": "Hahah, hm, yes, we do also buy {WAVEY}quite{/WAVEY} a bit of time\\nwith our ego-crushing smack talk.\\p... But let's get down to it.\\nI bet Salvador's already wrapping up his ritual."
+ },
+ {
+  "id": 1710,
+  "ctx": "SnakeTemple | Snake_RitualPortal01 | ",
+  "en": "What!?"
+ },
+ {
+  "id": 1711,
+  "ctx": "SnakeTemple | Snake_RitualPortal02 | ",
+  "en": "WHAT DO YOU MEAN A DANCE???"
+ },
+ {
+  "id": 1712,
+  "ctx": "SnakeTemple | Snake_RitualPortal03 | ",
+  "en": "The Ceremonial Dance.\\pYou don't {WAVEY}HAVE{/WAVEY} to do it,\\nI said it's optional for you..."
+ },
+ {
+  "id": 1713,
+  "ctx": "SnakeTemple | Snake_RitualPortal04 | ",
+  "en": "Well, just hurry up with it."
+ },
+ {
+  "id": 1714,
+  "ctx": "SnakeTemple | Snake_RitualPortal05 | ",
+  "en": "*Cough cough*"
+ },
+ {
+  "id": 1715,
+  "ctx": "SnakeTemple | Snake_RitualPortal06 | ",
+  "en": "That grainy horchata from earlier...\\nmust have dried out my throat..."
+ },
+ {
+  "id": 1716,
+  "ctx": "SnakeTemple | Snake_RitualPortal07 | ",
+  "en": "Here we go!"
+ },
+ {
+  "id": 1717,
+  "ctx": "SnakeTemple | Snake_RitualPortal08 | ",
+  "en": "There. It should open any moment now..."
+ },
+ {
+  "id": 1718,
+  "ctx": "SnakeTemple | Snake_RitualPortal08b | ",
+  "en": "See? It worked!"
+ },
+ {
+  "id": 1719,
+  "ctx": "SnakeTemple | Snake_RitualPortal09 | ",
+  "en": "Toodles!"
+ },
+ {
+  "id": 1720,
+  "ctx": "SnakeTemple | Snake_RitualPortal11 | ",
+  "en": "What? {WAVEY}You again?!?{/WAVEY}\\p{SHAKY}GO. HOME.{/SHAKY}"
+ },
+ {
+  "id": 1721,
+  "ctx": "SnakeTemple | Snake_RitualPortal12 | ",
+  "en": "CYA!"
+ },
+ {
+  "id": 1722,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns01 | ",
+  "en": "Jeez... I didn't picture the apocalypse\\nhaving this much downtime!"
+ },
+ {
+  "id": 1723,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns02 | ",
+  "en": "What's that smell?"
+ },
+ {
+  "id": 1724,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns03 | ",
+  "en": "What the..."
+ },
+ {
+  "id": 1725,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns03b | ",
+  "en": "{SHAKY}HOW DID YOU GET BACK HERE??{/SHAKY}"
+ },
+ {
+  "id": 1726,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns04 | ",
+  "en": "My {WAVEY}BEAUTIFUL{/WAVEY} new body!!!!"
+ },
+ {
+  "id": 1727,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns05 | ",
+  "en": "Well, I'm just\\nstalling you anyways."
+ },
+ {
+  "id": 1728,
+  "ctx": "SnakeTemple | Snake_GUP_JuanReturns06 | ",
+  "en": "Hey, don't ignore me!!\\pI'm talking to you!!!"
+ },
+ {
+  "id": 1729,
+  "ctx": "SnakeTemple | Snake_SkullPekBanter01 | ",
+  "en": "*Sigh* I guess this is my life now."
+ },
+ {
+  "id": 1730,
+  "ctx": "SnakeTemple | Snake_SkullPekBanter02 | ",
+  "en": "Become a giant, Uay Pek.\\n{WAVEY}It'll be GREAT, Uay Pek.{/WAVEY}\\p"
+ },
+ {
+  "id": 1731,
+  "ctx": "SnakeTemple | Snake_SkullPekBanter03 | ",
+  "en": "*Grumble* That is the LAST time\\nI take advice from Muñeco."
+ },
+ {
+  "id": 1732,
+  "ctx": "SnakeTemple | Snake_Ending01_01 | ",
+  "en": "Hey, um...\\pRemember... when I said we'd be together until\\n{WAVEY}\"the end of the world\"{/WAVEY}?\\pI didn't mean it quite THIS literally..."
+ },
+ {
+  "id": 1733,
+  "ctx": "SnakeTemple | Snake_Ending01_02 | ",
+  "en": "Oh, Chivo. That was ages ago!"
+ },
+ {
+  "id": 1734,
+  "ctx": "SnakeTemple | Snake_Ending01_03 | ",
+  "en": "Pekie...\\pYour bone structure is still as radiant as the day I met you..."
+ },
+ {
+  "id": 1735,
+  "ctx": "SnakeTemple | Snake_Ending01_04 | ",
+  "en": "Oh please!\\pAren't you from the {WAVEY}GOOD{/WAVEY} Timeline!?\\nI'm not even your Uay Pek!"
+ },
+ {
+  "id": 1736,
+  "ctx": "SnakeTemple | Snake_Ending01_05 | ",
+  "en": "*Sigh*...\\nWhatever happened... to..."
+ },
+ {
+  "id": 1737,
+  "ctx": "SnakeTemple | Snake_Ending01_05b | ",
+  "en": "{WAVEY}\"us\"{/WAVEY}?"
+ },
+ {
+  "id": 1738,
+  "ctx": "SnakeTemple | Snake_Ending01_06 | ",
+  "en": "You... you were too busy..."
+ },
+ {
+  "id": 1739,
+  "ctx": "SnakeTemple | Snake_Ending01_07 | ",
+  "en": "Me!?? You were obsessed with lucha!"
+ },
+ {
+  "id": 1740,
+  "ctx": "SnakeTemple | Snake_Ending01_08 | ",
+  "en": "Oh come on, blaming it on me again?"
+ },
+ {
+  "id": 1741,
+  "ctx": "SnakeTemple | Snake_Ending01_09 | ",
+  "en": "You're so stubborn!"
+ },
+ {
+  "id": 1742,
+  "ctx": "SnakeTemple | Snake_Ending01_10 | ",
+  "en": "I swore that I would never fall in-"
+ },
+ {
+  "id": 1743,
+  "ctx": "SnakeTemple | Snake_Ending01_11 | ",
+  "en": "Why are you such a dweeb?"
+ },
+ {
+  "id": 1744,
+  "ctx": "SnakeTemple | Snake_Ending01_12 | ",
+  "en": "He... he did it!\\nThe voids are gone!"
+ },
+ {
+  "id": 1745,
+  "ctx": "SnakeTemple | Snake_Ending02_00a | ",
+  "en": "What... happened?"
+ },
+ {
+  "id": 1746,
+  "ctx": "SnakeTemple | Snake_Ending02_00b | ",
+  "en": "Oh..."
+ },
+ {
+  "id": 1747,
+  "ctx": "SnakeTemple | Snake_Ending02_00c | ",
+  "en": "No... Poor Salvador..."
+ },
+ {
+  "id": 1748,
+  "ctx": "SnakeTemple | Snake_Ending02_01 | ",
+  "en": "We did it Juan.\\nWe saved the Mexiverse!"
+ },
+ {
+  "id": 1749,
+  "ctx": "SnakeTemple | Snake_Ending02_02 | ",
+  "en": "I knew you could do it."
+ },
+ {
+  "id": 1750,
+  "ctx": "SnakeTemple | Snake_Ending02_03 | ",
+  "en": "Now... let's get you back to your family."
+ }
+]

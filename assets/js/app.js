@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 35 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 36 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">35</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">36</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">20</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">21</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -87,6 +87,7 @@
       tr_20xx: 'Gói Việt hóa thay ngôn ngữ Ý của game bằng tiếng Việt: 1.894 ô dịch trong 10 file dữ liệu, cùng 47 bảng font được thêm 100 ký tự có dấu. Chọn Tiếng Việt trong Settings > Language (sau Português). Có sao lưu và Uninstall.bat khôi phục theo mã băm; Epic Verify cũng trả lại tiếng Ý. Chưa xem trong game: chữ nhặt đồ, cửa hàng, giới thiệu boss. Dùng chung được với trainer.',
       tr_nuh: 'Gói Việt hóa thêm TIẾNG VIỆT làm ngôn ngữ thứ 12 của game: 1.436 mục chữ được dịch, một họ font Exo 2 (giấy phép OFL) cho cả hai hệ chữ của game. Vào Options > LANGUAGE ở màn hình tiêu đề và chọn TIẾNG VIỆT. Không sửa file game nào; trình cài kiểm tra mã băm bản 1.0.5; Uninstall.bat đưa ngôn ngữ đã lưu về English. Dùng chung lõi BepInEx với trainer. Đã xem: tiêu đề, Options, hội thoại hướng dẫn, HUD, menu tạm dừng. Chưa xem: thẻ lên cấp, màn kết thúc, cửa hàng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tr_crashlands: 'Gói Việt hóa đặt tiếng Việt vào chỗ của tiếng Trung (zh-CN) trong game: khoảng 8.830 đoạn chữ (86.000 từ: menu, vật phẩm, sinh vật, nhiệm vụ và toàn bộ hội thoại cốt truyện) trong 5 tệp json. Không sửa Crashlands.exe và data.win; khi đã cài, tiếng Trung sẽ không còn. Trong game vào Settings > Interface > Language rồi bấm mũi tên phải một lần để tới Tiếng Việt. Đã xem trực tiếp (trên bản sao): menu chính, cài đặt, màn chọn chế độ và độ khó, phụ đề mở đầu, khoảng 40 câu hội thoại đầu game, menu tạm dừng, bảng nhân vật, nhiệm vụ và bản đồ. Chưa xem: mô tả vật phẩm và sinh vật, chế tạo, cửa hàng, boss, nhiệm vụ về sau, chế độ sandbox và creative. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
+      tr_guac2: 'Gói thêm Tiếng Việt làm mục thứ 10 của Options > Language, nên không ngôn ngữ nào bị mất (gói dùng ô ChineseTraditional còn trống của game). Khoảng 3.190 đoạn chữ riêng biệt (menu, hội thoại, nhiệm vụ phụ, nâng cấp, cúp, hướng dẫn, credits) được dịch và các chữ cái tiếng Việt được thêm vào font của game. Chỉ Game64.exe và misc.dat bị đổi: trình cài kiểm tra SHA-256 của chúng, giữ bản gốc trong VietnamesePatch_backup, và Uninstall.bat (hoặc Verify của Epic) trả chúng lại. Trong game vào Options > Language > Tiếng Việt rồi xác nhận bằng Yes. Hãy mở game từ Epic Games launcher (không có đăng nhập Epic thì game thoát); nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window. CHƯA XEM TRONG GAME: chưa thấy màn hình nào với gói này vì game chưa từng được mở. Danh sách ngôn ngữ, menu, hội thoại, HUD, cửa hàng, bản đồ, credits, độ vừa của chữ trong khung và hình dạng chữ mới ở font nhỏ đều chưa kiểm, và chữ tiếng Anh vẽ sẵn trong ảnh của resources.dat sẽ vẫn là tiếng Anh. Đã kiểm ngoài game bằng hash: các tệp dựng lại, cài, cài lại và gỡ trên thư mục thử, và 23 tệp ngôn ngữ giữ nguyên số dòng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -4551,6 +4552,155 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Crashlands-Vietnamese-v1.zip",
           "summary": "Puts Tiếng Việt in the place of the game's Chinese (zh-CN) language: about 8,830 text units (86,000 words: menus, items, creatures, quests and all story dialogue) in 5 json files. Crashlands.exe and data.win are not changed, and Chinese is gone while the pack is installed. In the game open Settings > Interface > Language and press Right once to reach Tiếng Việt. Seen live (on a copy): main menu, settings, mode and difficulty screens, intro captions, about 40 opening dialogue lines, pause menu, character, quest and map panels. Not seen: item and creature tooltips, crafting, shops, bosses, later quests, sandbox and creative modes. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer.",
           "summary_vi": "Gói Việt hóa đặt tiếng Việt vào chỗ của tiếng Trung (zh-CN) trong game: khoảng 8.830 đoạn chữ (86.000 từ: menu, vật phẩm, sinh vật, nhiệm vụ và toàn bộ hội thoại cốt truyện) trong 5 tệp json. Không sửa Crashlands.exe và data.win; khi đã cài, tiếng Trung sẽ không còn. Trong game vào Settings > Interface > Language rồi bấm mũi tên phải một lần để tới Tiếng Việt. Đã xem trực tiếp (trên bản sao): menu chính, cài đặt, màn chọn chế độ và độ khó, phụ đề mở đầu, khoảng 40 câu hội thoại đầu game, menu tạm dừng, bảng nhân vật, nhiệm vụ và bản đồ. Chưa xem: mô tả vật phẩm và sinh vật, chế tạo, cửa hàng, boss, nhiệm vụ về sau, chế độ sandbox và creative. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer."
+        }
+      },
+      {
+        "id": "guacamelee-2",
+        "title": "Guacamelee! 2",
+        "version": "v1.0.0",
+        "engine": "DrinkBox native C++ engine (x64, Direct3D 11)",
+        "injection": "Native Proxy DLL (dinput8.dll) + MinHook + ImGui D3D11",
+        "thumbnail": "assets/thumbnails/guacamelee2.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Guacamelee2-Trainer-v1.zip",
+        "repoFolder": "trainers/36.Guacamelee-2",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Metroidvania",
+          "Brawler",
+          "Native C++",
+          "ImGui Overlay",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable in-game trainer for Guacamelee! 2 (Epic Games build of 2023-07-07, Game64.exe, 64-bit, Direct3D 11): a small dinput8.dll proxy next to Game64.exe with an in-game menu (F12 or Insert) and one F-key per feature. No game file is changed, and all features start OFF. NOT TESTED IN THE GAME: the game only runs when the Epic Games launcher passes it a login code, and the trainer was published without that test, so every key and the menu are untested. What was checked without a running level: all addresses and console flags were found in the running game process (14 of 14), the 4 hooks install without a crash, and 7 unit tests drove the speed, one-hit-kill and spend code with fake data. START THE GAME FROM THE EPIC GAMES LAUNCHER (a direct start quits after about a second); if the first start shows a black window, add the launch argument -window. Guacamelee! 2 has no inventory, so 'unlimited items' is unlimited money plus infinite stamina plus infinite Intenso. Cheats can still unlock achievements and post leaderboard scores, so use it offline and at your own risk. Works together with the Vietnamese pack.",
+        "description_vi": "Trainer chạy ngay trong game cho Guacamelee! 2 (bản Epic Games ngày 2023-07-07, Game64.exe, 64-bit, Direct3D 11): một tệp dinput8.dll nhỏ đặt cạnh Game64.exe, có menu trong game (F12 hoặc Insert) và mỗi tính năng một phím F. Không sửa file game nào, mọi tính năng mặc định TẮT. CHƯA THỬ TRONG GAME: game chỉ chạy khi Epic Games launcher đưa cho nó mã đăng nhập, và trainer được phát hành khi chưa có bài thử đó, nên mọi phím và menu đều chưa được thử. Đã kiểm tra khi chưa vào màn chơi: tìm đủ địa chỉ và cờ điều khiển trong tiến trình game (14/14), 4 hook cài được không lỗi, và 7 bài test đơn vị chạy mã tốc độ, hạ gục một đòn và trừ tiền với dữ liệu giả. HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER (chạy thẳng file exe thì game thoát sau khoảng một giây); nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window. Guacamelee! 2 không có túi đồ, nên 'vật phẩm vô hạn' được thay bằng tiền vô hạn cùng thể lực vô hạn và Intenso vô hạn. Gian lận vẫn có thể mở thành tựu và đẩy điểm lên bảng xếp hạng, nên hãy dùng offline và tự chịu rủi ro. Dùng chung được với gói Việt hóa.",
+        "features": [
+          "In-game menu (F12 / Insert, not tested in the game)",
+          "God Mode (F1, not tested in the game)",
+          "Infinite Stamina (F2, not tested in the game)",
+          "Add Gold +10,000 (F3, not tested in the game)",
+          "Unlimited Money (F4, not tested in the game)",
+          "Unlimited Jump (F5, not tested in the game)",
+          "Move Speed x2 (F6 / F9, not tested in the game)",
+          "Show Whole Map (F7, not tested in the game)",
+          "One-Hit Kill (F8, off by default, not tested in the game)",
+          "Infinite Intenso (F10, not tested in the game)",
+          "Add Platinum +1,000 (F11, not tested in the game)"
+        ],
+        "features_vi": [
+          "Menu trong game (F12 / Insert, chưa thử trong game)",
+          "Bất tử (F1, chưa thử trong game)",
+          "Thể lực vô hạn (F2, chưa thử trong game)",
+          "Thêm Gold +10.000 (F3, chưa thử trong game)",
+          "Tiền vô hạn (F4, chưa thử trong game)",
+          "Nhảy vô hạn (F5, chưa thử trong game)",
+          "Tốc độ di chuyển x2 (F6 / F9, chưa thử trong game)",
+          "Hiện toàn bộ bản đồ (F7, chưa thử trong game)",
+          "Hạ gục một đòn (F8, mặc định tắt, chưa thử trong game)",
+          "Intenso vô hạn (F10, chưa thử trong game)",
+          "Thêm Platinum +1.000 (F11, chưa thử trong game)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F12",
+            "effect": "Open / close the in-game trainer menu (Insert does the same; the mouse works while it is open). Not tested in the game.",
+            "effect_vi": "Mở / đóng menu trainer trong game (phím Insert cũng được; dùng chuột được khi menu mở). Chưa thử trong game."
+          },
+          {
+            "key": "F1",
+            "effect": "God Mode: players take no damage (the game's own invincibility flag). Not tested in the game.",
+            "effect_vi": "Bất tử: người chơi không nhận sát thương (cờ bất tử của chính game). Chưa thử trong game."
+          },
+          {
+            "key": "F2",
+            "effect": "Infinite Stamina: attacks cost nothing. Not tested in the game.",
+            "effect_vi": "Thể lực vô hạn: tấn công không tốn thể lực. Chưa thử trong game."
+          },
+          {
+            "key": "F3",
+            "effect": "Add Gold: +10,000 each press (the game caps gold at 99,999). Not tested in the game.",
+            "effect_vi": "Thêm Gold: +10.000 mỗi lần bấm (game giới hạn Gold ở 99.999). Chưa thử trong game."
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Money: spending is blocked and gold is kept at the cap. Not tested in the game.",
+            "effect_vi": "Tiền vô hạn: không bị trừ tiền và Gold luôn ở mức tối đa. Chưa thử trong game."
+          },
+          {
+            "key": "F5",
+            "effect": "Unlimited Jump: infinite air jumps (uses the game's debug fly flag; it may change flying in other ways). Not tested in the game.",
+            "effect_vi": "Nhảy vô hạn: nhảy trên không không giới hạn (dùng cờ bay gỡ lỗi của game; có thể đổi cách bay ở chỗ khác). Chưa thử trong game."
+          },
+          {
+            "key": "F6",
+            "effect": "Move Speed x2 for the players. Not tested in the game.",
+            "effect_vi": "Tốc độ di chuyển x2 cho người chơi. Chưa thử trong game."
+          },
+          {
+            "key": "F7",
+            "effect": "Show the whole map (uses the game's own reveal routine; switching off restores the map of the current level). Not tested in the game.",
+            "effect_vi": "Hiện toàn bộ bản đồ (dùng hàm hiện bản đồ của chính game; tắt đi sẽ trả lại bản đồ của màn hiện tại). Chưa thử trong game."
+          },
+          {
+            "key": "F8",
+            "effect": "One-Hit Kill: enemies that take damage die. Off by default. Based on code reading only; the damage layout was never run. Not tested in the game.",
+            "effect_vi": "Hạ gục một đòn: kẻ địch trúng đòn là chết. Mặc định tắt. Chỉ dựa trên đọc mã; chưa từng chạy thật. Chưa thử trong game."
+          },
+          {
+            "key": "F9",
+            "effect": "Cycle the speed factor x2 / x3 / x4 for F6. Not tested in the game.",
+            "effect_vi": "Đổi hệ số tốc độ x2 / x3 / x4 cho F6. Chưa thử trong game."
+          },
+          {
+            "key": "F10",
+            "effect": "Infinite Intenso: keeps the Intenso bar full (about once a second). Not tested in the game.",
+            "effect_vi": "Intenso vô hạn: giữ thanh Intenso luôn đầy (khoảng mỗi giây một lần). Chưa thử trong game."
+          },
+          {
+            "key": "F11",
+            "effect": "Add Platinum: +1,000 each press (capped at 99,999). Not tested in the game.",
+            "effect_vi": "Thêm Platinum: +1.000 mỗi lần bấm (giới hạn 99.999). Chưa thử trong game."
+          }
+        ],
+        "steamUrl": "https://store.steampowered.com/app/534550",
+        "gameBuild": "Epic build of 2023-07-07 (Game64.exe 7,563,776 bytes, 64-bit, Direct3D 11). Vanilla exe and the Vietnamese-pack exe are accepted",
+        "gameBuild_vi": "Bản Epic ngày 2023-07-07 (Game64.exe 7.563.776 byte, 64-bit, Direct3D 11). Chấp nhận exe gốc và exe của gói Việt hóa",
+        "tested": "Not tested in the game: every key (F1 to F11) and the menu (F12 / Insert). The game quits without an Epic login code, so it was never started with the trainer. Checked without a running level: 14 of 14 addresses and console flags found in the running game process (vanilla exe and Vietnamese-pack exe), 4 hooks install without a crash, 7 unit tests with fake data (3 flag write / read / restore, currency array, one-hit-kill, speed and spend detours), package install / re-install / uninstall by hash on a throw-away folder. Risks not checked: damage layout (one-hit kill), side effects of the debug fly flag (unlimited jump), Intenso meter index, map restore after leaving a level, co-op players 2 to 4, Platinum in a shop, bosses with one-hit kill, the menu drawing on a real PC.",
+        "tested_vi": "Chưa thử trong game: mọi phím (F1 đến F11) và menu (F12 / Insert). Game thoát nếu không có mã đăng nhập Epic, nên chưa bao giờ mở game cùng trainer. Đã kiểm tra khi chưa vào màn chơi: tìm đủ 14/14 địa chỉ và cờ điều khiển trong tiến trình game (exe gốc và exe của gói Việt hóa), 4 hook cài được không lỗi, 7 bài test đơn vị với dữ liệu giả (3 cờ ghi / đọc / khôi phục, mảng tiền, hạ gục một đòn, hàm tốc độ và trừ tiền), cài / cài lại / gỡ gói bằng hash trên thư mục thử. Rủi ro chưa kiểm: cấu trúc sát thương (hạ gục một đòn), tác dụng phụ của cờ bay gỡ lỗi (nhảy vô hạn), chỉ số thanh Intenso, trả lại bản đồ khi rời màn, co-op người chơi 2 đến 4, Platinum trong cửa hàng, trùm với hạ gục một đòn, menu hiển thị trên máy thật.",
+        "warnings": [
+          "START THE GAME FROM THE EPIC GAMES LAUNCHER: a direct start of Game64.exe quits after about a second. If the first start shows a black window, add the launch argument -window (Epic launcher > Settings > Guacamelee! 2 > Additional Command Line Arguments).",
+          "Everything here is NOT TESTED IN THE GAME. If a key does nothing, send GuacTrainer.log from the game folder (it lists what the trainer found).",
+          "Offline play only. Cheats can still unlock achievements and post leaderboard scores. The save folder is Documents\\Guacamelee2_EGS: back it up first.",
+          "The trainer is an unsigned dinput8.dll proxy, so antivirus may flag it. Keys can be changed in GuacTrainer.ini."
+        ],
+        "warnings_vi": [
+          "HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER: chạy thẳng Game64.exe thì game thoát sau khoảng một giây. Nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window (Epic launcher > Settings > Guacamelee! 2 > Additional Command Line Arguments).",
+          "Mọi thứ ở đây đều CHƯA THỬ TRONG GAME. Nếu phím không có tác dụng, hãy gửi GuacTrainer.log trong thư mục game (nó ghi lại những gì trainer tìm được).",
+          "Chỉ chơi offline. Gian lận vẫn có thể mở thành tựu và đẩy điểm lên bảng xếp hạng. Thư mục lưu là Documents\\Guacamelee2_EGS: hãy sao lưu trước.",
+          "Trainer là proxy dinput8.dll chưa ký nên phần mềm diệt virus có thể báo. Có thể đổi phím trong GuacTrainer.ini."
+        ],
+        "install": [
+          "Download the ZIP and extract it anywhere (keep all files together).",
+          "Close the game.",
+          "Double-click Install.bat. It finds the game folder by itself (or asks for the folder that contains Game64.exe), checks the SHA-256 of Game64.exe and copies dinput8.dll and GuacTrainer.ini. The plain Epic build and the Vietnamese-pack exe are accepted; any other build is refused.",
+          "Start the game from the Epic Games launcher. If the first start shows a black window, add the launch argument -window.",
+          "Press F12 or Insert for the menu. All features start OFF. Every key is not tested in the game."
+        ],
+        "install_vi": [
+          "Tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+          "Tắt game.",
+          "Nhấp đúp Install.bat. Nó tự tìm thư mục game (hoặc hỏi thư mục chứa Game64.exe), kiểm tra SHA-256 của Game64.exe rồi chép dinput8.dll và GuacTrainer.ini. Bản Epic gốc và exe của gói Việt hóa đều được chấp nhận; bản khác bị từ chối.",
+          "Mở game từ Epic Games launcher. Nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window.",
+          "Nhấn F12 hoặc Insert để mở menu. Mọi tính năng mặc định TẮT. Mọi phím đều chưa thử trong game."
+        ],
+        "uninstall": "Double-click Uninstall.bat: it removes only dinput8.dll, GuacTrainer.ini and GuacTrainer.log. No game file was changed, so nothing else needs restoring. Saves are never touched.",
+        "uninstall_vi": "Nhấp đúp Uninstall.bat: nó chỉ xóa dinput8.dll, GuacTrainer.ini và GuacTrainer.log. Không có file game nào bị sửa nên không cần khôi phục gì thêm. Bản lưu không bao giờ bị đụng tới.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Guacamelee2-Vietnamese-v1.zip",
+          "summary": "Adds Tiếng Việt as the 10th entry of Options > Language, so no language is removed (it uses the game's empty ChineseTraditional slot). About 3,190 unique game texts (menus, dialogue, side quests, upgrades, trophies, tutorials, credits) are translated and the Vietnamese letters are added to the game's fonts. Only Game64.exe and misc.dat are changed: the installer checks their SHA-256, keeps the originals in VietnamesePatch_backup, and Uninstall.bat (or Epic's Verify) puts them back. In the game open Options > Language > Tiếng Việt and confirm with Yes. Start the game from the Epic Games launcher (it quits without the Epic login); if the first start shows a black window, add the launch argument -window. NOT SEEN IN THE GAME: no screen has been seen with this pack, because the game was never started. The language list, menus, dialogue, HUD, shops, map, credits, text fit in the boxes and the look of the new letters in the small fonts are all unchecked, and English text baked into pictures in resources.dat would stay English. Checked offline by hash: the rebuilt files, install, re-install and uninstall on a throw-away folder, and the 23 language files keep their rows. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer.",
+          "summary_vi": "Gói thêm Tiếng Việt làm mục thứ 10 của Options > Language, nên không ngôn ngữ nào bị mất (gói dùng ô ChineseTraditional còn trống của game). Khoảng 3.190 đoạn chữ riêng biệt (menu, hội thoại, nhiệm vụ phụ, nâng cấp, cúp, hướng dẫn, credits) được dịch và các chữ cái tiếng Việt được thêm vào font của game. Chỉ Game64.exe và misc.dat bị đổi: trình cài kiểm tra SHA-256 của chúng, giữ bản gốc trong VietnamesePatch_backup, và Uninstall.bat (hoặc Verify của Epic) trả chúng lại. Trong game vào Options > Language > Tiếng Việt rồi xác nhận bằng Yes. Hãy mở game từ Epic Games launcher (không có đăng nhập Epic thì game thoát); nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window. CHƯA XEM TRONG GAME: chưa thấy màn hình nào với gói này vì game chưa từng được mở. Danh sách ngôn ngữ, menu, hội thoại, HUD, cửa hàng, bản đồ, credits, độ vừa của chữ trong khung và hình dạng chữ mới ở font nhỏ đều chưa kiểm, và chữ tiếng Anh vẽ sẵn trong ảnh của resources.dat sẽ vẫn là tiếng Anh. Đã kiểm ngoài game bằng hash: các tệp dựng lại, cài, cài lại và gỡ trên thư mục thử, và 23 tệp ngôn ngữ giữ nguyên số dòng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer."
         }
       }
     ]/* FALLBACK-DATA-END */;

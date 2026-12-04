@@ -1,0 +1,282 @@
+[
+ {
+  "id": 1400,
+  "ctx": "Desert | VillachulaXtabay_After2 | ",
+  "en": "The Mexiverse has started to tear...\\nmy poor alebrije babies...\\pWhat a cruel, cruel world!"
+ },
+ {
+  "id": 1401,
+  "ctx": "Desert | VillachulaXtabay_Alebrije | ",
+  "en": "Oh, so you met Mama Alebrije?\\nShe's such a sweetheart.\\pDon't wake her up though,\\nshe's pretty moody when she's awake..."
+ },
+ {
+  "id": 1402,
+  "ctx": "Desert | UnlockChickenBumpers1 | ",
+  "en": "The true Chosen One shows no fear."
+ },
+ {
+  "id": 1403,
+  "ctx": "Desert | UnlockChickenBumpers2 | ",
+  "en": "You throw yourself into danger, but \\nwill you throw yourself into a wall!?"
+ },
+ {
+  "id": 1404,
+  "ctx": "Desert | UnlockChickenBumpers3 | ",
+  "en": "...I'm kidding. Don't do that. Just Pollo Shot \\nyourself into these bouncy bumpers."
+ },
+ {
+  "id": 1405,
+  "ctx": "Desert | Desert_GlideDodgeTut | ",
+  "en": "Press {L2} to dodge while gliding in the air as a chicken!"
+ },
+ {
+  "id": 1406,
+  "ctx": "Desert | Desert_DoubleShotTut | ",
+  "en": "Now you can Pollo Shot twice before landing! \\n(As Chicken: Press {LSTICKDIAGUP}+{B})"
+ },
+ {
+  "id": 1407,
+  "ctx": "Desert | Desert_FanTut | ",
+  "en": "Hold {A}\\nin the air \\nto Pollo Glide\\non fan currents."
+ },
+ {
+  "id": 1408,
+  "ctx": "Desert | Desert_ChickenGuy | ",
+  "en": "Have you heard of\\n{RGBA(102,255,102,255)}Cactuardo the Chicken-Eating Cactus Monster{/rgba}?\\pHe was the result of a dark magic\\nexperiment to give consciousness to plants.\\pHe was taken to court, but {wavey}ate his lawyer{/wavey} and escaped!!\\pHe now roams the {RGBA(255,0,128,255)}Badlands{/RGBA} eating chickens...\\nI only have this one chicken left, so sad."
+ },
+ {
+  "id": 1409,
+  "ctx": "Desert | Desert_ChickenGuyb | ",
+  "en": "I took {RGBA(102,255,102,255)}Cactuardo{/rgba} to court after he ate my chickens...\\pBUT HE ATE {shaky}MY{/shaky} LAWYER!"
+ },
+ {
+  "id": 1410,
+  "ctx": "Desert | Desert_ConspiracyCombo01a | ",
+  "en": "Psst. Hey, keep it down. I'm hiding\\nfrom the Chicken Illuminati.\\pYou believe me, right? Everyone else thinks I'm\\ncrazy, but I'M THE ONLY ONE WHO KNOWS THE TRUTH."
+ },
+ {
+  "id": 1411,
+  "ctx": "Desert | Desert_ConspiracyCombo01b | ",
+  "en": "We should be pretty safe here, I think.\\nCome to think of it, I'm not really sure how I got here.\\nActually, uhh... I might... be stuck.\\pHuh. I guess this is just where I live now."
+ },
+ {
+  "id": 1412,
+  "ctx": "Desert | Desert_ConspiracyCombo02 | ",
+  "en": "I'd offer you a tin foil hat, but\\nI only bought the ten-foot roll. Sorry!"
+ },
+ {
+  "id": 1413,
+  "ctx": "Desert | Desert_WestworldNPC_01 | ",
+  "en": "These violent cockfights have violent hens."
+ },
+ {
+  "id": 1414,
+  "ctx": "Desert | Desert_WestworldNPC_02 | ",
+  "en": "Nothin’? Alright, well may you rest in some cheap and seamless lumber."
+ },
+ {
+  "id": 1415,
+  "ctx": "Desert | Desert_WestworldNPC_03 | ",
+  "en": "Still nothing?? Ugh, I’m never going to find this Maize!"
+ },
+ {
+  "id": 1416,
+  "ctx": "Prison | Prison_Arrival02a | ",
+  "en": "You're finally awake. We found you\\npassed out after the ritual."
+ },
+ {
+  "id": 1417,
+  "ctx": "Prison | Prison_Arrival02b | ",
+  "en": "Were you hit by the blast?\\nDid you have any... {WAVEY}dreams?{/WAVEY}"
+ },
+ {
+  "id": 1418,
+  "ctx": "Prison | Prison_Arrival02c | ",
+  "en": "It's true, Luchador. I have deceived you and your friends.\\nI am an honorable servant of Lord Salvador."
+ },
+ {
+  "id": 1419,
+  "ctx": "Prison | Prison_Arrival02d | ",
+  "en": "You'll be kept in this cell until we\\ndecide what to do with you."
+ },
+ {
+  "id": 1420,
+  "ctx": "Prison | Prison_Arrival03 | ",
+  "en": "Lord Salvador."
+ },
+ {
+  "id": 1421,
+  "ctx": "Prison | Prison_Arrival04 | ",
+  "en": "I can't believe YOU'RE the Juan that defeated Calaca."
+ },
+ {
+  "id": 1422,
+  "ctx": "Prison | Prison_Arrival05 | ",
+  "en": "I used to admire you, we both came from nothing.\\nWe had to EARN our place."
+ },
+ {
+  "id": 1423,
+  "ctx": "Prison | Prison_Arrival06 | ",
+  "en": "But now you've {SHAKY}wasted{/SHAKY} it!!"
+ },
+ {
+  "id": 1424,
+  "ctx": "Prison | Prison_Arrival07 | ",
+  "en": "Poor technique... self doubt...\\pHow {SHAKY}DARE{/SHAKY} you wear a mask and belt!"
+ },
+ {
+  "id": 1425,
+  "ctx": "Prison | Prison_Arrival08 | ",
+  "en": "Being a luchador means going {SHAKY}above{/SHAKY} and {SHAKY}beyond{/SHAKY} in the name of the mask!\\nTesting the {SHAKY}limits{/SHAKY}, making {SHAKY}sacrifices{/SHAKY}!"
+ },
+ {
+  "id": 1426,
+  "ctx": "Prison | Prison_Arrival09 | ",
+  "en": "I'm only keeping you alive out of pity."
+ },
+ {
+  "id": 1427,
+  "ctx": "Prison | Prison_Arrival10 | ",
+  "en": "You're no luchador to me."
+ },
+ {
+  "id": 1428,
+  "ctx": "Prison | Prison_Arrival11 | ",
+  "en": "No need to thank me, old friend.\\nConvincing Salvador to spare your life was the {WAVEY}LEAST{/WAVEY} I could do."
+ },
+ {
+  "id": 1429,
+  "ctx": "Prison | Prison_Arrival12 | ",
+  "en": "{SHAKY}PSST{/SHAKY}!"
+ },
+ {
+  "id": 1430,
+  "ctx": "Prison | Prison_Arrival13 | ",
+  "en": "Is the cat gone?\\pI reveal to you a possible escape route..."
+ },
+ {
+  "id": 1431,
+  "ctx": "Prison | Prison_ChickenUnlock01 | ",
+  "en": "Alright, finally we can talk.\\pOk, look, Luchador: it's a shame what Salvador's gang is doing.\\pAnd you're not the only one who's been mistreated!\\nLook at poor Muñeco -- his talents have been squandered with this crew.\\pLuckily for you and him, you've got friends on the inside here.\\n... More friends than you might think."
+ },
+ {
+  "id": 1432,
+  "ctx": "Prison | Prison_ChickenUnlock02 | ",
+  "en": "You're a chicken now.\\nPerhaps that much is clear.\\pI think you'll find this new form to be liberating...\\nIf you really must become human again, though, just press {L1}."
+ },
+ {
+  "id": 1433,
+  "ctx": "Prison | Prison_ChickenUnlock03 | ",
+  "en": "But I think you'll be surprised what you can\\naccomplish in this humble form.\\pFarewell for now!"
+ },
+ {
+  "id": 1434,
+  "ctx": "Prison | Prison_SpikerTut | ",
+  "en": "Use Frog Slam or Pollo Shot to uproot flowers\\nJump and {LStickDown}+{B} as a Chicken or as Juan"
+ },
+ {
+  "id": 1435,
+  "ctx": "Prison | Prison_ChickenGlide | ",
+  "en": "Hold {A} in the air to glide!"
+ },
+ {
+  "id": 1436,
+  "ctx": "Prison | Prison_MeetPriest01 | ",
+  "en": "The Prophecy was true!!"
+ },
+ {
+  "id": 1437,
+  "ctx": "Prison | Prison_MeetPriest02a | ",
+  "en": "The Prophecy..."
+ },
+ {
+  "id": 1438,
+  "ctx": "Prison | Prison_MeetPriest03 | ",
+  "en": "The fabled Chicken-Man has descended from above!"
+ },
+ {
+  "id": 1439,
+  "ctx": "Prison | Prison_MeetPriest04a | ",
+  "en": "Chicken Messiah!"
+ },
+ {
+  "id": 1440,
+  "ctx": "Prison | Prison_MeetPriest04b | ",
+  "en": "Chosen One!"
+ },
+ {
+  "id": 1441,
+  "ctx": "Prison | Prison_MeetPriest05 | ",
+  "en": "The Chosen One will deliver us from the\\n{RGBA(255,204,0,255)}Bird-who-must-not-be-named!{/RGBA}"
+ },
+ {
+  "id": 1442,
+  "ctx": "Prison | Prison_MeetPriest06a | ",
+  "en": "{RGBA(255,204,0,255)}The Bird-who-must-not-be-named!{/RGBA}"
+ },
+ {
+  "id": 1443,
+  "ctx": "Prison | Prison_MeetPriest06b | ",
+  "en": "Egg Thief!"
+ },
+ {
+  "id": 1444,
+  "ctx": "Prison | Prison_MeetPriest06c | ",
+  "en": "Zope!"
+ },
+ {
+  "id": 1445,
+  "ctx": "Prison | Prison_MeetPriest06d | ",
+  "en": "Two-headed purple bird?"
+ },
+ {
+  "id": 1446,
+  "ctx": "Prison | Prison_MeetPriest07 | ",
+  "en": "Our precious {RGBA(255,255,0,255)}Golden Egg{/RGBA} was cleverly stolen, by {RGBA(255,204,0,255)}Zope{/rgba}..."
+ },
+ {
+  "id": 1447,
+  "ctx": "Prison | Prison_MeetPriest08c | Note: This is in spanish.",
+  "en": "¿¿¿Quien???"
+ },
+ {
+  "id": 1448,
+  "ctx": "Prison | Prison_MeetPriest09 | ",
+  "en": "I mean, the {RGBA(255,204,0,255)}Bird-who-must-not-be-named{/RGBA}.\\pHe infiltrated our haven through\\nthe sewers and let {SHAKY}{RGBA(102,255,102,255)}Cactuardo{/RGBA}{/SHAKY} in.\\pWe have no idea how they got out though...\\nIt's a physics mystery. A PHYSTERY.\\nBut who are we to question miracles?\\pI must show you something...\\nCome with me!"
+ },
+ {
+  "id": 1449,
+  "ctx": "Prison | Prison_MeetPriest10 | ",
+  "en": "By the way, the bathroom is to the left."
+ },
+ {
+  "id": 1450,
+  "ctx": "Prison | Prison_PriestAfter01 | ",
+  "en": "{WAVEY}YOU{/WAVEY} are THE chosen chicken.\\pThe {RGBA(255,204,0,255)}evil vulture{/RGBA} will be stopped."
+ },
+ {
+  "id": 1451,
+  "ctx": "Prison | Prison_ChickenDiveTut | ",
+  "en": "Pollo Dive unlocked!\\nPress {LSTICKDIAGDOWN}+{B} to dive in midair."
+ },
+ {
+  "id": 1452,
+  "ctx": "Prison | Prison_ChickenShotTut | ",
+  "en": "Pollo Shot unlocked!\\nPress {LSTICKDIAGUP}+{B} to shoot upwards."
+ },
+ {
+  "id": 1453,
+  "ctx": "Prison | Prison_ChickenSlideTut | ",
+  "en": "Pollo Slide unlocked!\\nPress {LSTICKDIAGDOWN}+{B} on the ground."
+ },
+ {
+  "id": 1454,
+  "ctx": "Prison | Prison_ChickenRefresherTut | ",
+  "en": "Refreshers restore\\nyour chicken moves too!"
+ },
+ {
+  "id": 1455,
+  "ctx": "Prison | Prison_JuanRefresherTut | ",
+  "en": "Touch the yellow Refresher Orb\\nto do an additional Uppercut!"
+ }
+]

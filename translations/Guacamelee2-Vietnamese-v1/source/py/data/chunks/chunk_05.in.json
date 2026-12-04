@@ -1,0 +1,327 @@
+[
+ {
+  "id": 301,
+  "ctx": "Upgrades | Trainer_01 | ",
+  "en": "Smash the Barrel to unlock the Super Moves Trainer"
+ },
+ {
+  "id": 302,
+  "ctx": "Upgrades | AbilityUnlock_01 | ",
+  "en": "This Chooz'll will unlock Slam."
+ },
+ {
+  "id": 303,
+  "ctx": "Upgrades | AbilityUnlock_02 | ",
+  "en": "This Chooz'll will unlock Headbutt."
+ },
+ {
+  "id": 304,
+  "ctx": "Upgrades | Trainer_02 | ",
+  "en": "Smash the Barrel to unlock the Grapple Grab Trainer"
+ },
+ {
+  "id": 305,
+  "ctx": "Upgrades | Trainer_03 | ",
+  "en": "Smash the Barrel to unlock the Combo Nation Trainer"
+ },
+ {
+  "id": 306,
+  "ctx": "Upgrades | AbilityUnlock_03 | ",
+  "en": "This Chooz'll will unlock Pollo Power and Level one Pollo Shot."
+ },
+ {
+  "id": 307,
+  "ctx": "Upgrades | Trainer_04 | ",
+  "en": "Smash the Barrel to unlock the Pollo Power Trainer"
+ },
+ {
+  "id": 308,
+  "ctx": "Upgrades | HAPPY_THOUGHTS | ",
+  "en": "- Happy Thoughts"
+ },
+ {
+  "id": 309,
+  "ctx": "Upgrades | KNOCKBACKBREAKER | ",
+  "en": "- Knockback Breaker"
+ },
+ {
+  "id": 310,
+  "ctx": "Upgrades | EAGLESURGE | ",
+  "en": "- Eagle Surge"
+ },
+ {
+  "id": 311,
+  "ctx": "Upgrades | FINALBLOW | ",
+  "en": "- Impacto Explosion"
+ },
+ {
+  "id": 312,
+  "ctx": "Upgrades | FASTGRAB | ",
+  "en": "- GOOOTCHA!"
+ },
+ {
+  "id": 313,
+  "ctx": "Upgrades | 101_STAND_SPECIAL_UPPERCUT | ",
+  "en": "Uppercut"
+ },
+ {
+  "id": 314,
+  "ctx": "Upgrades | 101_STAND_SPECIAL_UPPERCUT_UPGRADE3 | ",
+  "en": "Super-Mega Uppercut"
+ },
+ {
+  "id": 315,
+  "ctx": "Upgrades | 102_STAND_SPECIAL_DASHPUNCH_UPGRADE3 | ",
+  "en": "Super-Mega Dash-Punch"
+ },
+ {
+  "id": 316,
+  "ctx": "Upgrades | 114_AIR_SPECIAL_SLAM | ",
+  "en": "Slam"
+ },
+ {
+  "id": 317,
+  "ctx": "Upgrades | 114_AIR_SPECIAL_SLAM_UPGRADE3 | ",
+  "en": "Super-Mega Slam"
+ },
+ {
+  "id": 318,
+  "ctx": "Upgrades | 104_STAND_SPECIAL_DIZZY_ATTACK | ",
+  "en": "Headbutt"
+ },
+ {
+  "id": 319,
+  "ctx": "Upgrades | 104_STAND_SPECIAL_DIZZY_ATTACK_UPGRADE3 | ",
+  "en": "Super-Mega Headbutt"
+ },
+ {
+  "id": 320,
+  "ctx": "Upgrades | 117_CHICK_AIR_SPECIAL_DIVE | ",
+  "en": "Pollo Shot"
+ },
+ {
+  "id": 321,
+  "ctx": "Upgrades | 117_CHICK_AIR_SPECIAL_DIVE_UPGRADE3 | ",
+  "en": "Super-Mega Pollo Shot"
+ },
+ {
+  "id": 322,
+  "ctx": "Upgrades | 100_CHICK_CHARGE_UPGRADE3 | ",
+  "en": "Super-Mega Pollo Slide"
+ },
+ {
+  "id": 323,
+  "ctx": "Upgrades | Trainer_Dona_Intro | ",
+  "en": "{SHAKY}Hup{/SHAKY} - ho - {SHAKY}hup{/SHAKY} - ho\\p-- Oh why hi there stranger!\\nPlease excuse me, I was just blasting my delts.\\pWell now, would you be interested in gettin' fit?\\pYou don't need boney ol' me to tell you it'll take more\\nthan just listenin' to a lecture -- you gotta work, work, work!"
+ },
+ {
+  "id": 324,
+  "ctx": "Upgrades | Trainer_Dona_After | ",
+  "en": "Open up your Skills Screen with {TOGGLEMAP} to see\\nthe workouts I've got in store for ya.\\pSoon enough we'll have you {SHAKY}RIPPED{/SHAKY} as all get out!"
+ },
+ {
+  "id": 325,
+  "ctx": "Upgrades | Trainer_UayCoco_Intro | ",
+  "en": "Mm ah greetings Juan.\\pI am Uay Coco, ehehe, and you uh will\\nhave need of my sorceries.\\pI can teach you to draw greater power,\\naha, from your mm {WAVEY}special moves{/WAVEY}."
+ },
+ {
+  "id": 326,
+  "ctx": "Upgrades | Trainer_UayCoco_After | ",
+  "en": "Complete, mm, the tasks on the Skills Screen ({TOGGLEMAP}), yes,\\nand I will show you great power, mm ha."
+ },
+ {
+  "id": 327,
+  "ctx": "Upgrades | Trainer_Coscorrona_Intro | ",
+  "en": "Wow, they still make luchadores this small??\\pUgh, and I can tell just from the way you're standing that you wouldn't\\nknow a quadruple corkscrew suplex if it landed on your face.\\pYou may be able to get by for now just stumbling through brittle skeletons,\\nbut a guy your size is never gonna hack it in the Lucha world without *technique*."
+ },
+ {
+  "id": 328,
+  "ctx": "Upgrades | Trainer_Coscorrona_After | ",
+  "en": "Get to the Skills Screen and we'll start training you on your grappling.\\nYou've got some catching up to do."
+ },
+ {
+  "id": 329,
+  "ctx": "Upgrades | Trainer_RoosterRamirez_Intro | ",
+  "en": "You look confused. You've never heard of me?\\nHow absurd!\\pI, Rooster Ramirez, need no introduction!\\nThe Pride of Pio City, the Golden Son of Chickendom, please, no time for autographs.\\pThe prophecy of the {RGBA(255,255,0,255)}Golden Egg{/rgba} has brought me here. You have much\\nto learn if the prophecy is to be fulfilled...\\pBut who better than I, Rooster Ramirez, voted best crest in high school,\\nto teach you the ways of the {RGBA(255,255,0,255)}Golden Egg{/rgba}!?\\pYou shall be my eager apprentice, young padawan.  "
+ },
+ {
+  "id": 330,
+  "ctx": "Upgrades | Trainer_RoosterRamirez_After | ",
+  "en": "Go on and see the chicken tasks I've\\nassigned you on the Skills Screen.\\pWe might just see you with a silver medal on your\\nchest before too long, ha ha. (Unlikely...)"
+ },
+ {
+  "id": 331,
+  "ctx": "Upgrades | COMBAT_TRAINING_COMPLETE | ",
+  "en": "FlameFace training"
+ },
+ {
+  "id": 332,
+  "ctx": "Upgrades | GameFeat_Currency | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Gold {TARGET_COUNT}"
+ },
+ {
+  "id": 333,
+  "ctx": "Upgrades | GameFeat_KillObject | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill Object"
+ },
+ {
+  "id": 334,
+  "ctx": "Upgrades | GameFeat_KillGoldChest | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Collect Gold Chests: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 335,
+  "ctx": "Upgrades | GameFeat_KillGoldChestCoop | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Collect Gold Chests in Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 336,
+  "ctx": "Upgrades | GameFeat_KillHeartChest | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Collect Heart Chests: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 337,
+  "ctx": "Upgrades | GameFeat_KillHeartChestCoop | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Collect Heart Chests in Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 338,
+  "ctx": "Upgrades | GameFeat_KillStaminaChest | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Collect Stamina Chests: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 339,
+  "ctx": "Upgrades | GameFeat_KillStaminaChestCoop | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Collect Stamina Chests in Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 340,
+  "ctx": "Upgrades | GameFeat_Kill | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kills: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 341,
+  "ctx": "Upgrades | GameFeat_KillCoop | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill enemies in Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 342,
+  "ctx": "Upgrades | GameFeat_RunOutOfStamina | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Run out of Stamina: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 343,
+  "ctx": "Upgrades | GameFeat_CompleteQuest | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Complete Quest: {TEXT}"
+ },
+ {
+  "id": 344,
+  "ctx": "Upgrades | GameFeat_LandMove | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 345,
+  "ctx": "Upgrades | GameFeat_PerformMove | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Perform move {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 346,
+  "ctx": "Upgrades | GameFeat_TryPerformMove | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Try to perform move {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 347,
+  "ctx": "Upgrades | GameFeat_Combo | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Perform combo {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 348,
+  "ctx": "Upgrades | GameFeat_ComboCount | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Perform a {VALUE} Hit Combo: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 349,
+  "ctx": "Upgrades | GameFeat_Run | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Run: {COUNT}/{TARGET_COUNT} meters"
+ },
+ {
+  "id": 350,
+  "ctx": "Upgrades | GameFeat_Fly | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Fly: {COUNT}/{TARGET_COUNT} meters"
+ },
+ {
+  "id": 351,
+  "ctx": "Upgrades | GameFeat_BreakShields | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Break shields: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 352,
+  "ctx": "Upgrades | GameFeat_Respawn | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Respawn: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 353,
+  "ctx": "Upgrades | GameFeat_RespawnCoop | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Respawn in Co-op: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 354,
+  "ctx": "Upgrades | GameFeat_UniqueDodge | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Dodge enemies: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 355,
+  "ctx": "Upgrades | GameFeat_CoolCatCounterAttack | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Dodge then Attack as Jaguar: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 356,
+  "ctx": "Upgrades | GameFeat_SnakeTempleThrowdown | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Throw Enemies as Coscorrona in Snake Temple: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 357,
+  "ctx": "Upgrades | GameFeat_UnlockedUpgrade | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Unlock {TEXT}"
+ },
+ {
+  "id": 358,
+  "ctx": "Upgrades | GameFeat_KillAtFullHealth | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill enemies at full health: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 359,
+  "ctx": "Upgrades | GameFeat_KillAtLowHealth | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill enemies at low health: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 360,
+  "ctx": "Upgrades | GameFeat_KillAfter | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill enemies with {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 361,
+  "ctx": "Upgrades | GameFeat_KillAfterOnly | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill enemies with only {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 362,
+  "ctx": "Upgrades | GameFeat_KillWith | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill enemies using {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 363,
+  "ctx": "Upgrades | GameFeat_KillOneShotWith | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "One-shot enemies using {TEXT}: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 364,
+  "ctx": "Upgrades | GameFeat_KillUsingAllPlayers | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kills with all Co-op players: {COUNT}/{TARGET_COUNT}"
+ },
+ {
+  "id": 365,
+  "ctx": "Upgrades | GameFeat_KillAsChicken | No longer than 'Use 3 Hit Combo on enemies: {COUNT}/{TARGET_COUNT}'",
+  "en": "Kill as Chicken: {COUNT}/{TARGET_COUNT}"
+ }
+]
