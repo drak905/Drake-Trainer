@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 36 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 37 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">36</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">37</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">21</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">22</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -88,6 +88,7 @@
       tr_nuh: 'Gói Việt hóa thêm TIẾNG VIỆT làm ngôn ngữ thứ 12 của game: 1.436 mục chữ được dịch, một họ font Exo 2 (giấy phép OFL) cho cả hai hệ chữ của game. Vào Options > LANGUAGE ở màn hình tiêu đề và chọn TIẾNG VIỆT. Không sửa file game nào; trình cài kiểm tra mã băm bản 1.0.5; Uninstall.bat đưa ngôn ngữ đã lưu về English. Dùng chung lõi BepInEx với trainer. Đã xem: tiêu đề, Options, hội thoại hướng dẫn, HUD, menu tạm dừng. Chưa xem: thẻ lên cấp, màn kết thúc, cửa hàng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tr_crashlands: 'Gói Việt hóa đặt tiếng Việt vào chỗ của tiếng Trung (zh-CN) trong game: khoảng 8.830 đoạn chữ (86.000 từ: menu, vật phẩm, sinh vật, nhiệm vụ và toàn bộ hội thoại cốt truyện) trong 5 tệp json. Không sửa Crashlands.exe và data.win; khi đã cài, tiếng Trung sẽ không còn. Trong game vào Settings > Interface > Language rồi bấm mũi tên phải một lần để tới Tiếng Việt. Đã xem trực tiếp (trên bản sao): menu chính, cài đặt, màn chọn chế độ và độ khó, phụ đề mở đầu, khoảng 40 câu hội thoại đầu game, menu tạm dừng, bảng nhân vật, nhiệm vụ và bản đồ. Chưa xem: mô tả vật phẩm và sinh vật, chế tạo, cửa hàng, boss, nhiệm vụ về sau, chế độ sandbox và creative. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
       tr_guac2: 'Gói thêm Tiếng Việt làm mục thứ 10 của Options > Language, nên không ngôn ngữ nào bị mất (gói dùng ô ChineseTraditional còn trống của game). Khoảng 3.190 đoạn chữ riêng biệt (menu, hội thoại, nhiệm vụ phụ, nâng cấp, cúp, hướng dẫn, credits) được dịch và các chữ cái tiếng Việt được thêm vào font của game. Chỉ Game64.exe và misc.dat bị đổi: trình cài kiểm tra SHA-256 của chúng, giữ bản gốc trong VietnamesePatch_backup, và Uninstall.bat (hoặc Verify của Epic) trả chúng lại. Trong game vào Options > Language > Tiếng Việt rồi xác nhận bằng Yes. Hãy mở game từ Epic Games launcher (không có đăng nhập Epic thì game thoát); nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window. CHƯA XEM TRONG GAME: chưa thấy màn hình nào với gói này vì game chưa từng được mở. Danh sách ngôn ngữ, menu, hội thoại, HUD, cửa hàng, bản đồ, credits, độ vừa của chữ trong khung và hình dạng chữ mới ở font nhỏ đều chưa kiểm, và chữ tiếng Anh vẽ sẵn trong ảnh của resources.dat sẽ vẫn là tiếng Anh. Đã kiểm ngoài game bằng hash: các tệp dựng lại, cài, cài lại và gỡ trên thư mục thử, và 23 tệp ngôn ngữ giữ nguyên số dòng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
+      tr_bermuda: 'Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -4701,6 +4702,152 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Guacamelee2-Vietnamese-v1.zip",
           "summary": "Adds Tiếng Việt as the 10th entry of Options > Language, so no language is removed (it uses the game's empty ChineseTraditional slot). About 3,190 unique game texts (menus, dialogue, side quests, upgrades, trophies, tutorials, credits) are translated and the Vietnamese letters are added to the game's fonts. Only Game64.exe and misc.dat are changed: the installer checks their SHA-256, keeps the originals in VietnamesePatch_backup, and Uninstall.bat (or Epic's Verify) puts them back. In the game open Options > Language > Tiếng Việt and confirm with Yes. Start the game from the Epic Games launcher (it quits without the Epic login); if the first start shows a black window, add the launch argument -window. NOT SEEN IN THE GAME: no screen has been seen with this pack, because the game was never started. The language list, menus, dialogue, HUD, shops, map, credits, text fit in the boxes and the look of the new letters in the small fonts are all unchecked, and English text baked into pictures in resources.dat would stay English. Checked offline by hash: the rebuilt files, install, re-install and uninstall on a throw-away folder, and the 23 language files keep their rows. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer.",
           "summary_vi": "Gói thêm Tiếng Việt làm mục thứ 10 của Options > Language, nên không ngôn ngữ nào bị mất (gói dùng ô ChineseTraditional còn trống của game). Khoảng 3.190 đoạn chữ riêng biệt (menu, hội thoại, nhiệm vụ phụ, nâng cấp, cúp, hướng dẫn, credits) được dịch và các chữ cái tiếng Việt được thêm vào font của game. Chỉ Game64.exe và misc.dat bị đổi: trình cài kiểm tra SHA-256 của chúng, giữ bản gốc trong VietnamesePatch_backup, và Uninstall.bat (hoặc Verify của Epic) trả chúng lại. Trong game vào Options > Language > Tiếng Việt rồi xác nhận bằng Yes. Hãy mở game từ Epic Games launcher (không có đăng nhập Epic thì game thoát); nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window. CHƯA XEM TRONG GAME: chưa thấy màn hình nào với gói này vì game chưa từng được mở. Danh sách ngôn ngữ, menu, hội thoại, HUD, cửa hàng, bản đồ, credits, độ vừa của chữ trong khung và hình dạng chữ mới ở font nhỏ đều chưa kiểm, và chữ tiếng Anh vẽ sẵn trong ảnh của resources.dat sẽ vẫn là tiếng Anh. Đã kiểm ngoài game bằng hash: các tệp dựng lại, cài, cài lại và gỡ trên thư mục thử, và 23 tệp ngôn ngữ giữ nguyên số dòng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer."
+        }
+      },
+      {
+        "id": "down-in-bermuda",
+        "title": "Down in Bermuda",
+        "version": "v1.0.0",
+        "engine": "Unity IL2CPP (D3D11, 6000.3.26f1)",
+        "injection": "Native Proxy DLL (version.dll) + MinHook + ImGui D3D11 + il2cpp C API by name",
+        "thumbnail": "assets/thumbnails/downinbermuda.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DownInBermuda-Trainer-v1.zip",
+        "repoFolder": "trainers/37.Down-in-Bermuda",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Puzzle",
+          "Adventure",
+          "Unity",
+          "Native C++",
+          "ImGui Overlay",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable in-game trainer for Down in Bermuda (Yak & Co, Epic Games build 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, 64-bit, Direct3D 11): a small version.dll proxy next to DowninBermuda.exe with an in-game menu (F9 or Insert) and one F-key per feature. No game file is changed. It works through the game's own IL2CPP functions, found by name. Down in Bermuda is a puzzle game with no health, money or jump, so god mode, add money, unlimited money and unlimited jump do not exist here and are not faked. The trainer drives what the game has: islands, star map, star gates, keys, relics and time, plus item markers. START THE GAME FROM THE EPIC GAMES LAUNCHER (a direct start stays on the Epic login screen). Epic cloud saves sync trainer progress to your account, and the Progress keys can unlock Epic achievements. Back up your save first. Seen working in the real game: the menu in English and Vietnamese, the real key presses F1 to F9 and F11, time scale 2.00 and back, keys and map after F4 and F2, item markers, and read-backs of islands 10/10, keys 7/7, relics 30/30, maps 6/6 and star gate 0 (0 to 16). Works together with the Vietnamese pack.",
+        "description_vi": "Trainer chạy ngay trong game cho Down in Bermuda (Yak & Co, bản Epic Games 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, 64-bit, Direct3D 11): một tệp version.dll nhỏ đặt cạnh DowninBermuda.exe, có menu trong game (F9 hoặc Insert) và mỗi tính năng một phím F. Không sửa file game nào. Trainer dùng các hàm IL2CPP có sẵn của game, tìm theo tên. Down in Bermuda là game giải đố không có máu, tiền hay nhảy, nên bất tử, thêm tiền, tiền vô hạn và nhảy vô hạn không tồn tại ở đây và không được làm giả. Trainer điều khiển những gì game có: đảo, bản đồ sao, cổng sao, chìa khóa, di vật và thời gian, cùng đánh dấu vật phẩm. HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER (chạy thẳng file exe thì game dừng ở màn đăng nhập Epic). Lưu đám mây của Epic đồng bộ tiến trình do trainer tạo lên tài khoản của bạn, và các phím Progress có thể mở thành tựu Epic. Hãy sao lưu save trước. Đã thấy chạy trong game thật: menu tiếng Anh và tiếng Việt, các phím thật F1 đến F9 và F11, time scale 2.00 rồi về lại, chìa khóa và bản đồ sau F4 và F2, đánh dấu vật phẩm, và đọc lại đảo 10/10, chìa 7/7, di vật 30/30, bản đồ 6/6 và cổng sao 0 (0 lên 16). Dùng chung được với gói Việt hóa.",
+        "features": [
+          "In-game menu (F9 / Insert)",
+          "Unlock all islands (F1)",
+          "Reveal star map (F2)",
+          "Fill star gates (F3)",
+          "All keys (F4)",
+          "All relics (F5)",
+          "Time x2 (F6)",
+          "Item markers on stars, relics, keys, maps and memories (F7)",
+          "Gate debug skip (F8)",
+          "English / Tiếng Việt menu (F11), diagnostics log (F12)",
+          "No god mode, money or jump: they do not exist in this puzzle game"
+        ],
+        "features_vi": [
+          "Menu trong game (F9 / Insert)",
+          "Mở khóa mọi đảo (F1)",
+          "Hiện bản đồ sao (F2)",
+          "Làm đầy cổng sao (F3)",
+          "Đủ chìa khóa (F4)",
+          "Đủ di vật (F5)",
+          "Thời gian x2 (F6)",
+          "Đánh dấu sao, di vật, chìa, bản đồ và ký ức (F7)",
+          "Bỏ qua kiểm tra cổng (F8)",
+          "Menu English / Tiếng Việt (F11), log chẩn đoán (F12)",
+          "Không có bất tử, tiền hay nhảy: game giải đố này không có những thứ đó"
+        ],
+        "hotkeys": [
+          {
+            "key": "F9",
+            "effect": "Open / close the in-game trainer menu (Insert does the same; Insert was not pressed in the game, it shares the F9 code path). Seen working in the game.",
+            "effect_vi": "Mở / đóng menu trainer trong game (phím Insert cũng được; Insert chưa được bấm thật trong game, nó dùng chung mã với F9). Đã thấy chạy trong game."
+          },
+          {
+            "key": "F1",
+            "effect": "Unlock all islands (the game's own SetWorldUnlocked for the 10 world entries). Read back as islands 10/10 in the game; the overworld picture itself was not seen to change.",
+            "effect_vi": "Mở khóa mọi đảo (hàm SetWorldUnlocked của chính game cho 10 mục thế giới). Đã đọc lại thấy đảo 10/10 trong game; hình bản đồ thế giới chưa thấy thay đổi."
+          },
+          {
+            "key": "F2",
+            "effect": "Reveal the star map: every map of every island is marked as collected, and the map button appears on the pause screen. Seen working in the game.",
+            "effect_vi": "Hiện bản đồ sao: mọi bản đồ của mọi đảo được đánh dấu đã nhặt, và nút bản đồ hiện ra ở màn tạm dừng. Đã thấy chạy trong game."
+          },
+          {
+            "key": "F3",
+            "effect": "Fill star gates: sets the stars of every star gate on the island you are on to the number it needs. Read back (gate 0 from 0 to 16); the gate's star lights were not seen.",
+            "effect_vi": "Làm đầy cổng sao: đặt số sao của mọi cổng sao trên đảo bạn đang ở bằng số nó cần. Đã đọc lại (cổng 0 từ 0 lên 16); đèn sao của cổng chưa được nhìn thấy."
+          },
+          {
+            "key": "F4",
+            "effect": "All keys: collects every key type (1 to 7) and sets every island's key count to its total. Seen working in the game (grey key slots turn coloured on the pause screen).",
+            "effect_vi": "Đủ chìa khóa: nhặt mọi loại chìa (1 đến 7) và đặt số chìa của mọi đảo bằng tổng. Đã thấy chạy trong game (ô chìa xám chuyển màu ở màn tạm dừng)."
+          },
+          {
+            "key": "F5",
+            "effect": "All relics: sets every island's relic count to its total (30 relics). Read back as 30/30; whether each relic object shows as collected after a reload was not checked.",
+            "effect_vi": "Đủ di vật: đặt số di vật của mọi đảo bằng tổng (30 di vật). Đã đọc lại thấy 30/30; chưa kiểm xem từng vật thể di vật có hiện là đã nhặt sau khi tải lại hay không."
+          },
+          {
+            "key": "F6",
+            "effect": "Time x2 (toggle): doubles the game's time scale, back to 1 when off. Paused (0) is left alone. Seen working in the game (time scale 2.00, then 1.00).",
+            "effect_vi": "Thời gian x2 (bật / tắt): nhân đôi tốc độ thời gian của game, tắt thì về 1. Khi tạm dừng (0) không đổi. Đã thấy chạy trong game (time scale 2.00, rồi 1.00)."
+          },
+          {
+            "key": "F7",
+            "effect": "Item markers (toggle): a ring and a letter on every uncollected star, relic, key, map and memory; off-screen items are pinned to the screen edge. Seen working in the game (the rings sit on the game's own glowing items).",
+            "effect_vi": "Đánh dấu vật phẩm (bật / tắt): vòng tròn và một chữ cái trên mọi sao, di vật, chìa, bản đồ và ký ức chưa nhặt; vật ngoài màn hình được ghim vào mép màn hình. Đã thấy chạy trong game (vòng nằm đúng trên các vật phát sáng của chính game)."
+          },
+          {
+            "key": "F8",
+            "effect": "Gate debug skip (toggle): turns on the game's own DebugSkipUnlockCheck flag on every star gate. The toggle is logged; its effect on a gate was not seen.",
+            "effect_vi": "Bỏ qua kiểm tra cổng (bật / tắt): bật cờ DebugSkipUnlockCheck có sẵn của game trên mọi cổng sao. Việc bật / tắt có ghi log; tác dụng lên một cổng chưa được nhìn thấy."
+          },
+          {
+            "key": "F11",
+            "effect": "Menu language: English <-> Tieng Viet. Seen working in the game.",
+            "effect_vi": "Ngôn ngữ menu: English <-> Tiếng Việt. Đã thấy chạy trong game."
+          },
+          {
+            "key": "F12",
+            "effect": "Diagnostics: writes the game state to bermuda_trainer.log. Not pressed as a real key in the game (it ran through the command file).",
+            "effect_vi": "Chẩn đoán: ghi trạng thái game vào bermuda_trainer.log. Chưa được bấm thật bằng phím trong game (đã chạy qua tệp lệnh)."
+          }
+        ],
+        "store": "Epic Games",
+        "steamUrl": "https://store.steampowered.com/app/1107300",
+        "gameBuild": "Epic build 1.8.5 [635] (Unity 6000.3.26f1 IL2CPP, x64, Direct3D 11); GameAssembly.dll SHA-256 04CC5F6E...A418",
+        "gameBuild_vi": "Bản Epic 1.8.5 [635] (Unity 6000.3.26f1 IL2CPP, x64, Direct3D 11); GameAssembly.dll SHA-256 04CC5F6E...A418",
+        "tested": "Tested in the real game (Epic build 1.8.5 [635], started through the Epic launcher): menu in English and Vietnamese, real key presses F1 to F9 and F11, time scale 2.00 and back to 1.00, keys and map button on the pause screen after F4 and F2, item markers on the game's own star-map glows, read-backs of islands 10/10, keys 7/7, relics 30/30, maps 6/6 and star gate 0 from 0 to 16, and running together with the Vietnamese pack. No achievement alert was seen (that does not prove none unlocked). NOT seen: the overworld picture after F1, the star gate lights after F3, the effect of F8 on a gate. NOT pressed as a real key: F12 (ran through the command file) and Insert (shares the F9 code path). Not tested: controller-only play with the menu open, exclusive fullscreen (tested windowed at 1280x720), Steam or other builds, Direct3D 12 or Vulkan (the game used Direct3D 11). Crashes during development: a start-up crash when the il2cpp API was called too early (the loader now waits for d3d11.dll and 6 seconds; it did not come back in 6 real-folder starts), and one crash about 1 second after switching item markers on in the first marker code (replaced; no crash since).",
+        "tested_vi": "Đã thử trong game thật (bản Epic 1.8.5 [635], mở qua Epic launcher): menu tiếng Anh và tiếng Việt, các phím thật F1 đến F9 và F11, time scale 2.00 rồi về 1.00, chìa khóa và nút bản đồ ở màn tạm dừng sau F4 và F2, dấu vật phẩm nằm đúng trên các vệt sáng của chính game trên bản đồ sao, đọc lại đảo 10/10, chìa 7/7, di vật 30/30, bản đồ 6/6 và cổng sao 0 từ 0 lên 16, và chạy cùng gói Việt hóa. Không thấy thông báo thành tựu nào (điều đó không chứng minh là không có thành tựu nào được mở). CHƯA thấy: hình bản đồ thế giới sau F1, đèn sao của cổng sau F3, tác dụng của F8 lên một cổng. CHƯA bấm thật bằng phím: F12 (đã chạy qua tệp lệnh) và Insert (dùng chung mã với F9). Chưa thử: chơi chỉ bằng tay cầm khi menu mở, toàn màn hình độc quyền (đã thử chế độ cửa sổ 1280x720), bản Steam hoặc bản khác, Direct3D 12 hoặc Vulkan (game dùng Direct3D 11). Lỗi sập trong lúc phát triển: một lần sập khi khởi động do gọi API il2cpp quá sớm (loader nay chờ d3d11.dll và 6 giây; không lặp lại trong 6 lần mở ở thư mục thật), và một lần sập khoảng 1 giây sau khi bật dấu vật phẩm ở mã dấu đầu tiên (đã thay; từ đó không sập nữa).",
+        "warnings": [
+          "START THE GAME FROM THE EPIC GAMES LAUNCHER: a direct start of DowninBermuda.exe stays on the Epic login screen. The trainer never bypasses the login.",
+          "Epic cloud saves sync with your account. Progress made with the trainer (islands, keys, maps) was uploaded to the cloud slot during testing and came back at the next launch. Restoring local save files does not undo it. To undo it, use the game's own Reset progress and quit the game normally.",
+          "The Progress keys (F1 to F5) can unlock Epic achievements on your account, and the trainer cannot take an achievement back. They also write into the current save slot, so back up %USERPROFILE%\\AppData\\LocalLow\\Yak and Co\\Down in Bermuda first.",
+          "This game has no god mode, money or jump, so none are offered. The trainer works only inside a running game with a save loaded. Antivirus may flag any version.dll proxy; the full source is in the package."
+        ],
+        "warnings_vi": [
+          "HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER: chạy thẳng DowninBermuda.exe thì game dừng ở màn đăng nhập Epic. Trainer không bao giờ vượt qua bước đăng nhập.",
+          "Lưu đám mây của Epic đồng bộ với tài khoản của bạn. Tiến trình tạo bằng trainer (đảo, chìa khóa, bản đồ) đã được tải lên ô lưu đám mây trong lúc thử và quay lại ở lần mở sau. Khôi phục file save trên máy không hoàn tác được điều đó. Muốn hoàn tác, hãy dùng chức năng Reset progress của chính game và thoát game bình thường.",
+          "Các phím Progress (F1 đến F5) có thể mở thành tựu Epic trên tài khoản của bạn, và trainer không thể thu hồi thành tựu. Chúng cũng ghi vào ô lưu hiện tại, nên hãy sao lưu %USERPROFILE%\\AppData\\LocalLow\\Yak and Co\\Down in Bermuda trước.",
+          "Game này không có bất tử, tiền hay nhảy nên trainer không cung cấp chúng. Trainer chỉ chạy trong game đang mở với một save đã tải. Phần mềm diệt virus có thể báo mọi proxy version.dll; có đủ mã nguồn trong gói."
+        ],
+        "install": [
+          "Download the ZIP and extract it anywhere (keep all files together).",
+          "Close the game.",
+          "Double-click Install.bat. It finds the game folder by itself (Epic data, Steam libraries or common folders; or it asks for the folder that contains DowninBermuda.exe) and copies version.dll, verified by SHA-256. A GameAssembly.dll that differs from the tested build only gives a warning.",
+          "Start the game from the Epic Games launcher and open a save slot.",
+          "Press F9 (or Insert) for the menu. Back up your save first (see the warnings)."
+        ],
+        "install_vi": [
+          "Tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+          "Tắt game.",
+          "Nhấp đúp Install.bat. Nó tự tìm thư mục game (dữ liệu Epic, thư viện Steam hoặc các thư mục thường gặp; hoặc hỏi thư mục chứa DowninBermuda.exe) và chép version.dll, có kiểm tra SHA-256. GameAssembly.dll khác bản đã thử chỉ gây ra một cảnh báo.",
+          "Mở game từ Epic Games launcher và vào một ô lưu.",
+          "Nhấn F9 (hoặc Insert) để mở menu. Hãy sao lưu save trước (xem phần cảnh báo)."
+        ],
+        "uninstall": "Close the game and double-click Uninstall.bat: it removes only what the install manifest lists (our version.dll, restoring a foreign version.dll.orig if there was one) and the trainer's own log and settings files. Saves are never touched.",
+        "uninstall_vi": "Tắt game rồi nhấp đúp Uninstall.bat: nó chỉ xóa những gì danh sách cài đặt ghi (version.dll của trainer, và trả lại version.dll.orig của mod khác nếu có) cùng tệp log và cài đặt của trainer. Bản lưu không bao giờ bị đụng tới.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DownInBermuda-Vietnamese-v1.zip",
+          "summary": "Puts Tiếng Việt in the place of the game's Français (Canada) language. In the game open Options (the gear icon on the main menu) > Language and choose Tiếng Việt (the row after français (France)). All 400 texts of the game's own text database are translated (menus, options, controls, credits, achievements, island names, story dialogue, error messages); names such as Milton, Quack and Kraken stay English. While Vietnamese is on, the game's own NotoSansCJK font replaces Futura, which has no Vietnamese tone marks. No game file is changed: the pack is a winmm.dll proxy plus one data file, and Uninstall.bat brings back Français (Canada). Start the game from the Epic Games launcher. Seen in the real game: Options, Controls, Credits, Achievements, the title screen and the first dialogue lines with tone marks, and the choice kept after a restart. NOT seen: the pause menu, star map text, most story dialogue, Kraken, pirate and turtle lines, the save-slot screen, error and cloud-conflict dialogs, long-line fit in speech bubbles, gamepad, other resolutions, fullscreen and the Steam build. The translation is machine-assisted and has not been read by a native speaker. Epic cloud sync can carry the language setting to your account. Antivirus may flag any winmm.dll proxy. Works together with the trainer (it uses version.dll), in any install order.",
+          "summary_vi": "Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được."
         }
       }
     ]/* FALLBACK-DATA-END */;

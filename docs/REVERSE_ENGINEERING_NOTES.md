@@ -10,6 +10,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | :--- | :--- | :--- | :--- |
 | **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
+| **Unity 6 IL2CPP (DX11)** | Down in Bermuda | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui, UnityPy |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
 | **Unreal Engine 5** | Mark of the Deep | **UE4SS v4.0.0 Mod Loader** (`dwmapi.dll`) + Custom Lua mod; Vietnamese via override pak | UE4SS, Lua, repak, Unreal Engine 5 Reflection |
@@ -139,6 +140,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The installers check the `Game64.exe` SHA-256 and refuse any other build. The trainer package changes no game file.
   - Language files are UTF-16 tab-separated tables inside `misc.dat` (an archive that rebuilds byte for byte). Vietnamese fills the empty ChineseTraditional column (language id 7), so no shipped language is lost. The language menu is hard-coded to 9 entries, so `Game64.exe` gets one extra section that adds the 10th entry; every original address stays the same. The Latin `.fnt` bitmap fonts get the missing Vietnamese letters composited in.
   - The pack ships xdelta files and a backup folder; install, re-install and uninstall were checked by hash on a throw-away folder only.
+
+### 2.16 il2cpp C API by Name & Text-Database Hook (Down in Bermuda)
+* **Target Game**: *Down in Bermuda* (Epic build 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, metadata v39, x64, Direct3D 11, no anti-cheat). `GameAssembly.dll` SHA-256 `04CC5F6E...A418`. A direct start of the exe stays on the Epic login (`TitleLoginEpic`); the game is started through the Epic launcher and the login is never bypassed.
+* **Mechanism**:
+  - Trainer: a `version.dll` proxy (UnityPlayer imports `VERSION.dll`) with MinHook and Dear ImGui on `IDXGISwapChain::Present`. Classes and methods are looked up by name through the il2cpp C API (371 exports), so no fixed address is used. One detour on `AppDelegate.Update` (found through `MethodInfo.methodPointer`) gives a tick on the main thread. The loader waits for `d3d11.dll` plus 6 seconds: calling il2cpp earlier crashed the game ("Fatal error in GC").
+  - Vietnamese: a `winmm.dll` proxy hooks `TextDatabase.GetText(category, id)` and answers from `strings_vi.tsv` (400 entries; ids are unique only per category). The language slot is Français (Canada) (PlatformLanguage 55). While Vietnamese is active, `Text.set_text` swaps Futura-PT-Medium (96 Vietnamese letters missing) for the game's own NotoSansCJK-Regular.
+  - The two packs use different proxy files (`version.dll` and `winmm.dll`), so they install and uninstall in any order.
+  - Epic cloud saves sync `epic\cloud\*.sav`, so restoring local save files does not undo uploaded progress; the game's own `AppDelegate.ResetGame` does.
 
 ---
 

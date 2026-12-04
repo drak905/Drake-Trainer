@@ -1,0 +1,160 @@
+/* ------------------------------------------------------------------ menu widgets */
+static void feature_cb(int id, const char *en, const char *vi, const char *hk, const char *tip_en, const char *tip_vi) {
+    char buf[200];
+    snprintf(buf, sizeof buf, "%s  [%s]###f%d", T(en, vi), hk, id);
+    bool v = bm_feature_get(id) != 0;
+    if (ImGui::Checkbox(buf, &v)) bm_feature_set(id, v ? 1 : 0);
+    if (ImGui::IsItemHovered()) ImGui::SetTooltip("%s", T(tip_en, tip_vi));
+}
+
+static void action_btn(const BmSnapshot &s, int id, const char *en, const char *vi, const char *hk,
+                       const char *tip_en, const char *tip_vi) {
+    char buf[200];
+    snprintf(buf, sizeof buf, "%s  [%s]###a%d", T(en, vi), hk, id);
+    ImGui::BeginDisabled(!s.have_game);
+    bool pressed = ImGui::Button(buf, ImVec2(-1.0f, 0.0f));
+    ImGui::EndDisabled();
+    if (ImGui::IsItemHovered(ImGuiHoveredFlags_AllowWhenDisabled)) ImGui::SetTooltip("%s", T(tip_en, tip_vi));
+    if (pressed) bm_action(id);
+}
+
+static const char *const KIND_EN[BM_K_COUNT] = { "Stars", "Relics", "Keys", "Maps", "Memories" };
+static const char *const KIND_VI[BM_K_COUNT] = { "Sao", "Di vật", "Chìa khóa", "Bản đồ", "Ký ức" };
+static const char *const KIND_CH[BM_K_COUNT] = { "*", "R", "K", "M", "Y" };
+static const ImU32 KIND_COL[BM_K_COUNT] = { IM_COL32(255, 220, 70, 255), IM_COL32(200, 120, 255, 255),
+                                            IM_COL32(90, 235, 120, 255), IM_COL32(90, 220, 255, 255),
+                                            IM_COL32(255, 130, 190, 255) };
+
+static void draw_menu(const BmSnapshot &s, float sc) {
+    ImGui::SetNextWindowPos(ImVec2(40.0f * sc, 60.0f * sc), ImGuiCond_FirstUseEver);
+    ImGui::SetNextWindowSizeConstraints(ImVec2(450.0f * sc, 0.0f), ImVec2(720.0f * sc, 1e9f));
+    bool open = true;
+    char title[96];
+    snprintf(title, sizeof title, "Down in Bermuda Trainer  v%s###bm_trainer_main", BM_TRAINER_VERSION);
+    if (!ImGui::Begin(title, &open, ImGuiWindowFlags_AlwaysAutoResize)) { ImGui::End(); if (!open) bm_overlay_set_menu_open(0); return; }
+
+    if (!s.have_game) {
+        ImGui::TextColored(ImVec4(1.0f, 0.75f, 0.30f, 1.0f), "%s",
+            T("Waiting for the game to start...", "Đang chờ game khởi động..."));
+    } else {
+        ImGui::Text("%s %d/%d   %s %d/%d   %s %d/%d   %s %d/%d", T("Islands", "Đảo"), s.unlocked_worlds, s.total_worlds,
+                    T("Keys", "Chìa khóa"), s.keys_have, 7, T("Relics", "Di vật"), s.relics_have, s.relics_total,
+                    T("Maps", "Bản đồ"), s.maps_have, s.maps_total);
+        ImGui::TextDisabled("%s %.2f", T("Time scale", "Tốc độ thời gian"), s.timescale);
+    }
+    ImGui::Spacing();
+
+    if (ImGui::CollapsingHeader(T("Progress", "Tiến trình"), ImGuiTreeNodeFlags_DefaultOpen)) {
+        action_btn(s, BM_A_UNLOCK, "Unlock all islands", "Mở khóa tất cả các đảo", "F1",
+                   "Unlocks every island (the game's own SetWorldUnlocked). Saved into the current slot.",
+                   "Mở khóa mọi đảo (hàm SetWorldUnlocked của game). Lưu vào slot hiện tại.");
+        action_btn(s, BM_A_REVEAL, "Reveal star map", "Mở toàn bộ bản đồ sao", "F2",
+                   "Marks every map of every island as collected, so the whole star map is shown.",
+                   "Đánh dấu đã nhặt mọi bản đồ của mọi đảo để hiện toàn bộ bản đồ sao.");
+        action_btn(s, BM_A_STARS, "Fill star gates", "Nạp đủ sao cho cổng", "F3",
+                   "Sets the stars of every star gate in the current island to the number it needs.",
+                   "Đặt số sao của mọi cổng sao trên đảo hiện tại bằng số sao cần thiết.");
+        action_btn(s, BM_A_KEYS, "All keys", "Tất cả chìa khóa", "F4",
+                   "Collects every key type and sets the key count of every island to its total.",
+                   "Nhận mọi loại chìa khóa và đặt số chìa khóa của mọi đảo bằng tổng số.");
+        action_btn(s, BM_A_RELICS, "All relics", "Tất cả di vật", "F5",
+                   "Sets the relic count of every island to its total.",
+                   "Đặt số di vật của mọi đảo bằng tổng số.");
+        ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.62f, 0.30f, 1.0f));
+        ImGui::TextWrapped("%s", T("Warning: these can unlock Epic achievements and they change the current save slot. Back up your save first.",
+                                   "Cảnh báo: các nút này có thể mở thành tựu Epic và thay đổi slot save hiện tại. Hãy sao lưu save trước."));
+        ImGui::PopStyleColor();
+    }
+    if (ImGui::CollapsingHeader(T("World", "Thế giới"), ImGuiTreeNodeFlags_DefaultOpen)) {
+        feature_cb(BM_F_TIME2, "Time x2", "Thời gian x2", "F6",
+                   "Doubles the game's time scale (everything moves twice as fast). Off puts it back to 1.",
+                   "Nhân đôi tốc độ thời gian của game (mọi thứ chạy nhanh gấp đôi). Tắt sẽ trả về 1.");
+        feature_cb(BM_F_MARKERS, "Item markers", "Đánh dấu vật phẩm", "F7",
+                   "Draws a marker on every star, relic, key, map and memory that is not collected yet.",
+                   "Vẽ dấu trên mọi sao, di vật, chìa khóa, bản đồ và ký ức chưa nhặt.");
+        feature_cb(BM_F_GATES, "Gate debug skip", "Bỏ qua điều kiện cổng", "F8",
+                   "Turns on the game's own DebugSkipUnlockCheck on every star gate.",
+                   "Bật cờ DebugSkipUnlockCheck có sẵn của game trên mọi cổng sao.");
+    }
+    ImGui::Spacing();
+    ImGui::TextDisabled("%s", T("Not in this game: god mode, money, jump (no health, currency or jump exists).",
+                                "Game không có: bất tử, tiền, nhảy (game không có máu, tiền hay nhảy)."));
+    if (ImGui::CollapsingHeader(T("Settings", "Cài đặt"))) {
+        if (g_font_vi_ok) {
+            int lang = g_lang;
+            ImGui::SetNextItemWidth(170.0f * sc);
+            if (ImGui::Combo(T("Language  [F11]", "Ngôn ngữ  [F11]"), &lang, "English\0Tiếng Việt\0")) { g_lang = lang; ini_save(); }
+        }
+        float us = g_user_scale;
+        ImGui::SetNextItemWidth(170.0f * sc);
+        if (ImGui::SliderFloat(T("UI scale", "Cỡ giao diện"), &us, 0.6f, 2.0f, "%.2f")) g_user_scale = us;
+        if (ImGui::IsItemDeactivatedAfterEdit()) ini_save();
+        bool hud = g_hud != 0;
+        if (ImGui::Checkbox(T("Show active features on screen", "Hiện các tính năng đang bật trên màn hình"), &hud)) { g_hud = hud ? 1 : 0; ini_save(); }
+        action_btn(s, BM_A_DIAG, "Write diagnostics to log", "Ghi chẩn đoán vào log", "F12",
+                   "Writes the current game state to bermuda_trainer.log (useful for bug reports).",
+                   "Ghi trạng thái game hiện tại vào bermuda_trainer.log (hữu ích khi báo lỗi).");
+    }
+    ImGui::Spacing();
+    ImGui::TextDisabled("%s", T("F9 / Insert: show / hide this menu", "F9 / Insert: hiện / ẩn menu này"));
+    ImGui::TextDisabled("hook %ld/1   ticks %ld   frames %ld", s.hooks_ok, s.ticks, (long)g_frames);
+    ImGui::End();
+    if (!open) bm_overlay_set_menu_open(0);
+}
+
+/* item markers: world position -> screen (camera pixels, origin bottom-left) -> overlay */
+static void draw_markers(const BmSnapshot &s, float sc) {
+    if (!s.toggles[BM_F_MARKERS] || s.n_markers <= 0 || s.cam_w < 1.0f || s.cam_h < 1.0f) return;
+    ImGuiIO &io = ImGui::GetIO();
+    float kx = io.DisplaySize.x / s.cam_w, ky = io.DisplaySize.y / s.cam_h;
+    ImDrawList *dl = ImGui::GetForegroundDrawList();
+    for (int i = 0; i < s.n_markers; i++) {
+        const BmMarker &m = s.markers[i];
+        ImVec2 p(m.x * kx, (s.cam_h - m.y) * ky);
+        if (p.x < -50 || p.y < -50 || p.x > io.DisplaySize.x + 50 || p.y > io.DisplaySize.y + 50) continue;
+        float r = 11.0f * sc;
+        dl->AddCircleFilled(p, r, IM_COL32(0, 0, 0, 150), 20);
+        dl->AddCircle(p, r, KIND_COL[m.kind], 20, 2.5f * sc);
+        ImVec2 ts = ImGui::CalcTextSize(KIND_CH[m.kind]);
+        dl->AddText(ImVec2(p.x - ts.x * 0.5f, p.y - ts.y * 0.5f), KIND_COL[m.kind], KIND_CH[m.kind]);
+    }
+}
+
+/* small always-on strip (menu closed): active features, marker counts, a one-time hint */
+static void draw_hud(const BmSnapshot &s, float sc) {
+    static const char *const en[BM_F_COUNT] = { "Time x2", "Markers", "Gate skip" };
+    static const char *const vi[BM_F_COUNT] = { "Thời gian x2", "Đánh dấu", "Bỏ qua cổng" };
+    char line[256]; line[0] = 0;
+    int any = 0;
+    for (int i = 0; i < BM_F_COUNT; i++) {
+        if (!s.toggles[i]) continue;
+        size_t n = strlen(line);
+        snprintf(line + n, sizeof line - n, "%s%s", any ? "  |  " : "", T(en[i], vi[i]));
+        any = 1;
+    }
+    if (s.toggles[BM_F_MARKERS]) {
+        size_t n = strlen(line);
+        snprintf(line + n, sizeof line - n, "  (");
+        for (int k = 0; k < BM_K_COUNT; k++) { n = strlen(line); snprintf(line + n, sizeof line - n, "%s%s %d", k ? ", " : "", T(KIND_EN[k], KIND_VI[k]), s.marker_counts[k]); }
+        n = strlen(line); snprintf(line + n, sizeof line - n, ")");
+    }
+    char hint[160]; hint[0] = 0;
+    DWORD since = GetTickCount() - g_first_frame_tick;
+    if (since > 2000 && since < 17000)
+        snprintf(hint, sizeof hint, "Down in Bermuda Trainer v%s - %s", BM_TRAINER_VERSION, T("press F9 for the menu", "nhấn F9 để mở menu"));
+    ImDrawList *dl = ImGui::GetForegroundDrawList();
+    float x = 12.0f * sc, y = 8.0f * sc;
+    if (g_hud && any) {
+        char full[400]; snprintf(full, sizeof full, "TRAINER: %s", line);
+        ImVec2 sz = ImGui::CalcTextSize(full);
+        dl->AddRectFilled(ImVec2(x - 6 * sc, y - 3 * sc), ImVec2(x + sz.x + 6 * sc, y + sz.y + 3 * sc), IM_COL32(0, 0, 0, 140), 4.0f * sc);
+        dl->AddText(ImVec2(x, y), IM_COL32(110, 225, 240, 255), full);
+        y += sz.y + 10.0f * sc;
+    }
+    if (hint[0]) {
+        ImVec2 sz = ImGui::CalcTextSize(hint);
+        dl->AddRectFilled(ImVec2(x - 6 * sc, y - 3 * sc), ImVec2(x + sz.x + 6 * sc, y + sz.y + 3 * sc), IM_COL32(0, 0, 0, 140), 4.0f * sc);
+        dl->AddText(ImVec2(x, y), IM_COL32(235, 235, 235, 255), hint);
+    }
+}
+
