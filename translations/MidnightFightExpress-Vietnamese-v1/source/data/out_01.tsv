@@ -1,0 +1,521 @@
+Menu.PressAnyButtonToStart	Nhấn phím bất kỳ để bắt đầu...
+Menu.MainMenu	Menu chính
+Menu.InGameMenu	Tạm dừng
+Menu.Continue	Tiếp tục
+Menu.NewGame	Game mới
+Menu.Settings	Cài đặt
+Menu.Credits	Đội ngũ thực hiện
+Menu.QuitGame	Thoát game
+Menu.Sandbox	Sandbox
+Menu.Video	Hình ảnh
+Menu.AdvancedVideo	Cài đặt nâng cao
+Menu.Controls	Điều khiển
+Menu.KeyboardAndMouse	Cài đặt bàn phím và chuột
+Menu.Controller	Cài đặt tay cầm
+Menu.Audio	Âm thanh
+Menu.Game	Trò chơi
+Menu.Language	Ngôn ngữ
+Menu.Back	Quay lại
+Menu.Confirm	Xác nhận
+Menu.Resume	Tiếp tục
+Menu.ApplyChanges	Áp dụng thay đổi
+Menu.RestartLevel	Chơi lại màn
+Menu.BackToCustomization	Về căn cứ
+Menu.ExitToMainMenu	Về menu chính
+Menu.ClearAllSavedData	Xóa toàn bộ dữ liệu đã lưu
+Menu.Normal	Thường
+Menu.Hard	Khó
+Menu.Realistic	Thực tế
+Menu.Custom	Tùy chỉnh
+Menu.Permadeath	Chết vĩnh viễn
+Menu.SpeedRun	Speed Run
+Menu.Custom.LeaderboardInformation	Điểm ở độ khó Tùy chỉnh không được tính vào bảng xếp hạng toàn cầu
+Menu.Custom.CharacterHealth	Máu nhân vật
+Menu.Custom.EnemiesAggression	Độ hung hăng của kẻ địch
+Menu.Custom.FocusCapability	Khả năng Tập trung
+Menu.Custom.EnemiesAttackIndicators	Chỉ báo đòn của kẻ địch
+Menu.Custom.RechargableHealth	Máu tự hồi
+Menu.Custom.StartGame	Bắt đầu game
+Menu.Video.Resolution	Độ phân giải
+Menu.Video.RefreshRate	Tần số quét
+Menu.Video.DisplayMode	Chế độ hiển thị
+Menu.Video.VSync	VSync
+Menu.Video.On	Bật
+Menu.Video.Off	Tắt
+Menu.Video.TargetFrameRate	Tốc độ khung hình mục tiêu
+Menu.Video.BloodSettings	Cài đặt máu
+Menu.AdvancedVideo.Shadows	Bóng đổ
+Menu.AdvancedVideo.ShadowsQuality	Chất lượng bóng đổ
+Menu.AdvancedVideo.BloomQuality	Bloom
+Menu.AdvancedVideo.AmbienOcclussion	Ambient Occlusion
+Menu.AdvancedVideo.AntiAliasing	Khử răng cưa
+Menu.AdvancedVideo.Quality	Chất lượng
+Menu.AdvancedVideo.MotionBlur	Mờ chuyển động
+Menu.AdvancedVideo.HeightFog	Sương mù khí quyển
+Menu.AdvancedVideo.ScreenFlashes	Cường độ chớp sáng màn hình
+Menu.Option.Disabled	Tắt
+Menu.Option.Enabled	Bật
+Menu.AdvancedVideo.Quality.Low	Thấp
+Menu.AdvancedVideo.Quality.Medium	Trung bình
+Menu.AdvancedVideo.Quality.High	Cao
+Menu.AdvancedVideo.Quality.VeryHigh	Rất cao
+Menu.AdvancedVideo.Quality.Ultra	Cực cao
+Menu.AdvancedVideo.Quality.Limited	Hạn chế
+Menu.AdvancedVideo.Quality.Full	Đầy đủ
+Menu.AdvancedVideo.Quality.Disabled	Tắt
+Menu.AdvancedVideo.AA.Disabled	Tắt
+Menu.AdvancedVideo.AA.FXAA	FXAA
+Menu.AdvancedVideo.AA.SMAA	SMAA
+Menu.AdvancedVideo.AA.TAA	TAA
+Menu.KeyboardAndMouse.FollowOSCursor	Theo con trỏ hệ điều hành
+Menu.KeyboardAndMouse.SimulatedCursor	Con trỏ giả lập
+Menu.Video.Resolution.ExclusiveFullScreen	Toàn màn hình độc quyền
+Menu.Video.Resolution.FullScreenWindow	Cửa sổ toàn màn hình
+Menu.Video.Resolution.MaximizedWindow	Cửa sổ phóng to
+Menu.Video.Resolution.Windowed	Cửa sổ
+Menu.Video.FrameRateUnlimited	Không giới hạn
+Menu.KeyboardAndMouse.CursorMode	Chế độ con trỏ
+Menu.Controls.AimSensitivity	Độ nhạy ngắm
+Menu.KeyboardAndMouse.RollDirection	Lăn theo hướng con trỏ chuột
+Menu.KeyboardAndMouse.MovementCameraDirection	Hướng camera khi di chuyển
+Menu.RestoreDefault	Khôi phục mặc định
+Menu.Controls.MoveLeft	Đi sang trái
+Menu.Controls.MoveRight	Đi sang phải
+Menu.Controls.MoveUp	Đi lên
+Menu.Controls.MoveDown	Đi xuống
+Menu.KeyboardAndMouse.Aim	<b>[HOLD]</b> Ngắm
+Menu.Controls.Interaction/Roll	Tương tác / Lăn
+Menu.KeyboardAndMouse.Sprint	<b>[HOLD]</b> Chạy nước rút
+Menu.Controls.Focus	Tập trung
+Menu.Controls.Attack	Tấn công
+Menu.Controls.ShootAndThrow	Bắn / Ném
+Menu.Controls.GrabRope	Quặp / Ném dây
+Menu.Controls.ParryBlock	Gạt đòn / Đỡ đòn
+Menu.Controls.SecondaryGun	Súng phụ / Đòn kết liễu
+Menu.Controls.PhotoMode	Chế độ chụp ảnh
+Menu.Controls.QuickRestart	Chơi lại nhanh
+Menu.Controller.Vibrations	Rung
+Menu.Controller.AimAssist	Hỗ trợ ngắm
+Menu.Controller.AimingRight	Ngắm sang phải
+Menu.Controller.AimingLeft	Ngắm sang trái
+Menu.Controller.AimingDown	Ngắm xuống
+Menu.Controller.AimingUp	Ngắm lên
+Menu.Controller.Listening	Đang chờ nhập...
+Menu.Controller.InteractionRollSprint	Tương tác / Lăn / <b>[HOLD]</b> Chạy nước rút
+Menu.Controller.PickupDrop	Nhặt / Thả
+Menu.Controller.Finisher	Đòn kết liễu
+Menu.Audio.MasterVolume	Âm lượng chung
+Menu.Audio.MusicVolume	Âm lượng nhạc
+Menu.Audio.SoundsVolume	Âm lượng hiệu ứng
+Menu.Audio.VoicesVolume	Âm lượng giọng nói
+Menu.Game.NoCheckpoints	Không điểm lưu
+Menu.Game.NoHUD	Ẩn HUD
+Menu.Game.ScreenShake	Rung màn hình
+Menu.Game.ShowTimer	Hiện đồng hồ
+Menu.Game.ShowHints	Hiện gợi ý
+Menu.Game.Difficulty	Độ khó
+Menu.ClearAllSavedData.Warning	Bạn có chắc muốn xóa toàn bộ dữ liệu đã lưu không? Toàn bộ tiến trình và cài đặt sẽ bị đặt lại.
+Menu.BloodSettings	Cài đặt máu
+Menu.Blood.BodyDecals	Vết máu trên cơ thể
+Menu.Blood.BloodHitAmount	Lượng máu khi trúng đòn
+Menu.Blood.BloodDecalsAmount	Lượng vệt máu
+Menu.Blood.FootPrints	Dấu chân máu
+Menu.Blood.ExplodingHeadsOnRage	Nổ đầu khi Thịnh nộ
+Menu.Blood.ExplodingBodyParts	Nổ các bộ phận cơ thể
+Menu.Blood.ExplodeWholeBody	Nổ toàn thân
+Menu.Blood.Slice	Chém đôi người
+Menu.Blood.Blood	Máu
+Menu.Popup.DifficultyInformation	Bạn có thể đổi độ khó giữa các màn trong <b>Cài đặt - Trò chơi - Độ khó</b>
+Menu.Popup.EraseCurrentState	Bạn có chắc muốn bắt đầu game mới không? Tiến trình hiện tại trong hồ sơ của bạn sẽ bị xóa. Nhớ rằng bạn có thể đổi độ khó bất cứ lúc nào trong tùy chọn.
+Menu.Game.Difficulty.Information_01	- Kẻ địch phản ứng bình thường \n- 100% máu\n- Máu hồi một phần\n- Tập trung đầy đủ
+Menu.Game.Difficulty.Information_02	- Kẻ địch phản ứng hung hãn\n- 100% máu\n- Máu không tự hồi\n- Tập trung hạn chế
+Menu.Game.Difficulty.Information_03	- Kẻ địch tấn công không ngừng\n- 75% máu\n- Không có chỉ báo đòn của kẻ địch\n- Máu không tự hồi\n- Không có Tập trung
+Menu.Game.Difficulty.Information_04	- Tùy chỉnh độ khó theo ý bạn\n- Nhiều tùy chọn hơn để hạ độ khó\n<color="red">- Điểm cao không được tính vào bảng xếp hạng</color>
+Menu.Game.Difficulty.SpeedRunModeInformation	- Tùy chỉnh lượt chơi speedrun của bạn
+Menu.Game.Difficulty.SpeedRunOffModeInformation	- Tùy chỉnh lượt chơi speedrun của bạn\n<color="red">Hoàn thành game ở bất kỳ độ khó nào để mở khóa tùy chọn này</color>
+Menu.Popup.DifficultyInformationConfirm	Hiểu rồi!
+Menu.Popup.EraseCurrentStateConfirm	Ừ! Chắc chắn!
+Menu.BootingScene.Initialization	Khởi tạo
+Menu.BootingScene.GameController	Bộ điều khiển game
+Menu.BootingScene.InputController	Bộ điều khiển nhập liệu
+Menu.BootingScene.Pool	Pool
+Menu.BootingScene.Localization	Bản địa hóa
+Menu.BootingScene.MainMenu	Giao diện
+Menu.BootingScene.Animations	Hoạt ảnh
+Menu.BootingScene.Playground	Sân tập
+Menu.BootingScene.PhotoMode	Chế độ chụp ảnh
+Menu.BootingScene.LoadingResources	Đang tải tài nguyên
+Menu.BootingScene.PreloadingShaders	Đang tải trước shader
+Menu.BootingScene.LoadingMainScene	Đang tải cảnh chính
+Menu.Loading.Loading	Đang tải
+Menu.SaveLoading.LoadingSaveData	Đang tải dữ liệu đã lưu...
+Menu.SaveLoading.LoadingDefaultProfileData	Đang tải dữ liệu hồ sơ mặc định
+Menu.SaveLoading.LoadingDefaultSaveData	Đang tải dữ liệu lưu mặc định
+Menu.SaveLoading.LoadingDefaultAchievementData	Đang tải dữ liệu thành tựu mặc định
+Menu.ControllerSuggestion	Bạn có thể chơi Midnight Fight Express bằng chuột và bàn phím, nhưng để có trải nghiệm tốt nhất, nên dùng tay cầm.
+Menu.Controller.VibrationsSensitivity	Độ nhạy rung
+Menu.Controller.ButtonPrompts	Gợi ý nút bấm
+Menu.NoInternetConnection	Không có kết nối Internet
+Menu.AdvancedVideo.FreezeDeadBodies	Đóng băng xác chết
+Menu.AdvancedVideo.Introducing	Giới thiệu
+Menu.Settings.PCControls.DiagonalMovement	Di chuyển chéo
+Menu.KeyboardAndMouse.SecondaryGun	Súng phụ
+Menu.MappingGeneral.Movement	Di chuyển
+Menu.MappingGeneral.Combat	Chiến đấu
+Menu.MappingGeneral.SecondaryGun	Súng phụ
+Menu.MappingGeneral.Others	Khác
+Menu.MappingGeneral.Aiming	Ngắm
+Menu.Controller.PreviousBullet	Đạn trước
+Menu.Controller.NextBullet	Đạn kế tiếp
+Menu.ApplyChangesQuestion	Bạn có muốn giữ các thiết lập này không?
+Menu.Reset	Đặt lại
+Menu.Game.NoDialogues	Tắt hội thoại
+Menu.NewGameCustomDifficulty	Độ khó tùy chỉnh
+Menu.Warning.RequestLimit	Đã đạt giới hạn yêu cầu. Vui lòng chờ một lát.
+Menu.Warning.NoInternetTitle	Không có kết nối Internet
+Menu.Warning.NoInternetDesc	Cần có kết nối Internet để dùng bảng xếp hạng.
+Menu.Warning.NoSwitchAccountTitle	Thiết lập chưa hoàn tất
+Menu.Warning.NoSwitchAccountDesc	Cần thiết lập thêm để dùng bảng xếp hạng.
+Menu.BootingScene.UserInitialization	Đang khởi tạo người dùng...
+Menu.BootingScene.UserInitializationError	Không thể khởi tạo người dùng.
+Menu.Error.ErrorHeader	Lỗi
+Menu.Error.NotEnoughSpace	Không đủ dung lượng để lưu.
+Menu.Error.SaveActionError	Game không thể thực hiện thao tác lưu.
+Menu.Error.LeaderboardError	Không thể lấy dữ liệu bảng xếp hạng. Hãy kiểm tra kết nối Internet và thử lại sau.
+Menu.Error.UserChanged	Người dùng ban đầu đã thay đổi. Hãy đăng nhập lại bằng người dùng ban đầu, nếu không bạn sẽ bị đưa về Menu chính và mọi dữ liệu chưa lưu sẽ mất.
+Menu.Error.ControllerDisconnected	Tay cầm đã bị ngắt kết nối. Vui lòng kết nối lại tay cầm.
+Menu.Error.OK	OK
+Menu.Error.ControllerDisconnectedTitle	Không tìm thấy tay cầm
+Menu.Error.LoadingFailed	Tải thất bại
+Menu.Error.LoadingCorrupted	Tệp đã bị hỏng. Một bản lưu mới sẽ được tạo.
+Menu.Error.SavingFailed	Lưu thất bại
+Menu.Error.SaveNotEnoughSpace	Không đủ dung lượng trống để lưu.
+Menu.Accept	Chấp nhận
+Menu.Cancel	Hủy
+Menu.Credits.AGameBy	GAME CỦA
+Menu.Credits.Music	ÂM NHẠC
+Menu.Credits.Story	CỐT TRUYỆN
+Menu.Credits.NarrativeDesign	BIÊN KỊCH / THIẾT KẾ TỰ SỰ
+Menu.Credits.MotionCapture	BẮT CHUYỂN ĐỘNG / THIẾT KẾ HÀNH ĐỘNG
+Menu.Credits.CharacterArtist	HỌA SĨ NHÂN VẬT
+Menu.Credits.AdditionalArt	ĐỒ HỌA BỔ SUNG
+Menu.Credits.Publishedby	PHÁT HÀNH BỞI
+Menu.Credits.Porting	CHUYỂN NỀN TẢNG
+Menu.Credits.Testing	QA / KIỂM THỬ
+Menu.Credits.Localization	BẢN ĐỊA HÓA
+Menu.Credits.Sounds	ÂM THANH
+Menu.Credits.Engine	ENGINE VÀ CÔNG CỤ
+Menu.Credits.SpecialThanks	CẢM ƠN ĐẶC BIỆT
+Menu.Credits.ThankYou	Cảm ơn <b>BẠN</b> đã chơi và ủng hộ game này!
+Menu.Popup.Yes	Có
+Menu.Popup.No	Không
+Menu.Controls.NotMappedToAnyInput	Có một hoặc nhiều hành động chưa được gán phím nào!
+Menu.Error.LeaderboardBlocked	Chức năng bảng xếp hạng bị chặn do giới hạn độ tuổi.
+Menu.SeizureWarningMessage	Game này có ánh sáng chói, nhấp nháy và/hoặc hình ảnh có thể gây khó chịu và/hoặc co giật cho người bị động kinh nhạy cảm với ánh sáng.\n\nHãy cân nhắc trước khi chơi.
+Menu.PressAnyButtonToStart.Playstation	Nhấn phím bất kỳ để bắt đầu...
+Menu.Controller.Xbox	Cài đặt tay cầm
+Menu.Controller.Vibrations.Xbox	Rung
+Menu.Controller.Vibrations.Switch	Tính năng rung
+Menu.Controller.VibrationsSensitivity.Xbox	Độ nhạy rung
+Menu.Error.SaveNotEnoughSpace.PS	Không đủ dung lượng trống để lưu. Dung lượng trống cần có:
+Menu.Error.LoadingCorrupted.PS	Tệp đã bị hỏng và sẽ bị xóa. Một bản lưu mới sẽ được tạo.
+Menu.Suicide	Tự sát
+Settings.Title	Cài đặt
+Settings.Difficulty	Độ khó
+Settings.Difficulty.Easy	Dễ
+Settings.Difficulty.Normal	Vừa
+Settings.Difficulty.Hard	Khó
+Settings.SfxVolume	Âm lượng hiệu ứng
+Settings.MusicVolume	Âm lượng nhạc
+Settings.PlayTime	Thời gian chơi: {0:N1} giờ.
+GameplayUI.DeadScreen.Dead_Message_01	Bạn đã chết. Nhấn
+GameplayUI.DeadScreen.Dead_Message_02	để thử lại.
+GameplayUI.DeadScreen.Dead	CHẾT
+GameplayUI.DeadScreen.Checkpoint	Đang bật chế độ không điểm lưu, chơi lại màn.
+GameplayUI.LevelSummary.LevelComplete	HOÀN THÀNH MÀN
+GameplayUI.LevelSummary.SRankProgress	Tiến độ Hạng <b>S</b>
+GameplayUI.LevelSummary.GoldToothCollected	Răng vàng đã thu thập
+GameplayUI.LevelSummary.Challenges Completed	Thử thách đã hoàn thành
+GameplayUI.LevelSummary.UnlockablesProgression	Tiến trình mở khóa
+GameplayUI.LevelSummary.GameScore	Điểm game
+GameplayUI.LevelSummary.BestComboBonus	Thưởng combo cao nhất
+GameplayUI.LevelSummary.KillsDiversity	Đa dạng cách hạ gục
+GameplayUI.LevelSummary.TimeBonus	Thưởng thời gian
+GameplayUI.LevelSummary.NoDeathBonus	Thưởng không chết
+GameplayUI.LevelSummary.FinalRating	XẾP HẠNG CUỐI
+GameplayUI.LevelSummary.NewBestScore	<b>ĐIỂM CAO NHẤT</b> MỚI
+GameplayUI.LevelSummary.NewBestTime	<b>THỜI GIAN TỐT NHẤT</b> MỚI
+GameplayUI.LevelSummary.SaveGIF	Lưu GIF
+GameplayUI.LevelSummary.PersonalBestTime	Thời gian tốt nhất của bạn
+GameplayUI.LevelSummary.PersonalBestScore	Điểm cao nhất của bạn
+GameplayUI.LevelSummary.LeaderboardScoreRank	Hạng điểm trên bảng xếp hạng
+GameplayUI.LevelSummary.LeaderboardTimeRank	Hạng thời gian trên bảng xếp hạng
+GameplayUI.LevelSummary.Continue	Tiếp tục
+GameplayUI.LevelSummary.RestartLevel	Chơi lại màn
+GameplayUI.LevelSummary.ShowLeaderboard	Xem bảng xếp hạng
+GameplayUI.LevelSummary.BackToMainMenu	Về menu chính
+GameplayUI.Cutscene.FastForward_01	Giữ
+GameplayUI.Cutscene.FastForward_02	để tua nhanh.
+GameplayUI.Leaderboard.LeaderboardName	BẢNG XẾP HẠNG
+GameplayUI.Leaderboard.CloseWindow	Đóng cửa sổ
+GameplayUI.Leaderboard.TotalPlayers	Tổng số người chơi
+GameplayUI.Leaderboard.DifficultyButton	Độ khó
+GameplayUI.Leaderboard.RankButton	Hạng
+GameplayUI.Leaderboard.LeaderboardButton	Bảng xếp hạng
+GameplayUI.Leaderboard.PreviousPage	Trang trước
+GameplayUI.Leaderboard.NextPage	Trang sau
+GameplayUI.Leaderboard.Fetching	Đang lấy dữ liệu
+GameplayUI.Leaderboard.LeaderboardScoreType	Loại điểm
+GameplayUI.Leaderboard.LeaderboardScoreType.Score	ĐIỂM
+GameplayUI.Leaderboard.LeaderboardScoreType.Time	THỜI GIAN
+GameplayUI.Leaderboard.LeaderboardType.GLOBAL	TOÀN CẦU
+GameplayUI.Leaderboard.LeaderboardType.FRIENDS	BẠN BÈ
+GameplayUI.HUD.TotalScore	Tổng điểm
+GameplayUI.HUD.ComboScore	Điểm combo
+GameplayUI.PhotoMode.Navigate	Di chuyển
+GameplayUI.PhotoMode.Rotate	Xoay
+GameplayUI.PhotoMode.ZoomOut	Thu nhỏ
+GameplayUI.PhotoMode.ZoomIn	Phóng to
+GameplayUI.PhotoMode.HideLayout	Ẩn giao diện
+GameplayUI.PhotoMode.ExitPhotoMode	Thoát chế độ chụp ảnh
+GameplayUI.PhotoMode.TakeAPhoto	Chụp ảnh
+GameplayUI.Notification.GoldenToothCollected	Đã thu thập răng vàng
+GameplayUI.LevelSummary.NoNewItemsUnlocked	Không có vật phẩm mới được mở khóa
+GameplayUI.LevelSummary.UnlockedItem.HeadGear	Đồ đội đầu
+GameplayUI.LevelSummary.UnlockedItem.Upperbody	Áo
+GameplayUI.LevelSummary.UnlockedItem.Lowerbody	Quần
+GameplayUI.LevelSummary.UnlockedItem.Gloves	Găng tay
+GameplayUI.LevelSummary.UnlockedItem.Boots	Giày bốt
+GameplayUI.LevelSummary.UnlockedItem.SkinColor	Màu da
+GameplayUI.LevelSummary.UnlockedItem.HairColor	Màu tóc
+GameplayUI.LevelSummary.UnlockedItem.Tattoo	Hình xăm
+GameplayUI.LevelSummary.UnlockedItem.CharacterSkin	Skin nhân vật
+GameplayUI.LevelSummary.UnlockedItem.DroneSkin	Skin Drone
+GameplayUI.LevelSummary.UnlockedItem.Soundtrack	Nhạc nền
+GameplayUI.LevelSummary.UnlockedItem.PlaygroundWeapon	Vũ khí Sân tập
+GameplayUI.LevelSummary.UnlockedItem.DummySetting	Cài đặt Hình nhân
+GameplayUI.LevelSummary.UnlockedItem.SkillPoint	Điểm kỹ năng
+GameplayUI.LevelSummary.UnlockedItem.Perk	Perk
+GameplayUI.LevelSummary.UnlockedItem.NewItem	Đã mở khóa <b><color=\\"orange\\">{0}</color></b> mới
+GameplayUI.LevelSummary.UnlockedItem.EnemySkin	Skin kẻ địch
+GameplayUI.LevelSummary.UnlockedItem.BossSkin	Skin Trùm
+GameplayUI.PhotoMode.EnterSettings	Mở cài đặt
+GameplayUI.PhotoMode.Pose	Tạo dáng
+GameplayUI.PhotoMode.SunColor	Màu mặt trời
+GameplayUI.PhotoMode.SunRotation	Xoay mặt trời
+GameplayUI.PhotoMode.CharacterRotation	Xoay nhân vật
+GameplayUI.PhotoMode.SunTilt	Độ nghiêng mặt trời
+GameplayUI.PhotoMode.SunIntensity	Cường độ mặt trời
+GameplayUI.PhotoMode.Exposure	Phơi sáng
+GameplayUI.PhotoMode.Saturation	Độ bão hòa
+GameplayUI.PhotoMode.Contrast	Độ tương phản
+GameplayUI.PhotoMode.HueColor	Sắc độ
+GameplayUI.PhotoMode.CameraType	Loại camera
+GameplayUI.PhotoMode.FirstPersonPerspective	Góc nhìn thứ nhất
+GameplayUI.PhotoMode.Drone	Drone
+GameplayUI.PhotoMode.DepthOfField	Độ sâu trường ảnh
+GameplayUI.PhotoMode.FocusDistance	Khoảng cách lấy nét
+GameplayUI.PhotoMode.Aperture	Khẩu độ
+GameplayUI.PhotoMode.ShowStatistics	Hiện thống kê
+GameplayUI.LevelSummary.UnlockedItem.Challenges	Thử thách
+GameplayUI.LevelSummary.Progress	Tiến độ
+GameplayUI.LevelSummary.GifSaved	Đã lưu GIF!
+GameplayUI.LevelSummary.GifSaveFailed	LƯU GIF THẤT BẠI
+GameplayUI.LevelSummary.PreProcessing	Đang tiền xử lý
+GameplayUI.PhotoMode.ScreenShotSaved	Đã lưu ảnh chụp màn hình
+GameplayUI.LevelSummary.DifficultyBonus	Thưởng độ khó <b>{0}</b>
+GameplayUI.LevelSummary.PerksPenaltyPoints	<b>{0}</b> điểm phạt từ Perk
+GameplayUI.LevelSummary.PerksBonusPoints	<b>{0}</b> điểm thưởng từ Perk
+GameplayUI.PhotoMode.Night	Ban đêm
+GameplayUI.PhotoMode.Daylight	Ban ngày
+GameplayUI.Perks.TimingInformation	Thời gian hoàn thành màn sẽ không được tính vào bảng xếp hạng hay thời gian tốt nhất của bạn khi đang dùng Perk.
+Tutorial.Movement.01	Dùng
+Tutorial.Movement.02	để <b>DI CHUYỂN</b> nhân vật.
+Tutorial.Interaction.01	Nhấn
+Tutorial.Interaction.02	để <b>TƯƠNG TÁC</b> với vật thể.
+Tutorial.Sprint.01	Giữ
+Tutorial.Sprint.02	để <b>CHẠY NƯỚC RÚT</b>.
+Tutorial.Strike.01	Nhấn nhanh
+Tutorial.Strike.02	để <b>ĐÁNH</b>.
+Tutorial.Block.01	Nhấn
+Tutorial.Block.02	để <b>ĐỠ ĐÒN</b> các đòn cận chiến đang tới.
+Tutorial.SuccessBlock.01	Khi <b>ĐỠ ĐÒN</b> hoàn hảo, hãy nhấn
+Tutorial.SuccessBlock.02	để tung đòn phản công mạnh.
+Tutorial.HeavyStrike.01	Giữ
+Tutorial.HeavyStrike.02	để tung <b>ĐÒN NẶNG</b>.
+Tutorial.BlockingEnemies.01	Một số kẻ địch có thể đỡ đòn của bạn.
+Tutorial.BlockingEnemies.02	Giữ
+Tutorial.BlockingEnemies.03	<b>ĐÒN NẶNG</b> để phá thế đỡ.
+Tutorial.RollDodge.01	<b>ĐỠ ĐÒN</b> không hiệu quả trước đòn vũ khí khi bạn tay không.
+Tutorial.RollDodge.02	Nhấn
+Tutorial.RollDodge.03	để <b>NÉ</b>.
+Tutorial.Roll.01	Nhấn
+Tutorial.Roll.02	để <b>LĂN</b> theo bất kỳ hướng nào.
+Tutorial.PickupWeapons.01	Nhấn
+Tutorial.PickupWeapons.02	để <b>NHẶT / THẢ</b> vũ khí.
+Tutorial.WeaponDurability	Vũ khí cận chiến có <b>ĐỘ BỀN GIỚI HẠN</b> và sẽ <b>HỎNG</b> sau vài lần đánh.
+Tutorial.ThrowWeapons.01	Khi đang cầm vũ khí, nhấn
+Tutorial.ThrowWeapons.02	Khi đang cầm vũ khí, ngắm bằng <b>RMB</b> và nhấn
+Tutorial.ThrowWeapons.03	để <b>NÉM</b> vào kẻ địch đang đứng gần.
+Tutorial.Focus.01	Giữ
+Tutorial.Focus.02	để <b>TẬP TRUNG</b>.
+Tutorial.PhotoMode.01	Nhấn
+Tutorial.PhotoMode.02	để vào <b>CHẾ ĐỘ CHỤP ẢNH</b>.
+Tutorial.BigWeapons.01	Nhấn
+Tutorial.BigWeapons.02	để <b>NHẶT</b> đồ vật trong môi trường.
+Tutorial.BigWeaponsInfo	Vật nặng khi nhặt lên sẽ <b>TỰ ĐỘNG BỊ NÉM</b>.
+Tutorial.BigWeaponsInfo.02	Bạn có thể nhặt vũ khí <b>NHANH HƠN</b> khi đang <b>LĂN</b>.
+Tutorial.ShootingWeapons.01	Dùng
+Tutorial.ShootingWeapons.02	để <b>NGẮM</b> theo bất kỳ hướng nào.
+Tutorial.ShootingWeapons.03	Giữ
+Tutorial.ShootingWeapons.04	để <b>BẮN</b>.
+Tutorial.SpecialWeaponShoot_01	Nhấn
+Tutorial.SpecialWeaponShoot_02	để bắn bằng <b>VŨ KHÍ PHỤ</b>.
+Tutorial.SpecialWeaponInformation_01	<b>VŨ KHÍ PHỤ</b> có thể được nâng cấp trong căn cứ
+Tutorial.SpecialWeaponInformation_02	với các loại đạn đặc biệt gây nhiều kiểu sát thương khác nhau.
+Tutorial.BoatDurability	MÁU THUYỀN
+Tutorial.BoatMovement.01	Dùng
+Tutorial.BoatMovement.02	để <b>DI CHUYỂN</b>.
+Tutorial.BoatShooting.01	Dùng <b>NGẮM</b> và nhấn
+Tutorial.BoatShooting.02	để <b>BẮN</b>.
+Tutorial.BoatJumping.01	Nhấn
+Tutorial.BoatJumping.02	để <b>NHẢY</b> sang chiếc mô tô nước khác.
+Tutorial.BoatLowHealth	MÁU THẤP
+Tutorial.MotorbikeHealth	MÁU XE MÁY
+Tutorial.MotorbikeMove_01	Dùng
+Tutorial.MotorbikeMove_02	để <b>DI CHUYỂN</b>.
+Tutorial.MotorbikeAim_01	Dùng <b>NGẮM</b> và nhấn
+Tutorial.MotorbikeAim_02	để <b>BẮN</b>.
+Tutorial.TruckMinigun.TruckHealth	MÁU XE TẢI
+Tutorial.TruckMinigun.Aim_01	Dùng
+Tutorial.TruckMinigun.Aim_02	để <b>NGẮM</b>.
+Tutorial.TruckMinigun.Shoot_01	Giữ
+Tutorial.TruckMinigun.Shoot_02	để <b>BẮN</b>.
+Tutorial.TruckMinigun.MinigunOverheat	MINIGUN QUÁ NHIỆT
+Tutorial.TruckMinigun.MinigunOverheated	MINIGUN ĐÃ QUÁ NHIỆT
+Tutorial.Rope.RopeTutorial_01	Nhấn
+Tutorial.Rope.RopeTutorial_02	để ném <b>DÂY</b> vào kẻ địch ở xa.
+Tutorial.Rope.WeaponInformation_01	<b>DÂY</b> có thể được nâng cấp trong căn cứ.
+Hints.GoldenTooth	Thu thập <b>răng vàng</b> từ kẻ địch sẽ giúp bạn mở khóa thêm vật phẩm trong game.
+Hints.Explosives	Một số vật trong môi trường có thể dùng làm chất nổ. Bạn có thể nhận ra chúng bằng <b>Tập trung</b>.
+Hints.FatGrab	Một số đối thủ dùng đòn tóm, buộc bạn phải <b>nhấn nhanh đúng các nút</b> để thoát ra.
+Hints.UnbreakableAttack	Một số kẻ địch có thể tung ngay đòn đặc biệt <b>không thể ngắt</b>, buộc bạn phải né.
+Hints.Shields	Khiên giúp kẻ địch hấp thụ sát thương. Chúng có thể bị phá sau vài đòn.
+Hints.NPCs	Trên hành trình, bạn có thể gặp nhiều người để trò chuyện. Họ sẽ cho bạn biết thêm về thế giới này và quá khứ của bạn.
+Hints.SpecialWeapon	Vũ khí phụ cho phép bạn gây sát thương <b>từ xa</b>. Nó có thể được <b>nâng cấp trong Căn cứ</b>.
+Hints.Focus	<b>TẬP TRUNG</b> cho phép bạn quét môi trường và kẻ địch xung quanh. Hãy đánh trúng kẻ địch để làm đầy thanh tập trung.
+Hints.Rage	<b>THANH THỊNH NỘ</b> sẽ tăng dần khi bạn giao chiến. Thịnh nộ tăng sức mạnh cho <b>kỹ năng chiến đấu</b> của bạn trong một thời gian ngắn.
+Hints.RageStart	Khi <b>THANH THỊNH NỘ</b> đầy, <b>CHẾ ĐỘ THỊNH NỘ</b> sẽ tự động kích hoạt trong một khoảng thời gian ngắn khi chiến đấu.
+Hints.Health	Nhớ để mắt đến thanh máu của bạn. Ở độ khó thấp hơn, máu sẽ <b>hồi một phần theo thời gian</b>.
+Hints.Weapons	Vũ khí cận chiến có <b>độ bền giới hạn</b> và sẽ <b>hỏng</b> sau vài lần đánh.
+Hints.BreakDefence	Một số kẻ địch mạnh hơn những kẻ khác và bạn phải phá thế phòng thủ của chúng để có thể tấn công.
+Hints.LimitedAmmo	Súng có số đạn giới hạn và không thể nạp lại. Súng ngắn có thể dùng như vũ khí cận chiến khi hết đạn.
+Hints.EnvironmentWeapons	Một số vật trong môi trường có thể nhặt lên và ném vào kẻ địch. Dùng <b>Tập trung</b> để dễ dàng nhận ra chúng quanh bạn.
+Hints.ThrowingWeapons	Ném vũ khí vào kẻ địch sẽ làm chúng choáng tạm thời và ngắt đòn của chúng. Mỗi loại vũ khí ném có hiệu ứng khác nhau lên kẻ địch.
+Hints.Rope	Súng Dây có thể dùng để <b>kéo</b> kẻ địch lại và tạo cơ hội gây sát thương. Nó có thể được <b>nâng cấp trong Căn cứ</b>.
+Hints.ShieldBash	Kẻ địch có thể dùng khiên để tung đòn húc đặc biệt, hất ngã cả kẻ thù lẫn đồng bọn.
+Hints.SledgeHammers	Vũ khí hạng nặng có thể phá ngay thế đỡ và khiên của kẻ địch.
+Hints.ExplosionEnemy	Một số kẻ địch chỉ có thể bị hạ bằng vũ khí nổ.
+Hints.Graveyard	Deadheads có thể giết bạn ngay lập tức khi ở gần. Hãy tìm vũ khí quanh bản đồ để hạ chúng từ khoảng cách an toàn.
+Tips.Hint	Gợi ý
+Tips.01	Dùng <b>Tập trung</b> để quét môi trường và kẻ địch xung quanh.
+Tips.02	Bạn có thể <b>nhặt vũ khí nhanh hơn</b> khi đang lăn.
+Tips.03	Hãy chiến đấu thật phong cách, hạ gục kẻ địch bằng nhiều cách sẽ cho bạn nhiều điểm hơn.
+Tips.04	Bạn có thể gán và gỡ bất kỳ kỹ năng nào đã mở khóa.
+Tips.05	Đòn nặng có thể <b>phá xuyên</b> thế đỡ và khiên của kẻ địch.
+Tips.06	Ném vũ khí vào kẻ địch để ngắt đòn hoặc làm chúng choáng tạm thời.
+Tips.07	Hãy tìm những nhân vật đặc biệt ẩn trong các màn chơi và nói chuyện để biết thêm về thế giới này.
+Tips.08	Tìm hiểu thêm về kẻ địch trong menu Căn cứ.
+Tips.09	Luyện kỹ năng ở <b>Sân tập</b> để chuẩn bị cho trận thật.
+Tips.10	Vũ khí sắc nhọn khi ném có thể hạ mục tiêu <b>ngay lập tức</b>.
+Tips.11	<b>Thịnh nộ</b> sẽ tăng nhanh hơn khi bạn hạ kẻ địch bằng nhiều cách khác nhau.
+Tips.12	Kẻ địch có vũ khí sẽ <b>hung hãn</b> hơn.
+Tips.13	Bạn có thể tùy chỉnh <b>độ khó</b> bất cứ lúc nào giữa các màn.
+Tips.14	<b>Chơi lại các màn</b> để <b>mở khóa</b> quần áo và perk mới.
+Tips.15	Dùng <b>vật phẩm và chất nổ</b> trong môi trường để hạ kẻ địch nhanh hơn.
+Tips.16	Hoàn thành thử thách để mở khóa vật phẩm mới trong game.
+Tips.17	Lăn và đổi mục tiêu liên tục trong trận đánh giúp bạn né đạn.
+Tips.18	Hãy hạ những kẻ mang súng trước.
+Perks.Title.01	Không có
+Perks.Title.02	Đầu bự
+Perks.Title.03	Đạn vô hạn
+Perks.Title.04	Vũ khí bất hoại
+Perks.Title.05	Phản đòn chí mạng
+Perks.Title.06	Tập trung vô hạn
+Perks.Title.07	Tự động kết liễu bằng súng
+Perks.Title.08	Một đòn là chết
+Perks.Title.09	Nổ đầu
+Perks.Title.10	Nắm đấm nổ
+Perks.Title.11	Thịnh nộ kéo dài
+Perks.Title.12	Vật lý ragdoll mạnh hơn
+Perks.Title.13	Đạn nổ
+Perks.Title.14	Gói khởi đầu Dao
+Perks.Title.15	Gói khởi đầu Súng lục
+Perks.Title.16	Gói khởi đầu Shotgun
+Perks.Title.17	Gói khởi đầu Búa tạ
+Perks.Title.18	Gói khởi đầu Súng trường
+Perks.Title.19	Da trơn tuột
+Perks.Title.20	Bất khả xâm phạm
+Perks.Title.21	Da thép
+Perks.Title.22	Mang súng theo người
+Perks.Title.23	Món đặc biệt của đầu bếp
+Perks.Title.24	Thanh combo kéo dài
+Perks.Title.25	Vũ khí nổ
+Perks.Title.26	Hạ gục quay chậm
+Perks.Title.27	Hạ gục tia X
+Perks.Title.28	Vũ khí dính
+Perks.Title.29	Không thể hất ngã
+Perks.Title.30	Bắn nhanh
+Perks.Title.31	Tiệc confetti
+Perks.Title.32	Nạp đạn Revolver tức thì
+Perks.Title.33	Bỏ qua phòng thủ
+Perks.Title.34	Không trọng lực
+Perks.Title.35	Hạ gục kiểu muỗi
+Perks.Title.36	Kết liễu nhanh hơn
+Perks.Title.37	Phản đòn nhanh hơn
+Perks.Title.38	Lăn dính đồ
+Perks.Title.39	Nắm đấm điện giật
+Perks.Title.40	Điên loạn
+Perks.Title.41	Nhiều hình nhân hơn
+Perks.Description.01	Chưa trang bị perk nào.
+Perks.Description.02	Mọi nhân vật đều có cái đầu to.
+Perks.Description.03	Mọi vũ khí bắn đạn mà người chơi cầm đều có đạn vô hạn.
+Perks.Description.04	Mọi vũ khí cận chiến đều có độ bền vô hạn.
+Perks.Description.05	Mọi đòn phản đòn đều giết kẻ địch ngay lập tức.
+Perks.Description.06	Cho người chơi Tập trung không giới hạn.
+Perks.Description.07	Khi cầm vũ khí bắn đạn, bắn kẻ địch ở cự ly gần sẽ tự động tung đòn kết liễu bằng súng. Chỉ hoạt động khi đã trang bị kỹ năng <b>Đòn kết liễu bằng súng</b>.
+Perks.Description.08	Mỗi đòn cận chiến trúng đích đều giết kẻ địch ngay lập tức.
+Perks.Description.09	Đầu kẻ địch sẽ nổ tung mỗi khi bị hạ. Chỉ hoạt động khi bật <b>Máu</b>.
+Perks.Description.10	Mỗi cú đấm trúng đích đều gây ra một vụ nổ.
+Perks.Description.11	Thịnh nộ kéo dài hơn.
+Perks.Description.12	Mọi kẻ địch sẽ giãy giụa nhanh gấp đôi khi bị hạ.
+Perks.Description.13	Mỗi viên đạn trúng đích đều gây ra một vụ nổ.
+Perks.Description.14	Bắt đầu màn chơi với một con dao.
+Perks.Description.15	Bắt đầu màn chơi với một khẩu súng lục.
+Perks.Description.16	Bắt đầu màn chơi với một khẩu shotgun.
+Perks.Description.17	Bắt đầu màn chơi với một cây búa tạ.
+Perks.Description.18	Bắt đầu màn chơi với một khẩu súng trường.
+Perks.Description.19	Kẻ địch không thể tóm bạn.
+Perks.Description.20	Bạn miễn nhiễm mọi va chạm.
+Perks.Description.21	Da bạn chống đạn.
+Perks.Description.22	Mọi kẻ địch xuất hiện đều có súng lục.
+Perks.Description.23	Mọi kẻ địch xuất hiện đều có dao phay.
+Perks.Description.24	Thanh combo của bạn kéo dài hơn.
+Perks.Description.25	Mọi vũ khí ném đều nổ khi trúng đích.
+Perks.Description.26	Mỗi lần hạ gục đều kết thúc bằng cảnh quay chậm.
+Perks.Description.27	Hiệu ứng tia X khi hạ gục xuất hiện thường xuyên hơn.
+Perks.Description.28	Vũ khí ném sẽ dính vào kẻ địch.
+Perks.Description.29	Bạn không thể bị hất ngã.
+Perks.Description.30	Tốc độ bắn nhanh hơn.
+Perks.Description.31	Tung confetti thay vì máu.
+Perks.Description.32	Đạn revolver của bạn nạp tức thì.
+Perks.Description.33	Thanh phòng thủ của kẻ địch không còn tồn tại.
+Perks.Description.34	Mọi xác chết đều bay lơ lửng.
+Perks.Description.35	Mỗi đòn trúng đích đều có thể giết bạn.
+Perks.Description.36	Đòn kết liễu nhanh gấp 1.5 lần.
+Perks.Description.37	Đòn phản công nhanh gấp 1.5 lần.
+Perks.Description.38	Bạn tự động nhặt mọi vũ khí khi đang lăn.
+Perks.Description.39	Mỗi đòn trúng đích đều điện giật kẻ địch.
+Perks.Description.40	Mọi kẻ địch quay sang đánh nhau.
+Perks.Description.41	Số kẻ địch xuất hiện ở Sân tập nhiều gấp đôi.
+Perks.Information.01	Bạn không thể mở khóa thử thách khi đang dùng perk.

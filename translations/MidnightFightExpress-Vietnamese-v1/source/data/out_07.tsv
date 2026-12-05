@@ -1,0 +1,135 @@
+Enemy.Description.77	Humanity's Savior 3000 - hay còn gọi là mấu chốt của 'Phase B', bộ khung xương ngoài người máy này được chế tạo cho đúng một mục đích lầm lạc: giết chóc và hủy diệt nhân danh việc mang sự cứu rỗi đến cho nhân loại. Nó được lập trình riêng theo DNA của Ông Trùm, nghĩa là không ai khác dùng được và nó hợp nhất với cơ thể hắn ngay khi tích hợp. Trong mắt Ông Trùm, đây là thành tựu vĩ đại nhất của hắn, và hắn tin nó đủ mạnh để phá hủy cả những quốc gia.\n\n'Tin' mới là chữ quan trọng ở đây.
+Enemy.Tips.00	Mô tả kỹ năng
+Enemy.Name.Prisoner	Tù nhân
+DialogueNPC.Level.04.01	<color=#3186D6><b>Babyface</b></color>!? <b>Còn sống, trở lại cuộc chơi - nhưng lại chơi cho phe bên kia</b> hả? Đúng lúc đấy. Thành phố đang bên bờ vực.
+DialogueNPC.Level.04.02	Gì? Cậu không nhận ra tôi à? Là <b>Dex</b> đây! Cứ như mới hôm qua tụi mình còn là lũ nhóc chơi chung, làm việc cho <color="red"><b>Guy-On-High</b></color>.
+DialogueNPC.Level.04.03	Phạm pháp thì đúng. Nhưng xét toàn cục thì tụi mình đâu có hại ai. Kể cả có tụi mình ngoài đó, City of Tomorrow vẫn là nơi đáng sống.
+DialogueNPC.Level.04.04	Cái tên cũng từ đó mà ra - <b>Tiến bộ nối tiếp tiến bộ</b>. Cho đến khi cái đầu của <color="red"><b>Ông Trùm</b></color> phình to vì <b>những tham vọng bất chính</b>. Giá mà tụi mình biết trước.
+DialogueNPC.Level.04.05	Nhưng nhìn lại thì ai cũng sáng suốt cả, và theo những gì tôi thấy, cậu đang làm điều đúng đắn cho thành phố này. Thượng lộ bình an, bạn cũ.
+DialogueNPC.Level.05.01	Này, này - để tôi yên! Tôi sắp lên level mười nghìn rồi!
+DialogueNPC.Level.05.02	Có thể tôi mất việc, mất bạn bè, mất cả gia đình - nhưng xứng đáng!
+DialogueNPC.Level.05.03	Trạm kế tiếp - level một trăm nghìn!
+DialogueNPC.Level.06.01	Thôi nào, tôi bỏ xu vào máy mấy ngày nay rồi! TRẢ SODA CHO TÔI!
+DialogueNPC.Level.07.01	Không có gì để xem đâu. Trừ khi cậu quan tâm đến nghề điện.
+DialogueNPC.Level.07.02	Thứ Sáu nào tôi cũng dạy lớp ở <b>Piper Square</b>.
+DialogueNPC.Level.07.03	Ghé chơi lúc nào đó nhé! Dẫn hết bạn bè theo! Gia đình! Ai cũng được! Làm ơn... tôi cần điều này.
+DialogueNPC.Level.08.01	Có phải <color=#3186D6><b>Babyface</b></color> không? Tôi, <b>Terry</b> đây! Tôi đang tìm gì à?
+DialogueNPC.Level.08.02	Chuyện nhỏ thôi - chỉ là làm rơi nhẫn cưới của vợ chưa cưới ở đâu đó dưới này. Tìm mấy ngày rồi!
+DialogueNPC.Level.08.03	À mà nhắc mới nhớ - cậu muốn làm phù rể của tôi không? Không cần trả lời ngay đâu.
+DialogueNPC.Level.08.04	Nhưng báo tôi trong vài ngày tới nhé. Cuối tuần sau là đám cưới. Dù sao thì, gặp cậu lúc đó!
+DialogueNPC.Level.09.01	Này này, cậu không được qua đâu!
+DialogueNPC.Level.09.02	Haha, đùa thôi. Arlena thuê tôi dạy cho đám công nhân này một bài học. Chúng ăn cắp của cô ấy, cậu biết đấy.
+DialogueNPC.Level.09.03	Nhưng vì cậu giết hết chúng rồi nên tôi bớt việc! Cảm ơn nhé. Chúc may mắn ngoài kia!
+DialogueNPC.Level.10.01	Ồ, ừm - này! Tôi không đột nhập gì đâu. Tôi, ừm... sống ở đây. Ừ, đúng vậy.
+DialogueNPC.Level.10.02	Tôi, ừm - dọn vào ba... năm trước. Tôi... mê lắm! View biển. Tiền thuê, ừm, rẻ.
+DialogueNPC.Level.10.03	Thật ra thì giờ sống trong thành phố cũng chẳng còn kham nổi nữa. Cậu hiểu ý tôi chứ?
+DialogueNPC.Level.10.04	Được rồi! Sắp vào nhà ngủ một giấc đây. Đi đi!
+DialogueNPC.Level.11.01	Trời đất! Giá súng chắc làm cậu tức điên rồi nhỉ?
+DialogueNPC.Level.11.02	Đừng lo, <color="green"><b>Arlena</b></color> quan tâm khách hàng của cô ấy, cô ấy sẽ nhận được thông điệp.
+DialogueNPC.Level.11.03	Cô ấy cho tôi ở đây một thời gian sau khi tôi giết hàng xóm. Tôi nợ cô ấy nhiều lắm. Lần sau gặp thì gửi lời chào của tôi nhé?
+DialogueNPC.Level.13.01	Ôi - <color=#3186D6><b>Babyface</b></color>! Cậu không phải... ma... ma... ma, đúng không!?
+DialogueNPC.Level.13.02	Ôi không - cậu đến lấy linh hồn tôi hả?? Thần Chết cải trang! Nghe này, ngài Thần Chết - tôi biết mình từng làm vài chuyện chết tiệt trong đời.
+DialogueNPC.Level.13.03	Nhưng tôi chưa sẵn sàng đi đâu! Ít nhất để tôi... bắt con cá to nhất biển đã!
+DialogueNPC.Level.13.04	Quay lại, ừm, bốn mươi năm nữa. Giờ nếu không phiền thì tôi phải tập trung, không thì lại cần thêm mười năm nữa.
+DialogueNPC.Level.14.01	Quá đã, đồ ăn vặt chồng đồ ăn vặt! Dạo này cậu thánh thật đấy, <color=#3186D6><b>Babyface</b></color>! Quay đầu đỉnh lắm!
+DialogueNPC.Level.15.01	Anh! Cảm ơn anh... Vì đã đá bay mạng sống của lũ khốn <color="yellow"><b>Earth Smasher</b></color> đó.
+DialogueNPC.Level.15.02	Chúng đã tàn sát tất cả những người tôi quan tâm. Nên tôi cầm súng đi tìm chúng... Nhưng tôi... tôi không phải kẻ giết người. Tôi không giống chúng.
+DialogueNPC.Level.15.03	Đêm nay thành phố này đã biến nhiều người tốt thành nhiều thứ xấu xa... nhưng anh, anh là vị cứu tinh của chúng tôi.
+DialogueNPC.Level.15.04	Không biết anh từ đâu tới, nhưng nếu anh cứ tiếp tục những gì đang làm, biết đâu thành phố này vẫn cứu được.
+DialogueNPC.Level.16.01	Cái burger nướng lửa siêu cấp mới này hơi bị cháy một chút.
+DialogueNPC.Level.16.02	Phiền cậu nói với <color="green"><b>Bếp trưởng</b></color> giúp tôi nhé? Ông ta hơi nóng tính, mà tôi không muốn bị hun khói đêm nay. Cảm ơn nhé!
+DialogueNPC.Level.17.01	Ồ này! Đến xem à? Tụi tôi đang mocap màn nhảy của thú trong game.
+DialogueNPC.Level.17.02	Đây là nơi cậu sẽ được vung nắm đấm trong câu lạc bộ cùng những con thú yêu thích!
+DialogueNPC.Level.17.03	Tối nay tụi tôi thu màn nhảy của hươu cao cổ - Bắt đầu nào! NHẢY LÊN!!
+DialogueNPC.Level.18.01	Ôi trời, Babyface, đúng không?! Tôi nhớ cậu!
+DialogueNPC.Level.18.02	Tôi từng làm nữ phục vụ riêng cho <color="red"><b>Ông Trùm</b></color>. Cậu có dự vài bữa tối đó mà!
+DialogueNPC.Level.18.03	Ông Trùm rất thích tinh thần làm việc của tôi. Xếp tôi vào một băng của ông. Lớp trang điểm hơi lố, nhưng cuối cùng tôi cũng được làm điều mình hằng mơ: nghệ sĩ đường phố!
+DialogueNPC.Level.18.04	Băng này hơi điên, nhưng dạo này ai chẳng thế - đúng không? Dù sao, rất vui được gặp cậu! Ghé lại lúc nào nhé.
+DialogueNPC.Level.19.01	Nhìn đống hỗn độn này đi. Chẳng ai quan tâm chỗ này nữa. Giờ chỉ toàn lũ điên.
+DialogueNPC.Level.19.02	Tôi lớn lên ở đây - trước khi đám tâm thần này dọn vào chiếm chỗ. Chị tôi và tôi thoát được, nhưng mẹ tôi thì không may mắn.
+DialogueNPC.Level.19.03	Thỉnh thoảng tôi quay lại. Giúp tôi nhớ đến mẹ. Khó mà tưởng tượng chỗ này khá lên giữa mọi chuyện đang xảy ra... nhưng hy vọng một ngày nào đó.
+DialogueNPC.Level.20.01	Cậu là...? ...Không, không thể nào. Xin lỗi - cậu giống hệt một người tôi từng biết, nhưng người đó chết rồi.
+DialogueNPC.Level.20.02	Mà cũng tốt. Gã đó là thằng khốn hết chỗ nói. Mà không phải loại khốn vui tính. Hồi đi học hay bắt nạt tôi. Có lần hắn kéo quần lót tôi lên tận cổ VÀ dìm đầu tôi vào bồn cầu CÙNG MỘT LÚC.
+DialogueNPC.Level.20.03	Tất nhiên tôi không chê tài của hắn. Nhưng nhìn chung thế giới tốt hơn khi không có hắn. An nghỉ dưới địa ngục nhé, <color=#3186D6><b>Babyface</b></color>.
+DialogueNPC.Level.21.01	Tên tôi <b>Jan Itor</b>. Từng bác sĩ ở Nga. Nhưng định mệnh ở đây, trong... <b>quầy bar Casino</b>...
+DialogueNPC.Level.21.02	...........
+DialogueNPC.Level.21.03	Tôi muốn ở một mình, bây giờ.
+DialogueNPC.Level.22.01	TRÁNH RA! TIỀN CỦA TÔI! CỦA TÔI!!!
+DialogueNPC.Level.24.01	Nghe này, tôi hiểu. Sân bay đang bị bao vây. Nhưng tôi cũng thấy mình bị bao vây đây này!
+DialogueNPC.Level.24.02	Hai mươi năm nay tuần nào tôi cũng bay hãng này mà chưa một lần được mời vào mile high club.
+DialogueNPC.Level.24.03	Giờ anh còn chẳng thèm trả lời, chỉ co rúm! Đủ rồi, cho tôi gặp quản lý của anh!
+DialogueNPC.Level.25.01	Đi nhậu với mấy người là ý tưởng tệ nhất từ trước tới nay.
+DialogueNPC.Level.26.01	Wow, Babyface bằng xương bằng thịt! Tên cậu đang nổi khắp mạng xã hội.
+DialogueNPC.Level.26.02	Họ gọi cậu là Vị Cứu Tinh của Ngày Mai. Cậu đúng là nguồn cảm hứng đấy. Nhiều người trong tụi tôi nghe chuyện cậu phản công và muốn góp một tay.
+DialogueNPC.Level.26.03	Hy vọng một ngày nào đó tụi mình cùng ăn mừng. Tự do và tất cả. Cứ tiếp tục chiến đấu, người tốt của thành phố này luôn ủng hộ cậu!
+DialogueNPC.Level.27.01	Xin tha thứ cho con, thưa cha, vì con đã phạm tội.
+DialogueNPC.Level.27.02	Hôm qua con chỉ đăng tweet một trăm tám mươi lần. Con đã làm người theo dõi thất vọng. Con đã làm Chúa thất vọng.
+DialogueNPC.Level.27.03	Để chuộc tội, con sẽ nghỉ mạng xã hội một tháng.
+DialogueNPC.Level.27.04	...Một tuần.
+DialogueNPC.Level.27.05	...Một ngày.
+DialogueNPC.Level.27.06	...Hết nghỉ rồi.
+DialogueNPC.Level.28.01	John thân yêu của tôi... bất bại trong thể thao... bại trận trong... cuộc đời!!! HUHUHUUUUU!!!!!!
+DialogueNPC.Level.29.01	Sup, anh bạn? Muốn kiếm vài món ngon phải không?
+DialogueNPC.Level.29.02	Cậu cứ nói tên, tôi có hết. Ecstasy, molly, MDMA, E, mandy, pingers, adam, hug, beans, clarity, love drug... Cần tôi kể thêm không!?
+DialogueNPC.Level.30.01	...UNCE, UNCE, UNCE, UNCE, UNCE...
+DialogueNPC.Level.31.01	<color=#3186D6><b>Babyface</b></color>! Meoooowww! Cậu đúng là con mèo tò mò.
+DialogueNPC.Level.31.02	Y như mấy con chó dại ở bàn bên cạnh. Chúng cứ nhìn chằm chằm mãi. Tụi tôi đâu phải thịt đâu nhé!
+DialogueNPC.Level.31.03	Tụi tôi chỉ đến đây để ngốn bánh cá ngừ, nuốt trôi bằng mấy ly sữa, và xem một màn trình diễn đã đời.
+DialogueNPC.Level.31.04	Đi đi nào, mèo con. Giải trí cho tụi tôi đi.
+DialogueNPC.Level.33.01	Kính bọc thép cái nỗi gì! Trả tiền lại cho tôi!
+DialogueNPC.Level.34.01	<color=#3186D6><b>Babyface</b></color>? Thật sự là cậu sao?
+DialogueNPC.Level.34.02	Lâu quá không gặp! Cậu đến gặp <color="red"><b>Ông Trùm</b></color> à?
+DialogueNPC.Level.34.03	Ông ấy bận lắm với dự án lớn của mình, nhưng tôi BIẾT ông ấy sẽ mong gặp lại cậu đến chết đi được!
+DialogueNPC.Level.34.04	Mà cậu đã đi đâu vậy? Ở đây chẳng ai nói gì với tôi cả. Y như ngày xưa! Ồ cậu phải đi à? Được rồi, gọi tôi sau nhé. Mình tám chuyện!
+DialogueNPC.Level.36.01	Ồ, <color=#3186D6><b>Babyface</b></color>! Thật tốt khi thấy cậu ra khỏi phòng giam đó. Hôm nay tôi đặt cược khá nhiều vào cậu đấy.
+DialogueNPC.Level.36.02	Ừ, vài người trong tụi tôi tụ lại khi nghe cậu sống lại - lập một giải 'faceball' giả tưởng nho nhỏ.
+DialogueNPC.Level.36.03	Tôi là người duy nhất cược cho cậu từ đầu đến cuối. Không nói với <color="red"><b>Ông Trùm</b></color> - ông ta sẽ thịt tôi vì tội không trung thành.
+DialogueNPC.Level.36.04	Theo tôi thấy, <color="red"><b>Ông Trùm</b></color> có lẽ cũng chẳng còn ở đây lâu nữa. Đừng lo - cậu vượt qua vụ này, tụi mình chia tiền thắng của tôi, tám mươi - hai mươi.
+DialogueNPC.Level.36.05	Này này, đừng tham. Dù sao phần lớn công sức lập giải này là của tôi mà!
+DialogueNPC.Level.37.01	Ôi mẹ kiếp - cái quái gì thế! Tôi còn không đáng phải Ở ĐÂY. Đừng làm hại tôi!
+DialogueNPC.Level.38.01	<color=#3186D6><b>Babyface</b></color>! Cuối cùng cậu đã đến làm thủ thuật à? Chúng tôi có một thiết bị đời cao nhất đang đợi bộ não tuyệt đẹp của cậu.
+DialogueNPC.Level.38.02	Thôi nào, dù sao cậu cũng không muốn làm hại <color="red"><b>Ông Trùm</b></color>, đúng không? Tôi biết hai người có chút cãi vã vì - ai mà nhớ nổi là gì chứ!
+DialogueNPC.Level.38.03	Tôi cá nếu cậu xin lỗi trước, mọi chuyện sẽ êm, và chúng tôi sẽ sớm đưa cậu vào thân xác người máy đi vây bắt dân vô tội!
+DialogueNPC.Level.38.04	Đi đi nào. Lệnh của nhà khoa học.
+DialogueNPC.Level.40.01	Humpty Dumpty ngồi trên tường, Humpty Dumpty ngã một cú đau điếng...
+DialogueNPC.Level.40.02	Tất cả ngựa của nhà vua và quân lính của nhà vua cũng không ghép Humpty lại được! Bài hát kinh điển. Một trong những bài tôi thích nhất.
+InterrogationLevel.ACT.01	HỒI I
+InterrogationLevel.ACT.02	HỒI II
+InterrogationLevel.ACT.03	HỒI III
+InterrogationLevel.ACT.01.Description	Quay về hôm qua cũng vô ích, vì khi đó tôi là một người khác. - Alice's Adventures In Wonderland
+InterrogationLevel.ACT.02.Description	Có thằng chĩa súng vào mặt mày, mày chỉ có hai lựa chọn - đứng đó chờ chết hoặc giết thằng khốn đó! - Wade Garrett, Roadhouse
+InterrogationLevel.ACT.03.Description	Nhìn chúng ta xem. Nhìn xem chúng bắt ta phải trả giá thế nào. - The Professor, The Bourne Identity
+InterrogationLevel.41.01	Vậy, <color=#3186D6><b>Babyface</b></color>, đúng không? Tao sẽ gọi mày thế vì <b>hồ sơ của bọn tao không có gì khác.</b>
+InterrogationLevel.41.02	Cứ như mày là một <color=#3186D6><b>bóng ma</b></color>. Bọn tao không ưa <color=#3186D6><b>bóng ma</b></color>. Chúng hay gây rắc rối rồi biến mất. Đúng kiểu bóng ma.
+InterrogationLevel.41.03	Giờ nghe cho kỹ. Mày khai mình vô tội. <b>Không nhớ gì trước khi vụ tấn công bắt đầu.</b> Bảo mày chỉ muốn giúp.
+InterrogationLevel.41.04	Nhưng bọn tao biết không phải vậy. Mày dính vào toooàn bộ chuyện này. <b>Vụ tấn công thành phố. Huy động các băng đảng.</b> Tất cả.
+InterrogationLevel.41.05	Cái bọn tao chưa biết là tại sao. Biết được tại sao thì biết được bằng cách nào. Và bọn tao chặn được cách đó.
+InterrogationLevel.41.06	Thôi nào, <color=#3186D6><b>anh bạn</b></color>. Nói bọn tao nghe tại sao. Giúp cứu thành phố, và biết đâu mày khỏi bị tử hình. Biết đâu.
+InterrogationLevel.41.07	<b>Bắt đầu từ đầu.</b> Lần lại từng bước. Mọi thứ mày nhớ - có thể giúp bọn tao biết chính xác mày là ai.
+InterrogationLevel.41.08	Đừng giấu giếm, không thì bọn tao chắc chắn cũng không nương tay. Giờ vụ... <color=#3186D6><b>drone biết nói</b></color> là sao?
+InterrogationLevel.41.09	Vậy mày bảo bọn tao là một <color=#3186D6><b>drone biết nói</b></color> được giao trong hộp đến căn hộ của mày và mày cứ... thế mà làm theo?
+InterrogationLevel.41.10	Nghe như cả nồi chuyện nhảm hầm chậm vậy đó, Smithman. Nhảm nhừ đến rã cả xương.
+InterrogationLevel.41.11	Ông vua nhảm nhí đang trần như nhộng. Nhưng vì mục đích thẩm vấn, cứ coi như bọn tao tin mày - <color=#3186D6><b>drone</b></color>, tổ chức nằm vùng và tất cả.
+InterrogationLevel.41.12	Nghe như mày <b>chắc chắn là chiến binh được huấn luyện</b> trước tối nay, dù mày có nhớ hay không.
+InterrogationLevel.41.13	Giờ điều đó không tự động có nghĩa mày là tội phạm, nhưng chuyện vui đây - <b>thành phố này tính theo đầu người có nhiều tội phạm hơn người thường.</b>
+InterrogationLevel.41.14	Trong cái đầu bệnh hoạn, méo mó của mày, mày có thể nghĩ vậy nghĩa là bọn tao làm việc dở. Thế thì MẸ KIẾẾẾẾP MÀY!
+InterrogationLevel.41.15	Whoa - Bình tĩnh, McCloon! Bình tĩnh hẳn đi. Cho <color=#3186D6><b>bóng ma</b></color> một cơ hội <b>chứng minh mình là người tốt.</b> Làm ơn, <color=#3186D6><b>bóng ma</b></color>, nói tiếp đi.
+InterrogationLevel.41.16	Nghe như thằng khốn <color="green"><b>Lil' Tony</b></color> này tưởng mày <b>đã chết.</b> Mày biết thế nghĩa là mày là gì không? Hai thứ.
+InterrogationLevel.41.17	Một, chắc chắn là <color=#3186D6><b>bóng ma</b></color>. Hai, là một tên tội phạm chết tiệt. Chà. Tình hình của mày thật sự không ổn.
+InterrogationLevel.41.18	Đúng là không. Nhưng biết gì không - giả sử một lát lời mày khớp, <b>mày không cố ý dính vào chuyện này.</b>
+InterrogationLevel.41.19	Mày chưa từng nghĩ <b>mày có thể bị gài</b> à? Bị lợi dụng? Không lẽ <color="red"><b>Ông Trùm</b></color> này đứng sau tất cả từ đầu?
+InterrogationLevel.41.20	Tên <color="red"><b>Ông Trùm</b></color> này đúng là loại tao muốn thấy trong bộ đồ tù màu cam xinh xắn.
+InterrogationLevel.41.21	Amen. Mà biết gì không? Nếu <color=#3186D6><b>bóng ma</b></color> bé nhỏ này nói thật, biết đâu bọn tao sẽ thấy được cảnh đó.
+InterrogationLevel.41.22	Ừ - tất cả bọn tao. Kể cả mày, <color=#3186D6><b>bóng ma</b></color>. <b>Từ phía bên phải của song sắt.</b> Hiểu ý chứ? Giờ, chuyện gì xảy ra tiếp theo?
+InterrogationLevel.41.23	Mày đang đùa tao đấy à? <color="yellow"><b>Người chuột… nhiễm độc?</b></color>
+InterrogationLevel.41.24	Khoan, McCloon - lát nữa quay lại chuyện đó. Còn <color=#3186D6><b>đứa con</b></color> của mày thì sao, <color=#3186D6><b>bóng ma</b></color>? Tin mới đấy.
+InterrogationLevel.41.25	Gã đó tình cờ nhắc tới sự cảm thông dành cho mày và con mày, và mày cứ phớt lờ? McCloon, khi nào người ta cảm thông với người khác?
+InterrogationLevel.41.26	Khi có chuyện tồi tệ xảy ra với họ?
+InterrogationLevel.41.27	Khi có chuyện tồi tệ xảy ra với họ. Vậy nên <color="red"><b>Đấng Vĩ Đại, Ông Lớn, Guy-On-High-hay-cái-quái-gì-đó</b></color> này <b>chắc đã làm chuyện gì tồi tệ.</b>
+InterrogationLevel.41.28	<b>Với</b> <color=#3186D6><b>đứa con</b></color> của mày. Mà mày vẫn không biết đó là gì? Tệ thật. <b>Nếu là con tao, tao sẽ làm mọi thứ để bảo vệ nó.</b> Còn anh, Smithman?
+InterrogationLevel.41.29	Ồ, chắc chắn rồi. <b>Mọi thứ. Phải bảo vệ con mình, dù có phải từ bỏ tất cả.</b>
+InterrogationLevel.41.30	Ồ, chắc chắn rồi. <b><i>Mọi thứ</i></b>. Phải bảo vệ con mình, dù có phải từ bỏ tất cả.
+InterrogationLevel.41.31	Vậy nói bọn tao nghe, tiếp theo mày đánh với loại quái vật nào? Một con rồng à?
+InterrogationLevel.41.32	...Mấy lời buộc tội mà <color="green"><b>Arlena</b></color> này nhắm vào mày khá nghiêm trọng đấy.
+InterrogationLevel.41.33	<b>Bỏ rơi đứa con tội nghiệp? Đứng tên cho một đường dây buôn lậu vũ khí? Rồi còn đi cho nổ tung cả một giàn khoan dầu?</b>
+InterrogationLevel.41.34	Tội chồng tội. Và để làm đỉnh điểm, mày cứ nhắc mãi tới tên <color="red"><b>Ông Trùm</b></color> độc ác mà mày thậm chí chưa từng gặp.

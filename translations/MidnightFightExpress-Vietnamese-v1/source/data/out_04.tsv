@@ -1,0 +1,723 @@
+Hideout.Playground.DummySettings.22	Có thể nhặt vũ khí môi trường
+Hideout.Playground.DummySettings.23	Có thể ném vũ khí
+Hideout.Playground.DummySettings.24	Có thể bị đánh ngất
+Hideout.Playground.DummySettings.25	Có thể phát nổ
+Hideout.Playground.DummySettings.26	Có thể bị chém đôi
+Hideout.Playground.DummySettings.27	Đứng dậy nhanh hơn
+Hideout.Playground.DummySettings.28	Có thể tấn công khi đứng dậy
+Hideout.Playground.DummySettings.29	Có thể tóm
+Hideout.Playground.DummySettings.30	Có thể thoát khỏi đòn tóm
+Hideout.Playground.DummySettings.Description.00	Chuyển đổi giữa đi bộ và chạy.
+Hideout.Playground.DummySettings.Description.01	Hình nhân có thể lăn để tấn công hoặc phòng thủ.
+Hideout.Playground.DummySettings.Description.02	Hình nhân có thể né để tấn công hoặc phòng thủ.
+Hideout.Playground.DummySettings.Description.03	Hình nhân dùng đòn không thể bị ngắt sau khi né phòng thủ.
+Hideout.Playground.DummySettings.Description.04	Hình nhân có thể khiêu khích khi không giao chiến.
+Hideout.Playground.DummySettings.Description.05	Hình nhân có điểm phòng thủ.
+Hideout.Playground.DummySettings.Description.06	Hình nhân không thể bị bắn trúng bằng súng.
+Hideout.Playground.DummySettings.Description.07	Hình nhân có thể bị thương bởi đòn tấn công của đồng bọn.
+Hideout.Playground.DummySettings.Description.08	Hình nhân chỉ dùng đòn không thể bị ngắt.
+Hideout.Playground.DummySettings.Description.09	Hình nhân có thể tấn công.
+Hideout.Playground.DummySettings.Description.10	Mọi đòn tấn công đều có thể bị phản đòn.
+Hideout.Playground.DummySettings.Description.11	Đòn tấn công luôn được báo trước. Trừ khi bạn chơi ở độ khó Thực tế hoặc đã tắt chỉ báo đòn tấn công của kẻ địch trong menu tùy chọn.
+Hideout.Playground.DummySettings.Description.12	Hình nhân đỡ đồng bọn dậy khi họ đang nằm dưới đất.
+Hideout.Playground.DummySettings.Description.13	Hình nhân tấn công liên tục.
+Hideout.Playground.DummySettings.Description.14	Hình nhân có thể đỡ đòn khi đang tấn công.
+Hideout.Playground.DummySettings.Description.15	Hình nhân có thể đỡ đòn tấn công của kẻ địch.
+Hideout.Playground.DummySettings.Description.16	Hình nhân có thể bị choáng và bị kết liễu.
+Hideout.Playground.DummySettings.Description.17	Hình nhân có thể tiếp tục đòn cận chiến sau khi trúng mục tiêu.
+Hideout.Playground.DummySettings.Description.18	Hình nhân có thể tiếp tục đòn vũ khí sau khi trúng mục tiêu.
+Hideout.Playground.DummySettings.Description.19	Hình nhân tung hai đòn cận chiến liên tiếp.
+Hideout.Playground.DummySettings.Description.20	Hình nhân tung hai đòn vũ khí liên tiếp.
+Hideout.Playground.DummySettings.Description.21	Hình nhân có thể nhặt vũ khí dưới đất.
+Hideout.Playground.DummySettings.Description.22	Hình nhân có thể nhặt vũ khí môi trường dưới đất.
+Hideout.Playground.DummySettings.Description.23	Hình nhân có thể ném vũ khí vào kẻ địch.
+Hideout.Playground.DummySettings.Description.24	Hình nhân có thể bị đánh ngất.
+Hideout.Playground.DummySettings.Description.25	Hình nhân có thể phát nổ khi trúng vũ khí nổ.
+Hideout.Playground.DummySettings.Description.26	Hình nhân có thể bị chém đôi bằng vũ khí sắc bén.
+Hideout.Playground.DummySettings.Description.27	Hình nhân có thể đứng dậy nhanh hơn sau khi bị đánh ngất.
+Hideout.Playground.DummySettings.Description.28	Hình nhân có thể dùng đòn dưới đất sau khi bị đánh ngất.
+Hideout.Playground.DummySettings.Description.29	Hình nhân có thể tóm kẻ địch.
+Hideout.Playground.DummySettings.Description.30	Hình nhân có thể thoát khỏi đòn tóm của kẻ địch.
+Hideout.Playground.Weapons.01	Ghế
+Hideout.Playground.Weapons.02	Dùi cui cảnh sát
+Hideout.Playground.Weapons.03	Cờ lê
+Hideout.Playground.Weapons.04	Thùng nổ
+Hideout.Playground.Weapons.05	Súng lục cảnh sát
+Hideout.Playground.Weapons.06	Dao
+Hideout.Playground.Weapons.07	Súng ổ xoay
+Hideout.Playground.Weapons.08	Gậy bóng chày
+Hideout.Playground.Weapons.09	Khiên
+Hideout.Playground.Weapons.10	Vỉ đập ruồi
+Hideout.Playground.Weapons.11	Cây thụt bồn cầu
+Hideout.Playground.Weapons.12	Khiên bồn cầu
+Hideout.Playground.Weapons.13	Ống dài
+Hideout.Playground.Weapons.14	Gậy thép cây
+Hideout.Playground.Weapons.15	Xương
+Hideout.Playground.Weapons.16	Dao phay
+Hideout.Playground.Weapons.17	Ván đóng đinh
+Hideout.Playground.Weapons.18	Khiên gai
+Hideout.Playground.Weapons.19	Búa tạ
+Hideout.Playground.Weapons.20	Gậy điện
+Hideout.Playground.Weapons.21	Con lăn sơn
+Hideout.Playground.Weapons.22	Mỏ lết
+Hideout.Playground.Weapons.23	Mỏ lết lớn
+Hideout.Playground.Weapons.24	Dao nhỏ
+Hideout.Playground.Weapons.25	Súng sốc điện
+Hideout.Playground.Weapons.26	Xà beng
+Hideout.Playground.Weapons.27	Súng trường Đức
+Hideout.Playground.Weapons.28	Súng bắn lao
+Hideout.Playground.Weapons.29	Tiểu liên
+Hideout.Playground.Weapons.30	Dao găm
+Hideout.Playground.Weapons.31	Con cá
+Hideout.Playground.Weapons.32	Súng lục cũ
+Hideout.Playground.Weapons.33	Súng lục hai nòng cũ
+Hideout.Playground.Weapons.34	Súng trường cũ
+Hideout.Playground.Weapons.35	Giáo
+Hideout.Playground.Weapons.36	Kiếm
+Hideout.Playground.Weapons.37	Dao rựa
+Hideout.Playground.Weapons.38	Shotgun
+Hideout.Playground.Weapons.39	Tiểu liên hạng nặng
+Hideout.Playground.Weapons.40	Súng phóng lựu
+Hideout.Playground.Weapons.41	Súng trường M1
+Hideout.Playground.Weapons.42	Tiểu liên giảm thanh
+Hideout.Playground.Weapons.43	Súng phun lửa
+Hideout.Playground.Weapons.44	Chảo rán
+Hideout.Playground.Weapons.45	Miếng thịt
+Hideout.Playground.Weapons.46	Súng lục đồ chơi tự động
+Hideout.Playground.Weapons.47	Gối
+Hideout.Playground.Weapons.48	Súng trường đồ chơi
+Hideout.Playground.Weapons.49	Gậy bóng chày cưa
+Hideout.Playground.Weapons.50	Rìu lớn
+Hideout.Playground.Weapons.51	Súng trường mạ vàng
+Hideout.Playground.Weapons.52	Lựu đạn
+Hideout.Playground.Weapons.53	Khiên khu ổ chuột
+Hideout.Playground.Weapons.54	Súng cần gạt
+Hideout.Playground.Weapons.55	Súng lục quân dụng
+Hideout.Playground.Weapons.56	Chai
+Hideout.Playground.Weapons.57	Chai vỡ
+Hideout.Playground.Weapons.58	Búa tạ đỏ
+Hideout.Playground.Weapons.59	Shotgun tự động
+Hideout.Playground.Weapons.60	Súng trường Nga
+Hideout.Playground.Weapons.61	Súng lục tự động
+Hideout.Playground.Weapons.62	Súng máy
+Hideout.Playground.Weapons.63	Súng bắn tỉa
+Hideout.Playground.Weapons.64	Khiên chiến thuật
+Hideout.Playground.Weapons.65	Lưỡi hái
+Hideout.Playground.Weapons.66	Xẻng nhỏ
+Hideout.Playground.Weapons.67	Đàn violin
+Hideout.Playground.Weapons.68	Thước thủy
+Hideout.Playground.Weapons.69	Cưa tròn
+Hideout.Playground.Weapons.70	Súng bắn đinh
+Hideout.Playground.Weapons.71	Thánh giá
+Hideout.Playground.Weapons.72	RPG
+Hideout.Playground.Weapons.73	Shotgun chiến đấu
+Hideout.Playground.Weapons.74	Nỏ
+Hideout.Playground.Weapons.75	Thuốc nổ
+Hideout.Playground.Weapons.76	Guitar điện
+Hideout.Playground.Weapons.77	Guitar thùng
+Hideout.Playground.Weapons.78	Tiểu liên nhỏ
+Hideout.Playground.Weapons.79	Dùi cui
+Hideout.Playground.Weapons.80	Súng lục tự động giảm thanh
+Hideout.Playground.Weapons.81	Tommy Gun
+Hideout.Playground.Weapons.82	Rìu
+Hideout.Playground.Weapons.83	Rìu nhỏ
+Hideout.Playground.Weapons.84	Bình xịt hơi cay
+Hideout.Playground.Weapons.85	Súng lục hạng nặng
+Hideout.Playground.Weapons.86	Súng trường tấn công giảm thanh
+Hideout.Playground.Weapons.87	Katana
+Hideout.Playground.Weapons.88	Shotgun chiến thuật
+Hideout.Playground.Weapons.89	Súng trường tấn công gắn đèn pin
+Hideout.Playground.Weapons.90	Súng lục gắn đèn pin
+Hideout.Playground.Weapons.91	Súng ổ xoay mini
+Hideout.Playground.Weapons.92	Lựu đạn điện
+Hideout.Playground.Weapons.93	Dao điện
+Hideout.Playground.Weapons.94	Súng trường laser
+Hideout.Playground.Weapons.95	Dao đồ tể
+Hideout.Playground.Weapons.96	Súng lục hạng nặng mạ vàng
+Hideout.Playground.Weapons.97	Vợt bóng bàn
+Hideout.Playground.Weapons.98	Súng phóng rocket điện
+Hideout.Playground.Weapons.99	Bom xăng Molotov
+Hideout.Playground.Weapons.100	Bom ống
+Hideout.Playground.Weapons.101	Lọ axit
+Clothes.Category.01.ClothName.00	Không
+Clothes.Category.01.ClothName.01	Mũ len
+Clothes.Category.01.ClothName.02	Mũ lưỡi trai
+Clothes.Category.01.ClothName.03	Mũ lưỡi trai đen
+Clothes.Category.01.ClothName.04	Kẻ giết người hàng loạt
+Clothes.Category.01.ClothName.05	Mũ trùm không môi
+Clothes.Category.01.ClothName.06	Đầu ngựa
+Clothes.Category.01.ClothName.07	Tay lái mù
+Clothes.Category.01.ClothName.08	Tay lái xe
+Clothes.Category.01.ClothName.09	Thợ máy
+Clothes.Category.01.ClothName.10	Mũ trùm kín mặt
+Clothes.Category.01.ClothName.11	Kẻ tàn bạo
+Clothes.Category.01.ClothName.12	Đầu heo chiến binh
+Clothes.Category.01.ClothName.13	Mặt nạ phòng độc
+Clothes.Category.01.ClothName.14	Mũ gangster
+Clothes.Category.01.ClothName.15	Mũ cao bồi
+Clothes.Category.01.ClothName.16	Mũ cảnh sát
+Clothes.Category.01.ClothName.17	Mặt nạ hề rợn người
+Clothes.Category.01.ClothName.18	Mặt nạ November
+Clothes.Category.01.ClothName.19	Túi trùm đầu
+Clothes.Category.01.ClothName.20	Khẩu trang
+Clothes.Category.01.ClothName.21	Kính che mặt thợ rèn
+Clothes.Category.01.ClothName.22	Mặt nạ công trường
+Clothes.Category.01.ClothName.23	Mặt nạ DJ
+Clothes.Category.01.ClothName.24	Mặt nạ địa hình
+Clothes.Category.01.ClothName.25	Mặt nạ gà cáu kỉnh
+Clothes.Category.01.ClothName.26	Mặt nạ hơi độc
+Clothes.Category.01.ClothName.27	Mũ bảo hiểm Road Rash
+Clothes.Category.01.ClothName.28	Mũ giáp dũng sĩ
+Clothes.Category.01.ClothName.29	Kính Poindexter
+Clothes.Category.01.ClothName.30	Mặt nạ lồng
+Clothes.Category.01.ClothName.31	Kính 3D
+Clothes.Category.01.ClothName.32	Kính tình yêu
+Clothes.Category.01.ClothName.33	Mặt nạ khỉ có râu
+Clothes.Category.01.ClothName.34	Mặt nạ ác mộng
+Clothes.Category.01.ClothName.35	Mặt nạ hề buồn
+Clothes.Category.01.ClothName.36	Kính VR
+Clothes.Category.01.ClothName.37	Mặt nạ lười rợn người
+Clothes.Category.01.ClothName.38	Khăn quàng
+Clothes.Category.01.ClothName.39	Kính AR
+Clothes.Category.01.ClothName.40	Mũ nồi nhỏ
+Clothes.Category.01.ClothName.41	Thường dân
+Clothes.Category.01.ClothName.42	Tóc Afro
+Clothes.Category.01.ClothName.43	Người lính
+Clothes.Category.01.ClothName.44	Mũ học đường
+Clothes.Category.01.ClothName.45	Dân trượt ván
+Clothes.Category.02.ClothName.00	Không
+Clothes.Category.02.ClothName.01	Bộ đồ biker
+Clothes.Category.02.ClothName.02	Bộ đồ Altitude
+Clothes.Category.02.ClothName.03	Bộ đồ Deathbringer
+Clothes.Category.02.ClothName.04	Bộ đồ đặc nhiệm hạng nặng
+Clothes.Category.02.ClothName.05	Bộ đồ hipster
+Clothes.Category.02.ClothName.06	Bộ đồ Sleekster
+Clothes.Category.02.ClothName.07	Bộ đồ Harborview
+Clothes.Category.02.ClothName.08	Bộ đồ đặc nhiệm
+Clothes.Category.02.ClothName.09	Áo ngắn tay lễ tân
+Clothes.Category.02.ClothName.10	Bộ đồ Beat’em
+Clothes.Category.02.ClothName.11	Áo pha chế xắn tay
+Clothes.Category.02.ClothName.12	Áo ba lỗ
+Clothes.Category.02.ClothName.13	Áo khoác học đường
+Clothes.Category.02.ClothName.14	Áo ngắn tay bảo vệ trắng
+Clothes.Category.02.ClothName.15	Áo ngắn tay bảo vệ đen
+Clothes.Category.02.ClothName.16	Áo rằn ri đi club
+Clothes.Category.02.ClothName.17	Áo Stingray
+Clothes.Category.02.ClothName.18	Áo bóng chày hoài cổ
+Clothes.Category.02.ClothName.19	Bộ đồ tốc độ
+Clothes.Category.02.ClothName.20	Áo hoodie Buster
+Clothes.Category.02.ClothName.21	Bộ đồ côn đồ
+Clothes.Category.02.ClothName.22	Bộ đồ thám tử
+Clothes.Category.02.ClothName.23	Áo hoodie Nightwalker
+Clothes.Category.02.ClothName.24	Áo dài tay Jobber
+Clothes.Category.02.ClothName.25	Bộ đồ Dragon’s Scent
+Clothes.Category.02.ClothName.26	Bộ đồ võ sĩ
+Clothes.Category.02.ClothName.27	Bộ đồ thuyền trưởng
+Clothes.Category.02.ClothName.28	Áo ngắn tay vạm vỡ
+Clothes.Category.02.ClothName.29	Bộ đồ cuồng nộ
+Clothes.Category.02.ClothName.30	Bộ đồ sát thủ
+Clothes.Category.02.ClothName.31	Áo xắn tay
+Clothes.Category.02.ClothName.32	Bộ đồ thợ săn
+Clothes.Category.02.ClothName.33	Bộ đồ Machismo loe
+Clothes.Category.02.ClothName.34	Bộ đồ Machismo
+Clothes.Category.02.ClothName.35	Áo ngắn tay MFE
+Clothes.Category.02.ClothName.36	Áo hoodie MFE
+Clothes.Category.02.ClothName.37	Áo khoác sọc đua xe
+Clothes.Category.02.ClothName.38	Áo hoodie Dinorama
+Clothes.Category.02.ClothName.39	Áo hoodie đa giác
+Clothes.Category.03.ClothName.00	Quần lót MFE
+Clothes.Category.03.ClothName.01	Quần thợ săn kho báu
+Clothes.Category.03.ClothName.02	Quần Slimmies
+Clothes.Category.03.ClothName.03	Quần Precision
+Clothes.Category.03.ClothName.04	Quần Off-The-Chain
+Clothes.Category.03.ClothName.05	Quần lửng thợ săn kho báu
+Clothes.Category.03.ClothName.06	Quần hoàng hôn
+Clothes.Category.03.ClothName.07	Quần ác mộng
+Clothes.Category.03.ClothName.08	Quần đi club
+Clothes.Category.03.ClothName.09	Quần short tập luyện
+Clothes.Category.03.ClothName.10	Quần short rằn ri
+Clothes.Category.03.ClothName.11	Quần nỉ Milky
+Clothes.Category.03.ClothName.12	Quần short Lucky Seven
+Clothes.Category.03.ClothName.13	Quần nỉ hạng trung
+Clothes.Category.03.ClothName.14	Quần đùi tím cà
+Clothes.Category.03.ClothName.15	Quần dân phố
+Clothes.Category.03.ClothName.16	Quần short túi hộp
+Clothes.Category.03.ClothName.17	Quần học đường
+Clothes.Category.03.ClothName.18	Quần Bro
+Clothes.Category.03.ClothName.19	Quần Baggers
+Clothes.Category.03.ClothName.20	Quần quỷ lửa
+Clothes.Category.03.ClothName.21	Quần legging Technodream
+Clothes.Category.03.ClothName.22	Quần chim trong lồng
+Clothes.Category.03.ClothName.23	Quần nỉ đua xe
+Clothes.Category.03.ClothName.24	Quần Scallywags
+Clothes.Category.03.ClothName.25	Quần lịch lãm
+Clothes.Category.03.ClothName.26	Quần legging rằn ri
+Clothes.Category.03.ClothName.27	Quần nỉ MFE
+Clothes.Category.03.ClothName.28	Quần nỉ túi hộp
+Clothes.Category.03.ClothName.29	Quần Strap-Ins
+Clothes.Category.03.ClothName.30	Quần Flashes
+Clothes.Category.04.ClothName.00	Không
+Clothes.Category.04.ClothName.01	Găng kín đáo
+Clothes.Category.04.ClothName.02	Găng võ sĩ
+Clothes.Category.04.ClothName.03	Găng lén lút
+Clothes.Category.04.ClothName.04	Găng quyền anh đỏ
+Clothes.Category.04.ClothName.05	Găng mùa đông
+Clothes.Category.04.ClothName.06	Găng quyền anh đen
+Clothes.Category.04.ClothName.07	Găng chiến binh
+Clothes.Category.04.ClothName.08	Găng siêu sức mạnh
+Clothes.Category.04.ClothName.09	Găng Technodream
+Clothes.Category.04.ClothName.10	Tay Kingbot v3
+Clothes.Category.04.ClothName.11	Găng xuyên thấu
+Clothes.Category.04.ClothName.12	Găng Rad Racer
+Clothes.Category.04.ClothName.13	Găng tạp nham
+Clothes.Category.04.ClothName.14	Găng mùa đông
+Clothes.Category.04.ClothName.15	Dicers
+Clothes.Category.04.ClothName.16	Quả đấm sắt
+Clothes.Category.04.ClothName.17	Găng Mach Ten
+Clothes.Category.04.ClothName.18	Tay Kingbot v1
+Clothes.Category.04.ClothName.19	Tay Kingbot v2
+Clothes.Category.04.ClothName.20	Găng tay sạch
+Clothes.Category.04.ClothName.21	Găng Blue Blast
+Clothes.Category.04.ClothName.22	Găng Ultraworld
+Clothes.Category.04.ClothName.23	Găng No Mercy
+Clothes.Category.04.ClothName.24	Găng Green Man
+Clothes.Category.05.ClothName.00	Không
+Clothes.Category.05.ClothName.01	Giày Burnt O’s
+Clothes.Category.05.ClothName.02	Dép xỏ ngón
+Clothes.Category.05.ClothName.03	Giày Windrunners
+Clothes.Category.05.ClothName.04	Giày cao cổ cơ bản
+Clothes.Category.05.ClothName.05	Giày Daddies
+Clothes.Category.05.ClothName.06	Giày buộc dây lịch sự
+Clothes.Category.05.ClothName.07	Giày Air Lifters
+Clothes.Category.05.ClothName.08	Giày cao cổ hoài cổ
+Clothes.Category.05.ClothName.09	Giày Shredders
+Clothes.Category.05.ClothName.10	Giày đinh sát thủ
+Clothes.Category.05.ClothName.11	Giày lịch sự thắt đai
+Clothes.Category.05.ClothName.12	Dép thể thao
+Clothes.Category.05.ClothName.13	Giày sân bóng
+Clothes.Category.05.ClothName.14	Giày lịch lãm
+Clothes.Category.05.ClothName.15	Giày Duckies
+Clothes.Category.05.ClothName.16	Giày đua
+Clothes.Category.05.ClothName.17	Giày chống trọng lực
+Clothes.Category.05.ClothName.18	Giày cao cổ
+Clothes.Category.05.ClothName.19	Giày Brutality
+Clothes.Category.05.ClothName.20	Chân khung xương ngoài
+Clothes.Category.05.ClothName.21	Giày đinh cầu thủ ngôi sao
+Clothes.Category.05.ClothName.22	Giày thấp cổ Spectrum
+Clothes.Category.05.ClothName.23	Giày chạy MFE
+Clothes.Category.05.ClothName.24	Tất Giáng Sinh
+Skins.Category.01.SkinName.01	Dareman
+Skins.Category.01.SkinName.02	Cao thủ MMA
+Skins.Category.01.SkinName.03	Holy Boi
+Skins.Category.01.SkinName.04	Nông dân
+Skins.Category.01.SkinName.05	Kẻ diệt bóng đêm
+Skins.Category.01.SkinName.06	Võ sĩ công nghệ
+Skins.Category.01.SkinName.07	Cổ sư phụ
+Skins.Category.01.SkinName.08	Kẻ múa côn nhị khúc
+Skins.Category.01.SkinName.09	Sát thủ thầm lặng
+Skins.Category.01.SkinName.10	Buffalo Soldier
+Skins.Category.01.SkinName.11	Dũng sĩ
+Skins.Category.01.SkinName.12	Kẻ lang thang
+Skins.Category.01.SkinName.13	Hiệp sĩ quỷ
+Skins.Category.01.SkinName.14	Kẻ thám hiểm hang động
+Skins.Category.01.SkinName.15	Kẻ áp bức
+Skins.Category.01.SkinName.16	Nữ tu
+Skins.Category.01.SkinName.17	Võ sĩ đường phố
+Skins.Category.01.SkinName.18	Quý bà phán xét
+Skins.Category.01.SkinName.19	Kẻ cố thủ
+Skins.Category.01.SkinName.20	Kẻ vô chính phủ
+Skins.Category.01.SkinName.21	Kẻ thu hoạch nội tạng
+Skins.Category.01.SkinName.22	Chỉ huy
+Skins.Category.01.SkinName.23	Chú hề độc ác
+Skins.Category.01.SkinName.24	Võ sĩ mù
+Skins.Category.01.SkinName.25	Eric Jacobus
+Skins.Category.01.SkinName.26	Điệp viên
+Skins.Category.01.SkinName.27	Kẻ đá đít
+Skins.Category.01.SkinName.28	Người danh dự
+Skins.Category.01.SkinName.29	Thuyền phó
+Skins.Category.01.SkinName.30	Kẻ hạ đẳng
+Skins.Category.01.SkinName.31	Kẻ rình mò
+Skins.Category.01.SkinName.32	Cậu bé giao báo
+Skins.Category.01.SkinName.33	Mũ trùm đỏ thẫm
+Skins.Category.01.SkinName.34	Quái vật
+Skins.Category.01.SkinName.35	Đêm đi chơi
+Skins.Category.01.SkinName.36	Kẻ báo hiệu
+Skins.Category.01.SkinName.37	Công chúa hề
+Skins.Category.01.SkinName.38	Lính tương lai
+Skins.Category.01.SkinName.39	Thám tử
+Skins.Category.01.SkinName.40	NoiseCream
+Skins.Category.04.SkinName.01	Hoàng hôn
+Skins.Category.04.SkinName.02	Đỏ thẫm
+Skins.Category.04.SkinName.03	Đá
+Skins.Category.04.SkinName.04	Ong chúa
+Skins.Category.04.SkinName.05	Moocow
+Skins.Category.04.SkinName.06	Kem
+Skins.Category.04.SkinName.07	Màn đêm
+Skins.Category.04.SkinName.08	Vô chính phủ
+Skins.Category.04.SkinName.09	Trừu tượng
+Skins.Category.04.SkinName.10	Blazer
+Skins.Category.04.SkinName.11	Sát thủ
+Skins.Category.04.SkinName.12	Cún con
+Skins.Category.04.SkinName.13	Mr. Bones
+Skins.Category.04.SkinName.14	Cá nhồng
+Skins.Category.04.SkinName.15	Gỗ
+Skins.Category.04.SkinName.16	Giấc mơ biến dạng
+Skins.Category.04.SkinName.17	Vỡ nát
+Skins.Category.04.SkinName.18	Dạ quang
+Skins.Category.04.SkinName.19	Sến súa
+Skins.Category.04.SkinName.20	Cầu vồng
+Skins.Category.04.SkinName.21	Truyện tranh
+Skins.Category.04.SkinName.22	Ảo giác
+Skins.Category.04.SkinName.23	Xtreme
+BodyItems.Category.01.BodyItemName.01	Vani
+BodyItems.Category.01.BodyItemName.02	Kẹo bơ cứng
+BodyItems.Category.01.BodyItemName.03	Bơ hồ đào
+BodyItems.Category.01.BodyItemName.04	Caramel
+BodyItems.Category.01.BodyItemName.05	Toffee
+BodyItems.Category.01.BodyItemName.06	Sô cô la
+BodyItems.Category.01.BodyItemName.07	Hạnh nhân
+BodyItems.Category.01.BodyItemName.08	Hạt cà phê
+BodyItems.Category.01.BodyItemName.09	Rau bina
+BodyItems.Category.01.BodyItemName.10	Ớt
+BodyItems.Category.01.BodyItemName.11	Trà xanh dương
+BodyItems.Category.01.BodyItemName.12	Việt quất
+BodyItems.Category.01.BodyItemName.13	Hạt dẻ cười
+BodyItems.Category.01.BodyItemName.14	Mận
+BodyItems.Category.02.BodyItemName.00	Đen
+BodyItems.Category.02.BodyItemName.01	Nâu
+BodyItems.Category.02.BodyItemName.02	Nâu nhạt
+BodyItems.Category.02.BodyItemName.03	Vàng sẫm
+BodyItems.Category.02.BodyItemName.04	Vàng
+BodyItems.Category.02.BodyItemName.05	Đỏ gừng
+BodyItems.Category.02.BodyItemName.06	Xanh lá
+BodyItems.Category.02.BodyItemName.07	Xanh dương
+BodyItems.Category.02.BodyItemName.08	Hồng
+BodyItems.Category.02.BodyItemName.09	Đỏ nhạt
+BodyItems.Category.02.BodyItemName.10	Tím
+BodyItems.Category.02.BodyItemName.11	Xanh đại dương
+BodyItems.Category.02.BodyItemName.12	Xanh lá đậm
+BodyItems.Category.02.BodyItemName.13	Đỏ đậm
+BodyItems.Category.02.BodyItemName.14	Trắng
+BodyItems.Category.02.BodyItemName.15	Xanh lụa
+BodyItems.Category.03.BodyItemName.00	Không
+BodyItems.Category.03.BodyItemName.01	Skullface
+BodyItems.Category.03.BodyItemName.02	Clownie
+BodyItems.Category.03.BodyItemName.03	Beastmode
+BodyItems.Category.03.BodyItemName.04	Sneakthief
+BodyItems.Category.03.BodyItemName.05	Tugger
+BodyItems.Category.03.BodyItemName.06	Giấc mơ cổ xưa
+BodyItems.Category.03.BodyItemName.07	Motherlover
+BodyItems.Category.03.BodyItemName.08	Mặt Droney
+BodyItems.Category.03.BodyItemName.09	Stinger
+BodyItems.Category.03.BodyItemName.10	Stitches
+BodyItems.Category.04.BodyItemName.00	Không
+BodyItems.Category.04.BodyItemName.01	Kinh hoàng có cánh
+BodyItems.Category.04.BodyItemName.02	Kẻ ngoài vòng pháp luật
+BodyItems.Category.04.BodyItemName.03	Kẻ cướp phá
+BodyItems.Category.04.BodyItemName.04	Xạ thủ
+BodyItems.Category.04.BodyItemName.05	Sát thủ nanh nhọn
+BodyItems.Category.04.BodyItemName.06	Thánh
+BodyItems.Category.04.BodyItemName.07	Creep
+BodyItems.Category.04.BodyItemName.08	Bọ ngựa
+BodyItems.Category.04.BodyItemName.09	Droney
+BodyItems.Category.04.BodyItemName.10	MFE
+BodyItems.Category.04.BodyItemName.11	Chín mạng
+BodyItems.Category.04.BodyItemName.12	Bạn thân
+BodyItems.Category.04.BodyItemName.13	Triệu hồi sư
+BodyItems.Category.04.BodyItemName.14	Bộ tộc
+BodyItems.Category.TatooVariant	Biến thể hình xăm
+Achievement.Title.01	Bậc thầy combo
+Achievement.Title.02	Chắc là chúng đáng bị vậy
+Achievement.Title.03	Ai sẽ dọn đống hỗn độn này
+Achievement.Title.04	Quá giới hạn rồi, anh bạn
+Achievement.Title.05	Bạn thân của hình nhân
+Achievement.Title.06	Mới chỉ là khởi đầu
+Achievement.Title.07	Không để lại dấu vết
+Achievement.Title.08	Cho tôi nghỉ chút đi
+Achievement.Title.09	Chuyến đi cuối cùng
+Achievement.Title.10	Ngắm bình minh
+Achievement.Title.11	Sinh ra để chết
+Achievement.Title.12	Cậu có S-tyle!
+Achievement.Title.13	Anh bạn sẽ không bị lãng quên
+Achievement.Title.14	Tiên răng
+Achievement.Title.15	Đó là thứ tôi đến để tìm
+Achievement.Title.16	Vua thử thách
+Achievement.Title.17	Thứ gì cũng là vũ khí
+Achievement.Title.18	Bậc thầy gạt đòn
+Achievement.Title.19	Bậc thầy kết liễu cận chiến
+Achievement.Title.20	Bậc thầy kết liễu bằng vũ khí
+Achievement.Title.21	Nằm yên đó
+Achievement.Title.22	Hôn tường
+Achievement.Title.23	Gun Fu
+Achievement.Title.24	Cho nắm đấm nghỉ ngơi
+Achievement.Title.25	Cho chúng bay
+Achievement.Title.26	Trang sức trên mặt
+Achievement.Title.27	Vòi sen máu
+Achievement.Title.28	Đừng ôm tôi
+Achievement.Title.29	Mê kỹ năng
+Achievement.Title.30	Áp lực quá lớn
+Achievement.Title.31	Sao anh nỡ làm vậy với Noisecream
+Achievement.Title.32	Người của quần chúng
+Achievement.Title.33	Mai tôi có đám cưới
+Achievement.Title.34	Ấn tượng
+Achievement.Title.35	Hotline Express
+Achievement.Title.36	Tôi muốn trông thật đẹp
+Achievement.Title.37	Khiến chúng run rẩy vì bạn
+Achievement.Title.38	Để chúng tự kết liễu nhau
+Achievement.Title.39	Lại đây nào!
+Achievement.Title.40	Cười lên nào!
+Achievement.Description.01	Đạt combo {0}x khi đi bộ.
+Achievement.Description.02	Giết {0} kẻ địch.
+Achievement.Description.03	Giết {0} kẻ địch.
+Achievement.Description.04	Giết {0} kẻ địch.
+Achievement.Description.05	Giết {0} hình nhân trong Sân tập.
+Achievement.Description.06	Hoàn thành nhiệm vụ Nhà máy.
+Achievement.Description.07	Hoàn thành nhiệm vụ Wavechase.
+Achievement.Description.08	Hoàn thành nhiệm vụ Xa lộ.
+Achievement.Description.09	Hoàn thành nhiệm vụ Hẻm nhỏ.
+Achievement.Description.10	Hoàn thành game.
+Achievement.Description.11	Chết {0} lần.
+Achievement.Description.12	Đạt Hạng S ở 20 màn.
+Achievement.Description.13	Đạt Hạng S ở tất cả các màn.
+Achievement.Description.14	Thu thập {0} chiếc răng vàng.
+Achievement.Description.15	Hoàn thành {0} thử thách đầu tiên.
+Achievement.Description.16	Hoàn thành tất cả thử thách.
+Achievement.Description.17	Ném {0} vật trong môi trường vào kẻ địch.
+Achievement.Description.18	Gạt đòn {0} đòn tấn công.
+Achievement.Description.19	Giết {0} kẻ địch bằng đòn kết liễu cận chiến.
+Achievement.Description.20	Giết {0} kẻ địch bằng đòn kết liễu vũ khí.
+Achievement.Description.21	Giết {0} kẻ địch bằng đòn kết liễu dưới đất.
+Achievement.Description.22	Giết {0} kẻ địch bằng đòn kết liễu ở tường.
+Achievement.Description.23	Giết {0} kẻ địch bằng đòn kết liễu bằng súng.
+Achievement.Description.24	Bắn {0} kẻ địch.
+Achievement.Description.25	Giết {0} kẻ địch bằng chất nổ.
+Achievement.Description.26	Cắm {0} vũ khí sắc nhọn vào đầu kẻ địch.
+Achievement.Description.27	Chém {0} kẻ địch.
+Achievement.Description.28	Thoát khỏi đòn tóm {0} lần.
+Achievement.Description.29	Hạ {0} kẻ địch bằng các kiểu giết khác nhau trong một màn.
+Achievement.Description.30	Giết {0} kẻ địch khi đang ở chế độ Thịnh nộ.
+Achievement.Description.31	Tắt nhạc.
+Achievement.Description.32	Trò chuyện với tất cả nhân vật đặc biệt.
+Achievement.Description.33	Hoàn thành một màn mà không bị trúng đòn.
+Achievement.Description.34	Hoàn thành tất cả các màn ở độ khó khó.
+Achievement.Description.35	Hoàn thành tất cả các màn ở độ khó thực tế.
+Achievement.Description.36	Tiêu {0}$ cho quần áo.
+Achievement.Description.37	Điện giật {0} kẻ địch.
+Achievement.Description.38	Để {0} kẻ địch giết lẫn nhau.
+Achievement.Description.39	Gây sát thương cho {0} kẻ địch bằng dây.
+Achievement.Description.40	Làm nổ đầu {0} kẻ địch bằng súng phụ.
+Achievement.UnlockedNotification	Đã mở khóa thành tựu!
+Achievement.AchievementsUnlocked	Thành tựu đã mở khóa
+Achievement.Title.41	Đến giờ chợp mắt
+Achievement.Description.41	Nhận tất cả Cúp
+Achievement.Trophies.Playstation	Cúp
+Achievement.UnlockedNotification.Playstation	Đã mở khóa cúp!
+Achievement.AchievementsUnlocked.Playstation	Cúp đã mở khóa!
+CharacterName.NPC.Character.01	Dex
+CharacterName.NPC.Character.02	Toilet Dude
+CharacterName.NPC.Character.03	Vending Machine Guy
+CharacterName.NPC.Character.04	Train Guy
+CharacterName.NPC.Character.05	Sewers Guy
+CharacterName.NPC.Character.06	Thief
+CharacterName.NPC.Character.07	Fisher-Man
+CharacterName.NPC.Character.08	Thief
+CharacterName.NPC.Character.09	Civilian
+CharacterName.NPC.Character.10	Burger Eater
+CharacterName.NPC.Character.11	Eric Jacobus
+CharacterName.NPC.Character.12	Civilian
+CharacterName.NPC.Character.13	Janitor
+CharacterName.NPC.Character.14	Gambler
+CharacterName.NPC.Character.15	Passenger
+CharacterName.NPC.Character.16	Churchgoer
+CharacterName.NPC.Character.17	Mourner
+CharacterName.NPC.Character.18	Raver
+CharacterName.NPC.Character.19	Noisecream
+CharacterName.NPC.Character.20	Cat
+CharacterName.NPC.Character.21	Dancer
+CharacterName.NPC.Character.22	Thief
+CharacterName.NPC.Character.23	Worker
+CharacterName.NPC.Character.24	Window Guy
+CharacterName.NPC.Character.25	Scientist
+CharacterName.SergeantSmithman	Agent Smithman
+CharacterName.OfficerMccloon	Agent McCloon
+CharacterName.Television	TV
+CharacterName.Drone	Droney
+CharacterName.Bozo	Bozo
+CharacterName.BulkyBozo	Bulky Bozo
+CharacterName.Tonette	Tone-Dawg
+CharacterName.LilTony	Lil' Tony
+CharacterName.Civilian	Civilian
+CharacterName.SecurityGuard	Security Guard
+CharacterName.Dicer	Dicer
+CharacterName.Muscle	Muscle
+CharacterName.PlagueBearer	PlagueBearer
+CharacterName.BulkyPlagueBearer	Bulky Plaguebearer
+CharacterName.TheRatKing	Rat Boy
+CharacterName.Smuggler	Smuggly
+CharacterName.Smuggly	Poindexter
+CharacterName.SailorMan	Sailorman
+CharacterName.ShittyThief	Shitty Thief
+CharacterName.Arlena	Arlena
+CharacterName.Courier	Courier
+CharacterName.Helicopter	Helicopter
+CharacterName.Pirate	Pirate
+CharacterName.BulkyPirate	Bulky Pirate
+CharacterName.PsychoPirate	Psycho Pirate
+CharacterName.Warrior	Warrior
+CharacterName.BulkyWarrior	Bulky Warrior
+CharacterName.Wesley	Wesley
+CharacterName.EarthSmasher	Earth Smasher
+CharacterName.Smoke	Large Soda
+CharacterName.Bunny	Death Bunny
+CharacterName.PoliceMan	Corrupt Bastard
+CharacterName.Chef	Chef Favreau
+CharacterName.GameDev	Game Dev
+CharacterName.GameExec	Game Exec
+CharacterName.SWAT	SWAT
+CharacterName.PillowMan	Pillowman
+CharacterName.Crazy	Crazy
+CharacterName.Faceless	Faceless
+CharacterName.Joker	Tickles the Clown
+CharacterName.Possesed	Possesed
+CharacterName.BrotherHood	Brother Hood
+CharacterName.BulkyBrotherHood	Bulky Hood
+CharacterName.FatherHood	Father Hood
+CharacterName.Russian	Russian
+CharacterName.ArmoredRussian	Militant Russian
+CharacterName.DisguisedRussian	Disguised Russian
+CharacterName.ConstructionWorker	Construction Worker
+CharacterName.BulkyConstructionWorker	Bulky Construction Worker
+CharacterName.TylerDurdin	Kyler Turden
+CharacterName.Assassin	The Assassin
+CharacterName.Jacket	BoJacket
+CharacterName.SOH	Son of Hedonism
+CharacterName.DaddyHedonism	Daddy Hedonism
+CharacterName.RussianMobster	Russian Mobster
+CharacterName.MikHailTheSnail	Mikhail The Snail
+CharacterName.Alexei	Alexei
+CharacterName.RussianAgent	Russian Agent
+CharacterName.Messenger	Messenger
+CharacterName.DemoMan	Demo Man
+CharacterName.HeavyBoi	Heavy Boi
+CharacterName.TheDevout	The Devout
+CharacterName.DeadHead	Deadhead
+CharacterName.FakePriest	Fake Priest
+CharacterName.Scorpion	Scorpion
+CharacterName.ScorpionQueen	Scorpion Queen
+CharacterName.Bouncer	Bouncer
+CharacterName.Raver	Raver
+CharacterName.DrMaker	Doctor Maker
+CharacterName.LeatherBabe	Leather Babe
+CharacterName.BulkyLeatherBabe	Bulky Leather Babe
+CharacterName.UglySwineLing	The Ugly Swine-Ling
+CharacterName.BulkySecurity	Bulky Security
+CharacterName.Firefighter	Firefighter
+CharacterName.MrCleaner	Mr. Cleaner
+CharacterName.Receptionist	Receptionist
+CharacterName.TopMan	Top Man
+CharacterName.BulkyTopMan	Bulky Top Man
+CharacterName.TopNinja	Top Ninja
+CharacterName.SpecialForces	Special Forces
+CharacterName.Loudspeaker	Loudspeaker
+CharacterName.AgentBarn	Agent Barn
+CharacterName.EvilScientist	Evil Scientist
+CharacterName.HelicopterPilot	Helicopter Pilot
+CharacterName.Kingsworthy	Kingsworthy
+CharacterName.KingBot	Kingbot
+CharacterName.ArmoredBot	Armored Bot
+CharacterName.Ben	Ben
+CharacterName.TheButcher	The Butcher
+CharacterName.MysteriousVoice	Mysterious Voice
+CharacterName.Babyface	Babyface
+CharacterName.BenAndTheButcher	Ben & The Butcher
+CharacterName.Gamedevs	Game Devs
+CharacterName.PreorderSkin	Preorder Skin
+CharacterName.DLCSkin	DLC Skin
+Music.Layout.NowPlaying	ĐANG PHÁT
+Enemy.Name.Dummy	Dummy
+Enemy.Name.00	Bozos
+Enemy.Name.01	Bulky Bozos
+Enemy.Name.02	Tone-Dawgs
+Enemy.Name.03	Lil' Tony
+Enemy.Name.04	The Muscle
+Enemy.Name.05	Security
+Enemy.Name.06	Dicers
+Enemy.Name.07	PlagueBearers
+Enemy.Name.08	Bulky PlagueBearers
+Enemy.Name.09	RatBoys
+Enemy.Name.10	The Rat King
+Enemy.Name.11	Smugglies
+Enemy.Name.12	Poindexters
+Enemy.Name.13	Shitty Thieves
+Enemy.Name.14	Sailorman
+Enemy.Name.15	Arlena
+Enemy.Name.16	Couriers
+Enemy.Name.17	Pirates
+Enemy.Name.18	Bulky Pirates
+Enemy.Name.19	Psycho-Pirates
+Enemy.Name.20	The Warriors
+Enemy.Name.21	The Bulky Warriors
+Enemy.Name.22	Earth Smashers
+Enemy.Name.23	Bulky Earth Smashers
+Enemy.Name.24	Corrupt Bastards
+Enemy.Name.25	Death Bunnies
+Enemy.Name.26	Chef Favreau
+Enemy.Name.27	Male Game Devs
+Enemy.Name.28	Female Game Devs
+Enemy.Name.29	SWAT
+Enemy.Name.30	Pillowman
+Enemy.Name.31	The Crazies
+Enemy.Name.32	The Possessed
+Enemy.Name.33	Tickles the Clown
+Enemy.Name.34	The Faceless
+Enemy.Name.35	The Brother Hood
+Enemy.Name.36	Bulky Hoods
+Enemy.Name.37	Sacrificial Hoods
+Enemy.Name.38	Father Hood
+Enemy.Name.39	Kyler Turden
+Enemy.Name.40	The Assassin
+Enemy.Name.41	Sons of Hedonism
+Enemy.Name.42	Daddy Hedonism
+Enemy.Name.43	Russians
+Enemy.Name.44	Mikhail The Snail
+Enemy.Name.45	Militant Russians
+Enemy.Name.46	Disguised Russians
+Enemy.Name.47	Construction Workers
+Enemy.Name.48	Bulky Construction Workers
+Enemy.Name.49	The Messenger
+Enemy.Name.50	Heavy Bois
+Enemy.Name.51	The Devout
+Enemy.Name.52	Deadheads
+Enemy.Name.53	Berserk Deadheads
+Enemy.Name.54	The Scorpions
+Enemy.Name.55	The Scorpion Queen
+Enemy.Name.56	Bouncers
+Enemy.Name.57	Ravers
+Enemy.Name.58	Doctor Maker
+Enemy.Name.59	Leatherbabes
+Enemy.Name.60	Bulky LeatherBabes
+Enemy.Name.61	The Ugly Swine-Ling
+Enemy.Name.62	Firefighters
+Enemy.Name.63	Top Men
+Enemy.Name.64	Bulky Top Men
+Enemy.Name.65	Mr. Cleaner
+Enemy.Name.66	Top Ninjas
+Enemy.Name.67	Special Forces
+Enemy.Name.68	Agent Barn
+Enemy.Name.69	Agent Smithman
+Enemy.Name.70	Agent McCloon
+Enemy.Name.71	Evil Scientists
+Enemy.Name.72	Jeffrey Kingsworthy
+Enemy.Name.73	Kingbots
+Enemy.Name.74	Ultra Kingbot
+Enemy.Name.75	The Butcher
+Enemy.Name.76	Ben
+Enemy.Name.77	HUMANITY'S SAVIOR 3000
+Enemy.Description.00	Miệng bẩn, thái độ tệ và ngu hết chỗ nói. Lũ Bozo này là tầng đáy của đáy, mấy thằng vô danh đầu đường xó chợ, ai ném cho vài đồng là chúng làm theo ý thích bạo lực của kẻ đó. \n\nHiện chúng làm việc cho chính vua Bozo, Lil' Tony.
+Enemy.Description.01	Đôi khi được gọi là 'Roid Boys, mấy tên đầu đất này đúng là loại hay ghen tị. Làm tội phạm quèn vô danh vẫn chưa đủ, chúng dành phần lớn thời gian ở phòng gym nâng tạ, tiêm steroid, và khi mọi cách đều hết tác dụng thì chích Synthol thẳng vào cơ để có dáng vạm vỡ cho bằng được.\n\nHiện đang khoe cơ bắp cho Lil' Tony.
+Enemy.Description.02	Món khoái khẩu của Lil' Tony, những gã to xác này giúp Tony trông tinh tế trước đám đối thủ thành công hơn. Nhưng vài bộ vest rẻ tiền với nơ cổ thì chẳng lừa được ai. Thật ra, bọn này hợp với việc cướp cây ATM hay đánh cắp số thẻ tín dụng ở cột bơm xăng hơn. \n\nNhưng Lil' Tony trả tiền cho chúng, nên Tony bảo mặc gì thì chúng mặc nấy. Dù ngứa ngáy cỡ nào.
+Enemy.Description.03	Mãi mãi ở đáy xã hội, chỉ riêng sự tồn tại của Lil' Tony đã là lời nhắc liên tục về nỗi ô nhục hắn mang lại cho gia tộc tội phạm của mình. Là con trai của Big Tony, cựu tay chân đắc lực của Ông Trùm đã qua đời, Lil' Tony từ bỏ hoài bão nối nghiệp cha từ nhiều năm trước, sau khi thất bại với sự nghiệp rapper kiêm DJ lạc lối. \n\nLil' Tony vẫn bám víu được vào cuộc đời tội phạm tầm thường tột độ của mình chỉ vì Ông Trùm kính trọng ký ức về Big Tony.
+Enemy.Description.04	Một lô đặc biệt. Lũ Muscle là phiên bản của Ông Trùm dành cho đám Bulky Bozo của Tony: toàn cơ bắp, không có ngu ngốc. Chúng không đùa như Bulky Bozo, không có Synthol ở đây. Chỉ có sức mạnh thô, đủ chuẩn quân đội, đủ để chặn đứng mọi thứ. \n\nNhưng đừng đánh giá qua vẻ ngoài. Bọn này không chỉ biết đánh nhau, rảnh rỗi chúng còn mê nướng bánh! Tốt nhất là bánh nướng và bánh donut.
+Enemy.Description.05	Những tay bảo vệ quèn này hưởng lương của Ông Trùm mà không hề hay biết, gồm cựu nhân viên biên phòng, cảnh sát về hưu và diễn viên đang chờ cơ hội đổi đời. \n\nNgày nào cũng chấm công đúng giờ, chúng thèm khát bất cứ lý do nào để rút súng khỏi bao chỉ để cảm thấy mình còn sống.
+Enemy.Description.06	Thuộc nhóm mà Ông Trùm gọi là 'Rogue Elites', Dicer là những sát thủ cầm hai dao, thường được điều đến khi đám thường lệ làm không xong việc, nhưng cũng khi chưa cần đến những tay hạng nặng. \n\nSự thật thú vị: tất cả đều là cựu đầu bếp hibachi, có tài tung tôm bằng dao rồi hứng vào mũ.
+Enemy.Description.07	Dù mới phục vụ Rat King gần đây, đám Plaguebearer đã sống trong cống rãnh bên dưới City of Tomorrow nhiều năm, chỉ vì khinh thường việc phải sống theo khuôn phép xã hội. Chúng không cần hàng rào trắng gì cả, chúng thích sống trong rác rưởi, thích những bức tường độc hại đầy phân và nước tiểu chảy qua mỗi khi tắm. Cần nướng chuột cống à? Bọn này là dân chuyên.\n\nMẹo: Đừng lại gần quá nếu bạn còn quý khứu giác của mình.

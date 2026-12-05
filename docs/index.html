@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drake Trainer — High-Performance Game Trainers & In-Game Overlays</title>
-  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 39 games by Drake.">
+  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 40 games by Drake.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
         </div>
       </div>
       <div class="nav-links">
-        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">39</span>)</a>
-        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">24</span>)</a>
+        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">40</span>)</a>
+        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">25</span>)</a>
         <a href="#tech" class="nav-link" data-i18n="nav_arch">Architecture</a>
         <a href="https://github.com/drak905/Drake-Trainer/releases" target="_blank" class="nav-link" data-i18n="nav_downloads">Downloads</a>
         <a href="https://github.com/drak905/Drake-Trainer" target="_blank" class="btn-github">
@@ -47,7 +47,7 @@
       </div>
       <h1 class="hero-title" data-i18n-html="hero_title">High-Performance Game Trainers<br><span class="gradient-text">Engineered for Perfection</span></h1>
       <p class="hero-subtitle" data-i18n-html="hero_sub">
-        Preserving <span id="hero-count">39</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
+        Preserving <span id="hero-count">40</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
       </p>
 
       <!-- Search Bar -->
@@ -61,7 +61,7 @@
 
       <!-- Filter Chips -->
       <div class="filter-chips">
-        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">39</span>)</button>
+        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">40</span>)</button>
         <button class="chip" data-filter="Unity">Unity</button>
         <button class="chip" data-filter="Unreal" data-i18n="chip_unreal">Unreal Engine</button>
         <button class="chip" data-filter="Java">Java / LWJGL</button>
@@ -71,7 +71,7 @@
         <button class="chip" data-filter="Native" data-i18n="chip_native">Native AOT / C++</button>
         <button class="chip" data-filter="Construct" data-i18n="chip_construct">Construct 3 / CDP</button>
         <button class="chip" data-filter="Cheat Engine">Cheat Engine</button>
-        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">24</span>)</button>
+        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">25</span>)</button>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title" data-i18n="trans_title">Preserved Vietnamese Localization Packs</h2>
-        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">24</span> complete localization patches built alongside the reverse engineering suite</p>
+        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">25</span> complete localization patches built alongside the reverse engineering suite</p>
       </div>
     </div>
 
@@ -309,6 +309,16 @@
         <h4>Berserk Boy</h4>
         <p data-i18n="tr_berserkboy">Puts Tiếng Việt in the place of the game's Simplified Chinese language: the game has no free language slot and its language list is built into the exe, so while the pack is installed Simplified Chinese is not available. Uninstall.bat brings it back (hash-checked; tested in a sandbox). About 1,450 game texts are translated (menus, options, shop, tutorials, dialogue, credits). New Vietnamese fonts are baked into the game's font pictures (Noto Sans, Saira Semi Condensed and Chakra Petch, SIL OFL 1.1, licences in the pack). The exe is not changed. Four files change: data.win (a small xdelta patch of the font tables and texture entries; the file is about 1 GB), loc_all.csv and two font textures. The installer only accepts GOG build 1.0.6 and checks every file by SHA-256. How to turn it on: on the first-start language screen, press Left twice from English and then Enter. Later: Options &gt; LANGUAGE, press Enter, press Left once from Italiano, then Enter. The choice is saved. The game works without GOG Galaxy. Seen in the game (scratch copy): the language screen, title menu, options, data menu, the intro cutscene and several stage intros, the skip dialog, the pause menu and tone marks. NOT seen: the level-select screen (its font object was moved inside data.win), the shop, tutorial pop-ups, bosses and boss dialogue, hub NPC lines, credits, the key-rebind menu. A narrow box (for example shop text) may still cut a word. GOG Verify / Repair or a game update restores the originals: run Install.bat again. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer, in any install order.</p>
         <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/BerserkBoy-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
+      </div>
+
+      <div class="trans-card">
+        <div class="trans-header">
+          <span class="trans-badge">Unity IL2CPP</span>
+          <span class="trans-ver">v1.0.0</span>
+        </div>
+        <h4>Midnight Fight Express</h4>
+        <p data-i18n="tr_midnightfightexpress">Adds Tiếng Việt as an extra language: the 10th entry, after Portuguese (Brazil). No game file is changed and no language is removed. The pack is one winmm.dll proxy (5 hooks on the game's LocalizationManager) and one text file, MFEVietnamese\strings_vi.tsv, with 3,189 keys (3,103 translated; 77 texts that are empty in English stay empty). A missing key falls back to the English text. Character and brand names stay in English. Supported build: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). On any other build the DLL stays inert and the installer stops. How to turn it on: start the game, open Settings &gt; Language (it shows English) and press Left once to reach Tiếng Việt. The pack was installed in the real game folder and started once: all 5 hooks worked, the main menu and the language list were seen in Vietnamese with correct tone marks and no empty boxes. Seen in a scratch copy of the game: main menu, settings, the new-game popup, the difficulty screen, dialogue (bold and colour tags work, speaker names stay English), the hideout hint and the pause menu. NOT seen: the combat HUD, the skills screens, the level summary, credits, most of the 3,189 strings, long strings in the hideout and skills panels, and the game's start after the pack is removed while Vietnamese is saved. Switch the game back to English (Settings &gt; Language) before you uninstall, because the game stores the language choice. Works together with the trainer, in any install order. The translation is machine-assisted and has not been read by a native speaker.</p>
+        <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/MidnightFightExpress-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
       </div>
 
       <div class="trans-card">

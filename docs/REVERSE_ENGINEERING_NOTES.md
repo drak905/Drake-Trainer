@@ -11,6 +11,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero, Moonlighter | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity 6 IL2CPP (DX11)** | Down in Bermuda | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui, UnityPy |
+| **Unity 2020.3 IL2CPP (D3D11)** | Midnight Fight Express | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
 | **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
 | **Unreal Engine 5** | Mark of the Deep | **UE4SS v4.0.0 Mod Loader** (`dwmapi.dll`) + Custom Lua mod; Vietnamese via override pak | UE4SS, Lua, repak, Unreal Engine 5 Reflection |
@@ -165,6 +166,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The game has no items and no map, so the matching features became lives / energy / berserk (F7) and unlock worlds (F8, experimental, effect unproven). The game's debug menu is never called.
   - The Vietnamese pack replaces the Simplified Chinese slot (the language list is built into the exe): the `SIMPLIFIED_CHINESE` column of `loc_all.csv` holds Vietnamese, 15 `CH_*` bitmap fonts are re-baked (238 glyphs each, SIL OFL fonts) into the font textures, and `data.win` changes only in the FONT chunk, 15 TPAG entries and 2 TXTR size fields (an xdelta from the vanilla file, round trip checked by hash). The game wraps this slot by character, so 442 long strings carry explicit `\n` at word edges. `CH_russo_one_48` had room for only 23 glyphs, so its font object was moved into the unused tail of `CH_russo_one_32`; the level-select screen that uses it was not seen.
   - The two packs touch different files and were tested in both install orders; both end at the vanilla hashes after uninstall.
+
+### 2.19 Unity 2020.3 IL2CPP Named Hooks & LocalizationManager Language Entry (Midnight Fight Express)
+* **Target Game**: *Midnight Fight Express* (GOG build 1.021, Unity 2020.3.32f1, IL2CPP x64, D3D11, `GameAssembly.dll` SHA-256 `680D78DD...E9C2`). The game starts with GOG Galaxy running; starting it without Galaxy was not tested.
+* **Mechanism**:
+  - The trainer is a `version.dll` proxy with MinHook and Dear ImGui. It finds il2cpp classes and methods by name through the il2cpp C API, never by offset, and hooks 8 methods. The per-frame tick is a detour of `RewiredInputController.Update`. The overlay detours `IDXGISwapChain::Present`, whose address comes from a throw-away D3D11 device. It edits no game file.
+  - The Vietnamese pack is a `winmm.dll` proxy with MinHook, 5 hooks on `LocalizationManager` by fixed RVA with a 16-byte prologue check. It adds "Vietnamese" to `AllLanguagesNames`, makes `Localize` return the text of `MFEVietnamese\strings_vi.tsv` (3,189 keys) and falls back to English for a missing key. On another `GameAssembly.dll` hash the DLL stays inert and the installer stops.
+  - The two packs use different files (`version.dll` + `MFETrainer\` and `winmm.dll` + `MFEVietnamese\`). They were tested in both install orders on a fake folder and loaded together in one real start (8 of 8 and 5 of 5 hooks). A foreign `version.dll` or `winmm.dll` is kept as `.orig` and restored on uninstall.
+  - Not proven: F6 (show items; the game's `FindAllFocusElements` throws outside Focus mode), F8, one-hit kill, and god mode against real hits.
 
 ---
 
