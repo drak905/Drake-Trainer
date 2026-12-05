@@ -112,7 +112,7 @@
       web_h: '🌐 Tìm game bất kỳ trên web',
       web_p: 'Nhập tên game để tìm trên Google, Steam Store, PCGamingWiki hoặc yêu cầu trainer riêng:',
       web_ph: 'ví dụ: Hollow Knight, Elden Ring, Blasphemous...',
-      footer_desc: 'Bộ lưu giữ trainer game tuyển chọn • Mã nguồn mở (MIT)',
+      footer_desc: 'Bộ lưu giữ trainer game tuyển chọn • Mã nguồn mở (AGPL-3.0)',
       footer_repo: 'Kho mã GitHub',
       footer_releases: 'Bản phát hành & tải xuống',
       footer_docs: 'Tài liệu dịch ngược',
