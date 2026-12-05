@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drake Trainer — High-Performance Game Trainers & In-Game Overlays</title>
-  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 37 games by Drake.">
+  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 38 games by Drake.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
         </div>
       </div>
       <div class="nav-links">
-        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">37</span>)</a>
-        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">22</span>)</a>
+        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">38</span>)</a>
+        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">23</span>)</a>
         <a href="#tech" class="nav-link" data-i18n="nav_arch">Architecture</a>
         <a href="https://github.com/drak905/Drake-Trainer/releases" target="_blank" class="nav-link" data-i18n="nav_downloads">Downloads</a>
         <a href="https://github.com/drak905/Drake-Trainer" target="_blank" class="btn-github">
@@ -47,7 +47,7 @@
       </div>
       <h1 class="hero-title" data-i18n-html="hero_title">High-Performance Game Trainers<br><span class="gradient-text">Engineered for Perfection</span></h1>
       <p class="hero-subtitle" data-i18n-html="hero_sub">
-        Preserving <span id="hero-count">37</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
+        Preserving <span id="hero-count">38</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
       </p>
 
       <!-- Search Bar -->
@@ -61,7 +61,7 @@
 
       <!-- Filter Chips -->
       <div class="filter-chips">
-        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">37</span>)</button>
+        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">38</span>)</button>
         <button class="chip" data-filter="Unity">Unity</button>
         <button class="chip" data-filter="Unreal" data-i18n="chip_unreal">Unreal Engine</button>
         <button class="chip" data-filter="Java">Java / LWJGL</button>
@@ -71,7 +71,7 @@
         <button class="chip" data-filter="Native" data-i18n="chip_native">Native AOT / C++</button>
         <button class="chip" data-filter="Construct" data-i18n="chip_construct">Construct 3 / CDP</button>
         <button class="chip" data-filter="Cheat Engine">Cheat Engine</button>
-        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">22</span>)</button>
+        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">23</span>)</button>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title" data-i18n="trans_title">Preserved Vietnamese Localization Packs</h2>
-        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">22</span> complete localization patches built alongside the reverse engineering suite</p>
+        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">23</span> complete localization patches built alongside the reverse engineering suite</p>
       </div>
     </div>
 
@@ -289,6 +289,16 @@
         <h4>Wonder Boy: The Dragon's Trap</h4>
         <p data-i18n="tr_wbdt">Replaces the game's Swedish language file with a Vietnamese translation of 514 strings (menus, dialogue, items, passwords), plus two Dragon Viet Sans fonts with the missing Vietnamese letters. Pick tiếng việt in Options → Language. wb.exe is not edited.</p>
         <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/WonderBoyDT-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
+      </div>
+
+      <div class="trans-card">
+        <div class="trans-header">
+          <span class="trans-badge">Unity Mono</span>
+          <span class="trans-ver">v1.0.0</span>
+        </div>
+        <h4>Moonlighter</h4>
+        <p data-i18n="tr_moonlighter">Adds Tiếng Việt as the 14th language of the game, the last entry in Options &gt; Game &gt; Language. About 3,370 game texts are translated (menus, options, tutorial, items, recipes, bestiary, quests, townspeople, notes, endings, and the Wanderer DLC and mobile texts); the two credits texts and any text without a translation stay English. The game's own pixel font Fairfax is used (it has every Vietnamese letter), so the look stays like the original, and the pack ships no font. No game file is edited: a BepInEx 5 plugin adds the language in memory and reads vi.tsv next to it. The installer only accepts GOG build 1.14.37.14, and Uninstall.bat sets the saved language back to English after a hash-checked backup of options.ini. Seen in the game (dev copy): the language list with Vietnamese, the main menu after a restart, tone marks, intro captions, the loading screen, the first dungeon room and HUD, Options (Game, Graphics, Sound, Controls), a town house and the inventory. NOT seen: shops and price tags, quests and the town board, the bestiary, Pete's notes, Zenon's stories, townspeople dialogue, merchant upgrades, recipes and enchanting, the ending and credits, the pause menu, game-over, and the DLC and mobile texts. 39 texts are longer than the game's length hint, and text drawn inside pictures (logo, signs) stays English. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer (they share one BepInEx loader), in any install order.</p>
+        <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/Moonlighter-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
       </div>
 
       <div class="trans-card">

@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero, Moonlighter | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity 6 IL2CPP (DX11)** | Down in Bermuda | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui, UnityPy |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
@@ -148,6 +148,14 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - Vietnamese: a `winmm.dll` proxy hooks `TextDatabase.GetText(category, id)` and answers from `strings_vi.tsv` (400 entries; ids are unique only per category). The language slot is Français (Canada) (PlatformLanguage 55). While Vietnamese is active, `Text.set_text` swaps Futura-PT-Medium (96 Vietnamese letters missing) for the game's own NotoSansCJK-Regular.
   - The two packs use different proxy files (`version.dll` and `winmm.dll`), so they install and uninstall in any order.
   - Epic cloud saves sync `epic\cloud\*.sav`, so restoring local save files does not undo uploaded progress; the game's own `AppDelegate.ResetGame` does.
+
+### 2.17 Unity 2019 Mono, I2 Localization Column & Game-Own God Mode (Moonlighter)
+* **Target Game**: *Moonlighter* (GOG build 1.14.37.14, Unity `2019.2.7f2` Mono x64). The installers check `Moonlighter.exe` and `Assembly-CSharp.dll` by SHA-256 and refuse any other build. The game starts without GOG Galaxy.
+* **Mechanism**:
+  - Stock BepInEx 5.4.23.3 x64 loads a plugin with no override and no unstripped libraries; no game file is edited. Plugins are built with `csc.exe` (C# 5) against the game's own Managed libraries.
+  - The trainer (`MoonlighterTrainer.dll`) uses 5 Harmony patches. God mode calls the game's own `SetGodMode` / `SetNormalMode` (invincible, flying layer; `GodModeStyle = block` is a damage-block prefix instead). Unlimited gold skips a negative `addGold`, the one spend entry that 19 game sites use. The game has no jump, so F4 keeps the roll ready and skips the fall call. Automap calls the game's own `MinimapPanel.Reveal`. F10 calls `TeleportToFloorEnd` only when the floor has an exit or a boss door, because the game's method leaves the room before it checks.
+  - The Vietnamese plugin (`MoonlighterVietnamese.dll`) adds a `LanguageData` (`vi`) and one column to every I2 `TermData` through a Harmony postfix on `LocalizationManager.AddSource`, filled from `vi.tsv` (3,373 terms; missing terms fall back to English). Vietnamese uses the game's own Fairfax font through prefixes on `FontSizeManager.Awake` and `FontSizeLocalize.Awake`. The language is saved in `options.ini`; uninstall resets it to English after a hash-checked backup.
+  - Both packs share one BepInEx core through install manifests (`Moonlighter_core_manifest.txt`): it is installed only when missing and removed only with the last plugin. Both packs passed the sandbox install and uninstall tests in both orders.
 
 ---
 

@@ -1,0 +1,23 @@
+# Translate Moonlighter text, English -> Vietnamese
+
+You get ONE chunk `E:\002.Github\043.ReverseEngine\moonlighter-vi\work\chunks\cNN.json` (NN is in your task).
+It is a JSON list of `{"id": <int>, "key": "<I2 term of first use>", "en": "<English text>", "max": <int, 0 = no hint>}`.
+Write `E:\002.Github\043.ReverseEngine\moonlighter-vi\work\out\cNN.json`: ONE JSON object `{"<id>": "<Vietnamese text>", ...}` with EVERY id of the chunk (ids as strings). Valid UTF-8 JSON (escape `"` and backslashes). Use the file write tool, not shell redirection.
+Then run `python E:\002.Github\043.ReverseEngine\moonlighter-vi\tools\check_chunk.py NN` and fix every reported problem until it prints OK. `WARN ... length` lines are not errors, but shorten those texts when you can without losing meaning (the `max` hint is the longest page or text the game's box was made for; Vietnamese is longer than English, so aim for at most the max, and never more than about 1.3 x max).
+Report ONE line: chunk, count, OK, number of WARN lines. Do not edit any other file. Do not start the game.
+
+## Game
+Moonlighter: a shopkeeper (Will) runs the shop "Moonlighter" in the town of Rynoka by day and explores dungeons (Golem, Forest, Desert, Tech, Wanderer) at night to bring loot back and sell it. Tone: warm, light, a little funny; short natural lines. NPC dialogue pages are separated by `(n)`. Items have a NAME and a short quirky DESCRIPTION. Quests are request notes from townspeople ("Could you bring me ..."). Vietnamese players: use plain modern Vietnamese. The player/Will is "bạn" in UI text; NPCs speak in a voice that fits (old men "ta/cháu", shy girls "mình/bạn", etc.), keep it simple.
+Vietnamese has no grammatical gender: QUEST ..._MALE_ / _FEMALE_ texts are the same English apart from the speaker, so translate each as written.
+
+## Hard rules (the checker enforces these)
+1. Keep every markup token EXACTLY as written, same count: `(n)` page breaks; `[i]` and `[d]` highlight markers (they come in pairs around a word, e.g. `[i]Witch[i]`, `[d]The Dungeons[d]`, translate the word between them, keep both markers); `<i>` `</i>` `<size=20>` `</size>`; every `{[PARAM]}` such as `{[ITEM_NAME]}`, `{[ITEMS_NUM]}`, `{[DAYS_REMAINING]}`, `{[ENEMY_NAME]}`, `{[ENEMY_NOTES_NUM]}`, `{[HPPotionI]}`, `{[FLOOR_NUMBER]}` (never translate or change anything inside the braces, but the position in the sentence may change); a literal backslash-n (`\n`, two characters) where the English has it.
+2. No real newline or tab characters inside a text. Keep leading and trailing spaces exactly as in English.
+3. Keep numbers, `+1`, `%`, symbols, key names ("A", "Tab"), and the DON'T-translate names below.
+4. Use correct Vietnamese diacritics, Unicode NFC (precomposed characters).
+5. UI labels in ALL CAPS stay ALL CAPS. Short labels (buttons, menus) must stay short: pick the shortest natural word.
+6. Make a text a little shorter instead of longer when you can ("Hold to open shop" -> "Giữ để mở tiệm").
+
+## Names and glossary (keep consistent)
+Keep in English (proper names): Moonlighter, Rynoka, Will, Zenon, Tomo, Crazy Pete / Pete, Eris, Andrei, Edward, Julien, Redmond, Masa, Maury, Alan, Vulcan, Mavu, Golem names (Golem King, Tangle ...), enemy/boss names unless a short Vietnamese name reads clearly better, item and weapon NAMES (e.g. "Pirate Bow II" stays; you may translate common words inside a name like "Sword"=Kiếm, "Spear"=Giáo, "Bow"=Cung, "Gloves"=Găng, "Boots"=Giày, "Helmet"=Mũ, "Armor"=Giáp when it reads naturally, otherwise keep the whole name English). Descriptions and quotes are translated.
+Words: shop = cửa hàng (short: tiệm); town = thị trấn; dungeon(s) = hầm ngục; Golem Dungeon = Hầm ngục Golem; Forest/Desert/Tech/Wanderer Dungeon = Hầm ngục Rừng/Sa mạc/Công nghệ/Lữ khách; Pendant = Mề đay (the magic pendant that takes Will home); Merchant = thương nhân; potion = thuốc; witch = phù thủy; enchantment = phù phép; blacksmith = thợ rèn; banker = chủ ngân hàng; hawker = người bán rong; Town Board = Bảng tin thị trấn; wishlist = danh sách ước; customer = khách; thief = trộm; gold = vàng; price = giá; popularity = độ nổi tiếng; sale box = hộp bán; cash register = máy tính tiền; chest = rương; inventory = túi đồ; backpack = ba lô; loot = chiến lợi phẩm; roll = lăn; attack = tấn công; armor = giáp; health = máu; floor = tầng; room = phòng; boss = trùm; curse(d) = lời nguyền / bị nguyền; recipe = công thức; craft = chế tạo; quest = nhiệm vụ; notes = ghi chép; day = ngày; Options = Tùy chọn; Continue = Tiếp tục; New Game = Trò chơi mới; Exit = Thoát; Back = Quay lại; Yes/No = Có/Không; Accept = Nhận; Sell = Bán; Buy = Mua; Use = Dùng; Open = Mở; Close = Đóng; Talk = Nói chuyện; Examine = Xem; Hold to ... = Giữ để ...
