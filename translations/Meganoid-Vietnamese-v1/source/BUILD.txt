@@ -1,0 +1,5 @@
+Build (JDK 17+): extract uipcfont.png from Meganoid.jar -> python tools/build_font.py uipcfont_orig.png uipcfont.png;
+javac --release 17 -cp Meganoid.jar -d classes GUI.java ViText.java; python tools/make_jar.py strings_vi.tsv MeganoidVI.jar
+(make_jar.py expects build/classes and build/uipcfont.png next to the vi folder; adjust the paths.)
+GUI.java is the CFR decompile of com.orangepixel.utils.GUI from Meganoid.jar 2.2.3 with the Vietnamese changes;
+one CFR mistake (a skipped "CharValue -= 65" for fonts 2/3) is corrected in it.

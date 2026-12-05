@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 40 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 41 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">40</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">41</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">25</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">26</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -92,6 +92,7 @@
       tr_moonlighter: 'Thêm Tiếng Việt làm ngôn ngữ thứ 14 của game, là mục cuối trong Options > Game > Language. Khoảng 3.370 đoạn chữ của game được dịch (menu, tùy chọn, hướng dẫn, vật phẩm, công thức, bestiary, nhiệm vụ, người dân thị trấn, ghi chú, kết thúc, và chữ của DLC Wanderer và bản mobile); hai đoạn credits và mọi đoạn chưa có bản dịch vẫn là tiếng Anh. Font pixel Fairfax có sẵn của game được dùng (nó có đủ chữ cái tiếng Việt), nên giao diện vẫn giống bản gốc, và gói không kèm font nào. Không sửa file game nào: một plugin BepInEx 5 thêm ngôn ngữ vào bộ nhớ và đọc vi.tsv nằm cạnh nó. Trình cài chỉ nhận bản GOG 1.14.37.14, và Uninstall.bat đặt lại ngôn ngữ đã lưu về English sau khi sao lưu options.ini có kiểm tra hash. Đã thấy trong game (bản sao dev): danh sách ngôn ngữ có Tiếng Việt, menu chính sau khi khởi động lại, dấu thanh, chữ intro, màn hình tải, phòng hầm ngục đầu tiên và HUD, Options (Game, Graphics, Sound, Controls), một căn nhà trong thị trấn và túi đồ. CHƯA thấy: cửa hàng và bảng giá, nhiệm vụ và bảng thị trấn, bestiary, ghi chú của Pete, truyện của Zenon, hội thoại của người dân, nâng cấp thương nhân, công thức và phù phép, kết thúc và credits, menu tạm dừng, game-over, và chữ của DLC và bản mobile. 39 đoạn dài hơn gợi ý độ dài của game, và chữ vẽ trong hình (logo, biển hiệu) vẫn là tiếng Anh. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer (cùng một bộ nạp BepInEx), cài theo thứ tự nào cũng được.',
       tr_berserkboy: 'Đặt Tiếng Việt vào chỗ của ngôn ngữ Tiếng Trung giản thể: game không có chỗ trống cho ngôn ngữ mới và danh sách ngôn ngữ nằm trong file exe, nên khi cài gói này sẽ không còn Tiếng Trung giản thể. Uninstall.bat đem nó trở lại (có kiểm tra hash; đã thử trong sandbox). Khoảng 1.450 đoạn chữ của game được dịch (menu, tùy chọn, cửa hàng, hướng dẫn, hội thoại, credit). Font tiếng Việt mới được nhúng vào ảnh font của game (Noto Sans, Saira Semi Condensed và Chakra Petch, SIL OFL 1.1, giấy phép nằm trong gói). File exe không bị đổi. Bốn file thay đổi: data.win (một bản vá xdelta nhỏ cho bảng font và mục texture; file nặng khoảng 1 GB), loc_all.csv và hai texture font. Trình cài chỉ nhận bản GOG 1.0.6 và kiểm tra từng file bằng SHA-256. Cách bật: ở màn hình chọn ngôn ngữ lần đầu, từ English bấm Left hai lần rồi Enter. Sau đó: Options > LANGUAGE, bấm Enter, bấm Left một lần từ Italiano, rồi Enter. Lựa chọn được lưu lại. Game chạy được mà không cần GOG Galaxy. Đã thấy trong game (bản sao thử): màn hình ngôn ngữ, menu chính, tùy chọn, menu dữ liệu, cảnh phim mở đầu và vài đoạn mở màn, hộp thoại bỏ qua cảnh phim, menu tạm dừng và dấu thanh. CHƯA thấy: màn hình chọn màn chơi (font của nó được dời chỗ trong data.win), cửa hàng, bảng hướng dẫn, boss và hội thoại boss, lời NPC ở khu trung tâm, credits, menu gán phím. Khung hẹp (ví dụ chữ cửa hàng) vẫn có thể cắt một từ. Verify / Repair của GOG hoặc bản cập nhật game sẽ khôi phục file gốc: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer, cài theo thứ tự nào cũng được.',
       tr_midnightfightexpress: 'Thêm Tiếng Việt làm ngôn ngữ phụ: mục thứ 10, sau Portuguese (Brazil). Không sửa file game nào và không xóa ngôn ngữ nào. Gói gồm một winmm.dll proxy (5 hook vào LocalizationManager của game) và một tệp văn bản MFEVietnamese\strings_vi.tsv với 3.189 khóa (3.103 khóa đã dịch; 77 chuỗi trống trong bản tiếng Anh vẫn để trống). Khóa nào thiếu thì dùng lại bản tiếng Anh. Tên nhân vật và thương hiệu giữ nguyên tiếng Anh. Bản hỗ trợ: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). Với bản khác, DLL không làm gì và trình cài dừng lại. Cách bật: mở game, vào Settings > Language (đang là English) rồi bấm Left một lần để tới Tiếng Việt. Gói đã được cài vào thư mục game thật và mở game một lần: cả 5 hook chạy, menu chính và danh sách ngôn ngữ hiện bằng tiếng Việt, dấu thanh đúng và không có ô trống. Đã thấy trong một bản sao thử của game: menu chính, cài đặt, hộp thoại game mới, màn chọn độ khó, hội thoại (thẻ chữ đậm và màu hoạt động, tên người nói vẫn là tiếng Anh), gợi ý ở hideout và menu tạm dừng. CHƯA thấy: HUD khi chiến đấu, các màn kỹ năng, bảng tổng kết màn chơi, credits, phần lớn trong 3.189 chuỗi, chuỗi dài trong bảng hideout và kỹ năng, và việc mở game sau khi gỡ gói trong lúc đang lưu tiếng Việt. Hãy chuyển game về English (Settings > Language) trước khi gỡ, vì game lưu lựa chọn ngôn ngữ. Dùng chung được với trainer, cài theo thứ tự nào cũng được. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
+      tr_meganoid: 'Chữ tiếng Việt cho Meganoid 2017 (GOG v2.2.3). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, MeganoidVI.jar, đặt ở đầu classPath trong app\Meganoid.json; Meganoid.exe, Meganoid.jar và runtime\ không bị sửa và mainClass giữ nguyên. Phông pixel của game không có chữ có dấu, nên gói thêm 67 chữ hoa tiếng Việt (A, E, I, O, U, Y đủ dấu và Đ) được tạo bằng script từ chính các ký tự của game. Game chỉ vẽ chữ hoa. Bảng dịch: 372 chuỗi và 14 quy tắc ký tự đại diện, khoảng 2.640 từ tiếng Anh; chuỗi nào thiếu thì hiện tiếng Anh. Đã thấy trong game: dòng nhắc ở màn hình chính, tùy chọn, thống kê, cài đặt, cài phím, vài dòng đầu của credits, hội thoại mở đầu, gợi ý trong game, trang nhặt vật phẩm, danh sách cơ sở dữ liệu và một trang vật phẩm, màn hình kết thúc, và F11 sang tiếng Anh rồi về lại. Trong thư mục game thật có cài trainer, màn hình chính tiếng Việt và menu F9 của trainer đều hiện trong cùng một game. CHƯA thấy: lời nhắc ở cửa hàng và máy nhân bản, trạm hack, văn bản chuyển thế giới, cài tay cầm, bảng điểm cao, nạp game, và các trang cơ sở dữ liệu thực thể và thế giới (đã dịch và chỉ kiểm tra bằng script). Chữ nằm trong hình (logo, biển HACK, hình màn chơi) và menu trainer vẫn là tiếng Anh. Dòng có dấu cao hơn 1 đến 2 pixel nên vài đoạn dài có thể xuống thêm một dòng. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi). Chỉ bản GOG v2.2.3 (Meganoid.jar SHA-256 84D888AB...C75738). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả app\Meganoid.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -5280,6 +5281,143 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/MidnightFightExpress-Vietnamese-v1.zip",
           "summary": "Adds Tiếng Việt as an extra language: the 10th entry, after Portuguese (Brazil). No game file is changed and no language is removed. The pack is one winmm.dll proxy (5 hooks on the game's LocalizationManager) and one text file, MFEVietnamese\\strings_vi.tsv, with 3,189 keys (3,103 translated; 77 texts that are empty in English stay empty). A missing key falls back to the English text. Character and brand names stay in English. Supported build: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). On any other build the DLL stays inert and the installer stops. How to turn it on: start the game, open Settings > Language (it shows English) and press Left once to reach Tiếng Việt. The pack was installed in the real game folder and started once: all 5 hooks worked, the main menu and the language list were seen in Vietnamese with correct tone marks and no empty boxes. Seen in a scratch copy of the game: main menu, settings, the new-game popup, the difficulty screen, dialogue (bold and colour tags work, speaker names stay English), the hideout hint and the pause menu. NOT seen: the combat HUD, the skills screens, the level summary, credits, most of the 3,189 strings, long strings in the hideout and skills panels, and the game's start after the pack is removed while Vietnamese is saved. Switch the game back to English (Settings > Language) before you uninstall, because the game stores the language choice. Works together with the trainer, in any install order. The translation is machine-assisted and has not been read by a native speaker.",
           "summary_vi": "Thêm Tiếng Việt làm ngôn ngữ phụ: mục thứ 10, sau Portuguese (Brazil). Không sửa file game nào và không xóa ngôn ngữ nào. Gói gồm một winmm.dll proxy (5 hook vào LocalizationManager của game) và một tệp văn bản MFEVietnamese\\strings_vi.tsv với 3.189 khóa (3.103 khóa đã dịch; 77 chuỗi trống trong bản tiếng Anh vẫn để trống). Khóa nào thiếu thì dùng lại bản tiếng Anh. Tên nhân vật và thương hiệu giữ nguyên tiếng Anh. Bản hỗ trợ: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). Với bản khác, DLL không làm gì và trình cài dừng lại. Cách bật: mở game, vào Settings > Language (đang là English) rồi bấm Left một lần để tới Tiếng Việt. Gói đã được cài vào thư mục game thật và mở game một lần: cả 5 hook chạy, menu chính và danh sách ngôn ngữ hiện bằng tiếng Việt, dấu thanh đúng và không có ô trống. Đã thấy trong một bản sao thử của game: menu chính, cài đặt, hộp thoại game mới, màn chọn độ khó, hội thoại (thẻ chữ đậm và màu hoạt động, tên người nói vẫn là tiếng Anh), gợi ý ở hideout và menu tạm dừng. CHƯA thấy: HUD khi chiến đấu, các màn kỹ năng, bảng tổng kết màn chơi, credits, phần lớn trong 3.189 chuỗi, chuỗi dài trong bảng hideout và kỹ năng, và việc mở game sau khi gỡ gói trong lúc đang lưu tiếng Việt. Hãy chuyển game về English (Settings > Language) trước khi gỡ, vì game lưu lựa chọn ngôn ngữ. Dùng chung được với trainer, cài theo thứ tự nào cũng được. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+        }
+      },
+      {
+        "id": "meganoid",
+        "title": "Meganoid",
+        "version": "v1.0.0",
+        "engine": "Java 17 / libGDX (packr launcher, GOG v2.2.3)",
+        "injection": "Second jar + wrapper main class (app\\Meganoid.json) with listener swap by reflection",
+        "thumbnail": "assets/thumbnails/meganoid.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Meganoid-Trainer-v1.zip",
+        "repoFolder": "trainers/41.Meganoid",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Action",
+          "Platformer",
+          "Java / libGDX",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable in-game trainer for Meganoid 2017 (GOG build v2.2.3; Java 17 bundled runtime, libGDX, packr launcher). The bundled runtime has no java.instrument module, so no -javaagent is possible: the trainer is a second jar (MeganoidTrainer.jar) plus a wrapper main class (drake.meganoid.Boot) set in app\\Meganoid.json. Meganoid.exe, Meganoid.jar and runtime\\ are not changed. Press F9 for the menu, with one key per feature (F1 to F8, F12). F11 is left to the Vietnamese pack. The game has no map, so F7 (show hidden items, lights on) is the nearest match to show all items on the map. Cheated values (lives, diamonds, items) are written into the run save when the game saves. If Steam is running and logged in while you play, cheating could unlock Steam achievements. A GOG Galaxy repair or update restores app\\Meganoid.json, so run Install.bat again. Tried with real key presses in a real game start: the menu, god mode (forced hit only), +100 diamonds, unlimited diamonds, unlimited items, full heal and the log; unlimited jump and speed x2 on a scratch copy. Works with the Vietnamese pack in either install order (17 of 17 installer checks on a fake folder; one real start with both loaded).",
+        "description_vi": "Trainer chạy ngay trong game cho Meganoid 2017 (bản GOG v2.2.3; runtime Java 17 đi kèm, libGDX, launcher packr). Runtime đi kèm không có module java.instrument nên không dùng được -javaagent: trainer là một file jar thứ hai (MeganoidTrainer.jar) cùng một class main bọc ngoài (drake.meganoid.Boot) đặt trong app\\Meganoid.json. Meganoid.exe, Meganoid.jar và runtime\\ không bị sửa. Nhấn F9 để mở menu, mỗi tính năng một phím (F1 đến F8, F12). F11 dành cho gói Việt hóa. Game không có bản đồ nên F7 (hiện vật phẩm ẩn, bật đèn) là chức năng gần nhất với hiện mọi vật phẩm trên bản đồ. Giá trị đã gian lận (mạng, kim cương, vật phẩm) được ghi vào save của lượt chơi khi game lưu. Nếu Steam đang chạy và đăng nhập khi bạn chơi, gian lận có thể mở thành tựu Steam. GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả app\\Meganoid.json về bản gốc, hãy chạy lại Install.bat. Đã thử bằng phím thật trong lần mở game thật: menu, bất tử (chỉ đòn đánh ép buộc), +100 kim cương, kim cương vô hạn, vật phẩm vô hạn, hồi đầy máu và log; nhảy vô hạn và tốc độ x2 trên bản sao thử. Dùng chung được với gói Việt hóa theo cả hai thứ tự cài (17 trên 17 kiểm tra của trình cài trên thư mục giả; một lần mở game thật có nạp cả hai).",
+        "features": [
+          "In-game menu (F9)",
+          "God Mode (F1)",
+          "Add 100 diamonds (F2)",
+          "Unlimited diamonds (F3)",
+          "Unlimited jump (F4)",
+          "Unlimited items (F5)",
+          "2x Move Speed (F6, player only)",
+          "Show hidden items and lights on (F7, no map in this game)",
+          "Full heal (F8)",
+          "Diagnostics log (F12)"
+        ],
+        "features_vi": [
+          "Menu trong game (F9)",
+          "Bất tử (F1)",
+          "Thêm 100 kim cương (F2)",
+          "Kim cương vô hạn (F3)",
+          "Nhảy vô hạn (F4)",
+          "Vật phẩm vô hạn (F5)",
+          "Tốc độ di chuyển x2 (F6, chỉ người chơi)",
+          "Hiện vật phẩm ẩn và bật đèn (F7, game không có bản đồ)",
+          "Hồi đầy máu (F8)",
+          "Log chẩn đoán (F12)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F9",
+            "effect": "Show / hide the trainer menu. Seen: the menu draws over the game (scratch copy and the real folder). The menu auto-hides after 12 s unless F9 was pressed. The menu text is English only.",
+            "effect_vi": "Hiện / ẩn menu trainer. Đã thấy: menu vẽ đè lên game (bản sao thử và thư mục game thật). Menu tự ẩn sau 12 giây nếu không bấm F9. Menu chỉ có tiếng Anh."
+          },
+          {
+            "key": "F1",
+            "effect": "God mode (toggle). Seen: lives kept full, and a forced hit (hitMe) was blocked (lives 3 to 3; without god mode the same call took 3 to 2 and the hero died). NOT tested against a real enemy, spike, pit or crush: only the forced hit was tried.",
+            "effect_vi": "Bất tử (bật / tắt). Đã thấy: mạng luôn đầy, và một đòn đánh ép buộc (hitMe) bị chặn (mạng 3 giữ 3; khi tắt bất tử cùng lệnh đó làm mạng từ 3 xuống 2 và nhân vật chết). CHƯA thử với kẻ địch, gai, hố hay vật nghiền thật: chỉ thử đòn đánh ép buộc."
+          },
+          {
+            "key": "F2",
+            "effect": "+100 diamonds (press, up to 999). Seen: 0 became 100 (scratch copy and the real folder).",
+            "effect_vi": "+100 kim cương (bấm một lần, tối đa 999). Đã thấy: 0 lên 100 (bản sao thử và thư mục game thật)."
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited diamonds (toggle). Seen: the HUD showed 999 and went back to 999 after the value was forced to 5. Only the in-run diamonds, never the career total.",
+            "effect_vi": "Kim cương vô hạn (bật / tắt). Đã thấy: HUD hiện 999 và quay lại 999 sau khi giá trị bị ép về 5. Chỉ kim cương trong lượt chơi, không đụng tổng kim cương sự nghiệp."
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited jump (toggle). Seen on the scratch copy only: the log counted 2 extra air jumps after the first, and the height rose from 123 to 90 in the air; without F4 the third press landed. NOT shown in the real folder: there the jump key did not move the player (cause not found), so only the flags were set.",
+            "effect_vi": "Nhảy vô hạn (bật / tắt). Chỉ thấy trên bản sao thử: log đếm được 2 lần nhảy thêm trên không sau lần đầu, và độ cao đi từ 123 xuống 90 trên không; khi tắt F4 lần bấm thứ ba thì rơi xuống. CHƯA cho thấy trong thư mục game thật: ở đó phím nhảy không làm nhân vật di chuyển (chưa tìm ra nguyên nhân), nên chỉ đặt được các cờ."
+          },
+          {
+            "key": "F5",
+            "effect": "Unlimited items (toggle). Seen: the inventory filled to the caps (items 1:9, 8:24, 9:9, 10:80, 12:16, 24:9). NOT tested: firing the weapons it fills.",
+            "effect_vi": "Vật phẩm vô hạn (bật / tắt). Đã thấy: kho đồ đầy đến mức tối đa (vật phẩm 1:9, 8:24, 9:9, 10:80, 12:16, 24:9). CHƯA thử: bắn các vũ khí mà nó làm đầy."
+          },
+          {
+            "key": "F6",
+            "effect": "Speed x2 (toggle, player only by default). Seen on the scratch copy only: measured 1.5 px per frame without it, 3.0 px per frame with it. A second mode (speed_mode=2 in MeganoidTrainer\\meganoid_trainer.ini) renders the whole game twice per frame: also about x2, but enemies speed up too. NOT shown in the real folder: the player did not walk away from the start there, so only the flag was set.",
+            "effect_vi": "Tốc độ x2 (bật / tắt, mặc định chỉ người chơi). Chỉ thấy trên bản sao thử: đo được 1,5 px mỗi khung hình khi tắt và 3,0 px mỗi khung hình khi bật. Chế độ thứ hai (speed_mode=2 trong MeganoidTrainer\\meganoid_trainer.ini) vẽ cả game hai lần mỗi khung hình: cũng khoảng x2 nhưng kẻ địch cũng nhanh theo. CHƯA cho thấy trong thư mục game thật: ở đó nhân vật không đi khỏi điểm xuất phát, nên chỉ đặt được cờ."
+          },
+          {
+            "key": "F7",
+            "effect": "Show hidden items and lights on (toggle). Flags only: the classic visor item was set and the dark-level flag forced off. NOT tested: no hidden item and no dark level was seen. The game has no map, so this is the nearest match to show all items on the map.",
+            "effect_vi": "Hiện vật phẩm ẩn và bật đèn (bật / tắt). Chỉ đặt cờ: đã đặt vật phẩm kính classic và tắt cờ màn tối. CHƯA thử: chưa thấy vật phẩm ẩn hay màn tối nào. Game không có bản đồ nên đây là chức năng gần nhất với hiện mọi vật phẩm trên bản đồ."
+          },
+          {
+            "key": "F8",
+            "effect": "Full heal (press). Seen on the scratch copy: 1 life became 3. In the real folder it ran at full health (3 to 3).",
+            "effect_vi": "Hồi đầy máu (bấm một lần). Đã thấy trên bản sao thử: 1 mạng lên 3. Trong thư mục game thật nó chạy khi đã đầy máu (3 giữ 3)."
+          },
+          {
+            "key": "F12",
+            "effect": "Write a diag block to MeganoidTrainer\\meganoid_trainer.log. Seen: the log gets the block (scratch copy and the real folder).",
+            "effect_vi": "Ghi khối chẩn đoán vào MeganoidTrainer\\meganoid_trainer.log. Đã thấy: log có thêm khối đó (bản sao thử và thư mục game thật)."
+          }
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/606030",
+        "gameBuild": "GOG build v2.2.3 (Meganoid.jar SHA-256 84D888AB...C75738, Java 17 bundled runtime, libGDX 1.13.1)",
+        "gameBuild_vi": "Bản GOG v2.2.3 (Meganoid.jar SHA-256 84D888AB...C75738, runtime Java 17 đi kèm, libGDX 1.13.1)",
+        "tested": "Tried in the game with real keyboard events, reading the log, the HUD or a screenshot: on a scratch copy of the GOG build (GOG Galaxy running) and in one real start in the game folder. Seen: F9 menu over the game; F1 forced hit blocked (3 to 3 lives; without god mode 3 to 2 and the hero died); F2 diamonds 0 to 100; F3 HUD 999, back to 999 after a forced 5; F5 inventory filled to the caps; F8 1 to 3 lives (scratch; 3 to 3 in the real folder); F12 diag block. Scratch copy only: F4 (2 extra air jumps counted, height 123 to 90) and F6 (1.5 to 3.0 px per frame, player only; mode 2 about x2 per displayed frame, enemies too). In the real folder the jump key did not move the player and the player did not walk away from the start (cause not found), so F4 and F6 were not shown there, only their flags were set. NOT tested: F1 against real enemies, spikes, pits or crush (forced hit only); firing the weapons F5 fills; F7 on a real hidden item or dark level (flags only; the game has no map); F4 and F6 in the real folder; playing with GOG Galaxy closed; a game controller; Steam running; other game versions; long sessions; saving and loading a cheated run; a change of window size (overlay tried at 1920x1080 only).",
+        "tested_vi": "Đã thử trong game bằng sự kiện bàn phím thật, đọc log, HUD hoặc ảnh chụp màn hình: trên một bản sao thử của bản GOG (GOG Galaxy đang chạy) và trong một lần mở game thật ở thư mục game. Đã thấy: menu F9 hiện đè lên game; F1 chặn được đòn đánh ép buộc (3 giữ 3 mạng; khi tắt bất tử là 3 xuống 2 và nhân vật chết); F2 kim cương 0 lên 100; F3 HUD hiện 999, quay lại 999 sau khi bị ép về 5; F5 kho đồ đầy đến mức tối đa; F8 1 lên 3 mạng (bản sao thử; 3 giữ 3 trong thư mục game thật); F12 khối chẩn đoán. Chỉ trên bản sao thử: F4 (đếm được 2 lần nhảy thêm trên không, độ cao 123 xuống 90) và F6 (1,5 lên 3,0 px mỗi khung hình, chỉ người chơi; chế độ 2 khoảng x2 mỗi khung hình hiển thị, kẻ địch cũng nhanh). Trong thư mục game thật phím nhảy không làm nhân vật nhảy và nhân vật không đi khỏi điểm xuất phát (chưa tìm ra nguyên nhân), nên F4 và F6 không được cho thấy ở đó, chỉ đặt được cờ của chúng. CHƯA thử: F1 với kẻ địch, gai, hố hay vật nghiền thật (chỉ đòn đánh ép buộc); bắn các vũ khí mà F5 làm đầy; F7 với vật phẩm ẩn hay màn tối thật (chỉ cờ; game không có bản đồ); F4 và F6 trong thư mục game thật; chơi khi đã đóng GOG Galaxy; tay cầm; Steam đang chạy; các phiên bản game khác; chơi lâu; lưu và nạp lại save đã gian lận; đổi kích cỡ cửa sổ (lớp phủ chỉ thử ở 1920x1080).",
+        "warnings": [
+          "Only the GOG build v2.2.3 is supported (Meganoid.jar SHA-256 84D888AB...C75738). The installer refuses any other Meganoid.jar and refuses to run while the game is running. Other game versions, Steam and Epic builds were not tested.",
+          "Cheated lives, diamonds and items are written into your run save when the game saves. Back up C:\\Users\\<you>\\.prefs\\meganoid2017 and meganoid2017svg first if you care about your progress.",
+          "If Steam is running and logged in while you play, cheating could unlock Steam achievements. The trainer never calls the game's item-giving, achievement or Steam functions.",
+          "A GOG Galaxy repair or update restores app\\Meganoid.json and the trainer stops loading. Run Install.bat again.",
+          "F1 against real hits, the F5 weapons, F7 on a hidden item or dark level, and F4 and F6 in the real folder are NOT tested. Do not start the game with the epic_cheat argument: the game uses F2 itself in that mode. Single-player only, use at your own risk."
+        ],
+        "warnings_vi": [
+          "Chỉ hỗ trợ bản GOG v2.2.3 (Meganoid.jar SHA-256 84D888AB...C75738). Trình cài từ chối mọi Meganoid.jar khác và từ chối chạy khi game đang chạy. Các phiên bản game khác, bản Steam và Epic chưa được thử.",
+          "Mạng, kim cương và vật phẩm đã gian lận được ghi vào save của lượt chơi khi game lưu. Hãy sao lưu C:\\Users\\<tên bạn>\\.prefs\\meganoid2017 và meganoid2017svg trước nếu bạn quan tâm tiến độ.",
+          "Nếu Steam đang chạy và đăng nhập khi bạn chơi, gian lận có thể mở thành tựu Steam. Trainer không bao giờ gọi các hàm tặng vật phẩm, thành tựu hay Steam của game.",
+          "GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả app\\Meganoid.json về bản gốc và trainer ngừng nạp. Hãy chạy lại Install.bat.",
+          "F1 trước đòn đánh thật, vũ khí của F5, F7 với vật phẩm ẩn hay màn tối, và F4, F6 trong thư mục game thật CHƯA được thử. Đừng mở game với tham số epic_cheat: ở chế độ đó game tự dùng F2. Chỉ dùng chơi đơn, tự chịu rủi ro."
+        ],
+        "install": [
+          "Close the game, then download the ZIP and extract it anywhere (keep all files together).",
+          "Run Install.bat. It finds the game through the GOG registry key, or drag the game folder (the one with Meganoid.exe) onto Install.bat. It checks Meganoid.jar and refuses any build other than GOG v2.2.3.",
+          "Start the game as usual (GOG Galaxy shortcut or Meganoid.exe), start a level and press F9 for the trainer menu. The keys work only inside a level.",
+          "Back up your save first (see the warnings)."
+        ],
+        "install_vi": [
+          "Đóng game, rồi tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+          "Chạy Install.bat. Nó tìm thư mục game qua khóa registry của GOG, hoặc bạn kéo thả thư mục game (thư mục có Meganoid.exe) lên Install.bat. Nó kiểm tra Meganoid.jar và từ chối mọi bản khác GOG v2.2.3.",
+          "Mở game như bình thường (shortcut GOG Galaxy hoặc Meganoid.exe), vào một màn chơi rồi nhấn F9 để mở menu trainer. Các phím chỉ có tác dụng trong màn chơi.",
+          "Hãy sao lưu save trước (xem phần cảnh báo)."
+        ],
+        "uninstall": "Close the game and run Uninstall.bat. It removes only the trainer (MeganoidTrainer.jar, the MeganoidTrainer folder and its entry in app\\Meganoid.json) and leaves the Vietnamese pack as it is. Saves are never touched, so cheated values already written to your save stay in the save.",
+        "uninstall_vi": "Đóng game rồi chạy Uninstall.bat. Nó chỉ gỡ trainer (MeganoidTrainer.jar, thư mục MeganoidTrainer và mục của nó trong app\\Meganoid.json) và giữ nguyên gói Việt hóa. Save không bao giờ bị đụng tới, nên các giá trị đã gian lận ghi vào save vẫn nằm trong save.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Meganoid-Vietnamese-v1.zip",
+          "summary": "Vietnamese text for Meganoid 2017 (GOG v2.2.3). There is no language menu: once the pack is installed, the game shows Vietnamese, and F11 switches between Vietnamese and English at any time (the choice is kept for the next start). The pack is one file, MeganoidVI.jar, put at the front of classPath in app\\Meganoid.json; Meganoid.exe, Meganoid.jar and runtime\\ are not changed and mainClass is left alone. The game's pixel font has no accented letters, so the pack adds 67 Vietnamese capitals (A, E, I, O, U, Y with all marks, and Đ) made by script from the game's own glyphs. The game draws capitals only. Translation table: 372 strings and 14 wildcard rules, about 2,640 English words; a missing string shows in English. Seen in the game: the title prompt, options, stats, settings, keyboard setup, the first lines of the credits, the intro dialogue, the in-game hint, the item pickup page, the database list and an item page, the game-over screen, and F11 to English and back. In the real folder with the trainer installed, the Vietnamese title and the trainer F9 menu were both seen in one game. NOT seen: shop and replicator prompts, the hack station, world intermission texts, gamepad setup, high scores, load game, and the entity and world database pages (translated and checked by script only). Text inside pictures (logo, the HACK sign, level art) and the trainer menu stay English. Lines with marks are 1 to 2 pixels taller, so a few long texts may wrap to one more line. Works together with the trainer in either install order (sandbox test, 0 failures). GOG build v2.2.3 only (Meganoid.jar SHA-256 84D888AB...C75738). A GOG Galaxy repair or update restores app\\Meganoid.json: run Install.bat again. Uninstall.bat was tested in the sandbox, not on the real folder. Machine-assisted translation, not read by a native speaker.",
+          "summary_vi": "Chữ tiếng Việt cho Meganoid 2017 (GOG v2.2.3). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, MeganoidVI.jar, đặt ở đầu classPath trong app\\Meganoid.json; Meganoid.exe, Meganoid.jar và runtime\\ không bị sửa và mainClass giữ nguyên. Phông pixel của game không có chữ có dấu, nên gói thêm 67 chữ hoa tiếng Việt (A, E, I, O, U, Y đủ dấu và Đ) được tạo bằng script từ chính các ký tự của game. Game chỉ vẽ chữ hoa. Bảng dịch: 372 chuỗi và 14 quy tắc ký tự đại diện, khoảng 2.640 từ tiếng Anh; chuỗi nào thiếu thì hiện tiếng Anh. Đã thấy trong game: dòng nhắc ở màn hình chính, tùy chọn, thống kê, cài đặt, cài phím, vài dòng đầu của credits, hội thoại mở đầu, gợi ý trong game, trang nhặt vật phẩm, danh sách cơ sở dữ liệu và một trang vật phẩm, màn hình kết thúc, và F11 sang tiếng Anh rồi về lại. Trong thư mục game thật có cài trainer, màn hình chính tiếng Việt và menu F9 của trainer đều hiện trong cùng một game. CHƯA thấy: lời nhắc ở cửa hàng và máy nhân bản, trạm hack, văn bản chuyển thế giới, cài tay cầm, bảng điểm cao, nạp game, và các trang cơ sở dữ liệu thực thể và thế giới (đã dịch và chỉ kiểm tra bằng script). Chữ nằm trong hình (logo, biển HACK, hình màn chơi) và menu trainer vẫn là tiếng Anh. Dòng có dấu cao hơn 1 đến 2 pixel nên vài đoạn dài có thể xuống thêm một dòng. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi). Chỉ bản GOG v2.2.3 (Meganoid.jar SHA-256 84D888AB...C75738). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả app\\Meganoid.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
         }
       }
     ]/* FALLBACK-DATA-END */;

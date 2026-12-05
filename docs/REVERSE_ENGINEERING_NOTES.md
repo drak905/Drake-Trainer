@@ -20,6 +20,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **GameMaker Studio 2 (VM)** | Death's Gambit: Afterlife | **UTMT Bytecode Hook** + **xdelta3** binary delta patch | UndertaleModTool (UTMT CLI), CSX scripts, xdelta3 |
 | **HashLink / Heaps** | Dead Cells | **Bytecode Modifier** (HL bytecode structure patcher) | Custom Python bytecode parser & assembler |
 | **Java 8 / LWJGL (Packr)** | Gunslugs 1, Gunslugs 2, Gunslugs 3: Rogue Tactics | **URLClassLoader Prepend** (`config.json` classpath override) | CFR decompiler, javac / JDK 8/21, Packr internals |
+| **Java 17 / libGDX (Packr)** | Meganoid | **Second jar + wrapper main class** (`app\Meganoid.json` `classPath` and `mainClass`); Vietnamese pack: **`GUI` class shadow** (jar at the front of `classPath`) | javac, CFR decompiler, Python (font sheet, jar build) |
 | **Native AOT (64-bit)** | ScourgeBringer | **Static Module-Anchored Pointer Path** | Module Base Offset + Hardware Data Breakpoint |
 | **Construct 3 / WebView2** | Sol Cesto | **Chrome DevTools Protocol (CDP)** WebSocket Injector | Python websockets / CDP client, Web Worker hook |
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
@@ -174,6 +175,15 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The Vietnamese pack is a `winmm.dll` proxy with MinHook, 5 hooks on `LocalizationManager` by fixed RVA with a 16-byte prologue check. It adds "Vietnamese" to `AllLanguagesNames`, makes `Localize` return the text of `MFEVietnamese\strings_vi.tsv` (3,189 keys) and falls back to English for a missing key. On another `GameAssembly.dll` hash the DLL stays inert and the installer stops.
   - The two packs use different files (`version.dll` + `MFETrainer\` and `winmm.dll` + `MFEVietnamese\`). They were tested in both install orders on a fake folder and loaded together in one real start (8 of 8 and 5 of 5 hooks). A foreign `version.dll` or `winmm.dll` is kept as `.orig` and restored on uninstall.
   - Not proven: F6 (show items; the game's `FindAllFocusElements` throws outside Focus mode), F8, one-hit kill, and god mode against real hits.
+
+### 2.20 Java 17 libGDX Wrapper Main Class & GUI Class Shadow (Meganoid)
+* **Target Game**: *Meganoid 2017* (GOG build v2.2.3, packr launcher, bundled Java 17 runtime, libGDX 1.13.1, `Meganoid.jar` SHA-256 `84D888AB...C75738`). The game starts with GOG Galaxy running; starting it without Galaxy was not tested.
+* **Mechanism**:
+  - The bundled runtime has no `java.instrument` module, so no `-javaagent`. The trainer is a second jar added at the end of `classPath` in `app\Meganoid.json`, with `mainClass` set to `drake.meganoid.Boot`. `Boot` starts a watcher thread and then calls the real `DesktopLauncher.main`. The thread waits for the libGDX window and replaces its `listener` field by reflection with a wrapper that calls the game's `render()` and then the trainer (keys, effects, overlay). Two private fields are read by reflection. `Meganoid.exe`, `Meganoid.jar` and `runtime\` are not changed.
+  - The Vietnamese pack is `MeganoidVI.jar` at the front of `classPath`. It holds a patched copy of the game's only text renderer, `com.orangepixel.utils.GUI`, which wins over the copy in `Meganoid.jar`. It adds a translation lookup (exact match, then wildcard rules, English if missing), a taller line step for lines with marks, an F11 language switch, and a larger `uipcfont.png` with 67 Vietnamese capitals made from the game's own glyphs. `mainClass` is not touched.
+  - Both installers edit `app\Meganoid.json` by JSON parse, keep the pristine original as `Meganoid.json.orig`, refuse any other `Meganoid.jar` hash, and remove only their own entry. Tested in both install orders on a fake folder and in one real start with both loaded.
+  - A decompiler (CFR) moved `CharValue -= 65` into a short-circuit condition, so letters in fonts 2 and 3 were not drawn. It was fixed in the pack source and checked in the running game.
+  - Not proven: god mode against real hits, firing the F5 weapons, F7 on a real hidden item, and F4 and F6 in the real game folder.
 
 ---
 
