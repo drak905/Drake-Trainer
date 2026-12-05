@@ -1,0 +1,133 @@
+/* ------------------------------------------------------------------ menu widgets */
+static void feature_cb(int id, const char *en, const char *vi, const char *hk, const char *tip_en, const char *tip_vi) {
+    char buf[200];
+    snprintf(buf, sizeof buf, "%s  [%s]###f%d", T(en, vi), hk, id);
+    bool v = mfe_feature_get(id) != 0;
+    if (ImGui::Checkbox(buf, &v)) mfe_feature_set(id, v ? 1 : 0);
+    if (ImGui::IsItemHovered()) ImGui::SetTooltip("%s", T(tip_en, tip_vi));
+}
+
+static void action_btn(const MfeSnapshot &s, int id, const char *en, const char *vi, const char *hk,
+                       const char *tip_en, const char *tip_vi, bool need_level) {
+    char buf[200];
+    if (hk[0]) snprintf(buf, sizeof buf, "%s  [%s]###a%d", T(en, vi), hk, id);
+    else       snprintf(buf, sizeof buf, "%s###a%d", T(en, vi), id);
+    ImGui::BeginDisabled(!s.have_game || (need_level && !s.in_level));
+    bool pressed = ImGui::Button(buf, ImVec2(-1.0f, 0.0f));
+    ImGui::EndDisabled();
+    if (ImGui::IsItemHovered(ImGuiHoveredFlags_AllowWhenDisabled)) ImGui::SetTooltip("%s", T(tip_en, tip_vi));
+    if (pressed) mfe_action(id);
+}
+
+static void draw_menu(const MfeSnapshot &s, float sc) {
+    ImGui::SetNextWindowPos(ImVec2(40.0f * sc, 60.0f * sc), ImGuiCond_FirstUseEver);
+    ImGui::SetNextWindowSizeConstraints(ImVec2(470.0f * sc, 0.0f), ImVec2(760.0f * sc, 1e9f));
+    bool open = true;
+    char title[96];
+    snprintf(title, sizeof title, "Midnight Fight Express Trainer  v%s###mfe_trainer_main", MFE_TRAINER_VERSION);
+    if (!ImGui::Begin(title, &open, ImGuiWindowFlags_AlwaysAutoResize)) { ImGui::End(); if (!open) mfe_overlay_set_menu_open(0); return; }
+
+    if (!s.have_game) {
+        ImGui::TextColored(ImVec4(1.0f, 0.75f, 0.30f, 1.0f), "%s",
+            T("Waiting for the game to start...", "Đang chờ game khởi động..."));
+    } else {
+        if (s.in_level)
+            ImGui::Text("%s %d/%d   %s %d   %s %d", T("Health", "Máu"), s.health, s.max_health, T("Rage", "Nộ"), s.energy, T("Stamina", "Thể lực"), s.stamina);
+        else
+            ImGui::TextDisabled("%s", T("Not in a level (some features wait until you are)", "Chưa vào màn chơi (một số tính năng chờ tới khi vào màn)"));
+        if (s.money >= 0) ImGui::Text("%s %d   %s %d", T("Money", "Tiền"), s.money, T("Skill points", "Điểm kỹ năng"), s.skill_points);
+        else ImGui::TextDisabled("%s", T("Money: no profile loaded yet", "Tiền: chưa tải hồ sơ"));
+    }
+    ImGui::Spacing();
+
+    if (ImGui::CollapsingHeader(T("Player", "Nhân vật"), ImGuiTreeNodeFlags_DefaultOpen)) {
+        feature_cb(MFE_F_GOD, "God mode", "Bất tử", "F1",
+                   "The player takes no damage (the game's damage calls are skipped for the player only).",
+                   "Nhân vật không nhận sát thương (chỉ bỏ qua sát thương của nhân vật, không phải của kẻ địch).");
+        feature_cb(MFE_F_SAFE, "No fall death + unlimited stamina", "Không chết khi rơi + thể lực vô hạn", "F4",
+                   "This game has no jump button. This switch stops fall deaths and keeps the stamina bar full (dodge, roll, attacks).",
+                   "Game này không có nút nhảy. Công tắc này chặn chết do rơi và giữ thể lực luôn đầy (né, lăn, đánh).");
+        feature_cb(MFE_F_SPEED, "Speed x2", "Tốc độ x2", "F5",
+                   "Doubles the movement speed.", "Nhân đôi tốc độ di chuyển.");
+        action_btn(s, MFE_A_HEAL, "Full health + rage + stamina", "Đầy máu + nộ + thể lực", "F7",
+                   "Refills health, rage energy and stamina once (inside a level).",
+                   "Hồi đầy máu, năng lượng nộ và thể lực một lần (trong màn chơi).", true);
+    }
+    if (ImGui::CollapsingHeader(T("Money and items", "Tiền và vật phẩm"), ImGuiTreeNodeFlags_DefaultOpen)) {
+        action_btn(s, MFE_A_MONEY, "+10,000 money", "+10.000 tiền", "F2",
+                   "Adds 10,000 to your money (needs a loaded profile).", "Cộng 10.000 vào tiền của bạn (cần đã tải hồ sơ).", false);
+        action_btn(s, MFE_A_SKILL, "+10 skill points", "+10 điểm kỹ năng", "",
+                   "Adds 10 skill points (needs a loaded profile).", "Cộng 10 điểm kỹ năng (cần đã tải hồ sơ).", false);
+        feature_cb(MFE_F_UMONEY, "Unlimited money", "Tiền vô hạn", "F3",
+                   "Keeps your money at 999,999 (also after you buy something). It is saved with the game.",
+                   "Giữ tiền ở mức 999.999 (kể cả sau khi mua đồ). Con số này được lưu cùng game.");
+        feature_cb(MFE_F_AMMO, "Unlimited ammo + weapons don't break", "Đạn vô hạn + vũ khí không hỏng", "F8",
+                   "Guns do not use ammo and melee weapons keep their durability (the game has no item inventory).",
+                   "Súng không tốn đạn và vũ khí cận chiến không giảm độ bền (game không có túi đồ).");
+        feature_cb(MFE_F_SHOW, "Show pickups, weapons and characters", "Hiện vật phẩm, vũ khí và nhân vật", "F6",
+                   "The game has no map. This keeps the Focus highlights on, so pickups, weapons and people glow through walls.",
+                   "Game không có bản đồ. Công tắc này giữ hiệu ứng Focus luôn bật, nên vật phẩm, vũ khí và người sáng lên xuyên tường.");
+    }
+    if (ImGui::CollapsingHeader(T("Extra", "Thêm"))) {
+        feature_cb(MFE_F_OHK, "One-hit kill", "Đánh một phát chết", "",
+                   "Your hits do huge damage to enemies. Off by default.", "Đòn của bạn gây sát thương cực lớn lên kẻ địch. Mặc định tắt.");
+    }
+    ImGui::PushStyleColor(ImGuiCol_Text, ImVec4(1.0f, 0.62f, 0.30f, 1.0f));
+    ImGui::TextWrapped("%s", T("Warning: Galaxy achievements and leaderboards can be affected by cheats. Money and level changes are saved. Back up your save first.",
+                               "Cảnh báo: thành tựu và bảng xếp hạng Galaxy có thể bị ảnh hưởng khi dùng cheat. Tiền được lưu vào save. Hãy sao lưu save trước."));
+    ImGui::PopStyleColor();
+    if (ImGui::CollapsingHeader(T("Settings", "Cài đặt"))) {
+        if (g_font_vi_ok) {
+            int lang = g_lang;
+            ImGui::SetNextItemWidth(170.0f * sc);
+            if (ImGui::Combo(T("Language  [F11]", "Ngôn ngữ  [F11]"), &lang, "English\0Tiếng Việt\0")) { g_lang = lang; ini_save(); }
+        }
+        float us = g_user_scale;
+        ImGui::SetNextItemWidth(170.0f * sc);
+        if (ImGui::SliderFloat(T("UI scale", "Cỡ giao diện"), &us, 0.6f, 2.0f, "%.2f")) g_user_scale = us;
+        if (ImGui::IsItemDeactivatedAfterEdit()) ini_save();
+        bool hud = g_hud != 0;
+        if (ImGui::Checkbox(T("Show active features on screen", "Hiện các tính năng đang bật trên màn hình"), &hud)) { g_hud = hud ? 1 : 0; ini_save(); }
+        action_btn(s, MFE_A_DIAG, "Write diagnostics to log", "Ghi chẩn đoán vào log", "F12",
+                   "Writes the current game state to MFETrainer\\mfe_trainer.log (useful for bug reports).",
+                   "Ghi trạng thái game hiện tại vào MFETrainer\\mfe_trainer.log (hữu ích khi báo lỗi).", false);
+    }
+    ImGui::Spacing();
+    ImGui::TextDisabled("%s", T("F9 / Insert: show / hide this menu", "F9 / Insert: hiện / ẩn menu này"));
+    ImGui::TextDisabled("hooks %ld/8   ticks %ld   frames %ld", s.hooks_ok, s.ticks, (long)g_frames);
+    ImGui::End();
+    if (!open) mfe_overlay_set_menu_open(0);
+}
+
+/* small always-on strip (menu closed): active features, a one-time hint */
+static void draw_hud(const MfeSnapshot &s, float sc) {
+    static const char *const en[MFE_F_COUNT] = { "God", "Unlimited money", "Safe fall + stamina", "Speed x2", "Show items", "Ammo + durability", "One-hit kill" };
+    static const char *const vi[MFE_F_COUNT] = { "Bất tử", "Tiền vô hạn", "Rơi an toàn + thể lực", "Tốc độ x2", "Hiện vật phẩm", "Đạn + độ bền", "Một phát chết" };
+    char line[256]; line[0] = 0;
+    int any = 0;
+    for (int i = 0; i < MFE_F_COUNT; i++) {
+        if (!s.toggles[i]) continue;
+        size_t n = strlen(line);
+        snprintf(line + n, sizeof line - n, "%s%s", any ? "  |  " : "", T(en[i], vi[i]));
+        any = 1;
+    }
+    char hint[160]; hint[0] = 0;
+    DWORD since = GetTickCount() - g_first_frame_tick;
+    if (since > 2000 && since < 17000)
+        snprintf(hint, sizeof hint, "Midnight Fight Express Trainer v%s - %s", MFE_TRAINER_VERSION, T("press F9 for the menu", "nhấn F9 để mở menu"));
+    ImDrawList *dl = ImGui::GetForegroundDrawList();
+    float x = 12.0f * sc, y = 8.0f * sc;
+    if (g_hud && any) {
+        char full[400]; snprintf(full, sizeof full, "TRAINER: %s", line);
+        ImVec2 sz = ImGui::CalcTextSize(full);
+        dl->AddRectFilled(ImVec2(x - 6 * sc, y - 3 * sc), ImVec2(x + sz.x + 6 * sc, y + sz.y + 3 * sc), IM_COL32(0, 0, 0, 140), 4.0f * sc);
+        dl->AddText(ImVec2(x, y), IM_COL32(110, 225, 240, 255), full);
+        y += sz.y + 10.0f * sc;
+    }
+    if (hint[0]) {
+        ImVec2 sz = ImGui::CalcTextSize(hint);
+        dl->AddRectFilled(ImVec2(x - 6 * sc, y - 3 * sc), ImVec2(x + sz.x + 6 * sc, y + sz.y + 3 * sc), IM_COL32(0, 0, 0, 140), 4.0f * sc);
+        dl->AddText(ImVec2(x, y), IM_COL32(235, 235, 235, 255), hint);
+    }
+}
+

@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 39 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 40 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">39</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">40</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">24</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">25</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -91,6 +91,7 @@
       tr_bermuda: 'Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được.',
       tr_moonlighter: 'Thêm Tiếng Việt làm ngôn ngữ thứ 14 của game, là mục cuối trong Options > Game > Language. Khoảng 3.370 đoạn chữ của game được dịch (menu, tùy chọn, hướng dẫn, vật phẩm, công thức, bestiary, nhiệm vụ, người dân thị trấn, ghi chú, kết thúc, và chữ của DLC Wanderer và bản mobile); hai đoạn credits và mọi đoạn chưa có bản dịch vẫn là tiếng Anh. Font pixel Fairfax có sẵn của game được dùng (nó có đủ chữ cái tiếng Việt), nên giao diện vẫn giống bản gốc, và gói không kèm font nào. Không sửa file game nào: một plugin BepInEx 5 thêm ngôn ngữ vào bộ nhớ và đọc vi.tsv nằm cạnh nó. Trình cài chỉ nhận bản GOG 1.14.37.14, và Uninstall.bat đặt lại ngôn ngữ đã lưu về English sau khi sao lưu options.ini có kiểm tra hash. Đã thấy trong game (bản sao dev): danh sách ngôn ngữ có Tiếng Việt, menu chính sau khi khởi động lại, dấu thanh, chữ intro, màn hình tải, phòng hầm ngục đầu tiên và HUD, Options (Game, Graphics, Sound, Controls), một căn nhà trong thị trấn và túi đồ. CHƯA thấy: cửa hàng và bảng giá, nhiệm vụ và bảng thị trấn, bestiary, ghi chú của Pete, truyện của Zenon, hội thoại của người dân, nâng cấp thương nhân, công thức và phù phép, kết thúc và credits, menu tạm dừng, game-over, và chữ của DLC và bản mobile. 39 đoạn dài hơn gợi ý độ dài của game, và chữ vẽ trong hình (logo, biển hiệu) vẫn là tiếng Anh. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer (cùng một bộ nạp BepInEx), cài theo thứ tự nào cũng được.',
       tr_berserkboy: 'Đặt Tiếng Việt vào chỗ của ngôn ngữ Tiếng Trung giản thể: game không có chỗ trống cho ngôn ngữ mới và danh sách ngôn ngữ nằm trong file exe, nên khi cài gói này sẽ không còn Tiếng Trung giản thể. Uninstall.bat đem nó trở lại (có kiểm tra hash; đã thử trong sandbox). Khoảng 1.450 đoạn chữ của game được dịch (menu, tùy chọn, cửa hàng, hướng dẫn, hội thoại, credit). Font tiếng Việt mới được nhúng vào ảnh font của game (Noto Sans, Saira Semi Condensed và Chakra Petch, SIL OFL 1.1, giấy phép nằm trong gói). File exe không bị đổi. Bốn file thay đổi: data.win (một bản vá xdelta nhỏ cho bảng font và mục texture; file nặng khoảng 1 GB), loc_all.csv và hai texture font. Trình cài chỉ nhận bản GOG 1.0.6 và kiểm tra từng file bằng SHA-256. Cách bật: ở màn hình chọn ngôn ngữ lần đầu, từ English bấm Left hai lần rồi Enter. Sau đó: Options > LANGUAGE, bấm Enter, bấm Left một lần từ Italiano, rồi Enter. Lựa chọn được lưu lại. Game chạy được mà không cần GOG Galaxy. Đã thấy trong game (bản sao thử): màn hình ngôn ngữ, menu chính, tùy chọn, menu dữ liệu, cảnh phim mở đầu và vài đoạn mở màn, hộp thoại bỏ qua cảnh phim, menu tạm dừng và dấu thanh. CHƯA thấy: màn hình chọn màn chơi (font của nó được dời chỗ trong data.win), cửa hàng, bảng hướng dẫn, boss và hội thoại boss, lời NPC ở khu trung tâm, credits, menu gán phím. Khung hẹp (ví dụ chữ cửa hàng) vẫn có thể cắt một từ. Verify / Repair của GOG hoặc bản cập nhật game sẽ khôi phục file gốc: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer, cài theo thứ tự nào cũng được.',
+      tr_midnightfightexpress: 'Thêm Tiếng Việt làm ngôn ngữ phụ: mục thứ 10, sau Portuguese (Brazil). Không sửa file game nào và không xóa ngôn ngữ nào. Gói gồm một winmm.dll proxy (5 hook vào LocalizationManager của game) và một tệp văn bản MFEVietnamese\strings_vi.tsv với 3.189 khóa (3.103 khóa đã dịch; 77 chuỗi trống trong bản tiếng Anh vẫn để trống). Khóa nào thiếu thì dùng lại bản tiếng Anh. Tên nhân vật và thương hiệu giữ nguyên tiếng Anh. Bản hỗ trợ: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). Với bản khác, DLL không làm gì và trình cài dừng lại. Cách bật: mở game, vào Settings > Language (đang là English) rồi bấm Left một lần để tới Tiếng Việt. Gói đã được cài vào thư mục game thật và mở game một lần: cả 5 hook chạy, menu chính và danh sách ngôn ngữ hiện bằng tiếng Việt, dấu thanh đúng và không có ô trống. Đã thấy trong một bản sao thử của game: menu chính, cài đặt, hộp thoại game mới, màn chọn độ khó, hội thoại (thẻ chữ đậm và màu hoạt động, tên người nói vẫn là tiếng Anh), gợi ý ở hideout và menu tạm dừng. CHƯA thấy: HUD khi chiến đấu, các màn kỹ năng, bảng tổng kết màn chơi, credits, phần lớn trong 3.189 chuỗi, chuỗi dài trong bảng hideout và kỹ năng, và việc mở game sau khi gỡ gói trong lúc đang lưu tiếng Việt. Hãy chuyển game về English (Settings > Language) trước khi gỡ, vì game lưu lựa chọn ngôn ngữ. Dùng chung được với trainer, cài theo thứ tự nào cũng được. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -5135,6 +5136,150 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/BerserkBoy-Vietnamese-v1.zip",
           "summary": "Puts Tiếng Việt in the place of the game's Simplified Chinese language: the game has no free language slot and its language list is built into the exe, so while the pack is installed Simplified Chinese is not available. Uninstall.bat brings it back (hash-checked; tested in a sandbox). About 1,450 game texts are translated (menus, options, shop, tutorials, dialogue, credits). New Vietnamese fonts are baked into the game's font pictures (Noto Sans, Saira Semi Condensed and Chakra Petch, SIL OFL 1.1, licences in the pack). The exe is not changed. Four files change: data.win (a small xdelta patch of the font tables and texture entries; the file is about 1 GB), loc_all.csv and two font textures. The installer only accepts GOG build 1.0.6 and checks every file by SHA-256. How to turn it on: on the first-start language screen, press Left twice from English and then Enter. Later: Options > LANGUAGE, press Enter, press Left once from Italiano, then Enter. The choice is saved. The game works without GOG Galaxy. Seen in the game (scratch copy): the language screen, title menu, options, data menu, the intro cutscene and several stage intros, the skip dialog, the pause menu and tone marks. NOT seen: the level-select screen (its font object was moved inside data.win), the shop, tutorial pop-ups, bosses and boss dialogue, hub NPC lines, credits, the key-rebind menu. A narrow box (for example shop text) may still cut a word. GOG Verify / Repair or a game update restores the originals: run Install.bat again. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer, in any install order.",
           "summary_vi": "Đặt Tiếng Việt vào chỗ của ngôn ngữ Tiếng Trung giản thể: game không có chỗ trống cho ngôn ngữ mới và danh sách ngôn ngữ nằm trong file exe, nên khi cài gói này sẽ không còn Tiếng Trung giản thể. Uninstall.bat đem nó trở lại (có kiểm tra hash; đã thử trong sandbox). Khoảng 1.450 đoạn chữ của game được dịch (menu, tùy chọn, cửa hàng, hướng dẫn, hội thoại, credit). Font tiếng Việt mới được nhúng vào ảnh font của game (Noto Sans, Saira Semi Condensed và Chakra Petch, SIL OFL 1.1, giấy phép nằm trong gói). File exe không bị đổi. Bốn file thay đổi: data.win (một bản vá xdelta nhỏ cho bảng font và mục texture; file nặng khoảng 1 GB), loc_all.csv và hai texture font. Trình cài chỉ nhận bản GOG 1.0.6 và kiểm tra từng file bằng SHA-256. Cách bật: ở màn hình chọn ngôn ngữ lần đầu, từ English bấm Left hai lần rồi Enter. Sau đó: Options > LANGUAGE, bấm Enter, bấm Left một lần từ Italiano, rồi Enter. Lựa chọn được lưu lại. Game chạy được mà không cần GOG Galaxy. Đã thấy trong game (bản sao thử): màn hình ngôn ngữ, menu chính, tùy chọn, menu dữ liệu, cảnh phim mở đầu và vài đoạn mở màn, hộp thoại bỏ qua cảnh phim, menu tạm dừng và dấu thanh. CHƯA thấy: màn hình chọn màn chơi (font của nó được dời chỗ trong data.win), cửa hàng, bảng hướng dẫn, boss và hội thoại boss, lời NPC ở khu trung tâm, credits, menu gán phím. Khung hẹp (ví dụ chữ cửa hàng) vẫn có thể cắt một từ. Verify / Repair của GOG hoặc bản cập nhật game sẽ khôi phục file gốc: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer, cài theo thứ tự nào cũng được."
+        }
+      },
+      {
+        "id": "midnight-fight-express",
+        "title": "Midnight Fight Express",
+        "version": "v1.0.0",
+        "engine": "Unity IL2CPP (D3D11, 2020.3.32f1, x64)",
+        "injection": "Native Proxy DLL (version.dll) + MinHook + ImGui D3D11 + il2cpp C API by name",
+        "thumbnail": "assets/thumbnails/midnightfightexpress.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/MidnightFightExpress-Trainer-v1.zip",
+        "repoFolder": "trainers/40.Midnight-Fight-Express",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Action",
+          "Beat 'em up",
+          "Unity",
+          "Native C++",
+          "ImGui Overlay",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable in-game trainer for Midnight Fight Express (GOG build 1.021, Unity 2020.3.32f1, IL2CPP, x64): a version.dll proxy with MinHook and a Dear ImGui menu drawn inside the game window (F9 or Insert), with one F-key per feature. No game file is edited. It finds the game's il2cpp classes and methods by name, not by offset, and hooks 8 methods. The game has no jump button, so there is no unlimited jump; F4 (no fall death and unlimited stamina) is the nearest feature. Cheats can affect GOG achievements and leaderboards, and money changed by the trainer stays in the save, so back up first. Tried with real keys in a real game start: the menu, god mode (flag only), add money, unlimited money, the fall-death flag, speed x2, full heal and rage, the menu language switch and diagnostics. Works together with the Vietnamese pack (winmm.dll): both loaded, 8 of 8 and 5 of 5 hooks.",
+        "description_vi": "Trainer chạy ngay trong game cho Midnight Fight Express (bản GOG 1.021, Unity 2020.3.32f1, IL2CPP, x64): một tệp version.dll proxy với MinHook và menu Dear ImGui vẽ trong cửa sổ game (F9 hoặc Insert), mỗi tính năng một phím F. Không sửa file game nào. Trainer tìm class và method il2cpp của game theo tên chứ không theo offset, và hook 8 method. Game không có nút nhảy nên không có nhảy vô hạn; F4 (không chết khi rơi và thể lực vô hạn) là tính năng gần nhất. Gian lận có thể ảnh hưởng tới thành tích và bảng xếp hạng của GOG, và tiền do trainer đổi vẫn nằm trong save, nên hãy sao lưu trước. Đã thử bằng phím thật trong một lần mở game thật: menu, bất tử (chỉ cờ), thêm tiền, tiền vô hạn, cờ không chết khi rơi, tốc độ x2, hồi đầy máu và rage, đổi ngôn ngữ menu và chẩn đoán. Dùng chung được với gói Việt hóa (winmm.dll): cả hai cùng nạp, 8 trên 8 và 5 trên 5 hook.",
+        "features": [
+          "In-game menu (F9 / Insert)",
+          "God Mode (F1)",
+          "Add Money and skill points (F2)",
+          "Unlimited Money (F3)",
+          "No fall death and unlimited stamina (F4)",
+          "2x Move Speed (F5)",
+          "Show pickups, weapons, characters (F6, unproven)",
+          "Full heal and rage (F7)",
+          "Unlimited ammo and unbreakable weapons (F8, not tested)",
+          "Trainer menu language VI / EN (F11)"
+        ],
+        "features_vi": [
+          "Menu trong game (F9 / Insert)",
+          "Bất tử (F1)",
+          "Thêm tiền và điểm kỹ năng (F2)",
+          "Tiền vô hạn (F3)",
+          "Không chết khi rơi và thể lực vô hạn (F4)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Hiện vật phẩm, vũ khí, nhân vật (F6, chưa được chứng minh)",
+          "Hồi đầy máu và rage (F7)",
+          "Đạn vô hạn và vũ khí không hỏng (F8, chưa thử)",
+          "Ngôn ngữ menu trainer VI / EN (F11)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F9 / Insert",
+            "effect": "Show / hide the trainer menu (drawn inside the game window). Seen: the menu opens and ImGui draws over the game, in 4 game starts including the real folder.",
+            "effect_vi": "Hiện / ẩn menu trainer (vẽ ngay trong cửa sổ game). Đã thấy: menu mở và ImGui vẽ đè lên game, trong 4 lần mở game, kể cả trong thư mục game thật."
+          },
+          {
+            "key": "F1",
+            "effect": "God mode (toggle). Seen: the game reported immortal on, health 100 of 100. NOT tested against a real hit: no enemy was reached, and the blocked-hit counter stayed 0.",
+            "effect_vi": "Bất tử (bật / tắt). Đã thấy: game báo bất tử đang bật, máu 100 trên 100. CHƯA thử trước một đòn đánh thật: chưa gặp quái nào và bộ đếm đòn bị chặn vẫn bằng 0."
+          },
+          {
+            "key": "F2",
+            "effect": "+10,000 money and +10 skill points (press). Seen: money 1,500 became 11,500.",
+            "effect_vi": "+10.000 tiền và +10 điểm kỹ năng (bấm một lần). Đã thấy: tiền 1.500 lên 11.500."
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited money (toggle). Seen: money pinned to 999,999.",
+            "effect_vi": "Tiền vô hạn (bật / tắt). Đã thấy: tiền được giữ ở 999.999."
+          },
+          {
+            "key": "F4",
+            "effect": "No fall death and unlimited stamina (toggle). Seen: the game's no-fall-death flag set to 1 and stamina 100 of 100. NOT tested against a real fall: I did not fall off a ledge.",
+            "effect_vi": "Không chết khi rơi và thể lực vô hạn (bật / tắt). Đã thấy: cờ không chết khi rơi của game bằng 1 và thể lực 100 trên 100. CHƯA thử với một cú rơi thật: chưa rơi khỏi gờ nào."
+          },
+          {
+            "key": "F5",
+            "effect": "Move speed x2 (toggle). Seen: walking speed measured from the player position. The default mode uses the animator speed: about 6.3 units/s against 3.5 to 4.6 normal (about x1.8), player only. Mode 3 (Time.timeScale, about 7.0, enemies too) can be chosen in MFETrainer\\mfe_trainer.ini.",
+            "effect_vi": "Tốc độ di chuyển x2 (bật / tắt). Đã thấy: tốc độ đi bộ đo từ vị trí nhân vật. Chế độ mặc định dùng tốc độ animator: khoảng 6,3 đơn vị/giây so với 3,5 đến 4,6 bình thường (khoảng x1,8), chỉ người chơi. Chế độ 3 (Time.timeScale, khoảng 7,0, quái cũng nhanh theo) chọn được trong MFETrainer\\mfe_trainer.ini."
+          },
+          {
+            "key": "F6",
+            "effect": "Show pickups, weapons and characters (toggle). NOT working as far as seen: the four show flags are set, but no highlight was seen on screen in the tutorial or the gym. Treat it as unproven.",
+            "effect_vi": "Hiện vật phẩm nhặt, vũ khí và nhân vật (bật / tắt). CHƯA thấy hiệu quả: bốn cờ hiển thị được bật, nhưng không thấy viền sáng nào trên màn hình trong phần hướng dẫn hay phòng tập. Coi như chưa được chứng minh."
+          },
+          {
+            "key": "F7",
+            "effect": "Full heal and rage (press). Seen: rage (energy) 0 became 100. Health and stamina were already full, so a heal from low health was not seen.",
+            "effect_vi": "Hồi đầy máu và rage (bấm một lần). Đã thấy: rage (năng lượng) 0 lên 100. Máu và thể lực đã đầy sẵn, nên chưa thấy hồi máu từ mức thấp."
+          },
+          {
+            "key": "F8",
+            "effect": "Unlimited ammo and weapons that do not break (toggle). NOT tested: the toggle works, but no gun or enemy was reachable, and the ammo-kept and weapon-pinned counters stayed 0.",
+            "effect_vi": "Đạn vô hạn và vũ khí không hỏng (bật / tắt). CHƯA thử: nút bật tắt hoạt động, nhưng không với tới khẩu súng hay quái nào, và bộ đếm đạn được giữ và vũ khí được ghim vẫn bằng 0."
+          },
+          {
+            "key": "F11",
+            "effect": "Trainer menu language, Vietnamese / English. Seen: the menu switches to Vietnamese and back.",
+            "effect_vi": "Ngôn ngữ của menu trainer, tiếng Việt / tiếng Anh. Đã thấy: menu đổi sang tiếng Việt và đổi lại."
+          },
+          {
+            "key": "F12",
+            "effect": "Write diagnostics to MFETrainer\\mfe_trainer.log. Seen: the log gets a diag block.",
+            "effect_vi": "Ghi chẩn đoán vào MFETrainer\\mfe_trainer.log. Đã thấy: log có thêm khối diag."
+          }
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/1390410",
+        "gameBuild": "GOG build 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2, Unity 2020.3.32f1, IL2CPP, x64)",
+        "gameBuild_vi": "Bản GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2, Unity 2020.3.32f1, IL2CPP, x64)",
+        "tested": "Tried in the game (new game, tutorial level and the gym level; the real game folder with the Vietnamese pack installed; one real start, 8 of 8 hooks, ImGui overlay up). Keys sent in order: F9, F9, F2, F3, F1, F7, F4, F8, F12, F5, F11, F9. Read back from the log: money 1,500 to 11,500 (F2), money pinned to 999,999 (F3), immortal on with health 100 of 100 (F1), rage 0 to 100 (F7), the fall-death flag set to 1 (F4), a diag block (F12), and the menu in Vietnamese after F11. Speed x2 (F5) was measured from the player position (default animator mode about x1.8). The trainer and the Vietnamese pack were loaded together in that real start (8 of 8 and 5 of 5 hooks), and the installers passed fake-folder tests in both install orders. NOT tested: F6 (show items: flags set, no highlight seen, unproven), F8 (ammo and weapons: no gun or enemy reachable), one-hit kill (menu only, off by default), god mode against real enemy hits (no enemy reached), F4 against a real fall, playing with GOG Galaxy closed (the game always started with Galaxy running), other GOG builds, a game controller and game updates. A teleport-to-enemy test crashed the game and that code was removed.",
+        "tested_vi": "Đã thử trong game (game mới, màn hướng dẫn và màn phòng tập; thư mục game thật có cài gói Việt hóa; một lần mở game thật, 8 trên 8 hook, lớp phủ ImGui hiện). Phím đã gửi theo thứ tự: F9, F9, F2, F3, F1, F7, F4, F8, F12, F5, F11, F9. Đọc lại từ log: tiền 1.500 lên 11.500 (F2), tiền được giữ ở 999.999 (F3), bất tử bật với máu 100 trên 100 (F1), rage 0 lên 100 (F7), cờ không chết khi rơi bằng 1 (F4), khối diag (F12), và menu tiếng Việt sau khi bấm F11. Tốc độ x2 (F5) được đo từ vị trí nhân vật (chế độ animator mặc định khoảng x1,8). Trainer và gói Việt hóa được nạp cùng nhau trong lần mở game thật đó (8 trên 8 và 5 trên 5 hook), và trình cài đạt bài thử trên thư mục giả theo cả hai thứ tự cài. CHƯA thử: F6 (hiện vật phẩm: cờ đã bật, không thấy viền sáng, chưa được chứng minh), F8 (đạn và vũ khí: không với tới súng hay quái), hạ gục một đòn (chỉ có trong menu, mặc định tắt), bất tử trước đòn đánh thật của quái (chưa gặp quái), F4 với một cú rơi thật, chơi khi đã đóng GOG Galaxy (game luôn được mở khi Galaxy đang chạy), các bản GOG khác, tay cầm và các bản cập nhật game. Một bài thử dịch chuyển tới quái đã làm game sập và đoạn mã đó đã bị gỡ.",
+        "warnings": [
+          "Only the GOG build 1.021 is supported (GameAssembly.dll SHA-256 680D78DD...E9C2). The installer checks the hash and warns when the game was updated. Other GOG builds, a game controller and game updates were not tested.",
+          "Cheats can affect GOG Galaxy achievements and leaderboards. The trainer never calls the game's achievement reset, complete-level or unlock-all functions, but money, health and speed changes can still change what you earn, and it cannot take anything back.",
+          "Money stays in the save. The game keeps saves through the GOG Galaxy SDK (MFE*.dat in the Galaxy Storage folder). Back up your save first if you want to go back.",
+          "F6 (show items), F8 (ammo and weapons), one-hit kill, god mode against real hits and the F4 fall protection are NOT tested. The game has no jump button, so there is no unlimited jump.",
+          "Single-player only. Antivirus programs may flag any version.dll proxy; the full source and SHA256SUMS.txt are in the pack. A foreign version.dll is kept as version.dll.orig and put back on uninstall."
+        ],
+        "warnings_vi": [
+          "Chỉ hỗ trợ bản GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). Trình cài kiểm tra hash và cảnh báo khi game đã cập nhật. Các bản GOG khác, tay cầm và các bản cập nhật game chưa được thử.",
+          "Gian lận có thể ảnh hưởng tới thành tích và bảng xếp hạng của GOG Galaxy. Trainer không bao giờ gọi các hàm đặt lại thành tích, hoàn thành màn hay mở khóa tất cả của game, nhưng thay đổi tiền, máu và tốc độ vẫn có thể đổi những gì bạn nhận được, và không thể lấy lại.",
+          "Tiền vẫn nằm trong save. Game lưu qua GOG Galaxy SDK (MFE*.dat trong thư mục Storage của Galaxy). Hãy sao lưu save trước nếu muốn quay lại.",
+          "F6 (hiện vật phẩm), F8 (đạn và vũ khí), hạ gục một đòn, bất tử trước đòn đánh thật và bảo vệ khi rơi của F4 CHƯA được thử. Game không có nút nhảy nên không có nhảy vô hạn.",
+          "Chỉ dùng chơi đơn. Phần mềm diệt virus có thể báo mọi version.dll proxy; mã nguồn đầy đủ và SHA256SUMS.txt nằm trong gói. version.dll lạ được giữ thành version.dll.orig và trả lại khi gỡ."
+        ],
+        "install": [
+          "Close the game, then download the ZIP and extract it anywhere (keep all files together).",
+          "Double-click Install.bat. It finds the game through the GOG registry key, or drag the game folder onto Install.bat. It checks GameAssembly.dll and warns when the game was updated.",
+          "Start the game, open or start a game and press F9 (or Insert) to open the trainer menu. Press F11 for the Vietnamese menu.",
+          "Back up your save first (see the warnings)."
+        ],
+        "install_vi": [
+          "Đóng game, rồi tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+          "Bấm đúp Install.bat. Nó tìm thư mục game qua khóa registry của GOG, hoặc bạn kéo thả thư mục game lên Install.bat. Nó kiểm tra GameAssembly.dll và cảnh báo khi game đã cập nhật.",
+          "Mở game, vào hoặc tạo một game rồi nhấn F9 (hoặc Insert) để mở menu trainer. Nhấn F11 để chuyển menu sang tiếng Việt.",
+          "Hãy sao lưu save trước (xem phần cảnh báo)."
+        ],
+        "uninstall": "Close the game and double-click Uninstall.bat: it removes the trainer's version.dll and its log and settings files in MFETrainer, and puts back a version.dll that was there before, if any. Saves are never touched, so changes made to your save stay in the save. It does not touch the Vietnamese pack (winmm.dll, MFEVietnamese).",
+        "uninstall_vi": "Đóng game rồi bấm đúp Uninstall.bat: nó xóa version.dll của trainer cùng các tệp log và cài đặt trong MFETrainer, rồi trả lại version.dll cũ nếu trước đó có. Save không bao giờ bị đụng tới, nên thay đổi đã ghi vào save vẫn nằm trong save. Nó không đụng tới gói Việt hóa (winmm.dll, MFEVietnamese).",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/MidnightFightExpress-Vietnamese-v1.zip",
+          "summary": "Adds Tiếng Việt as an extra language: the 10th entry, after Portuguese (Brazil). No game file is changed and no language is removed. The pack is one winmm.dll proxy (5 hooks on the game's LocalizationManager) and one text file, MFEVietnamese\\strings_vi.tsv, with 3,189 keys (3,103 translated; 77 texts that are empty in English stay empty). A missing key falls back to the English text. Character and brand names stay in English. Supported build: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). On any other build the DLL stays inert and the installer stops. How to turn it on: start the game, open Settings > Language (it shows English) and press Left once to reach Tiếng Việt. The pack was installed in the real game folder and started once: all 5 hooks worked, the main menu and the language list were seen in Vietnamese with correct tone marks and no empty boxes. Seen in a scratch copy of the game: main menu, settings, the new-game popup, the difficulty screen, dialogue (bold and colour tags work, speaker names stay English), the hideout hint and the pause menu. NOT seen: the combat HUD, the skills screens, the level summary, credits, most of the 3,189 strings, long strings in the hideout and skills panels, and the game's start after the pack is removed while Vietnamese is saved. Switch the game back to English (Settings > Language) before you uninstall, because the game stores the language choice. Works together with the trainer, in any install order. The translation is machine-assisted and has not been read by a native speaker.",
+          "summary_vi": "Thêm Tiếng Việt làm ngôn ngữ phụ: mục thứ 10, sau Portuguese (Brazil). Không sửa file game nào và không xóa ngôn ngữ nào. Gói gồm một winmm.dll proxy (5 hook vào LocalizationManager của game) và một tệp văn bản MFEVietnamese\\strings_vi.tsv với 3.189 khóa (3.103 khóa đã dịch; 77 chuỗi trống trong bản tiếng Anh vẫn để trống). Khóa nào thiếu thì dùng lại bản tiếng Anh. Tên nhân vật và thương hiệu giữ nguyên tiếng Anh. Bản hỗ trợ: GOG 1.021 (GameAssembly.dll SHA-256 680D78DD...E9C2). Với bản khác, DLL không làm gì và trình cài dừng lại. Cách bật: mở game, vào Settings > Language (đang là English) rồi bấm Left một lần để tới Tiếng Việt. Gói đã được cài vào thư mục game thật và mở game một lần: cả 5 hook chạy, menu chính và danh sách ngôn ngữ hiện bằng tiếng Việt, dấu thanh đúng và không có ô trống. Đã thấy trong một bản sao thử của game: menu chính, cài đặt, hộp thoại game mới, màn chọn độ khó, hội thoại (thẻ chữ đậm và màu hoạt động, tên người nói vẫn là tiếng Anh), gợi ý ở hideout và menu tạm dừng. CHƯA thấy: HUD khi chiến đấu, các màn kỹ năng, bảng tổng kết màn chơi, credits, phần lớn trong 3.189 chuỗi, chuỗi dài trong bảng hideout và kỹ năng, và việc mở game sau khi gỡ gói trong lúc đang lưu tiếng Việt. Hãy chuyển game về English (Settings > Language) trước khi gỡ, vì game lưu lựa chọn ngôn ngữ. Dùng chung được với trainer, cài theo thứ tự nào cũng được. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
         }
       }
     ]/* FALLBACK-DATA-END */;

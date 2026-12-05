@@ -1,0 +1,221 @@
+Skills.Category.01.SkillTitle.01	Combo
+Skills.Category.01.SkillTitle.02	Đòn tầm xa
+Skills.Category.01.SkillTitle.03	Trượt
+Skills.Category.01.SkillTitle.04	Đá vật lớn
+Skills.Category.01.SkillTitle.05	Móc ngược khi lăn
+Skills.Category.01.SkillTitle.06	Ném chuỗi
+Skills.Category.01.SkillTitle.07	Choáng hạ bộ
+Skills.Category.01.SkillTitle.08	Húc nặng
+Skills.Category.01.SkillTitle.09	Đòn đập đất
+Skills.Category.02.SkillTitle.01	Gạt đòn và phản đòn
+Skills.Category.02.SkillTitle.02	Phản đòn đá
+Skills.Category.02.SkillTitle.03	Phản đòn hạ gục
+Skills.Category.02.SkillTitle.04	Gạt vũ khí
+Skills.Category.02.SkillTitle.05	Phản đòn tước vũ khí
+Skills.Category.02.SkillTitle.06	Phản đòn đoạt vũ khí
+Skills.Category.03.SkillTitle.01	Kết liễu chuỗi
+Skills.Category.03.SkillTitle.02	Kết liễu bằng môi trường
+Skills.Category.03.SkillTitle.03	Kết liễu tay không
+Skills.Category.03.SkillTitle.04	Kết liễu bằng vũ khí
+Skills.Category.03.SkillTitle.05	Kết liễu bằng súng
+Skills.Category.03.SkillTitle.06	Kết liễu dưới đất
+Skills.Category.04.SkillTitle.01	Tóm kẻ địch
+Skills.Category.04.SkillTitle.02	Đập xuống đất
+Skills.Category.04.SkillTitle.03	Kết liễu khi tóm
+Skills.Category.04.SkillTitle.04	Ném khi tóm
+Skills.Category.04.SkillTitle.05	Đòn cưỡi
+Skills.Category.04.SkillTitle.06	Tước vũ khí
+Skills.Category.04.SkillTitle.07	Giết bằng môi trường
+Skills.Category.05.SkillTitle.01	Dây tóm
+Skills.Category.05.SkillTitle.02	Dây tước vũ khí
+Skills.Category.05.SkillTitle.03	Dây điện giật
+Skills.Category.05.SkillTitle.04	Dây xoay
+Skills.Category.05.SkillTitle.05	Dây hạ gục
+Skills.Category.05.SkillTitle.06	Dây nhảy đánh
+Skills.Category.06.SkillTitle.01	Đạn Magnum
+Skills.Category.06.SkillTitle.02	Đạn điện
+Skills.Category.06.SkillTitle.03	Đạn sóng xung kích
+Skills.Category.06.SkillTitle.04	Đạn thôi miên
+Skills.Category.06.SkillTitle.05	Đạn trói
+Skills.Category.06.SkillTitle.06	Mìn phi tiêu
+Skills.Category.01.SkillDescription.01	Kết hợp đòn nhẹ và đòn nặng để tung combo mạnh hơn.
+Skills.Category.01.SkillDescription.02	Tấn công kẻ địch từ khoảng cách xa hơn.
+Skills.Category.01.SkillDescription.03	Trượt trên mặt đất để hất văng mọi kẻ địch cản đường.
+Skills.Category.01.SkillDescription.04	Đá các vật trong môi trường vào kẻ địch.
+Skills.Category.01.SkillDescription.05	Tung cú móc ngược mạnh ngay khi vừa lăn xong.
+Skills.Category.01.SkillDescription.06	Ném kẻ địch theo bất kỳ hướng nào sau vài đòn.
+Skills.Category.01.SkillDescription.07	Phá thế đỡ đòn của kẻ địch bằng một cú đá cực mạnh vào chỗ hiểm.
+Skills.Category.01.SkillDescription.08	Một đòn húc khi đang chạy, khiến kẻ địch loạng choạng lùi lại.
+Skills.Category.01.SkillDescription.09	Tung đòn đập đất mạnh để gây sát thương cho mọi kẻ địch xung quanh.
+Skills.Category.02.SkillDescription.01	Gạt đòn và phản đòn các đòn tấn công của kẻ địch.
+Skills.Category.02.SkillDescription.02	Gạt đòn và phản đòn kẻ địch bằng những cú đá.
+Skills.Category.02.SkillDescription.03	Gạt đòn và phản đòn kẻ địch bằng những cú hạ gục.
+Skills.Category.02.SkillDescription.04	Gạt đòn tấn công bằng vũ khí cận chiến ngay cả khi tay không.
+Skills.Category.02.SkillDescription.05	Gạt đòn tấn công bằng vũ khí cận chiến để tước vũ khí nhanh.
+Skills.Category.02.SkillDescription.06	Gạt đòn tấn công bằng vũ khí cận chiến để tước và đoạt vũ khí của kẻ địch.
+Skills.Category.03.SkillDescription.01	Nối chuỗi đòn bằng một đòn kết liễu mạnh.
+Skills.Category.03.SkillDescription.02	Kết liễu kẻ địch ở tường, lan can và một số vật thể trong môi trường.
+Skills.Category.03.SkillDescription.03	Kết liễu kẻ địch bằng đòn tay không.
+Skills.Category.03.SkillDescription.04	Kết liễu kẻ địch bằng vũ khí cận chiến.
+Skills.Category.03.SkillDescription.05	Kết liễu kẻ địch bằng súng.
+Skills.Category.03.SkillDescription.06	Kết liễu kẻ địch đang nằm dưới đất.
+Skills.Category.04.SkillDescription.01	Tóm kẻ địch ở gần.
+Skills.Category.04.SkillDescription.02	Đập kẻ địch xuống đất.
+Skills.Category.04.SkillDescription.03	Tung đòn kết liễu kẻ địch còn ít máu.
+Skills.Category.04.SkillDescription.04	Lôi kẻ địch đi và ném chúng theo bất kỳ hướng nào.
+Skills.Category.04.SkillDescription.05	Cưỡi lên kẻ địch và tung một loạt cú đấm mạnh.
+Skills.Category.04.SkillDescription.06	Tước vũ khí và đoạt lấy vũ khí của kẻ địch.
+Skills.Category.04.SkillDescription.07	Lôi kẻ địch đi và kết liễu chúng bằng môi trường xung quanh.
+Skills.Category.05.SkillDescription.01	Dùng súng dây để kéo kẻ địch về phía bạn.
+Skills.Category.05.SkillDescription.02	Dùng súng dây để tước vũ khí kẻ địch ở xa và đoạt lấy vũ khí của chúng.
+Skills.Category.05.SkillDescription.03	Dùng súng dây để điện giật kẻ địch.
+Skills.Category.05.SkillDescription.04	Dùng súng dây để trói kẻ địch và xoay chúng vòng vòng.
+Skills.Category.05.SkillDescription.05	Dùng súng dây để kéo kẻ địch về phía bạn và tung đòn hạ gục mạnh.
+Skills.Category.05.SkillDescription.06	Dùng súng dây để trói kẻ địch và nhảy tới tung đòn đánh mạnh.
+Skills.Category.06.SkillDescription.01	Bắn đạn magnum thông thường.
+Skills.Category.06.SkillDescription.02	Bắn đạn điện giật kẻ địch.
+Skills.Category.06.SkillDescription.03	Bắn ra một sóng năng lượng mạnh, hất ngã nhiều kẻ địch.
+Skills.Category.06.SkillDescription.04	Bắn đạn thôi miên khiến kẻ địch tạm thời chiến đấu cùng bạn.
+Skills.Category.06.SkillDescription.05	Bắn đạn làm kẻ địch tạm thời không cử động được.
+Skills.Category.06.SkillDescription.06	Bắn phi tiêu găm vào mục tiêu và phát nổ sau vài giây.
+Skills.Category.01.SkillDescriptionUsage.01	Sau một hoặc nhiều <b>ĐÒN NHẸ</b>, nhấn nút <b>ĐÒN NẶNG</b> để tung combo mạnh hơn.
+Skills.Category.01.SkillDescriptionUsage.02	Nhấn nhanh nút <b>ĐÒN NHẸ</b> về hướng kẻ địch ở xa để tung đòn tầm xa.
+Skills.Category.01.SkillDescriptionUsage.03	Khi đang <b>CHẠY NƯỚC RÚT</b>, nhấn nút <b>ĐÒN NHẸ</b> để trượt một đoạn dài, hất văng mọi kẻ địch phía trước.
+Skills.Category.01.SkillDescriptionUsage.04	Khi đứng gần vật lớn, nhấn nút <b>NHẶT</b> để tự động đá nó vào kẻ địch gần nhất.
+Skills.Category.01.SkillDescriptionUsage.05	Khi đang <b>LĂN</b>, giữ nút <b>ĐÒN NẶNG</b> để tung cú móc ngược mạnh, hạ gục kẻ địch ngay lập tức.
+Skills.Category.01.SkillDescriptionUsage.06	Nhấn nút <b>TÓM</b> ở đòn thứ ba để ném kẻ địch theo bất kỳ hướng nào.
+Skills.Category.01.SkillDescriptionUsage.07	Khi kẻ địch đang đỡ đòn, nhấn nút <b>ĐÒN KẾT LIỄU</b> để tung cú đá hạ bộ mạnh, phá thế đỡ và làm chúng choáng tạm thời.
+Skills.Category.01.SkillDescriptionUsage.08	Khi đang di chuyển, giữ nút <b>ĐÒN NẶNG</b> để húc mạnh vào kẻ địch ở gần.
+Skills.Category.01.SkillDescriptionUsage.09	Khi thanh <b>TẬP TRUNG</b> đã đầy, giữ đồng thời nút <b>HÀNH ĐỘNG</b> và <b>TẤN CÔNG</b> để tung đòn đập đất mạnh vào mọi kẻ địch xung quanh.
+Skills.Category.02.SkillDescriptionUsage.01	Dùng <b>GẠT ĐÒN</b> để chặn đòn của kẻ địch, rồi trả đũa bằng một <b>PHẢN ĐÒN</b> nhanh.
+Skills.Category.02.SkillDescriptionUsage.02	Dùng <b>GẠT ĐÒN</b> khi giữ <b>LÊN</b> để chặn đòn của kẻ địch, rồi trả đũa bằng <b>PHẢN ĐÒN</b> đá chậm nhưng mạnh.
+Skills.Category.02.SkillDescriptionUsage.03	Dùng <b>GẠT ĐÒN</b> khi giữ <b>XUỐNG</b> để chặn đòn của kẻ địch, rồi trả đũa bằng <b>PHẢN ĐÒN</b> hạ gục chậm nhưng mạnh.
+Skills.Category.02.SkillDescriptionUsage.04	Dùng <b>GẠT ĐÒN</b> để chặn đòn vũ khí của kẻ địch, rồi trả đũa bằng một <b>PHẢN ĐÒN</b> mạnh.
+Skills.Category.02.SkillDescriptionUsage.05	Dùng <b>GẠT ĐÒN</b> khi giữ <b>LÊN</b> để chặn đòn vũ khí của kẻ địch, rồi trả đũa bằng <b>PHẢN ĐÒN</b> tước vũ khí.
+Skills.Category.02.SkillDescriptionUsage.06	Dùng <b>GẠT ĐÒN</b> khi giữ <b>XUỐNG</b> để chặn đòn vũ khí của kẻ địch, rồi trả đũa bằng <b>PHẢN ĐÒN</b> đoạt vũ khí.
+Skills.Category.03.SkillDescriptionUsage.01	Sau hai <b>ĐÒN NHẸ</b> trở lên, giữ nút <b>ĐÒN KẾT LIỄU</b> để kết thúc chuỗi đòn bằng một cú thật mạnh.
+Skills.Category.03.SkillDescriptionUsage.02	Khi kẻ địch bị ép sát vào môi trường, <b>ĐÒN KẾT LIỄU</b> sẽ tự động được kích hoạt.
+Skills.Category.03.SkillDescriptionUsage.03	Nhấn nút <b>ĐÒN KẾT LIỄU</b> khi kẻ địch bị choáng để kết liễu chúng bằng đòn cận chiến tay không mạnh mẽ.
+Skills.Category.03.SkillDescriptionUsage.04	Nhấn nút <b>ĐÒN KẾT LIỄU</b> khi kẻ địch bị choáng để kết liễu chúng bằng đòn vũ khí cận chiến mạnh mẽ.
+Skills.Category.03.SkillDescriptionUsage.05	Nhấn nút <b>ĐÒN KẾT LIỄU</b> khi kẻ địch bị choáng để kết liễu chúng bằng súng trường, shotgun và súng lục.
+Skills.Category.03.SkillDescriptionUsage.06	Khi kẻ địch bị choáng nằm dưới đất, nhấn nút <b>ĐÒN KẾT LIỄU</b> để kết liễu chúng bằng đòn dưới đất.
+Skills.Category.04.SkillDescriptionUsage.01	Nhấn <b>TÓM</b> để tóm kẻ địch ở gần, rồi liên tục nhấn nhanh <b>TẤN CÔNG</b> để đánh nhiều lần.
+Skills.Category.04.SkillDescriptionUsage.02	Nhấn <b>TÓM</b> để tóm kẻ địch ở gần, rồi nhấn nhanh nút <b>TƯƠNG TÁC</b> để đập chúng xuống đất.
+Skills.Category.04.SkillDescriptionUsage.03	Nhấn <b>TÓM</b> để tóm kẻ địch ở gần, rồi nhấn nhanh <b>TẤN CÔNG</b> để gây sát thương. Khi máu kẻ địch đủ thấp, <b>ĐÒN KẾT LIỄU</b> sẽ tự động được kích hoạt.
+Skills.Category.04.SkillDescriptionUsage.04	Nhấn <b>TÓM</b> để tóm và lôi kẻ địch ở gần, rồi nhấn nhanh <b>NÉM</b> để quăng chúng theo bất kỳ hướng nào.
+Skills.Category.04.SkillDescriptionUsage.05	Nhấn <b>TÓM</b> để tóm kẻ địch ở gần, rồi nhấn <b>TÓM</b> lần nữa để quật chúng xuống đất và cưỡi lên. Liên tục nhấn nhanh <b>TẤN CÔNG</b> để đánh nhiều lần. Khi đang <b>CHẠY NƯỚC RÚT</b>, nhấn <b>TÓM</b> trước mặt kẻ địch để quật ngã và cưỡi lên chúng ngay lập tức.
+Skills.Category.04.SkillDescriptionUsage.06	Nhấn <b>TÓM</b> để tóm kẻ địch ở gần, rồi nhấn nhanh <b>NHẶT</b> ngay để tước và đoạt vũ khí của chúng.
+Skills.Category.04.SkillDescriptionUsage.07	Nhấn <b>TÓM</b> để tóm và lôi kẻ địch ở gần, rồi dùng <b>ĐÒN KẾT LIỄU</b> với môi trường xung quanh để giết chúng.
+Skills.Category.05.SkillDescriptionUsage.01	Nhấn <b>TÓM</b> về hướng kẻ địch ở xa để bắn dây vào chúng. Sau đó nhấn <b>TÓM</b> lần nữa để trói và tóm chúng, hoặc nhấn nhanh <b>ĐÒN NHẸ</b> để đấm chúng.
+Skills.Category.05.SkillDescriptionUsage.02	Nhấn <b>TÓM</b> về hướng kẻ địch ở xa để bắn dây vào chúng. Sau đó nhấn <b>NHẶT</b> để tước và đoạt vũ khí của chúng.
+Skills.Category.05.SkillDescriptionUsage.03	Nhấn <b>TÓM</b> về hướng kẻ địch ở xa để bắn dây vào chúng. Sau đó nhấn <b>GẠT ĐÒN</b> để điện giật kẻ địch và mọi kẻ đứng gần.
+Skills.Category.05.SkillDescriptionUsage.04	Nhấn <b>TÓM</b> về hướng kẻ địch ở xa để bắn dây vào chúng. Sau đó giữ <b>CHẠY NƯỚC RÚT</b> để xoay kẻ địch vòng vòng, và thả nút bất cứ lúc nào để ném chúng đi.
+Skills.Category.05.SkillDescriptionUsage.05	Nhấn <b>TÓM</b> về hướng kẻ địch ở xa để bắn dây vào chúng. Sau đó giữ <b>ĐÒN NẶNG</b> để tung đòn hạ gục mạnh.
+Skills.Category.05.SkillDescriptionUsage.06	Nhấn <b>TÓM</b> về hướng kẻ địch ở xa để bắn dây vào chúng. Sau đó nhấn <b>HÀNH ĐỘNG</b> để nhảy tới tung đòn mạnh, hất ngã kẻ địch và mọi kẻ đứng gần.
+Skills.Category.06.SkillDescriptionUsage.01	Nhấn <b>VŨ KHÍ PHỤ</b> để bắn đạn magnum.
+Skills.Category.06.SkillDescriptionUsage.02	Nhấn <b>VŨ KHÍ PHỤ</b> để bắn đạn điện giật kẻ địch.
+Skills.Category.06.SkillDescriptionUsage.03	Nhấn <b>VŨ KHÍ PHỤ</b> để bắn ra sóng năng lượng mạnh, hất ngã nhiều kẻ địch phía trước.
+Skills.Category.06.SkillDescriptionUsage.04	Nhấn <b>VŨ KHÍ PHỤ</b> để bắn đạn khiến kẻ địch quay sang tấn công đồng bọn trong một lúc.
+Skills.Category.06.SkillDescriptionUsage.05	Nhấn <b>VŨ KHÍ PHỤ</b> để trói kẻ địch và làm chúng tạm thời không cử động được.
+Skills.Category.06.SkillDescriptionUsage.06	Nhấn <b>VŨ KHÍ PHỤ</b> để bắn nhiều phi tiêu có thể găm vào môi trường hoặc kẻ địch rồi phát nổ sau vài giây.
+Skills.Category.01.SkillTips.01	Mỗi cách kết hợp đòn có hiệu quả khác nhau với từng loại kẻ địch.
+Skills.Category.01.SkillTips.02	Bạn có thể tránh bị bắn khi đang thực hiện đòn này.
+Skills.Category.01.SkillTips.03	Kẻ địch vừa trúng đòn sẽ ít có khả năng đỡ các đòn tiếp theo trong một lúc.
+Skills.Category.01.SkillTips.04	Đá vật vào kẻ địch nhanh hơn là nhặt lên rồi ném.
+Skills.Category.01.SkillTips.05	Một số kẻ địch mạnh hơn có khả năng kháng đòn này tốt hơn.
+Skills.Category.01.SkillTips.06	Ném kẻ địch vào những kẻ địch khác có thể làm chúng ngã.
+Skills.Category.01.SkillTips.07	Một số kẻ địch mạnh hơn có khả năng kháng đòn này tốt hơn.
+Skills.Category.01.SkillTips.08	Một số kẻ địch mạnh hơn có khả năng kháng đòn này tốt hơn.
+Skills.Category.01.SkillTips.09	Càng ở gần kẻ địch, bạn càng gây nhiều sát thương.
+Skills.Category.02.SkillTips.01	Khi ở chế độ Thịnh nộ, phản đòn sẽ giết kẻ địch ngay lập tức.
+Skills.Category.02.SkillTips.02	Khi ở chế độ Thịnh nộ, phản đòn sẽ giết kẻ địch ngay lập tức.
+Skills.Category.02.SkillTips.03	Khi ở chế độ Thịnh nộ, phản đòn sẽ giết kẻ địch ngay lập tức.
+Skills.Category.02.SkillTips.04	Khi ở chế độ Thịnh nộ, phản đòn sẽ giết kẻ địch ngay lập tức.
+Skills.Category.02.SkillTips.05	Khi ở chế độ Thịnh nộ, phản đòn sẽ giết kẻ địch ngay lập tức.
+Skills.Category.02.SkillTips.06	Khi ở chế độ Thịnh nộ, phản đòn sẽ giết kẻ địch ngay lập tức.
+Skills.Category.03.SkillTips.01	Kẻ địch còn điểm phòng thủ có thể thoát khỏi đòn này.
+Skills.Category.03.SkillTips.02	Một số kẻ địch mạnh hơn có khả năng kháng đòn này tốt hơn.
+Skills.Category.03.SkillTips.03	-
+Skills.Category.03.SkillTips.04	-
+Skills.Category.03.SkillTips.05	-
+Skills.Category.03.SkillTips.06	-
+Skills.Category.04.SkillTips.01	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.04.SkillTips.02	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.04.SkillTips.03	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.04.SkillTips.04	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.04.SkillTips.05	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.04.SkillTips.06	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.04.SkillTips.07	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.05.SkillTips.01	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.05.SkillTips.02	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.05.SkillTips.03	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.05.SkillTips.04	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.05.SkillTips.05	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.05.SkillTips.06	Phải phá thế phòng thủ của kẻ địch thì mới dùng được kỹ năng này lên chúng.
+Skills.Category.06.SkillTips.01	-
+Skills.Category.06.SkillTips.02	Kẻ địch trong bán kính nhỏ quanh mục tiêu cũng sẽ bị điện giật.
+Skills.Category.06.SkillTips.03	Hất ngã được tối đa 3 kẻ địch cùng lúc.
+Skills.Category.06.SkillTips.04	Mọi kẻ địch đều có thể bị thôi miên.
+Skills.Category.06.SkillTips.05	Sau khi kẻ địch bị trói chung với nhau, tấn công mục tiêu chính có thể giải thoát những kẻ còn lại.
+Skills.Category.06.SkillTips.06	Mìn phi tiêu có thể găm vào môi trường và sẽ phát nổ theo giờ hẹn.
+Levels.LevelTitle.00	Căn hộ
+Levels.LevelTitle.01	Nhà máy
+Levels.LevelTitle.02	Bro-tel
+Levels.LevelTitle.03	Tàu đi làm
+Levels.LevelTitle.04	Ga Metro
+Levels.LevelTitle.05	Nhà vệ sinh
+Levels.LevelTitle.06	Metro bỏ hoang
+Levels.LevelTitle.07	Đường hầm tàu
+Levels.LevelTitle.08	Cống ngầm
+Levels.LevelTitle.09	Xưởng đóng tàu
+Levels.LevelTitle.10	The S.S. Muggler
+Levels.LevelTitle.11	Giàn khoan dầu
+Levels.LevelTitle.12	Wavechase
+Levels.LevelTitle.13	Trung tâm sơ tán dân thường
+Levels.LevelTitle.14	Trạm xăng
+Levels.LevelTitle.15	Motel
+Levels.LevelTitle.16	Quán ăn Hawthorne
+Levels.LevelTitle.17	Studio game
+Levels.LevelTitle.18	Ga tàu
+Levels.LevelTitle.19	Khu ổ chuột
+Levels.LevelTitle.20	Fight Club
+Levels.LevelTitle.21	Quán rượu
+Levels.LevelTitle.22	Sòng bạc Nga
+Levels.LevelTitle.23	Đường cao tốc
+Levels.LevelTitle.24	Sân bay
+Levels.LevelTitle.25	Máy bay
+Levels.LevelTitle.26	Công trường
+Levels.LevelTitle.27	Nhà thờ
+Levels.LevelTitle.28	Nghĩa địa
+Levels.LevelTitle.29	Ngoại ô
+Levels.LevelTitle.30	Hộp đêm
+Levels.LevelTitle.31	Phòng VIP
+Levels.LevelTitle.32	Hẻm tối
+Levels.LevelTitle.33	Bãi đỗ xe
+Levels.LevelTitle.34	Sảnh chính
+Levels.LevelTitle.35	Thang máy dịch vụ
+Levels.LevelTitle.36	Tầng tám mươi
+Levels.LevelTitle.37	Vượt ngục
+Levels.LevelTitle.38	Phòng thí nghiệm
+Levels.LevelTitle.39	Văn phòng
+Levels.LevelTitle.40	Sân thượng
+Levels.LevelDescription.00	Màn đêm buông xuống một thành phố đang bị tội phạm bao vây và thâu tóm.
+Levels.LevelDescription.01	<color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> lên đường tìm mục tiêu đầu tiên, <color="green">Lil' Tony</color>, nhằm dập tắt cuộc thâu tóm của giới tội phạm tại City of Tomorrow.
+Levels.LevelDescription.02	Giờ nhà máy vũ khí của <color="green">Lil' Tony</color> đã ngừng hoạt động, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> truy lùng chính hắn.
+Levels.LevelDescription.03	Khi <color="green">Lil' Tony</color> đã chết và việc sản xuất vũ khí đình trệ, Operation Neo Dawn lãnh đòn nặng đầu tiên, giới tội phạm bị hạn chế nguồn chất nổ chết người. <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> lần theo manh mối mới, với rắc rối bám sát phía sau.
+Levels.LevelDescription.04	Bị <color="yellow">Bozos</color> truy đuổi theo lệnh của <color="red">Ông Trùm</color>, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> đến ga Metro của thành phố để tìm mục tiêu tiếp theo, <color="green">The Rat King</color>.
+Levels.LevelDescription.05	Để tránh kẻ địch và tìm ra <color="green">The Rat King</color> nhanh hơn, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> đi tắt qua nhà vệ sinh của ga Metro.
+Levels.LevelDescription.06	Xong trận hỗn chiến trong nhà vệ sinh, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> băng qua một đoạn Metro bỏ hoang để tìm lối vào hang ổ của <color="green">The Rat King</color>.
+Levels.LevelDescription.07	Với đám tay sai bám sát phía sau, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> liều băng qua một đường hầm Metro tấp nập để đến hang ổ của <color="green">The Rat King</color>.
+Levels.LevelDescription.08	Sau khi thoát chết trong gang tấc khỏi những đoàn tàu lao nhanh, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> đến hang ổ đầy chất độc của <color="green">The Rat King</color>.
+Levels.LevelDescription.09	Khi <color="green">The Rat King</color> và kế hoạch tràn ngập thành phố bằng lũ <color="yellow">Ratboys</color> đột biến đã bị nghiền nát, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> đến một xưởng đóng tàu địa phương để săn mục tiêu kế tiếp, một tay buôn lậu vũ khí tên <color="green">Arlena</color>.
+Levels.LevelDescription.10	Sau khi thoát khỏi số phận bị nghiền bẹp bởi một gã điều khiển cần cẩu tâm thần, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> lên con tàu buôn lậu S.S. Muggler để đối mặt với <color="green">Arlena</color>.
+Levels.LevelDescription.11	Những lời cuối của <color="green">Arlena</color> để lại những bí mật về quá khứ và nhiều câu hỏi về hiện tại, trong khi <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> lên đường phá hủy giàn khoan dầu của ả, trái tim của đường dây buôn lậu, và giáng thêm một đòn vào Operation Neo Dawn.
+Levels.LevelDescription.12	Từ cách thoát khỏi vụ nổ giàn khoan, mọi chuyện biến thành một cuộc rượt đuổi căng thẳng bằng mô tô nước trên vịnh, khi <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> tìm cách cắt đuôi kẻ địch để tiếp tục săn mục tiêu kế tiếp.
+Levels.LevelDescription.13	Sau khi phá hủy giàn khoan dầu của <color="green">Arlena</color> và thoát khỏi cuộc đối đầu căng thẳng trên mô tô nước, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> đến bến tàu, rồi nhận ra mình đang ở trong một cái bẫy của <color="red">Ông Trùm</color>, ngụy trang thành Trung tâm sơ tán dân thường.
+Levels.LevelDescription.14	Sau khi chôn vùi một nhóm <color="yellow">Pirates</color> tâm thần chuyên mổ lấy nội tạng, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> truy tìm tung tích của mục tiêu ngon lành nhất từ trước đến nay, <color="green">Chef Favreau</color>.
+Levels.LevelDescription.15	Đã có vị trí của <color="green">Chef Favreau</color> trong tay và bị một đám <color="yellow">bros</color> sát nhân truy đuổi, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> xuyên qua một nhà nghỉ gần đó, vừa đánh vừa tiến về quán ăn Hawthorne.
+Levels.LevelDescription.16	Khi đám <color="yellow">bros</color> và <color="yellow">bruhs</color> đang quay sang đánh nhau, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> lẻn đến quán ăn Hawthorne để biến chính <color="green">Chef Favreau</color> thành bữa ăn.
+Levels.LevelDescription.17	Những lời cuối của <color="green">Chef Favreau</color>, tiết lộ mối quan hệ cha mẹ và con cái, cứ quanh quẩn trong đầu <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> khi họ đi tìm một nơi yên tĩnh, an toàn, ngoài tầm với của lực lượng cảnh sát tham nhũng đang truy lùng họ.
+Levels.LevelDescription.18	Chút hiểu biết ít ỏi về một chiến dịch phụ bí ẩn tên Mission Killitary khiến <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> lên tàu đến khu ổ chuột của thành phố để tìm thêm thông tin.
+Levels.LevelDescription.19	Vừa đến khu ổ chuột, <color=#3186D6>Babyface</color> và <color=#3186D6>Droney</color> đối đầu với các thành viên của một giáo phái bí ẩn trong lúc tìm thông tin về Mission Killitary.
