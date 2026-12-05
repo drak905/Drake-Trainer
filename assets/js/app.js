@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 37 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 38 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">37</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">38</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">22</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">23</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -89,6 +89,7 @@
       tr_crashlands: 'Gói Việt hóa đặt tiếng Việt vào chỗ của tiếng Trung (zh-CN) trong game: khoảng 8.830 đoạn chữ (86.000 từ: menu, vật phẩm, sinh vật, nhiệm vụ và toàn bộ hội thoại cốt truyện) trong 5 tệp json. Không sửa Crashlands.exe và data.win; khi đã cài, tiếng Trung sẽ không còn. Trong game vào Settings > Interface > Language rồi bấm mũi tên phải một lần để tới Tiếng Việt. Đã xem trực tiếp (trên bản sao): menu chính, cài đặt, màn chọn chế độ và độ khó, phụ đề mở đầu, khoảng 40 câu hội thoại đầu game, menu tạm dừng, bảng nhân vật, nhiệm vụ và bản đồ. Chưa xem: mô tả vật phẩm và sinh vật, chế tạo, cửa hàng, boss, nhiệm vụ về sau, chế độ sandbox và creative. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
       tr_guac2: 'Gói thêm Tiếng Việt làm mục thứ 10 của Options > Language, nên không ngôn ngữ nào bị mất (gói dùng ô ChineseTraditional còn trống của game). Khoảng 3.190 đoạn chữ riêng biệt (menu, hội thoại, nhiệm vụ phụ, nâng cấp, cúp, hướng dẫn, credits) được dịch và các chữ cái tiếng Việt được thêm vào font của game. Chỉ Game64.exe và misc.dat bị đổi: trình cài kiểm tra SHA-256 của chúng, giữ bản gốc trong VietnamesePatch_backup, và Uninstall.bat (hoặc Verify của Epic) trả chúng lại. Trong game vào Options > Language > Tiếng Việt rồi xác nhận bằng Yes. Hãy mở game từ Epic Games launcher (không có đăng nhập Epic thì game thoát); nếu lần mở đầu chỉ hiện cửa sổ đen, hãy thêm tham số khởi động -window. CHƯA XEM TRONG GAME: chưa thấy màn hình nào với gói này vì game chưa từng được mở. Danh sách ngôn ngữ, menu, hội thoại, HUD, cửa hàng, bản đồ, credits, độ vừa của chữ trong khung và hình dạng chữ mới ở font nhỏ đều chưa kiểm, và chữ tiếng Anh vẽ sẵn trong ảnh của resources.dat sẽ vẫn là tiếng Anh. Đã kiểm ngoài game bằng hash: các tệp dựng lại, cài, cài lại và gỡ trên thư mục thử, và 23 tệp ngôn ngữ giữ nguyên số dòng. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer.',
       tr_bermuda: 'Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được.',
+      tr_moonlighter: 'Thêm Tiếng Việt làm ngôn ngữ thứ 14 của game, là mục cuối trong Options > Game > Language. Khoảng 3.370 đoạn chữ của game được dịch (menu, tùy chọn, hướng dẫn, vật phẩm, công thức, bestiary, nhiệm vụ, người dân thị trấn, ghi chú, kết thúc, và chữ của DLC Wanderer và bản mobile); hai đoạn credits và mọi đoạn chưa có bản dịch vẫn là tiếng Anh. Font pixel Fairfax có sẵn của game được dùng (nó có đủ chữ cái tiếng Việt), nên giao diện vẫn giống bản gốc, và gói không kèm font nào. Không sửa file game nào: một plugin BepInEx 5 thêm ngôn ngữ vào bộ nhớ và đọc vi.tsv nằm cạnh nó. Trình cài chỉ nhận bản GOG 1.14.37.14, và Uninstall.bat đặt lại ngôn ngữ đã lưu về English sau khi sao lưu options.ini có kiểm tra hash. Đã thấy trong game (bản sao dev): danh sách ngôn ngữ có Tiếng Việt, menu chính sau khi khởi động lại, dấu thanh, chữ intro, màn hình tải, phòng hầm ngục đầu tiên và HUD, Options (Game, Graphics, Sound, Controls), một căn nhà trong thị trấn và túi đồ. CHƯA thấy: cửa hàng và bảng giá, nhiệm vụ và bảng thị trấn, bestiary, ghi chú của Pete, truyện của Zenon, hội thoại của người dân, nâng cấp thương nhân, công thức và phù phép, kết thúc và credits, menu tạm dừng, game-over, và chữ của DLC và bản mobile. 39 đoạn dài hơn gợi ý độ dài của game, và chữ vẽ trong hình (logo, biển hiệu) vẫn là tiếng Anh. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer (cùng một bộ nạp BepInEx), cài theo thứ tự nào cũng được.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -4848,6 +4849,159 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DownInBermuda-Vietnamese-v1.zip",
           "summary": "Puts Tiếng Việt in the place of the game's Français (Canada) language. In the game open Options (the gear icon on the main menu) > Language and choose Tiếng Việt (the row after français (France)). All 400 texts of the game's own text database are translated (menus, options, controls, credits, achievements, island names, story dialogue, error messages); names such as Milton, Quack and Kraken stay English. While Vietnamese is on, the game's own NotoSansCJK font replaces Futura, which has no Vietnamese tone marks. No game file is changed: the pack is a winmm.dll proxy plus one data file, and Uninstall.bat brings back Français (Canada). Start the game from the Epic Games launcher. Seen in the real game: Options, Controls, Credits, Achievements, the title screen and the first dialogue lines with tone marks, and the choice kept after a restart. NOT seen: the pause menu, star map text, most story dialogue, Kraken, pirate and turtle lines, the save-slot screen, error and cloud-conflict dialogs, long-line fit in speech bubbles, gamepad, other resolutions, fullscreen and the Steam build. The translation is machine-assisted and has not been read by a native speaker. Epic cloud sync can carry the language setting to your account. Antivirus may flag any winmm.dll proxy. Works together with the trainer (it uses version.dll), in any install order.",
           "summary_vi": "Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được."
+        }
+      },
+      {
+        "id": "moonlighter",
+        "title": "Moonlighter",
+        "version": "v1.0.0",
+        "engine": "Unity 2019.2 Mono",
+        "injection": "BepInEx 5.4.23.3 + Harmony (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/moonlighter.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Moonlighter-Trainer-v1.zip",
+        "repoFolder": "trainers/38.Moonlighter",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Roguelike",
+          "Action",
+          "Adventure",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable in-game trainer for Moonlighter (11 bit studios, GOG build 1.14.37.14, Unity 2019.2.7f2 Mono, single-player): a BepInEx 5 + Harmony plugin (MoonlighterTrainer.dll) with a menu on the left of the screen (F9 hides it) and one F-key per feature. No game file is changed, and GOG Galaxy is not needed to start the game. The installer checks Moonlighter.exe and Assembly-CSharp.dll by SHA-256 and refuses any other build. The game has no jump, so F4 is a roll without cooldown plus no hole fall. God mode uses the game's own god mode and FLIES; Gold, potions and items go into your normal save, and gold of 5,000 / 50,000 / 100,000 / 1,000,000 unlocks the gold achievements in the save. The game's debug panel is never turned on. Seen working in a scratch copy of the game with the real F-keys: god mode against the game's damage method, +100,000 gold, unlimited gold, roll and fall skip, speed value, automap, heal, potions, give item, teleport and the menu in English and Vietnamese. Works together with the Vietnamese pack (they share one BepInEx loader).",
+        "description_vi": "Trainer chạy ngay trong game cho Moonlighter (11 bit studios, bản GOG 1.14.37.14, Unity 2019.2.7f2 Mono, chơi một người): plugin BepInEx 5 + Harmony (MoonlighterTrainer.dll) có menu ở bên trái màn hình (F9 để ẩn) và mỗi tính năng một phím F. Không sửa file game nào, và không cần GOG Galaxy để mở game. Trình cài kiểm tra Moonlighter.exe và Assembly-CSharp.dll bằng SHA-256 và từ chối mọi bản khác. Game không có nút nhảy, nên F4 là lăn không hồi chiêu cộng không rơi hố. Bất tử dùng chế độ bất tử có sẵn của game và BAY; vàng, thuốc và vật phẩm đi vào save thường của bạn, và vàng đạt 5.000 / 50.000 / 100.000 / 1.000.000 sẽ mở các thành tựu vàng trong save. Bảng debug của game không bao giờ được bật. Đã thấy chạy trong một bản sao thử của game bằng phím F thật: bất tử trước hàm sát thương của game, +100.000 vàng, vàng vô hạn, lăn và bỏ qua rơi hố, giá trị tốc độ, tự mở bản đồ, hồi máu, thuốc, thêm vật phẩm, dịch chuyển và menu tiếng Anh và tiếng Việt. Dùng chung được với gói Việt hóa (cùng một bộ nạp BepInEx).",
+        "features": [
+          "In-game menu (F9)",
+          "God Mode (F1, flies; GodModeStyle = block is the no-flying alternative)",
+          "Add 100,000 Gold (F2)",
+          "Unlimited Gold (F3)",
+          "Roll without cooldown + no hole fall (F4, the game has no jump)",
+          "2x Move Speed (F5)",
+          "Automap: every room of the floor (F6)",
+          "Full Heal (F7)",
+          "Unlimited Potions (F8)",
+          "Teleport to the floor end (F10)",
+          "English / Tiếng Việt menu (F11), give an item stack (F12)"
+        ],
+        "features_vi": [
+          "Menu trong game (F9)",
+          "Bất tử (F1, bay; GodModeStyle = block là cách không bay)",
+          "Cộng 100.000 vàng (F2)",
+          "Vàng vô hạn (F3)",
+          "Lăn không hồi chiêu + không rơi hố (F4, game không có nút nhảy)",
+          "Tốc độ di chuyển x2 (F5)",
+          "Tự mở bản đồ: mọi phòng của tầng (F6)",
+          "Hồi đầy máu (F7)",
+          "Thuốc vô hạn (F8)",
+          "Dịch chuyển tới cuối tầng (F10)",
+          "Menu English / Tiếng Việt (F11), thêm một chồng vật phẩm (F12)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F9",
+            "effect": "Hide / show the trainer menu (the menu is on the left of the screen and lists ON / OFF for every toggle). Seen working in the menus, the tutorial and a dungeon.",
+            "effect_vi": "Ẩn / hiện menu trainer (menu nằm bên trái màn hình và hiện ON / OFF cho từng chức năng). Đã thấy chạy trong menu, màn hướng dẫn và hầm ngục."
+          },
+          {
+            "key": "F1",
+            "effect": "God mode (toggle): the game's own SetGodMode, so Will cannot be hurt and FLIES (holes and low obstacles do not stop him). Config GodModeStyle = block blocks damage with no flying instead. Seen: HP stayed 100/100 after two 30-damage hits through the game's damage method, and the flag was set again after the game's short-invincibility timer. NOT tested: flying through walls, boss rooms, real enemy hits, traps.",
+            "effect_vi": "Bất tử (bật / tắt): dùng SetGodMode có sẵn của game, nên Will không bị thương và BAY (hố và vật cản thấp không cản được). Cấu hình GodModeStyle = block thì chỉ chặn sát thương, không bay. Đã thấy: HP giữ 100/100 sau hai lần nhận 30 sát thương qua hàm sát thương của game, và cờ được đặt lại sau bộ đếm bất tử ngắn của game. CHƯA thử: bay xuyên tường, phòng boss, đòn đánh thật của quái, bẫy."
+          },
+          {
+            "key": "F2",
+            "effect": "+100,000 gold (press; the amount is in the config). Seen: gold 200 to 100,200 on the HUD.",
+            "effect_vi": "+100.000 vàng (bấm một lần; số lượng chỉnh trong cấu hình). Đã thấy: vàng 200 lên 100.200 trên HUD."
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited gold (toggle): spending gold is skipped at the game's one spend entry (all 19 game sites use it), the same for slime coins. Seen: a spend of 50 kept the gold with F3 on and took it with F3 off. NOT tested: a real shop buy.",
+            "effect_vi": "Vàng vô hạn (bật / tắt): việc trừ vàng bị bỏ qua tại cổng chi tiêu duy nhất của game (cả 19 chỗ trong game dùng nó), tương tự với slime coin. Đã thấy: trừ 50 vàng vẫn giữ nguyên khi bật F3 và bị trừ khi tắt. CHƯA thử: một lần mua đồ thật ở cửa hàng."
+          },
+          {
+            "key": "F4",
+            "effect": "This game has NO jump. F4 (toggle) = the roll has no cooldown (roll again at once) and Will never falls into holes. Seen: roll ready again after two uses, and the fall call skipped (control: it falls with F4 off). NOT tested: walking into a real hole.",
+            "effect_vi": "Game KHÔNG có nút nhảy. F4 (bật / tắt) = lăn không hồi chiêu (lăn lại ngay) và Will không bao giờ rơi xuống hố. Đã thấy: lăn sẵn sàng lại sau hai lần dùng, và lệnh rơi bị bỏ qua (đối chứng: tắt F4 thì rơi). CHƯA thử: đi vào một cái hố thật."
+          },
+          {
+            "key": "F5",
+            "effect": "Move speed x2 (toggle). Seen: the speed value 185 to 370 and back. The walking distance was not measured.",
+            "effect_vi": "Tốc độ chạy x2 (bật / tắt). Đã thấy: giá trị tốc độ 185 lên 370 rồi về lại. Quãng đường đi thực tế chưa đo."
+          },
+          {
+            "key": "F6",
+            "effect": "Automap (toggle): the dungeon map shows every room with the game's own room icons (chests, enemies, portal); repeated every 8 seconds on a floor. Floor pickups have no icon in the game and are not shown. Seen: on a real 12-room floor 1 of 11 minimap rooms became 11 of 11. The tutorial floor has no minimap.",
+            "effect_vi": "Tự mở bản đồ (bật / tắt): bản đồ hầm ngục hiện mọi phòng cùng biểu tượng phòng có sẵn của game (rương, quái, cổng); lặp lại mỗi 8 giây trên một tầng. Vật phẩm nằm dưới sàn không có biểu tượng trong game nên không hiện. Đã thấy: trên một tầng thật 12 phòng, 1 trên 11 phòng bản đồ nhỏ thành 11 trên 11. Tầng hướng dẫn không có bản đồ nhỏ."
+          },
+          {
+            "key": "F7",
+            "effect": "Full heal (press). Seen: HP 40 to 100.",
+            "effect_vi": "Hồi đầy máu (bấm một lần). Đã thấy: HP 40 lên 100."
+          },
+          {
+            "key": "F8",
+            "effect": "Unlimited potions (toggle): the equipped potion stack is kept full; the first potion in the bag is equipped if none is. Selling, crafting and trading are never blocked. Seen: HP Potion IV kept at 5/5, and back to 5/5 within 1.5 seconds after the stack was set to 1. NOT tested: a real potion use.",
+            "effect_vi": "Thuốc vô hạn (bật / tắt): chồng thuốc đang trang bị luôn đầy; nếu chưa trang bị thì thuốc đầu tiên trong túi được trang bị. Bán, chế tạo và trao đổi không bao giờ bị chặn. Đã thấy: HP Potion IV giữ 5/5, và về lại 5/5 trong vòng 1,5 giây sau khi chồng bị đặt về 1. CHƯA thử: dùng thuốc thật."
+          },
+          {
+            "key": "F10",
+            "effect": "Teleport to the end of the floor (press), only on a floor that has an exit or a boss door; on the tutorial floor it says so and does nothing. Seen on a real floor: position y -7.6 to 1551. NOT tested: the boss-door branch.",
+            "effect_vi": "Dịch chuyển tới cuối tầng (bấm một lần), chỉ ở tầng có lối ra hoặc cửa boss; ở tầng hướng dẫn trainer báo không có và không làm gì. Đã thấy trên một tầng thật: tọa độ y -7,6 thành 1551. CHƯA thử: nhánh cửa boss."
+          },
+          {
+            "key": "F11",
+            "effect": "Menu language: English / Tiếng Việt, with all tone marks. Seen working.",
+            "effect_vi": "Ngôn ngữ menu: English / Tiếng Việt, đủ dấu thanh. Đã thấy chạy."
+          },
+          {
+            "key": "F12",
+            "effect": "Give a full stack of one item (press; default HP Potion IV, the name is in the config). Seen: HP Potion IV x5 in the bag.",
+            "effect_vi": "Thêm một chồng đầy của một vật phẩm (bấm một lần; mặc định HP Potion IV, tên chỉnh trong cấu hình). Đã thấy: HP Potion IV x5 trong túi."
+          }
+        ],
+        "store": "GOG",
+        "steamUrl": "https://store.steampowered.com/app/606150",
+        "gameBuild": "GOG build 1.14.37.14 (Unity 2019.2.7f2 Mono, x64)",
+        "gameBuild_vi": "Bản GOG 1.14.37.14 (Unity 2019.2.7f2 Mono, x64)",
+        "tested": "Tested in a scratch copy of the GOG build 1.14.37.14 (GOG Galaxy not running) with real F-key presses, the state read back from the game: god mode (HP 100/100 after two 30-damage hits through the game's damage method), gold 200 to 100,200, unlimited gold (a spend of 50 kept), roll ready after two uses and the hole fall skipped (control falls), speed 185 to 370, automap 1 to 11 of 11 minimap rooms on a real floor, heal 40 to 100, HP Potion IV kept 5/5, give item, teleport on a real floor (y -7.6 to 1551) and the menu in English and Vietnamese. The install on this PC was started once (about 30 seconds): the trainer and the Vietnamese plugin loaded and no original game file changed (0 of 316). The installer and uninstaller passed 20 of 20 sandbox tests, and both packs in both orders 11 of 11. NOT tested: flying through walls and bosses with god mode on, real enemy hits and traps, a real shop buy, walking into a real hole, a real potion use, F10 on the boss-door branch, long play, starting through GOG Galaxy, GOG Verify / Repair, and an install on another PC (only fake folders and this PC's registry key).",
+        "tested_vi": "Đã thử trong một bản sao thử của bản GOG 1.14.37.14 (GOG Galaxy không chạy) bằng phím F thật, trạng thái được đọc lại từ game: bất tử (HP 100/100 sau hai lần nhận 30 sát thương qua hàm sát thương của game), vàng 200 lên 100.200, vàng vô hạn (trừ 50 vẫn giữ nguyên), lăn sẵn sàng sau hai lần dùng và bỏ qua rơi hố (đối chứng: vẫn rơi), tốc độ 185 lên 370, tự mở bản đồ 1 lên 11 trên 11 phòng bản đồ nhỏ ở một tầng thật, hồi máu 40 lên 100, HP Potion IV giữ 5/5, thêm vật phẩm, dịch chuyển ở một tầng thật (y -7,6 thành 1551) và menu tiếng Anh và tiếng Việt. Bản cài trên máy này đã được mở một lần (khoảng 30 giây): trainer và plugin Việt hóa đều nạp được và không file game gốc nào bị đổi (0 trên 316). Trình cài và gỡ đạt 20 trên 20 bài thử trong sandbox, và cả hai gói theo cả hai thứ tự đạt 11 trên 11. CHƯA thử: bay xuyên tường và boss khi bật bất tử, đòn đánh thật của quái và bẫy, một lần mua đồ thật, đi vào một cái hố thật, dùng thuốc thật, F10 ở nhánh cửa boss, chơi lâu, mở game qua GOG Galaxy, GOG Verify / Repair, và cài trên máy khác (chỉ thử trên thư mục giả và khóa registry của máy này).",
+        "warnings": [
+          "Only the GOG build 1.14.37.14 is supported. The installer checks Moonlighter.exe and Assembly-CSharp.dll by SHA-256 and refuses any other build, and a game update stops it until a new pack is made.",
+          "What you get is saved. Gold of 5,000 / 50,000 / 100,000 / 1,000,000 unlocks the gold achievements in your save, so back up %USERPROFILE%\\AppData\\LocalLow\\11BitStudios\\Moonlighter first if you want a clean save.",
+          "God mode (F1) flies: that is the game's own behaviour. If you get stuck in a wall or a boss fight does not start, turn it off, or set GodModeStyle = block in the config. Flying through walls and bosses was not tested.",
+          "The game has no jump: F4 is a roll without cooldown plus no hole fall. Single-player only.",
+          "Antivirus may flag winhttp.dll, the BepInEx loader. GOG Verify / Repair does not remove the files. Close GOG Galaxy while you test, because it may sync save files."
+        ],
+        "warnings_vi": [
+          "Chỉ hỗ trợ bản GOG 1.14.37.14. Trình cài kiểm tra Moonlighter.exe và Assembly-CSharp.dll bằng SHA-256 và từ chối mọi bản khác, và một bản cập nhật game sẽ làm nó dừng cho tới khi có gói mới.",
+          "Những gì bạn nhận được sẽ được lưu. Vàng đạt 5.000 / 50.000 / 100.000 / 1.000.000 sẽ mở các thành tựu vàng trong save, nên hãy sao lưu %USERPROFILE%\\AppData\\LocalLow\\11BitStudios\\Moonlighter trước nếu muốn giữ save sạch.",
+          "Bất tử (F1) làm Will bay: đó là hành vi của chính game. Nếu bị kẹt trong tường hoặc trận boss không bắt đầu, hãy tắt nó, hoặc đặt GodModeStyle = block trong file cấu hình. Bay xuyên tường và boss chưa được thử.",
+          "Game không có nút nhảy: F4 là lăn không hồi chiêu cộng không rơi hố. Chỉ dùng chơi đơn.",
+          "Phần mềm diệt virus có thể báo winhttp.dll, bộ nạp BepInEx. Verify / Repair của GOG không xóa các file này. Hãy tắt GOG Galaxy khi thử, vì nó có thể đồng bộ file save."
+        ],
+        "install": [
+          "Download the ZIP and extract it anywhere (keep all files together).",
+          "Close the game (and GOG Galaxy if you can).",
+          "Double-click Install.bat. It finds the game from the GOG registry, then by searching the drives. If it cannot, drag the game folder (the one with Moonlighter.exe) onto the window or onto Install.bat.",
+          "Start the game (from GOG Galaxy or Moonlighter.exe). A small menu appears on the left of the screen.",
+          "F9 hides or shows the menu. Back up your save first (see the warnings)."
+        ],
+        "install_vi": [
+          "Tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+          "Tắt game (và tắt GOG Galaxy nếu được).",
+          "Bấm đúp Install.bat. Trình cài tự tìm game qua registry của GOG, rồi tìm trong các ổ đĩa. Nếu không thấy, kéo thư mục game (thư mục có Moonlighter.exe) thả vào cửa sổ hoặc lên Install.bat.",
+          "Mở game (từ GOG Galaxy hoặc Moonlighter.exe). Menu nhỏ hiện ở bên trái màn hình.",
+          "F9 để ẩn hoặc hiện menu. Hãy sao lưu save trước (xem phần cảnh báo)."
+        ],
+        "uninstall": "Close the game and double-click Uninstall.bat: it removes the trainer. The shared BepInEx loader is removed only when no other plugin is left and this pack added it. Saves are never touched.",
+        "uninstall_vi": "Tắt game rồi bấm đúp Uninstall.bat: nó gỡ trainer. Bộ nạp BepInEx dùng chung chỉ bị gỡ khi không còn plugin nào khác và chính gói này đã thêm nó. Bản lưu không bao giờ bị đụng tới.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Moonlighter-Vietnamese-v1.zip",
+          "summary": "Adds Tiếng Việt as the 14th language of the game, the last entry in Options > Game > Language. About 3,370 game texts are translated (menus, options, tutorial, items, recipes, bestiary, quests, townspeople, notes, endings, and the Wanderer DLC and mobile texts); the two credits texts and any text without a translation stay English. The game's own pixel font Fairfax is used (it has every Vietnamese letter), so the look stays like the original, and the pack ships no font. No game file is edited: a BepInEx 5 plugin adds the language in memory and reads vi.tsv next to it. The installer only accepts GOG build 1.14.37.14, and Uninstall.bat sets the saved language back to English after a hash-checked backup of options.ini. Seen in the game (dev copy): the language list with Vietnamese, the main menu after a restart, tone marks, intro captions, the loading screen, the first dungeon room and HUD, Options (Game, Graphics, Sound, Controls), a town house and the inventory. NOT seen: shops and price tags, quests and the town board, the bestiary, Pete's notes, Zenon's stories, townspeople dialogue, merchant upgrades, recipes and enchanting, the ending and credits, the pause menu, game-over, and the DLC and mobile texts. 39 texts are longer than the game's length hint, and text drawn inside pictures (logo, signs) stays English. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer (they share one BepInEx loader), in any install order.",
+          "summary_vi": "Thêm Tiếng Việt làm ngôn ngữ thứ 14 của game, là mục cuối trong Options > Game > Language. Khoảng 3.370 đoạn chữ của game được dịch (menu, tùy chọn, hướng dẫn, vật phẩm, công thức, bestiary, nhiệm vụ, người dân thị trấn, ghi chú, kết thúc, và chữ của DLC Wanderer và bản mobile); hai đoạn credits và mọi đoạn chưa có bản dịch vẫn là tiếng Anh. Font pixel Fairfax có sẵn của game được dùng (nó có đủ chữ cái tiếng Việt), nên giao diện vẫn giống bản gốc, và gói không kèm font nào. Không sửa file game nào: một plugin BepInEx 5 thêm ngôn ngữ vào bộ nhớ và đọc vi.tsv nằm cạnh nó. Trình cài chỉ nhận bản GOG 1.14.37.14, và Uninstall.bat đặt lại ngôn ngữ đã lưu về English sau khi sao lưu options.ini có kiểm tra hash. Đã thấy trong game (bản sao dev): danh sách ngôn ngữ có Tiếng Việt, menu chính sau khi khởi động lại, dấu thanh, chữ intro, màn hình tải, phòng hầm ngục đầu tiên và HUD, Options (Game, Graphics, Sound, Controls), một căn nhà trong thị trấn và túi đồ. CHƯA thấy: cửa hàng và bảng giá, nhiệm vụ và bảng thị trấn, bestiary, ghi chú của Pete, truyện của Zenon, hội thoại của người dân, nâng cấp thương nhân, công thức và phù phép, kết thúc và credits, menu tạm dừng, game-over, và chữ của DLC và bản mobile. 39 đoạn dài hơn gợi ý độ dài của game, và chữ vẽ trong hình (logo, biển hiệu) vẫn là tiếng Anh. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer (cùng một bộ nạp BepInEx), cài theo thứ tự nào cũng được."
         }
       }
     ]/* FALLBACK-DATA-END */;

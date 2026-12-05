@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-37%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-38%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -64,12 +64,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **35** | **[Crashlands](trainers/35.Crashlands)** | GameMaker Studio 2 (YYC, 64-bit) | Native Proxy DLL (`winmm.dll`) + MinHook + Dear ImGui (D3D11) | In-Game Menu (`F10` / `Insert`), God Mode (`F1`), Add Resources (`F3`, the game has no money), 2x Move Speed (`F6`), Unlock All Recipes (`F8`, game message only seen), Teleport (`F9`) seen working; Heal (`F2`), Unlimited Items (`F4`), No Cooldown (`F5`, the game has no jump) and Reveal Map (`F7`) **not tested**; off in Hardcore saves; start the game from Epic; synced stats / achievements may be raised | [View](trainers/35.Crashlands) |
 | **36** | **[Guacamelee! 2](trainers/36.Guacamelee-2)** | DrinkBox native C++ engine (x64, Direct3D 11) | Native Proxy DLL (`dinput8.dll`) + MinHook + Dear ImGui (D3D11) | In-Game Menu (`F12` / `Insert`), God Mode (`F1`), Infinite Stamina (`F2`), Add Gold (`F3`), Unlimited Money (`F4`), Unlimited Jump (`F5`), Move Speed x2 (`F6` / `F9`), Show Whole Map (`F7`), One-Hit Kill (`F8`, off by default), Infinite Intenso (`F10`), Add Platinum (`F11`); **every key and the menu are not tested in the game** (needs the Epic login); start the game from Epic; achievements / leaderboard warning | [View](trainers/36.Guacamelee-2) |
 | **37** | **[Down in Bermuda](trainers/37.Down-in-Bermuda)** | Unity IL2CPP (x64, Direct3D 11) | Native Proxy DLL (`version.dll`) + MinHook + Dear ImGui (D3D11) + il2cpp C API by name | In-Game Menu (`F9` / `Insert`), Unlock All Islands (`F1`), Reveal Star Map (`F2`), Fill Star Gates (`F3`), All Keys (`F4`), All Relics (`F5`), Time x2 (`F6`), Item Markers (`F7`), Gate Debug Skip (`F8`), Menu Language EN / VI (`F11`), Diagnostics (`F12`); puzzle game, so **no god mode, money or jump**; seen working in the game except the overworld after `F1`, the gate lights after `F3` and `F8` on a gate (`F12` and `Insert` not pressed live); start from the Epic launcher; Epic cloud saves sync trainer progress and Progress keys can unlock Epic achievements | [View](trainers/37.Down-in-Bermuda) |
+| **38** | **[Moonlighter](trainers/38.Moonlighter)** | Unity 2019.2 Mono (GOG build 1.14.37.14) | BepInEx 5.4.23.3 + Harmony (`winhttp.dll`) | In-Game Menu (`F9`), God Mode (`F1`, flies), +100,000 Gold (`F2`), Unlimited Gold (`F3`), Roll Without Cooldown + No Hole Fall (`F4`, the game has no jump), 2x Move Speed (`F5`), Automap (`F6`), Full Heal (`F7`), Unlimited Potions (`F8`), Teleport to Floor End (`F10`), Menu Language EN / VI (`F11`), Give Item Stack (`F12`); tested with real F-keys in a scratch copy, not tested: god mode through walls and bosses, real hits and traps, a real shop buy, a real hole, a real potion use, the boss-door teleport; gold of 5,000 and up unlocks the gold achievements in the save | [View](trainers/38.Moonlighter) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 22 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 23 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -88,6 +89,7 @@ In addition to trainers, this repository preserves 22 complete Vietnamese langua
 | **Guacamelee! STCE** | v1.0.0 | Bitmap Font Atlas Replacement & String Dict | [translations/Guacamelee-STCE-Vietnamese-v1](translations/Guacamelee-STCE-Vietnamese-v1) |
 | **Knightica** | v1.0.0 | BepInEx 5 Plugin (`LocalesProvider` + `ITableProvider` + Noto Sans SDF, 1,816 strings) | [translations/Knightica-Vietnamese-v1](translations/Knightica-Vietnamese-v1) |
 | **Mark of the Deep** | v1.0.0 | Override Pak (`pakchunk99-Windows_P.pak`) Replacing the `en` Locres (3,221 strings) + Cardo Font Extended with 64 Vietnamese Letters | [translations/MarkOfTheDeep-Vietnamese-v1](translations/MarkOfTheDeep-Vietnamese-v1) |
+| **Moonlighter** | v1.0.0 | BepInEx 5 Plugin (`Tiếng Việt` as the 14th language, about 3,370 texts, the game's own Fairfax font; no game file changed; shares the BepInEx core with the trainer; seen on the language list, main menu, intro, options, HUD and inventory; machine-assisted, not read by a native speaker) | [translations/Moonlighter-Vietnamese-v1](translations/Moonlighter-Vietnamese-v1) |
 | **Neon Abyss** | v1.0.0 | BepInEx 5 Plugin (I2 language `vi` added at run time + run-time TMP font from LiberationSans, 2,631 terms; shares the BepInEx core with the trainer) | [translations/NeonAbyss-Vietnamese-v1](translations/NeonAbyss-Vietnamese-v1) |
 | **Next Up Hero** | v1.0.0 | BepInEx 5 Plugin (I2 language `Vietnamese` added at run time as the 12th language, 1,436 terms) + Exo 2 font for UI.Text and pre-baked TextMeshPro atlases (hash-checked install and uninstall; shares the BepInEx core with the trainer) | [translations/NextUpHero-Vietnamese-v1](translations/NextUpHero-Vietnamese-v1) |
 | **9 Years of Shadows** | v1.0.0 | BepInEx Font Injector & UI String Table | [translations/NineYearsOfShadows-Vietnamese-v1](translations/NineYearsOfShadows-Vietnamese-v1) |
@@ -128,8 +130,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (59 packages)
-├── trainers/                          # Organized trainer projects (37 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (61 packages)
+├── trainers/                          # Organized trainer projects (38 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -166,10 +168,11 @@ Drake-Trainer/
 │   ├── 34.Next-Up-Hero/
 │   ├── 35.Crashlands/
 │   ├── 36.Guacamelee-2/
-│   └── 37.Down-in-Bermuda/
+│   ├── 37.Down-in-Bermuda/
+│   └── 38.Moonlighter/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (22 games)
+└── translations/                      # Preserved Vietnamese localization packs (23 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -185,6 +188,7 @@ Drake-Trainer/
     ├── Guacamelee2-Vietnamese-v1/
     ├── Knightica-Vietnamese-v1/
     ├── MarkOfTheDeep-Vietnamese-v1/
+    ├── Moonlighter-Vietnamese-v1/
     ├── NeonAbyss-Vietnamese-v1/
     ├── NextUpHero-Vietnamese-v1/
     ├── NineYearsOfShadows-Vietnamese-v1/
