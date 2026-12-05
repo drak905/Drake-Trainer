@@ -1,0 +1,22 @@
+﻿{
+    "name":  "Meganoid Trainer",
+    "version":  "1.0",
+    "game":  "Meganoid 2017 (GOG, v2.2.3)",
+    "gog_game_id":  "1438861093",
+    "requires_game_jar_sha256":  "84D888AB56FA12A931707A514E5EAAABDC3F509BCDA5A4215F9993D1C8C75738",
+    "edits":  [
+                  "app\\Meganoid.json (classPath entry MeganoidTrainer.jar at the end, mainClass drake.meganoid.Boot)"
+              ],
+    "adds":  [
+                 "MeganoidTrainer.jar",
+                 "MeganoidTrainer\\",
+                 "Meganoid_Trainer_install_manifest.txt",
+                 "app\\Meganoid.json.orig"
+             ],
+    "never_changes":  [
+                          "Meganoid.exe",
+                          "Meganoid.jar",
+                          "runtime\\"
+                      ],
+    "trainer_jar_sha256":  "82BCFB6C83C8126FA6DFA8D6BF83EA236EB7B62725D556D0936EA7646EA14FB6"
+}

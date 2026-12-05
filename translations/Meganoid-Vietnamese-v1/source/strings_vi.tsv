@@ -1,0 +1,387 @@
+# Meganoid Vietnamese pack: English<TAB>Vietnamese (UTF-8, NFC). \t \n \\ escaped. "=pattern" = wildcard rule.
+don't rush, take your time!	đừng vội, cứ thong thả!
+use emp's to clear a path	dùng EMP để dọn đường
+don't fear death!	đừng sợ chết!
+practice makes perfect	có công mài sắt có ngày nên kim
+thanks for playing!	cảm ơn bạn đã chơi!
+jump on robots for extra diamonds	nhảy lên đầu robot để có thêm kim cương
+jump on their heads!	nhảy lên đầu chúng!
+check options menu for best settings	xem menu tùy chọn để chỉnh cài đặt tốt nhất
+Diamonds	Kim cương
+can be used to generate items at replicators.	dùng để tạo vật phẩm ở máy nhân bản.
+there are many diamonds found around the Meganoid.They are very useful for the few rare replicators that are still operating.Collect as many as you can but don't risk your life for them!	Có rất nhiều kim cương quanh Meganoid. Chúng rất hữu ích với vài máy nhân bản hiếm hoi còn hoạt động. Hãy nhặt thật nhiều, nhưng đừng liều mạng vì chúng!
+Detonators	Thuốc nổ
+capable of blowing up walls.	có thể phá tường.
+the only weapon you can safely take into the meganoid.use them to carve your pathway or blow up dangerousenvironmental dangers.Detonators are the most common objects in a megabox.	Vũ khí duy nhất bạn có thể mang vào Meganoid một cách an toàn. Dùng chúng để mở đường hoặc phá các mối nguy trong môi trường. Thuốc nổ là vật phẩm phổ biến nhất trong hộp mega.
+Anti Gravity disc	Đĩa phản trọng lực
+connects to your boots to jump mid-air.	gắn vào giày để nhảy giữa không trung.
+Owning the gravity disc allows you to do a double jump or jump mid-air.the disc is automatically attached to your boots when you pick it up.	Sở hữu đĩa phản trọng lực cho phép bạn nhảy đôi hoặc nhảy giữa không trung. Đĩa tự gắn vào giày khi bạn nhặt nó.
+Green key-card	Thẻ khóa xanh lá
+used at hack machines.	dùng ở máy hack.
+Green key cards are usable at various hack-stations that are still functioning.they allow you to hack the Meganoid systems and change things to your advantage.	Thẻ khóa xanh lá dùng được ở các trạm hack còn hoạt động. Chúng cho phép bạn hack hệ thống Meganoid để đổi mọi thứ có lợi cho mình.
+Blue key-card	Thẻ khóa xanh dương
+used at upgrade devices.	dùng ở thiết bị nâng cấp.
+Use blue key-cards to activate the upgrade device.It will generate a new life-energy, increasing your maximum lives, and also increaseyour current lives with one.you can only use one key-card per device.	Dùng thẻ khóa xanh dương để kích hoạt thiết bị nâng cấp. Nó tạo thêm một năng lượng sống mới, tăng số mạng tối đa và cộng thêm một mạng hiện tại. Mỗi thiết bị chỉ dùng được một thẻ.
+Red key-card	Thẻ khóa đỏ
+used at regeneration machines.	dùng ở máy hồi phục.
+use the red-keys at a regeneration device to regenerate all of your lives.	Dùng thẻ khóa đỏ ở máy hồi phục để hồi lại toàn bộ mạng.
+Energy container	Bình năng lượng
+refuels one life worth of energy.	nạp lại năng lượng cho một mạng.
+a portable energy container can be found in a megabox or at replicators.you can carry them with you, and they will automatically power up whenyou are not at full strength.one container equals one life and one usage.	Bình năng lượng cầm tay có trong hộp mega hoặc ở máy nhân bản. Bạn mang theo được, và khi yếu sức nó tự nạp lại. Một bình tương đương một mạng và một lần dùng.
+Jetpack	Bộ phản lực
+Allows short bursts of flight.	Cho phép bay những đoạn ngắn.
+When you hold the jetpack you can fly around levels. This makes it easierto do some backtracking.you can not hold any other object when you use the jetpack.	Khi cầm bộ phản lực, bạn có thể bay quanh màn chơi, nên quay lại đường cũ dễ hơn. Bạn không thể cầm vật khác khi dùng bộ phản lực.
+Zapper	Súng điện
+Shoots high-energy bolts.	Bắn tia năng lượng cao.
+a simple laser-zapper gun. more like a child's toy, but it can come in handyagainst some hazards.	Một khẩu súng laser đơn giản. Giống đồ chơi trẻ con hơn, nhưng có ích khi gặp vài mối nguy.
+Portable EMP	EMP cầm tay
+Disables electronics near you.	Vô hiệu hóa đồ điện tử quanh bạn.
+when you activate the portable-emp it will disable all technology near you for a short burst of time. great to get passed some of the more dangerous area's.	Khi bật EMP cầm tay, mọi công nghệ quanh bạn sẽ ngừng hoạt động trong chốc lát. Rất hợp để vượt qua những khu vực nguy hiểm hơn.
+Plasmagun	Súng plasma
+Rapid plasma fire.	Bắn plasma liên tục.
+a very powerful weapon, shoots small balls of plasma which destroy most things in it's path.it does not come with unlimited amount of plasma!	Vũ khí rất mạnh, bắn ra những quả cầu plasma nhỏ phá hủy hầu hết mọi thứ trên đường bay. Nó không có plasma vô hạn đâu!
+Magnet	Nam châm
+attracts nearby diamonds.	hút kim cương ở gần.
+nice little gadget, it will pull diamonds towards you. Warning: it might also attract rockets and robots!	Món đồ nhỏ tiện lợi, kéo kim cương về phía bạn. Cẩn thận: nó cũng có thể hút cả tên lửa và robot!
+RocketLauncher	Súng phóng tên lửa
+Rocket launcher.	Súng phóng tên lửa.
+a portable rocket-launcher, allows you to shoot a couple of rockets. make sure to stand out of the explosion zone. it can destroy hazards and walls.	Súng phóng tên lửa cầm tay, bắn được vài quả. Nhớ đứng ngoài vùng nổ. Nó phá được vật cản và tường.
+Critterjuicer	Máy ép sâu máy
+Fill with critter bugs to generate life.	Nạp đầy sâu máy để tạo thêm mạng.
+great scott! the critter juicer, when full, can regenerate one of your life energy.to fill it up you need to squash the small mechanical critter bugs that are roaming the meganoid.sadly this critter juicer is fairly rare to find around the place.	Trời ơi! Máy ép sâu máy, khi đầy, hồi lại một năng lượng sống. Để nạp đầy, bạn cần giẫm bẹp những con sâu máy nhỏ đang bò quanh Meganoid. Tiếc là máy này khá hiếm.
+Night vision	Kính nhìn đêm
+See more in the darkness.	Nhìn rõ hơn trong bóng tối.
+These come in handy in some of the darker area's of the meganoid. They are activated automatically in darkness when needed.	Rất có ích ở các khu vực tối của Meganoid. Chúng tự bật trong bóng tối khi cần.
+Mega diamond	Siêu kim cương
+Worth 10 normal diamonds.	Đáng giá 10 kim cương thường.
+Mega diamonds are made out of 10 compressed standard diamonds. They are harder to find but well worth it to pick them up.	Siêu kim cương được nén từ 10 kim cương thường. Chúng khó tìm hơn nhưng rất đáng nhặt.
+Classic visor	Kính cổ điển
+Allows you to see hidden secrets.	Cho phép bạn thấy bí mật ẩn giấu.
+A classic visor, left over from the early days of the Meganoid. They will allow you to see through walls and find some hidden diamonds between the cracks.	Một chiếc kính cổ điển còn sót từ thuở đầu của Meganoid. Nó cho phép bạn nhìn xuyên tường và tìm thấy vài viên kim cương giấu trong các kẽ nứt.
+Oxygen mask	Mặt nạ oxy
+Allows you to breath in difficult environments.	Cho phép thở trong môi trường khắc nghiệt.
+The oxygen mask comes in handy when you find yourself floating down one of the tubes. When picked up, find one of the lab-coats to help you pass through a tube!	Mặt nạ oxy hữu ích khi bạn trôi xuống một đường ống. Sau khi nhặt, hãy tìm một nhân viên áo blouse để giúp bạn đi qua ống!
+Bolt'n'nut	Bu lông và đai ốc
+See if it fits anywhere.	Xem thử có vừa chỗ nào không.
+A fairly normal bolt and nut, it might belong to a device somewhere, but we have no idea what it does.. find out for yourself!	Một bộ bu lông đai ốc bình thường, có thể thuộc về thiết bị nào đó, nhưng chúng tôi không biết nó làm gì.. tự tìm hiểu nhé!
+Alien artifact	Cổ vật ngoài hành tinh
+...weird shit.	...thứ kỳ quặc.
+it's not from this world, that's for sure. But other than that, we have no idea what it is, or what it does.. honest..	Nó không thuộc về thế giới này, chắc chắn rồi. Ngoài ra chúng tôi không biết nó là gì hay làm gì.. thật đấy..
+BFD	BFD
+a big f-ing detonator.	một quả bom nổ to kinh khủng.
+detonators will destroy most hazards, but this one has the power to destroy ten times more. be very careful with how you use this one!	Thuốc nổ phá hủy được hầu hết mối nguy, còn quả này mạnh gấp mười lần. Hãy cẩn thận khi dùng nó!
+Portal gun	Súng cổng không gian
+Create a temporal portal to teleport to.	Tạo cổng tạm thời để dịch chuyển đến.
+a great gadget! activate it once to create a portal at your current spot.then without dropping the portal gun, use it again to teleport back to that spot.portals vanish if the gun is disabled, so make sure to keep the gun in your handswhen attempting a portal jump.	Món đồ tuyệt vời! Bật một lần để tạo cổng tại chỗ bạn đứng. Rồi không bỏ súng, dùng lần nữa để dịch chuyển về chỗ đó. Cổng biến mất nếu súng bị tắt, nên hãy giữ súng trong tay khi nhảy cổng.
+Megabox	Hộp mega
+Can contain various items.	Có thể chứa nhiều vật phẩm.
+Megaboxes can be found all over the Meganoid and can contain almost any type of item.Most often you'll find some detonators in them, but it's worth checking every megabox for more rare and unique items.	Hộp mega nằm khắp Meganoid và có thể chứa gần như mọi loại vật phẩm. Thường bạn sẽ thấy vài thuốc nổ, nhưng đáng mở mọi hộp để tìm đồ hiếm và độc đáo.
+Alien crate	Thùng ngoài hành tinh
+A special crate made to sustain off-world travel.	Thùng đặc biệt chịu được hành trình ngoài hành tinh.
+We had one of these crates made, it contains a BFD and was the only way we could ship a BFD off-world through the alien star gate.	Chúng tôi đã chế một thùng như vậy, bên trong có một BFD, và đó là cách duy nhất để chuyển BFD qua cổng sao của người ngoài hành tinh.
+Flare stick	Que pháo sáng
+A glow-in-the-dark stick.	Que phát sáng trong bóng tối.
+Use these flare sticks to brighten up dark area's. They will keep their glow for a nice duration. Can be found in megaboxes, or bought in shops.	Dùng que pháo sáng để làm sáng khu vực tối. Chúng giữ ánh sáng khá lâu. Có trong hộp mega hoặc mua ở cửa hàng.
+Box of flares	Hộp pháo sáng
+Multiple glow-in-the-dark stick.	Nhiều que phát sáng trong bóng tối.
+Box of detonators	Hộp thuốc nổ
+Multiple detonators.	Nhiều thuốc nổ.
+Some replicators have a nice setup where you can generate a pack of 5 detonators.	Vài máy nhân bản có sẵn chế độ tạo một gói 5 thuốc nổ.
+Secret box	Hộp bí mật
+This contains a rare item.	Chứa một vật phẩm hiếm.
+These secret boxes contain the more rare items you can find, but you don't know whichitem until you open the box!	Hộp bí mật chứa những vật phẩm hiếm hơn, nhưng bạn chỉ biết đó là gì khi mở hộp!
+Ancient radio	Radio cổ
+An ancient radio gadget.	Một chiếc radio cổ.
+Seems to be stuck playing just one tune.. it's a catchy tune tho.	Có vẻ nó kẹt ở đúng một bài.. nhưng bài đó khá bắt tai.
+Mod chip	Chip cải tiến
+Chip to fix your suit against short circuit.	Chip bảo vệ bộ đồ khỏi chập mạch.
+It takes care of short-circuit effect from the critters. This will keep your navigation senses working correctly when touching them.	Nó xử lý hiệu ứng chập điện từ sâu máy. Nhờ vậy giác quan định hướng của bạn vẫn hoạt động đúng khi chạm vào chúng.
+Portable elevators	Thang máy cầm tay
+Great for getting back up in the meganoid	Tiện để quay lại cao hơn trong Meganoid
+The portable elevators can be used at any spot to carry you back up as high as possible.They only work once, as you drop them, and vanish when they reached the highest point.	Thang máy cầm tay đặt ở đâu cũng được để đưa bạn lên cao nhất có thể. Chúng chỉ dùng một lần: thả xuống, rồi biến mất khi lên đến điểm cao nhất.
+Rocketlaunchers	Bệ phóng tên lửa
+danger level: 5	mức nguy hiểm: 5
+Rocket launchers are highly active defense systems in the Meganoid.rocket launchers are triggered by nearby movement.they can be hacked to have a shorter range or slow rockets.	Bệ phóng tên lửa là hệ thống phòng thủ rất tích cực trong Meganoid. Chúng khai hỏa khi có chuyển động ở gần. Có thể hack để chúng có tầm ngắn hơn hoặc tên lửa chậm hơn.
+Elevator	Thang máy
+danger level:0	mức nguy hiểm: 0
+Some elevators are still working, and can be used to reach higher platforms.be careful when using EMP's as elevators will stop working.	Vài thang máy vẫn hoạt động và dùng để lên các bệ cao hơn. Cẩn thận khi dùng EMP vì thang máy sẽ ngừng hoạt động.
+Spikes	Gai nhọn
+danger level:1	mức nguy hiểm: 1
+Non-moving metallic shards have appeared out of the walls and floors.easily avoidable, but still dangerous when getting to close.	Những mảnh kim loại đứng yên đã mọc ra từ tường và sàn. Dễ tránh, nhưng vẫn nguy hiểm nếu lại quá gần.
+Lasers	Tia laser
+danger level:2	mức nguy hiểm: 2
+Lasers are mostly just annoying and with some simple timing they should not pose much problems.	Laser chủ yếu chỉ gây khó chịu, canh thời điểm một chút là không có vấn đề gì.
+Platforms	Bệ nổi
+Some floating platforms are acting up. When too much weight is placed on them they will drop down and vanish, only to re-appear a few seconds later at their original spot.	Vài bệ nổi đang trục trặc. Khi chịu quá nặng, chúng rơi xuống và biến mất, vài giây sau lại hiện ra đúng chỗ cũ.
+Turrets	Tháp pháo
+danger level:3	mức nguy hiểm: 3
+Another defensive system that's still operating. These turrets are always moving in the same pattern, they are not attracted by movement so it's easy to fool them. They can be hacked.	Một hệ thống phòng thủ khác vẫn đang hoạt động. Tháp pháo luôn di chuyển theo một kiểu cố định, không bị chuyển động thu hút nên dễ đánh lừa. Chúng có thể bị hack.
+Teleporter	Máy dịch chuyển
+We luckily still have control over these teleporters. Stand on them and we'll be able to send you to the next nearest teleporter.	May là chúng tôi vẫn điều khiển được các máy dịch chuyển này. Hãy đứng lên đó, chúng tôi sẽ gửi bạn đến máy dịch chuyển gần nhất tiếp theo.
+Upgrade device	Thiết bị nâng cấp
+These devices can be used to increase your maximum life energy. They do require a blue key-card to operate.	Thiết bị này tăng năng lượng sống tối đa của bạn. Cần có thẻ khóa xanh dương để vận hành.
+Healing device	Máy hồi phục
+The healing devices can restore your life-energy. Make sure to use a red key-card to operate.	Máy hồi phục có thể khôi phục năng lượng sống. Nhớ dùng thẻ khóa đỏ để vận hành.
+Crawlers	Sâu bò tường
+danger level:4	mức nguy hiểm: 4
+Some critters got electrified and are now roaming the walls. A single touch will destroy your energy, so do not touch.	Vài con sâu máy bị nhiễm điện và đang bò trên tường. Chỉ một cú chạm là hết năng lượng, nên đừng chạm vào.
+Robots	Robot
+Some malfunctioning robots. It looks like they are under the control of something best to avoid them, but with some good thumping on their heads you should be able to destroy them.	Vài con robot bị lỗi. Có vẻ chúng bị thứ gì đó điều khiển, tốt nhất nên tránh, nhưng giẫm mạnh lên đầu là bạn có thể tiêu diệt chúng.
+Replicator	Máy nhân bản
+These replicator devices are still working, all you need is feed it a bunch of diamonds and it should be able to generate a host of usable items for you. 	Các máy nhân bản này vẫn hoạt động. Chỉ cần đưa cho nó một đống kim cương là nó có thể tạo ra nhiều vật phẩm dùng được cho bạn.
+Critter	Sâu máy
+Harmless critter bugs, they can fuel a critter-juicer for extra life-energy, and they might be hackable to turn them into small bombs. Watch out when touching them, they might shortcut your navigational sensors.	Sâu máy vô hại, chúng nạp cho máy ép sâu máy để có thêm năng lượng sống, và có thể hack để biến thành bom nhỏ. Cẩn thận khi chạm vào, chúng có thể làm chập cảm biến định hướng của bạn.
+Critter alien	Sâu máy ngoài hành tinh
+Critters controlled by alien brain creatures. These are dangerous on touch.you can still jump on them to crush the brain part.	Sâu máy bị sinh vật não ngoài hành tinh điều khiển. Chạm vào là nguy hiểm. Bạn vẫn giẫm lên chúng được để nghiền nát phần não.
+Alien brain	Não ngoài hành tinh
+These alien brain devices are bouncing around looking for a host to control.with some timing you should be able to avoid these.	Những bộ não ngoài hành tinh này nảy quanh để tìm vật chủ điều khiển. Canh đúng lúc là bạn tránh được chúng.
+Alien goo	Chất nhầy ngoài hành tinh
+We're not sure if this alien goo is actually alive, but it seems to detect life forms and will drop down when you approach it. Make sure to stay clear from the impact, as it spawns dangerous alien acid drops.	Chúng tôi không chắc chất nhầy này có sống không, nhưng nó dường như phát hiện sinh vật và rơi xuống khi bạn đến gần. Hãy tránh xa chỗ va chạm vì nó sinh ra những giọt axit ngoài hành tinh nguy hiểm.
+Labcoats	Nhân viên áo blouse
+That's us! we are not a target. Some of us are trying to get a couple devices working which might even help you on your mission. We are friendly, I repeat: friendly!	Là chúng tôi đây! Chúng tôi không phải mục tiêu. Vài người đang cố làm vài thiết bị chạy lại, có thể giúp bạn trong nhiệm vụ. Chúng tôi thân thiện, nhắc lại: thân thiện!
+Piranha	Cá piranha
+danger level:5	mức nguy hiểm: 5
+Robotic piranha's, originally designed to filter the tubes, but they somehow evolved into dangerous creatures. Luckily they are only found inside the tubes so you shouldn't worry about them	Cá piranha robot, ban đầu được thiết kế để lọc các đường ống, nhưng bằng cách nào đó chúng tiến hóa thành sinh vật nguy hiểm. May là chúng chỉ ở trong ống nên bạn khỏi lo.
+Robot teleport	Dịch chuyển robot
+this device allows you to teleport into the techwaste area. maybe when you are there you can figure out what is controlling these robots!	Thiết bị này đưa bạn đến khu rác công nghệ. Có thể ở đó bạn sẽ tìm ra thứ đang điều khiển lũ robot!
+Alrock-bran	Alrock-bran
+This is one of the bigger aliens we've seen. It seems to control the robots!it has somehow build a rocket launcher device and attached itself to it.destroying it might make all robots controllable again!	Đây là một trong những người ngoài hành tinh lớn nhất chúng tôi từng thấy. Nó dường như điều khiển lũ robot! Nó đã tự chế một bệ phóng tên lửa và gắn mình vào đó. Phá hủy nó có thể giúp ta điều khiển lại toàn bộ robot!
+Alien plant	Cây ngoài hành tinh
+We only identified these plants in the bio-lab experiments. They luckily can't grow on this side of the stargate. They aren't dangerous, but the alien acid they spit out is highly dangerous.	Chúng tôi chỉ thấy những cây này trong thí nghiệm ở phòng sinh học. May là chúng không mọc được ở phía bên này cổng sao. Cây không nguy hiểm, nhưng axit chúng phun ra thì cực kỳ nguy hiểm.
+Alien duplicator	Máy nhân đôi ngoài hành tinh
+Use this at your own risk! It's rumored to duplicate your life-energy.. but non of us was brave enough to try it out. It's only found on the alien planet, we don't think bringing it here is safe!	Dùng cái này tự chịu rủi ro! Tương truyền nó nhân đôi năng lượng sống của bạn.. nhưng chưa ai trong chúng tôi đủ gan thử. Nó chỉ có trên hành tinh ngoài hành tinh, mang về đây có lẽ không an toàn!
+Alien labcoats	Nhân viên bị điều khiển
+Some of our labcoat friends didn't make it out in time. They are now controlled by an alien brain, aimlessly wondering around.	Vài đồng nghiệp áo blouse của chúng tôi không kịp thoát ra. Giờ họ bị một bộ não ngoài hành tinh điều khiển, lang thang vô định.
+Stargate	Cổng sao
+Our stargate device, maybe... we shouldn't have build this..	Thiết bị cổng sao của chúng tôi, có lẽ... lẽ ra chúng tôi không nên chế tạo nó..
+Mimic	Hộp giả
+Some megaboxes are not real! megabox technology combined with alien dna made them highly explosive	Một số hộp mega là giả! Công nghệ hộp mega kết hợp ADN ngoài hành tinh khiến chúng cực dễ nổ
+Security drone	Máy bay an ninh
+Hostile security drones. We have no control over these, luckily they will only show up if you take to long at any one spot. Make sure to keep moving through the levels to avoid running into them.	Máy bay an ninh thù địch. Chúng tôi không điều khiển được chúng, may là chúng chỉ xuất hiện nếu bạn ở lại một chỗ quá lâu. Hãy luôn di chuyển qua các màn để tránh đụng độ.
+Alien acid boss	Trùm axit ngoài hành tinh
+The creature hoovering near the hull breach, in fact, we think this is the cause of the hull breach. Take him out!	Sinh vật lơ lửng gần chỗ thủng vỏ tàu, thực ra chúng tôi nghĩ chính nó gây ra lỗ thủng. Hạ nó đi!
+glitched	bị lỗi
+The docking bay	Bến cập tàu
+The bio-dome	Vòm sinh học
+The laboratory	Phòng thí nghiệm
+The hull breach	Chỗ thủng vỏ tàu
+transport tube	ống vận chuyển
+techwaste	rác công nghệ
+alien world	thế giới ngoài hành tinh
+The safest way to enter the Meganoid. Use this area to get used to the environment. There are still some lab-coats roaming around including some lab-coats controlled by alien brains.you should have no problem surviving this area.	Cách an toàn nhất để vào Meganoid. Hãy dùng khu này để làm quen với môi trường. Vẫn còn vài nhân viên áo blouse đi lại, kể cả những người bị não ngoài hành tinh điều khiển. Bạn sẽ không gặp khó khăn gì để sống sót ở khu này.
+Our bio-dome contained various types of life and plants. After the laboratory 'problems' it became a volatile area. Alien controlled robotics seem to be attracted towards this area.	Vòm sinh học của chúng tôi chứa nhiều loại sinh vật và cây cối. Sau những 'sự cố' ở phòng thí nghiệm, nơi này trở nên bất ổn. Robot bị người ngoài hành tinh điều khiển dường như bị thu hút về đây.
+This is where things started. Our experiments on alien dna might have not been the smartest thing to do. This area is not safe! Alien critters, defensive robots and a bunch of defence systems are going crazy.	Đây là nơi mọi chuyện bắt đầu. Thí nghiệm với ADN ngoài hành tinh có lẽ không phải ý hay. Khu này không an toàn! Sâu máy ngoài hành tinh, robot phòng thủ và hàng loạt hệ thống phòng thủ đang phát điên.
+It seems some alien life form is close to breaching the outer hull of the Meganoid. This can not be allowed to happen! Find the cause of the problems, and contain it ASAP!	Có vẻ một sinh vật ngoài hành tinh sắp phá thủng lớp vỏ ngoài của Meganoid. Không thể để điều đó xảy ra! Hãy tìm nguyên nhân và khống chế nó càng sớm càng tốt!
+If you have the oxygen mask you can try to take a shortcut through the tubes. Just watch out for the many robotic piranha's floating around. They are filtering the tubes at extreme settings.	Nếu có mặt nạ oxy, bạn có thể thử đi tắt qua các đường ống. Chỉ cần coi chừng đàn cá piranha robot bơi quanh đó. Chúng đang lọc ống ở mức cực đoan.
+Our dump sight for robotic waste. It seems that what ever is controlling the robots, is doing it from down there. The only access point to the tech-waste is broken, so you'll need to find some bolt and nut to fix it.	Bãi thải rác robot của chúng tôi. Dường như thứ đang điều khiển lũ robot nằm ở dưới đó. Lối vào duy nhất của khu rác công nghệ bị hỏng, nên bạn cần tìm bu lông và đai ốc để sửa.
+Our stargate experiment opened the way to this alien planet. It's dark, gloomy and full of dangerous alien plants. we have left a BFD over there to blow up the stargate on that end, see if you can find it.	Thí nghiệm cổng sao của chúng tôi đã mở đường đến hành tinh này. Nơi đây tối tăm, u ám và đầy cây ngoài hành tinh nguy hiểm. Chúng tôi để lại một BFD ở đó để phá cổng sao phía bên kia, hãy xem bạn có tìm được không.
+insert blue key card	đưa thẻ khóa xanh dương vào
+increases maximum lives	tăng số mạng tối đa
+insert red key card	đưa thẻ khóa đỏ vào
+to restore all lives	để hồi lại toàn bộ mạng
+insert green key card	đưa thẻ khóa xanh lá vào
+to activate system hack	để kích hoạt hack hệ thống
+to take random shortcut	để đi tắt ngẫu nhiên
+use oxy-tubes	dùng ống oxy
+to teleport to techwaste	để dịch chuyển đến khu rác công nghệ
+use bolt'n'nut	dùng bu lông và đai ốc
+this seems to be missing a piece	thiết bị này có vẻ thiếu một bộ phận
+...use piece	...dùng bộ phận
+double down	gấp đôi
+some diamonds are worth two	vài viên kim cương đáng giá gấp hai
+powerless	mất lực
+rockets fly less far	tên lửa bay gần hơn
+laser bug	lỗi laser
+lasers malfunction sometimes	laser thỉnh thoảng trục trặc
+medic	y tá
+robots can drop lives	robot có thể rơi ra mạng
+rocketvoid	hư vô tên lửa
+some rocket launchers malfunction	vài bệ phóng tên lửa bị trục trặc
+screws	ốc vít
+platforms take longer to fall	bệ nổi rơi chậm hơn
+matrix	ma trận
+rockets move slower	tên lửa bay chậm hơn
+boom bug	sâu nổ
+exploding critters do damage	sâu máy phát nổ gây sát thương
+sparky	tia lửa
+electricity moves slower	điện chạy chậm hơn
+invested	đầu tư
+shop room has higher spawn rate	phòng cửa hàng xuất hiện nhiều hơn
+rusted	han gỉ
+turrets shoot in one direction	tháp pháo chỉ bắn một hướng
+disabled	vô hiệu
+disable security drones	vô hiệu máy bay an ninh
+welcome.. to the meganoid!  We seem to have some problems and that's why we called you!	chào mừng.. đến Meganoid! Chúng tôi đang gặp vài rắc rối nên mới gọi bạn đến!
+we seem to have a hull breach, and guess what?	có vẻ vỏ tàu bị thủng, và đoán xem?
+that's right! you are the 'lucky one' to fix it!	đúng rồi! bạn là 'người may mắn' sẽ sửa nó!
+it's a few levels down, and.. well.. because of the breach a bunch of systems are going crazy.	nó ở vài tầng phía dưới, và.. ừm.. vì chỗ thủng nên hàng loạt hệ thống đang phát điên.
+so good luck! off you go.. bye bye.	chúc may mắn! đi đi.. tạm biệt nhé.
+interesting.. yes.. you destroyed the alien brain..	thú vị đấy.. ừ.. bạn đã phá hủy bộ não ngoài hành tinh..
+that's good .. I guess.. yes.. that means the robots aren't dangerous anymore	thế là tốt .. chắc vậy.. ừ.. nghĩa là lũ robot hết nguy hiểm rồi
+...interesting..	...thú vị đấy..
+well? stop standing there! continue your way!	sao? đừng đứng đó nữa! đi tiếp đi!
+impressive.. he managed to survive all that!	ấn tượng đấy.. cậu ta sống sót qua tất cả!
+that alien technology also doubled his life energy	công nghệ ngoài hành tinh đó cũng nhân đôi năng lượng sống của cậu ta
+... this is getting interesting.. and dangerous	... chuyện này ngày càng thú vị.. và nguy hiểm
+amazing! you actually survived!	tuyệt vời! bạn thật sự sống sót rồi!
+you fixed the hull-breach and alien-incident!	bạn đã sửa lỗ thủng vỏ tàu và sự cố ngoài hành tinh!
+as a thank you we have a nice gift for you.. hang on.. let me.. find.. it..	để cảm ơn, chúng tôi có một món quà hay cho bạn.. đợi chút.. để tôi.. tìm.. nó..
+yes! we can give you a new item for your next.. uhm.. sessions	được rồi! chúng tôi tặng bạn một vật phẩm mới cho các.. ừm.. lượt chơi sau
+(check your database for the perma-unlocked items)	(xem cơ sở dữ liệu để biết các vật phẩm mở khóa vĩnh viễn)
+hmm.. that didn't go as planned. Bring in the next one!	ừm.. không như kế hoạch. Cho người tiếp theo vào!
+Terminal glitch	Lỗi thiết bị đầu cuối
+Into the dark	Vào bóng tối
+No money!	Hết tiền!
+Intruder	Kẻ đột nhập
+Gone fishing	Đi câu cá
+Your suit is glitched, left and right are constantly swapped.	Bộ đồ của bạn bị lỗi, trái và phải liên tục bị đảo.
+All levels are dark	Mọi màn đều tối
+No diamonds and shops available	Không có kim cương và cửa hàng
+Security drones spawn within 15 seconds of a level	Máy bay an ninh xuất hiện trong 15 giây đầu mỗi màn
+Survive 5 tube levels!	Sống sót qua 5 màn ống!
+Left	Trái
+Right	Phải
+Up	Lên
+Down	Xuống
+Action	Hành động
+Cancel	Hủy
+use	dùng
+back/cancel	quay lại/hủy
+jump	nhảy
+inventory	túi đồ
+options	tùy chọn
+dpad-down	nút xuống
+dpad-right	nút phải
+dpad-left	nút trái
+dpad-up	nút lên
+prev item	vật phẩm trước
+next item	vật phẩm sau
+left stick-x	cần trái-x
+left stick-y	cần trái-y
+right stick-x	cần phải-x
+right stick-y	cần phải-y
+to buy item	để mua vật phẩm
+ to buy item	 để mua vật phẩm
+you need more diamonds	bạn cần thêm kim cương
+to smash	để đập vỡ
+ to smash	 để đập vỡ
+to select hack	để chọn hack
+ to select hack	 để chọn hack
+no more green key cards	hết thẻ khóa xanh lá
+to use oxy-tube transport	để dùng ống oxy vận chuyển
+ to use oxy-tube transport	 để dùng ống oxy vận chuyển
+to use bolt'n'nut	để dùng bu lông và đai ốc
+ to use bolt'n'nut	 để dùng bu lông và đai ốc
+this device is missing a bolt or nut	thiết bị này thiếu bu lông hoặc đai ốc
+to active device	để kích hoạt thiết bị
+ to active device	 để kích hoạt thiết bị
+to use item	để dùng vật phẩm
+ to use item	 để dùng vật phẩm
+to cycle inventory	để đổi vật phẩm
+ to cycle inventory	 để đổi vật phẩm
+tap inventory icon to change item	chạm biểu tượng túi đồ để đổi vật phẩm
+Inventory	Túi đồ
+Paused	Tạm dừng
+Continue	Tiếp tục
+Settings	Cài đặt
+Quit	Thoát
+back	về
+touch to start	chạm để bắt đầu
+random perma unlocks:	mở khóa vĩnh viễn ngẫu nhiên:
+quit	thoát
+Options	Tùy chọn
+Stats/Data	Thống kê/Dữ liệu
+Credits	Đội ngũ thực hiện
+Join us!	Tham gia cùng chúng tôi!
+Database	Cơ sở dữ liệu
+Login	Đăng nhập
+Leaderboards	Bảng xếp hạng
+Achievements	Thành tựu
+Back	Quay lại
+HACK STATION	TRẠM HACK
+choose one system hack	chọn một hack hệ thống
+teleport in..	dịch chuyển sau..
+Play	Chơi
+   Follow on Facebook	   Theo dõi trên Facebook
+   Follow on Twitter	   Theo dõi trên Twitter
+   Get the newsletter	   Nhận bản tin
+   Support forums	   Diễn đàn hỗ trợ
+Keyboard setup	Cài đặt bàn phím
+press key for:	nhấn phím cho:
+Gamepad setup	Cài đặt tay cầm
+press button for|	nhấn nút cho|
+meganoid created by:	meganoid được tạo bởi:
+(follow me on twitter: orangepascal)	(theo dõi tôi trên twitter: orangepascal)
+sound effects:	hiệu ứng âm thanh:
+classic music:	nhạc cổ điển:
+special thanks to:	đặc biệt cảm ơn:
+(poking me to make a new meganoid)	(đã thúc tôi làm Meganoid mới)
+(thank him on twitter: jessefreeman)	(cảm ơn anh ấy trên twitter: jessefreeman)
+(awesome trailer voice-over)	(lồng tiếng trailer tuyệt vời)
+(contact him on twitter: McFunkypants)	(liên hệ anh ấy trên twitter: McFunkypants)
+thanks to:	cảm ơn:
+Items	Vật phẩm
+Entities	Sinh vật và thiết bị
+Worlds	Thế giới
+ - perma unlocked	 - đã mở khóa vĩnh viễn
+(info added to database, see options>stats menu)	(đã thêm vào cơ sở dữ liệu, xem tùy chọn>thống kê)
+touch	chạm
+Continue:	Tiếp tục:
+New game	Trò chơi mới
+World:	Thế giới:
+Score:	Điểm:
+select perma-item:	chọn vật phẩm vĩnh viễn:
+none	không
+random	ngẫu nhiên
+play	chơi
+not connected	chưa kết nối
+player	người chơi
+score	điểm
+area	khu vực
+no personal best	chưa có kỷ lục cá nhân
+personal best:	kỷ lục cá nhân:
+timed out	quá thời gian
+fetching scores 	đang tải điểm 
+apply	áp dụng
+:apply	:áp dụng
+~d:select	~d:chọn
+:back	:về
+~4:apply	~4:áp dụng
+~6:back	~6:về
+fullscreen	toàn màn hình
+Resolution	Độ phân giải
+Gamepad deadzone	Vùng chết tay cầm
+Ambience volume	Âm thanh nền
+Sound volume	Âm lượng hiệu ứng
+Touchbutton setup	Cài đặt nút cảm ứng
+Enabled	Bật
+Disabled	Tắt
+Screenshake	Rung màn hình
+drag and drop the buttons	kéo thả các nút
+reset defaults	đặt lại mặc định
+change button size	đổi cỡ nút
+BACK	QUAY LẠI
+reset default	mặc định
+okay	ok
+ to continue	 để tiếp tục
+~4 to continue	~4 để tiếp tục
+:select	:chọn
+~D ~4:select	~D ~4:chọn
+=press {0} to start	nhấn {0} để bắt đầu
+=choose {0} system hacks	chọn {0} hack hệ thống
+=costs ${0}	giá ${0}
+={0}:apply	{0}:áp dụng
+={0}:back	{0}:về
+={0}:select	{0}:chọn
+={0} to continue	{0} để tiếp tục
+=~D {0}:select	~D {0}:chọn
+GAME OVER	KẾT THÚC
+score:	điểm:
+world:	thế giới:
+level:	màn:
+=press key for:{0}	nhấn phím cho:{0}
+=press button for|{0}	nhấn nút cho|{0}
+={0} - perma unlocked	{0} - đã mở khóa vĩnh viễn
+=World:{0} - {1}	Thế giới:{0} - {1}
+=Score:{0}	Điểm:{0}
+=personal best:{0}	kỷ lục cá nhân:{0}
