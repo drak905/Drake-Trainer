@@ -1,6 +1,6 @@
 # Drake Trainer
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
 [![Games Supported](https://img.shields.io/badge/Games%20Supported-37%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
@@ -203,8 +203,31 @@ For in-depth explanations of how each engine was analyzed, decompiled, and patch
 
 ---
 
-## License & Disclaimer
+## License
 
-- The reverse-engineering frameworks, custom proxy DLLs, Harmony plugins, and loader scripts in this repository are published under the **MIT License**.
+Copyright (C) 2026 drak905
+
+The reverse-engineering frameworks, custom proxy DLLs, Harmony plugins, and loader scripts in this repository are published under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. The full text is in [LICENSE](LICENSE).
+
+**Why AGPL-3.0.** Using the AGPL-3.0 license as a shield against commercial competitors. Instead of a fully permissive license (MIT or Apache 2.0), this project uses AGPL-3.0.
+
+**Protection mechanism.** AGPL-3.0 requires any third party who modifies the source code and provides it as a service over a network (e.g. a SaaS web platform, a translation API, or a commercial application) to make the entire source code of their system publicly available. This keeps the software free for individuals and research groups, while preventing commercial competitors from freeloading on the core R&D engine to offer closed-source competing services.
+
+**Third-party components keep their own licenses.** Bundled components such as Dear ImGui (MIT), MinHook (BSD-2-Clause), BepInEx (LGPL-2.1), HarmonyX / MonoMod (MIT), UE4SS (MIT), xdelta3 (Apache-2.0) and fonts (OFL) are not relicensed. Their license files and notices stay in the packages and folders that contain them.
+
+### Giấy phép (Tiếng Việt)
+
+Bản quyền (C) 2026 drak905
+
+Các framework dịch ngược, DLL proxy tùy chỉnh, plugin Harmony và script loader trong kho mã này được phát hành theo **GNU Affero General Public License v3.0 (AGPL-3.0)**. Toàn văn nằm trong [LICENSE](LICENSE).
+
+**Vì sao chọn AGPL-3.0.** Dùng giấy phép AGPL-3.0 như một tấm khiên chống lại các đối thủ thương mại. Thay vì một giấy phép hoàn toàn cho phép (MIT hoặc Apache 2.0), dự án này dùng AGPL-3.0.
+
+**Cơ chế bảo vệ.** AGPL-3.0 yêu cầu bất kỳ bên thứ ba nào sửa đổi mã nguồn và cung cấp nó như một dịch vụ qua mạng (ví dụ nền tảng web SaaS, API dịch thuật hoặc ứng dụng thương mại) phải công khai toàn bộ mã nguồn của hệ thống của họ. Nhờ vậy phần mềm vẫn miễn phí cho cá nhân và nhóm nghiên cứu, đồng thời ngăn các đối thủ thương mại hưởng lợi miễn phí từ phần lõi R&D để cung cấp các dịch vụ cạnh tranh mã nguồn đóng.
+
+**Thành phần của bên thứ ba giữ nguyên giấy phép riêng.** Các thành phần đi kèm như Dear ImGui (MIT), MinHook (BSD-2-Clause), BepInEx (LGPL-2.1), HarmonyX / MonoMod (MIT), UE4SS (MIT), xdelta3 (Apache-2.0) và phông chữ (OFL) không bị đổi giấy phép. Tệp giấy phép và thông báo của chúng vẫn nằm trong các gói và thư mục chứa chúng.
+
+## Disclaimer
+
 - These trainers are developed strictly for **offline, single-player gaming, modding accessibility, and reverse-engineering research**.
 - All game trademarks, copyrights, and assets belong to their respective developers and publishers.
