@@ -4422,5 +4422,137 @@
       "summary": "Adds Tiếng Việt as the 14th language of the game, the last entry in Options > Game > Language. About 3,370 game texts are translated (menus, options, tutorial, items, recipes, bestiary, quests, townspeople, notes, endings, and the Wanderer DLC and mobile texts); the two credits texts and any text without a translation stay English. The game's own pixel font Fairfax is used (it has every Vietnamese letter), so the look stays like the original, and the pack ships no font. No game file is edited: a BepInEx 5 plugin adds the language in memory and reads vi.tsv next to it. The installer only accepts GOG build 1.14.37.14, and Uninstall.bat sets the saved language back to English after a hash-checked backup of options.ini. Seen in the game (dev copy): the language list with Vietnamese, the main menu after a restart, tone marks, intro captions, the loading screen, the first dungeon room and HUD, Options (Game, Graphics, Sound, Controls), a town house and the inventory. NOT seen: shops and price tags, quests and the town board, the bestiary, Pete's notes, Zenon's stories, townspeople dialogue, merchant upgrades, recipes and enchanting, the ending and credits, the pause menu, game-over, and the DLC and mobile texts. 39 texts are longer than the game's length hint, and text drawn inside pictures (logo, signs) stays English. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer (they share one BepInEx loader), in any install order.",
       "summary_vi": "Thêm Tiếng Việt làm ngôn ngữ thứ 14 của game, là mục cuối trong Options > Game > Language. Khoảng 3.370 đoạn chữ của game được dịch (menu, tùy chọn, hướng dẫn, vật phẩm, công thức, bestiary, nhiệm vụ, người dân thị trấn, ghi chú, kết thúc, và chữ của DLC Wanderer và bản mobile); hai đoạn credits và mọi đoạn chưa có bản dịch vẫn là tiếng Anh. Font pixel Fairfax có sẵn của game được dùng (nó có đủ chữ cái tiếng Việt), nên giao diện vẫn giống bản gốc, và gói không kèm font nào. Không sửa file game nào: một plugin BepInEx 5 thêm ngôn ngữ vào bộ nhớ và đọc vi.tsv nằm cạnh nó. Trình cài chỉ nhận bản GOG 1.14.37.14, và Uninstall.bat đặt lại ngôn ngữ đã lưu về English sau khi sao lưu options.ini có kiểm tra hash. Đã thấy trong game (bản sao dev): danh sách ngôn ngữ có Tiếng Việt, menu chính sau khi khởi động lại, dấu thanh, chữ intro, màn hình tải, phòng hầm ngục đầu tiên và HUD, Options (Game, Graphics, Sound, Controls), một căn nhà trong thị trấn và túi đồ. CHƯA thấy: cửa hàng và bảng giá, nhiệm vụ và bảng thị trấn, bestiary, ghi chú của Pete, truyện của Zenon, hội thoại của người dân, nâng cấp thương nhân, công thức và phù phép, kết thúc và credits, menu tạm dừng, game-over, và chữ của DLC và bản mobile. 39 đoạn dài hơn gợi ý độ dài của game, và chữ vẽ trong hình (logo, biển hiệu) vẫn là tiếng Anh. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer (cùng một bộ nạp BepInEx), cài theo thứ tự nào cũng được."
     }
+  },
+  {
+    "id": "berserk-boy",
+    "title": "Berserk Boy",
+    "version": "v1.0.0",
+    "engine": "GameMaker Studio 2 (YYC, 64-bit)",
+    "injection": "Native Proxy DLL (winmm.dll) + MinHook + ImGui D3D11",
+    "thumbnail": "assets/thumbnails/berserkboy.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/BerserkBoy-Trainer-v1.zip",
+    "repoFolder": "trainers/39.Berserk-Boy",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Action",
+      "Platformer",
+      "GameMaker",
+      "Native C++",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable in-game trainer for Berserk Boy (GOG build 1.0.6, BERSERK BOY.exe 0.0.6.3, GameMaker YYC, 64-bit, single-player): one winmm.dll proxy with an ImGui menu (F10 or Insert) and one F-key per feature. No game file is edited, and GOG Galaxy is not needed to start the game or to use the trainer. The installer checks BERSERK BOY.exe by SHA-256 and refuses any other build. The game has no map and no items, so F7 (lives, energy and berserk) takes the place of unlimited items and F8 (unlock all worlds in the save, experimental) takes the place of show all items on the map. Money is the shop's bank money; coins picked up inside a level are not changed. Cheats change your save. Seen working in a scratch copy of the game with real F-keys: the menu in English and Vietnamese, god mode (direct damage calls only), refill, add money, unlimited money, speed x2 and air jump (both in the hub area) and unlimited lives, energy and berserk. Works together with the Vietnamese pack (it does not touch data.win).",
+    "description_vi": "Trainer chạy ngay trong game cho Berserk Boy (bản GOG 1.0.6, BERSERK BOY.exe 0.0.6.3, GameMaker YYC, 64-bit, chơi một người): một tệp winmm.dll proxy với menu ImGui (F10 hoặc Insert) và mỗi tính năng một phím F. Không sửa file game nào, và không cần GOG Galaxy để mở game hay dùng trainer. Trình cài kiểm tra BERSERK BOY.exe bằng SHA-256 và từ chối mọi bản khác. Game không có bản đồ và không có vật phẩm, nên F7 (mạng, năng lượng và berserk) thay cho vật phẩm vô hạn và F8 (mở khóa mọi thế giới trong save, thử nghiệm) thay cho hiện mọi vật phẩm trên bản đồ. Tiền là tiền ngân hàng của cửa hàng; xu nhặt trong màn chơi không đổi. Gian lận làm đổi bản lưu. Đã thấy chạy trong một bản sao thử của game bằng phím F thật: menu tiếng Anh và tiếng Việt, bất tử (chỉ qua lệnh sát thương gọi trực tiếp), hồi đầy, thêm tiền, tiền vô hạn, tốc độ x2 và nhảy trên không (cả hai ở khu trung tâm) và mạng, năng lượng, berserk vô hạn. Dùng chung được với gói Việt hóa (trainer không đụng tới data.win).",
+    "features": [
+      "In-game menu (F10 / Insert)",
+      "God Mode (F1)",
+      "Refill health, energy, berserk (F2)",
+      "Add Money (F3, shop bank money)",
+      "Unlimited Money (F4)",
+      "2x Move Speed (F5)",
+      "Unlimited Jump in the air (F6)",
+      "Unlimited lives / energy / berserk (F7, the game has no items)",
+      "Unlock all worlds (F8, experimental, the game has no map)"
+    ],
+    "features_vi": [
+      "Menu trong game (F10 / Insert)",
+      "Bất tử (F1)",
+      "Hồi đầy máu, năng lượng, berserk (F2)",
+      "Thêm tiền (F3, tiền ngân hàng của cửa hàng)",
+      "Tiền vô hạn (F4)",
+      "Tốc độ di chuyển x2 (F5)",
+      "Nhảy vô hạn trên không (F6)",
+      "Mạng / năng lượng / berserk vô hạn (F7, game không có vật phẩm)",
+      "Mở khóa mọi thế giới (F8, thử nghiệm, game không có bản đồ)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F10 / Insert",
+        "effect": "Show / hide the trainer menu (the menu lists every feature with its state). Seen: F10 opens it, in English and Vietnamese, with 'hooks 3/3'. Insert was not pressed.",
+        "effect_vi": "Hiện / ẩn menu trainer (menu liệt kê mọi tính năng cùng trạng thái). Đã thấy: F10 mở menu, bằng tiếng Anh và tiếng Việt, với 'hooks 3/3'. Phím Insert chưa được bấm."
+      },
+      {
+        "key": "F1",
+        "effect": "God mode (toggle). Seen: with God mode on, a direct call of the game's own damage function was blocked (health stayed 8 of 8); with it off the same call took health to 7. NOT tested: real enemies, spikes and pits. Instant-kill pits and crush traps may still kill.",
+        "effect_vi": "Bất tử (bật / tắt). Đã thấy: khi bật, một lần gọi trực tiếp hàm sát thương của game bị chặn (máu giữ 8 trên 8); khi tắt, cùng lệnh làm máu xuống 7. CHƯA thử: quái thật, gai và hố. Hố chết ngay và bẫy nghiền vẫn có thể giết."
+      },
+      {
+        "key": "F2",
+        "effect": "Refill health, energy and berserk (press). Seen: health 3 of 8 went back to 8 and the HUD bar filled; berserk 10 went to 100.",
+        "effect_vi": "Hồi đầy máu, năng lượng và berserk (bấm một lần). Đã thấy: máu 3 trên 8 về lại 8 và thanh máu trên HUD đầy; berserk 10 lên 100."
+      },
+      {
+        "key": "F3",
+        "effect": "Add money (press; the amount is set in the menu, default 10,000). It is the shop's bank money. Seen: with the step at 1,000 the upgrade shop showed 0001000.",
+        "effect_vi": "Thêm tiền (bấm một lần; số tiền chỉnh trong menu, mặc định 10.000). Đó là tiền ngân hàng của cửa hàng. Đã thấy: với mức 1.000, cửa hàng nâng cấp hiện 0001000."
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited money (toggle): the bank money is kept at 9,999,999. Coins picked up inside a level are not changed. Seen: money set to 0 with F4 on went back to 9999999 within a second.",
+        "effect_vi": "Tiền vô hạn (bật / tắt): tiền ngân hàng được giữ ở 9.999.999. Xu nhặt trong màn chơi không đổi. Đã thấy: tiền đặt về 0 khi bật F4 trở lại 9999999 trong vòng một giây."
+      },
+      {
+        "key": "F5",
+        "effect": "Move speed x2 (toggle), on the ground and in the air. Seen in the hub area: the same 600 ms key hold moved Kei 216 px with it off and 420 px with it on. NOT tested inside a real level.",
+        "effect_vi": "Tốc độ di chuyển x2 (bật / tắt), trên mặt đất và trên không. Đã thấy ở khu trung tâm: cùng một lần giữ phím 600 ms, Kei đi 216 px khi tắt và 420 px khi bật. CHƯA thử trong màn chơi thật."
+      },
+      {
+        "key": "F6",
+        "effect": "Unlimited jump (toggle): press jump again in the air as often as you like (air jump). Seen in the hub area: 8 quick jump taps lifted Kei 275 px with it on; with it off the same taps gave only one small jump. NOT tested inside a real level.",
+        "effect_vi": "Nhảy vô hạn (bật / tắt): bấm nhảy lại khi đang ở trên không bao nhiêu lần cũng được (nhảy trên không). Đã thấy ở khu trung tâm: 8 lần bấm nhảy nhanh nâng Kei 275 px khi bật; khi tắt chỉ được một cú nhảy nhỏ. CHƯA thử trong màn chơi thật."
+      },
+      {
+        "key": "F7",
+        "effect": "Unlimited lives, energy and berserk (toggle): lives 99, energy and berserk always full. The game has no items, so this takes the place of 'unlimited items'. Seen: lives 1 became 99, berserk 5 became 100, energy 70 became 150.",
+        "effect_vi": "Mạng, năng lượng và berserk vô hạn (bật / tắt): 99 mạng, năng lượng và berserk luôn đầy. Game không có vật phẩm nên chức năng này thay cho 'vật phẩm vô hạn'. Đã thấy: mạng 1 lên 99, berserk 5 lên 100, năng lượng 70 lên 150."
+      },
+      {
+        "key": "F8",
+        "effect": "Unlock all worlds in the save (press, experimental). The game has no map, so this takes the place of 'show all items on the map'. NOT seen working: the action runs, but the pause menu showed no change, so the effect is unproven.",
+        "effect_vi": "Mở khóa mọi thế giới trong save (bấm một lần, thử nghiệm). Game không có bản đồ nên chức năng này thay cho 'hiện mọi vật phẩm trên bản đồ'. CHƯA thấy hiệu quả: lệnh có chạy, nhưng menu tạm dừng không đổi gì, nên tác dụng chưa được chứng minh."
+      }
+    ],
+    "store": "GOG",
+    "steamUrl": "https://store.steampowered.com/app/1561340",
+    "gameBuild": "GOG build 1.0.6 (BERSERK BOY.exe 0.0.6.3, GameMaker YYC, 64-bit)",
+    "gameBuild_vi": "Bản GOG 1.0.6 (BERSERK BOY.exe 0.0.6.3, GameMaker YYC, 64-bit)",
+    "tested": "Tested in a scratch copy of the GOG build (new save, the hub area and the start of Mission One), GOG Galaxy not needed, with real F10 / F-key presses and the state read back: menu in English and Vietnamese, god mode (a direct call of the game's damage function: health stayed 8 of 8 with it on, went to 7 with it off), refill (health 3 to 8, berserk 10 to 100), add money (shop showed 0001000), unlimited money (0 went back to 9999999), speed x2 (216 px to 420 px in the same 600 ms), air jump (275 px climb in 8 taps, one small jump with it off) and unlimited lives, energy and berserk (lives 1 to 99). The trainer was installed in the real game folder once and started: hooks 3/3, overlay up, Vietnamese menu, F1, F3 and F5 reacted; only winmm.dll and bb_install.json were added and no original game file changed. The installer and uninstaller passed the sandbox tests (install, install again, uninstall, foreign winmm.dll restored, changed exe refused). NOT tested: god mode against real enemies, spikes and pits (instant-kill pits and crush traps may still kill), F8 unlock all worlds (no visible effect seen), speed x2 and air jump inside a real level, Retro mode, a game controller, GOG Galaxy running at the same time, fullscreen exclusive and other resolutions, other builds than 0.0.6.3, and an install on another PC.",
+    "tested_vi": "Đã thử trong một bản sao thử của bản GOG (save mới, khu trung tâm và đầu Mission One), không cần GOG Galaxy, bằng phím F10 / phím F thật và đọc lại trạng thái: menu tiếng Anh và tiếng Việt, bất tử (một lần gọi trực tiếp hàm sát thương của game: máu giữ 8 trên 8 khi bật, xuống 7 khi tắt), hồi đầy (máu 3 lên 8, berserk 10 lên 100), thêm tiền (cửa hàng hiện 0001000), tiền vô hạn (0 trở lại 9999999), tốc độ x2 (216 px lên 420 px trong cùng 600 ms), nhảy trên không (leo 275 px trong 8 lần bấm, tắt thì chỉ một cú nhảy nhỏ) và mạng, năng lượng, berserk vô hạn (mạng 1 lên 99). Trainer đã được cài một lần vào thư mục game thật và mở game: hooks 3/3, overlay hiện, menu tiếng Việt, F1, F3 và F5 phản ứng; chỉ winmm.dll và bb_install.json được thêm vào và không file game gốc nào bị đổi. Trình cài và gỡ đạt các bài thử trong sandbox (cài, cài lại, gỡ, winmm.dll lạ được trả lại, exe bị đổi thì bị từ chối). CHƯA thử: bất tử trước quái thật, gai và hố (hố chết ngay và bẫy nghiền vẫn có thể giết), F8 mở khóa mọi thế giới (chưa thấy thay đổi nào), tốc độ x2 và nhảy trên không trong màn chơi thật, chế độ Retro, tay cầm, mở cùng lúc với GOG Galaxy, toàn màn hình độc quyền và độ phân giải khác, các bản khác 0.0.6.3, và cài trên máy khác.",
+    "warnings": [
+      "Only the GOG build 1.0.6 (BERSERK BOY.exe 0.0.6.3) is supported. The installer checks the exe by SHA-256 and refuses any other build; after a game update it stops until a new pack is made.",
+      "Cheats change your save. Bank money, lives and unlocked worlds stay in the save after you uninstall. Back up %LOCALAPPDATA%\\Berserk_Boy_Release first if you want a clean save.",
+      "The game has no map and no items. F7 (lives, energy, berserk) replaces unlimited items. F8 (unlock all worlds) replaces the map feature and is experimental: no visible effect was seen.",
+      "Money is the shop's bank money. Coins picked up inside a level do not change. God mode was tried only with direct damage calls, so instant-kill pits and crush traps may still kill.",
+      "Single-player only. Antivirus programs may flag any winmm.dll proxy; the source and SHA256SUMS.txt are in the pack. GOG Galaxy Verify / Repair may restore game files but leaves winmm.dll alone."
+    ],
+    "warnings_vi": [
+      "Chỉ hỗ trợ bản GOG 1.0.6 (BERSERK BOY.exe 0.0.6.3). Trình cài kiểm tra exe bằng SHA-256 và từ chối mọi bản khác; sau khi game cập nhật nó sẽ dừng cho tới khi có gói mới.",
+      "Gian lận làm đổi bản lưu. Tiền ngân hàng, mạng và thế giới đã mở khóa vẫn nằm trong save sau khi gỡ. Hãy sao lưu %LOCALAPPDATA%\\Berserk_Boy_Release trước nếu muốn giữ save sạch.",
+      "Game không có bản đồ và không có vật phẩm. F7 (mạng, năng lượng, berserk) thay cho vật phẩm vô hạn. F8 (mở khóa mọi thế giới) thay cho chức năng bản đồ và còn đang thử nghiệm: chưa thấy tác dụng nào.",
+      "Tiền là tiền ngân hàng của cửa hàng. Xu nhặt trong màn chơi không đổi. Bất tử chỉ được thử bằng lệnh sát thương gọi trực tiếp, nên hố chết ngay và bẫy nghiền vẫn có thể giết.",
+      "Chỉ dùng chơi đơn. Phần mềm diệt virus có thể báo mọi winmm.dll proxy; mã nguồn và SHA256SUMS.txt nằm trong gói. Verify / Repair của GOG Galaxy có thể khôi phục file game nhưng không đụng tới winmm.dll."
+    ],
+    "install": [
+      "Download the ZIP and extract it anywhere (keep all files together).",
+      "Close Berserk Boy.",
+      "Double-click Install.bat. It finds the game folder and checks that BERSERK BOY.exe is exactly version 0.0.6.3; any other build is refused and nothing is written.",
+      "Start the game as usual (GOG Galaxy is not needed), load a save and press F10 (or Insert) to open the menu. Back up your save first (see the warnings)."
+    ],
+    "install_vi": [
+      "Tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+      "Đóng Berserk Boy.",
+      "Bấm đúp Install.bat. Nó tự tìm thư mục game và kiểm tra BERSERK BOY.exe đúng phiên bản 0.0.6.3; bản khác bị từ chối và không ghi gì cả.",
+      "Mở game như bình thường (không cần GOG Galaxy), tải một save rồi nhấn F10 (hoặc Insert) để mở menu. Hãy sao lưu save trước (xem phần cảnh báo)."
+    ],
+    "uninstall": "Close the game and double-click Uninstall.bat: it removes the trainer's winmm.dll and its bb_* files, and puts back a winmm.dll that was there before, if any. It never touches data.win, loc_all.csv or the texture files. Changes made to your save stay in the save.",
+    "uninstall_vi": "Đóng game rồi bấm đúp Uninstall.bat: nó xóa winmm.dll của trainer và các tệp bb_*, rồi trả lại winmm.dll cũ nếu trước đó có. Không đụng tới data.win, loc_all.csv hay các tệp texture. Thay đổi đã ghi vào save vẫn nằm trong save.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/BerserkBoy-Vietnamese-v1.zip",
+      "summary": "Puts Tiếng Việt in the place of the game's Simplified Chinese language: the game has no free language slot and its language list is built into the exe, so while the pack is installed Simplified Chinese is not available. Uninstall.bat brings it back (hash-checked; tested in a sandbox). About 1,450 game texts are translated (menus, options, shop, tutorials, dialogue, credits). New Vietnamese fonts are baked into the game's font pictures (Noto Sans, Saira Semi Condensed and Chakra Petch, SIL OFL 1.1, licences in the pack). The exe is not changed. Four files change: data.win (a small xdelta patch of the font tables and texture entries; the file is about 1 GB), loc_all.csv and two font textures. The installer only accepts GOG build 1.0.6 and checks every file by SHA-256. How to turn it on: on the first-start language screen, press Left twice from English and then Enter. Later: Options > LANGUAGE, press Enter, press Left once from Italiano, then Enter. The choice is saved. The game works without GOG Galaxy. Seen in the game (scratch copy): the language screen, title menu, options, data menu, the intro cutscene and several stage intros, the skip dialog, the pause menu and tone marks. NOT seen: the level-select screen (its font object was moved inside data.win), the shop, tutorial pop-ups, bosses and boss dialogue, hub NPC lines, credits, the key-rebind menu. A narrow box (for example shop text) may still cut a word. GOG Verify / Repair or a game update restores the originals: run Install.bat again. The translation is machine-assisted and has not been read by a native speaker. Works together with the trainer, in any install order.",
+      "summary_vi": "Đặt Tiếng Việt vào chỗ của ngôn ngữ Tiếng Trung giản thể: game không có chỗ trống cho ngôn ngữ mới và danh sách ngôn ngữ nằm trong file exe, nên khi cài gói này sẽ không còn Tiếng Trung giản thể. Uninstall.bat đem nó trở lại (có kiểm tra hash; đã thử trong sandbox). Khoảng 1.450 đoạn chữ của game được dịch (menu, tùy chọn, cửa hàng, hướng dẫn, hội thoại, credit). Font tiếng Việt mới được nhúng vào ảnh font của game (Noto Sans, Saira Semi Condensed và Chakra Petch, SIL OFL 1.1, giấy phép nằm trong gói). File exe không bị đổi. Bốn file thay đổi: data.win (một bản vá xdelta nhỏ cho bảng font và mục texture; file nặng khoảng 1 GB), loc_all.csv và hai texture font. Trình cài chỉ nhận bản GOG 1.0.6 và kiểm tra từng file bằng SHA-256. Cách bật: ở màn hình chọn ngôn ngữ lần đầu, từ English bấm Left hai lần rồi Enter. Sau đó: Options > LANGUAGE, bấm Enter, bấm Left một lần từ Italiano, rồi Enter. Lựa chọn được lưu lại. Game chạy được mà không cần GOG Galaxy. Đã thấy trong game (bản sao thử): màn hình ngôn ngữ, menu chính, tùy chọn, menu dữ liệu, cảnh phim mở đầu và vài đoạn mở màn, hộp thoại bỏ qua cảnh phim, menu tạm dừng và dấu thanh. CHƯA thấy: màn hình chọn màn chơi (font của nó được dời chỗ trong data.win), cửa hàng, bảng hướng dẫn, boss và hội thoại boss, lời NPC ở khu trung tâm, credits, menu gán phím. Khung hẹp (ví dụ chữ cửa hàng) vẫn có thể cắt một từ. Verify / Repair của GOG hoặc bản cập nhật game sẽ khôi phục file gốc: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Dùng chung được với trainer, cài theo thứ tự nào cũng được."
+    }
   }
 ]
