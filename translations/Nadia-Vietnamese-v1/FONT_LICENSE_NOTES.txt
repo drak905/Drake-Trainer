@@ -1,0 +1,19 @@
+Font notes - Treasure of Nadia Vietnamese pack v1
+=================================================
+
+This pack does NOT add a font file. The game already ships "mplus-1m-regular.ttf"
+in www\fonts (family "M+ 1m regular", version 1.059, Copyright (c) 2014 M+ FONTS PROJECT,
+http://mplus-fonts.sourceforge.jp). It covers all Vietnamese letters (tested: 134 of 134).
+The pack only changes www\fonts\gamefont.css so that the game font "GameFont" uses this file
+instead of QarmicSans.ttf (which has no accented letters). Uninstall restores gamefont.css
+byte for byte from gamefont.css.orig.
+
+Licence of the M+ fonts (summary, from the M+ FONTS PROJECT licence text):
+these fonts are free software. Unlimited permission is granted to use, copy and distribute
+them, with or without modification, commercially or non-commercially. The fonts are provided
+"as is" without warranty. (Some distributions of M+ 1m also offer them under the SIL Open
+Font License 1.1; either way, use and redistribution are allowed.)
+
+Other fonts the game loads for notes and letters (BlackChancery, Allura, Annie Use Your
+Telescope, Materhorn NF) have no Vietnamese letters. In translated text the plugin switches
+those fonts to the game font so accents show correctly.

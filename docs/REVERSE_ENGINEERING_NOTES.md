@@ -23,6 +23,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Java 17 / libGDX (Packr)** | Meganoid | **Second jar + wrapper main class** (`app\Meganoid.json` `classPath` and `mainClass`); Vietnamese pack: **`GUI` class shadow** (jar at the front of `classPath`) | javac, CFR decompiler, Python (font sheet, jar build) |
 | **Java 8 / libGDX (Packr)** | Space Grunts | **Second jar + wrapper main class** (`config.json` `classPath` and `mainClass`); Vietnamese pack: **`GUI` class shadow** (jar at the front of `classPath`) | javac `--release 8`, CFR decompiler, Python (font sheet, jar build) |
 | **Java 8 / libGDX (Packr)** | Space Grunts 2 | **Second jar + wrapper main class** (`config.json` `classPath` and `mainClass`); Vietnamese pack: **`GUI` and `Local` class shadow** and four replaced TrueType fonts (jar at the front of `classPath`) | javac `--release 8`, CFR decompiler, Python (translation tables, font cutting, jar build) |
+| **RPG Maker MV / NW.js** | Treasure of Nadia | **Plugin entry in `www\js\plugins.js`** (one shared merge script for both packs); Vietnamese pack: run-time text replace in the plugin, game font pointed to a shipped font | PowerShell (installers, merge), JavaScript (ES2015) |
 | **Native AOT (64-bit)** | ScourgeBringer | **Static Module-Anchored Pointer Path** | Module Base Offset + Hardware Data Breakpoint |
 | **Construct 3 / WebView2** | Sol Cesto | **Chrome DevTools Protocol (CDP)** WebSocket Injector | Python websockets / CDP client, Web Worker hook |
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
@@ -204,6 +205,15 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The Vietnamese pack is `SpaceGrunts2VI.jar` at the front of `classPath`. It shadows `com.orangepixel.utils.GUI` (FreeType loader asks for the Latin and Vietnamese glyph set, all text goes through a lookup) and `Local` (loads `locals/sg2vi.properties`, 444 keys, in Vietnamese mode), switched at run time with F11. The four TrueType files are shadowed by Tiny5 (SIL OFL 1.1) with units-per-em and line metrics set so that one design pixel is one screen pixel. `mainClass` is not touched.
   - Both installers edit `config.json` through one shared parse-and-write merge script, keep the pristine original as `config.json.orig`, refuse any other `spacegrunts2.dat` hash, and remove only their own entry. Tested in both install orders on a fake folder and in one real start with both loaded.
   - Not proven: god mode in long fights and against hazards, the landing place of the Teleport card, F5 with monsters in view, F6 item markers, and F11 inside a level.
+
+### 2.23 RPG Maker MV Plugin Entry & Run-Time Text Swap (Treasure of Nadia)
+* **Target Game**: *Treasure of Nadia* (GOG build 1592693763, `System.json` versionId 25067903, RPG Maker MV 1.6.1 on NW.js 0.29, `rpg_core.js` SHA-256 `9020B78D...AF7C5B`).
+* **Mechanism**:
+  - The trainer is one plugin, `www\js\plugins\DrakeTrainer.js`, with an ini file and one line at the end of `www\js\plugins.js`. Money is variable 2; speed and no-clip are engine hooks (`realMoveSpeed`, `isDebugThrough`). No game switch is written. The game's data and images are not changed.
+  - The NW.js page URL is `chrome-extension://<id>/www/...`, not `file://`, so the plugin finds its folder from `process.execPath`. `Graphics.initialize()` sets every existing z-index to 0, so the HTML overlay is built on the first frame after boot, not at plugin load.
+  - The Vietnamese pack is the plugin `DrakeVI.js` plus a tab-separated text table. English text is swapped at run time and a missing key stays English, so no `www\data` file is edited and saves are unaffected. `GameFont` is pointed to `mplus-1m-regular.ttf`, which ships with the game.
+  - Both installers edit `plugins.js` through one shared merge script, keep the pristine original as `plugins.js.orig` until the last pack is removed, and refuse another game build or a running game. Tested in both install orders on a fake folder and in one real start.
+  - Not proven: overlay position in full screen, gamepad, saving and loading with a feature on, and long play.
 
 ---
 

@@ -1,0 +1,25 @@
+﻿{
+    "name":  "Treasure of Nadia Trainer",
+    "version":  "1.0",
+    "game":  "Treasure of Nadia (GOG, RPG Maker MV 1.6.1, System.json versionId 25067903)",
+    "gog_game_id":  "1592693763",
+    "requires_rpg_core_js_sha256":  "9020B78D4984B61D58565FCC1D2F4D2071FD80F5FB3B83D4DE633B01E4AF7C5B",
+    "edits":  [
+                  "www\\js\\plugins.js (one line at the end of the list: DrakeTrainer)"
+              ],
+    "adds":  [
+                 "www\\js\\plugins\\DrakeTrainer.js",
+                 "www\\js\\plugins\\DrakeTrainer.ini",
+                 "www\\js\\plugins.js.orig",
+                 "Nadia_Trainer_install_manifest.txt"
+             ],
+    "never_changes":  [
+                          "Game.exe",
+                          "package.json",
+                          "www\\data\\*",
+                          "www\\img\\*",
+                          "www\\js\\rpg_*.js",
+                          "www\\fonts\\*"
+                      ],
+    "trainer_plugin_sha256":  "E07174ED193A4F6DECB18F0CF766E6EAFFADAC4392BC39B795EEB52B33443664"
+}

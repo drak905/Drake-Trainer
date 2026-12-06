@@ -1,0 +1,1332 @@
+Level	Cấp độ
+Lv	Cấp
+HP	HP
+MP	MP
+TP	TP
+EXP	EXP
+Fight	Chiến đấu
+Escape	Bỏ chạy
+Attack	Tấn công
+Guard	Phòng thủ
+Item	Vật phẩm
+Skill	Kỹ năng
+Equip	Trang bị
+Status	Trạng thái
+Formation	Đội hình
+Save	Lưu
+Game End	Thoát game
+        Options	        Tùy chọn
+Weapon	Vũ khí
+Armor	Giáp
+Key Item	Vật phẩm chính
+Optimize	Tối ưu
+Clear	Xóa
+      New Game	      Trò chơi mới
+       Continue	       Tiếp tục
+Cancel	Hủy
+Buy	Mua
+Sell	Bán
+Max HP	HP tối đa
+Max MP	MP tối đa
+Defense	Phòng thủ
+M.Attack	Tấn công phép
+M.Defense	Phòng thủ phép
+Agility	Nhanh nhẹn
+Luck	May mắn
+Hit	Chính xác
+Evasion	Né tránh
+There was no effect on %1!	Không có tác dụng với %1!
+%1 took %2 damage!	%1 nhận %2 sát thương!
+%1 was drained of %2 %3!	%1 bị hút mất %2 %3!
+%1 gained %2 %3!	%1 nhận được %2 %3!
+%1 lost %2 %3!	%1 mất %2 %3!
+%1 took no damage!	%1 không bị sát thương!
+Miss! %1 took no damage!	Trượt! %1 không bị sát thương!
+%1 recovered %2 %3!	%1 hồi phục %2 %3!
+Always Dash	Luôn chạy nhanh
+BGM Volume	Âm lượng BGM
+BGS Volume	Âm lượng BGS
+%1's %2 went up!	%2 của %1 đã tăng!
+%1's %2 returned to normal!	%2 của %1 đã trở lại bình thường!
+Command Remember	Nhớ lệnh
+%1 counterattacked!	%1 phản công!
+A painful blow!!	Một đòn đau điếng!!
+An excellent hit!!	Một đòn xuất sắc!!
+%1's %2 went down!	%2 của %1 đã giảm!
+%1 was defeated.	%1 đã bị hạ gục.
+%1 emerged!	%1 xuất hiện!
+However, it was unable to escape!	Nhưng không thể bỏ chạy được!
+%1 has started to escape!	%1 bắt đầu bỏ chạy!
+%1 evaded the attack!	%1 đã né được đòn tấn công!
+To Next %1	%1 tiếp theo
+Current %1	%1 hiện tại
+File	Tập tin
+%1 is now %2 %3!	%1 giờ là %2 %3!
+Load which file?	Tải tập tin nào?
+%1 nullified the magic!	%1 đã vô hiệu hóa phép thuật!
+%1 reflected the magic!	%1 đã phản lại phép thuật!
+ME Volume	Âm lượng ME
+%1 %2 received!	Nhận được %1 %2!
+%1\G found!	Tìm thấy %1\G!
+%1 found!	Tìm thấy %1!
+%1 learned!	%1 đã học được!
+%1's Party	Nhóm của %1
+Possession	Sở hữu
+%1 got the upper hand!	%1 chiếm thế thượng phong!
+Save to which file?	Lưu vào tập tin nào?
+SE Volume	Âm lượng SE
+%1 protected %2!	%1 đã bảo vệ %2!
+%1 was surprised!	%1 bị bất ngờ!
+%1 uses %2!	%1 dùng %2!
+%1 was victorious!	%1 đã chiến thắng!
+Phone	Điện thoại
+Empty Pocket	Túi trống
+Offering Prayer	Dâng lễ cầu nguyện
+Soul Crystal	Tinh thể linh hồn
+Satellite Phone	Điện thoại vệ tinh
+Extras Album	Album bổ sung
+Stone Talisman	Bùa hộ mệnh đá
+Jade Talisman	Bùa hộ mệnh ngọc bích
+Silver Talisman	Bùa hộ mệnh bạc
+Gold Talisman	Bùa hộ mệnh vàng
+Grand Talisman	Bùa hộ mệnh đại
+Royal Talisman	Bùa hộ mệnh hoàng gia
+Talisman of Gods	Bùa hộ mệnh của các vị thần
+Unknown Treasure	Kho báu không rõ
+Unknown Medallion	Mề đay không rõ
+Chest Key	Chìa khóa rương
+Clover Leaf	Lá cỏ ba lá
+Room Key	Chìa khóa phòng
+Photo ID	Thẻ căn cước có ảnh
+Dark Rum	Rum đen
+Binoculars	Ống nhòm
+Dr. Jessica Amor	Bác sĩ Jessica Amor
+Small Screwdriver	Tua vít nhỏ
+Insurance Card	Thẻ bảo hiểm
+The History of Yellow Paint	Lịch sử của sơn vàng
+Bloody Mary	Bloody Mary
+Church Key	Chìa khóa nhà thờ
+Mother Superior	Mẹ Bề Trên
+Shovel Head	Đầu xẻng
+Shovel Shaft	Thân xẻng
+Shovel Handle	Tay cầm xẻng
+High Powered Magnet	Nam châm công suất lớn
+MRI Room Key	Chìa khóa phòng MRI
+Silver Ore	Quặng bạc
+Diana & The Jade Talisman	Diana và Bùa hộ mệnh ngọc bích
+Pipe Wrench	Cờ lê ống
+Lighter	Bật lửa
+Sofia Leaving the Library	Sofia rời thư viện
+Broken Camera	Máy ảnh hỏng
+Ginseng Plant	Cây nhân sâm
+Chamber Key	Chìa khóa buồng
+Camera Base	Đế máy ảnh
+Loose Screws	Ốc vít lỏng
+Camera	Máy ảnh
+Clare Hunting for Treasure	Clare đi săn kho báu
+Philweed	Philweed
+Roach	Gián
+Sunscreen	Kem chống nắng
+Naomi on the Beach	Naomi trên bãi biển
+Antacid Tablet	Viên thuốc kháng axit
+Gold Ore	Quặng vàng
+Alloy Shovel Head	Đầu xẻng hợp kim
+Shoe Glue	Keo dán giày
+Ultra Shovel Handle	Tay cầm xẻng siêu cấp
+Carbon Shovel Shaft	Thân xẻng carbon
+Damaged Boots	Giày bốt hỏng
+Shoelaces	Dây giày
+Leather Gloves	Găng tay da
+Iced Tea	Trà đá
+Iced Tea with Alcohol	Trà đá có cồn
+Idaho's Cryptic  Note	Ghi chú bí ẩn  của Idaho
+Emily Took By Surprise	Emily bị bắt gặp bất ngờ
+Perennial’s of Cape Vedra	Cây lâu năm ở Cape Vedra
+Cactus Plants of Cape Vedra	Cây xương rồng ở Cape Vedra
+Local Edible Roots	Rễ ăn được địa phương
+Cape Vedra Pinecones	Quả thông Cape Vedra
+Heavy Cord	Dây thừng nặng
+Metal Hook	Móc kim loại
+Grappling Hook	Móc neo leo
+Red Ginseng	Hồng sâm
+Gaffer Tape	Băng keo vải
+Wrench Grip	Tay nắm cờ lê
+Pickaxe	Cuốc chim
+Pricia's Massage Oil Flyer	Tờ rơi dầu mát-xa của Pricia
+Whip	Roi da
+Natural Jig	Mồi jig tự nhiên
+Green Jig	Mồi jig xanh lá
+Pink Jig	Mồi jig hồng
+Natural Plug	Mồi plug tự nhiên
+Green Plug	Mồi plug xanh lá
+Pink Plug	Mồi plug hồng
+Natural Squid	Mồi mực tự nhiên
+Green Squid	Mồi mực xanh lá
+Pink Squid	Mồi mực hồng
+Heavy Natural Jig 	Mồi jig tự nhiên nặng 
+Heavy Green Jig	Mồi jig xanh lá nặng
+Heavy Pink Jig	Mồi jig hồng nặng
+Heavy Natural Plug	Mồi plug tự nhiên nặng
+Heavy Green Plug	Mồi plug xanh lá nặng
+Heavy Pink Plug	Mồi plug hồng nặng
+Heavy Natural Squid	Mồi mực tự nhiên nặng
+Heavy Green Squid	Mồi mực xanh lá nặng
+Heavy Pink Squid	Mồi mực hồng nặng
+Machete	Dao rựa
+Encyclopedia 1999	Bách khoa toàn thư 1999
+Tasha's Rage	Cơn thịnh nộ của Tasha
+Citation	Giấy phạt
+Diana's Note	Ghi chú của Diana
+Secret Key	Chìa khóa bí mật
+Deadly Whip	Roi chết người
+Nitroglycerin	Nitroglycerin
+Basic Container	Hộp chứa cơ bản
+Rock Bomb	Bom đá
+Snake in a Barrel	Rắn trong thùng
+Alia and Naomi	Alia và Naomi
+Pirate Medallion	Mề đay hải tặc
+Pirate Diary	Nhật ký hải tặc
+Incomplete License Exam	Bài thi bằng lái chưa hoàn thành
+Completed License Exam	Bài thi bằng lái đã hoàn thành
+Maca Plant	Cây maca
+Fossilized Algae	Tảo hóa thạch
+Quartz 	Thạch anh 
+Alumina 	Alumina 
+Rusty Key	Chìa khóa gỉ sét
+Ant Killer	Thuốc diệt kiến
+Tipsy Janet	Janet ngà ngà say
+Old Map	Bản đồ cũ
+Tikpak Artifact	Cổ vật Tikpak
+Rum	Rum
+Beer	Bia
+Margarita	Margarita
+Mojito	Mojito
+Whiskey	Whisky
+Peanuts	Đậu phộng
+Plastic Wrap	Màng bọc nhựa
+Rat Trap	Bẫy chuột
+Rat in a Trap	Chuột trong bẫy
+Kaley on the Beach	Kaley trên bãi biển
+Fly Ash	Tro bay
+White Sand	Cát trắng
+Dolomite	Dolomite
+Concrete	Bê tông
+Cursed Shovel	Xẻng bị nguyền rủa
+Naomi's Selfie	Ảnh selfie của Naomi
+Love Potion	Thuốc tình yêu
+Gothic Key	Chìa khóa Gothic
+Pricia & Naomi	Pricia và Naomi
+Broken Key	Chìa khóa gãy
+Hidden Key	Chìa khóa ẩn
+Dart	Phi tiêu
+Scorpion Venom	Nọc bọ cạp
+Bamboo	Tre
+Feather	Lông vũ
+Blow Dart	Ống thổi phi tiêu
+False Talisman	Bùa hộ mệnh giả
+Old Wood	Gỗ cũ
+Bathroom Key	Chìa khóa nhà tắm
+Tikpak Treasure	Kho báu Tikpak
+Pirate Key	Chìa khóa hải tặc
+Tikpak Tablet	Bảng đá Tikpak
+Attic Key	Chìa khóa gác mái
+Alia's Profile	Hồ sơ của Alia
+Jasmine	Hoa nhài
+Crypt Key	Chìa khóa hầm mộ
+Soy Sauce	Nước tương
+Old Musket	Súng hỏa mai cũ
+Gunpowder	Thuốc súng
+Diana's Profile	Hồ sơ của Diana
+Rosa Moss	Rêu Rosa
+Jasmine Massage Oil	Dầu mát-xa hoa nhài
+Naomi's Profile	Hồ sơ của Naomi
+Bancroft's Serum	Huyết thanh của Bancroft
+Emily's Profile	Hồ sơ của Emily
+Clare's Profile	Hồ sơ của Clare
+Multivitamins	Vitamin tổng hợp
+Cleaning Oil	Dầu vệ sinh
+Old Bullet	Viên đạn cũ
+Library Key	Chìa khóa thư viện
+Loaded Musket	Súng hỏa mai đã nạp đạn
+Musket	Súng hỏa mai
+Motion Detection Camera	Camera phát hiện chuyển động
+Diana the Explorer	Diana nhà thám hiểm
+Gothic Chest Key	Chìa khóa rương Gothic
+Janet's Profile	Hồ sơ của Janet
+Pricia's Profile	Hồ sơ của Pricia
+Broken Dehumidifier	Máy hút ẩm hỏng
+Dehumidifier	Máy hút ẩm
+Aloe Plant	Cây nha đam
+Shea Butter	Bơ hạt mỡ
+Aloe Lotion	Kem dưỡng nha đam
+Kaley's Profile	Hồ sơ của Kaley
+Tomb Key Segment	Mảnh chìa khóa lăng mộ
+Janet in White	Janet mặc đồ trắng
+Tomb Key	Chìa khóa lăng mộ
+Tikpak Tomb Photo	Ảnh lăng mộ Tikpak
+Tiny Rope	Sợi dây nhỏ
+Eye of Caulli	Mắt của Caulli
+Tasha's Clothes	Quần áo của Tasha
+Caulli's Coin	Đồng xu của Caulli
+Tasha's Profile	Hồ sơ của Tasha
+Knot Tying Guide	Hướng dẫn thắt nút
+Rope Ladder	Thang dây
+Memory Card	Thẻ nhớ
+Deer Meat	Thịt nai
+Poison Thorns	Gai độc
+Jessica's Profile	Hồ sơ của Jessica
+Bumpy Candle	Nến sần sùi
+Teddy Bear	Gấu bông
+Golden Teddy	Gấu bông vàng
+Fan Palm Leaf	Lá cọ quạt
+Madalyn's Profile	Hồ sơ của Madalyn
+Mysterious Key	Chìa khóa bí ẩn
+Sofia's Profile	Hồ sơ của Sofia
+Boombox	Loa boombox
+Ladder Segment	Đoạn thang
+Metal Ladder	Thang kim loại
+Viper Antivenom	Huyết thanh giải độc rắn lục
+Toothbrush	Bàn chải đánh răng
+King's Shovel Head	Đầu xẻng của Vua
+Storage Key	Chìa khóa kho
+Janet's Clothes	Quần áo của Janet
+Crowbar	Xà beng
+King's Shovel Shaft	Thân xẻng của Vua
+King's Shovel Handle	Tay cầm xẻng của Vua
+Key Card	Thẻ khóa
+ID Card Writer	Máy ghi thẻ ID
+System BIOS	BIOS hệ thống
+Encryption Scanner	Máy quét mã hóa
+Hacking Tool	Công cụ hack
+Alia's Phone	Điện thoại của Alia
+Super Goggles	Kính siêu cấp
+Painter's Mask	Khẩu trang thợ sơn
+Mystical Gas Mask	Mặt nạ phòng độc huyền bí
+Temple Key Part	Mảnh chìa khóa đền
+Evie on the Shrine	Evie trên đền thờ
+Sulphuric Acid	Axit sulfuric
+Nitric Acid	Axit nitric
+Soap	Xà phòng
+Casula Temple Key	Chìa khóa đền Casula
+Evie Spots a Storm	Evie phát hiện cơn bão
+Tasha's Boots	Giày bốt của Tasha
+Tasha's Top	Áo của Tasha
+Tasha's Shorts	Quần short của Tasha
+Evie's Profile	Hồ sơ của Evie
+Priest's Compass	La bàn của thầy tu
+Compass Piece	Mảnh la bàn
+Nail Polish Remover	Nước tẩy sơn móng tay
+Transmission Fluid	Dầu hộp số
+Snake Idol	Tượng rắn
+God's Shovel Shaft	Thân xẻng của Thần
+God's Shovel Handle	Tay cầm xẻng của Thần
+God's Shovel Head	Đầu xẻng của Thần
+Flippers	Chân vịt
+Nadia's Treasure	Kho báu của Nadia
+Locker Key	Chìa khóa tủ khóa
+Pricia & Jessica	Pricia và Jessica
+Jessica in College	Jessica thời đại học
+King's Offering Chip	Chip cúng tế của Vua
+Skeleton Key	Chìa khóa vạn năng
+Torn Page - Blue	Trang rách - Xanh dương
+Torn Page - Purple	Trang rách - Tím
+Torn Page - Red	Trang rách - Đỏ
+Torn Page - Orange	Trang rách - Cam
+Torn Page - Yellow	Trang rách - Vàng
+Torn Page - Green	Trang rách - Xanh lá
+Mother & Daughter	Mẹ và con gái
+Jaguar Hair	Lông báo đốm
+Essence of Key	Tinh chất chìa khóa
+Bedroom Key	Chìa khóa phòng ngủ
+Ancient Temple Key	Chìa khóa đền cổ
+Tasha in the Jungle	Tasha trong rừng rậm
+Limestone	Đá vôi
+Chlorine	Clo
+Algae Shock	Thuốc diệt tảo
+Bikini Top	Áo bikini
+Tasha's Key	Chìa khóa của Tasha
+Death Doll	Búp bê tử thần
+White Hair Strand	Sợi tóc bạc
+Message Speed	Tốc độ tin nhắn
+Instant	Tức thì
+Fullscreen	Toàn màn hình
+    Be a Supporter	    Trở thành người ủng hộ
+        Credits	        Đội ngũ thực hiện
+The link was blocked by a pop-up blocker.	Liên kết đã bị trình chặn cửa sổ bật lên chặn.
+ON	BẬT
+OFF	TẮT
+Eat the Ginseng Plant	Ăn cây nhân sâm
+\c[18]Cancel	\c[18]Hủy
+Eat the Red Ginseng Plant	Ăn cây hồng sâm
+Pay the \c[17]$200\c[0] fine.	Nộp phạt \c[17]$200\c[0].
+Refuse to pay	Từ chối nộp
+Take Kayak License Exam 	Thi bằng lái thuyền kayak 
+\c[10]Cancel	\c[10]Hủy
+Whistle	Còi
+Life Jacket	Áo phao
+Paddle	Mái chèo
+Winds from the east at 20+ knots	Gió từ hướng đông, 20+ hải lý/giờ
+Winds from the north at 10+ knots	Gió từ hướng bắc, 10+ hải lý/giờ
+Winds from the west at 15+ knots	Gió từ hướng tây, 15+ hải lý/giờ
+Winds from the south at 5+ knots	Gió từ hướng nam, 5+ hải lý/giờ
+Machine Gun	Súng máy
+Nuclear Waste	Chất thải hạt nhân
+Landmine	Mìn
+North	Bắc
+South	Nam
+East	Đông
+West	Tây
+Eat the Maca Plant	Ăn cây maca
+Drink the Love Potion	Uống thuốc tình yêu
+Drink the Serum	Uống huyết thanh
+\c[14]Use the Snake Idol	\c[14]Dùng tượng rắn
+Chest	Rương
+Offering	Lễ vật
+<br><center>Your rate of completion is \c[17]\v[56]%\c[0]<br>\c[0]	<br><center>Tỷ lệ hoàn thành của bạn là \c[17]\v[56]%\c[0]<br>\c[0]
+<br><center>The soul crystal is gone. You’re on your own.	<br><center>Tinh thể linh hồn đã biến mất. Bạn phải tự lo liệu.
+A talisman that can be sold to Diana. 	Một bùa hộ mệnh có thể bán cho Diana. 
+A talisman that can be sold to Diana for money or given to Pricia for special boosts.	Một bùa hộ mệnh có thể bán cho Diana lấy tiền hoặc đưa cho Pricia để nhận các điểm tăng cường đặc biệt.
+It's your ID that proves you're over 21. With this you can buy alcohol.	Đây là thẻ căn cước chứng minh bạn trên 21 tuổi. Có nó, bạn có thể mua rượu.
+A generic looking house room key.	Một chìa khóa phòng nhà trông bình thường.
+A bottle of Dark Rum. A favorite of old people.	Một chai rum đen. Món khoái khẩu của người lớn tuổi.
+Binoculars make it easier to see things far away.	Ống nhòm giúp nhìn rõ những thứ ở xa dễ hơn.
+A key used to open a chest.	Chìa khóa dùng để mở một chiếc rương.
+An unknown treasure that Diana may be able to identify.	Một kho báu không rõ mà Diana có thể nhận ra.
+An unknown medallion made of gold.	Một chiếc mề đay bằng vàng không rõ nguồn gốc.
+A pocket sized screwdriver that has a thin shaft.	Một cái tua vít cỡ bỏ túi có thân mảnh.
+With the insurance card you can visit the doctor.	Có thẻ bảo hiểm, bạn có thể đi khám bác sĩ.
+A very boring book about the specific history of yellow paint... the least interesting paint color.	Một cuốn sách cực kỳ nhàm chán về lịch sử của sơn vàng... màu sơn kém thú vị nhất.
+An alcoholic drink. Naomi's favorite.	Một thức uống có cồn. Món yêu thích của Naomi.
+An alcoholic drink.	Một thức uống có cồn.
+A key that unlocks the church doors.	Chìa khóa mở cửa nhà thờ.
+The head of an incomplete shovel.	Đầu của một cái xẻng chưa hoàn chỉnh.
+The shaft of an incomplete shovel.	Thân của một cái xẻng chưa hoàn chỉnh.
+The handle of an incomplete shovel.	Tay cầm của một cái xẻng chưa hoàn chỉnh.
+A replacement magnet for an MRI machine.	Một cục nam châm thay thế cho máy MRI.
+A key for the MRI room in the doctor’s office.	Chìa khóa phòng MRI trong phòng khám của bác sĩ.
+Ore used in crafting silver things.	Quặng dùng để chế tạo đồ bạc.
+A blunt heavy tool for turning threaded pipes.	Một dụng cụ nặng, cùn dùng để vặn ống có ren.
+Use the lighter whenever you need fire.	Dùng bật lửa mỗi khi bạn cần lửa.
+A camera that has been broken from being dropped.	Một chiếc máy ảnh bị hỏng do bị rơi.
+A plant that can be used in massage oils or can be eaten to raise blood pressure.	Một loại cây có thể dùng làm dầu mát-xa hoặc ăn để tăng huyết áp.
+It looks like an old key. Maybe this will open the locked door inside the Church.	Trông như một chiếc chìa khóa cũ. Có lẽ nó sẽ mở được cánh cửa khóa bên trong Nhà thờ.
+A working camera base but with some missing parts.	Một đế máy ảnh còn hoạt động nhưng thiếu vài bộ phận.
+A few loose screws that looks to fit both the broken camera and the camera base.	Vài con ốc vít lỏng có vẻ vừa với cả máy ảnh hỏng lẫn đế máy ảnh.
+Ash’s fixed camera.	Máy ảnh đã sửa của Ash.
+A weed that can be used to make the chemical philbanserum.	Một loại cỏ dại có thể dùng để làm hóa chất philbanserum.
+The favorite food of a Cape Vedra rat.	Món ăn yêu thích của chuột Cape Vedra.
+Protects exposed skin from the sun.	Bảo vệ vùng da hở khỏi ánh nắng.
+A tablet that foams and expands in the stomach. Dangerous for babies or pets!	Viên thuốc sủi bọt và nở ra trong dạ dày. Nguy hiểm cho trẻ sơ sinh hoặc thú cưng!
+Ore used for crafting gold things.	Quặng dùng để chế tạo đồ vàng.
+A super strong, yet feather light, shovel head.	Một đầu xẻng siêu bền mà nhẹ như lông vũ.
+Glue that can adhere to leather.	Keo có thể dính vào da.
+A very sticky and high quality shovel grip.	Một tay cầm xẻng chất lượng cao, rất dính.
+A super light weight shaft used to build a shovel.	Một thân xẻng siêu nhẹ dùng để làm xẻng.
+Strong boots that have holes in them and are missing shoelaces.	Đôi bốt chắc chắn nhưng có lỗ thủng và mất dây giày.
+Shoelaces that will fit a large boot.	Dây giày vừa với một chiếc bốt lớn.
+Gloves made of strong leather.	Găng tay làm bằng da chắc chắn.
+A couple of glasses of iced tea.	Vài ly trà đá.
+Two glasses of iced tea, one of which has alcohol. Do you remember which one?	Hai ly trà đá, một ly có cồn. Bạn còn nhớ ly nào không?
+The secret code for the chest in Albert’s room.	Mật mã bí mật của chiếc rương trong phòng Albert.
+\c[1]1) Candles on the altar<br><NL>\c[10]2) Tall pillars holding up the red roof<br><NL>\c[3]3) Celtic crosses on the yard of stones	\c[1]1) Nến trên bàn thờ<br><NL>\c[10]2) Những cột trụ cao đỡ mái đỏ<br><NL>\c[3]3) Thánh giá Celtic trên bãi đá
+A local Cape Vedra botany book.	Một cuốn sách thực vật học địa phương về Cape Vedra.
+An extension cord that is very thick and sturdy.<br><NL>Would you like to tie it to something?	Một sợi dây nối dài rất dày và chắc.<br><NL>Bạn có muốn buộc nó vào thứ gì không?
+A very large metal hook.<br><NL>Would you like attach it to something?	Một cái móc kim loại rất lớn.<br><NL>Bạn có muốn gắn nó vào thứ gì không?
+A strong cord and hook that can be used to climb high places.	Sợi dây chắc và cái móc có thể dùng để leo lên nơi cao.
+Very strong tape used for securing two objects together.	Băng keo rất chắc dùng để cố định hai vật với nhau.
+A rubbery grip that can be added to a handled object.	Một tay nắm cao su có thể gắn vào vật có tay cầm.
+A strong custom made pickaxe used for breaking some things.	Một cây cuốc chim tự chế chắc chắn dùng để phá vài thứ.
+An outdated encyclopedia from over 20 years ago that you found in the cave.	Một cuốn bách khoa toàn thư lỗi thời từ hơn 20 năm trước mà bạn tìm thấy trong hang động.
+A mysterious golden figure.	Một bức tượng vàng bí ẩn.
+A $200 fine that you can pay now or simply leave in your inventory forever like a jackass.	Một khoản phạt $200 mà bạn có thể nộp ngay hoặc cứ để trong túi đồ mãi như một thằng ngốc.
+When \c[17]west light\c[0] is \c[18]off\c[0] and \c[17]east light\c[0] is \c[3]on\c[0] you’ll find the stash \c[17]behind the trees\c[0] on the \c[17]side lawn\c[0].	Khi \c[17]đèn phía tây\c[0] \c[18]tắt\c[0] và \c[17]đèn phía đông\c[0] \c[3]bật\c[0], bạn sẽ tìm thấy chỗ giấu đồ \c[17]sau những hàng cây\c[0] ở \c[17]bãi cỏ bên hông\c[0].
+Diana's secret key.	Chìa khóa bí mật của Diana.
+Heart medicine that can explode under the right conditions.	Thuốc tim có thể phát nổ trong điều kiện thích hợp.
+A general use metal container.	Một hộp chứa kim loại đa dụng.
+A bomb strong enough to break stone without causing major damage to the surroundings.	Một quả bom đủ mạnh để phá đá mà không gây thiệt hại lớn cho xung quanh.
+A barrel with a snake in it that can be used to make antidotes.	Một cái thùng có con rắn bên trong, dùng để làm thuốc giải độc.
+A medallion with the mark of the Aakab Kaako pirates.	Một chiếc mề đay mang dấu hiệu của hải tặc Aakab Kaako.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>June 14th 1585 <br>\fb<NL>Sickness has befallen our ship and the relentless pursuit of the shamans has our spirits low. 	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Ngày 14 tháng Sáu năm 1585 <br>\fb<NL>Bệnh tật đã ập đến con tàu của chúng tôi và cuộc truy đuổi không ngừng của các pháp sư khiến tinh thần chúng tôi sa sút. 
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>There are whispers among the crew that our new leader has gone mad. A mutiny may be in our future.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Có tin đồn trong thủy thủ đoàn rằng thủ lĩnh mới của chúng ta đã phát điên. Một cuộc binh biến có thể đang chờ phía trước.
+\fn<Arial>\fb\c[7]\ow[0]\fs[28]<NL>Kayaking Exam<br>\fb<NL>To receive credit for your exam please return this exam to your local state park representative after completion.	\fn<Arial>\fb\c[7]\ow[0]\fs[28]<NL>Bài thi chèo thuyền kayak<br>\fb<NL>Để được tính điểm bài thi, vui lòng nộp lại bài thi này cho đại diện công viên tiểu bang tại địa phương sau khi hoàn thành.
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Which of these is the least important to have while kayaking?	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Thứ nào sau đây là ít quan trọng nhất khi chèo thuyền kayak?
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Which of these conditions should you avoid when planning to kayak offshore in Cape Vedra?	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Điều kiện nào sau đây bạn nên tránh khi định chèo thuyền kayak ngoài khơi ở Cape Vedra?
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Which of these items is illegal to have on a kayak in Cape Vedra?	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Vật phẩm nào sau đây là bất hợp pháp khi mang trên thuyền kayak ở Cape Vedra?
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>If a large boat approaches, which side of the river should you yield on?	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Nếu có một chiếc thuyền lớn tiến đến, bạn nên nhường đường ở phía nào của dòng sông?
+A completed kayak exam so you can get a kayak license from the park ranger.	Bài thi kayak đã hoàn thành để bạn có thể xin giấy phép chèo kayak từ kiểm lâm công viên.
+A light colored crumbly algae fossil.	Một mảnh hóa thạch tảo màu sáng, dễ vỡ vụn.
+A crystal that can be broken down.	Một tinh thể có thể bị đập vỡ.
+A material used in crafting.	Một nguyên liệu dùng để chế tạo.
+A key that is too rusty to open any lock.	Một chiếc chìa khóa quá rỉ sét để mở bất kỳ ổ khóa nào.
+A powder that dries the body oils on an ant and kills them.	Một loại bột làm khô lớp dầu trên cơ thể kiến và giết chúng.
+A Tikpak artifact that can be used as a key.	Một cổ vật Tikpak có thể dùng làm chìa khóa.
+A Tikpak artifact found near a burial tomb.	Một cổ vật Tikpak tìm thấy gần một ngôi mộ.
+An alcoholic beverage for bar patrons.	Một thức uống có cồn dành cho khách quán bar.
+Common edible nuts that can be used as food for people and things that use food for energy.	Loại hạt ăn được thông thường, có thể làm thức ăn cho người và những thứ cần thức ăn để lấy năng lượng.
+A wrap used to seal things.	Một loại màng dùng để bọc kín đồ vật.
+A container sealed with plastic wrap with a tape roll adhered to the top which will trap a rat without killing it.	Một chiếc hộp được bịt kín bằng màng bọc nhựa, trên nắp có dán cuộn băng keo, dùng để bẫy chuột mà không giết nó.
+A rat trapped in a container.	Một con chuột bị nhốt trong hộp.
+Powder left over after burning coals.	Bột còn sót lại sau khi đốt than.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Am I the sole survivor of the Aakab Kaako or have others escaped this cave? It was a mistake coming here. We were led to our deaths by a fool.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tôi là người sống sót duy nhất của Aakab Kaako, hay vẫn còn người khác đã thoát khỏi hang động này? Đến đây là một sai lầm. Chúng ta đã bị một kẻ ngu ngốc dẫn đến cái chết.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>The true captain would never have allowed this to happen. Why did we come to this place? We should have turned and done battle with the shamans.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Vị thuyền trưởng thực sự sẽ không bao giờ để chuyện này xảy ra. Tại sao chúng ta lại đến nơi này? Lẽ ra chúng ta nên quay lại và giao chiến với các pháp sư.
+Pure whit sand used in crafting.	Cát trắng tinh khiết dùng để chế tạo.
+A mineral used in crafting.	Một loại khoáng chất dùng để chế tạo.
+Concrete that can be used to patch holes.	Bê tông có thể dùng để vá các lỗ hổng.
+An ancient shovel that can’t be used in its current state.	Một chiếc xẻng cổ không thể dùng được trong tình trạng hiện tại.
+An old gothic looking key that is likely used in an old gothic door.	Một chiếc chìa khóa cũ kiểu gothic, có lẽ dùng cho một cánh cửa gothic cũ.
+A chest key that has broken into pieces.	Một chiếc chìa khóa rương đã vỡ thành nhiều mảnh.
+Venom from a scorpion capable of knocking out a full grown adult if injected into the bloodstream.	Nọc độc của bọ cạp, có thể làm một người trưởng thành bất tỉnh nếu được tiêm vào máu.
+A hollow tube-like plant.	Một loại cây rỗng ruột giống như ống.
+The fluffy feather of a blue bird.	Chiếc lông vũ mềm mại của một chú chim xanh.
+A weapon capable of taking out an overweight man.	Một vũ khí có thể hạ gục một người đàn ông thừa cân.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Long live the pirate queen Nadia. Tonight we rain fire onto the city of Tikpak. Their fortune will soon be ours.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Nữ hoàng hải tặc Nadia vạn tuế. Đêm nay chúng ta sẽ trút lửa xuống thành phố Tikpak. Của cải của chúng sẽ sớm thuộc về chúng ta.
+A talisman look-alike carved from cave rock.	Một món giống bùa hộ mệnh được khắc từ đá hang động.
+Old wood from a Tikpak ship.	Gỗ cũ từ một con tàu Tikpak.
+A key that opens the bathroom at the church.	Chìa khóa mở nhà vệ sinh ở nhà thờ.
+A heavy golden statue that has been cursed by the Tikpak.	Một bức tượng vàng nặng nề đã bị người Tikpak nguyền rủa.
+A key crafted in the ways of the pirate.	Một chiếc chìa khóa được chế tạo theo cách của hải tặc.
+An ornate Tikpak artifact.	Một cổ vật Tikpak được trang trí tinh xảo.
+A lock box key.	Chìa khóa hộp khóa.
+A highly fragrant flower that is toxic to the skin in its raw form.	Một loài hoa rất thơm nhưng độc đối với da khi ở dạng thô.
+An old key for accessing the underground crypt.	Một chiếc chìa khóa cũ để vào hầm mộ dưới lòng đất.
+A condiment for food made mostly of wheat and water.	Một loại gia vị cho món ăn, làm chủ yếu từ lúa mì và nước.
+Idaho’s old whip that can be used to reach things.	Chiếc roi cũ của Idaho, có thể dùng để với tới những thứ ở xa.
+An old broken musket.	Một khẩu súng hỏa mai cũ bị hỏng.
+An old musket that seems to have ceased up. Do you have something in your inventory to pry it open?	Một khẩu súng hỏa mai cũ có vẻ đã kẹt cứng. Bạn có thứ gì trong túi đồ để cạy nó ra không?
+Black powder that is commonly used in guns and cannons.	Thuốc súng đen thường dùng trong súng và đại bác.
+A moss with detox effects.	Một loại rêu có tác dụng giải độc.
+A great smelling oil that is safe to use on human skin.	Một loại dầu có mùi thơm tuyệt vời, an toàn khi dùng trên da người.
+A long sharp knife-like object for clearing brush.	Một vật dài, sắc như dao dùng để phát quang bụi rậm.
+A Tikpak artifact with the same carving as the golden Tikpak treasure and other strange symbols.	Một cổ vật Tikpak có hoa văn khắc giống với kho báu vàng Tikpak và những ký hiệu lạ khác.
+The original love potion formula from Bancroft’s company.	Công thức thuốc tình yêu nguyên bản từ công ty của Bancroft.
+An oil used to clean rust.	Một loại dầu dùng để tẩy rỉ sét.
+An old bullet for an old musket.	Một viên đạn cũ cho khẩu súng hỏa mai cũ.
+A key that unlocks the library.	Chìa khóa mở thư viện.
+An old, likely unreliable musket with a live round ready to fire.	Một khẩu súng hỏa mai cũ, có lẽ không đáng tin, đã lên đạn sẵn sàng bắn.
+An unloaded musket.	Một khẩu súng hỏa mai chưa nạp đạn.
+A camera that records when it senses motion.	Một chiếc máy quay ghi hình khi phát hiện chuyển động.
+A gothic key for a gothic chest.	Một chiếc chìa khóa gothic cho một chiếc rương gothic.
+A plant that has a soothing effect on burns.	Một loại cây có tác dụng làm dịu vết bỏng.
+A lotion that has a soothing effect on burns.	Một loại kem dưỡng có tác dụng làm dịu vết bỏng.
+A broken Tikpak tomb key.	Một chiếc chìa khóa mộ Tikpak bị gãy.
+A key that opens a Tikpak tomb.	Một chiếc chìa khóa mở được một ngôi mộ Tikpak.
+A rope too small to be useful by itself.	Một sợi dây quá nhỏ để tự nó có ích.
+A mysterious looking gem eyeball.	Một viên đá quý hình nhãn cầu trông bí ẩn.
+Tasha’s clothes, once worn by Clare.	Quần áo của Tasha, từng được Clare mặc.
+A mysterious coin used in crafting.	Một đồng xu bí ẩn dùng để chế tạo.
+A book that can be used to craft very simple knots in ropes.	Một cuốn sách có thể dùng để thắt những nút dây rất đơn giản.
+A ladder that can be used to repel down a small cliff.	Một chiếc thang có thể dùng để leo xuống một vách đá nhỏ.
+A memory card for Ash’s camera.	Một thẻ nhớ cho máy ảnh của Ash.
+Bloody meat from a deer.	Thịt hươu còn dính máu.
+A wax candle that is bumpy and smells surprisingly nice.	Một cây nến sáp gồ ghề và có mùi thơm đến bất ngờ.
+An old, smelly, stuffed teddy bear.	Một con gấu bông cũ, hôi, nhồi bông.
+Idaho’s old whip, imbued with dealiness that can kill dangerous creatures.	Chiếc roi cũ của Idaho, được thấm đẫm sức mạnh chết người có thể giết các sinh vật nguy hiểm.
+A teddy bear coated in gold. Looks somewhat similar to a Tikpak golden statue.	Một con gấu bông được phủ vàng. Trông hơi giống bức tượng vàng Tikpak.
+A special palm leaf that can be used to build a sturdy roof.	Một loại lá cọ đặc biệt có thể dùng để lợp một mái nhà chắc chắn.
+A strange key with the words ‘la fortificación’ inscribed on it.	Một chiếc chìa khóa lạ có khắc dòng chữ 'la fortificación'.
+A music box that is preloaded with tribal dance music.	Một chiếc hộp nhạc được cài sẵn nhạc nhảy bộ lạc.
+A piece of a ladder, too short to be useful.	Một đoạn của chiếc thang, quá ngắn để dùng được.
+A long study ladder that can easily hold the body weight of a person.	Một chiếc thang dài chắc chắn có thể dễ dàng chịu được trọng lượng của một người.
+Antivenom for palm viper bites.	Thuốc giải độc cho vết cắn của rắn lục cọ.
+A toothbrush from Janet’s home.	Một chiếc bàn chải đánh răng từ nhà của Janet.
+A shovel head imbued with the power of a king.	Một đầu xẻng được thấm đẫm sức mạnh của một vị vua.
+A key to the storage chest near Sofia’s bath.	Chìa khóa của chiếc rương chứa đồ gần phòng tắm của Sofia.
+The outfit Janet wears when she goes outside.	Bộ trang phục Janet mặc khi cô ấy ra ngoài.
+A long metal tool that can pry open things sealed tightly shut.	Một dụng cụ kim loại dài có thể cạy mở những thứ bị đóng chặt.
+A shovel shaft imbued with the power of a king.	Một thân xẻng được thấm đẫm sức mạnh của một vị vua.
+A shovel handle imbued with the power of a king.	Một cán xẻng được thấm đẫm sức mạnh của một vị vua.
+A generic card reader.	Một đầu đọc thẻ thông thường.
+A security card dropped by Joey.	Một thẻ an ninh do Joey đánh rơi.
+The BIOS from a security card reader.	BIOS từ một đầu đọc thẻ an ninh.
+A device that can detect encryption codes.	Một thiết bị có thể dò mã mã hóa.
+A single clover leaf.	Một chiếc lá cỏ ba lá.
+Sends a barrage of signals in rapid succession that will grant access to any security scanner.	Gửi một loạt tín hiệu liên tiếp nhanh chóng để được cấp quyền truy cập vào mọi máy quét an ninh.
+Alia’s cell phone.	Điện thoại di động của Alia.
+Goggles that protect your eyes from deadly poison.	Kính bảo hộ giúp bảo vệ mắt bạn khỏi chất độc chết người.
+A mask that filters out toxic fumes.	Một chiếc mặt nạ lọc khói độc.
+A gas mask that can protect your face from any poisonous gas.	Một chiếc mặt nạ phòng độc có thể bảo vệ khuôn mặt bạn khỏi mọi loại khí độc.
+A piece of the Casula Temple key.	Một mảnh của chìa khóa đền Casula.
+A gross smelling liquid.	Một chất lỏng có mùi kinh khủng.
+An odorless liquid with various scientific uses.	Một chất lỏng không mùi có nhiều công dụng khoa học.
+Used to clean things... and perhaps to craft something else.	Dùng để làm sạch đồ vật... và có lẽ để chế tạo thứ gì đó khác.
+A key to opening a locked door inside the Casula temple.	Chìa khóa mở một cánh cửa bị khóa bên trong đền Casula.
+Tasha’s boots that she lost.	Đôi bốt của Tasha mà cô ấy đã làm mất.
+Tasha’s shirt that she lost.	Chiếc áo sơ mi của Tasha mà cô ấy đã làm mất.
+Tasha’s pants that she lost.	Chiếc quần của Tasha mà cô ấy đã làm mất.
+A holy relic used to guide its owner to that which they desire in exchange for total celibacy.	Một thánh vật dùng để dẫn chủ nhân đến thứ họ khao khát, đổi lại là sự độc thân tuyệt đối.
+A piece of a broken compass.	Một mảnh của chiếc la bàn bị vỡ.
+Oil that can break free seized up metal latches and hinges.	Dầu có thể làm lỏng các chốt và bản lề kim loại bị kẹt cứng.
+Removes fingernail polish.	Tẩy sơn móng tay.
+Fluid used in cars to lubricate gears.	Chất lỏng dùng trong xe hơi để bôi trơn các bánh răng.
+The \c[14]Snake Idol\c[0] will remove all snakes from the next \c[14]Ancient Temple puzzle\c[0] you enter. Once you leave the puzzle OR leave the temple, the effects wear off.	\c[14]Tượng Rắn\c[0] sẽ loại bỏ toàn bộ rắn khỏi \c[14]câu đố Đền Cổ\c[0] tiếp theo bạn vào. Khi bạn rời câu đố HOẶC rời khỏi đền, hiệu ứng sẽ hết.
+<center><br>You must be in the \c[14]Ancient Temple\c[0] to use this item.	<center><br>Bạn phải ở trong \c[14]Đền Cổ\c[0] để dùng vật phẩm này.
+The shaft of the most powerful shovel in existence.	Thân của chiếc xẻng mạnh nhất tồn tại.
+The handle of the most powerful shovel in existence.	Cán của chiếc xẻng mạnh nhất tồn tại.
+The head of the most powerful shovel in existence.	Đầu của chiếc xẻng mạnh nhất tồn tại.
+Flippers for your feet that allow you to swim underwater.	Chân vịt cho đôi chân giúp bạn bơi dưới nước.
+A key that opened a locked locker.	Một chiếc chìa khóa đã mở một tủ khóa bị khóa.
+A Casula relic meant for rituals.	Một thánh vật Casula dùng cho các nghi lễ.
+A mysterious old key, dropped by Madalyn.	Một chiếc chìa khóa cũ bí ẩn do Madalyn đánh rơi.
+Hair from a jaguar, used in crafting.	Lông của một con báo đốm, dùng để chế tạo.
+A magical and mysterious glowing essence that, through powers of otherworldly gods, can be used to craft a typical bedroom key.	Một tinh chất phát sáng huyền diệu và bí ẩn, nhờ sức mạnh của các vị thần từ thế giới khác, có thể dùng để chế tạo một chiếc chìa khóa phòng ngủ thông thường.
+A very basic bedroom door key that Sofia uses in her mansion.	Một chiếc chìa khóa cửa phòng ngủ rất cơ bản mà Sofia dùng trong biệt thự của cô ấy.
+Use these keys to force temple puzzles to unlock.	Dùng những chiếc chìa khóa này để buộc các câu đố trong đền phải mở khóa.
+An ingredient used to fight algae.	Một nguyên liệu dùng để diệt tảo.
+Water with chlorine in it.	Nước có chứa clo.
+A strong algae killer that can clear a bloom in seconds.	Một chất diệt tảo mạnh có thể làm sạch tảo nở hoa trong vài giây.
+Naomi’s bikini top.	Áo bikini trên của Naomi.
+The key Tasha uses to lock the bar.	Chiếc chìa khóa Tasha dùng để khóa quán bar.
+A doll used in crafting.	Một con búp bê dùng để chế tạo.
+A strand of Evie's hair.	Một lọn tóc của Evie.
+ She’ll give you money for it. 	 Cô ấy sẽ trả tiền cho bạn vì nó. 
+ Go to the park located next to your new house.	 Hãy đến công viên nằm cạnh ngôi nhà mới của bạn.
+ Go find him at the lighthouse.	 Hãy đến tìm anh ta ở ngọn hải đăng.
+ Go to the Full Mast bar and get him some.	 Hãy đến quán bar Full Mast và lấy cho anh ta một ít.
+ You left your ID in the room it unlocks.	 Bạn đã để quên thẻ ID trong căn phòng mà nó mở khóa.
+ See if you can find it.	 Thử xem bạn có tìm được nó không.
+ Go grab it!	 Đi lấy nó đi!
+ He’s waiting for you.	 Anh ta đang đợi bạn.
+ Bring your new binoculars to Estero Key and see what you can find.	 Mang chiếc ống nhòm mới của bạn đến Estero Key và xem bạn tìm thấy gì.
+ Have you gone to the doctor’s office?	 Bạn đã đến phòng khám bác sĩ chưa?
+ Have you gone to the church yet?	 Bạn đã đến nhà thờ chưa?
+ Have you gone to store yet?	 Bạn đã đến cửa hàng chưa?
+ Go back to the park! Every time you go to the park, there’s a chance you’ll find something valuable. Good luck!	 Quay lại công viên đi! Mỗi lần bạn đến công viên, đều có khả năng tìm thấy thứ gì đó có giá trị. Chúc may mắn!
+ With that money you’ve earned, you can afford a little stress relief.	 Với số tiền bạn kiếm được, bạn có thể thư giãn một chút.
+ Go see who it is.	 Đi xem đó là ai.
+ There could something there for you to discover.	 Có thể có thứ gì đó ở đó để bạn khám phá.
+ Don’t forget to make your house look presentable for her.	 Đừng quên làm cho nhà của bạn trông gọn gàng cho cô ấy.
+ But you need to do something to pretty up the place.	 Nhưng bạn cần làm gì đó để làm đẹp nơi này.
+ Go buy some reading materials at Squallmart.	 Hãy đến Squallmart mua vài tài liệu đọc.
+ I sense the key for the chest can be found outside somewhere.	 Tôi cảm thấy chìa khóa của chiếc rương có thể tìm thấy ở đâu đó bên ngoài.
+ They could be important to your future.	 Chúng có thể quan trọng cho tương lai của bạn.
+ Go to Squallmart.	 Hãy đến Squallmart.
+ If you go to her house now you’ll just catch her.	 Nếu bạn đến nhà cô ấy bây giờ, bạn sẽ vừa kịp gặp cô ấy.
+ Maybe Diana has something to say about it.	 Có lẽ Diana có điều gì đó để nói về chuyện này.
+ Maybe you should give her a visit.	 Có lẽ bạn nên đến thăm cô ấy.
+ Make sure it’s something she’ll like.	 Hãy chắc chắn đó là thứ cô ấy sẽ thích.
+ Go help him out.	 Đi giúp anh ta đi.
+ Go find her.	 Đi tìm cô ấy đi.
+ Maybe you can find something cool there.	 Có lẽ bạn sẽ tìm được thứ gì đó hay ho ở đó.
+ She has a medallion you should check out.	 Cô ấy có một chiếc mề đay mà bạn nên xem.
+ He’s not gotten far.	 Anh ta chưa đi xa đâu.
+ There’s a bird in the parking lot that could cause a distraction.	 Có một con chim ở bãi đậu xe có thể gây xao nhãng.
+ If you need another one, check out the crafting page behind the parlor.	 Nếu bạn cần thêm một cái nữa, hãy xem trang chế tạo phía sau tiệm.
+ He has something you’ll want.	 Anh ta có thứ mà bạn sẽ muốn.
+ Go outside so my super powers work better.	 Hãy ra ngoài để siêu năng lực của tôi hoạt động tốt hơn.
+ That’s where Naomi is.	 Đó là nơi Naomi đang ở.
+ It could come in handy.	 Nó có thể hữu ích.
+ It will get rid of those pesky mosquitoes.	 Nó sẽ xua đuổi lũ muỗi phiền phức đó.
+ Go talk to Diana.	 Hãy đi nói chuyện với Diana.
+ He’s hanging out by Squallmart.	 Anh ta đang lảng vảng gần Squallmart.
+ Maybe he went back to Squallmart.	 Có lẽ anh ta đã quay lại Squallmart.
+ I wonder where he might emerge from?	 Không biết anh ta sẽ xuất hiện từ đâu nhỉ?
+ I wonder if Jessica has a treatment for that.	 Không biết Jessica có cách chữa cho chuyện đó không.
+ Also there’s a camera repair manual in the park you should read.	 Ngoài ra còn có một cuốn sổ tay sửa máy ảnh trong công viên mà bạn nên đọc.
+ Go give him back his camera.	 Đi trả lại máy ảnh cho anh ta đi.
+ I wonder what could be going on there.	 Không biết chuyện gì đang xảy ra ở đó nhỉ.
+ Philweed can be hard to find.	 Philweed có thể khó tìm.
+ Can you move it?	 Bạn có thể di chuyển nó không?
+ It’s a Philweed!	 Đó là một cây Philweed!
+ Roaches can be found in the jungle by the river.	 Gián có thể tìm thấy trong rừng rậm bên bờ sông.
+ Go distract her while Albert clears the library of pests.	 Hãy đi đánh lạc hướng cô ấy trong khi Albert dọn sạch côn trùng khỏi thư viện.
+ Find Ash at Squallmart.	 Hãy tìm Ash ở Squallmart.
+ Maybe you can pay her a visit.	 Có lẽ bạn có thể ghé thăm cô ấy.
+ Go see what they are talking about.	 Đi xem họ đang nói chuyện về gì.
+ Don’t go too far.	 Đừng đi quá xa.
+ But hidden away upstairs is also some alcohol.	 Nhưng cũng có một ít rượu giấu ở trên lầu.
+ You should talk to her.	 Bạn nên nói chuyện với cô ấy.
+ I think he has something for you.	 Tôi nghĩ anh ta có thứ gì đó cho bạn.
+ I think the answers can be found inside the church, at the cemetery, and outside the library.	 Tôi nghĩ các câu trả lời có thể tìm thấy bên trong nhà thờ, ở nghĩa trang và bên ngoài thư viện.
+ Maybe Diana can shed more light on the Tikpak.	 Có lẽ Diana có thể cho biết thêm về người Tikpak.
+ She plans to visit the library.	 Cô ấy định đến thư viện.
+ Maybe there’s something at Squallmart you can buy.	 Có lẽ có thứ gì đó ở Squallmart mà bạn có thể mua.
+ If you need more red ginseng, keep searching the jungle.	 Nếu bạn cần thêm nhân sâm đỏ, hãy tiếp tục tìm trong rừng rậm.
+ Who are they visiting?	 Họ đang đi thăm ai vậy?
+ Maybe you can use your pickaxe on them.	 Có lẽ bạn có thể dùng cuốc chim của mình lên chúng.
+ Find your way to the torch and light it.	 Hãy tìm đường đến ngọn đuốc và thắp sáng nó.
+ Jessica specifically told you not to do it. Would hate to need a new type of treatment.	 Jessica đã đặc biệt dặn bạn đừng làm vậy. Sẽ thật tệ nếu phải cần một loại điều trị mới.
+ She’s entering the cave either from the park or the island.	 Cô ấy đang vào hang động từ công viên hoặc từ hòn đảo.
+ Can you solve the puzzle to reach it?	 Bạn có giải được câu đố để đến đó không?
+ What is she up to?	 Cô ấy đang định làm gì vậy?
+ Maybe you should investigate.	 Có lẽ bạn nên điều tra.
+ Go to your house and see what Diana is doing.	 Hãy về nhà bạn và xem Diana đang làm gì.
+ Madalyn would want to hear about that.	 Madalyn sẽ muốn nghe về chuyện đó.
+ I wonder when it will arrive.	 Không biết khi nào nó sẽ đến nhỉ.
+ Use your head!	 Hãy dùng cái đầu của bạn!
+ You’ll need a bomb to find it.	 Bạn sẽ cần một quả bom để tìm thấy nó.
+ Is she trying to explore the caves on her own?	 Có phải cô ấy đang cố tự mình khám phá các hang động không?
+ Be sure you've picked up the Pirate Diary that fell.	 Hãy chắc chắn bạn đã nhặt Nhật ký Hải tặc bị rơi.
+ You’ll need it.	 Bạn sẽ cần nó.
+ Buy Alumina from Squallmart.	 Hãy mua Alumina từ Squallmart.
+ You’ll need your pickaxe.	 Bạn sẽ cần cuốc chim của mình.
+ Go to Sofia’s mansion. 	 Hãy đến biệt thự của Sofia. 
+ Pretty soon the bar is going to be really crowded.	 Chẳng bao lâu nữa quán bar sẽ rất đông.
+ You should go meet her.	 Bạn nên đi gặp cô ấy.
+ Buy some plastic wrap from Squallmart.	 Hãy mua ít màng bọc nhựa từ Squallmart.
+ Go inside and talk to her.	 Hãy vào trong và nói chuyện với cô ấy.
+ See what they’re up to.	 Xem họ đang làm gì.
+ Find the crafting scroll for the rock bomb in the jungle.	 Hãy tìm cuộn giấy chế tạo bom đá trong rừng rậm.
+ See where she is heading.	 Xem cô ấy đang đi đâu.
+ What do you have that looks like that?	 Bạn có thứ gì trông giống như vậy?
+ Get it from the grill behind the Full Mast bar.	 Hãy lấy nó từ vỉ nướng phía sau quán bar Full Mast.
+ You’ll like the results.	 Bạn sẽ thích kết quả.
+ I wonder if Alia has started working yet.	 Không biết Alia đã bắt đầu làm việc chưa nhỉ.
+ Is there a way to unlock her door?	 Có cách nào để mở khóa cửa của cô ấy không?
+ There’s something to find near the foot of Mount Vedra.	 Có thứ gì đó để tìm gần chân núi Vedra.
+ Use the arrows to guide it, but watch the snake!	 Dùng các mũi tên để dẫn đường cho nó, nhưng coi chừng con rắn!
+ But where?	 Nhưng ở đâu?
+ Look for a crafting scroll in the mountains that will help you.	 Hãy tìm một cuộn giấy chế tạo trong núi sẽ giúp bạn.
+ Fail enough times and it’ll get easier.	 Thất bại đủ nhiều lần thì sẽ dễ dần lên.
+ Where did he go? Who is he harassing now?	 Anh ta đã đi đâu? Giờ anh ta đang quấy rối ai vậy?
+ Maybe Alia can help you out.	 Có lẽ Alia có thể giúp bạn.
+ Can you find her?	 Bạn có tìm được cô ấy không?
+ Keep trying! You’ll get it.	 Cứ tiếp tục thử! Bạn sẽ làm được.
+ Pick it up!	 Nhặt nó lên!
+ You might want to use it soon.	 Bạn có thể sẽ muốn dùng nó sớm.
+ Maybe Albert knows.	 Có lẽ Albert biết.
+ Maybe one is in the church.	 Có lẽ có một cái ở nhà thờ.
+ You need to talk to Emily about the love potion sales.	 Bạn cần nói chuyện với Emily về việc bán thuốc tình yêu.
+ Check the park for a crafting scroll.	 Hãy kiểm tra công viên để tìm một cuộn giấy chế tạo.
+ Go to Janet’s house and she’ll help you out.	 Hãy đến nhà Janet và cô ấy sẽ giúp bạn.
+ You better go talk to her.	 Tốt hơn là bạn nên đi nói chuyện với cô ấy.
+ Maybe you should go talk to Alia.	 Có lẽ bạn nên đi nói chuyện với Alia.
+ Where have you seen a cannon?	 Bạn đã thấy khẩu đại bác ở đâu?
+ One item you’ll need is plastic wrap from Squallmart.	 Một thứ bạn sẽ cần là màng bọc nhựa từ Squallmart.
+ Go and get a better signal.	 Hãy đi tìm chỗ có sóng tốt hơn.
+ You will find a hidden key.	 Bạn sẽ tìm thấy một chiếc chìa khóa ẩn.
+ What is he up to?	 Anh ta đang định làm gì vậy?
+ You’ll need some cleaning oil from the store.	 Bạn sẽ cần một ít dầu vệ sinh từ cửa hàng.
+ Make sure you’ve got a good signal.	 Hãy chắc chắn bạn có sóng tốt.
+ Look for a crafting scroll deep in the jungle.	 Hãy tìm một cuộn giấy chế tạo sâu trong rừng rậm.
+ She has work to do.	 Cô ấy có việc phải làm.
+ Craft as many bombs as you can!	 Hãy chế tạo thật nhiều bom nhé!
+ I wonder what’s going on in her house.	 Không biết trong nhà cô ấy đang xảy ra chuyện gì.
+ I wonder where she went.	 Không biết cô ấy đã đi đâu.
+ You could use a loaded musket.	 Bạn có thể dùng một khẩu súng hỏa mai đã nạp đạn.
+ You’ll need it to build a rat trap.	 Bạn sẽ cần nó để làm bẫy chuột.
+ But don’t get caught!	 Nhưng đừng để bị bắt nhé!
+ You should visit the doctor.	 Bạn nên đến gặp bác sĩ.
+ She might be in danger.	 Cô ấy có thể đang gặp nguy hiểm.
+ I wonder where they ran off to.	 Không biết họ chạy đi đâu rồi.
+ Check under the library for everything you need.	 Hãy kiểm tra dưới thư viện để tìm mọi thứ bạn cần.
+ Perhaps Madalyn would be interested in some info.	 Có lẽ Madalyn sẽ quan tâm đến một vài thông tin.
+ Perhaps one of his favorite places.	 Có lẽ là một trong những nơi anh ấy yêu thích.
+ There are poison thorns deep in the jungle.	 Có gai độc sâu trong rừng rậm.
+ Perhaps someone he knows.	 Có thể là ai đó anh ấy quen.
+ You can use the wax from it.	 Bạn có thể dùng sáp của nó.
+ Did they go to the park?	 Họ đã đến công viên chưa nhỉ?
+ Use the grappling hook!	 Dùng móc leo!
+ Garner?	 Garner?
+ Garner distracted.	 Garner đang bị phân tâm.
+ Emily needs more time.	 Emily cần thêm thời gian.
+ I dare you to touch it!	 Em thách anh chạm vào nó đó!
+ Look for a secret passage.	 Hãy tìm một lối đi bí mật.
+ Find him.	 Tìm anh ta đi.
+ You better find her first.	 Tốt hơn là bạn nên tìm cô ấy trước.
+ Find it for them.	 Tìm nó giúp họ đi.
+ Sneak inside and find it.	 Lẻn vào trong và tìm nó.
+ She’s in the lighthouse.	 Cô ấy ở ngọn hải đăng.
+ A scroll can be found in the Spanish Fort under the lighthouse.	 Có thể tìm thấy một cuộn giấy trong Pháo đài Tây Ban Nha dưới ngọn hải đăng.
+ She needs something from you.	 Cô ấy cần thứ gì đó từ bạn.
+ A call is incoming.	 Có cuộc gọi đến.
+ Find it.	 Tìm nó đi.
+ Talk to her.	 Nói chuyện với cô ấy.
+ Maybe she’ll turn up at the mansion soon.	 Có lẽ cô ấy sẽ sớm xuất hiện ở biệt thự.
+ She needs to help Emily.	 Cô ấy cần giúp Emily.
+ She’s at the mansion.	 Cô ấy đang ở biệt thự.
+ Light it up!	 Thắp sáng nó lên!
+ You might want to check it out.	 Bạn nên đi xem thử.
+ Find him before he causes problems.	 Tìm anh ta trước khi anh ta gây rắc rối.
+ Go find her!	 Đi tìm cô ấy đi!
+ Find them!	 Tìm họ đi!
+ Go to Estero Key.	 Đến Estero Key.
+ You’ll find one anywhere a woman would do her nails.	 Bạn sẽ tìm thấy một cái ở bất cứ nơi nào phụ nữ làm móng.
+<center>Want to give your feedback? Visit...<NL><br>\c[27]NLT-Media.com/feedback\c[0]<NL><br><br>Help support the development at \c[20]Patreon.com/NLT	<center>Bạn muốn góp ý? Hãy truy cập...<NL><br>\c[27]NLT-Media.com/feedback\c[0]<NL><br><br>Ủng hộ quá trình phát triển tại \c[20]Patreon.com/NLT
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Silver Talisman Crafting	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chế tạo Bùa hộ mệnh bạc
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Gold Talisman Crafting	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chế tạo Bùa hộ mệnh vàng
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Rock Bomb	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Bom đá
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Ant Killer	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Thuốc diệt kiến
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Rat Trap	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Bẫy chuột
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chest Key	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chìa khóa rương
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Grand Talisman Crafting	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chế tạo Bùa hộ mệnh tối thượng
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Jasmine Massage Oil	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Dầu mát-xa hoa nhài
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Pirate Key	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chìa khóa cướp biển
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Royal Talisman	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Bùa hộ mệnh hoàng gia
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Blow Dart	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Ống thổi phi tiêu
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Bedroom Key	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chìa khóa phòng ngủ
+Normal 	Bình thường 
+Outfit	Trang phục
+<center><br><br><br>Cross your eyes and combine the two images to see it in 3D.	<center><br><br><br>Hãy lé mắt và ghép hai hình lại để xem dạng 3D.
+Set Variable 101 to a value between 1 and 7	Đặt Biến 101 thành giá trị từ 1 đến 7
+\fn<Materhorn NF>\c[23]\fs[70]<br><NL><center>\v[107]	\fn<Materhorn NF>\c[23]\fs[70]<br><NL><center>\v[107]
+\fn<Materhorn NF>\fs[70]<br><NL><center>\c[29]$ \c[0]\v[109]	\fn<Materhorn NF>\fs[70]<br><NL><center>\c[29]$ \c[0]\v[109]
+\fn<Materhorn NF>\c[27]\fs[38]<br><NL><center>\v[94]<br>\fs[58]\c[19]\ow[0]\v[95]	\fn<Materhorn NF>\c[27]\fs[38]<br><NL><center>\v[94]<br>\fs[58]\c[19]\ow[0]\v[95]
+Red Ginseng Plant	Cây nhân sâm đỏ
+Save Game	Lưu trò chơi
+Load Game	Tải trò chơi
+Options	Tùy chọn
+\c[17]Scene Player	\c[17]Trình xem cảnh
+NSFW Filter	Bộ lọc NSFW
+Save Reminder	Nhắc lưu game
+Move Speed	Tốc độ di chuyển
+Exit / Restart	Thoát / Khởi động lại
+\c[0]Turn \c[24]ON \c[0]Filter	\c[0]Hãy \c[24]BẬT \c[0]bộ lọc
+\c[0]Turn \c[18]OFF \c[0]Filter	\c[0]Hãy \c[18]TẮT \c[0]bộ lọc
+A lot!	Rất nhiều!
+Some	Một ít
+Rarely	Hiếm khi
+Never!	Không bao giờ!
+Slow	Chậm
+Normal	Bình thường
+Fast	Nhanh
+Loud	Lớn
+\c[18]Mute	\c[18]Tắt tiếng
+Restart Game	Khởi động lại game
+Exit Game	Thoát game
+<center>\fn<Arial>\fb\c[24]\ow[0]\fs[24]<NL>\>\v[56]% Completed	<center>\fn<Arial>\fb\c[24]\ow[0]\fs[24]<NL>\>\v[56]% Hoàn thành
+<center>You can't access this area while in NSFW mode.<br><NL>Go to 'Options' on your 'Phone'<br><NL>to disable NSFW filtering.	<center>Bạn không thể vào khu vực này khi đang ở chế độ NSFW.<br><NL>Vào 'Tùy chọn' trong 'Điện thoại' của bạn<br><NL>để tắt bộ lọc NSFW.
+Chill	Thư giãn
+Country	Đồng quê
+Blues	Blues
+Calm	Êm dịu
+Bright	Tươi sáng
+Funky	Funky
+Peace	Bình yên
+Jazzy	Jazz
+Meditate	Thiền
+Smooth	Mượt mà
+Rare treasures will now permanently appear more often.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn vĩnh viễn.
+Rare treasures will now appear more often as long as you avoid being \c[3]Poison\c[0] attacked.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn miễn là bạn tránh bị tấn công bởi \c[3]Độc\c[0].
+Rare treasures will now appear more often until you've found 2 \c[17]Golden\c[0] talisman.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn cho đến khi bạn tìm được 2 bùa hộ mệnh \c[17]vàng\c[0].
+Rare treasures will now appear more often until you've found a \c[17]Golden\c[0] talisman.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn cho đến khi bạn tìm được một bùa hộ mệnh \c[17]vàng\c[0].
+Rare treasures will now appear more often until you've found \c[17]4\c[0] rare treasures.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn cho đến khi bạn tìm được \c[17]4\c[0] kho báu hiếm.
+Rare treasures will now appear more often until you've found \c[17]3\c[0] rare treasures.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn cho đến khi bạn tìm được \c[17]3\c[0] kho báu hiếm.
+Rare treasures will now appear more often until you've found \c[17]2\c[0] rare treasures.	Kho báu hiếm giờ sẽ xuất hiện thường xuyên hơn cho đến khi bạn tìm được \c[17]2\c[0] kho báu hiếm.
+Yes	Có
+No	Không
+It has been detected that this game contains a modified, unauthorized config file that could impact display text. Would you like to restore your config file?	Phát hiện trò chơi này chứa một tệp cấu hình đã bị chỉnh sửa trái phép, có thể ảnh hưởng đến văn bản hiển thị. Bạn có muốn khôi phục tệp cấu hình không?
+Talk to Diana.	Nói chuyện với Diana.
+Show Diana something.	Cho Diana xem thứ gì đó.
+Sell all Talismans.	Bán tất cả Bùa hộ mệnh.
+Yes. I'm ready to start my adventure!	Có. Tôi sẵn sàng bắt đầu cuộc phiêu lưu!
+No. I don't understand anything that's going on.	Không. Tôi chẳng hiểu gì đang diễn ra cả.
+<center><br>A secret has been unlocked in the church.	<center><br>Một bí mật đã được mở khóa trong nhà thờ.
+Jade Shovel	Xẻng ngọc bích
+A Working Camera	Một chiếc máy ảnh còn dùng được
+Stompin' Boots	Ủng Stompin'
+Swift Shovel	Xẻng thần tốc
+Pirate Shovel	Xẻng cướp biển
+King's Shovel	Xẻng của Nhà vua
+Four Leaf Clover	Cỏ bốn lá
+2x Nitroglycerin	2x Nitroglycerin
+Gold Compass	La bàn vàng
+Gods's Shovel	Xẻng của Thần
+<br><center>\c[17]\v[20]\c[0] torches have been lit.	<br><center>\c[17]\v[20]\c[0] ngọn đuốc đã được thắp sáng.
+End	Kết thúc
+\ow[0]\c[19]Talk to Diana	\ow[0]\c[19]Nói chuyện với Diana
+\ow[0]\c[19]Tell Diana about something	\ow[0]\c[19]Kể cho Diana về điều gì đó
+\ow[0]\c[19]Sell all talismans	\ow[0]\c[19]Bán tất cả bùa hộ mệnh
+\ow[0]\c[19]Automatic talisman selling	\ow[0]\c[19]Tự động bán bùa hộ mệnh
+\ow[0]\c[19]Automatically sell all talismans	\ow[0]\c[19]Tự động bán tất cả bùa hộ mệnh
+\ow[0]\c[19]Turn \ow[4]\c[18]OFF \ow[0]\c[19]automatic sales	\ow[0]\c[19]Hãy \ow[4]\c[18]TẮT \ow[0]\c[19]tự động bán
+\ow[0]\c[19]Continue selling \ow[4]\c[29]ALL \ow[0]\c[19]talismans	\ow[0]\c[19]Tiếp tục bán \ow[4]\c[29]TẤT CẢ \ow[0]\c[19]bùa hộ mệnh
+<center>\ow[0]\c[19]This will sell all your current talismans and all future<br>talisman finds until you turn this feature \ow[4]\c[18]OFF\ow[0]\c[19].	<center>\ow[0]\c[19]Thao tác này sẽ bán tất cả bùa hộ mệnh hiện có và mọi bùa hộ mệnh tìm được sau này<br>cho đến khi bạn \ow[4]\c[18]TẮT\ow[0]\c[19] tính năng này.
+<center><NL>\v[305].\v[314] lbs<NL><br><br><br><NL>\c[17]\v[315].\v[316] lbs	<center><NL>\v[305].\v[314] lbs<NL><br><br><br><NL>\c[17]\v[315].\v[316] lbs
+\c[17]Upgrade	\c[17]Nâng cấp
+<br><NL><center>You can not upgrade past \c[17]level 10\c[0].	<br><NL><center>Bạn không thể nâng cấp quá \c[17]cấp 10\c[0].
+<br><center>You do not have any more multivitamins.	<br><center>Bạn không còn viên vitamin tổng hợp nào nữa.
+<center>\v[21]	<center>\v[21]
+Test test test	Thử thử thử
+\fn<Arial>\fb\c[7]\ow[0]<NL>Magazine Article<br>\fb<NL>The text of the article goes here. The text of the article goes here. The text of the article goes here. The text of the article goes here. The text of the article goes here. The text of the article goes here. 	\fn<Arial>\fb\c[7]\ow[0]<NL>Bài báo tạp chí<br>\fb<NL>Nội dung bài báo nằm ở đây. Nội dung bài báo nằm ở đây. Nội dung bài báo nằm ở đây. Nội dung bài báo nằm ở đây. Nội dung bài báo nằm ở đây. Nội dung bài báo nằm ở đây. 
+Item Name Here	Tên vật phẩm ở đây
+Floppin' Fish	Cá giãy đành đạch
+Accept \c[17]$500\c[0] for a stone talisman	Nhận \c[17]$500\c[0] để đổi lấy một bùa hộ mệnh bằng đá
+Reject the offer	Từ chối lời đề nghị
+You’ve done well to find the second switch, now the third is found where you’d find the rich.	Bạn đã làm tốt khi tìm ra công tắc thứ hai, giờ công tắc thứ ba nằm ở nơi bạn sẽ tìm thấy người giàu có.
+With the third switch down, the fourth you must discover. Go to where you last saw the demon brother.	Khi công tắc thứ ba đã hạ xuống, bạn phải tìm ra công tắc thứ tư. Hãy đến nơi bạn thấy người anh em quỷ lần cuối.
+Yes, start the finale.	Có, bắt đầu màn kết.
+You have finished the story of Treasure of Nadia.<br>Would you like to proceed to the game’s finale scene again? You will be brought back here after the scene is completed.	Bạn đã hoàn thành câu chuyện của Treasure of Nadia.<br>Bạn có muốn xem lại cảnh kết của trò chơi không? Bạn sẽ được đưa trở lại đây sau khi cảnh kết thúc.
+\fn<Allura>\fb\c[19]\ow[0]\fs[37]<NL>Last will and testament of Doctor Idaho Johnson<br>\fb<NL>Dearest oncomers to my final resting place, 	\fn<Allura>\fb\c[19]\ow[0]\fs[37]<NL>Di chúc của Bác sĩ Idaho Johnson<br>\fb<NL>Gửi những người đến nơi an nghỉ cuối cùng của tôi thân mến, 
+\fn<Allura>\c[19]\ow[0]\fs[37]<NL>I hope that this small cemetery, tucked away in the quaint town of Cape Vedra, is not too small for the crowds of admirers here to mourn my passing.	\fn<Allura>\c[19]\ow[0]\fs[37]<NL>Tôi hy vọng nghĩa trang nhỏ này, nằm khuất trong thị trấn xinh xắn Cape Vedra, không quá nhỏ so với đám đông người hâm mộ đến đây tiễn đưa tôi.
+\fn<Allura>\c[19]\ow[0]\fs[37]<NL>I wish to pass my torch to a new adventurer and hereby bequeath everything to my son, \N[1], with the hopes that he can continue the legacy of my name.	\fn<Allura>\c[19]\ow[0]\fs[37]<NL>Tôi muốn trao lại ngọn đuốc cho một nhà thám hiểm mới, và bằng văn bản này để lại mọi thứ cho con trai tôi, \N[1], với hy vọng con có thể tiếp nối di sản tên tuổi của tôi.
+\fn<Allura>\c[19]\ow[0]\fs[37]<NL>In all my time traveling the world I have met many beautiful women. It would be heartless of me to not include them in my will. 	\fn<Allura>\c[19]\ow[0]\fs[37]<NL>Trong suốt thời gian đi khắp thế giới, tôi đã gặp rất nhiều phụ nữ xinh đẹp. Sẽ thật vô tâm nếu tôi không đưa họ vào di chúc. 
+Father's Will	Di chúc của Cha
+<center>Deep inside Sofia's mansion.	<center>Sâu trong biệt thự của Sofia.
+<center><br><NL>Light \c[17]5\c[0] torches to activate.	<center><br><NL>Thắp \c[17]5\c[0] ngọn đuốc để kích hoạt.
+<center><br>A new scene has been added to the \c[17]Scene Player\c[0].	<center><br>Một cảnh mới đã được thêm vào \c[17]Trình xem cảnh\c[0].
+Buy the jade talisman for $140	Mua bùa hộ mệnh ngọc bích với giá $140
+Not interested	Không quan tâm
+Solve the riddle and receive a key, this next switch can be found close to the sea.	Giải câu đố và nhận một chiếc chìa khóa, công tắc tiếp theo có thể tìm thấy gần biển.
+See Doctor Jessica for \c[17]$140	Gặp Bác sĩ Jessica với giá \c[17]$140
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Rebuilding efforts continue<br>\fb<NL>As the one year anniversary approaches of Hurricane Evelyn surrounding cities still struggle to overcome the damage.	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Công cuộc tái thiết vẫn tiếp tục<br>\fb<NL>Khi kỷ niệm một năm cơn bão Evelyn đang đến gần, các thành phố xung quanh vẫn đang vật lộn để vượt qua thiệt hại.
+\fn<Times New Roman>\c[19]\ow[0]<NL>Luckily Cape Vedra was spared from a direct hit.	\fn<Times New Roman>\c[19]\ow[0]<NL>May mắn là Cape Vedra không bị trực tiếp đánh trúng.
+<center>Wrong way!<Br><br><NL>Just click the damn Soul Crystal<NL><br>and let’s get this game started.	<center>Sai đường rồi!<Br><br><NL>Chỉ cần bấm vào cái Soul Crystal chết tiệt đó<NL><br>và bắt đầu trò chơi nào.
+<center>Look! It’s a twinkle!<br><br><NL>This means something is there that you can collect!<NL><br>I wonder what it could be.	<center>Nhìn kìa! Có thứ lấp lánh!<br><br><NL>Nghĩa là có thứ gì đó ở đó mà bạn có thể thu thập!<NL><br>Không biết đó là gì nhỉ.
+Buy \c[27]Love Potion\c[0] for \c[14]$2000	Mua \c[27]Thuốc tình yêu\c[0] với giá \c[14]$2000
+Dark Rum \c[17]$10	Rum đen \c[17]$10
+Bloody Mary \c[17]$20	Bloody Mary \c[17]$20
+Take a drink.	Uống một ngụm.
+Pretend to take drink.	Giả vờ uống.
+<center>Select anywhere on the screen to move<br>and interact with the world.<br><NL><br><NL>To go upstairs, select the staircase.	<center>Chọn bất kỳ đâu trên màn hình để di chuyển<br>và tương tác với thế giới.<br><NL><br><NL>Để lên lầu, hãy chọn cầu thang.
+<center>Be on the lookout for clues! There is a note on the bed.<NL><br><NL><br>Select the note to read it.	<center>Hãy chú ý các manh mối! Có một tờ ghi chú trên giường.<NL><br><NL><br>Chọn tờ ghi chú để đọc.
+\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>Dear \N[1],<br>\fb<NL>I hope you’re not disappointed with what I’ve left you.	\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>Gửi \N[1],<br>\fb<NL>Cha hy vọng con không thất vọng với những gì cha để lại cho con.
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>I’ve spent the last few years searching for something called the Soul Crystal. I became obsessed with finding it and spent a lot of money hunting it down. 	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Mấy năm qua cha đã tìm kiếm một thứ gọi là Soul Crystal. Cha trở nên ám ảnh với việc tìm ra nó và đã tiêu rất nhiều tiền để truy lùng nó. 
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>I made many enemies on the way and I’ve acquired a lot of debts. I leave you this note because I do not expect to make it through the night. They are coming for the Soul Crystal. 	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Cha đã gây ra nhiều kẻ thù trên đường đi và còn nợ rất nhiều. Cha để lại ghi chú này vì cha không nghĩ mình sẽ qua nổi đêm nay. Chúng đang đến để lấy Soul Crystal. 
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Yes \N[1]. Your old man found the Soul Crystal! And I am leaving it to you.  	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Đúng vậy \N[1]. Ông già của con đã tìm ra Soul Crystal! Và cha để lại nó cho con.  
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>But I cannot send the crystal with my belongings since they will certainly search for it there. 	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Nhưng cha không thể gửi viên pha lê cùng đồ đạc vì chắc chắn chúng sẽ lục soát ở đó. 
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Go find Diana. She is the curator at the library down the road. She’ll give you the next clue. 	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Hãy đi tìm Diana. Cô ấy là người phụ trách thư viện ở cuối con đường. Cô ấy sẽ cho con manh mối tiếp theo. 
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Sincerely,<br><NL>Dad	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Thân ái,<br><NL>Cha
+<center>Let’s go to the library!<NL><br>To leave your house, follow the arrows.	<center>Đến thư viện nào!<NL><br>Để rời khỏi nhà, hãy đi theo các mũi tên.
+You can not access the multivitamin event with the NSFW filter on. Turn it off using your phone item to access this.	Bạn không thể truy cập sự kiện vitamin tổng hợp khi bộ lọc NSFW đang bật. Hãy tắt nó bằng vật phẩm điện thoại để truy cập.
+You do not have any multivitamins. You can purchase them at \c[14]Squallmart\c[0].	Bạn không có viên vitamin tổng hợp nào. Bạn có thể mua chúng tại \c[14]Squallmart\c[0].
+Your Photo ID	Thẻ căn cước có ảnh của bạn
+<center>\c[24]Enter Passcode	<center>\c[24]Nhập mật mã
+\fs[18]<center>Feeling tense my love?	\fs[18]<center>Căng thẳng à anh yêu?
+\fs[18]<center>I’m heading out to<br>buy some massage oil.	\fs[18]<center>Em đang đi<br>mua dầu mát-xa.
+\fs[18]<center>Interested?	\fs[18]<center>Có hứng không?
+<center>\c[18]Incorrect!	<center>\c[18]Sai rồi!
+Shoe Laces	Dây giày
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Don't forget to erase your passcode from the chalkboard after you memorize it.	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Đừng quên xóa mật mã khỏi bảng đen sau khi ghi nhớ nó.
+<center>\c[24]...	<center>\c[24]...
+\fs[18]<center>Don’t take too long Janet.	\fs[18]<center>Đừng lâu quá nhé Janet.
+\fs[18]<center>I have something<NL><br>incredible to show you.	\fs[18]<center>Tớ có thứ<NL><br>tuyệt vời muốn cho cậu xem.
+\fs[18]<center>. . .	\fs[18]<center>. . .
+\fs[18]<center>Sorry Naomi.<NL><br>Can’t make it today.	\fs[18]<center>Xin lỗi Naomi.<NL><br>Hôm nay tớ không đến được.
+\fs[18]<center>Don’t be shy girl.<br>You’re going to love this.	\fs[18]<center>Đừng ngại chứ cô nàng.<br>Cậu sẽ mê cho mà xem.
+\fs[18]<center>I have plumbing problems.<NL><br>Can’t make it.	\fs[18]<center>Tớ có vấn đề về ống nước.<NL><br>Không đến được.
+\fs[18]<center>I’ll send Sam over.<br><NL>He’s a plumbing genius.	\fs[18]<center>Tớ sẽ gọi Sam qua.<br><NL>Anh ấy là thiên tài sửa ống nước.
+\fs[18]<center>No. Don’t send him.<NL><br>I have a cold.	\fs[18]<center>Không. Đừng gọi anh ấy.<NL><br>Tớ bị cảm.
+\fs[18]<center>What are you talking about?	\fs[18]<center>Cậu đang nói gì vậy?
+<center>This is the Cape Vedra library and museum.<br><NL>It is one of many locations you can visit.<NL><br>As you play, more locations will become available.	<center>Đây là thư viện và bảo tàng Cape Vedra.<br><NL>Đây là một trong nhiều địa điểm bạn có thể ghé thăm.<NL><br>Khi chơi, sẽ có thêm nhiều địa điểm mở ra.
+<br><center>To go inside, select the front door.	<br><center>Để vào trong, hãy chọn cửa chính.
+<br><center>Click the goddamn door to visit Diana!	<br><center>Bấm vào cái cửa chết tiệt đó để gặp Diana!
+Offer Ash \c[17]$250 \c[0]for Diana's picture.	Đưa Ash \c[17]$250 \c[0]để lấy ảnh của Diana.
+Don't pay him it yet.	Đừng trả tiền cho anh ta vội.
+Rusty Shovel	Xẻng gỉ
+Boring book about paint	Cuốn sách chán ngắt về sơn
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>The Cursed Arrival of the Spanish Fleet<br>\fb<NL>The natives speak of boats coming from a far away land. Many of the traveler's met their end while others moved ashore to be lost among the population of natives.	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Sự xuất hiện bị nguyền rủa của hạm đội Tây Ban Nha<br>\fb<NL>Người bản địa kể về những con thuyền đến từ vùng đất xa xôi. Nhiều du khách đã gặp kết cục của mình, trong khi những người khác lên bờ rồi lạc vào dân bản địa.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>It wasn’t until years later that a successful voyage put Cape Vedra on the map as a prime port owned by Spain.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Mãi nhiều năm sau, một chuyến hải trình thành công mới đưa Cape Vedra lên bản đồ như một cảng chính thuộc sở hữu của Tây Ban Nha.
+\fn<Arial>\fb\c[7]\ow[0]\fs[28]<NL>Kayaking Tips<br>\fb<NL>Here are some helpful tips to remember to keep you safe on the water...	\fn<Arial>\fb\c[7]\ow[0]\fs[28]<NL>Mẹo chèo kayak<br>\fb<NL>Dưới đây là vài mẹo hữu ích cần nhớ để giữ an toàn trên mặt nước...
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>The three most important things you need to remember to bring is a whistle, life jacket, and paddle.	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Ba thứ quan trọng nhất bạn cần nhớ mang theo là còi, áo phao và mái chèo.
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Never paddle out to sea with a 15 knots or greater wind at your back.	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Không bao giờ chèo ra biển khi có gió từ 15 hải lý/giờ trở lên thổi sau lưng.
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Alcohol is never permitted while operating a kayak.	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Tuyệt đối không được uống rượu khi điều khiển thuyền kayak.
+\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Kayakers in state park rivers must stay on the south side of the river when a larger boat is passing.	\fn<Arial>\c[7]\ow[0]\fs[28]<NL>Người chèo kayak trên các con sông trong công viên tiểu bang phải đi ở phía nam sông khi có thuyền lớn hơn đi qua.
+<br><center>You are now wearing adequate clothing!	<br><center>Bây giờ bạn đã mặc quần áo phù hợp!
+Adventurer Outfit	Trang phục nhà thám hiểm
+Buy a \c[14]4\c[0] Pack of \c[27]Love Potion\c[0] for \c[14]$7600	Mua gói \c[14]4\c[0] lọ \c[27]Thuốc tình yêu\c[0] với giá \c[14]$7600
+Buy a \c[14]9\c[0] Pack of \c[27]Love Potion\c[0] for \c[14]$16000	Mua gói \c[14]9\c[0] lọ \c[27]Thuốc tình yêu\c[0] với giá \c[14]$16000
+Have you shown Mr. Garner the interior?	Bạn đã cho ông Garner xem bên trong chưa?
+Have you told Mr. Garner about the Spanish fort?	Bạn đã kể cho ông Garner về pháo đài Tây Ban Nha chưa?
+Have you seen the beach Mr. Garner?	Bạn đã cho ông Garner xem bãi biển chưa?
+<center><br><NL>Light \c[17]6\c[0] torches to activate.	<center><br><NL>Thắp \c[17]6\c[0] ngọn đuốc để kích hoạt.
+You should show Mr. Garner the bedroom.	Bạn nên cho ông Garner xem phòng ngủ.
+Mr. Garner should see the view from up top.	Ông Garner nên ngắm cảnh từ trên cao.
+Jump!	Nhảy!
+<center>Are you ready to jump the fence?	<center>Bạn đã sẵn sàng nhảy qua hàng rào chưa?
+<br><center>This isn’t the library. This is Janet’s house. 	<br><center>Đây không phải thư viện. Đây là nhà của Janet. 
+<br><center>You’ll be able to go anywhere you want in a minute,<NL><br>for now just do what I say goddamn it!	<br><center>Một lát nữa bạn sẽ đi đâu tùy thích,<NL><br>còn bây giờ cứ làm theo lời tôi đi, chết tiệt!
+<br><center>This isn’t the right way.	<br><center>Đây không phải đường đúng.
+<br><center>You’ll be able to go anywhere you want in a minute,<NL><br>for now just select Estero Key.	<br><center>Một lát nữa bạn sẽ đi đâu tùy thích,<NL><br>còn bây giờ chỉ cần chọn Estero Key.
+<center>This isn’t the right way.<br><br><NL>Just click the library. You can free roam later.	<center>Đây không phải đường đúng.<br><br><NL>Cứ bấm vào thư viện. Lát nữa bạn đi tự do được.
+<br><center>You’ll be able to go anywhere you want in a minute,<NL><br>for now just select the library.	<br><center>Một lát nữa bạn sẽ đi đâu tùy thích,<NL><br>còn bây giờ chỉ cần chọn thư viện.
+<center>Good job!<br><br><NL>You possess the basic mental faculties<br><NL>necessary to move and select stuff!	<center>Làm tốt lắm!<br><br><NL>Bạn có đủ năng lực trí óc cơ bản<br><NL>để di chuyển và chọn đồ!
+<br><center>Now click on the library to visit Diana. 	<br><center>Giờ hãy bấm vào thư viện để gặp Diana. 
+<br><center>You’re almost ready to be set loose.<NL><br>Just one more place to visit...	<br><center>Bạn gần sẵn sàng để tự do rồi.<NL><br>Chỉ còn một nơi nữa để ghé thăm...
+<br><center>Select Estero Key and let’s go find that Soul Crystal.	<br><center>Chọn Estero Key và đi tìm Soul Crystal thôi.
+<center><br>New Text Message	<center><br>Tin nhắn mới
+<center><br>The Boat Dock is closed.	<center><br>Bến thuyền đã đóng cửa.
+Plant the \c[17]Ginseng\c[0] in the garden.	Trồng \c[17]Nhân sâm\c[0] trong vườn.
+Plant the \c[17]Red Ginseng\c[0] in the garden.	Trồng \c[17]Nhân sâm đỏ\c[0] trong vườn.
+Yes. I'll take a massage for $30.	Có. Tôi sẽ mát-xa với giá $30.
+No. I do not want a massage.	Không. Tôi không muốn mát-xa.
+Give Pricia the talisman	Đưa bùa hộ mệnh cho Pricia
+Refuse to give her the talisman	Từ chối đưa bùa hộ mệnh cho cô ấy
+Sell the Ginseng for \c[17]$250	Bán Nhân sâm với giá \c[17]$250
+Sell the Ginseng for \c[17]$600	Bán Nhân sâm với giá \c[17]$600
+Sell the Maca Plant for \c[17]$1000	Bán Cây maca với giá \c[17]$1000
+Take the free massage now	Nhận mát-xa miễn phí ngay bây giờ
+Wait to get a free massage	Chờ để được mát-xa miễn phí
+Free Massages	Mát-xa miễn phí
+Show Pricia Something	Cho Pricia xem thứ gì đó
+Oily Massage	Mát-xa dầu
+Sell everything	Bán tất cả
+Would you like to sell everything to Pricia that she can use to make massage lotions and oils? Includes all usable plants, love potions, moss, and oils.	Bạn có muốn bán cho Pricia mọi thứ cô ấy có thể dùng để làm kem và dầu mát-xa không? Bao gồm tất cả cây dùng được, thuốc tình yêu, rêu và dầu.
+Photo: Dr. Jessica Amor	Ảnh: Bác sĩ Jessica Amor
+Buy photo from Ash for \c[17]$100	Mua ảnh từ Ash với giá \c[17]$100
+Decline the offer	Từ chối lời đề nghị
+Buy \c[29]Insurance \c[14]$60	Mua \c[29]Bảo hiểm \c[14]$60
+<center>\c[17]Health Insurance\c[0]<br><NL>Allows you to visit the doctor.	<center>\c[17]Bảo hiểm y tế\c[0]<br><NL>Cho phép bạn đến gặp bác sĩ.
+Buy \c[29]Gold Ore \c[14]$4000	Mua \c[29]Quặng vàng \c[14]$4000
+<center>\c[17]Gold Ore\c[0]<br><NL>An ore used for crafting.	<center>\c[17]Quặng vàng\c[0]<br><NL>Loại quặng dùng để chế tạo.
+Buy \c[29]Silver Ore \c[14]$1000	Mua \c[29]Quặng bạc \c[14]$1000
+<center>\c[17]Silver Ore\c[0]<br><NL>An ore used for crafting.	<center>\c[17]Quặng bạc\c[0]<br><NL>Loại quặng dùng để chế tạo.
+Buy \c[29]Sunscreen \c[14]$30	Mua \c[29]Kem chống nắng \c[14]$30
+<center>\c[17]Sunscreen\c[0]<br><NL>Protects exposed skin from the sun.	<center>\c[17]Kem chống nắng\c[0]<br><NL>Bảo vệ làn da để hở khỏi ánh nắng.
+Buy \c[29]Antacid Tablet \c[14]$30	Mua \c[29]Viên antacid \c[14]$30
+<center>\c[17]Antacid Tablet\c[0]<br><NL>A tablet that foams and expands in the stomach.	<center>\c[17]Viên antacid\c[0]<br><NL>Viên thuốc sủi bọt và nở ra trong dạ dày.
+Buy \c[29]Alumina  \c[14]$1000	Mua \c[29]Alumina  \c[14]$1000
+<center>\c[17]Alumina\c[0]<br><NL>A material used in crafting.	<center>\c[17]Alumina\c[0]<br><NL>Vật liệu dùng trong chế tạo.
+Buy \c[29]Basic Container  \c[14]$300	Mua \c[29]Hộp chứa cơ bản  \c[14]$300
+<center>\c[17]Basic Container\c[0]<br><NL>A container used in crafting.	<center>\c[17]Hộp chứa cơ bản\c[0]<br><NL>Hộp chứa dùng trong chế tạo.
+Buy \c[29]Lighter\c[14] $40	Mua \c[29]Bật lửa\c[14] $40
+<center>\c[17]Lighter\c[0]<br><NL>Light fires using the lighter.	<center>\c[17]Bật lửa\c[0]<br><NL>Dùng bật lửa để châm lửa.
+Buy \c[29]Shoe Glue\c[14] $40	Mua \c[29]Keo dán giày\c[14] $40
+<center>\c[17]Shoe Glue\c[0]<br><NL>Glue that can adhere to leather.	<center>\c[17]Keo dán giày\c[0]<br><NL>Keo có thể dán dính da.
+Buy \c[29]Peanuts\c[14] $50	Mua \c[29]Đậu phộng\c[14] $50
+<center>\c[17]Peanuts\c[0]<br><NL>Fancy nuts thats can be eaten.	<center>\c[17]Đậu phộng\c[0]<br><NL>Loại hạt ngon có thể ăn được.
+Buy \c[29]Pipe Wrench\c[14] $40	Mua \c[29]Mỏ lết ống\c[14] $40
+<center>\c[17]Pipe Wrench\c[0]<br><NL>A tool used to fix pipes.	<center>\c[17]Mỏ lết ống\c[0]<br><NL>Dụng cụ dùng để sửa ống nước.
+Buy \c[29]Metal Hook\c[14] $90	Mua \c[29]Móc kim loại\c[14] $90
+<center>\c[17]Metal Hook\c[0]<br><NL>A strong and very large metal hook.	<center>\c[17]Móc kim loại\c[0]<br><NL>Một chiếc móc kim loại to và chắc chắn.
+Buy \c[29]Kayak License Exam\c[14] $250	Mua \c[29]Bài thi bằng lái kayak\c[14] $250
+<center>\c[17]Kayak License Exam\c[0]<br><NL>An incompleted exam.<br>Select it from your inventory to complete.	<center>\c[17]Bài thi bằng lái kayak\c[0]<br><NL>Một bài thi chưa hoàn thành.<br>Chọn nó từ túi đồ để hoàn thành.
+Buy \c[29]Plastic Wrap\c[14] $100	Mua \c[29]Màng bọc thực phẩm\c[14] $100
+<center>\c[17]Plastic Wrap\c[0]<br><NL>A wrap used to seal things.	<center>\c[17]Màng bọc thực phẩm\c[0]<br><NL>Loại màng dùng để bọc kín đồ vật.
+Buy \c[29]Dart\c[14] $100	Mua \c[29]Phi tiêu\c[14] $100
+<center>\c[17]Dart\c[0]<br><NL>A pointy weighted object	<center>\c[17]Phi tiêu\c[0]<br><NL>Một vật nhọn có trọng lượng
+Buy \c[29]Soy Sauce\c[14] $20	Mua \c[29]Nước tương\c[14] $20
+<center>\c[17]Soy Sauce\c[0]<br><NL>A condiment for food made mostly of wheat and water.	<center>\c[17]Nước tương\c[0]<br><NL>Một loại gia vị cho món ăn, chủ yếu làm từ lúa mì và nước.
+Buy \c[27]Bancroft's Serum\c[0] for \c[14]$10,000	Mua \c[27]Huyết thanh của Bancroft\c[0] với giá \c[14]$10,000
+<center>\c[17]The original love potion formula<br>from Bancroft’s company.	<center>\c[17]Công thức gốc của thuốc tình yêu<br>từ công ty của Bancroft.
+\c[29]Change Name \c[14]$50	\c[29]Đổi tên \c[14]$50
+<center>\c[17]Don't like your name?\c[0]<br><NL>Would you like to change your character's name?	<center>\c[17]Không thích tên của bạn?\c[0]<br><NL>Bạn có muốn đổi tên nhân vật của mình không?
+Buy \c[27]Bonus Profile\c[0] \c[14]$1000	Mua \c[27]Hồ sơ bổ sung\c[0] \c[14]$1000
+\c[18]No	\c[18]Không
+<center>\fs[30]<NL>Buy \c[6]\v[111]\c[0] for \c[14]\v[116]\c[0]?	<center>\fs[30]<NL>Mua \c[6]\v[111]\c[0] với giá \c[14]\v[116]\c[0]?
+<center>\fs[30]<NL>Buy \c[6]\v[112]\c[0] for \c[14]\v[117]\c[0]?	<center>\fs[30]<NL>Mua \c[6]\v[112]\c[0] với giá \c[14]\v[117]\c[0]?
+<center>\fs[30]<NL>Buy \c[6]\v[113]\c[0] for \c[14]\v[118]\c[0]?	<center>\fs[30]<NL>Mua \c[6]\v[113]\c[0] với giá \c[14]\v[118]\c[0]?
+<center>\fs[30]<NL>Buy \c[6]\v[114]\c[0] for \c[14]\v[119]\c[0]?	<center>\fs[30]<NL>Mua \c[6]\v[114]\c[0] với giá \c[14]\v[119]\c[0]?
+<center>\fs[30]<NL>Buy \c[6]\v[115]\c[0] for \c[14]\v[120]\c[0]?	<center>\fs[30]<NL>Mua \c[6]\v[115]\c[0] với giá \c[14]\v[120]\c[0]?
+Basic Renovation Package	Gói cải tạo cơ bản
+SOLD	ĐÃ BÁN
+Roofing Job	Làm mái nhà
+Basic Walkway	Lối đi cơ bản
+Fancy Walkway	Lối đi sang trọng
+Basic Fence	Hàng rào cơ bản
+Fancy Fence	Hàng rào sang trọng
+Bonus Room	Phòng bổ sung
+Buy \c[29]Field Guide \c[14]$60	Mua \c[29]Sách hướng dẫn \c[14]$60
+<center>\c[17]Field Guide to Finding Rare Treasure\c[0]<br><NL>Opens up the possibility of finding rarer treasures.	<center>\c[17]Sách hướng dẫn tìm kho báu hiếm\c[0]<br><NL>Mở ra khả năng tìm thấy những kho báu hiếm hơn.
+Buy \c[29]Master Guide \c[14]$19,000	Mua \c[29]Sách hướng dẫn tối thượng \c[14]$19,000
+<center>\c[17]Finding Rare Treasure - Master Edition\c[0]<br><NL>Opens up the possibility of finding<br>even rarer treasures more often.	<center>\c[17]Tìm kho báu hiếm - Bản tối thượng\c[0]<br><NL>Mở ra khả năng tìm thấy<br>những kho báu còn hiếm hơn, thường xuyên hơn.
+Buy \c[29]Knot Tying Guide \c[14]$5,000	Mua \c[29]Sách hướng dẫn thắt nút \c[14]$5,000
+<center>\c[17]Tying Obviously Simple Knots\c[0]<br><NL>Can be used to tie ropes together.	<center>\c[17]Thắt những nút thắt đơn giản một cách hiển nhiên\c[0]<br><NL>Có thể dùng để buộc các sợi dây lại với nhau.
+Buy \c[29]Flippers \c[14]$150,000	Mua \c[29]Chân vịt \c[14]$150,000
+<center>\c[17]Flippers\c[0]<br><NL>Flippers for your feet that allow<br>you to swim underwater.	<center>\c[17]Chân vịt\c[0]<br><NL>Chân vịt đeo vào chân giúp<br>bạn bơi dưới nước.
+Buy \c[29]Shovel Head \c[14]$80	Mua \c[29]Đầu xẻng \c[14]$80
+<center>\c[17]Replacement Shovel Head\c[0]<br><NL>Can be used in crafting a new shovel.	<center>\c[17]Đầu xẻng thay thế\c[0]<br><NL>Có thể dùng để chế tạo một chiếc xẻng mới.
+Buy \c[29]Alloy Shovel Head \c[14]$200	Mua \c[29]Đầu xẻng hợp kim \c[14]$200
+<center>\c[17]Alloy Shovel Head\c[0]<br><NL>Can be used in crafting a new shovel.	<center>\c[17]Đầu xẻng hợp kim\c[0]<br><NL>Có thể dùng để chế tạo một chiếc xẻng mới.
+Buy \c[29]Nitroglycerin \c[14]$200,000	Mua \c[29]Nitroglycerin \c[14]$200,000
+<center>\c[17]Nitroglycerin\c[0]<br><NL>A medicine for the heart that can<br>also be used for explosives.	<center>\c[17]Nitroglycerin\c[0]<br><NL>Một loại thuốc tim mạch, đồng thời<br>cũng có thể dùng làm chất nổ.
+Buy \c[29]Metal Detector \c[14]$70	Mua \c[29]Máy dò kim loại \c[14]$70
+<center>\c[17]Metal Detector\c[0]<br><NL>Find hidden money on the ground<br>as you move around the world.	<center>\c[17]Máy dò kim loại\c[0]<br><NL>Tìm tiền giấu dưới đất<br>khi bạn di chuyển khắp thế giới.
+Buy \c[29]Encryption Scanner \c[14]$43,000	Mua \c[29]Máy quét mã hóa \c[14]$43,000
+<center>\c[17]Encryption Scanner\c[0]<br><NL>A rare and expensive device<br>that can detect encryption codes.	<center>\c[17]Máy quét mã hóa\c[0]<br><NL>Một thiết bị hiếm và đắt đỏ<br>có thể phát hiện mã hóa.
+Buy \c[29]Chest Key \c[14]$1,000,000	Mua \c[29]Chìa khóa rương \c[14]$1,000,000
+<center>\c[17]Chest Key\c[0]<br><NL>A key that opens locked chests.	<center>\c[17]Chìa khóa rương\c[0]<br><NL>Một chiếc chìa khóa mở được các rương bị khóa.
+Buy \c[29]Recipe Chest \c[14]$1900	Mua \c[29]Rương công thức \c[14]$1900
+<center>\c[17]Recipe Chest\c[0]<br><NL>A chest that sits next to the crafting shrine<br>which contains all used crafting scrolls.	<center>\c[17]Rương công thức\c[0]<br><NL>Một chiếc rương đặt cạnh đền thờ chế tạo,<br>chứa tất cả các cuộn giấy chế tạo đã dùng.
+Buy \c[29]Prayer of Remote Offering \c[14]$30000	Mua \c[29]Lời cầu nguyện dâng lễ từ xa \c[14]$30000
+<center>\c[17]Prayer of Remote Offering\c[0]<br><NL>Access the offering shrine and recipe<br>chest from anywhere in the world.	<center>\c[17]Lời cầu nguyện dâng lễ từ xa\c[0]<br><NL>Truy cập đền thờ dâng lễ và rương công thức<br>từ bất cứ đâu trên thế giới.
+Buy \c[29]Snake Idol \c[14]$\v[6]	Mua \c[29]Tượng rắn \c[14]$\v[6]
+<center>\c[17]Snake Idol\c[0]<br><NL>Purchase Snake Idols to remove snakes<br><NL>from an ancient temple puzzle.	<center>\c[17]Tượng rắn\c[0]<br><NL>Mua Tượng rắn để loại bỏ những con rắn<br><NL>khỏi câu đố trong ngôi đền cổ.
+Buy \c[29]Multivitamins \c[14]$\v[9]	Mua \c[29]Vitamin tổng hợp \c[14]$\v[9]
+Buy \c[29]Cleaning Oil \c[14]$3,000	Mua \c[29]Dầu tẩy rửa \c[14]$3,000
+<center>\c[17]Cleaning Oil\c[0]<br><NL>An oil used to clean rust.	<center>\c[17]Dầu tẩy rửa\c[0]<br><NL>Một loại dầu dùng để tẩy rỉ sét.
+Buy \c[29]Goggles \c[14]$30,000	Mua \c[29]Kính bảo hộ \c[14]$30,000
+<center>\c[17]Super Goggles\c[0]<br><NL>Protects your eyes from the deadliest of poisons.	<center>\c[17]Kính bảo hộ siêu cấp\c[0]<br><NL>Bảo vệ mắt bạn khỏi những loại độc chết người nhất.
+Buy \c[29]Ancient Temple Key \c[14]$\v[151]	Mua \c[29]Chìa khóa đền cổ \c[14]$\v[151]
+<center>\c[17]Ancient Temple Key\c[0]<br><NL>Use these keys to force temple puzzles to unlock.	<center>\c[17]Chìa khóa đền cổ\c[0]<br><NL>Dùng những chiếc chìa khóa này để buộc các câu đố trong đền mở khóa.
+Garden Plants	Cây trồng sân vườn
+Garden Flowers	Hoa sân vườn
+Pink Flowers	Hoa hồng
+Yellow Flowers	Hoa vàng
+Blue Flowers	Hoa xanh
+Palm Trees	Cây cọ
+Linden Trees	Cây đoạn
+Sycamore Trees	Cây sung dâu
+Yard Statues	Tượng trong sân
+Exotic Birds	Chim cảnh
+Discount Sofa	Ghế sofa giảm giá
+Luxury Sofa	Ghế sofa sang trọng
+Table	Bàn
+Recliner	Ghế bành ngả lưng
+Trendy Recliner	Ghế bành ngả lưng thời thượng
+Classy Chair	Ghế thanh lịch
+Antique Chair	Ghế cổ
+End Table	Bàn phụ
+Rustic End Table	Bàn phụ mộc mạc
+Marble End Table	Bàn phụ đá cẩm thạch
+Artsy End Table	Bàn phụ nghệ thuật
+Antique End Table	Bàn phụ cổ
+Living Room Rug	Thảm phòng khách
+Purple Rug	Thảm tím
+Classic Rug	Thảm cổ điển
+Modern Rug	Thảm hiện đại
+Green Curtains	Rèm xanh lá
+White Curtains	Rèm trắng
+Red Curtains	Rèm đỏ
+Black Curtains	Rèm đen
+Houseplant	Cây cảnh trong nhà
+Fern	Cây dương xỉ
+Calathea	Cây calathea
+Dragon Tree	Cây huyết dụ
+Shutters	Cửa chớp
+Basic TV	TV cơ bản
+Home Speaker System	Hệ thống loa gia đình
+Arcade Machine	Máy chơi game arcade
+NOT AVAILABLE	KHÔNG CÓ SẴN
+Arcade Machine #2	Máy chơi game arcade #2
+Arcade Machine #3	Máy chơi game arcade #3
+Air Hockey Table	Bàn chơi khúc côn cầu không khí
+Foosball Table	Bàn bóng đá
+Juke Box	Máy hát tự động
+Jade Face Ornament	Đồ trang trí mặt ngọc bích
+Jade Figure Ornament	Đồ trang trí tượng ngọc bích
+Painting	Bức tranh
+Woman Statue	Tượng phụ nữ
+Jade Statue	Tượng ngọc bích
+Give Emily the $350	Đưa cho Emily $350
+Don't give her the money yet	Chưa đưa tiền cho cô ấy vội
+Incomplete Serum Mixture	Hỗn hợp huyết thanh chưa hoàn chỉnh
+Play Scene	Xem cảnh
+\c[27]Alia \v[441]	\c[27]Alia \v[441]
+\c[27]Naomi \v[442]	\c[27]Naomi \v[442]
+\c[27]Diana \v[443]	\c[27]Diana \v[443]
+\c[27]Pricia \v[444]	\c[27]Pricia \v[444]
+\c[27]Emily \v[445]	\c[27]Emily \v[445]
+\c[27]Tasha \v[446]	\c[27]Tasha \v[446]
+\c[27]Jessica \v[447]	\c[27]Jessica \v[447]
+\c[27]Kaley \v[448]	\c[27]Kaley \v[448]
+\c[27]Clare \v[449]	\c[27]Clare \v[449]
+\c[27]Madalyn \v[450]	\c[27]Madalyn \v[450]
+\c[27]Janet \v[451]	\c[27]Janet \v[451]
+\c[27]Sofia \v[452]	\c[27]Sofia \v[452]
+Multi-Girl \v[458]	Nhiều cô gái \v[458]
+\c[17]TURN OFF ALL FILTERS	\c[17]TẮT TẤT CẢ BỘ LỌC
+\c[18]Close	\c[18]Đóng
+<center><br>Several months into the search for Duncan...<br>	<center><br>Vài tháng sau khi bắt đầu tìm kiếm Duncan...<br>
+ Yes	 Có
+  No	  Không
+<br><br><center>Would you like to customize your character's name?	<br><br><center>Bạn có muốn tùy chỉnh tên nhân vật của mình không?
+Chicken Dance	Điệu nhảy con gà
+Disco Groove	Disco sôi động
+Wild Man	Người đàn ông hoang dã
+Super Cool	Siêu ngầu
+I drank Bancroft's love potion again! Help me with my blood pressure.	Tôi lại uống thuốc tình yêu của Bancroft rồi! Giúp tôi hạ huyết áp với.
+I need a quick boost. I’m in a hurry.	Tôi cần tăng lực nhanh. Tôi đang vội.
+I drank the love potion again! Help me with my blood pressure.	Tôi lại uống thuốc tình yêu rồi! Giúp tôi hạ huyết áp với.
+I ate a maca plant again! Help me with my blood pressure.	Tôi lại ăn cây maca rồi! Giúp tôi hạ huyết áp với.
+I ate red ginseng again! Help me with my blood pressure.	Tôi lại ăn nhân sâm đỏ rồi! Giúp tôi hạ huyết áp với.
+I ate ginseng again! Help me with my blood pressure.	Tôi lại ăn nhân sâm rồi! Giúp tôi hạ huyết áp với.
+Help me with my blood pressure.	Giúp tôi hạ huyết áp với.
+2 Nitroglycerin Pills	2 viên Nitroglycerin
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Jade Shovel Crafting	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chế tạo xẻng ngọc bích
+Expanded Cavern Map	Bản đồ hang động mở rộng
+Nitroglycerine Bottles	Chai Nitroglycerine
+Nitroglycerin Pills	Viên Nitroglycerin
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Stompin' Boots	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Giày dậm chân
+2 Broken Keys	2 chìa khóa gãy
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>For weeks the pirates sailed the coast plundering village after village. But alas no sign of Nadia. The city ripe with gold treasure escapes their grasp yet again.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Suốt nhiều tuần, bọn hải tặc đi dọc bờ biển cướp phá hết làng này đến làng khác. Nhưng than ôi, vẫn không thấy dấu vết của Nadia. Thành phố chất đầy vàng bạc châu báu lại một lần nữa vuột khỏi tầm tay chúng.
+Dart Board	Bảng phi tiêu
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>The First Church of Cambion 1786<br>\fb<NL>Be born a son for the vessel is formed from his seed. And the son will keep strong an unbroken chain. His seed is the key to life unending.	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Nhà thờ Đầu tiên của Cambion 1786<br>\fb<NL>Hãy sinh ra một người con trai, vì chiếc bình được tạo nên từ hạt giống của anh ta. Và người con trai sẽ giữ vững một chuỗi không đứt đoạn. Hạt giống của anh ta là chìa khóa của sự sống bất tận.
+<center><br><NL>Light \c[17]4\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]4\c[0] ngọn đuốc để kích hoạt.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Camera Repair	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Sửa máy ảnh
+Philweed Plant	Cây Philweed
+Quartz	Thạch anh
+Pay Ash something for the photo.	Trả cho Ash một khoản cho bức ảnh.
+Not right now.	Để lúc khác.
+\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>Note to self:<br>\fb<NL>Dont forget! You dropped your chest key on the beach, two paces WEST from the SOUTH red umbrella. 	\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>Ghi chú cho bản thân:<br>\fb<NL>Đừng quên! Bạn đã làm rơi chìa khóa rương trên bãi biển, cách chiếc ô đỏ phía NAM hai bước về phía TÂY. 
+\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>\fb<NL>You’ll need to buy a metal detector to find it.	\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>\fb<NL>Bạn sẽ cần mua một chiếc máy dò kim loại để tìm nó.
+Rare Guide Book	Sách hướng dẫn hiếm
+Idaho’s Cryptic Note	Ghi chú bí ẩn của Idaho
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Swift Shovel	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Xẻng thần tốc
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>The Tikpak Treasure<br>\fb<NL>Tikpak was the last remaining undiscovered city of the South American coastal jungles. 	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Kho báu Tikpak<br>\fb<NL>Tikpak là thành phố cuối cùng chưa được khám phá ở các khu rừng ven biển Nam Mỹ. 
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>The Tikpak culture evolved to be indistinguishable from any Aztec or Mayan cultures from which they came.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Nền văn hóa Tikpak phát triển đến mức không thể phân biệt với bất kỳ nền văn hóa Aztec hay Maya nào mà họ bắt nguồn.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Their isolation was almost certainly due to the unfathomable amount of wealth the city hoarded for themselves. A culture of paranoia and extreme government shaped and twisted the city and its people.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Sự biệt lập của họ gần như chắc chắn là do lượng của cải khổng lồ mà thành phố đã tích trữ cho riêng mình. Một nền văn hóa hoang tưởng và một chính quyền cực đoan đã định hình và bóp méo thành phố cùng người dân nơi đây.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>By the time their secrets were uncovered, they stood no chance of defending themselves. But the Tikpak shamans would rather every one of their people die than lose one ounce of treasure to the Aakab Kaako.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Đến khi bí mật của họ bị phát hiện, họ không còn cơ hội nào để tự vệ. Nhưng các pháp sư Tikpak thà để từng người dân của mình chết còn hơn mất dù chỉ một ounce kho báu vào tay người Aakab Kaako.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Having no true means to defend themselves, their efforts were in vain. And thus came the end for the wealthiest city that ever existed. A city kept secret for thousands of years.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Không có phương tiện thực sự để tự vệ, mọi nỗ lực của họ đều vô ích. Và thế là kết thúc cho thành phố giàu có nhất từng tồn tại. Một thành phố được giữ bí mật suốt hàng ngàn năm.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Pickaxe	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Cuốc chim
+Shaman Staff	Gậy pháp sư
+Accept Offer of \c[17]$5000	Chấp nhận lời đề nghị \c[17]$5000
+Reject Offer	Từ chối lời đề nghị
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1 Peter 5:8<br>\fb<NL>Be alert and of sober mind. Your demon enemy prowls around like a roaring lion looking for someone to devour.	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1 Phi-e-rơ 5:8<br>\fb<NL>Hãy tỉnh thức và giữ đầu óc minh mẫn. Kẻ thù của bạn là quỷ dữ đang rình rập như sư tử gầm thét, tìm người để nuốt chửng.
+<center><br><NL>Light \c[17]7\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]7\c[0] ngọn đuốc để kích hoạt.
+Buy \c[29]Heavy Natural Jig \c[14]$100	Mua \c[29]Mồi Jig tự nhiên loại nặng \c[14]$100
+<center>\c[17]Heavy Natural Jig\c[0]<br><NL>A fishing lure that looks natural and<br>is more likely to catch big fish.	<center>\c[17]Mồi Jig tự nhiên loại nặng\c[0]<br><NL>Mồi câu trông tự nhiên và<br>dễ câu được cá lớn hơn.
+Buy \c[29]Heavy Green Jig \c[14]$150	Mua \c[29]Mồi Jig xanh lá loại nặng \c[14]$150
+<center>\c[17]Heavy Green Jig\c[0]<br><NL>A bright green fishing lure that is<br>more likely to catch big fish.	<center>\c[17]Mồi Jig xanh lá loại nặng\c[0]<br><NL>Mồi câu màu xanh lá sáng, dễ câu được<br>cá lớn hơn.
+Buy \c[29]Heavy Pink Jig \c[14]$200	Mua \c[29]Mồi Jig hồng loại nặng \c[14]$200
+<center>\c[17]Heavy Pink Jig\c[0]<br><NL>A bright pink fishing lure that is<br>more likely to catch big fish.	<center>\c[17]Mồi Jig hồng loại nặng\c[0]<br><NL>Mồi câu màu hồng sáng, dễ câu được<br>cá lớn hơn.
+Buy \c[29]Heavy Natural Plug \c[14]$200	Mua \c[29]Mồi Plug tự nhiên loại nặng \c[14]$200
+<center>\c[17]Heavy Natural Plug\c[0]<br><NL>A fishing lure that looks natural and<br>is more likely to catch big fish.	<center>\c[17]Mồi Plug tự nhiên loại nặng\c[0]<br><NL>Mồi câu trông tự nhiên và<br>dễ câu được cá lớn hơn.
+Buy \c[29]Heavy Green Plug \c[14]$250	Mua \c[29]Mồi Plug xanh lá loại nặng \c[14]$250
+<center>\c[17]Heavy Green Plug\c[0]<br><NL>A bright green fishing lure that is<br>more likely to catch big fish.	<center>\c[17]Mồi Plug xanh lá loại nặng\c[0]<br><NL>Mồi câu màu xanh lá sáng, dễ câu được<br>cá lớn hơn.
+Buy \c[29]Heavy Pink Plug \c[14]$300	Mua \c[29]Mồi Plug hồng loại nặng \c[14]$300
+<center>\c[17]Heavy Pink Plug\c[0]<br><NL>A bright pink fishing lure that is<br>more likely to catch big fish.	<center>\c[17]Mồi Plug hồng loại nặng\c[0]<br><NL>Mồi câu màu hồng sáng, dễ câu được<br>cá lớn hơn.
+Buy \c[29]Heavy Natural Squid \c[14]$300	Mua \c[29]Mồi Squid tự nhiên loại nặng \c[14]$300
+<center>\c[17]Heavy Natural Squid\c[0]<br><NL>A fishing lure that looks natural and<br>is more likely to catch big fish.	<center>\c[17]Mồi Squid tự nhiên loại nặng\c[0]<br><NL>Mồi câu trông tự nhiên và<br>dễ câu được cá lớn hơn.
+Buy \c[29]Heavy Green Squid \c[14]$350	Mua \c[29]Mồi Squid xanh lá loại nặng \c[14]$350
+<center>\c[17]Heavy Green Squid\c[0]<br><NL>A bright green fishing lure that is<br>more likely to catch big fish.	<center>\c[17]Mồi Squid xanh lá loại nặng\c[0]<br><NL>Mồi câu màu xanh lá sáng, dễ câu được<br>cá lớn hơn.
+Buy \c[29]Heavy Pink Squid \c[14]$400	Mua \c[29]Mồi Squid hồng loại nặng \c[14]$400
+<center>\c[17]Heavy Pink Squid\c[0]<br><NL>A bright pink fishing lure that is<br>more likely to catch big fish.	<center>\c[17]Mồi Squid hồng loại nặng\c[0]<br><NL>Mồi câu màu hồng sáng, dễ câu được<br>cá lớn hơn.
+Buy \c[29]Natural Plug \c[14]$15	Mua \c[29]Mồi Plug tự nhiên \c[14]$15
+<center>\c[17]Natural Plug\c[0]<br><NL>A fishing lure that looks natural.	<center>\c[17]Mồi Plug tự nhiên\c[0]<br><NL>Mồi câu trông tự nhiên.
+Buy \c[29]Green Plug \c[14]$25	Mua \c[29]Mồi Plug xanh lá \c[14]$25
+<center>\c[17]Green Plug\c[0]<br><NL>A bright green fishing lure.	<center>\c[17]Mồi Plug xanh lá\c[0]<br><NL>Mồi câu màu xanh lá sáng.
+Buy \c[29]Pink Plug \c[14]$35	Mua \c[29]Mồi Plug hồng \c[14]$35
+<center>\c[17]Pink Plug\c[0]<br><NL>A bright pink fishing lure.	<center>\c[17]Mồi Plug hồng\c[0]<br><NL>Mồi câu màu hồng sáng.
+Buy \c[29]Natural Jig \c[14]$10	Mua \c[29]Mồi Jig tự nhiên \c[14]$10
+<center>\c[17]Natural Jig\c[0]<br><NL>A fishing lure that looks natural.	<center>\c[17]Mồi Jig tự nhiên\c[0]<br><NL>Mồi câu trông tự nhiên.
+Buy \c[29]Green Jig \c[14]$20	Mua \c[29]Mồi Jig xanh lá \c[14]$20
+<center>\c[17]Green Jig\c[0]<br><NL>A bright green fishing lure.	<center>\c[17]Mồi Jig xanh lá\c[0]<br><NL>Mồi câu màu xanh lá sáng.
+Buy \c[29]Pink Jig \c[14]$30	Mua \c[29]Mồi Jig hồng \c[14]$30
+<center>\c[17]Pink Jig\c[0]<br><NL>A bright pink fishing lure.	<center>\c[17]Mồi Jig hồng\c[0]<br><NL>Mồi câu màu hồng sáng.
+Buy \c[29]Natural Squid \c[14]$25	Mua \c[29]Mồi Squid tự nhiên \c[14]$25
+<center>\c[17]Natural Squid\c[0]<br><NL>A fishing lure that looks natural.	<center>\c[17]Mồi Squid tự nhiên\c[0]<br><NL>Mồi câu trông tự nhiên.
+Buy \c[29]Green Squid \c[14]$35	Mua \c[29]Mồi Squid xanh lá \c[14]$35
+<center>\c[17]Green Squid\c[0]<br><NL>A bright green fishing lure.	<center>\c[17]Mồi Squid xanh lá\c[0]<br><NL>Mồi câu màu xanh lá sáng.
+Buy \c[29]Pink Squid \c[14]$45	Mua \c[29]Mồi Squid hồng \c[14]$45
+<center>\c[17]Pink Squid\c[0]<br><NL>A bright pink fishing lure.	<center>\c[17]Mồi Squid hồng\c[0]<br><NL>Mồi câu màu hồng sáng.
+Buy broken dehumidifier for \c[14]$5,000	Mua máy hút ẩm hỏng với giá \c[14]$5,000
+Buy \c[29]Finding Bigger Fish \c[14]$3,000	Mua \c[29]Tìm cá lớn hơn \c[14]$3,000
+<center>\c[17]Catching Bigger Fish\c[0]<br><NL>Increase your odds of finding bigger fish.	<center>\c[17]Câu cá lớn hơn\c[0]<br><NL>Tăng cơ hội tìm thấy cá lớn hơn.
+Buy \c[29]Finding Rare Fish \c[14]$1,000	Mua \c[29]Tìm cá hiếm \c[14]$1,000
+<center>\c[17]Finding Rare Fish\c[0]<br><NL>Increase your odds of finding rare fish.	<center>\c[17]Tìm cá hiếm\c[0]<br><NL>Tăng cơ hội tìm thấy cá hiếm.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Pirate Shovel	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Xẻng hải tặc
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>The curse of the treasure of Nadia<br>\fb<NL>The Tikpak’s wealth is said to be sealed with a curse that will age and decay any thief that were to take it. However, the rules of the curse are vague.	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Lời nguyền của kho báu Nadia<br>\fb<NL>Người ta nói của cải của Tikpak bị phong ấn bằng một lời nguyền sẽ làm già đi và mục rữa bất kỳ tên trộm nào lấy nó. Tuy nhiên, quy tắc của lời nguyền rất mơ hồ.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>I believe that if someone were to steal the gold and profit from it, their fate would be sealed. But indirect profit may be the key.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tôi tin rằng nếu ai đó đánh cắp số vàng và kiếm lời từ nó, số phận của họ sẽ bị định đoạt. Nhưng lợi nhuận gián tiếp có thể là chìa khóa.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>The night fire pirates are each given a symbol of their alliance. They wear it with pride and never remove it.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Mỗi hải tặc Lửa Đêm đều được trao một biểu tượng của liên minh. Họ đeo nó đầy tự hào và không bao giờ tháo ra.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Cape Vedra should be littered with these medallions if their entire crew was lost here.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Cape Vedra hẳn phải vương vãi đầy những chiếc huy chương này nếu cả thủy thủ đoàn của chúng đã bỏ mạng ở đây.
+<center><br><NL>Light \c[17]10\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]10\c[0] ngọn đuốc để kích hoạt.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Hacking Tool	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Công cụ hack
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Go west, go north, upon entering the park.<br><NL>Behind the bushes is an orange spark.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Đi về phía tây, rồi đi về phía bắc khi vào công viên.<br><NL>Sau bụi cây có một tia lửa màu cam.
+I’m ready to grab the drinks.	Tôi sẵn sàng đi lấy đồ uống rồi.
+I need more time to get orders.	Tôi cần thêm thời gian để nhận order.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1586 Diego de la Cruz<br>\fb<NL>The deal has been made. We now turn to the demonic to defeat death. What have we become? This isn't how it was supposed to go.	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1586 Diego de la Cruz<br>\fb<NL>Thỏa thuận đã được lập. Giờ chúng ta quay sang ma quỷ để đánh bại cái chết. Chúng ta đã trở thành thứ gì thế này? Mọi chuyện không nên diễn ra như vậy.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>South of the river and west in the park<br><NL>The rats ran away and there lays an orange spark.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Phía nam con sông và phía tây trong công viên<br><NL>Lũ chuột đã bỏ chạy, và đó là nơi có tia lửa màu cam.
+<center><br>\c[14]\v[489]\c[0] of \c[14]4\c[0] valves shut.	<center><br>\c[14]\v[489]\c[0] trong \c[14]4\c[0] van đã đóng.
+<center><br>\c[14]\v[493]\c[0] of \c[14]4\c[0] valves shut.	<center><br>\c[14]\v[493]\c[0] trong \c[14]4\c[0] van đã đóng.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Concrete	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Bê tông
+<br><center>Deposit a plant?	<br><center>Gửi một cái cây?
+<center><br><NL>Light \c[17]8\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]8\c[0] ngọn đuốc để kích hoạt.
+<center><br><NL>Light \c[17]9\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]9\c[0] ngọn đuốc để kích hoạt.
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>The woman from Saint Dame Church is quite rude. She startled me in the cemetery and I dropped my key. 	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Người phụ nữ ở Nhà thờ Saint Dame khá thô lỗ. Cô ta làm tôi giật mình trong nghĩa trang và tôi đã đánh rơi chìa khóa. 
+\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>I was under the palm tree when I dropped it.	\fn<Annie Use Your Telescope>\c[7]\ow[0]\fs[30]<NL>Lúc đánh rơi, tôi đang ở dưới gốc cây cọ.
+Use the \c[17]Ancient Temple Key\c[0] to unlock.	Dùng \c[17]Chìa khóa đền cổ\c[0] để mở khóa.
+<br><center>Earn\c[14] 5 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 5 \c[0]trái tim để mở khóa</center>
+<br><center>Buy\c[14] 2 \c[0]total outfits to unlock</center>	<br><center>Mua\c[14] 2 \c[0]bộ trang phục để mở khóa</center>
+<br><center>Build the\c[14] Jade Shovel \c[0]to unlock</center>	<br><center>Chế tạo\c[14] Xẻng ngọc bích \c[0]để mở khóa</center>
+<br><center>Catch a\c[14] Sea Perch \c[0]to unlock</center>	<br><center>Câu được\c[14] Cá vược biển \c[0]để mở khóa</center>
+<br><center>Light\c[14] 4 \c[0]torches to unlock</center>	<br><center>Thắp sáng\c[14] 4 \c[0]ngọn đuốc để mở khóa</center>
+<br><center>Buy\c[14] 4 \c[0]total outfits to unlock</center>	<br><center>Mua\c[14] 4 \c[0]bộ trang phục để mở khóa</center>
+<br><center>Hold\c[14] $6000 \c[0]or more to unlock</center>	<br><center>Có\c[14] $6000 \c[0]trở lên để mở khóa</center>
+<br><center>Build the\c[14] Swift Shovel \c[0]to unlock</center>	<br><center>Chế tạo\c[14] Xẻng thần tốc \c[0]để mở khóa</center>
+<br><center>Buy\c[14] 5 \c[0]total outfits to unlock</center>	<br><center>Mua\c[14] 5 \c[0]bộ trang phục để mở khóa</center>
+<br><center>Light\c[14] 6 \c[0]torches to unlock</center>	<br><center>Thắp sáng\c[14] 6 \c[0]ngọn đuốc để mở khóa</center>
+<br><center>Earn\c[14] 25 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 25 \c[0]trái tim để mở khóa</center>
+<br><center>Buy\c[14] 7 \c[0]total outfits to unlock</center>	<br><center>Mua\c[14] 7 \c[0]bộ trang phục để mở khóa</center>
+<br><center>Build the\c[14] Pirate Shovel \c[0]to unlock</center>	<br><center>Chế tạo\c[14] Xẻng hải tặc \c[0]để mở khóa</center>
+<br><center>Catch a\c[14] Hammerhead \c[0]to unlock</center>	<br><center>Câu được\c[14] Cá đầu búa \c[0]để mở khóa</center>
+<br><center>Earn\c[14] 35 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 35 \c[0]trái tim để mở khóa</center>
+<br><center>Light\c[14] 9 \c[0]torches to unlock</center>	<br><center>Thắp sáng\c[14] 9 \c[0]ngọn đuốc để mở khóa</center>
+<br><center>Hold a\c[14] Grand Talisman \c[0]to unlock</center>	<br><center>Sở hữu\c[14] Bùa hộ mệnh tối thượng \c[0]để mở khóa</center>
+<br><center>Buy\c[14] 8 \c[0]total outfits to unlock</center>	<br><center>Mua\c[14] 8 \c[0]bộ trang phục để mở khóa</center>
+<br><center>Hold\c[14] $25,000 \c[0]or more in the Squallmart safe.</center>	<br><center>Có\c[14] $25,000 \c[0]trở lên trong két sắt Squallmart.</center>
+<br><center>Earn\c[14] 2 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 2 \c[0]trái tim để mở khóa</center>
+<br><center>Obtain\c[14] 24 \c[0]or more Extras to unlock.</center>	<br><center>Sở hữu\c[14] 24 \c[0]món Extras trở lên để mở khóa.</center>
+<br><center>Earn\c[14] 49 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 49 \c[0]trái tim để mở khóa</center>
+<br><center>Catch a\c[14] Great White Shark \c[0]to unlock</center>	<br><center>Câu được\c[14] Cá mập trắng lớn \c[0]để mở khóa</center>
+<br><center>Earn\c[14] 52 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 52 \c[0]trái tim để mở khóa</center>
+<br><center>Hold a\c[14] Royal Talisman \c[0]to unlock</center>	<br><center>Sở hữu\c[14] Bùa hộ mệnh hoàng gia \c[0]để mở khóa</center>
+<br><center>Buy every lure from the\c[14] Bait Shop\c[0] to unlock</center>	<br><center>Mua mọi loại mồi câu ở\c[14] Tiệm mồi câu\c[0] để mở khóa</center>
+<br><center>Obtain\c[14] 29 \c[0]or more Extras to unlock.</center>	<br><center>Sở hữu\c[14] 29 \c[0]món Extras trở lên để mở khóa.</center>
+<br><center>Receive\c[14] 7 \c[0]unique treatments from Jessica to unlock.</center>	<br><center>Nhận\c[14] 7 \c[0]liệu trình khác nhau từ Jessica để mở khóa.</center>
+<br><center>Earn\c[14] 62 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 62 \c[0]trái tim để mở khóa</center>
+<br><center>Collect\c[14] all \c[0]character profiles to unlock</center>	<br><center>Thu thập\c[14] tất cả \c[0]hồ sơ nhân vật để mở khóa</center>
+<br><center>Earn\c[14] 64 \c[0]total hearts to unlock</center>	<br><center>Nhận\c[14] 64 \c[0]trái tim để mở khóa</center>
+<br><center>Obtain\c[14] 36 \c[0]or more Extras to unlock.</center>	<br><center>Sở hữu\c[14] 36 \c[0]món Extras trở lên để mở khóa.</center>
+<br><center>Catch at least a\c[14] 1000lb Marlin \c[0]to unlock</center>	<br><center>Câu được ít nhất một con\c[14] Cá marlin 1000lb \c[0]để mở khóa</center>
+<br><center>Craft a\c[14] Four Leaf Clover \c[0]to unlock.</center>	<br><center>Chế tạo\c[14] Cỏ bốn lá \c[0]để mở khóa.</center>
+<br><center>Run \c[14]Jim at the bait shop\c[0] out of money to unlock</center>	<br><center>Khiến \c[14]Jim ở tiệm mồi câu\c[0] hết sạch tiền để mở khóa</center>
+<br><center>Get \c[14]all home upgrades\c[0] to unlock</center>	<br><center>Có \c[14]tất cả nâng cấp nhà\c[0] để mở khóa</center>
+<br><center>Find the \c[14]dart board\c[0] for your home to unlock</center>	<br><center>Tìm \c[14]bảng phi tiêu\c[0] cho nhà của bạn để mở khóa</center>
+<br><center>Finish \c[14]all other puzzles\c[0] to unlock</center>	<br><center>Hoàn thành \c[14]tất cả câu đố khác\c[0] để mở khóa</center>
+<br><center>Finish\c[14] 20 \c[0]or more puzzles to unlock.</center>	<br><center>Hoàn thành\c[14] 20 \c[0]câu đố trở lên để mở khóa.</center>
+<br><center>Finish\c[14] 30 \c[0]or more puzzles to unlock.</center>	<br><center>Hoàn thành\c[14] 30 \c[0]câu đố trở lên để mở khóa.</center>
+Photo: Evie on the Shrine	Ảnh: Evie trên Đền thờ
+<br><center>Finish\c[14] 40 \c[0]or more puzzles to unlock.</center>	<br><center>Hoàn thành\c[14] 40 \c[0]câu đố trở lên để mở khóa.</center>
+Photo: Evie Spots a Storm	Ảnh: Evie phát hiện cơn bão
+<br><center>Finish\c[14] ALL \c[0]puzzles to unlock.</center>	<br><center>Hoàn thành\c[14] TẤT CẢ \c[0]câu đố để mở khóa.</center>
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>May 7th 1999<br>\fb<NL>Two were killed last night in a boat accident off Estero Key.	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Ngày 7 tháng 5 năm 1999<br>\fb<NL>Hai người đã thiệt mạng đêm qua trong một vụ tai nạn tàu thuyền ngoài khơi Estero Key.
+\fn<Times New Roman>\c[19]\ow[0]<NL>The victims were reported to be Alice and Lucas Johansson, visitors from Sweden.	\fn<Times New Roman>\c[19]\ow[0]<NL>Các nạn nhân được xác định là Alice và Lucas Johansson, du khách đến từ Thụy Điển.
+\fn<Times New Roman>\c[19]\ow[0]<NL>Police investigation reveals both were intoxicated when the boat ran into a shallow reef at high speed.	\fn<Times New Roman>\c[19]\ow[0]<NL>Cuộc điều tra của cảnh sát cho thấy cả hai đều say rượu khi thuyền đâm vào một rạn san hô nông với tốc độ cao.
+\fn<Times New Roman>\c[19]\ow[0]<NL>The waters were stirred up after the storm, limiting visibility.	\fn<Times New Roman>\c[19]\ow[0]<NL>Mặt nước bị khuấy động sau cơn bão, làm hạn chế tầm nhìn.
+<center><br><NL>Light \c[17]11\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]11\c[0] ngọn đuốc để kích hoạt.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Loaded Musket	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Súng hỏa mai đã nạp đạn
+Spike Boots	Giày đinh
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>There’s a half buried cannon bathed in sunlight,<br><NL>at the foot of a cliff and an orange sparkle in sight.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Có một khẩu đại bác chôn nửa chừng tắm trong ánh nắng,<br><NL>dưới chân vách đá, một tia sáng cam lấp lánh.
+Christmas Tree	Cây thông Noel
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Rope Ladder	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Thang dây
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1587 Diego de la Cruz<br>\fb<NL>Our brothers have split from us. They abandoned the search and began what they call the Church of Cambion. 	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1587 Diego de la Cruz<br>\fb<NL>Những người anh em của chúng ta đã tách khỏi chúng ta. Họ từ bỏ cuộc tìm kiếm và lập nên thứ mà họ gọi là Nhà thờ Cambion. 
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>They are bringing demons into our world under the promise of life unending. But we will not turn to them and their delusion. 	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Họ đang đưa ma quỷ vào thế giới của chúng ta với lời hứa về sự sống bất tận. Nhưng chúng ta sẽ không quay sang họ và ảo tưởng của họ. 
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>I no longer fear death. Our search will likely end here.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tôi không còn sợ cái chết nữa. Cuộc tìm kiếm của chúng ta có lẽ sẽ kết thúc ở đây.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Finding this orange spark can give one a headache.<br><NL>Look in the cave room where you barrel trapped a snake.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tìm tia lửa màu cam này có thể khiến người ta đau cả đầu.<br><NL>Hãy tìm trong căn phòng hang động nơi bạn đã dùng thùng gỗ bẫy một con rắn.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>There is no everlasting life for them. Their minds are rotten. A devil they will bring into this world.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Chúng không có sự sống bất diệt. Tâm trí chúng đã mục nát. Chúng sẽ mang một con quỷ đến thế gian này.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>In a cave, by a torch, where a skeleton falls,<br><NL>find this hidden orange twinkle behind the cave walls.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Trong hang động, cạnh ngọn đuốc, nơi bộ xương gục ngã,<br><NL>hãy tìm đốm sáng màu cam ẩn sau vách hang.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>A good place to party but with no view of the sea,<br><NL>a grill for some cookin’ and a secret behind a tree.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Chỗ tiệc tùng hay nhưng không thấy biển,<br><NL>một vỉ nướng để nấu nướng và bí mật sau gốc cây.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Dehumidifier	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Máy hút ẩm
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Deadly Whip	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Roi chết chóc
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Instantly transport deep in the park,<br><NL>A couple steps south and you're next to the mark.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Dịch chuyển tức thì vào sâu trong công viên,<br><NL>đi vài bước về phía nam là bạn đến ngay chỗ đánh dấu.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>King's Shovel	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Xẻng của Nhà vua
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Tomb Key	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Chìa khóa lăng mộ
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1588 Diego de la Cruz<br>\fb<NL>In an ironic twist of fate, death has come early for us. I am the last survivor and I may not make it through the night. 	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>1588 Diego de la Cruz<br>\fb<NL>Thật là một trò trớ trêu của số phận, cái chết đã đến với chúng tôi quá sớm. Tôi là người sống sót cuối cùng và có lẽ tôi sẽ không qua nổi đêm nay. 
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>It is only now that I learn the Cave of Jaega goes deeper than we thought. But I feel too old and frail to search any longer.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Đến tận bây giờ tôi mới biết Hang động Jaega sâu hơn chúng tôi tưởng. Nhưng tôi đã quá già yếu để tìm kiếm thêm nữa.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>How close was I?	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tôi đã gần đến mức nào?
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Aloe Lotion	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Kem lô hội
+Super Guide	Hướng dẫn siêu cấp
+<center><br><NL>Light \c[17]12\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]12\c[0] ngọn đuốc để kích hoạt.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>A pile of rocks in an older sewer’s north juncture,<br><NL>a wall to the west in which you can puncture.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Một đống đá ở ngã rẽ phía bắc của cống ngầm cũ,<br><NL>một bức tường phía tây mà bạn có thể đục thủng.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>To find this orange twinkle you need eyes like a hawk,<br><NL>go into the caves where goons were trapped by a rock.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Muốn tìm đốm sáng màu cam này bạn cần đôi mắt như diều hâu,<br><NL>hãy vào hang động nơi bọn côn đồ bị kẹt bởi một tảng đá.
+<center><br><NL>Light \c[17]13\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]13\c[0] ngọn đuốc để kích hoạt.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>My body is weak and my hair is grey and thin. I do not have much longer to live.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Cơ thể tôi yếu ớt, tóc tôi bạc và thưa. Tôi không còn sống được bao lâu nữa.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Was this Nadia’s plan? For us to die, cursed, and derelict in this strange land?	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Đây có phải là kế hoạch của Nadia không? Để chúng tôi chết, bị nguyền rủa và bị bỏ rơi trên vùng đất xa lạ này?
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Why did she bring us here?	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tại sao bà ấy đưa chúng tôi đến đây?
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Golden Teddy	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Gấu bông vàng
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Hidden by time is this area’s theme,<br><NL>find a profile in a barrel by the stream.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Bị thời gian che giấu là chủ đề của khu vực này,<br><NL>hãy tìm một hồ sơ trong thùng gỗ cạnh dòng suối.
+Jump	Nhảy
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Metal Ladder	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Thang kim loại
+Pluck a hair from the jaguar.	Nhổ một sợi lông từ con báo đốm.
+Leave the jaguar alone.	Để con báo đốm yên.
+<center><br><NL>Light \c[17]14\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]14\c[0] ngọn đuốc để kích hoạt.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Mystical Gas Mask	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Mặt nạ phòng độc huyền bí
+Photo: Pricia & Jessica	Ảnh: Pricia & Jessica
+Photo: Jessica in College	Ảnh: Jessica thời đại học
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>???	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>???
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Casualty Report April 1999<br>\fb<NL>\fbInsurance Claims:\fb $46.2 Million<br>\fbInjury Claims:\fb 16 report<br><NL>\fbFatality Claims:\fb None	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Báo cáo thương vong tháng 4 năm 1999<br>\fb<NL>\fbInsurance Claims (Bồi thường bảo hiểm):\fb $46.2 triệu<br>\fbInjury Claims (Bồi thường thương tích):\fb 16 báo cáo<br><NL>\fbFatality Claims (Bồi thường tử vong):\fb Không có
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Missing Persons Records April 1999<br>\fb<NL>No missing persons reported in Cape Vedra	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Hồ sơ người mất tích tháng 4 năm 1999<br>\fb<NL>Không có người mất tích nào được báo cáo ở Cape Vedra
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Missing Persons Records May 1999<br>\fb<NL>No missing persons reported in Cape Vedra	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Hồ sơ người mất tích tháng 5 năm 1999<br>\fb<NL>Không có người mất tích nào được báo cáo ở Cape Vedra
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Missing Persons Records June 1999<br>\fb<NL>No missing persons reported in Cape Vedra	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Hồ sơ người mất tích tháng 6 năm 1999<br>\fb<NL>Không có người mất tích nào được báo cáo ở Cape Vedra
+\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Missing Persons Records July 1999<br>\fb<NL>No missing persons reported in Cape Vedra	\fn<Times New Roman>\fb\c[19]\ow[0]<NL>Hồ sơ người mất tích tháng 7 năm 1999<br>\fb<NL>Không có người mất tích nào được báo cáo ở Cape Vedra
+Temple Key Segment	Mảnh chìa khóa đền
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>I took a magical trip that dead ends deep in the jungle.<NL><br>I walked six paces south and buried my treasure.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tôi đã có một chuyến đi huyền diệu dẫn đến ngõ cụt sâu trong rừng rậm.<NL><br>Tôi đi sáu bước về phía nam và chôn kho báu của mình.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>A circle on the ground at the temple’s entrance, like a clock,<NL><br>the head marks noon and at seven I’ve buried my treasure.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Một vòng tròn trên mặt đất ở lối vào đền, như chiếc đồng hồ,<NL><br>đầu chỉ giữa trưa và ở số bảy tôi đã chôn kho báu của mình.
+Open the chest	Mở rương
+<center><br>This chest costs \c[17]$144,000\c[0] to open.	<center><br>Rương này tốn \c[17]$144,000\c[0] để mở.
+<center><br>This chest costs \c[17]$36,000\c[0] to open.	<center><br>Rương này tốn \c[17]$36,000\c[0] để mở.
+<center><br>This chest costs \c[17]$12,000\c[0] to open.	<center><br>Rương này tốn \c[17]$12,000\c[0] để mở.
+<center><br>This chest costs a \c[17]Nitroglycerin\c[0] to open.	<center><br>Rương này cần một \c[17]Nitroglycerin\c[0] để mở.
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Blonde - uldlu<br><NL>Red - ruru<br><NL>Brunette - dluu	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tóc vàng - uldlu<br><NL>Tóc đỏ - ruru<br><NL>Tóc nâu - dluu
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Nitroglycerin	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Nitroglycerin
+Priest’s Compass	La bàn của Linh mục
+\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>I buried the compass with the priest. No other man has the will to take this holy relic.	\fn<BlackChancery>\c[19]\ow[0]\fs[28]<NL>Tôi đã chôn chiếc la bàn cùng vị linh mục. Không người đàn ông nào khác có đủ ý chí để lấy thánh vật này.
+<center><br><NL>Light \c[17]15\c[0] torches to activate.	<center><br><NL>Thắp sáng \c[17]15\c[0] ngọn đuốc để kích hoạt.
+You must first find \c[27]Evie's\c[0] profile before you can collect this secret.	Trước tiên bạn phải tìm hồ sơ của \c[27]Evie\c[0] thì mới thu thập được bí mật này.
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>God's Shovel	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[48]<br><center><NL>Xẻng của Thần
+\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Secrets of the Cape Vedra Mansion<br>\fb<NL>It is said that a key has been sealed under the floorboards on the 3rd floor. A mystery worthy of mention in publication.	\fn<BlackChancery>\fb\c[19]\ow[0]\fs[28]<NL>Bí mật của Dinh thự Cape Vedra<br>\fb<NL>Người ta nói rằng một chiếc chìa khóa đã được niêm phong dưới ván sàn tầng 3. Một bí ẩn đáng được nhắc đến trên ấn phẩm.
+\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>My fish story...<br>\fb<NL>Today I ran out of bait. I used a key as a lure and a TUNA ate it! Too bad he broke the line. I wonder what that key was used for?	\fn<Annie Use Your Telescope>\fb\c[7]\ow[0]\fs[30]<NL>Chuyện câu cá của tôi...<br>\fb<NL>Hôm nay tôi hết mồi. Tôi dùng một chiếc chìa khóa làm mồi nhử và một con cá NGỪ đã nuốt nó! Tiếc là nó làm đứt dây. Không biết chiếc chìa khóa đó dùng để làm gì nhỉ?
+Photo: Nadia's Treasure	Ảnh: Kho báu của Nadia
+Photo: Mother & Daughter	Ảnh: Mẹ & con gái
+<center>Rate of completion \c[17]100%\c[0]<br><NL>You have completed Treasure of Nadia!<br><NL>Continue the story with The Genesis Order.	<center>Tỷ lệ hoàn thành \c[17]100%\c[0]<br><NL>Bạn đã hoàn thành Treasure of Nadia!<br><NL>Hãy tiếp tục câu chuyện với The Genesis Order.
+Photo: Tasha in the Jungle	Ảnh: Tasha trong rừng rậm

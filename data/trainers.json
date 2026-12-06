@@ -5095,5 +5095,129 @@
       "summary": "Vietnamese text for Space Grunts II v2.0.1b (GOG build, game id 1682258648). There is no language menu: once the pack is installed, the game shows Vietnamese, and F11 switches between Vietnamese and English at any time (the choice is kept for the next start). The pack is one file, SpaceGrunts2VI.jar, put at the front of classPath in config.json; spacegrunts2.exe, spacegrunts2.dat and jre are not changed and mainClass is left alone. The game draws text with TrueType fonts that have no Vietnamese letters, so the pack replaces the four font files with Tiny5, a pixel font (SIL Open Font License 1.1, Gissio) cut to the right pixel size; the licence file is kept in the pack. All 444 text entries of the game are translated (399 with text, 45 empty in the original), plus 199 hard-coded texts and 9 rules / 42 fragments for texts the game builds (counters, damage lines, play time). Hero and monster names stay English. Seen in the game (scratch copy, 1920x1080): the game news box, title and main menu, play menu, character select, customize screen, first tutorial boxes, HUD and empty inventory, pause menu with the card list and card descriptions, a card battle, statistics, codex menu and deck page, options, graphics page, keyboard setup, the first credits page, and F11 to English and back in the main menu. In the real folder with the trainer installed, the Vietnamese main menu, the trainer F9 menu and F11 were all seen in one game. NOT seen: the game over and death screen, leaderboards, the daily run, the Alien Research and Entities codex pages, the audio page, gamepad and touch setup, the rest of the credits pages, Steam / online screens, later tutorials and chapters, and F11 inside a level. Text inside pictures (the logo, \"Lvl\" on the hero card, card art) and the trainer menu stay English. The 5 px card text is readable at 1080p and small at 720p. Works together with the trainer in either install order (sandbox test, 0 failures, also with the real trainer installer). GOG build v2.0.1b only (spacegrunts2.dat SHA-256 0E32B249...DCCB27). A GOG Galaxy repair or update restores config.json: run Install.bat again. Uninstall.bat was tested in the sandbox, not on the real folder. The game shows its own newsletter pop-up when you quit; the pack leaves it alone. Machine-assisted translation, not read by a native speaker.",
       "summary_vi": "Chữ tiếng Việt cho Space Grunts II v2.0.1b (bản GOG, game id 1682258648). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, SpaceGrunts2VI.jar, đặt ở đầu classPath trong config.json; spacegrunts2.exe, spacegrunts2.dat và thư mục jre không bị sửa và mainClass giữ nguyên. Game vẽ chữ bằng phông TrueType không có chữ tiếng Việt, nên gói thay bốn tệp phông bằng Tiny5, một phông pixel (SIL Open Font License 1.1, Gissio) đã cắt đúng cỡ điểm ảnh; tệp giấy phép được giữ trong gói. Cả 444 mục chữ của game đều được dịch (399 mục có chữ, 45 mục trống trong bản gốc), cùng 199 câu viết sẵn trong mã và 9 quy tắc / 42 đoạn cho chữ game tự ghép (số đếm, dòng sát thương, thời gian chơi). Tên nhân vật và quái vật giữ tiếng Anh. Đã thấy trong game (bản sao thử, 1920x1080): hộp tin tức của game, màn hình chờ và menu chính, menu Chơi, chọn nhân vật, màn tùy chỉnh, các khung hướng dẫn đầu, giao diện trong màn và kho đồ trống, menu tạm dừng với danh sách thẻ và mô tả thẻ, một trận đấu thẻ, thống kê, menu và trang bộ bài của bách khoa, tùy chọn, trang đồ họa, cài đặt phím, trang đầu phần giới thiệu tác giả, và F11 sang tiếng Anh rồi về lại ở menu chính. Trong thư mục game thật có cài trainer, menu chính tiếng Việt, menu F9 của trainer và F11 đều hiện trong cùng một game. CHƯA thấy: màn game over và chết, bảng xếp hạng, ván hằng ngày, trang Nghiên cứu quái vật và Thực thể của bách khoa, trang âm thanh, cài đặt tay cầm và cảm ứng, các trang còn lại của phần giới thiệu, màn Steam / trực tuyến, các hướng dẫn và chương về sau, và F11 ngay trong màn chơi. Chữ nằm trong hình (logo, \"Lvl\" trên thẻ nhân vật, hình thẻ) và menu trainer vẫn là tiếng Anh. Chữ thẻ 5 px đọc được ở 1080p và nhỏ ở 720p. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi, cả với trình cài trainer thật). Chỉ bản GOG v2.0.1b (spacegrunts2.dat SHA-256 0E32B249...DCCB27). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả config.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Game tự hiện hộp đăng ký bản tin khi thoát; gói không đụng tới. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
     }
+  },
+  {
+    "id": "treasure-of-nadia",
+    "title": "Treasure of Nadia",
+    "version": "v1.0.0",
+    "engine": "RPG Maker MV 1.6.1 / NW.js 0.29 (GOG build 25067903)",
+    "injection": "Plugin (DrakeTrainer.js) + one line in www\\js\\plugins.js",
+    "thumbnail": "assets/thumbnails/treasure-of-nadia.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Nadia-Trainer-v1.zip",
+    "repoFolder": "trainers/44.Treasure-of-Nadia",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Adventure",
+      "RPG Maker MV",
+      "18+",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable in-game trainer for Treasure of Nadia (GOG build, game id 1592693763, versionId 25067903; RPG Maker MV 1.6.1 on NW.js 0.29; an 18+ adult game). The trainer is one plugin file, www\\js\\plugins\\DrakeTrainer.js, plus DrakeTrainer.ini and one line at the end of www\\js\\plugins.js. Game.exe, package.json, www\\data, www\\img, the game's own scripts and the fonts are not changed, and the trainer makes no network calls. Press F1 for the menu. F2 to F5 belong to the game, so the trainer uses F1 and F6 to F12 (every key can be changed in the ini). The game has no health, no fights and no jumping, so there is no real god mode or jump: one no-clip key (F11) stands in for both. Writes only the money variable, the counts of items you already own, and engine hooks for speed and no-clip; it never writes a game switch. Tried with real key presses on a scratch copy of the GOG build (values read back from the running game). In the real folder the trainer loaded together with a Vietnamese pack, the menu showed in Vietnamese, and F1, F6, F10, F11 and F12 were pressed and logged; the in-game effects were seen on the scratch copy only. Works with the Vietnamese pack in either install order (both use the same plugins.js merge code; 29 of 29 installer checks and 35 of 35 merge checks on a fake folder).",
+    "description_vi": "Trainer chạy ngay trong game cho Treasure of Nadia (bản GOG, game id 1592693763, versionId 25067903; RPG Maker MV 1.6.1 trên NW.js 0.29; game người lớn 18+). Trainer là một file plugin www\\js\\plugins\\DrakeTrainer.js, cùng DrakeTrainer.ini và một dòng ở cuối www\\js\\plugins.js. Game.exe, package.json, www\\data, www\\img, các script gốc của game và font không bị sửa, và trainer không gọi mạng. Nhấn F1 để mở menu. F2 đến F5 là của game, nên trainer dùng F1 và F6 đến F12 (mọi phím đổi được trong ini). Game không có máu, không có chiến đấu và không có nhảy, nên không có bất tử hay nhảy thật: một phím xuyên tường (F11) thay cho cả hai. Trainer chỉ ghi biến tiền, số vật phẩm bạn đang có và các hook của engine cho tốc độ và xuyên tường; không bao giờ ghi công tắc (switch) của game. Đã thử bằng phím thật trên một bản sao của bản GOG (giá trị đọc lại từ game đang chạy). Trong thư mục game thật trainer nạp được cùng một gói Việt hóa, menu hiện bằng tiếng Việt, và F1, F6, F10, F11, F12 đã nhấn và có ghi log; hiệu ứng trong game chỉ thấy trên bản sao thử. Dùng chung được với gói Việt hóa theo cả hai thứ tự cài (hai gói dùng cùng một đoạn mã gộp plugins.js; 29 trên 29 kiểm tra của trình cài và 35 trên 35 kiểm tra mã gộp trên thư mục giả).",
+    "features": [
+      "In-game menu (F1)",
+      "Add money (F6): +10,000 per press",
+      "Unlimited money (F7)",
+      "Unlimited items (F8): owned items kept at 99",
+      "Move speed x2 (F9)",
+      "Show items on the map (F10)",
+      "No-clip (F11): stands in for god mode and jump, the game has no health, fights or jumping",
+      "Menu language English / Tiếng Việt (F12)"
+    ],
+    "features_vi": [
+      "Menu trong game (F1)",
+      "Thêm tiền (F6): +10.000 mỗi lần bấm",
+      "Tiền không giới hạn (F7)",
+      "Vật phẩm không giới hạn (F8): vật phẩm đang có được giữ ở 99",
+      "Tốc độ di chuyển x2 (F9)",
+      "Hiện vật phẩm trên bản đồ (F10)",
+      "Xuyên tường (F11): thay cho bất tử và nhảy, game không có máu, chiến đấu hay nhảy",
+      "Ngôn ngữ menu English / Tiếng Việt (F12)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "Show / hide the trainer menu. Seen: the menu and a status line drawn over the game at the normal window size.",
+        "effect_vi": "Hiện / ẩn menu trainer. Đã thấy: menu và dòng trạng thái vẽ đè lên game ở cỡ cửa sổ bình thường."
+      },
+      {
+        "key": "F6",
+        "effect": "Add money (press): +10,000 per press (the game's limit is 99,999,999). Seen: money 0 to 10,000, and the money text of the HUD became $10,000.",
+        "effect_vi": "Thêm tiền (bấm một lần): +10.000 mỗi lần bấm (giới hạn của game là 99.999.999). Đã thấy: tiền 0 lên 10.000, và chuỗi tiền của HUD thành $10,000."
+      },
+      {
+        "key": "F7",
+        "effect": "Unlimited money (toggle): money is raised back to 9,999,999 whenever it drops below. Seen: money set to 0 was back at 9,999,999 within a second; after switching off, money stayed where it was. NOT tested: every shop.",
+        "effect_vi": "Tiền không giới hạn (bật / tắt): tiền được nâng lại lên 9.999.999 mỗi khi thấp hơn. Đã thấy: tiền đặt về 0 được nâng lên 9.999.999 trong chưa đầy một giây; tắt đi thì tiền giữ nguyên. CHƯA thử: mọi cửa hàng."
+      },
+      {
+        "key": "F8",
+        "effect": "Unlimited items (toggle): items you already own are kept at 99. It never gives new items; key items and hidden items are left alone (ini setting). Seen: owned counts 3 and 2 became 99 and 99, an item not owned stayed 0, a key item and a hidden item stayed 2, after 60 were taken away the count was back at 99 within 1.5 s, and after switching off 39 stayed 39. NOT tested: the ini setting that includes key items.",
+        "effect_vi": "Vật phẩm không giới hạn (bật / tắt): vật phẩm bạn đang có được giữ ở 99. Không bao giờ thêm vật phẩm mới; vật phẩm quan trọng và vật phẩm ẩn được để yên (cài trong ini). Đã thấy: số đang có 3 và 2 thành 99 và 99, vật phẩm chưa có vẫn là 0, một vật phẩm quan trọng và một vật phẩm ẩn vẫn là 2, sau khi bị trừ 60 số lượng về lại 99 trong 1,5 giây, và tắt đi thì 39 vẫn là 39. CHƯA thử: mục ini gồm cả vật phẩm quan trọng."
+      },
+      {
+        "key": "F9",
+        "effect": "Move speed x2 (toggle): player only, on the map, not during events and scenes. Seen: distance per frame 0.0625 to 0.125; the hero moved 3.75 tiles in one second without the trainer and 7.5 with it. NOT tested: during events (the code skips them).",
+        "effect_vi": "Tốc độ di chuyển x2 (bật / tắt): chỉ cho nhân vật trên bản đồ, không áp dụng khi đang có sự kiện hay cảnh. Đã thấy: quãng đường mỗi khung hình 0,0625 lên 0,125; nhân vật đi 3,75 ô trong một giây khi không bật và 7,5 ô khi bật. CHƯA thử: trong lúc có sự kiện (mã bỏ qua chúng)."
+      },
+      {
+        "key": "F10",
+        "effect": "Show items on the map (toggle): a yellow \"!\" over every event on the current map that still gives an item; the menu shows the count. Hidden while an event runs. Seen: one map, 6 markers on the 6 item events found. NOT tested: other maps and items given through script chains deeper than two common events. Markers can also show story items.",
+        "effect_vi": "Hiện vật phẩm trên bản đồ (bật / tắt): dấu \"!\" vàng trên mọi sự kiện của bản đồ hiện tại còn cho vật phẩm; menu hiện số lượng. Ẩn khi đang có sự kiện. Đã thấy: một bản đồ, 6 dấu đặt đúng tại 6 sự kiện vật phẩm tìm thấy. CHƯA thử: các bản đồ khác và vật phẩm cho từ chuỗi script sâu hơn hai sự kiện chung. Dấu cũng có thể hiện cả vật phẩm cốt truyện."
+      },
+      {
+        "key": "F11",
+        "effect": "No-clip (toggle, off by default): walk through walls and objects. It stands in for god mode and jump, because the game has no health, fights or jumping. Seen: at a wall the hero moved 0 tiles without it and 2.9 tiles through with it; put inside a wall and switched off, the hero was moved one tile to a free tile.",
+        "effect_vi": "Xuyên tường (bật / tắt, mặc định tắt): đi xuyên tường và vật cản. Phím này thay cho bất tử và nhảy, vì game không có máu, chiến đấu hay nhảy. Đã thấy: tại tường nhân vật đi 0 ô khi tắt và 2,9 ô xuyên qua khi bật; đặt vào trong tường rồi tắt, nhân vật được chuyển một ô sang ô trống."
+      },
+      {
+        "key": "F12",
+        "effect": "Switch the menu language between English and Tiếng Việt (saved in the ini). Seen: all menu text switches to Vietnamese and back, with accents.",
+        "effect_vi": "Đổi ngôn ngữ menu giữa English và Tiếng Việt (lưu trong ini). Đã thấy: toàn bộ chữ trong menu đổi sang tiếng Việt và ngược lại, có dấu."
+      }
+    ],
+    "store": "GOG",
+    "gameBuild": "GOG build 1592693763 (versionId 25067903, rpg_core.js SHA-256 9020B78D...AF7C5B, RPG Maker MV 1.6.1, NW.js 0.29)",
+    "gameBuild_vi": "Bản GOG 1592693763 (versionId 25067903, rpg_core.js SHA-256 9020B78D...AF7C5B, RPG Maker MV 1.6.1, NW.js 0.29)",
+    "tested": "Tried on a scratch copy of the GOG build: a new game started by a test script, real key presses sent to the game window, values read back from the running game. Seen: the plugin loads in NW.js 0.29 and the menu and status line draw over the game; F10, F11 and F12 reach the game page; F6 money 0 to 10,000; F7 money set to 0 raised to 9,999,999 within a second; F8 owned items 3 and 2 became 99 and 99 and an item not owned stayed 0; F9 0.0625 to 0.125 distance per frame, 3.75 against 7.5 tiles per second; F10 6 markers on one map; F11 0 against 2.9 tiles at a wall; F12 menu text in both languages. Real folder: installed with install.ps1 together with a Vietnamese pack, then one real start. The trainer loaded, the menu showed on the title screen in Vietnamese, and F1, F6, F10, F11 and F12 were pressed and logged. The trainer ignores game features on the title screen on purpose. Game.exe, package.json and rpg_core.js were unchanged, plugins.js listed DrakeVI then DrakeTrainer, and the saves folder was the same afterwards. NOT tested: overlay position in full screen (F4) and stretch (F3) mode; mouse or gamepad; saving and loading with a feature on; long play; speed during events; unlimited money in every shop; markers on every map and for items given through script chains deeper than two common events; the ini setting that includes key items; money and item gates in a real playthrough; starting from the GOG Galaxy shortcut; other game versions.",
+    "tested_vi": "Đã thử trên một bản sao của bản GOG: game mới do script thử khởi động, phím thật được gửi vào cửa sổ game, giá trị đọc lại từ game đang chạy. Đã thấy: plugin nạp trong NW.js 0.29, menu và dòng trạng thái vẽ đè lên game; F10, F11 và F12 đến được trang game; F6 tiền 0 lên 10.000; F7 tiền đặt về 0 được nâng lên 9.999.999 trong chưa đầy một giây; F8 vật phẩm đang có 3 và 2 thành 99 và 99, vật phẩm chưa có vẫn là 0; F9 quãng đường mỗi khung hình 0,0625 lên 0,125, 3,75 so với 7,5 ô mỗi giây; F10 6 dấu trên một bản đồ; F11 0 so với 2,9 ô tại một bức tường; F12 chữ menu ở cả hai ngôn ngữ. Thư mục game thật: đã cài bằng install.ps1 cùng một gói Việt hóa, rồi chạy thật một lần. Trainer nạp được, menu hiện ở màn hình tiêu đề bằng tiếng Việt, và F1, F6, F10, F11, F12 đã nhấn và có ghi log. Ở màn hình tiêu đề trainer cố ý bỏ qua các tính năng game. Game.exe, package.json và rpg_core.js không đổi, plugins.js liệt kê DrakeVI rồi DrakeTrainer, và thư mục save giống như trước. CHƯA thử: vị trí menu khi toàn màn hình (F4) và kéo giãn (F3); chuột hoặc tay cầm; lưu và nạp save khi đang bật chức năng; chơi lâu; tốc độ trong lúc có sự kiện; tiền không giới hạn ở mọi cửa hàng; dấu vật phẩm ở mọi bản đồ và với vật phẩm cho từ chuỗi script sâu hơn hai sự kiện chung; mục ini gồm cả vật phẩm quan trọng; các điều kiện tiền và vật phẩm khi chơi thật; mở từ shortcut GOG Galaxy; phiên bản game khác.",
+    "warnings": [
+      "Only the GOG build with versionId 25067903 is supported (www\\js\\rpg_core.js SHA-256 9020B78D...AF7C5B). The installer refuses any other build, an unknown plugins.js layout, and a running game. Other versions and Steam were not tested.",
+      "Saves: the game saves what the trainer changed (money, item counts, and anything you reach early with no-clip). Back up your saves first. They are in %LOCALAPPDATA%\\User Data\\Default, a folder shared by every NW.js game that has no name set.",
+      "Story: no-clip can take you to places before the story opens them. The trainer never writes a game switch, but a scene you skip past may not play. Pickup markers also show story items.",
+      "Money and items: money only goes up, and only to the limits above. Some events check for exact money or item counts. If a quest stops, switch the trainer feature off.",
+      "A GOG Galaxy repair or a game update restores plugins.js and removes the trainer line. Run Install.bat again.",
+      "Not tested: full screen and stretch overlay position, gamepad, saving and loading with a feature on, long play and speed during events. Single-player only, use at your own risk."
+    ],
+    "warnings_vi": [
+      "Chỉ hỗ trợ bản GOG có versionId 25067903 (www\\js\\rpg_core.js SHA-256 9020B78D...AF7C5B). Trình cài từ chối mọi bản khác, cấu trúc plugins.js lạ, và từ chối chạy khi game đang chạy. Các phiên bản khác và bản Steam chưa được thử.",
+      "Save game: game lưu những gì trainer đã đổi (tiền, số vật phẩm, và những nơi bạn đến sớm nhờ xuyên tường). Hãy sao lưu save trước. Save nằm trong %LOCALAPPDATA%\\User Data\\Default, thư mục dùng chung cho mọi game NW.js không đặt tên.",
+      "Cốt truyện: xuyên tường có thể đưa bạn đến nơi trước khi cốt truyện mở. Trainer không bao giờ ghi công tắc (switch) của game, nhưng một cảnh bị bỏ qua có thể không chạy. Dấu vật phẩm cũng hiện cả vật phẩm cốt truyện.",
+      "Tiền và vật phẩm: tiền chỉ tăng, và chỉ đến các mức trên. Một số sự kiện kiểm tra đúng số tiền hay số vật phẩm. Nếu nhiệm vụ bị kẹt, hãy tắt chức năng của trainer.",
+      "GOG Galaxy sửa chữa hoặc bản cập nhật game sẽ khôi phục plugins.js và làm mất dòng của trainer. Hãy chạy lại Install.bat.",
+      "CHƯA thử: vị trí menu khi toàn màn hình và kéo giãn, tay cầm, lưu và nạp save khi đang bật chức năng, chơi lâu và tốc độ trong lúc có sự kiện. Chỉ dùng chơi đơn, tự chịu rủi ro."
+    ],
+    "install": [
+      "Close the game, then download the ZIP and extract it anywhere (keep all files together).",
+      "Run Install.bat. It finds the game through the GOG registry key. If it does not, drag the game folder (the one with Game.exe) onto Install.bat. It checks the game version and refuses any other build.",
+      "Start the game as usual (GOG Galaxy or Game.exe) and press F1 for the trainer menu.",
+      "Back up your saves first (see the warnings)."
+    ],
+    "install_vi": [
+      "Đóng game, rồi tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+      "Chạy Install.bat. Nó tìm thư mục game qua khóa registry của GOG. Nếu không tìm thấy, kéo thả thư mục game (thư mục có Game.exe) lên Install.bat. Nó kiểm tra phiên bản game và từ chối mọi bản khác.",
+      "Mở game như bình thường (GOG Galaxy hoặc Game.exe) rồi nhấn F1 để mở menu trainer.",
+      "Hãy sao lưu save trước (xem phần cảnh báo)."
+    ],
+    "uninstall": "Close the game and run Uninstall.bat. It removes only the trainer (the plugin, the ini and its line in plugins.js) and leaves the Vietnamese pack as it is. Saves are never touched, so money and item counts already written to your save stay in the save.",
+    "uninstall_vi": "Đóng game rồi chạy Uninstall.bat. Nó chỉ gỡ trainer (plugin, tệp ini và dòng của nó trong plugins.js) và giữ nguyên gói Việt hóa. Save không bao giờ bị đụng tới, nên tiền và số vật phẩm đã ghi vào save vẫn nằm trong save.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Nadia-Vietnamese-v1.zip",
+      "summary": "Vietnamese text for Treasure of Nadia (GOG build, versionId 25067903; 18+ adult game). A plugin (DrakeVI.js) and a text table swap English text for Vietnamese while the game runs. No game data file is edited, so saves are not changed. The game font GameFont is pointed to mplus-1m-regular.ttf, which already ships with the game and has all Vietnamese letters (the original gamefont.css is kept as .orig). Covers menus, options, system terms, item names, places, hints, answer choices and message boxes: 8,025 English words in 1,332 lines. Story talk stays English in this pack, and so do text inside pictures, voices, videos, character names and a few menu and shop titles; a line with no translation shows in English. Seen in the real game folder (Vietnamese on screen): the title menu (new game, continue, options, supporter, credits), the options screen with every row and ON/OFF, and the first question with Yes/No choices. These screen checks were made with the build before a few menu lines were left out of the public table. NOT seen: phone, hints, item screens, shops, crafting, the map screen, the credits, saving and loading, letters and diaries that switch fonts (the plugin swaps them to the game font), and very long lines (the box should open a second page). Installs on top of the trainer or under it, in either order (sandbox installer checks: 32 of 32, also run on the final public pack). Uninstall.bat puts plugins.js and gamefont.css back byte for byte. A GOG Galaxy repair restores them: run Install.bat again. Machine-assisted translation, not proofread by a person.",
+      "summary_vi": "Chữ tiếng Việt cho Treasure of Nadia (bản GOG, versionId 25067903; game người lớn 18+). Một plugin (DrakeVI.js) cùng một bảng chữ thay chữ Anh bằng chữ Việt khi đang chơi. Không sửa file dữ liệu nào của game, nên file save không đổi. Phông GameFont được trỏ sang mplus-1m-regular.ttf, đã có sẵn trong game và đủ dấu tiếng Việt (gamefont.css gốc được giữ thành .orig). Gói dịch menu, tùy chọn, thuật ngữ hệ thống, tên vật phẩm, địa điểm, gợi ý, lựa chọn trả lời và hộp thoại: 8,025 từ Anh trong 1,332 dòng. Lời thoại cốt truyện vẫn là tiếng Anh trong gói này, cũng như chữ trong ảnh, giọng nói, video, tên nhân vật và vài tên mục menu và cửa hàng; dòng nào chưa có bản dịch sẽ hiện tiếng Anh. Đã thấy trên màn hình trong thư mục game thật (tiếng Việt): menu đầu (game mới, tiếp tục, tùy chọn, ủng hộ, credits), màn Tùy chọn đủ các dòng và ON/OFF, và câu hỏi đầu tiên với lựa chọn Có/Không. Các lần xem này làm với bản dựng trước khi vài dòng menu được bỏ khỏi bảng công khai. CHƯA thấy: điện thoại, gợi ý, màn vật phẩm, cửa hàng, chế tạo, bản đồ, credits, lưu và tải game, thư và nhật ký đổi phông (plugin đổi sang phông game), và dòng rất dài (hộp thoại phải mở trang thứ hai). Cài trước hay sau trainer đều được (kiểm tra trình cài trong sandbox: 32 trên 32, cũng chạy trên gói công khai cuối cùng). Uninstall.bat trả plugins.js và gamefont.css về y như cũ. GOG Galaxy sửa chữa sẽ khôi phục chúng: hãy chạy lại Install.bat. Bản dịch có máy hỗ trợ, chưa có người đọc soát."
+    }
   }
 ]
