@@ -1,0 +1,315 @@
+STG_LanguageOptions	TIẾNG VIỆT
+globalChars	0123456789.:/?_
+GUI_EarlyAccess	TRUY CẬP SỚM
+GUI_Play	CHƠI
+GUI_Options	TÙY CHỌN
+GUI_Quit	THOÁT
+GUI_Share	GÓP Ý TƯỞNG
+GUI_MainMenu	MENU CHÍNH
+GUI_Resume	TIẾP TỤC
+GUI_Stats	THỐNG KÊ
+GUI_Continue	TIẾP TỤC
+GUI_Boss_world1	EL ALICANTERONTE
+GUI_Boss_world2	EL REY PATOTECA
+GUI_Boss_world3	EL PATO PARADOJA
+GUI_Survival_Title	BẠN ĐÃ SỐNG SÓT
+GUI_Rounds	VÒNG
+GUI_Points	ĐIỂM
+GUI_Retry	THỬ LẠI
+GUI_HubWorld	KHU TRUNG TÂM
+GUI_Unlocked	Đã mở khóa!
+GUI_OkeyDuckey	Cạp cạp xong!
+GUI_LevelComplete	Hoàn Thành Màn Chơi
+GUI_Time	Thời Gian
+GUI_BestTime	Kỷ Lục Thời Gian
+GUI_Pause	Tạm Dừng
+GUI_Press	Nhấn để Đổi Thiết Bị
+GUI_Gadgets	Đổi Thiết Bị
+GUI_LabDimension	Chiều Không Gian Phòng Thí Nghiệm
+GUI_DiscoDimension	Chiều Không Gian Disco
+GUI_DuckwashDimension	Chiều Không Gian Tắm Vịt
+GUI_JoinOurDiscord	QUÉT MÃ ĐỂ THAM GIA DISCORD
+GUI_DemoEndScreen_title	CẢM ƠN BẠN ĐÃ THỬ BẢN DEMO!
+GUI_DemoEndScreen_description	Hành trình giải cứu chú vịt của bạn hiện đã có mặt trong bản Truy Cập Sớm trên Steam. Nếu bạn muốn đồng hành và góp phần định hình tương lai cho Duck Paradox, chúng tôi rất vui được chào đón bạn tại cộng đồng Discord. Mọi ý kiến đóng góp của bạn đều vô cùng quý giá!\n\nHẹn gặp lại bạn ở đó!
+GUI_DemoEndScreen_button	Cạp cạp xong!
+GUI_Congrats_Unlocked	CHÚC MỪNG!\nBẠN ĐÃ MỞ KHÓA
+GUI_DemoStartScreen_title	Đây là Bản Demo!
+GUI_DemoStartScreen_description	Bạn có 5 lượt thử để sửa lại dòng thời gian và khám phá trước Duck Paradox. Chúc vui vẻ!
+GUI_DemoStartScreen_button	Quạc!
+GUI_DiscoDimensionNotInclude	Chiều Không Gian Disco không có trong bản Demo
+GUI_DuckwashDimensionNotInclude	Chiều Không Gian Tắm Vịt không có trong bản Demo
+GUI_ThisIsADemo_description	Hãy sẵn sàng, đây không chỉ là một ngày yên ả trôi trên mặt hồ đâu. Không-thời gian đã vỡ vụn, thực tại đang bên bờ vực, bạn đã lạc mất chú Vịt của mình, và cả bầy vịt tha hóa đang truy đuổi bạn xuyên vô tận.\nBạn có đủ bản lĩnh giải mã vòng lặp thời gian không? Hay chuyến phiêu lưu này sẽ khiến bạn bay thẳng về nhà? Dù sao đi nữa, bản demo này mới chỉ là khởi đầu - hỗn loạn thật sự đang chờ ở bản đầy đủ!
+GUI_Congrats_FinishingDemo	Chúc mừng bạn đã hoàn thành bản demo - đằng nào con trùm này cũng sắp hạ gục bạn rồi.
+GUI_FullDemo_title	Nếu bạn thấy vừa rồi đã căng thẳng, hãy chờ xem những thế giới và trùm mới trong bản đầy đủ:
+GUI_FullDemo_description	- 3 Chiều Không Gian\n- 3 Tên Trùm Không Khoan Nhượng\n- Hơn 50 Màn Chơi Điên Cuồng\n- Hơn 10 Loài Vịt Địch\n- 28 Vịt Con Cộng Dồn Vô Hạn (Nâng Cấp)\n- Chế Độ Sinh Tồn Mở Khóa\n- Chế Độ Bất Khả Thi — chỉ dành cho những kẻ thật sự điên rồ!
+GUI_FullDemo_GoodLuck	Cứu Quark? Thoát vòng lặp thời gian? Sửa chữa không-thời gian? Chúc may mắn nhé - chú Vịt đang cần bạn đấy!
+GMP_Energy	NĂNG LƯỢNG
+GMP_Level	MÀN
+GMP_Loop	VÒNG LẶP
+GMP_Quarck	QUARK
+GMP_BringQuarck	ĐƯA QUARK TRỞ VỀ!
+GMP_TakeQuarck	ĐƯA QUARK TỚI CỖ MÁY THỜI GIAN
+GMP_PickUpgrade	CHỌN MỘT
+GMP_Ready	SẴN SÀNG
+GMP_RiftSlasher	Rift Slasher
+GMP_MiniDiscoball	Mini Discoball
+GMP_PocketDuckinator	Pocket Duckinator
+GMP_ItemParts	Mảnh Vật Phẩm
+GMP_KronoShard	Mảnh Krono
+GMP_DiscoShard	Mảnh Disco
+GMP_DuckwashPart	Mảnh Tắm Vịt
+GMP_KronoEgg	Trứng Krono
+GMP_DiscoEgg	Trứng Disco
+GMP_DuckwashEgg	Trứng Tắm Vịt
+HUB_Start	BẮT ĐẦU
+HUB_HighestLevel	MÀN CAO NHẤT
+HUB_Attemps	LƯỢT CHƠI
+HUB_RunsToUnlock_01	HẠ {0} TRÙM ĐỂ MỞ KHÓA
+HUB_Survival	CHẾ ĐỘ SINH TỒN
+HUB_SurvivalDemo	Chơi bản đầy đủ để mở khóa Chế Độ Sinh Tồn
+HUB_Lab	PHÒNG LAB
+HUB_LabDemo	Chơi bản đầy đủ để mở khóa Phòng Lab Thử Nghiệm
+HUB_Impossible	CHẾ ĐỘ BẤT KHẢ THI
+HUB_Impossible_Description	ĐÁNH BẠI TRÙM CUỐI ĐỂ MỞ KHÓA
+STS_RunDeaths	SỐ LẦN CHẾT
+STS_GlobalDeaths	TỔNG SỐ LẦN CHẾT
+STS_GlobalKills	TỔNG SỐ ĐỊCH HẠ
+STS_GlobalDucks	TỔNG SỐ VỊT ĐÃ CỨU
+STS_GlobalKronits	TỔNG SỐ KRONIT
+STS_GlobalBullets	TỔNG SỐ ĐẠN ĐÃ BẮN
+STS_GlobalRuns	TỔNG SỐ LƯỢT CHƠI
+STS_RunLevel	MÀN ĐÃ ĐẠT
+STS_GlobalLevel	MÀN CAO NHẤT
+STS_RunBullets	ĐẠN ĐÃ BẮN
+STS_RunKills	ĐỊCH ĐÃ HẠ
+STS_RunKronits	KRONIT ĐÃ THU THẬP
+STS_RunDucks	VỊT ĐÃ CỨU
+STS_GlobalBosses	TRÙM ĐÃ DIỆT
+STS_GlobalShooting	ĐIỂM CAO NHẤT
+STS_DemoAttempts	LƯỢT CHƠI DEMO
+STS_DemoFirstTime	LẦN ĐẦU CHƠI DEMO
+STS_GlobalImpossibleLevel	MÀN CAO NHẤT
+STS_GlobalImpossibleRuns	TỔNG SỐ LƯỢT CHƠI
+STG_Audio	ÂM THANH
+STG_Music	Nhạc Nền
+STG_SFX	Âm Thanh FX
+STG_Graphics	ĐỒ HỌA
+STG_Fullscreen	Toàn Màn Hình
+STG_On	BẬT
+STG_Off	TẮT
+STG_Language	NGÔN NGỮ
+STG_Current	Đang Chọn
+STG_ResetUserData	XÓA DỮ LIỆU NGƯỜI CHƠI
+STG_Credits	ĐỘI NGŨ THỰC HIỆN
+STG_Legal	PHÁP LÝ
+STG_Back	QUAY LẠI
+STG_ConfirmQuestion	BẠN CHẮC CHỨ?
+STG_ConfirmContext	Hành động này sẽ xóa tiến trình hiện tại của bạn.
+CTR_Move	DI CHUYỂN
+CTR_Aim	NGẮM
+CTR_Shoot	BẮN
+CTR_KronoTime	KRONO-TIME
+CTR_KronoGlitch	KRONO-GLITCH
+CTR_Jump	NHẢY
+CTR_Dash	LƯỚT
+CTR_Shift	SHIFT
+CTR_SpaceBar	PHÍM CÁCH
+CTR_Key_A	A
+CTR_Key_D	D
+CTR_Move_desc	DI CHUYỂN
+CTR_AimAndShoot_desc	CHẠM HOẶC BẮN
+CTR_SlowMo_desc	KÍCH HOẠT LÀM CHẬM
+CTR_Dash_desc	LƯỚT
+CTR_Jump_desc	NHẢY
+CTR_HoldJump_desc	GIỮ ĐỂ NHẢY
+CTR_DoubleJump_desc	NHẢY KÉP
+SLD_Intro_01	Ngày xửa ngày xưa — mà cũng chính là tương lai sắp tới — Tiến sĩ Cynthia Paraducks là một nhà khoa học thiên tài nhưng cô độc. Ước mơ của cô là du hành xuyên thời gian để gặp chính mình.
+SLD_Intro_02	Một ngày nọ, cô tìm thấy một chú vịt lẻ loi bên ao gần phòng thí nghiệm. Cô đặt tên nó là Quark và mang về nghiên cứu.
+SLD_Intro_03	Không lâu sau đó, Quark trở thành người bạn thân nhất — và cũng là duy nhất — của Cynthia.
+SLD_Intro_04	Sau nhiều năm miệt mài bên Quark, Cynthia chế tạo thành công một Cỗ Máy Thời Gian kỳ diệu...
+SLD_Intro_05	...và Quark chui tọt vào trong!
+SLD_Intro_06	Cỗ Máy Thời Gian gặp sự cố và bắt đầu nuốt chửng mọi thứ.
+SLD_Intro_07	Không gian và Thời gian vỡ thành từng mảnh, tạo ra vô số phiên bản của Quark.
+SLD_Intro_08	Tiến sĩ Paraducks; để hàn gắn vũ trụ vỡ vụn, bạn sẽ phải cứu từng chú vịt Quark một.
+SLD_End_01	Sau khi hợp nhất mọi Quark về làm một, kết cấu Không-Thời Gian đã được khôi phục, mọi thứ trở lại vẹn nguyên...
+SLD_End_02	...nhưng chẳng còn thấy Quark đâu nữa.
+SLD_End_03	Trong nỗi tuyệt vọng, Cynthia nhận ra điều mình phải làm và sửa lại Cỗ Máy Thời Gian.
+SLD_End_04	Nước mắt nhạt nhòa, cô tự biến mình thành một chú vịt và du hành ngược về một khoảnh khắc định mệnh...
+SLD_End_05	Vừa kịp lúc bắt gặp một nhà khoa học cô độc đứng bên bờ ao.
+SLD_EndSecret_01	Nước mắt nhạt nhòa, Cynthia phá hủy Cỗ Máy Thời Gian và bước tiếp...
+SLD_EndSecret_02	...không có Quark bên cạnh.
+SLD_EndSecret_03	Hoặc bạn thay đổi, hoặc tất cả sẽ lại lặp lại.
+UPG_ElPatoGonzales_Name	PATO TỐC HÀNH
+UPG_ElPatoGonzales_CDesc	Chạy nhanh hơn
+UPG_ElPatoGonzales_TDesc	Tăng Tốc độ Di chuyển thêm 20%
+UPG_DuckMotion_Name	ĐỘNG LỰC VỊT
+UPG_DuckMotion_CDesc	Thêm Năng Lượng Krono
+UPG_DuckMotion_TDesc	Tăng Năng Lượng Krono tối đa thêm 30
+UPG_DuckPack_Name	BA LÔ VỊT
+UPG_DuckPack_CDesc	Nhảy thêm lần
+UPG_DuckPack_TDesc	Nhận +1 lần Nhảy trên không
+UPG_QuackAShield_Name	KHIÊN QUẠC QUẠC
+UPG_QuackAShield_CDesc	Tự hồi Khiên
+UPG_QuackAShield_TDesc	Khiên tự động tái tạo sau 10 giây (nhanh hơn theo cộng dồn)
+UPG_DuckOnLava_Name	VỊT TRÊN DUNG NHAM
+UPG_DuckOnLava_CDesc	Dùng Năng Lượng Krono để kháng Dung Nham
+UPG_DuckOnLava_TDesc	Bạn có thể đi trên dung nham khi còn Năng Lượng Krono, nhưng sẽ hao năng lượng cho đến khi chết (Giảm 25% hao hụt mỗi lần cộng dồn)
+UPG_DuckSkywalker_Name	KIẾM SĨ VỊT
+UPG_DuckSkywalker_CDesc	Nhận Kiếm Laser
+UPG_DuckSkywalker_TDesc	Bạn nhận được Kiếm Laser. (To hơn theo mỗi lần cộng dồn)
+UPG_QuackAttack_Name	QUẠC CÔNG KÍCH
+UPG_QuackAttack_CDesc	Bắn nhanh hơn
+UPG_QuackAttack_TDesc	 +20% Tốc độ Bắn
+UPG_GigaDuck_Name	SIÊU VỊT LASER
+UPG_GigaDuck_CDesc	Bắn Tia Giga-Laser khi dùng Krono-Time
+UPG_GigaDuck_TDesc	Dùng năng lượng để bắn Giga-Laser trong Krono-Time (tốn ít hơn 20% năng lượng mỗi cấp)
+UPG_BigDuck_Name	VỊT KHỔNG LỒ
+UPG_BigDuck_CDesc	Đạn to hơn
+UPG_BigDuck_TDesc	Đạn của bạn lớn hơn 60%
+UPG_QuackShot_Name	XẠ THỦ QUẠC
+UPG_QuackShot_CDesc	Đạn bay nhanh hơn
+UPG_QuackShot_TDesc	Đạn của bạn bay nhanh hơn 30%
+UPG_FireQuacker_Name	VỊT PHÁO NỔ
+UPG_FireQuacker_CDesc	Miễn nhiễm Vụ Nổ
+UPG_FireQuacker_TDesc	Trở nên miễn nhiễm với Vụ Nổ, vụ nổ của bạn lớn hơn 30%
+UPG_QuackBombs_Name	BOM QUẠC QUẠC
+UPG_QuackBombs_CDesc	Đạn Nổ sau khi nhặt Khiên
+UPG_QuackBombs_TDesc	Sau khi nhận Khiên, phát bắn tiếp theo là Đạn Nổ (+1 viên mỗi lần cộng dồn)
+UPG_HigherDuck_Name	VỊT BAY CAO
+UPG_HigherDuck_CDesc	Nhảy cao hơn
+UPG_HigherDuck_TDesc	Động cơ phản lực mạnh hơn 20%
+UPG_DuckHole_Name	HỐ ĐEN VỊT
+UPG_DuckHole_CDesc	Tạo Hố Đen sau khi hạ 5 địch liên tiếp
+UPG_DuckHole_TDesc	Hạ 5 Kẻ Địch trong 1 giây tạo ra Hố Đen (Tăng thời gian và kích cỡ theo cộng dồn)
+UPG_PayDuck_Name	KHIÊN CẢM TỬ
+UPG_PayDuck_CDesc	Khiên phát nổ khi vỡ
+UPG_PayDuck_TDesc	Phát nổ khi bạn chịu sát thương (Vụ nổ lớn hơn 70% mỗi cộng dồn)
+UPG_QuickQuack_Name	SIÊU TỐC QUẠC
+UPG_QuickQuack_CDesc	NHÂN ĐÔI Tốc độ Bắn
+UPG_QuickQuack_TDesc	Nhân đôi Tốc độ Bắn của bạn
+UPG_SlowQuack_Name	KRONO CỰC ĐẠI
+UPG_SlowQuack_CDesc	Khuếch đại Năng Lượng Krono tối đa x1.5
+UPG_SlowQuack_TDesc	Nhân Năng Lượng Krono tối đa lên 1.5x sau mọi mức tăng khác\n
+UPG_GravityQuack_Name	ĐẢO TRỌNG LỰC
+UPG_GravityQuack_CDesc	Đảo ngược Trọng Lực khi lướt trong Krono-Time
+UPG_GravityQuack_TDesc	Đảo ngược Trọng Lực khi bạn Lướt trong Krono-Time (Tốn ít hơn 20% năng lượng mỗi cộng dồn)
+UPG_Duckannon_Name	ĐẠI BÁC VỊT
+UPG_Duckannon_CDesc	Bắn Đa Đạn
+UPG_Duckannon_TDesc	Bắn thêm +1 Viên Đạn tỏa hình nón
+UPG_PocketDuck_Name	SIÊU VỊT CON
+UPG_PocketDuck_CDesc	Kẻ địch có cơ hội rơi SIÊU VỊT CON
+UPG_PocketDuck_TDesc	2% Cơ hội kẻ địch rơi ra Siêu Vịt Con (+2% mỗi cộng dồn)
+UPG_FlashyDuck_Name	VỊT TIA CHỚP
+UPG_FlashyDuck_CDesc	Lướt thêm lần
+UPG_FlashyDuck_TDesc	Bạn có thể Lướt nhiều lần liên tiếp hơn (+1 mỗi cộng dồn)
+UPG_ZenDuck_Name	THIỀN SƯ VỊT
+UPG_ZenDuck_CDesc	Tự hồi Năng Lượng Krono theo thời gian
+UPG_ZenDuck_TDesc	Hồi Năng Lượng Krono theo thời gian (+1 mỗi cộng dồn)
+UPG_DuckLoad_Name	NẠP KHIÊN VỊT
+UPG_DuckLoad_CDesc	Hồi Năng Lượng Krono khi nhặt khiên
+UPG_DuckLoad_TDesc	Nạp 30 Năng Lượng Krono khi nhặt được khiên (+30 mỗi cộng dồn)
+UPG_QuantumPhoenix_Name	PHƯỢNG HOÀNG LƯỢNG TỬ
+UPG_QuantumPhoenix_CDesc	Cứu nguy lượt chơi
+UPG_QuantumPhoenix_TDesc	Sống sót ở trái tim cuối cùng
+UPG_SlowDuck_Name	NGƯNG ĐỌNG THỜI GIAN
+UPG_SlowDuck_CDesc	Siêu Krono-Time
+UPG_SlowDuck_TDesc	Krono-Time làm chậm thêm 30%
+UPG_GamblerDuck_Name	VỊT ĐỎ ĐEN
+UPG_GamblerDuck_CDesc	Nhận +1 Lượt Đổi
+UPG_GamblerDuck_TDesc	Nhận thêm +1 Lượt Đổi khi chọn Vịt Con mỗi cộng dồn
+UPG_NeoDuck_Name	VỊT NEO
+UPG_NeoDuck_CDesc	Nhanh hơn trong Krono-Time
+UPG_NeoDuck_TDesc	Di chuyển nhanh hơn trong Krono-Time
+UPG_DruidDuck_Name	VỊT TỰ NHIÊN
+UPG_DruidDuck_CDesc	Kronit cho nhiều năng lượng hơn
+UPG_DruidDuck_TDesc	Kronit nạp thêm +5 năng lượng mỗi cộng dồn
+UPG_TurtleDuck_Name	VỊT RÙA
+UPG_TurtleDuck_CDesc	Phản Đạn
+UPG_TurtleDuck_TDesc	Nhận lá chắn năng lượng phản xạ đạn địch (To hơn theo cộng dồn)
+UPG_Quackgnet_Name	NAM CHÂM VỊT
+UPG_Quackgnet_CDesc	Hút Kronit từ xa
+UPG_Quackgnet_TDesc	Hút Kronit từ xa (Tầm hút rộng hơn mỗi cộng dồn)
+UPG_HomingQuacks_Name	ĐẠN TỰ TÌM ĐÍCH
+UPG_HomingQuacks_CDesc	Đạn Truy Đuổi
+UPG_HomingQuacks_TDesc	Đạn của bạn tự bay về phía kẻ địch (Mạnh hơn mỗi cộng dồn)
+QUO_Narrative_W1_P3_7_01	MÔ PHỎNG KẾT THÚC TẠI ĐÂY
+QUO_Narrative_W1_P3_7_02	THỰC TẠI CŨNG LÀ MỘT BẢN MÔ PHỎNG
+QUO_Narrative_W1_P3_7_03	THẾ GIỚI CẦN BẠN
+QUO_Narrative_W1_P3_7_04	LẼ RA BẠN KHÔNG NÊN Ở ĐÂY
+QUO_Narrative_W1_P3_7_05	NẮM BẮT HIỆN TẠI
+QUO_Narrative_W1_P3_7_06	LÀM NGAY ĐI
+QUO_Narrative_W1_P3_7_07	HƯ VÔ
+QUO_Narrative_W1_P3_7_08	HƯ VÔ
+CDT_DuckParadox	Đội Ngũ Thực Hiện
+CDT_ThanksForPlaying	CẢM ƠN ĐÃ CHƠI GAME
+CDT_GameDevelopment	Phát Triển Trò Chơi
+CDT_ProjectLead	Trưởng Dự Án - Đạo Diễn Sáng Tạo, Kỹ Thuật & Mỹ Thuật
+CDT_GameDesignProduction	Thiết Kế Game & Sản Xuất
+CDT_AdditionalDesignProgramming	Thiết Kế & Lập Trình Bổ Sung
+CDT_AdditionalLevelDesign	Thiết Kế Màn Chơi & Lập Trình Bổ Sung
+CDT_AudioDirectorComposer	Giám Đốc Âm Thanh & Nhạc Sĩ
+CDT_AdditionalSoundDesign	Thiết Kế Âm Thanh Bổ Sung
+CDT_AdditionalProgramming	Lập Trình Bổ Sung
+CDT_AdditionalPixelArt	Pixel Art & Lập Trình Bổ Sung
+CDT_ProductionManagement	Quản Lý Sản Xuất
+CDT_OriginalGameJamTeam	Nhóm GameJam Nguyên Bản
+CDT_LeadProgrammers	Lập Trình Viên Chính
+CDT_ConceptArtPixelArtAnimation	Ý Tưởng Mỹ Thuật, Pixel Art & Hoạt Họa
+CDT_VFXArtist	Họa Sĩ Hiệu Ứng VFX
+CDT_ProductionManager	Quản Lý Sản Xuất
+CDT_DevelopmentDirector	Giám Đốc Phát Triển
+CDT_StudioDirector	Giám Đốc Studio
+CDT_PublishedBy	Phát Hành Bởi Midwest Games
+CDT_CEO	CEO
+CDT_CPO	CPO
+CDT_CMO	CMO
+CDT_COO	COO
+CDT_QALead	Trưởng Nhóm QA
+CDT_CommunityLead	Quản Lý Cộng Đồng
+CDT_ProducerGamePlatforms	Nhà Sản Xuất - Nền Tảng Game
+CDT_SocialContentStrategist	Chuyên Viên Chiến Lược Nội Dung Mạng Xã Hội
+CDT_MarketingManager	Quản Lý Tiếp Thị
+CDT_LocalizationProducer	Nhà Sản Xuất Bản Địa Hóa
+CDT_AdditionalSupport	Hỗ Trợ Bổ Sung Từ:
+CDT_PublicRelations	Quan Hệ Công Chúng bởi ÜberStrategist
+CDT_Testing	Kiểm Thử bởi GlobalStep LLC
+CDT_SeniorVPDeliveryOperations	Phó Chủ Tịch Cấp Cao - Vận Hành & Phát Hành
+CDT_QADirector	Giám Đốc QA
+CDT_QAOperationsManager	Quản Lý Vận Hành QA
+CDT_QAProjectLead	Trưởng Dự Án QA
+CDT_FQATesters	Kiểm Thử Viên FQA
+CDT_TranslationLQA	Biên Dịch & LQA bởi Terra Localizations
+CDT_BusinessDevManager	Quản Lý Phát Triển Kinh Doanh
+CDT_CEOTerra	CEO
+CDT_COOTerra	Giám Đốc Điều Hành
+CDT_DirectorLocalization	Giám Đốc Bản Địa Hóa
+CDT_LanguageSpecialistzhCN	Chuyên Viên Ngôn Ngữ - Tiếng Trung Giản Thể
+CDT_LanguageSpecialistzhTW	Chuyên Viên Ngôn Ngữ - Tiếng Trung Phồn Thể
+CDT_LanguageSpecialistJA	Chuyên Viên Ngôn Ngữ - Tiếng Nhật
+CDT_LanguageSpecialistKO	Chuyên Viên Ngôn Ngữ - Tiếng Hàn
+CDT_LanguageSpecialistDE	Chuyên Viên Ngôn Ngữ - Tiếng Đức
+CDT_LanguageSpecialistFR	Chuyên Viên Ngôn Ngữ - Tiếng Pháp
+CDT_LanguageSpecialistesES	Chuyên Viên Ngôn Ngữ - Tiếng Tây Ban Nha (Tây Ban Nha)
+CDT_LanguageSpecialistptBR	Chuyên Viên Ngôn Ngữ - Tiếng Bồ Đào Nha (Brazil)
+CDT_LanguageSpecialistRU	Chuyên Viên Ngôn Ngữ - Tiếng Nga
+CDT_LanguageSpecialistesLA	Chuyên Viên Ngôn Ngữ - Tiếng Tây Ban Nha (Mỹ Latinh)
+CDT_OperationsCoordinators	Điều Phối Viên Vận Hành
+CDT_LocalizationProjectManagers	Quản Lý Dự Án Bản Địa Hóa
+CDT_SeniorLocalizationPMs	Quản Lý Dự Án Bản Địa Hóa Cấp Cao
+CDT_AudioLocalizationPMs	Quản Lý Hỗ Trợ Bản Địa Hóa Âm Thanh
+CDT_LinguisticLeads	Trưởng Nhóm Ngôn Ngữ
+CDT_MultilingualQAManagers	Quản Lý Đảm Bảo Chất Lượng Đa Ngôn Ngữ
+CDT_SeniorMultilingualQAManagers	Quản Lý QA Đa Ngôn Ngữ Cấp Cao
+CDT_SolutionsArchitect	Kiến Trúc Sư Giải Pháp
+CDT_ITDepartment	Phòng Công Nghệ Thông Tin
+CDT_MagicGamesSpecialThanks	Lời Cảm Ơn Đặc Biệt Từ Magic Games
+CDT_MidwestGamesSpecialThanks	Lời Cảm Ơn Đặc Biệt Từ Midwest Games
+CDT_ChangingWhereGames	Thay đổi cội nguồn sáng tạo game cần cả một cộng đồng chung tay. Rất nhiều cá nhân đã dành thời gian và nguồn lực ủng hộ hành trình phát triển của Midwest Games. Lời cảm ơn của chúng tôi không thể diễn tả hết bằng vài dòng chữ, nhưng chúng tôi vẫn muốn nói lời tri ân sâu sắc nhất. Xin cảm ơn.
+CDT_ShesUnstoppable	"She's Unstoppable"
+CDT_WrittenPerformed	Sáng Tác & Trình Bày bởi Chris Klimecky (BMI)
+CDT_UsedUnderLicense	Sử Dụng Theo Giấy Phép - chrisklimecky.com
+CDT_MadewithUnity	Phát Triển Bằng Unity
+CDT_MagicGamesWebsite	www.magicgames.gg
+CDT_MWGWebsite	www.midwestgames.com
+CDT_AllRightsReserved	© 2024 - Bảo lưu mọi quyền
+GUI_Complete	HOÀN THÀNH

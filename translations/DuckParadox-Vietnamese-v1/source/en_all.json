@@ -1,0 +1,5357 @@
+[
+  {
+    "id": 0,
+    "key": "STG_LanguageOptions",
+    "en": "ENGLISH",
+    "langs": {
+      "ENG": "ENGLISH",
+      "SPA": "ESPAÑOL",
+      "LAT": " ESPAÑOL LAT.",
+      "FRE": "FRANÇAIS",
+      "GER": "DEUTSCH",
+      "RUS": "РУССКИЙ",
+      "BRZ": "PORTUGUÊS BR.",
+      "KOR": "한국어",
+      "JAP": "日本語",
+      "CHS": "简体中文"
+    }
+  },
+  {
+    "id": 1,
+    "key": "globalChars",
+    "en": "0123456789.:/?_",
+    "langs": {
+      "ENG": "0123456789.:/?_",
+      "SPA": "0123456789.:/?_",
+      "LAT": "0123456789.:/?_",
+      "FRE": "0123456789.:/?_",
+      "GER": "0123456789.:/?_",
+      "RUS": "0123456789.:/?_",
+      "BRZ": "0123456789.:/?_",
+      "KOR": "0123456789.:/?_",
+      "JAP": "0123456789.:/?_",
+      "CHS": "0123456789.:/?_"
+    }
+  },
+  {
+    "id": 2,
+    "key": "GUI_EarlyAccess",
+    "en": "EARLY ACCESS",
+    "langs": {
+      "ENG": "EARLY ACCESS",
+      "SPA": "ACCESO ANTICIPADO",
+      "LAT": "ACCESO ANTICIPADO",
+      "FRE": "ACCÈS ANTICIPÉ",
+      "GER": "EARLY ACCESS",
+      "RUS": "РАННИЙ ДОСТУП",
+      "BRZ": "ACESSO ANTECIPADO",
+      "KOR": "얼리 액세스",
+      "JAP": "早期アクセス",
+      "CHS": "抢先体验"
+    }
+  },
+  {
+    "id": 3,
+    "key": "GUI_Play",
+    "en": "PLAY",
+    "langs": {
+      "ENG": "PLAY",
+      "SPA": "JUGAR",
+      "LAT": "JUGAR",
+      "FRE": "JOUER",
+      "GER": "SPIELEN",
+      "RUS": "ИГРАТЬ",
+      "BRZ": "JOGAR",
+      "KOR": "플레이",
+      "JAP": "プレイ",
+      "CHS": "开始"
+    }
+  },
+  {
+    "id": 4,
+    "key": "GUI_Options",
+    "en": "OPTIONS",
+    "langs": {
+      "ENG": "OPTIONS",
+      "SPA": "OPCIONES",
+      "LAT": "OPCIONES",
+      "FRE": "OPTIONS",
+      "GER": "OPTIONEN",
+      "RUS": "НАСТРОЙКИ",
+      "BRZ": "OPÇÕES",
+      "KOR": "옵션",
+      "JAP": "オプション",
+      "CHS": "选项"
+    }
+  },
+  {
+    "id": 5,
+    "key": "GUI_Quit",
+    "en": "QUIT",
+    "langs": {
+      "ENG": "QUIT",
+      "SPA": "SALIR",
+      "LAT": "SALIR",
+      "FRE": "QUITTER",
+      "GER": "BEENDEN",
+      "RUS": "ВЫХОД",
+      "BRZ": "SAIR",
+      "KOR": "종료",
+      "JAP": "終了",
+      "CHS": "退出"
+    }
+  },
+  {
+    "id": 6,
+    "key": "GUI_Share",
+    "en": "SHARE IDEAS",
+    "langs": {
+      "ENG": "SHARE IDEAS",
+      "SPA": "COMPARTIR IDEAS",
+      "LAT": "COMPARTIR IDEAS",
+      "FRE": "DONNER SON AVIS",
+      "GER": "IDEEN TEILEN",
+      "RUS": "ДЕЛИТЕСЬ ИДЕЯМИ",
+      "BRZ": "PARTILHAR IDEIAS",
+      "KOR": "의견 공유",
+      "JAP": "アイデアを共有",
+      "CHS": "提供建议"
+    }
+  },
+  {
+    "id": 7,
+    "key": "GUI_MainMenu",
+    "en": "MAIN MENU",
+    "langs": {
+      "ENG": "MAIN MENU",
+      "SPA": "MENÚ PRINCIPAL",
+      "LAT": "MENÚ PRINCIPAL",
+      "FRE": "MENU PRINCIPAL",
+      "GER": "HAUPTMENÜ",
+      "RUS": "ГЛАВНОЕ МЕНЮ",
+      "BRZ": "MENU PRINCIPAL",
+      "KOR": "메인 메뉴",
+      "JAP": "メインメニュー",
+      "CHS": "主菜单"
+    }
+  },
+  {
+    "id": 8,
+    "key": "GUI_Resume",
+    "en": "RESUME",
+    "langs": {
+      "ENG": "RESUME",
+      "SPA": "REANUDAR",
+      "LAT": "REANUDAR",
+      "FRE": "REPRENDRE",
+      "GER": "FORTSETZEN",
+      "RUS": "К ИГРЕ",
+      "BRZ": "CONTINUAR",
+      "KOR": "재개",
+      "JAP": "再開",
+      "CHS": "回到游戏"
+    }
+  },
+  {
+    "id": 9,
+    "key": "GUI_Stats",
+    "en": "STATS",
+    "langs": {
+      "ENG": "STATS",
+      "SPA": "DATOS",
+      "LAT": "ESTADÍSTICAS",
+      "FRE": "STATS",
+      "GER": "STATISTIKEN",
+      "RUS": "СЧЁТ",
+      "BRZ": "DADOS",
+      "KOR": "능력치",
+      "JAP": "データ",
+      "CHS": "统计数据"
+    }
+  },
+  {
+    "id": 10,
+    "key": "GUI_Continue",
+    "en": "CONTINUE",
+    "langs": {
+      "ENG": "CONTINUE",
+      "SPA": "CONTINUAR",
+      "LAT": "CONTINUAR",
+      "FRE": "CONTINUER",
+      "GER": "WEITER",
+      "RUS": "ДАЛЕЕ",
+      "BRZ": "CONTINUAR",
+      "KOR": "계속",
+      "JAP": "続ける",
+      "CHS": "继续"
+    }
+  },
+  {
+    "id": 11,
+    "key": "GUI_Boss_world1",
+    "en": "EL ALICANTERONTE",
+    "langs": {
+      "ENG": "EL ALICANTERONTE",
+      "SPA": "EL ALICANTERONTE",
+      "LAT": "ALICANTERONTE",
+      "FRE": "L'ALICANTERONTE",
+      "GER": "EL ALICANTERONTE",
+      "RUS": "ЭЛЬ АЛИКАНТЕРОНТЕ",
+      "BRZ": "EL ALICANTERONTE",
+      "KOR": "엘 알리칸테론테",
+      "JAP": "アリカンテボス",
+      "CHS": "星空巨鸭"
+    }
+  },
+  {
+    "id": 12,
+    "key": "GUI_Boss_world2",
+    "en": "EL REY PATOTECA",
+    "langs": {
+      "ENG": "EL REY PATOTECA",
+      "SPA": "EL REY PATOTECA",
+      "LAT": "REY PATOTECA",
+      "FRE": "LE REY PATOTECA",
+      "GER": "EL REY PATOTECA",
+      "RUS": "ЭЛЬ РЕЙ ПАТОТЕКА",
+      "BRZ": "EL REY PATOTECA",
+      "KOR": "엘 레이 파토테카",
+      "JAP": "アヒルテカ王",
+      "CHS": "鸭子国王"
+    }
+  },
+  {
+    "id": 13,
+    "key": "GUI_Boss_world3",
+    "en": "EL PATO PARADOJA",
+    "langs": {
+      "ENG": "EL PATO PARADOJA",
+      "SPA": "EL PATO PARADOJA",
+      "LAT": "PATO PARADOJA",
+      "FRE": "LE PATO PARADOJA",
+      "GER": "EL PATO PARADOJA",
+      "RUS": "ЭЛЬ ПАТО ПАРАДОХА",
+      "BRZ": "EL PATO PARADOJA",
+      "KOR": "엘 파토 파라도하",
+      "JAP": "あひるパラドックス",
+      "CHS": "悖论之鸭"
+    }
+  },
+  {
+    "id": 14,
+    "key": "GUI_Survival_Title",
+    "en": "YOU SURVIVED",
+    "langs": {
+      "ENG": "YOU SURVIVED",
+      "SPA": "HAS SOBREVIVIDO A",
+      "LAT": "SOBREVIVISTE",
+      "FRE": "VOUS AVEZ TENU",
+      "GER": "DU HAST",
+      "RUS": "ВЫ ВЫЖИЛИ",
+      "BRZ": "VOCÊ SOBREVIVEU",
+      "KOR": "생존 성공",
+      "JAP": "生き残った数",
+      "CHS": "你存活了"
+    }
+  },
+  {
+    "id": 15,
+    "key": "GUI_Rounds",
+    "en": "ROUNDS",
+    "langs": {
+      "ENG": "ROUNDS",
+      "SPA": "RONDAS",
+      "LAT": "RONDAS",
+      "FRE": "MANCHES",
+      "GER": "RUNDEN ÜBERLEBT",
+      "RUS": "РАУНДОВ",
+      "BRZ": "RODADAS",
+      "KOR": "라운드",
+      "JAP": "ラウンド",
+      "CHS": "回合"
+    }
+  },
+  {
+    "id": 16,
+    "key": "GUI_Points",
+    "en": "POINTS",
+    "langs": {
+      "ENG": "POINTS",
+      "SPA": "PUNTOS",
+      "LAT": "PUNTOS",
+      "FRE": "POINTS",
+      "GER": "PUNKTE",
+      "RUS": "ОЧКИ",
+      "BRZ": "PONTOS",
+      "KOR": "포인트",
+      "JAP": "ポイント",
+      "CHS": "点数"
+    }
+  },
+  {
+    "id": 17,
+    "key": "GUI_Retry",
+    "en": "RETRY",
+    "langs": {
+      "ENG": "RETRY",
+      "SPA": "OTRA VEZ",
+      "LAT": "REINTENTAR",
+      "FRE": "RÉESSAYER",
+      "GER": "NEUER VERSUCH",
+      "RUS": "ЕЩЁ РАЗ",
+      "BRZ": "DE NOVO",
+      "KOR": "재시도",
+      "JAP": "やり直す",
+      "CHS": "重试"
+    }
+  },
+  {
+    "id": 18,
+    "key": "GUI_HubWorld",
+    "en": "HUBWORLD",
+    "langs": {
+      "ENG": "HUBWORLD",
+      "SPA": "MUNDO CENTRAL",
+      "LAT": "MUNDO CENTRAL",
+      "FRE": "BASE",
+      "GER": "HUB-WELT",
+      "RUS": "УЗЛОВОЙ МИР",
+      "BRZ": "TERMINAL",
+      "KOR": "허브월드",
+      "JAP": "ハブワールド",
+      "CHS": "返回枢纽世界"
+    }
+  },
+  {
+    "id": 19,
+    "key": "GUI_Unlocked",
+    "en": "Unlocked!",
+    "langs": {
+      "ENG": "Unlocked!",
+      "SPA": "¡Desbloqueado!",
+      "LAT": "¡Desbloqueado!",
+      "FRE": "Nouveauté !",
+      "GER": "Freigeschaltet!",
+      "RUS": "Новый гаджет!",
+      "BRZ": "Desbloqueado!",
+      "KOR": "잠금 해제됨!",
+      "JAP": "アンロック！",
+      "CHS": "已解锁！"
+    }
+  },
+  {
+    "id": 20,
+    "key": "GUI_OkeyDuckey",
+    "en": "Okey Duckey!",
+    "langs": {
+      "ENG": "Okey Duckey!",
+      "SPA": "¡Chachi patachi!",
+      "LAT": "¡De acuacdo!",
+      "FRE": "Ça roule ma poule",
+      "GER": "Alles Ente!",
+      "RUS": "Окей, уточка!",
+      "BRZ": "Certinho!",
+      "KOR": "알겠 오리!",
+      "JAP": "オーケーあひる！",
+      "CHS": "好的鸭！"
+    }
+  },
+  {
+    "id": 21,
+    "key": "GUI_LevelComplete",
+    "en": "Level Complete",
+    "langs": {
+      "ENG": "Level Complete",
+      "SPA": "Nivel completado",
+      "LAT": "Nivel completado",
+      "FRE": "Niveau terminé",
+      "GER": "Level abgeschlossen!",
+      "RUS": "Уровень пройден",
+      "BRZ": "Nível concluído",
+      "KOR": "레벨 완료",
+      "JAP": "ステージクリア",
+      "CHS": "关卡完成"
+    }
+  },
+  {
+    "id": 22,
+    "key": "GUI_Time",
+    "en": "Time",
+    "langs": {
+      "ENG": "Time",
+      "SPA": "Tiempo",
+      "LAT": "Tiempo",
+      "FRE": "Temps",
+      "GER": "Zeit",
+      "RUS": "Время",
+      "BRZ": "Tempo",
+      "KOR": "시간",
+      "JAP": "タイム",
+      "CHS": "时间"
+    }
+  },
+  {
+    "id": 23,
+    "key": "GUI_BestTime",
+    "en": "Best Time",
+    "langs": {
+      "ENG": "Best Time",
+      "SPA": "Mejor tiempo",
+      "LAT": "Mejor tiempo",
+      "FRE": "Meilleur temps",
+      "GER": "Bestzeit",
+      "RUS": "Рекорд",
+      "BRZ": "Recorde",
+      "KOR": "최고 시간",
+      "JAP": "自己ベスト",
+      "CHS": "最佳时间"
+    }
+  },
+  {
+    "id": 24,
+    "key": "GUI_Pause",
+    "en": "Pause",
+    "langs": {
+      "ENG": "Pause",
+      "SPA": "Pausa",
+      "LAT": "Pausa",
+      "FRE": "Pause",
+      "GER": "Pause",
+      "RUS": "Пауза",
+      "BRZ": "Pausar",
+      "KOR": "일시 정지",
+      "JAP": "一時停止",
+      "CHS": "暂停"
+    }
+  },
+  {
+    "id": 25,
+    "key": "GUI_Press",
+    "en": "Press to Switch Gadgets",
+    "langs": {
+      "ENG": "Press to Switch Gadgets",
+      "SPA": "Pulsa para cambiar artilugio",
+      "LAT": "Pulsa para cambiar artilugio",
+      "FRE": "Appuyez pour changer de gadget",
+      "GER": "Drücken, um das Gadget zu wechseln",
+      "RUS": "Нажмите: сменить гаджет",
+      "BRZ": "Aperte para trocar engenhocas",
+      "KOR": "눌러서 도구 전환",
+      "JAP": "押してガジェットを切り替え",
+      "CHS": "按下以切换小部件"
+    }
+  },
+  {
+    "id": 26,
+    "key": "GUI_Gadgets",
+    "en": "Switch Gadgets",
+    "langs": {
+      "ENG": "Switch Gadgets",
+      "SPA": "CAMBIAR DE ARTILUGIO",
+      "LAT": "CAMBIAR ARTILUGIO",
+      "FRE": "Changez de gadget",
+      "GER": "Gadget wechseln",
+      "RUS": "СМЕНИТЬ ГАДЖЕТ",
+      "BRZ": "TROCAR ENGENHOCAS",
+      "KOR": "도구 전환",
+      "JAP": "ガジェットを切り替え",
+      "CHS": "切换小部件"
+    }
+  },
+  {
+    "id": 27,
+    "key": "GUI_LabDimension",
+    "en": "Lab Dimension",
+    "langs": {
+      "ENG": "Lab Dimension",
+      "SPA": "Dimensión del lab.",
+      "LAT": "Dimensión Laboratorio",
+      "FRE": "Dimension Labo",
+      "GER": "Labor-Dimension",
+      "RUS": "Лабо-измерение",
+      "BRZ": "Dimensão do Laboratório",
+      "KOR": "실험실 차원",
+      "JAP": "ラボ次元",
+      "CHS": "实验室维度"
+    }
+  },
+  {
+    "id": 28,
+    "key": "GUI_DiscoDimension",
+    "en": "Disco Dimension",
+    "langs": {
+      "ENG": "Disco Dimension",
+      "SPA": "Dimensión disco",
+      "LAT": "Dimensión Discoteca",
+      "FRE": "Dimension Disco",
+      "GER": "Disco-Dimension",
+      "RUS": "Диско-измерение",
+      "BRZ": "Dimensão Discoteca",
+      "KOR": "디스코 차원",
+      "JAP": "ディスコ次元",
+      "CHS": "迪斯科维度"
+    }
+  },
+  {
+    "id": 29,
+    "key": "GUI_DuckwashDimension",
+    "en": "Duckwash Dimension",
+    "langs": {
+      "ENG": "Duckwash Dimension",
+      "SPA": "Dimensión de limpatieza",
+      "LAT": "Dimensión Lavapato",
+      "FRE": "Dimension Canard'o",
+      "GER": "Entenwäsche-Dimension",
+      "RUS": "Уткопомывочное измерение",
+      "BRZ": "Dimensão do Patoveiro",
+      "KOR": "덕워시 차원",
+      "JAP": "あひるウォッシュ次元",
+      "CHS": "洗鸭维度"
+    }
+  },
+  {
+    "id": 30,
+    "key": "GUI_JoinOurDiscord",
+    "en": "SCAN TO JOIN OUR DISCORD",
+    "langs": {
+      "ENG": "SCAN TO JOIN OUR DISCORD",
+      "SPA": "ESCANÉALO Y ÚNETE A NUESTRO DISCORD",
+      "LAT": "ESCANÉALO Y ÚNETE A NUESTRO DISCORD",
+      "FRE": "SCANNEZ POUR REJOINDRE NOTRE DISCORD",
+      "GER": "SCANNE UND TRITT UNSEREM DISCORD BEI",
+      "RUS": "СКАНИРУЙТЕ И ПЕРЕХОДИТЕ В DISCORD",
+      "BRZ": "ESCANEIE E ENTRE NO NOSSO DISCORD",
+      "KOR": "스캔하여 DISCORD 참여",
+      "JAP": "スキャンしてDiscordに参加",
+      "CHS": "扫码加入我们的 Discord"
+    }
+  },
+  {
+    "id": 31,
+    "key": "GUI_DemoEndScreen_title",
+    "en": "THANKS FOR GIVING OUR DEMO A FLY!",
+    "langs": {
+      "ENG": "THANKS FOR GIVING OUR DEMO A FLY!",
+      "SPA": "¡GRACIAS POR PATEAR NUESTRA DEMO!",
+      "LAT": "¡GRACIAS POR PROBAR NUESTRA DEMO!",
+      "FRE": "NOTRE DÉMO VOUS EN A BOUCHÉ UN COIN ?",
+      "GER": "DANKE, DASS DU UNSERE DEMO AUSPROBIERT HAST!",
+      "RUS": "СПАСИБО, ЧТО СЫГРАЛИ В ДЕМОВЕРСИЮ!",
+      "BRZ": "VALEU POR JOGAR A DEMO!",
+      "KOR": "데모를 플레이해 주셔서 감사합니다!",
+      "JAP": "デモをプレイしてくれてありがとう！",
+      "CHS": "感谢您体验试玩版！"
+    }
+  },
+  {
+    "id": 32,
+    "key": "GUI_DemoEndScreen_description",
+    "en": "The full adventure to save your duck is available now in Early Access on Steam. And if you're ready to wing it with us and help shape Duck Paradox's future, we'd be thrilled to welcome you to our flock on Discord. Your ideas and feedback aren't just valuable, they're absolutely egg-ceptional! \n\nHope to see you there!",
+    "langs": {
+      "ENG": "The full adventure to save your duck is available now in Early Access on Steam. And if you're ready to wing it with us and help shape Duck Paradox's future, we'd be thrilled to welcome you to our flock on Discord. Your ideas and feedback aren't just valuable, they're absolutely egg-ceptional! \n\nHope to see you there!",
+      "SPA": "La aventura completa para salvar a tu pato ya está disponible en acceso anticipado en Steam. Si quieres contribuir a dar alas a Pato-Paradoja, nos encantaría acogerte en nuestra bandada en Discord. No solo valoramos tus ideas y comentarios, ¡sino que creemos que son absolutamente patásticos!\n\n ¡Esperamos verte por allí!",
+      "LAT": "La aventura completa para salvar a tu pato ya está disponible en acceso anticipado en Steam. Y si quieres ayudarnos a volar alto y darle forma al futuro de Duck Paradox, nos encantaría sumarte a nuestra bandada en Discord. No solo valoramos tus ideas y comentarios, ¡sino que creemos que son absolutamente patavillosos!\n \n ¡Esperamos verte por allí!",
+      "FRE": "Vous pouvez désormais aller sauver votre canard en accès anticipé sur Steam ! Et si vous voulez nous aider à façonner l'avenir de Couac Temporel, notre serveur Discord vous tend les ailes. Si vous croyez que vos idées et retours ne cassent pas trois pattes à un canard, c'est faux. Ça nous donnera du grain à moudre !\n \n Allez, à très vite !",
+      "GER": "Das vollständige Abenteuer zur Rettung deiner Ente ist jetzt im Early Access auf Steam verfügbar. Und wenn du Lust hast, gemeinsam mit uns die Zukunft von Enten-Paradox zu gestalten, würden wir uns freuen, dich in unserem Schwarm auf Discord begrüßen zu dürfen. Deine Ideen und dein Feedback sind nicht nur wertvoll, sie sind absolut Ei-nzigartig!\n \n Bis dann!",
+      "RUS": "Полное приключение по спасению утки вышло в раннем доступе в Steam. Если вы готовы вместе с нами формировать будущее Duck Paradox, приглашаем в наш Discord. Ваши идеи и отзывы не просто ценны, они на вес золота!\n \n До встречи на сервере!",
+      "BRZ": "A aventura completa para salvar seu pato já está disponível em Acesso Antecipado no Steam. E se estiver a fim de jogar conosco e ajudar a moldar o futuro de Duck Paradox, será um prazer receber você em nosso grupo no Discord. Suas ideias e comentários não são só valiosos, são excepcionais!\n \n Até lá!",
+      "KOR": "당신의 오리를 구하는 모험의 전체 버전이 Steam 앞서 해보기로 출시되었습니다. 저희와 함께 날개를 펴고 패러덕스의 미래를 만들어갈 준비가 되셨다면, 저희 Discord에 참여해 오리 가족의 일원이 되어주세요. 여러분의 의견과 피드백은 소중하며 그 무엇보다 '오리'지널한 자산이 될 것입니다!\n\n 그럼 Dicord에서 만나요!",
+      "JAP": "あひるを救う冒険の完全版はSteamの早期アクセスで入手可能です。『あひるバース パラドックス』とともに羽ばたき、その未来を形作るお手伝いをしていただけるなら、Discordに参加し、あひるの仲間入りをしてください。いただくアイデアやご意見は金の卵ほど貴重です！\n\n お待ちしています！",
+      "CHS": "拯救您鸭子的完整冒险现已登陆 Steam 平台，并正处于抢先体验阶段。如果您愿意与我们并肩作战，并帮助我们进一步打磨《群鸭悖论》，我们非常欢迎您加入我们的 Discord 讨论组。一款优秀游戏的“蛋”生永远离不开玩家们的建议与反馈。\n\n 衷心期待您的到来！"
+    }
+  },
+  {
+    "id": 33,
+    "key": "GUI_DemoEndScreen_button",
+    "en": "Okey Duckey!",
+    "langs": {
+      "ENG": "Okey Duckey!",
+      "SPA": "¡Chachi patachi!",
+      "LAT": "¡De acuacdo!",
+      "FRE": "Ça roule ma poule",
+      "GER": "Alles Ente!",
+      "RUS": "Окей, уточка!",
+      "BRZ": "Certinho!",
+      "KOR": "알겠 오리!",
+      "JAP": "オーケーあひる！",
+      "CHS": "好的鸭！"
+    }
+  },
+  {
+    "id": 34,
+    "key": "GUI_Congrats_Unlocked",
+    "en": "CONGRATULATIONS! \nYOU HAVE UNLOCKED",
+    "langs": {
+      "ENG": "CONGRATULATIONS! \nYOU HAVE UNLOCKED",
+      "SPA": "¡ENHORABUENA!\n HAS DESBLOQUEADO EL",
+      "LAT": "¡FELICITACIONES!\n DESBLOQUEASTE EL",
+      "FRE": "FÉLICITATIONS !\n VOUS OBTENEZ CECI :",
+      "GER": "GLÜCKWUNSCH!\n JETZT FREIGESCHALTET:",
+      "RUS": "ПОЗДРАВЛЯЕМ! ВЫ ОТКРЫЛИ",
+      "BRZ": "PARABÉNS!\n VOCÊ DESBLOQUEOU",
+      "KOR": "축하합니다!\n 잠금 해제 완료:",
+      "JAP": "おめでとうございます！\n 次をアンロックしました",
+      "CHS": "恭喜！\n 你已解锁"
+    }
+  },
+  {
+    "id": 35,
+    "key": "GUI_DemoStartScreen_title",
+    "en": "This is a Demo!",
+    "langs": {
+      "ENG": "This is a Demo!",
+      "SPA": "¡Esto es una demo!",
+      "LAT": "¡Esto es una demo!",
+      "FRE": "Bienvenue dans la démo !",
+      "GER": "Dies ist eine Demo!",
+      "RUS": "Это демоверсия!",
+      "BRZ": "Essa é uma demo!",
+      "KOR": "데모입니다!",
+      "JAP": "これはデモ版です！",
+      "CHS": "这是本游戏的试玩版！"
+    }
+  },
+  {
+    "id": 36,
+    "key": "GUI_DemoStartScreen_description",
+    "en": "You've got 5 attempts to fix the timeline and get a glimpse of Duck Paradox. Enjoy!",
+    "langs": {
+      "ENG": "You've got 5 attempts to fix the timeline and get a glimpse of Duck Paradox. Enjoy!",
+      "SPA": "Tienes 5 intentos para arreglar la línea temporal y ver de qué va Pato-Paradoja. ¡Disfruta!",
+      "LAT": "Tienes 5 intentos para arreglar la línea del tiempo y ver de qué se trata Duck Paradox. ¡Que lo disfrutes!",
+      "FRE": "Vous disposez de 5 tentatives pour restaurer l'ordre temporel et découvrir un aperçu de notre jeu. Profitez-en bien !",
+      "GER": "Du hast 5 Versuche, um die Zeitlinie zu reparieren und einen Blick auf Enten-Paradox zu werfen. Viel Spaß!",
+      "RUS": "У вас есть 5 попыток, чтобы опробовать Duck Paradox и исправить временную линию. Удачи!",
+      "BRZ": "Você tem 5 tentativas para consertar a linha do tempo e ter um vislumbre de Duck Paradox. Divirta-se!",
+      "KOR": "타임라인을 수정하고 패러덕스를 엿볼 수 있는 기회가 5번 주어집니다. 즐겨보세요!",
+      "JAP": "時間軸を直し、『あひるバース パラドックス』を垣間見るチャンスはあと5回！エンジョイ！",
+      "CHS": "你有 5 次尝试修复时间线并体验《群鸭悖论》的机会。祝你玩得开心！"
+    }
+  },
+  {
+    "id": 37,
+    "key": "GUI_DemoStartScreen_button",
+    "en": "Quack!",
+    "langs": {
+      "ENG": "Quack!",
+      "SPA": "¡Cuac!",
+      "LAT": "¡Cuac!",
+      "FRE": "Coin coin",
+      "GER": "Quak!",
+      "RUS": "Кря!",
+      "BRZ": "Quá quá!",
+      "KOR": "꽥!",
+      "JAP": "ガーガー！",
+      "CHS": "嘎嘎！"
+    }
+  },
+  {
+    "id": 38,
+    "key": "GUI_DiscoDimensionNotInclude",
+    "en": "The Disco Dimension is not included in Demo",
+    "langs": {
+      "ENG": "The Disco Dimension is not included in Demo",
+      "SPA": "The Disco Dimension is not included in Demo",
+      "LAT": "The Disco Dimension is not included in Demo",
+      "FRE": "The Disco Dimension is not included in Demo",
+      "GER": "The Disco Dimension is not included in Demo",
+      "RUS": "The Disco Dimension is not included in Demo",
+      "BRZ": "The Disco Dimension is not included in Demo",
+      "KOR": "The Disco Dimension is not included in Demo",
+      "JAP": "The Disco Dimension is not included in Demo",
+      "CHS": "The Disco Dimension is not included in Demo"
+    }
+  },
+  {
+    "id": 39,
+    "key": "GUI_DuckwashDimensionNotInclude",
+    "en": "The Duckwash Dimension is not included in Demo",
+    "langs": {
+      "ENG": "The Duckwash Dimension is not included in Demo",
+      "SPA": "The Duckwash Dimension is not included in Demo",
+      "LAT": "The Duckwash Dimension is not included in Demo",
+      "FRE": "The Duckwash Dimension is not included in Demo",
+      "GER": "The Duckwash Dimension is not included in Demo",
+      "RUS": "The Duckwash Dimension is not included in Demo",
+      "BRZ": "The Duckwash Dimension is not included in Demo",
+      "KOR": "The Duckwash Dimension is not included in Demo",
+      "JAP": "The Duckwash Dimension is not included in Demo",
+      "CHS": "The Duckwash Dimension is not included in Demo"
+    }
+  },
+  {
+    "id": 40,
+    "key": "GUI_ThisIsADemo_description",
+    "en": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+    "langs": {
+      "ENG": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "SPA": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "LAT": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "FRE": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "GER": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "RUS": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "BRZ": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "KOR": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "JAP": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!",
+      "CHS": "Get ready, this experience is not just another day floating on the pond. The space-time continuum is shattered, reality is on the brink, you have lost your Duck, and there are flocks of corrupted ones that will chase you through infinity.\nDo you have what it takes to untangle the time-loop puzzle? Or will this game ruffle your feathers and send you flying home? Either way, this demo is just the beginning - the real chaos awaits in the full game!"
+    }
+  },
+  {
+    "id": 41,
+    "key": "GUI_Congrats_FinishingDemo",
+    "en": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+    "langs": {
+      "ENG": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "SPA": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "LAT": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "FRE": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "GER": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "RUS": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "BRZ": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "KOR": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "JAP": "Congratulations on finishing the demo - this boss was just about to kill you, anyway.",
+      "CHS": "Congratulations on finishing the demo - this boss was just about to kill you, anyway."
+    }
+  },
+  {
+    "id": 42,
+    "key": "GUI_FullDemo_title",
+    "en": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+    "langs": {
+      "ENG": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "SPA": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "LAT": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "FRE": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "GER": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "RUS": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "BRZ": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "KOR": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "JAP": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:",
+      "CHS": "If you thought that was tough, just wait until you see the additional worlds and bosses in the full game:"
+    }
+  },
+  {
+    "id": 43,
+    "key": "GUI_FullDemo_description",
+    "en": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+    "langs": {
+      "ENG": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "SPA": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "LAT": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "FRE": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "GER": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "RUS": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "BRZ": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "KOR": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "JAP": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!",
+      "CHS": "- 3 Dimensions\n- 3 Relentless Bosses\n- 50+ Levels of sheer madness\n- 10+ Enemy Ducks \n- 28 Infinitely Stackable Ducklings (Upgrades)\n- Unlockable Survival Mode\n- Unlockable Impossible Mode - only for the truly insane!"
+    }
+  },
+  {
+    "id": 44,
+    "key": "GUI_FullDemo_GoodLuck",
+    "en": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+    "langs": {
+      "ENG": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "SPA": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "LAT": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "FRE": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "GER": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "RUS": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "BRZ": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "KOR": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "JAP": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!",
+      "CHS": "Save Quark? Escape the time loop? Fix space-time? Good luck with that - your Duck needs you!"
+    }
+  },
+  {
+    "id": 45,
+    "key": "GMP_Energy",
+    "en": "ENERGY",
+    "langs": {
+      "ENG": "ENERGY",
+      "SPA": "ENERGÍA",
+      "LAT": "ENERGÍA",
+      "FRE": "ÉNERGIE",
+      "GER": "ENERGIE",
+      "RUS": "ЭНЕРГИЯ",
+      "BRZ": "ENERGIA",
+      "KOR": "에너지",
+      "JAP": "エネルギー",
+      "CHS": "能量"
+    }
+  },
+  {
+    "id": 46,
+    "key": "GMP_Level",
+    "en": "LEVEL",
+    "langs": {
+      "ENG": "LEVEL",
+      "SPA": "NIVEL",
+      "LAT": "NIVEL",
+      "FRE": "NIVEAU",
+      "GER": "LEVEL",
+      "RUS": "УР.",
+      "BRZ": "NÍVEL",
+      "KOR": "레벨",
+      "JAP": "レベル",
+      "CHS": "关卡"
+    }
+  },
+  {
+    "id": 47,
+    "key": "GMP_Loop",
+    "en": "LOOP",
+    "langs": {
+      "ENG": "LOOP",
+      "SPA": "LOOP",
+      "LAT": "LOOP",
+      "FRE": "LOOP",
+      "GER": "LOOP",
+      "RUS": "LOOP",
+      "BRZ": "LOOP",
+      "KOR": "LOOP",
+      "JAP": "LOOP",
+      "CHS": "LOOP"
+    }
+  },
+  {
+    "id": 48,
+    "key": "GMP_Quarck",
+    "en": "QUARK",
+    "langs": {
+      "ENG": "QUARK",
+      "SPA": "CUARK",
+      "LAT": "CUARC",
+      "FRE": "QUARK",
+      "GER": "QUARK",
+      "RUS": "КВАРК",
+      "BRZ": "QUARK",
+      "KOR": "꽥꽥이",
+      "JAP": "ガーガー",
+      "CHS": "呱克"
+    }
+  },
+  {
+    "id": 49,
+    "key": "GMP_BringQuarck",
+    "en": "BRING QUARK BACK!",
+    "langs": {
+      "ENG": "BRING QUARK BACK!",
+      "SPA": "¡SALVA A CUARK!",
+      "LAT": "¡SALVA A CUARC!",
+      "FRE": "RETROUVEZ QUARK !",
+      "GER": "BRINGE QUARK ZURÜCK!",
+      "RUS": "ВЕРНИТЕ КВАРКА!",
+      "BRZ": "RESGATE O QUARK!",
+      "KOR": "꽥꽥이를 되찾으세요!",
+      "JAP": "ガーガーを連れ戻そう！",
+      "CHS": "把呱克带回来！"
+    }
+  },
+  {
+    "id": 50,
+    "key": "GMP_TakeQuarck",
+    "en": "TAKE QUARK TO THE TIME MACHINE",
+    "langs": {
+      "ENG": "TAKE QUARK TO THE TIME MACHINE",
+      "SPA": "LLEVA A CUARK HASTA LA MÁQUINA DEL TIEMPO",
+      "LAT": "LLEVA A CUARC A LA MÁQUINA DEL TIEMPO",
+      "FRE": "CONDUISEZ QUARK À LA MACHINE TEMPORELLE",
+      "GER": "BRINGE QUARK ZUR ZEITMASCHINE",
+      "RUS": "ОТНЕСИТЕ КВАРКА К МАШИНЕ ВРЕМЕНИ",
+      "BRZ": "LEVE O QUARK PARA A MÁQUINA DO TEMPO",
+      "KOR": "타임머신에 꽥꽥이를 태우세요",
+      "JAP": "ガーガーをタイムマシンに連れていこう",
+      "CHS": "把呱克带到时光机"
+    }
+  },
+  {
+    "id": 51,
+    "key": "GMP_PickUpgrade",
+    "en": "PICK ONE",
+    "langs": {
+      "ENG": "PICK ONE",
+      "SPA": "ESCOGE",
+      "LAT": "ELIGE UNA",
+      "FRE": "CHOISISSEZ",
+      "GER": "WÄHLE EINS",
+      "RUS": "ВЫБЕРИТЕ",
+      "BRZ": "ESCOLHA UM",
+      "KOR": "하나 고르기",
+      "JAP": "どちらか選択",
+      "CHS": "选择一项"
+    }
+  },
+  {
+    "id": 52,
+    "key": "GMP_Ready",
+    "en": "READY",
+    "langs": {
+      "ENG": "READY",
+      "SPA": "LISTO",
+      "LAT": "LISTO",
+      "FRE": "PRÊTE",
+      "GER": "BEREIT",
+      "RUS": "ГОТОВО",
+      "BRZ": "PRONTO",
+      "KOR": "준비 완료",
+      "JAP": "準備OK？",
+      "CHS": "准备"
+    }
+  },
+  {
+    "id": 53,
+    "key": "GMP_RiftSlasher",
+    "en": "Rift Slasher",
+    "langs": {
+      "ENG": "Rift Slasher",
+      "SPA": "Rajagrietas",
+      "LAT": "Agrietador",
+      "FRE": "Taille-faille",
+      "GER": "Schlitzerbrecher",
+      "RUS": "Разломоруб",
+      "BRZ": "Corta-fendas",
+      "KOR": "차원 절단기",
+      "JAP": "リフトスラッシャー",
+      "CHS": "裂隙切割者"
+    }
+  },
+  {
+    "id": 54,
+    "key": "GMP_MiniDiscoball",
+    "en": "Mini Discoball",
+    "langs": {
+      "ENG": "Mini Discoball",
+      "SPA": "Minibola de discoteca",
+      "LAT": "Minibola de discoteca",
+      "FRE": "Boule disco miniature",
+      "GER": "Mini-Discokugel",
+      "RUS": "Мини-диско-шар",
+      "BRZ": "Minidisco",
+      "KOR": "미니 디스코볼",
+      "JAP": "ミニディスコボール",
+      "CHS": "迷你灯球"
+    }
+  },
+  {
+    "id": 55,
+    "key": "GMP_PocketDuckinator",
+    "en": "Pocket Duckinator",
+    "langs": {
+      "ENG": "Pocket Duckinator",
+      "SPA": "Patotransformador de bolsillo",
+      "LAT": "Patificador de bolsillo",
+      "FRE": "Cancaneur de poche",
+      "GER": "Taschenentisierer",
+      "RUS": "Карманный утинатор",
+      "BRZ": "Patinho de Bolso",
+      "KOR": "포켓 오리 생성기",
+      "JAP": "ポケットあひるネーター",
+      "CHS": "袖珍鸭霸"
+    }
+  },
+  {
+    "id": 56,
+    "key": "GMP_ItemParts",
+    "en": "Item Parts",
+    "langs": {
+      "ENG": "Item Parts",
+      "SPA": "Partes de objetos",
+      "LAT": "Piezas de objetos",
+      "FRE": "Composants",
+      "GER": "Teile",
+      "RUS": "Запчасти",
+      "BRZ": "Peças de item",
+      "KOR": "아이템 부품",
+      "JAP": "アイテム部品",
+      "CHS": "物品部件"
+    }
+  },
+  {
+    "id": 57,
+    "key": "GMP_KronoShard",
+    "en": "Krono Shard",
+    "langs": {
+      "ENG": "Krono Shard",
+      "SPA": "Esquirla krono",
+      "LAT": "Fragmento de krono",
+      "FRE": "Éclat krono",
+      "GER": "Krono-Splitter",
+      "RUS": "Кроноосколок",
+      "BRZ": "Lasca de Krono",
+      "KOR": "크로노 파편",
+      "JAP": "クロノのかけら",
+      "CHS": "时空碎片"
+    }
+  },
+  {
+    "id": 58,
+    "key": "GMP_DiscoShard",
+    "en": "Disco Shard",
+    "langs": {
+      "ENG": "Disco Shard",
+      "SPA": "Esquirla disco",
+      "LAT": "Fragmento de Discoteca",
+      "FRE": "Éclat disco",
+      "GER": "Disco-Splitter",
+      "RUS": "Дискоосколок",
+      "BRZ": "Lasca de Discoteca",
+      "KOR": "디스코 파편",
+      "JAP": "ディスコのかけら",
+      "CHS": "迪斯科碎片"
+    }
+  },
+  {
+    "id": 59,
+    "key": "GMP_DuckwashPart",
+    "en": "Duckwash Part",
+    "langs": {
+      "ENG": "Duckwash Part",
+      "SPA": "Trozo de limpatieza",
+      "LAT": "Pieza de Lavapato",
+      "FRE": "Pièce canard'o",
+      "GER": "Duckwash-Teil",
+      "RUS": "Часть уткомойки",
+      "BRZ": "Peça do Patoveiro",
+      "KOR": "덕워시 부품",
+      "JAP": "あひるウォッシュ部品",
+      "CHS": "洗鸭部件"
+    }
+  },
+  {
+    "id": 60,
+    "key": "GMP_KronoEgg",
+    "en": "Krono Egg",
+    "langs": {
+      "ENG": "Krono Egg",
+      "SPA": "Huevo krono",
+      "LAT": "Huevo de krono",
+      "FRE": "Œuf krono",
+      "GER": "Krono-Ei",
+      "RUS": "Кронояйцо",
+      "BRZ": "Ovo Krono",
+      "KOR": "크로노 알",
+      "JAP": "クロノ卵",
+      "CHS": "时空蛋"
+    }
+  },
+  {
+    "id": 61,
+    "key": "GMP_DiscoEgg",
+    "en": "Disco Egg",
+    "langs": {
+      "ENG": "Disco Egg",
+      "SPA": "Huevo disco",
+      "LAT": "Huevo de Discoteca",
+      "FRE": "Œuf disco",
+      "GER": "Disco-Ei",
+      "RUS": "Дискояйцо",
+      "BRZ": "Ovo da Discoteca",
+      "KOR": "디스코 알",
+      "JAP": "ディスコ卵",
+      "CHS": "迪斯科蛋"
+    }
+  },
+  {
+    "id": 62,
+    "key": "GMP_DuckwashEgg",
+    "en": "Duckwash Egg",
+    "langs": {
+      "ENG": "Duckwash Egg",
+      "SPA": "Huevo de limpatieza",
+      "LAT": "Huevo de Lavapato",
+      "FRE": "Œuf canard'o",
+      "GER": "Duckwash-Ei",
+      "RUS": "Яйцо уткомойки",
+      "BRZ": "Ovo do Patoveiro",
+      "KOR": "덕워시 알",
+      "JAP": "あひるウォッシュ卵",
+      "CHS": "洗鸭蛋"
+    }
+  },
+  {
+    "id": 63,
+    "key": "HUB_Start",
+    "en": "START",
+    "langs": {
+      "ENG": "START",
+      "SPA": "EMPEZAR",
+      "LAT": "EMPEZAR",
+      "FRE": "COMMENCER",
+      "GER": "STARTEN",
+      "RUS": "СТАРТ",
+      "BRZ": "INICIAR",
+      "KOR": "시작",
+      "JAP": "START",
+      "CHS": "开始"
+    }
+  },
+  {
+    "id": 64,
+    "key": "HUB_HighestLevel",
+    "en": "HIGHEST LEVEL",
+    "langs": {
+      "ENG": "HIGHEST LEVEL",
+      "SPA": "MAYOR NIVEL",
+      "LAT": "NIVEL MÁS ALTO",
+      "FRE": "MEILLEUR NIVEAU",
+      "GER": "HÖCHSTER LEVEL",
+      "RUS": "ВЫСШИЙ УРОВЕНЬ",
+      "BRZ": "NÍVEL MAIS ALTO",
+      "KOR": "최고 레벨",
+      "JAP": "最高レベル",
+      "CHS": "最高等级"
+    }
+  },
+  {
+    "id": 65,
+    "key": "HUB_Attemps",
+    "en": "ATTEMPTS",
+    "langs": {
+      "ENG": "ATTEMPTS",
+      "SPA": "INTENTOS",
+      "LAT": "INTENTOS",
+      "FRE": "TENTATIVES",
+      "GER": "VERSUCHE",
+      "RUS": "ПОПЫТОК",
+      "BRZ": "TENTATIVAS",
+      "KOR": "시도 횟수",
+      "JAP": "挑戦回数",
+      "CHS": "尝试次数"
+    }
+  },
+  {
+    "id": 66,
+    "key": "HUB_RunsToUnlock_01",
+    "en": "KILL {0} BOSSES TO UNLOCK",
+    "langs": {
+      "ENG": "KILL {0} BOSSES TO UNLOCK",
+      "SPA": "MATA A {0} JEFES PARA DESBLOQUEARLO",
+      "LAT": "MATA A {0} JEFES PARA DESBLOQUEARLO",
+      "FRE": "ÉLIMINEZ {0} BOSS",
+      "GER": "TÖTE {0} BOSSE, UM DIES FREIZUSCHALTEN",
+      "RUS": "ЧТОБЫ ОТКРЫТЬ, ПОБЕДИТЕ БОССОВ:",
+      "BRZ": "ELIMINE {0} CHEFES PARA DESBLOQUEAR",
+      "KOR": "보스를 {0}회 처치하여 잠금 해제",
+      "JAP": "{0}体のボスを 倒して アンロック",
+      "CHS": "击杀 {0} 首领以解锁"
+    }
+  },
+  {
+    "id": 67,
+    "key": "HUB_Survival",
+    "en": "SURVIVAL MODE",
+    "langs": {
+      "ENG": "SURVIVAL MODE",
+      "SPA": "MODO SUPERVIVENCIA",
+      "LAT": "MODO SUPERVIVENCIA",
+      "FRE": "MODE SURVIE",
+      "GER": "ÜBERLEBENSMODUS",
+      "RUS": "РЕЖИМ ВЫЖИВАНИЯ",
+      "BRZ": "MODO SOBREVIVÊNCIA",
+      "KOR": "생존 모드",
+      "JAP": "サバイバルモード",
+      "CHS": "生存模式"
+    }
+  },
+  {
+    "id": 68,
+    "key": "HUB_SurvivalDemo",
+    "en": "Play the full game to unlock Survival Mode",
+    "langs": {
+      "ENG": "Play the full game to unlock Survival Mode",
+      "SPA": "Modo Supervivencia solo disponible en el juego completo",
+      "LAT": "Juega al juego completo para desbloquear el modo Supervivencia.",
+      "FRE": "Procurez-vous le jeu complet pour tester le mode survie.",
+      "GER": "Spiele das ganze Spiel, um den Überlebensmodus freizuschalten.",
+      "RUS": "Режим выживания есть только в полной версии",
+      "BRZ": "Jogue o jogo completo para desbloquear o modo Sobrevivência",
+      "KOR": "전체 게임을 플레이하여 생존 모드를 잠금 해제하세요",
+      "JAP": "完全版のゲームをプレイしてサバイバルモードをアンロック",
+      "CHS": "游玩完整版以解锁生存模式"
+    }
+  },
+  {
+    "id": 69,
+    "key": "HUB_Lab",
+    "en": "LAB",
+    "langs": {
+      "ENG": "LAB",
+      "SPA": "LABORATORIO",
+      "LAT": "LABORATORIO",
+      "FRE": "LABO",
+      "GER": "LABOR",
+      "RUS": "ЛАБОРАТОРИЯ",
+      "BRZ": "LABORATÓRIO",
+      "KOR": "실험실",
+      "JAP": "ラボ",
+      "CHS": "实验室"
+    }
+  },
+  {
+    "id": 70,
+    "key": "HUB_LabDemo",
+    "en": "Play the full game to unlock Lab Sandbox",
+    "langs": {
+      "ENG": "Play the full game to unlock Lab Sandbox",
+      "SPA": "Sandbox del lab. solo disponible en el juego completo",
+      "LAT": "Juega al juego completo para desbloquear el sandbox Laboratorio.",
+      "FRE": "Procurez-vous le jeu complet pour tester le bac à sable.",
+      "GER": "Spiele das ganze Spiel, um das Labor freizuschalten.",
+      "RUS": "Лаборатория-песочница есть только в полной версии",
+      "BRZ": "Termine o jogo para desbloquear o Sandbox do Laboratório",
+      "KOR": "전체 게임을 플레이하여 실험실 샌드박스를 잠금 해제하세요",
+      "JAP": "完全版のゲームをプレイしてラボサンドボックスをアンロック",
+      "CHS": "游玩完整版以解锁实验室沙盒"
+    }
+  },
+  {
+    "id": 71,
+    "key": "HUB_Impossible",
+    "en": "IMPOSSIBLE MODE",
+    "langs": {
+      "ENG": "IMPOSSIBLE MODE",
+      "SPA": "MODO IMPOSIBLE",
+      "LAT": "MODO IMPOSIBLE",
+      "FRE": "MODE IMPOSSIBLE",
+      "GER": "UNMÖGLICHER MODUS",
+      "RUS": "НЕВОЗМОЖНЫЙ РЕЖИМ",
+      "BRZ": "MODO IMPOSSÍVEL",
+      "KOR": "극한 모드",
+      "JAP": "不可能モード",
+      "CHS": "鸭力山大模式"
+    }
+  },
+  {
+    "id": 72,
+    "key": "HUB_Impossible_Description",
+    "en": "DEFEAT THE FINAL BOSS TO UNLOCK",
+    "langs": {
+      "ENG": "DEFEAT THE FINAL BOSS TO UNLOCK",
+      "SPA": "DERROTA AL JEFE FINAL PARA DESBLOQUEARLO",
+      "LAT": "DERROTA AL JEFE FINAL PARA DESBLOQUEARLO",
+      "FRE": "ÉLIMINEZ LE BOSS FINAL",
+      "GER": "VERFÜGBAR, WENN DU DEN FINALEN BOSS BESIEGST",
+      "RUS": "ЧТОБЫ ОТКРЫТЬ, ПОБЕДИТЕ ГЛАВНОГО БОССА",
+      "BRZ": "DESBLOQUEIE APÓS O CHEFÃO FINAL",
+      "KOR": "최종 보스를 물리치고 잠금 해제하세요",
+      "JAP": "ラスボスを倒してアンロック",
+      "CHS": "击败最终首领以解锁"
+    }
+  },
+  {
+    "id": 73,
+    "key": "STS_RunDeaths",
+    "en": "DEATHS",
+    "langs": {
+      "ENG": "DEATHS",
+      "SPA": "MUERTES",
+      "LAT": "MUERTES",
+      "FRE": "MORTS",
+      "GER": "TODE",
+      "RUS": "СМЕРТИ",
+      "BRZ": "MORTES",
+      "KOR": "사망",
+      "JAP": "デス数",
+      "CHS": "死亡"
+    }
+  },
+  {
+    "id": 74,
+    "key": "STS_GlobalDeaths",
+    "en": "TOTAL DEATHS",
+    "langs": {
+      "ENG": "TOTAL DEATHS",
+      "SPA": "MUERTES TOTALES",
+      "LAT": "MUERTES TOTALES",
+      "FRE": "MORTS (TOTAL)",
+      "GER": "TODE INSGESAMT",
+      "RUS": "ВСЕГО СМЕРТЕЙ",
+      "BRZ": "TOTAL DE MORTES",
+      "KOR": "총 사망 횟수",
+      "JAP": "合計デス数",
+      "CHS": "死亡总数"
+    }
+  },
+  {
+    "id": 75,
+    "key": "STS_GlobalKills",
+    "en": "TOTAL KILLS",
+    "langs": {
+      "ENG": "TOTAL KILLS",
+      "SPA": "BAJAS TOTALES",
+      "LAT": "ASESINATOS TOTALES",
+      "FRE": "ÉLIMINATIONS (TOTAL)",
+      "GER": "KILLS INSGESAMT",
+      "RUS": "ВСЕГО УБИЙСТВ",
+      "BRZ": "TOTAL DE ABATES",
+      "KOR": "총 처치 횟수",
+      "JAP": "合計キル数",
+      "CHS": "击杀总数"
+    }
+  },
+  {
+    "id": 76,
+    "key": "STS_GlobalDucks",
+    "en": "TOTAL DUCKS SAVED",
+    "langs": {
+      "ENG": "TOTAL DUCKS SAVED",
+      "SPA": "PATOS SALVADOS TOTALES",
+      "LAT": "PATOS SALVADOS TOTALES",
+      "FRE": "CANARDS SAUVÉS (TOTAL)",
+      "GER": "ENTEN INSGESAMT GERETTET",
+      "RUS": "ВСЕГО СПАСЁННЫХ УТОК",
+      "BRZ": "TOTAL DE PATOS SALVOS",
+      "KOR": "총 구출 오리",
+      "JAP": "救ったあひるの合計数",
+      "CHS": "拯救鸭子总数"
+    }
+  },
+  {
+    "id": 77,
+    "key": "STS_GlobalKronits",
+    "en": "TOTAL KRONITS",
+    "langs": {
+      "ENG": "TOTAL KRONITS",
+      "SPA": "KRONITOS TOTALES",
+      "LAT": "KRONITOS TOTALES",
+      "FRE": "KRONOKRISTOS (TOTAL)",
+      "GER": "KRONITS INSGESAMT",
+      "RUS": "ВСЕГО КРОНИТОВ",
+      "BRZ": "TOTAL DE KRONACOS",
+      "KOR": "총 누적 크로닛",
+      "JAP": "合計クロニット数",
+      "CHS": "时间水晶总数"
+    }
+  },
+  {
+    "id": 78,
+    "key": "STS_GlobalBullets",
+    "en": "TOTAL BULLETS",
+    "langs": {
+      "ENG": "TOTAL BULLETS",
+      "SPA": "BALAS TOTALES",
+      "LAT": "BALAS TOTALES",
+      "FRE": "BALLES (TOTAL)",
+      "GER": "KUGELN INSGESAMT",
+      "RUS": "ВСЕГО ПУЛЬ",
+      "BRZ": "TOTAL DE PROJÉTEIS",
+      "KOR": "총 시도 총알",
+      "JAP": "合計銃弾数",
+      "CHS": "子弹总数"
+    }
+  },
+  {
+    "id": 79,
+    "key": "STS_GlobalRuns",
+    "en": "TOTAL ATTEMPTS",
+    "langs": {
+      "ENG": "TOTAL ATTEMPTS",
+      "SPA": "INTENTOS TOTALES",
+      "LAT": "INTENTOS TOTALES",
+      "FRE": "TENTATIVES (TOTAL)",
+      "GER": "VERSUCHE INSGESAMT",
+      "RUS": "ВСЕГО ПОПЫТОК",
+      "BRZ": "TOTAL DE TENTATIVAS",
+      "KOR": "총 시도 횟수",
+      "JAP": "合計挑戦回数",
+      "CHS": "尝试总数"
+    }
+  },
+  {
+    "id": 80,
+    "key": "STS_RunLevel",
+    "en": "LEVEL REACHED",
+    "langs": {
+      "ENG": "LEVEL REACHED",
+      "SPA": "NIVEL ALCANZADO",
+      "LAT": "NIVEL ALCANZADO",
+      "FRE": "NIVEAU ATTEINT",
+      "GER": "ERREICHTER LEVEL",
+      "RUS": "ДОСТИГНУТ УРОВЕНЬ",
+      "BRZ": "NÍVEL ALCANÇADO",
+      "KOR": "도달한 레벨",
+      "JAP": "到達レベル",
+      "CHS": "最终关卡"
+    }
+  },
+  {
+    "id": 81,
+    "key": "STS_GlobalLevel",
+    "en": "HIGHEST LEVEL",
+    "langs": {
+      "ENG": "HIGHEST LEVEL",
+      "SPA": "MAYOR NIVEL",
+      "LAT": "NIVEL MÁS ALTO",
+      "FRE": "MEILLEUR NIVEAU",
+      "GER": "HÖCHSTER LEVEL",
+      "RUS": "ВЫСШИЙ УРОВЕНЬ",
+      "BRZ": "NÍVEL MAIS ALTO",
+      "KOR": "최고 레벨",
+      "JAP": "最高レベル",
+      "CHS": "最终关卡"
+    }
+  },
+  {
+    "id": 82,
+    "key": "STS_RunBullets",
+    "en": "BULLETS SHOT",
+    "langs": {
+      "ENG": "BULLETS SHOT",
+      "SPA": "BALAS DISPARADAS",
+      "LAT": "BALAS DISPARADAS",
+      "FRE": "BALLES TIRÉES",
+      "GER": "KUGELN VERSCHOSSEN",
+      "RUS": "ВЫПУЩЕНО ПУЛЬ",
+      "BRZ": "DISPAROS FEITOS",
+      "KOR": "총알 발사",
+      "JAP": "撃った銃弾数",
+      "CHS": "发射子弹数量"
+    }
+  },
+  {
+    "id": 83,
+    "key": "STS_RunKills",
+    "en": "KILLS",
+    "langs": {
+      "ENG": "KILLS",
+      "SPA": "BAJAS",
+      "LAT": "ASESINATOS",
+      "FRE": "ÉLIMINATIONS",
+      "GER": "KILLS",
+      "RUS": "УБИЙСТВ",
+      "BRZ": "ABATES",
+      "KOR": "처치",
+      "JAP": "キル数",
+      "CHS": "击杀数量"
+    }
+  },
+  {
+    "id": 84,
+    "key": "STS_RunKronits",
+    "en": "KRONITS COLLECTED",
+    "langs": {
+      "ENG": "KRONITS COLLECTED",
+      "SPA": "KRONITOS CONSEGUIDOS",
+      "LAT": "KRONITOS OBTENIDOS",
+      "FRE": "KRONOKRISTOS OBTENUS",
+      "GER": "KRONITS GESAMMELT",
+      "RUS": "СОБРАНО КРОНИТОВ",
+      "BRZ": "KRONACOS COLETADOS",
+      "KOR": "수집한 크로닛",
+      "JAP": "集めたクロニット数",
+      "CHS": "收集时间水晶数量"
+    }
+  },
+  {
+    "id": 85,
+    "key": "STS_RunDucks",
+    "en": "DUCKS SAVED",
+    "langs": {
+      "ENG": "DUCKS SAVED",
+      "SPA": "PATOS SALVADOS",
+      "LAT": "PATOS SALVADOS",
+      "FRE": "CANARDS SAUVÉS",
+      "GER": "ENTEN GERETTET",
+      "RUS": "СПАСЕНО УТОК",
+      "BRZ": "PATOS SALVOS",
+      "KOR": "구출 오리",
+      "JAP": "救ったあひるの数",
+      "CHS": "拯救鸭子数量"
+    }
+  },
+  {
+    "id": 86,
+    "key": "STS_GlobalBosses",
+    "en": "BOSSES SLAIN",
+    "langs": {
+      "ENG": "BOSSES SLAIN",
+      "SPA": "JEFES DERROTADOS",
+      "LAT": "JEFES DERROTADOS",
+      "FRE": "BOSS ÉLIMINÉS",
+      "GER": "BOSSE BESIEGT",
+      "RUS": "УБИТО БОССОВ",
+      "BRZ": "CHEFES ABATIDOS",
+      "KOR": "처치한 보스",
+      "JAP": "倒したボス数",
+      "CHS": "击杀首领数量"
+    }
+  },
+  {
+    "id": 87,
+    "key": "STS_GlobalShooting",
+    "en": "HIGHSCORE",
+    "langs": {
+      "ENG": "HIGHSCORE",
+      "SPA": "RÉCORD",
+      "LAT": "RÉCORD",
+      "FRE": "MEILLEUR SCORE",
+      "GER": "REKORD",
+      "RUS": "РЕКОРДНЫЙ СЧЁТ",
+      "BRZ": "MAIOR PONT.",
+      "KOR": "최고 점수",
+      "JAP": "ハイスコア",
+      "CHS": "最高分数"
+    }
+  },
+  {
+    "id": 88,
+    "key": "STS_DemoAttempts",
+    "en": "DEMO ATTEMPTS",
+    "langs": {
+      "ENG": "DEMO ATTEMPTS",
+      "SPA": "INTENTOS EN LA DEMO",
+      "LAT": "INTENTOS EN LA DEMO",
+      "FRE": "TENTATIVES DE DÉMO",
+      "GER": "DEMO-VERSUCHE",
+      "RUS": "ПОПЫТОК В ДЕМО",
+      "BRZ": "TENTATIVAS NA DEMO",
+      "KOR": "데모 시도 횟수",
+      "JAP": "デモの挑戦回数",
+      "CHS": "试玩版尝试次数"
+    }
+  },
+  {
+    "id": 89,
+    "key": "STS_DemoFirstTime",
+    "en": "DEMO FIRST TIME",
+    "langs": {
+      "ENG": "DEMO FIRST TIME",
+      "SPA": "PRIMERA VEZ EN LA DEMO",
+      "LAT": "PRIMERA VEZ EN LA DEMO",
+      "FRE": "PREMIER ESSAI DE DÉMO",
+      "GER": "DEMO – ERSTES MAL",
+      "RUS": "ДЕМО: ПЕРВЫЙ ЗАПУСК",
+      "BRZ": "PRIMEIRA VEZ NA DEMO",
+      "KOR": "처음으로 데모",
+      "JAP": "デモ初回",
+      "CHS": "试玩版首次挑战"
+    }
+  },
+  {
+    "id": 90,
+    "key": "STS_GlobalImpossibleLevel",
+    "en": "HIGHEST LEVEL",
+    "langs": {
+      "ENG": "HIGHEST LEVEL",
+      "SPA": "MAYOR NIVEL",
+      "LAT": "NIVEL MÁS ALTO",
+      "FRE": "MEILLEUR NIVEAU",
+      "GER": "HÖCHSTER LEVEL",
+      "RUS": "ВЫСШИЙ УРОВЕНЬ",
+      "BRZ": "NÍVEL MAIS ALTO",
+      "KOR": "최고 레벨",
+      "JAP": "最高レベル",
+      "CHS": "最高等级"
+    }
+  },
+  {
+    "id": 91,
+    "key": "STS_GlobalImpossibleRuns",
+    "en": "TOTAL ATTEMPTS",
+    "langs": {
+      "ENG": "TOTAL ATTEMPTS",
+      "SPA": "INTENTOS TOTALES",
+      "LAT": "INTENTOS TOTALES",
+      "FRE": "TENTATIVES (TOTAL)",
+      "GER": "VERSUCHE INSGESAMT",
+      "RUS": "ВСЕГО ПОПЫТОК",
+      "BRZ": "TOTAL DE TENTATIVAS",
+      "KOR": "총 시도 횟수",
+      "JAP": "合計挑戦回数",
+      "CHS": "尝试总数"
+    }
+  },
+  {
+    "id": 92,
+    "key": "STG_Audio",
+    "en": "AUDIO",
+    "langs": {
+      "ENG": "AUDIO",
+      "SPA": "SONIDO",
+      "LAT": "SONIDO",
+      "FRE": "AUDIO",
+      "GER": "AUDIO",
+      "RUS": "ЗВУК",
+      "BRZ": "ÁUDIO",
+      "KOR": "오디오",
+      "JAP": "サウンド",
+      "CHS": "音频"
+    }
+  },
+  {
+    "id": 93,
+    "key": "STG_Music",
+    "en": "Music",
+    "langs": {
+      "ENG": "Music",
+      "SPA": "Música",
+      "LAT": "Música",
+      "FRE": "Musique",
+      "GER": "Musik",
+      "RUS": "Музыка",
+      "BRZ": "Música",
+      "KOR": "음악",
+      "JAP": "音楽",
+      "CHS": "音乐"
+    }
+  },
+  {
+    "id": 94,
+    "key": "STG_SFX",
+    "en": "Sound Effects",
+    "langs": {
+      "ENG": "Sound Effects",
+      "SPA": "Efectos de sonido",
+      "LAT": "Efectos de sonido",
+      "FRE": "Effets sonores",
+      "GER": "Soundeffekte",
+      "RUS": "Звуки",
+      "BRZ": "Efeitos sonoros",
+      "KOR": "사운드 효과",
+      "JAP": "効果音",
+      "CHS": "音效"
+    }
+  },
+  {
+    "id": 95,
+    "key": "STG_Graphics",
+    "en": "GRAPHICS",
+    "langs": {
+      "ENG": "GRAPHICS",
+      "SPA": "GRÁFICOS",
+      "LAT": "GRÁFICOS",
+      "FRE": "GRAPHISMES",
+      "GER": "GRAFIK",
+      "RUS": "ГРАФИКА",
+      "BRZ": "GRÁFICOS",
+      "KOR": "그래픽",
+      "JAP": "グラフィック",
+      "CHS": "图像"
+    }
+  },
+  {
+    "id": 96,
+    "key": "STG_Fullscreen",
+    "en": "Full Screen",
+    "langs": {
+      "ENG": "Full Screen",
+      "SPA": "Pantalla completa",
+      "LAT": "Pantalla completa",
+      "FRE": "Plein écran",
+      "GER": "Vollbild",
+      "RUS": "Полный экран",
+      "BRZ": "Tela cheia",
+      "KOR": "전체 화면",
+      "JAP": "フルスクリーン",
+      "CHS": "全屏"
+    }
+  },
+  {
+    "id": 97,
+    "key": "STG_On",
+    "en": "ON",
+    "langs": {
+      "ENG": "ON",
+      "SPA": "SÍ",
+      "LAT": "SÍ",
+      "FRE": "ON",
+      "GER": "AN",
+      "RUS": "ВКЛ",
+      "BRZ": "LIG.",
+      "KOR": "켬",
+      "JAP": "オン",
+      "CHS": "开启"
+    }
+  },
+  {
+    "id": 98,
+    "key": "STG_Off",
+    "en": "OFF",
+    "langs": {
+      "ENG": "OFF",
+      "SPA": "NO",
+      "LAT": "NO",
+      "FRE": "OFF",
+      "GER": "AUS",
+      "RUS": "ВЫКЛ",
+      "BRZ": "DESLIG.",
+      "KOR": "끔",
+      "JAP": "オフ",
+      "CHS": "关闭"
+    }
+  },
+  {
+    "id": 99,
+    "key": "STG_Language",
+    "en": "LANGUAGE",
+    "langs": {
+      "ENG": "LANGUAGE",
+      "SPA": "IDIOMA",
+      "LAT": "IDIOMA",
+      "FRE": "LANGUE",
+      "GER": "SPRACHE",
+      "RUS": "ЯЗЫК",
+      "BRZ": "IDIOMA",
+      "KOR": "언어",
+      "JAP": "言語",
+      "CHS": "语言"
+    }
+  },
+  {
+    "id": 100,
+    "key": "STG_Current",
+    "en": "Selected",
+    "langs": {
+      "ENG": "Selected",
+      "SPA": "Seleccionado",
+      "LAT": "Seleccionado",
+      "FRE": "Sélectionnée",
+      "GER": "Gewählt",
+      "RUS": "Выбрано",
+      "BRZ": "Selecionado",
+      "KOR": "선택됨",
+      "JAP": "選択済み",
+      "CHS": "已选择"
+    }
+  },
+  {
+    "id": 101,
+    "key": "STG_ResetUserData",
+    "en": "RESET USER DATA",
+    "langs": {
+      "ENG": "RESET USER DATA",
+      "SPA": "Borrar datos",
+      "LAT": "Borrar datos",
+      "FRE": "Réinitialiser",
+      "GER": "NUTZERDATEN-RESET",
+      "RUS": "СБРОС ДАННЫХ",
+      "BRZ": "Red. dados de usuário",
+      "KOR": "유저 데이터 초기화",
+      "JAP": "ユーザーデータリセット",
+      "CHS": "重置用户数据"
+    }
+  },
+  {
+    "id": 102,
+    "key": "STG_Credits",
+    "en": "CREDITS",
+    "langs": {
+      "ENG": "CREDITS",
+      "SPA": "CRÉDITOS",
+      "LAT": "CRÉDITOS",
+      "FRE": "CRÉDITS",
+      "GER": "MITWIRKENDE",
+      "RUS": "АВТОРЫ",
+      "BRZ": "CRÉDITOS",
+      "KOR": "크레딧",
+      "JAP": "クレジット",
+      "CHS": "制作人员"
+    }
+  },
+  {
+    "id": 103,
+    "key": "STG_Legal",
+    "en": "LEGAL",
+    "langs": {
+      "ENG": "LEGAL",
+      "SPA": "LEGAL",
+      "LAT": "LEGAL",
+      "FRE": "DOCUMENTATION",
+      "GER": "RECHTLICHES",
+      "RUS": "ЮРИСТАМ",
+      "BRZ": "JURÍDICO",
+      "KOR": "법적 정보",
+      "JAP": "法的情報",
+      "CHS": "法律声明"
+    }
+  },
+  {
+    "id": 104,
+    "key": "STG_Back",
+    "en": "BACK",
+    "langs": {
+      "ENG": "BACK",
+      "SPA": "ATRÁS",
+      "LAT": "VOLVER",
+      "FRE": "RETOUR",
+      "GER": "ZURÜCK",
+      "RUS": "НАЗАД",
+      "BRZ": "VOLTAR",
+      "KOR": "뒤로",
+      "JAP": "戻る",
+      "CHS": "返回"
+    }
+  },
+  {
+    "id": 105,
+    "key": "STG_ConfirmQuestion",
+    "en": "ARE YOU SURE?",
+    "langs": {
+      "ENG": "ARE YOU SURE?",
+      "SPA": "¿SEGURO?",
+      "LAT": "¿CONFIRMAS?",
+      "FRE": "VOULEZ-VOUS POURSUIVRE ?",
+      "GER": "BIST DU SICHER?",
+      "RUS": "ПРОДОЛЖИТЬ?",
+      "BRZ": "TEM CERTEZA?",
+      "KOR": "진행하시겠습니까?",
+      "JAP": "よろしいですか？",
+      "CHS": "是否确定？"
+    }
+  },
+  {
+    "id": 106,
+    "key": "STG_ConfirmContext",
+    "en": "This action will delete your current progress.",
+    "langs": {
+      "ENG": "This action will delete your current progress.",
+      "SPA": "Esta acción eliminará tu progreso actual.",
+      "LAT": "Esta acción eliminará tu progreso actual.",
+      "FRE": "Cela effacera votre progression.",
+      "GER": "Du verlierst deinen aktuellen Fortschritt.",
+      "RUS": "СБРОСИТЬ?",
+      "BRZ": "Essa ação excluirá seu progresso atual.",
+      "KOR": "이 작업을 수행하면 현재 진행도가 삭제됩니다.",
+      "JAP": "現在の進行状況は削除されます。",
+      "CHS": "此操作将删除当前进度。"
+    }
+  },
+  {
+    "id": 107,
+    "key": "CTR_Move",
+    "en": "MOVE",
+    "langs": {
+      "ENG": "MOVE",
+      "SPA": "MOVERSE",
+      "LAT": "MOVERSE",
+      "FRE": "SE DÉPLACER",
+      "GER": "BEWEGEN",
+      "RUS": "ДВИЖЕНИЕ",
+      "BRZ": "MOVER-SE",
+      "KOR": "이동",
+      "JAP": "移動",
+      "CHS": "移动"
+    }
+  },
+  {
+    "id": 108,
+    "key": "CTR_Aim",
+    "en": "AIM",
+    "langs": {
+      "ENG": "AIM",
+      "SPA": "APUNTAR",
+      "LAT": "APUNTAR",
+      "FRE": "VISER",
+      "GER": "ZIELEN",
+      "RUS": "ПРИЦЕЛ",
+      "BRZ": "MIRAR",
+      "KOR": "조준",
+      "JAP": "照準",
+      "CHS": "瞄准"
+    }
+  },
+  {
+    "id": 109,
+    "key": "CTR_Shoot",
+    "en": "SHOOT",
+    "langs": {
+      "ENG": "SHOOT",
+      "SPA": "DISPARAR",
+      "LAT": "DISPARAR",
+      "FRE": "CANARDER",
+      "GER": "SCHIESSEN",
+      "RUS": "ОГОНЬ",
+      "BRZ": "ATIRAR",
+      "KOR": "발사",
+      "JAP": "射撃",
+      "CHS": "射击"
+    }
+  },
+  {
+    "id": 110,
+    "key": "CTR_KronoTime",
+    "en": "KRONO-TIME",
+    "langs": {
+      "ENG": "KRONO-TIME",
+      "SPA": "KRONOTIEMPO",
+      "LAT": "KRONOTIEMPO",
+      "FRE": "KRONOTEMPO",
+      "GER": "KRONO-ZEIT",
+      "RUS": "КРОНОВРЕМЯ",
+      "BRZ": "TEMPO-KRONO",
+      "KOR": "크로노 타임",
+      "JAP": "クロノタイム",
+      "CHS": "时空缓冲"
+    }
+  },
+  {
+    "id": 111,
+    "key": "CTR_KronoGlitch",
+    "en": "KRONO-GLITCH",
+    "langs": {
+      "ENG": "KRONO-GLITCH",
+      "SPA": "KRONOFALLO",
+      "LAT": "KRONOFALLO",
+      "FRE": "KRONOGLITCH",
+      "GER": "KRONO-GLITCH",
+      "RUS": "ХРОНО-ГЛИТЧ",
+      "BRZ": "KRONO-GLITCH",
+      "KOR": "크로노 글리치",
+      "JAP": "KRONO-GLITCH",
+      "CHS": "时空错乱"
+    }
+  },
+  {
+    "id": 112,
+    "key": "CTR_Jump",
+    "en": "JUMP",
+    "langs": {
+      "ENG": "JUMP",
+      "SPA": "SALTAR",
+      "LAT": "SALTAR",
+      "FRE": "SAUTER",
+      "GER": "SPRINGEN",
+      "RUS": "ПРЫЖОК",
+      "BRZ": "PULAR",
+      "KOR": "점프",
+      "JAP": "ジャンプ",
+      "CHS": "跳跃"
+    }
+  },
+  {
+    "id": 113,
+    "key": "CTR_Dash",
+    "en": "DASH",
+    "langs": {
+      "ENG": "DASH",
+      "SPA": "IMPULSARSE",
+      "LAT": "IMPULSARSE",
+      "FRE": "TRACER",
+      "GER": "SPRINTEN",
+      "RUS": "РЫВОК",
+      "BRZ": "ÍMPETO",
+      "KOR": "대시",
+      "JAP": "ダッシュ",
+      "CHS": "冲刺"
+    }
+  },
+  {
+    "id": 114,
+    "key": "CTR_Shift",
+    "en": "SHIFT",
+    "langs": {
+      "ENG": "SHIFT",
+      "SPA": "MAYÚS",
+      "LAT": "SHIFT",
+      "FRE": "MAJ",
+      "GER": "UMSCHALT",
+      "RUS": "SHIFT",
+      "BRZ": "SHIFT",
+      "KOR": "시프트",
+      "JAP": "Shift",
+      "CHS": "SHIFT 键"
+    }
+  },
+  {
+    "id": 115,
+    "key": "CTR_SpaceBar",
+    "en": "SPACE BAR",
+    "langs": {
+      "ENG": "SPACE BAR",
+      "SPA": "ESPACIO",
+      "LAT": "ESPACIO",
+      "FRE": "BARRE D'ESPACE",
+      "GER": "LEERTASTE",
+      "RUS": "ПРОБЕЛ",
+      "BRZ": "ESPAÇO",
+      "KOR": "스페이스바",
+      "JAP": "Space",
+      "CHS": "空格键"
+    }
+  },
+  {
+    "id": 116,
+    "key": "CTR_Key_A",
+    "en": "A",
+    "langs": {
+      "ENG": "A",
+      "SPA": "A",
+      "LAT": "A",
+      "FRE": "Q",
+      "GER": "A",
+      "RUS": "A",
+      "BRZ": "A",
+      "KOR": "A",
+      "JAP": "A",
+      "CHS": "A"
+    }
+  },
+  {
+    "id": 117,
+    "key": "CTR_Key_D",
+    "en": "D",
+    "langs": {
+      "ENG": "D",
+      "SPA": "D",
+      "LAT": "D",
+      "FRE": "D",
+      "GER": "D",
+      "RUS": "D",
+      "BRZ": "D",
+      "KOR": "D",
+      "JAP": "D",
+      "CHS": "D"
+    }
+  },
+  {
+    "id": 118,
+    "key": "CTR_Move_desc",
+    "en": "MOVE",
+    "langs": {
+      "ENG": "MOVE",
+      "SPA": "MOVERSE",
+      "LAT": "MOVERSE",
+      "FRE": "SE DÉPLACER",
+      "GER": "BEWEGEN",
+      "RUS": "ИДТИ",
+      "BRZ": "MOVER-SE",
+      "KOR": "이동",
+      "JAP": "移動",
+      "CHS": "移动"
+    }
+  },
+  {
+    "id": 119,
+    "key": "CTR_AimAndShoot_desc",
+    "en": "TOUCH OR SHOOT",
+    "langs": {
+      "ENG": "TOUCH OR SHOOT",
+      "SPA": "TOCAR O DISPARAR",
+      "LAT": "TOCAR O DISPARAR",
+      "FRE": "ACTIONNER OU CANARDER",
+      "GER": "BERÜHREN ODER SCHIESSEN",
+      "RUS": "ТРОГАТЬ / СТРЕЛЯТЬ",
+      "BRZ": "TOQUE OU ATIRE",
+      "KOR": "터치 또는 발사",
+      "JAP": "タッチまたは射撃",
+      "CHS": "触摸或射击"
+    }
+  },
+  {
+    "id": 120,
+    "key": "CTR_SlowMo_desc",
+    "en": "ACTIVATE SLOW MO",
+    "langs": {
+      "ENG": "ACTIVATE SLOW MO",
+      "SPA": "ACTIVAR CÁMARA LENTA",
+      "LAT": "ACTIVAR CÁMARA LENTA",
+      "FRE": "ACTIVER LE RALENTI",
+      "GER": "ZEITLUPE AKTIVIEREN",
+      "RUS": "ЗАМЕДЛЕНИЕ",
+      "BRZ": "ATIVAR O MODO LENTO",
+      "KOR": "슬로 모션 활성화",
+      "JAP": "スローモーションを発動",
+      "CHS": "激活子弹时间"
+    }
+  },
+  {
+    "id": 121,
+    "key": "CTR_Dash_desc",
+    "en": "DASH",
+    "langs": {
+      "ENG": "DASH",
+      "SPA": "IMPULSARSE",
+      "LAT": "IMPULSARSE",
+      "FRE": "TRACER",
+      "GER": "SPRINTEN",
+      "RUS": "РЫВОК",
+      "BRZ": "ÍMPETO",
+      "KOR": "대시",
+      "JAP": "ダッシュ",
+      "CHS": "冲刺"
+    }
+  },
+  {
+    "id": 122,
+    "key": "CTR_Jump_desc",
+    "en": "JUMP",
+    "langs": {
+      "ENG": "JUMP",
+      "SPA": "SALTAR",
+      "LAT": "SALTAR",
+      "FRE": "SAUTER",
+      "GER": "SPRINGEN",
+      "RUS": "ПРЫЖОК",
+      "BRZ": "PULAR",
+      "KOR": "점프",
+      "JAP": "ジャンプ",
+      "CHS": "跳跃"
+    }
+  },
+  {
+    "id": 123,
+    "key": "CTR_HoldJump_desc",
+    "en": "HOLD JUMP",
+    "langs": {
+      "ENG": "HOLD JUMP",
+      "SPA": "MANTENER SALTAR",
+      "LAT": "MANTENER SALTAR",
+      "FRE": "LONG SAUT (MAINT.)",
+      "GER": "SPRINGEN HALTEN",
+      "RUS": "ЗАЖАТЬ: ПРЫЖОК",
+      "BRZ": "SEGURAR PULO",
+      "KOR": "점프 유지",
+      "JAP": "長押しして<br> ジャンプ",
+      "CHS": "按住跳跃键"
+    }
+  },
+  {
+    "id": 124,
+    "key": "CTR_DoubleJump_desc",
+    "en": "DOUBLE JUMP",
+    "langs": {
+      "ENG": "DOUBLE JUMP",
+      "SPA": "DOBLE SALTO",
+      "LAT": "DOBLE SALTO",
+      "FRE": "DOUBLE SAUT",
+      "GER": "DOPPELSPRUNG",
+      "RUS": "ДВОЙНОЙ ПРЫЖОК",
+      "BRZ": "PULO DUPLO",
+      "KOR": "이중 점프",
+      "JAP": "ダブルジャンプ",
+      "CHS": "二段跳"
+    }
+  },
+  {
+    "id": 125,
+    "key": "SLD_Intro_01",
+    "en": "Once upon a time, which is also yet to come, Dr. Cynthia Paraducks will be a brilliant, but lonely scientist. Her dream will be to travel through time to meet herself.",
+    "langs": {
+      "ENG": "Once upon a time, which is also yet to come, Dr. Cynthia Paraducks will be a brilliant, but lonely scientist. Her dream will be to travel through time to meet herself.",
+      "SPA": "Habrá una vez, aún por llegar, una doctora llamada Cynthia Patadoja que será una científica brillante pero solitaria. Soñará con viajar en el tiempo para conocerse a sí misma.",
+      "LAT": "Había una vez... o, mejor dicho, habrá una vez, una doctora llamada Cynthia Paraducks que será una científica brillante pero solitaria. Su sueño será viajar en el tiempo para conocerse a sí misma.",
+      "FRE": "Il était (ou sera) une fois... une brillante scientifique dénommée Cynthia Paraducks. Elle rêvera de traverser le temps pour se rencontrer en personne.",
+      "GER": "Vor langer Zeit, und ebenso in ferner Zukunft, wird Dr. Cynthia Paraducks eine brillante, aber einsame Wissenschaftlerin sein, die davon träumt, auf einer Zeitreise sich selbst zu begegnen.",
+      "RUS": "В давние времена, которые при этом ещё не наступили, доктор Синтия Парадакс станет гениальной, но одинокой учёной. Она будет мечтать перенестись во времени, чтобы встретиться с самой собой.",
+      "BRZ": "Era uma vez, em uma época que ainda está por vir, a Dra. Cynthia Paraducks será uma cientista brilhante, mas solitária. Seu sonho será viajar no tempo para conhecer a si mesma.",
+      "KOR": "옛날 옛적, 동시에 아직 오지 않은 미래의 이야기입니다. 신시아 패러덕스 박사는 명석하지만, 고독한 천재 과학자가 될 겁니다. 그녀는 곧 시간을 넘어 자신을 만나는 것을 꿈꾸게 될 겁니다.",
+      "JAP": "昔々、といってもまだ先のことですが、シンシア・パラダックス博士という聡明でありながら、寂しい科学者がいました。博士の夢は時間を越えて未来の自分自身に会うことでした。",
+      "CHS": "很久很久以前，有一位才华横溢却又孤独的科学家辛西娅·帕拉达克斯博士，她的梦想是穿越时空与自己相遇。"
+    }
+  },
+  {
+    "id": 126,
+    "key": "SLD_Intro_02",
+    "en": "One day, she will find a lonely duck by the pond near her lab. She will name it Quark and take it to experiment on.",
+    "langs": {
+      "ENG": "One day, she will find a lonely duck by the pond near her lab. She will name it Quark and take it to experiment on.",
+      "SPA": "Un día, encontrará un pato solitario en una charca cerca de su laboratorio. Lo llamará Cuark y se lo llevará para experimentar con él.",
+      "LAT": "Un día, encontrará un pato solitario en un estanque cerca de su laboratorio. Lo llamará Cuarc y se lo llevará para hacer experimentos con él.",
+      "FRE": "Elle tombera un jour sur un petit canard près de son laboratoire. Elle l'appellera Quark et s'en servira pour ses expériences.",
+      "GER": "Eines Tages wird sie am Teich neben ihrem Labor eine einsame Ente entdecken. Sie wird sie Quark nennen und Experimente mit ihr durchführen.",
+      "RUS": "Однажды у пруда возле лаборатории она увидит одинокого утёнка, назовёт его Кварком и заберёт с собой на опыты.",
+      "BRZ": "Um dia, ela encontrará um pato solitário na lagoa perto de seu laboratório. Ela o chamará de Quark e fará experimentos nele.",
+      "KOR": "어느 날, 그녀는 실험실 근처 연못에서 외로운 오리를 발견할 겁니다. 그리곤 오리에게 꽥꽥이라는 이름을 붙이고 실험 대상으로 삼겠죠.",
+      "JAP": "ある日、博士はラボの近くの池に寂しそうなあひるを見つけました。ガーガーという名前を付け、実験をするため連れ帰りました。",
+      "CHS": "有一天，她在实验室附近的池塘边发现了一只孤独的鸭子。她给这只鸭子起名叫呱克，并把它带去做实验。"
+    }
+  },
+  {
+    "id": 127,
+    "key": "SLD_Intro_03",
+    "en": "Not much later, Quark will become Cynthia's best and only friend.",
+    "langs": {
+      "ENG": "Not much later, Quark will become Cynthia's best and only friend.",
+      "SPA": "Poco después, Cuark se convertirá en el mejor y único amigo de Cynthia.",
+      "LAT": "Poco después, Cuarc se convertirá en el mejor y único amigo de Cynthia.",
+      "FRE": "Quark deviendra plus tard son seul et unique ami.",
+      "GER": "Nicht viel später wird Quark Cynthias beste und einzige Freundin.",
+      "RUS": "Чуть погодя Кварк станет лучшим и единственным другом Синтии.",
+      "BRZ": "Pouco tempo depois, Quark se tornará o melhor e único amigo de Cynthia.",
+      "KOR": "얼마 지나지 않아, 꽥꽥이는 곧 신시아의 오직 하나뿐인 가장 가까운 친구가 될 겁니다.",
+      "JAP": "そのすぐ後、ガーガーはシンシア博士の唯一の親友となるのでした。",
+      "CHS": "不久之后，呱克将成为辛西娅最好的朋友......也是唯一的朋友。"
+    }
+  },
+  {
+    "id": 128,
+    "key": "SLD_Intro_04",
+    "en": "After years of work alongside Quark, Cynthia will invent a marvelous Time Machine...",
+    "langs": {
+      "ENG": "After years of work alongside Quark, Cynthia will invent a marvelous Time Machine...",
+      "SPA": "Después de años de trabajo junto a Cuark, Cynthia inventará una maravillosa máquina del tiempo...",
+      "LAT": "Después de años de trabajar junto a Cuarc, Cynthia inventará una maravillosa máquina del tiempo...",
+      "FRE": "Après des années de travail acharné aux côtés de Quark, Cynthia inventera une prodigieuse machine à remonter le temps.",
+      "GER": "Nach vielen Jahren der gemeinsamen Arbeit mit Quark wird Cynthia eine Zeitmaschine erfinden ...",
+      "RUS": "Проработав вместе с Кварком долгие годы, Синтия придумает чудесную машину времени...",
+      "BRZ": "Após anos de trabalho ao lado de Quark, Cynthia inventará uma máquina do tempo fantástica...",
+      "KOR": "수년간의 연구 끝에, 꽥꽥이와 신시아는 마침내 경이로운 타임머신을 발명하게 되는데...바로 그때",
+      "JAP": "ガーガーと何年も一緒に働いた後、博士は驚異的なタイムマシンを発明しました... が...",
+      "CHS": "在呱克的陪伴下苦心研究数年之后，辛西娅将发明一种神奇的时间机器......"
+    }
+  },
+  {
+    "id": 129,
+    "key": "SLD_Intro_05",
+    "en": "...and Quark will duck in! ",
+    "langs": {
+      "ENG": "...and Quark will duck in! ",
+      "SPA": "¡Y Cuark se meterá en ella!",
+      "LAT": "¡Y Cuarc meterá la pata en ella!",
+      "FRE": "Mais Quark mettra son grain de sel !",
+      "GER": "... und Quark wird sie ausprobieren!",
+      "RUS": "...и Кварк запрыгнет в неё!",
+      "BRZ": "... e Quark entrará com tudo!",
+      "KOR": "...꽥꽥이가 그 속으로 뛰어들 겁니다!",
+      "JAP": "ガーガーが乗ってしまったのです！",
+      "CHS": "......而呱克会躲进里面！"
+    }
+  },
+  {
+    "id": 130,
+    "key": "SLD_Intro_06",
+    "en": "The Time Machine will start malfunctioning and will absorb everything.",
+    "langs": {
+      "ENG": "The Time Machine will start malfunctioning and will absorb everything.",
+      "SPA": "La máquina del tiempo se romperá y lo absorberá todo.",
+      "LAT": "La máquina del tiempo comenzará a fallar y lo absorberá todo.",
+      "FRE": "À cause de lui, la machine dysfonctionnera et engloutira absolument tout.",
+      "GER": "Leider wird die Zeitmaschine aufgrund einer Fehlfunktion alles aufsaugen.",
+      "RUS": "Машина времени сломается и поглотит всё.",
+      "BRZ": "A máquina do tempo começará a apresentar problemas e absorverá tudo.",
+      "KOR": "그러면 타임머신은 오작동을 일으키며 모든 것을 빨아들일 겁니다.",
+      "JAP": "タイムマシンは誤動作をし始め、すべてを吸収してしまいました。",
+      "CHS": "时光机将开始失灵，并把所有东西吸进去。"
+    }
+  },
+  {
+    "id": 131,
+    "key": "SLD_Intro_07",
+    "en": "Space and Time will break into pieces, creating infinite versions of Quark.",
+    "langs": {
+      "ENG": "Space and Time will break into pieces, creating infinite versions of Quark.",
+      "SPA": "Tiempo y espacio se quebrarán, lo que creará infinitas versiones de Cuark.",
+      "LAT": "El tiempo y el espacio se romperán en pedazos, lo que creará infinitas versiones de Cuarc.",
+      "FRE": "L'espace-temps se brisera, ce qui fera apparaître une infinité de Quarks.",
+      "GER": "Raum und Zeit werden sich desintegrieren und unendlich viele Versionen von Quark erzeugen.",
+      "RUS": "Пространство и время рассыплются на части, создав бесконечные версии Кварка.",
+      "BRZ": "O tempo e o espaço irão se despedaçar, criando infinitas versões de Quark.",
+      "KOR": "시공간은 산산조각 날 테고, 꽥꽥이의 무한한 변형체들이 끝없이 등장할 겁니다.",
+      "JAP": "時空は粉々に崩壊され、無限数のガーガーを作っていしまいます。",
+      "CHS": "空间和时间将分裂成碎片，创造出无限个版本的呱克。"
+    }
+  },
+  {
+    "id": 132,
+    "key": "SLD_Intro_08",
+    "en": "Dr. Paraducks; To repair the shattered universe, you will save every single Quark.",
+    "langs": {
+      "ENG": "Dr. Paraducks; To repair the shattered universe, you will save every single Quark.",
+      "SPA": "Dra. Patadoja, para reparar el universo fragmentado, salvarás a todos los Cuark.",
+      "LAT": "Dra. Paraducks, para reparar el universo fragmentado, deberás salvar a todos los Cuarc.",
+      "FRE": "Pas de temps à perdre ! Le Dr Paraducks devra sauver les Quarks jusqu'au dernier pour réparer l'univers.",
+      "GER": "Dr. Paraducks: Um das zersplitterte Universum zu reparieren, wirst du sämtliche Quarks retten.",
+      "RUS": "Чтобы восстановить расколотую вселенную, доктору Парадакс придётся спасти каждого Кварка.",
+      "BRZ": "Dra. Paraducks: para reconstruir o universo despedaçado, você salvará cada um dos Quark.",
+      "KOR": "오, 닥터 패러덕스, 당신은 부서진 우주를 복구하기 위해 모든 꽥꽥이를 구출해야 할 겁니다.",
+      "JAP": "壊れた世界を直すため、パラダックス博士はすべてのガーガーを救わなければなりません。",
+      "CHS": "帕拉达克斯博士。为了修复破碎的宇宙，你要拯救每一只呱克。"
+    }
+  },
+  {
+    "id": 133,
+    "key": "SLD_End_01",
+    "en": "After merging all Quarks into one, the fabric of Space and Time had been restored, everything was perfect again...",
+    "langs": {
+      "ENG": "After merging all Quarks into one, the fabric of Space and Time had been restored, everything was perfect again...",
+      "SPA": "Tras combinar a todos los Cuark en uno, el tejido espacio-temporal se habrá restaurado y todo habrá vuelto a la normalidad...",
+      "LAT": "Después de fusionar a todos los Cuarc en uno, el entramado espaciotemporal se habrá restaurado y todo habrá vuelto a la normalidad...",
+      "FRE": "Les Quarks avaient tous fusionné, l'espace-temps avait été rafistolé et tout allait pour le mieux...",
+      "GER": "Nachdem du alle Quarks wieder in einem einzigen vereint hattest, war das Raumzeitgefüge wiederhergestellt und alles war wieder perfekt ...",
+      "RUS": "Когда все Кварки соберутся воедино, ткань пространства и времени восстановится, и всё станет хорошо...",
+      "BRZ": "Após unir todos os Quarks em um só e restaurar o tecido do espaço e do tempo... tudo ficaria perfeito mais uma vez...",
+      "KOR": "모든 꽥꽥이를 하나로 모으자, 시공간이 회복되고 모든 것이 완벽해졌습니다...",
+      "JAP": "すべてのガーガーをひとつにまとめると、時空の構造は復元され、すべてが完璧に元に戻りました。",
+      "CHS": "在将所有呱克合为一体后，时空结构得以恢复，一切重归完美......"
+    }
+  },
+  {
+    "id": 134,
+    "key": "SLD_End_02",
+    "en": "...but Quark will be nowhere to be found.",
+    "langs": {
+      "ENG": "...but Quark will be nowhere to be found.",
+      "SPA": "pero Cuark no aparecerá por ningún lado.",
+      "LAT": "Pero Cuarc no aparecerá por ningún lado.",
+      "FRE": "... mais Quark sera aux abonnés absents.",
+      "GER": "... nur dass Quark nicht mehr auffindbar sein wird.",
+      "RUS": "...вот только Кварка нигде не будет.",
+      "BRZ": "... mas Quark não estará em lugar nenhum.",
+      "KOR": "...하지만 정작 꽥꽥이는 찾을 수 없을 겁니다.",
+      "JAP": "... しかし、ガーガーはどこにも見当たりません。",
+      "CHS": "......但呱克却不知所踪。"
+    }
+  },
+  {
+    "id": 135,
+    "key": "SLD_End_03",
+    "en": "In her devastation, Cynthia will realize what she must do and repair the Time Machine.",
+    "langs": {
+      "ENG": "In her devastation, Cynthia will realize what she must do and repair the Time Machine.",
+      "SPA": "Destrozada, Cynthia se dará cuenta de lo que tiene que hacer y reparará la máquina del tiempo.",
+      "LAT": "Devastada, Cynthia se dará cuenta de lo que tiene que hacer y reparará la máquina del tiempo.",
+      "FRE": "Cynthia accusera le coup... jusqu'à comprendre qu'elle devra réparer sa machine temporelle.",
+      "GER": "In ihrer Verzweiflung wird Cynthia erkennen, was zu tun ist, und die Zeitmaschine reparieren.",
+      "RUS": "Безутешная Синтия осознает, что нужно делать, и починит машину времени.",
+      "BRZ": "Em meio ao seu desespero, Cynthia se dará conta do que precisa fazer e consertará a máquina do tempo.",
+      "KOR": "깊은 절망 속에서, 신시아는 자신이 해야 할 일을 깨닫게 될 것입니다. 그리고 부서진 타임머신에 다시 손을 대겠죠.",
+      "JAP": "打ちひしがれたシンシア博士は、どうすべきかに気づき、タイムマシンを修理しました。",
+      "CHS": "辛西娅将在崩溃中意识到自己的使命并修复时光机。"
+    }
+  },
+  {
+    "id": 136,
+    "key": "SLD_End_04",
+    "en": "Covered in tears, she will turn herself into a duck and travel back to a very specific moment...",
+    "langs": {
+      "ENG": "Covered in tears, she will turn herself into a duck and travel back to a very specific moment...",
+      "SPA": "Ahogada en lágrimas, se convertirá a sí misma en pato y viajará atrás en el tiempo a un momento muy específico...",
+      "LAT": "Bañada en lágrimas, se convertirá en pato y viajará atrás en el tiempo a un momento muy específico...",
+      "FRE": "Les yeux embués de larmes, elle se transformera en canard et remontera le temps pour atteindre un moment précis...",
+      "GER": "In Tränen aufgelöst wird sie sich in eine Ente verwandeln und zu einem ganz bestimmten Moment zurückreisen ...",
+      "RUS": "Обливаясь слезами, она превратится в утку и вернётся назад, в определённый момент...",
+      "BRZ": "Chorando muito, ela se transformará num pato e voltará a um momento muito específico...",
+      "KOR": "눈물에 젖은 채, 그녀는 곧 자기 자신을 오리로 변신시켜 아주 특정한 시점으로 시간 여행을 떠날 겁니다...",
+      "JAP": "涙でくしゃくしゃになった博士は自分自身をあひるに変身させ、とある瞬間に戻ったのでした...",
+      "CHS": "她会痛哭着将自己变成一只鸭子，回到某个非常特殊的时刻......"
+    }
+  },
+  {
+    "id": 137,
+    "key": "SLD_End_05",
+    "en": "Just in time to find a lonely scientist by the pond.",
+    "langs": {
+      "ENG": "Just in time to find a lonely scientist by the pond.",
+      "SPA": "justo a tiempo para reunirse con una científica solitaria junto a la charca.",
+      "LAT": "... justo a tiempo para encontrar a una científica solitaria junto al estanque.",
+      "FRE": "Celui où elle trouvera une scientifique au bord de l'étang.",
+      "GER": "Gerade rechtzeitig, um am Teich eine einsame Wissenschaftlerin zu entdecken.",
+      "RUS": "И встретит у пруда одинокую учёную.",
+      "BRZ": "Bem a tempo de encontrar uma cientista solitária na lagoa.",
+      "KOR": "때맞춰 연못가의 고독한 과학자와 마주치기 위해서 말이죠.",
+      "JAP": "そう、寂しい科学者池のそばに立っていたその瞬間にです。",
+      "CHS": "并且刚好发现池塘边有一位孤独的科学家。"
+    }
+  },
+  {
+    "id": 138,
+    "key": "SLD_EndSecret_01",
+    "en": "Covered in tears, Cynthia destroyed the Time Machine and continued on...",
+    "langs": {
+      "ENG": "Covered in tears, Cynthia destroyed the Time Machine and continued on...",
+      "SPA": "Cubierta de lágrimas, Cynthia destruyó la máquina del tiempo y siguió adelante...",
+      "LAT": "Cubierta de lágrimas, Cynthia destruyó la máquina del tiempo y siguió adelante...",
+      "FRE": "Les yeux embués de larmes, Cynthia détruisit la machine à remonter le temps et poursuivit sa route...",
+      "GER": "In Tränen aufgelöst zerstörte Cynthia die Zeitmaschine und lebte von da an ...",
+      "RUS": "Обливаясь слезами, Синтия уничтожила машину времени и продолжила жить...",
+      "BRZ": "Encharcada de lágrimas, Cynthia destruiu a máquina do tempo e continuou...",
+      "KOR": "마침내 그 순간에 도달한 신시아는, 눈물에 젖어 타임머신을 파괴하고 새로운 운명을 향해 나아갔습니다...",
+      "JAP": "涙でくしゃくしゃになった博士はタイムマシンを破壊すると... ガーガーなしの人生を",
+      "CHS": "辛西娅痛哭着摧毁了时光机，并继续着她的研究......"
+    }
+  },
+  {
+    "id": 139,
+    "key": "SLD_EndSecret_02",
+    "en": "...without Quark.",
+    "langs": {
+      "ENG": "...without Quark.",
+      "SPA": "sin Cuark.",
+      "LAT": "... sin Cuarc.",
+      "FRE": "... sans Quark.",
+      "GER": "... ohne Quark.",
+      "RUS": "...без Кварка.",
+      "BRZ": "... sem Quark.",
+      "KOR": "...꽥꽥이 없이 말이죠.",
+      "JAP": "過ごしました。",
+      "CHS": "......但呱克已经不在了。"
+    }
+  },
+  {
+    "id": 140,
+    "key": "SLD_EndSecret_03",
+    "en": "Either you change or it all repeats again.",
+    "langs": {
+      "ENG": "Either you change or it all repeats again.",
+      "SPA": "Si no cambias, todo volverá a repetirse.",
+      "LAT": "Si no cambias, todo volverá a repetirse.",
+      "FRE": "Si rien ne change, l'histoire se répète sans cesse.",
+      "GER": "Wenn du nichts daran änderst, wiederholt sich alles von vorn.",
+      "RUS": "Нужно что-то менять, или всё повторится.",
+      "BRZ": "Ou você muda ou tudo se repete mais uma vez.",
+      "KOR": "변화냐, 반복이냐. 이제 선택은 당신의 몫입니다.",
+      "JAP": "自身が変わらない限り、すべてはまた繰り返されることでしょう。",
+      "CHS": "你将改变未来，或是让一切无限次重来。"
+    }
+  },
+  {
+    "id": 141,
+    "key": "UPG_ElPatoGonzales_Name",
+    "en": "EL PATO GONZALES",
+    "langs": {
+      "ENG": "EL PATO GONZALES",
+      "SPA": "PATO GONZÁLEZ",
+      "LAT": "PATO GONZÁLEZ",
+      "FRE": "P'TIT GONZALES",
+      "GER": "EL PATO GONZALES",
+      "RUS": "ЭЛЬ ПАТО ГОНСАЛЕС",
+      "BRZ": "EL PATO GONZALES",
+      "KOR": "엘 파토 곤잘레스",
+      "JAP": "あひるゴンザレス",
+      "CHS": "冈萨雷斯鸭"
+    }
+  },
+  {
+    "id": 142,
+    "key": "UPG_ElPatoGonzales_CDesc",
+    "en": "Move Faster",
+    "langs": {
+      "ENG": "Move Faster",
+      "SPA": "Movimiento rápido",
+      "LAT": "Movimiento rápido",
+      "FRE": "Plus rapide",
+      "GER": "Schneller bewegen",
+      "RUS": "Быстрое движение",
+      "BRZ": "Mais veloz",
+      "KOR": "이동 속도 증가",
+      "JAP": "移動速度アップ",
+      "CHS": "移动加速"
+    }
+  },
+  {
+    "id": 143,
+    "key": "UPG_ElPatoGonzales_TDesc",
+    "en": "Increase your Movement Speed by 20%",
+    "langs": {
+      "ENG": "Increase your Movement Speed by 20%",
+      "SPA": "Aumenta tu velocidad de movimiento un 20 %",
+      "LAT": "Aumenta tu velocidad de movimiento un 20 %.",
+      "FRE": "Augmentez votre vitesse de déplacement de 20 %.",
+      "GER": "Erhöht deine Bewegungstempo um 20 %",
+      "RUS": "Передвижение ускоряется на 20%",
+      "BRZ": "Aumente sua velocidade de movimento em 20%",
+      "KOR": "이동 속도 20% 증가",
+      "JAP": "移動速度を20%増加する",
+      "CHS": "你的移动速度提升 20%"
+    }
+  },
+  {
+    "id": 144,
+    "key": "UPG_DuckMotion_Name",
+    "en": "DUCK MOTION",
+    "langs": {
+      "ENG": "DUCK MOTION",
+      "SPA": "A CÁMARA PATA",
+      "LAT": "PATO ENERGÉTICO",
+      "FRE": "CANARD-LIMACE",
+      "GER": "ENTENLUPE",
+      "RUS": "УТКОДВИЖЕНИЕ",
+      "BRZ": "PATO ENERGÉTICO",
+      "KOR": "오리 모션",
+      "JAP": "あひるモーション",
+      "CHS": "运动鸭"
+    }
+  },
+  {
+    "id": 145,
+    "key": "UPG_DuckMotion_CDesc",
+    "en": "More Krono-Energy",
+    "langs": {
+      "ENG": "More Krono-Energy",
+      "SPA": "Más kronoenergía",
+      "LAT": "Más kronoenergía",
+      "FRE": "Plus de kronergie",
+      "GER": "Mehr Krono-Energie",
+      "RUS": "Больше кроноэнергии",
+      "BRZ": "Mais energia-krono",
+      "KOR": "크로노 에너지 증가",
+      "JAP": "クロノエネルギーアップ",
+      "CHS": "更多时空能量"
+    }
+  },
+  {
+    "id": 146,
+    "key": "UPG_DuckMotion_TDesc",
+    "en": "Increase your max. Krono-Energy by 30",
+    "langs": {
+      "ENG": "Increase your max. Krono-Energy by 30",
+      "SPA": "Aumenta tu máx. de kronoenergía en 30",
+      "LAT": "Aumenta tu kronoenergía máxima en 30.",
+      "FRE": "Augmentez votre kronergie max de 30.",
+      "GER": "Erhöht deine max. Krono-Energie um 30",
+      "RUS": "Максимальный запас кроноэнергии увеличивается на 30",
+      "BRZ": "Aumente sua energia-krono máx. em 30",
+      "KOR": "최대 크로노 에너지 30 증가",
+      "JAP": "最大クロノエネルギーを30増加する",
+      "CHS": "你的最大时空能量提升 30"
+    }
+  },
+  {
+    "id": 147,
+    "key": "UPG_DuckPack_Name",
+    "en": "DUCK PACK",
+    "langs": {
+      "ENG": "DUCK PACK",
+      "SPA": "PATIPROPULSOR",
+      "LAT": "PATIPROPULSOR",
+      "FRE": "BESTIOLE-CABRIOLE",
+      "GER": "ENTENPACK",
+      "RUS": "РЕАКТИВНАЯ УТКА",
+      "BRZ": "PATO BULIÇOSO",
+      "KOR": "오리 팩",
+      "JAP": "あひるパック",
+      "CHS": "涡轮增鸭"
+    }
+  },
+  {
+    "id": 148,
+    "key": "UPG_DuckPack_CDesc",
+    "en": "Extra Jump",
+    "langs": {
+      "ENG": "Extra Jump",
+      "SPA": "Salto extra",
+      "LAT": "Salto extra",
+      "FRE": "Saut bonus",
+      "GER": "Extra-Sprung",
+      "RUS": "Доп. прыжок",
+      "BRZ": "Pulo extra",
+      "KOR": "추가 점프",
+      "JAP": "追加ジャンプ",
+      "CHS": "额外跳跃次数"
+    }
+  },
+  {
+    "id": 149,
+    "key": "UPG_DuckPack_TDesc",
+    "en": "Gain 1+ Extra Jump",
+    "langs": {
+      "ENG": "Gain 1+ Extra Jump",
+      "SPA": "Puedes saltar 1 vez más",
+      "LAT": "Puedes saltar 1 vez más.",
+      "FRE": "Obtenez 1 saut de plus.",
+      "GER": "Erhalte 1 Extra-Sprung",
+      "RUS": "Получите +1 прыжок",
+      "BRZ": "Ganhe +1 pulo extra",
+      "KOR": "추가 점프 +1 획득",
+      "JAP": "追加ジャンプを1つ得る",
+      "CHS": "跳跃次数 +1"
+    }
+  },
+  {
+    "id": 150,
+    "key": "UPG_QuackAShield_Name",
+    "en": "QUACK A SHIELD",
+    "langs": {
+      "ENG": "QUACK A SHIELD",
+      "SPA": "ESCUDO CUAC",
+      "LAT": "PATIESCUDO",
+      "FRE": "BOUCLIER MAGRET",
+      "GER": "QUAK-SCHILD",
+      "RUS": "КРЯКОЩИТ",
+      "BRZ": "ES-QUÁ-DO",
+      "KOR": "꽥꽥 보호막",
+      "JAP": "ガーガーシールド",
+      "CHS": "鸭盾"
+    }
+  },
+  {
+    "id": 151,
+    "key": "UPG_QuackAShield_CDesc",
+    "en": "Recharge Shield",
+    "langs": {
+      "ENG": "Recharge Shield",
+      "SPA": "Recarga de escudo",
+      "LAT": "Recarga de escudo",
+      "FRE": "Recharge de bouclier",
+      "GER": "Lädt den Schild auf",
+      "RUS": "Восстановление щита",
+      "BRZ": "Recarga de escudo",
+      "KOR": "보호막 재충전",
+      "JAP": "シールド回復",
+      "CHS": "护盾充能"
+    }
+  },
+  {
+    "id": 152,
+    "key": "UPG_QuackAShield_TDesc",
+    "en": "Shield automatically regenerates after 10 seconds (faster per stack)",
+    "langs": {
+      "ENG": "Shield automatically regenerates after 10 seconds (faster per stack)",
+      "SPA": "El escudo se regenera tras 10 segundos (más rápido con cada acumulación)",
+      "LAT": "El escudo se regenera automáticamente luego de 10 segundos (más rápido con cada acumulación).",
+      "FRE": "Rechargez automatiquement votre bouclier au bout de 10 secondes (plus rapide à chaque cumul).",
+      "GER": "Der Schild erneuert sich nach 10 Sekunden automatisch (schneller pro gestapelte Einheit)",
+      "RUS": "Щит восстанавливается через 10 секунд (быстрее за каждый заряд)",
+      "BRZ": "O escudo se regenera automaticamente após 10 s (mais rápido por acúmulo)",
+      "KOR": "10초 후 보호막 자동 재생성(스택당 속도 증가)",
+      "JAP": "10秒後にシールドが自動で回復する(スタックごとに早まる)",
+      "CHS": "护盾在 10 秒后自动充能（充能速度随层数增加）"
+    }
+  },
+  {
+    "id": 153,
+    "key": "UPG_DuckOnLava_Name",
+    "en": "DUCK ON LAVA",
+    "langs": {
+      "ENG": "DUCK ON LAVA",
+      "SPA": "A LA LAVA PATOS",
+      "LAT": "A LA LAVA PATO",
+      "FRE": "BEC DANS LA LAVE",
+      "GER": "LAVA-ENTE",
+      "RUS": "ЛАВОВАЯ УТКА",
+      "BRZ": "PATO NA LAVA",
+      "KOR": "용암 위의 오리",
+      "JAP": "溶岩上のあひる",
+      "CHS": "暴走鸭"
+    }
+  },
+  {
+    "id": 154,
+    "key": "UPG_DuckOnLava_CDesc",
+    "en": "Use Krono-Energy to resist Lava",
+    "langs": {
+      "ENG": "Use Krono-Energy to resist Lava",
+      "SPA": "Usa kronoenergía para resistir la lava",
+      "LAT": "Usa kronoenergía para resistir la lava",
+      "FRE": "Kronergie résistante à la lave",
+      "GER": "Widerstehe mit Krono-Energie der Lava",
+      "RUS": "Сопротивление лаве за счёт кроноэнергии",
+      "BRZ": "Use energia-krono para resistir à lava",
+      "KOR": "크로노 에너지로 용암 저항",
+      "JAP": "クロノエネルギーで溶岩耐性",
+      "CHS": "使用时空能量抵抗熔岩"
+    }
+  },
+  {
+    "id": 155,
+    "key": "UPG_DuckOnLava_TDesc",
+    "en": "You can walk on lava as long as you have Krono-Energy, but it drains energy until you die (Drains 25% less Energy for each Stack)",
+    "langs": {
+      "ENG": "You can walk on lava as long as you have Krono-Energy, but it drains energy until you die (Drains 25% less Energy for each Stack)",
+      "SPA": "Puedes caminar sobre la lava mientras tengas kronoenergía, pero se va agotando hasta que mueras (consume un 25 % menos de energía con cada acumulación)",
+      "LAT": "Puedes caminar sobre la lava mientras tengas kronoenergía, pero esta se irá gastando hasta que mueras (consume un 25 % menos de energía con cada acumulación).",
+      "FRE": "Marchez sur la lave tant que vous avez de la kronergie, ce qui vous fait perdre de l'énergie jusqu'à votre mort (-25 % d'énergie perdue à chaque cumul).",
+      "GER": "Solange du Krono-Energie hast, kannst du über Lava laufen, aber du verbrauchst Energie, bis du stirbst (25 % weniger Verbrauch pro gestapelte Einheit)",
+      "RUS": "Кроноэнергия позволяет ходить по лаве, но при этом тратится энергия (на 25% меньше за заряд), пока вы не умрёте",
+      "BRZ": "Permite andar pela lava enquanto tiver energia-krono, mas drena energia até você morrer (drena menos 25% de energia para cada acúmulo)",
+      "KOR": "크로노 에너지가 있는 동안 용암 위 이동 가능, 단, 지속적으로 에너지가 소모되며 모두 소진 시 사망(스택당 에너지 소모량 25% 감소)",
+      "JAP": "クロノエネルギーがある限り溶岩の上を歩けるが、デスするまでエネルギーがなくなっていく(スタックごとになくなるエネルギーが25%少なくなる)",
+      "CHS": "你可以使用时空能量在熔岩上行走，但此操作将持续消耗能量直至你死亡（每叠加一层，消耗的能量减少 25%）"
+    }
+  },
+  {
+    "id": 156,
+    "key": "UPG_DuckSkywalker_Name",
+    "en": "DUCK SKYWALKER",
+    "langs": {
+      "ENG": "DUCK SKYWALKER",
+      "SPA": "PATO SKYWALKER",
+      "LAT": "PATO SKYWALKER",
+      "FRE": "VOLAILLE JEDI",
+      "GER": "QUAK SKYWALKER",
+      "RUS": "СКАЙУТКЕР",
+      "BRZ": "PATO SKYWALKER",
+      "KOR": "오리 스카이워커",
+      "JAP": "あひるスカイウォーカー",
+      "CHS": "天行鸭"
+    }
+  },
+  {
+    "id": 157,
+    "key": "UPG_DuckSkywalker_CDesc",
+    "en": "Get a Laser Sword",
+    "langs": {
+      "ENG": "Get a Laser Sword",
+      "SPA": "Espada láser",
+      "LAT": "Espada láser",
+      "FRE": "Sabre laser",
+      "GER": "Erhalte ein Lichtsäbel",
+      "RUS": "Лазерный меч",
+      "BRZ": "Adquire uma espada laser",
+      "KOR": "레이저 검 획득",
+      "JAP": "レーザーソードを入手",
+      "CHS": "获得一柄光剑"
+    }
+  },
+  {
+    "id": 158,
+    "key": "UPG_DuckSkywalker_TDesc",
+    "en": "You get a Laser Sword. (Grows bigger with each stack)",
+    "langs": {
+      "ENG": "You get a Laser Sword. (Grows bigger with each stack)",
+      "SPA": "Consigues una espada láser (crece con cada acumulación)",
+      "LAT": "Obtienes una espada láser (crece con cada acumulación).",
+      "FRE": "Obtenez un sabre laser (plus grand à chaque cumul).",
+      "GER": "Du erhältst ein Lichtsäbel (wächst mit jeder gestapelten Einheit)",
+      "RUS": "Вы получаете лазерный меч, растущий от каждого заряда",
+      "BRZ": "Você recebe uma espada laser (aumenta de tamanho a cada acúmulo)",
+      "KOR": "레이저 검 획득(스택당 검 크기 증가)",
+      "JAP": "レーザーソードをゲット(スタックごとに大きくなる)",
+      "CHS": "你获得一柄光剑（光剑尺寸随层数增大）"
+    }
+  },
+  {
+    "id": 159,
+    "key": "UPG_QuackAttack_Name",
+    "en": "QUACK ATTACK",
+    "langs": {
+      "ENG": "QUACK ATTACK",
+      "SPA": "ATAQUE CUÁCTICO",
+      "LAT": "CUACATAQUE",
+      "FRE": "CONFLIT CONFIT",
+      "GER": "QUAK-ATTACKE",
+      "RUS": "КРЯК-АТАКА",
+      "BRZ": "ATAQUÁ",
+      "KOR": "꽥꽥 공격",
+      "JAP": "ガーガー攻撃",
+      "CHS": "鸭力全开"
+    }
+  },
+  {
+    "id": 160,
+    "key": "UPG_QuackAttack_CDesc",
+    "en": "Shoot Faster",
+    "langs": {
+      "ENG": "Shoot Faster",
+      "SPA": "Dispara más rápido",
+      "LAT": "Dispara más rápido",
+      "FRE": "Tirs plus rapides",
+      "GER": "Schieße schneller",
+      "RUS": "Скорострельность",
+      "BRZ": "Atire mais rápido",
+      "KOR": "발사 속도 증가",
+      "JAP": "射撃速度アップ",
+      "CHS": "增加射速"
+    }
+  },
+  {
+    "id": 161,
+    "key": "UPG_QuackAttack_TDesc",
+    "en": " +20% Attack Speed",
+    "langs": {
+      "ENG": " +20% Attack Speed",
+      "SPA": " +20 % velocidad de ataque",
+      "LAT": " +20 % de velocidad de ataque.",
+      "FRE": "Canardez 20 % plus vite.",
+      "GER": " +20 % Angriffstempo",
+      "RUS": " +20% к скорости атаки",
+      "BRZ": " +20% de vel. de ataque",
+      "KOR": "공격 속도 +20%",
+      "JAP": "攻撃速度が20%増加",
+      "CHS": "攻击速度 +20%"
+    }
+  },
+  {
+    "id": 162,
+    "key": "UPG_GigaDuck_Name",
+    "en": "GIGA DUCK",
+    "langs": {
+      "ENG": "GIGA DUCK",
+      "SPA": "GIGAPATO",
+      "LAT": "GIGAPATO",
+      "FRE": "GIGACANARD",
+      "GER": "GIGAENTE",
+      "RUS": "ГИГАУТКА",
+      "BRZ": "GIGA PATO",
+      "KOR": "기가 오리",
+      "JAP": "ギガあひる",
+      "CHS": "巨型鸭"
+    }
+  },
+  {
+    "id": 163,
+    "key": "UPG_GigaDuck_CDesc",
+    "en": "Shoot Giga-Lasers during Krono-time",
+    "langs": {
+      "ENG": "Shoot Giga-Lasers during Krono-time",
+      "SPA": "Dispara gigaláseres durante el kronotiempo",
+      "LAT": "Dispara gigaláseres durante el kronotiempo",
+      "FRE": "Gigalasers pendant le kronotempo",
+      "GER": "Verschieße bei Krono-Zeit Giga-Laser",
+      "RUS": "Гигалазеры в кроновремени",
+      "BRZ": "Atire giga-lasers durante o tempo-krono",
+      "KOR": "크로노 타임 중 기가 레이저 발사",
+      "JAP": "クロノタイム時にギガレーザーを発射",
+      "CHS": "在时空缓冲状态下发射巨型激光"
+    }
+  },
+  {
+    "id": 164,
+    "key": "UPG_GigaDuck_TDesc",
+    "en": "Use energy to shoot Giga-Lasers during Krono time (cost 20% less energy per upgrade)",
+    "langs": {
+      "ENG": "Use energy to shoot Giga-Lasers during Krono time (cost 20% less energy per upgrade)",
+      "SPA": "Usa energía para disparar gigaláseres durante el kronotiempo (cuesta un 20 % menos de energía con cada acumulación)",
+      "LAT": "Usa energía para disparar gigaláseres durante el kronotiempo (cuesta un 20 % menos de energía con cada acumulación).",
+      "FRE": "Canardez des gigalasers grâce à votre énergie pendant le kronotempo (-20 % d'énergie dépensée à chaque cumul).",
+      "GER": "Verwende Energie, um während bei Krono-Zeit Giga-Laser zu verschießen (kostet 20 % weniger Energie pro Upgrade)",
+      "RUS": "Тратьте энергию, чтобы стрелять гигалазерами в кроновремени (стоят на 20% меньше за каждый заряд)",
+      "BRZ": "Use energia para disparar giga-lasers durante o tempo-krono (custa menos 20% de energia por melhoria)",
+      "KOR": "에너지를 사용하여 크로노 타임 중 기가 레이저 발사(스택당 에너지 소모 20% 감소)",
+      "JAP": "エネルギーを使用してクロノタイム時にギガレーザーを発射する(アップグレードごとに使用エネルギーが20%減少する)",
+      "CHS": "使用能量在时空缓冲状态下发射巨型激光（每次升级减少 20% 能量消耗）"
+    }
+  },
+  {
+    "id": 165,
+    "key": "UPG_BigDuck_Name",
+    "en": "BIG DUCK",
+    "langs": {
+      "ENG": "BIG DUCK",
+      "SPA": "PATOTE",
+      "LAT": "PATÓN",
+      "FRE": "OISEAU ENROBÉ",
+      "GER": "GROSS-ENTE",
+      "RUS": "БОЛЬШАЯ УТКА",
+      "BRZ": "PATÃO",
+      "KOR": "대형 오리",
+      "JAP": "ビッグあひる",
+      "CHS": "大鸭"
+    }
+  },
+  {
+    "id": 166,
+    "key": "UPG_BigDuck_CDesc",
+    "en": "Bigger Bullets",
+    "langs": {
+      "ENG": "Bigger Bullets",
+      "SPA": "Balas más grandes",
+      "LAT": "Balas más grandes",
+      "FRE": "Balles plus grosses",
+      "GER": "Größere Kugeln",
+      "RUS": "Увеличенные пули",
+      "BRZ": "Projéteis maiores",
+      "KOR": "총알 크기 증가",
+      "JAP": "銃弾サイズアップ",
+      "CHS": "大号子弹"
+    }
+  },
+  {
+    "id": 167,
+    "key": "UPG_BigDuck_TDesc",
+    "en": "Your Bullets are 60% bigger",
+    "langs": {
+      "ENG": "Your Bullets are 60% bigger",
+      "SPA": "Tus balas son un 60 % más grandes",
+      "LAT": "Tus balas son un 60 % más grandes.",
+      "FRE": "Vos balles sont 60 % plus grosses.",
+      "GER": "Deine Kugeln sind 60 % größer",
+      "RUS": "Ваши пули на 60% крупнее",
+      "BRZ": "Seus projéteis são 60% maiores",
+      "KOR": "총알 크기 60% 증가",
+      "JAP": "銃弾が60%大きくなる",
+      "CHS": "你的子弹体积增加 60%"
+    }
+  },
+  {
+    "id": 168,
+    "key": "UPG_QuackShot_Name",
+    "en": "QUACK SHOT",
+    "langs": {
+      "ENG": "QUACK SHOT",
+      "SPA": "DISPATOS",
+      "LAT": "DISPATOS",
+      "FRE": "À TIRE-D'AILE",
+      "GER": "QUAK-SCHUSS",
+      "RUS": "КРЯКОВЫСТРЕЛ",
+      "BRZ": "TIRO QUÁ QUÁ",
+      "KOR": "꽥꽥 샷",
+      "JAP": "ガーガー弾",
+      "CHS": "速射鸭"
+    }
+  },
+  {
+    "id": 169,
+    "key": "UPG_QuackShot_CDesc",
+    "en": "Faster Bullets",
+    "langs": {
+      "ENG": "Faster Bullets",
+      "SPA": "Balas más rápidas",
+      "LAT": "Balas más rápidas",
+      "FRE": "Balles plus rapides",
+      "GER": "Schnellere Kugeln",
+      "RUS": "Ускоренные пули",
+      "BRZ": "Projéteis mais rápidos",
+      "KOR": "총알 속도 증가",
+      "JAP": "銃弾速度アップ",
+      "CHS": "子弹速度变快"
+    }
+  },
+  {
+    "id": 170,
+    "key": "UPG_QuackShot_TDesc",
+    "en": "Your Bullets are 30% faster",
+    "langs": {
+      "ENG": "Your Bullets are 30% faster",
+      "SPA": "Tus balas son un 30 % más rápidas",
+      "LAT": "Tus balas son un 30 % más rápidas.",
+      "FRE": "Vos balles sont 30 % plus rapides.",
+      "GER": "Deine Kugeln sind 30 % schneller",
+      "RUS": "Ваши пули на 30% быстрее",
+      "BRZ": "Seus projéteis são 30% mais rápidos",
+      "KOR": "총알 속도 30% 증가",
+      "JAP": "銃弾速度が30%増加",
+      "CHS": "你的子弹速度增加 30%"
+    }
+  },
+  {
+    "id": 171,
+    "key": "UPG_FireQuacker_Name",
+    "en": "FIRE QUACKER",
+    "langs": {
+      "ENG": "FIRE QUACKER",
+      "SPA": "PATO DE IMPACTO",
+      "LAT": "PATO PETARDO",
+      "FRE": "COIN COIN BRAISÉ",
+      "GER": "FEUERQUAKER",
+      "RUS": "ОГНЕКРЯК",
+      "BRZ": "PATO ÍGNEO",
+      "KOR": "화염 꽥커",
+      "JAP": "ガーガー爆竹",
+      "CHS": "防火鸭"
+    }
+  },
+  {
+    "id": 172,
+    "key": "UPG_FireQuacker_CDesc",
+    "en": "Immune to Explosions",
+    "langs": {
+      "ENG": "Immune to Explosions",
+      "SPA": "Inmune a explosiones",
+      "LAT": "Inmune a las explosiones",
+      "FRE": "Immunité contre les explosions",
+      "GER": "Immunität gegen Explosionen",
+      "RUS": "Иммунитет ко взрывам",
+      "BRZ": "Imune a explosões",
+      "KOR": "폭발 면역",
+      "JAP": "爆発が無効",
+      "CHS": "对爆炸免疫"
+    }
+  },
+  {
+    "id": 173,
+    "key": "UPG_FireQuacker_TDesc",
+    "en": "Become invulnerable to Explosions, your explosions are 30% bigger",
+    "langs": {
+      "ENG": "Become invulnerable to Explosions, your explosions are 30% bigger",
+      "SPA": "Te vuelves invulnerable a las explosiones y las que provocas tú son un 30 % más grandes",
+      "LAT": "Te vuelves invulnerable a las explosiones y las que tú provocas son un 30 % más grandes.",
+      "FRE": "Obtenez une immunité contre les explosions, et les vôtres sont 30 % plus grandes.",
+      "GER": "Explosionen können dir nichts anhaben, deine Explosionen sind 30 % stärker",
+      "RUS": "Взрывы не вредят вам и увеличиваются на 30%",
+      "BRZ": "Torne-se invulnerável a explosões, suas explosões são 30% maiores",
+      "KOR": "폭발에 무적이 되며, 자신의 폭발 범위 30% 증가",
+      "JAP": "爆発の影響を受けなくなり、自分の爆発が30%大きくなる",
+      "CHS": "你自身对爆炸免疫，你制造的爆炸规模扩大 30%"
+    }
+  },
+  {
+    "id": 174,
+    "key": "UPG_QuackBombs_Name",
+    "en": "QUACK BOMBS",
+    "langs": {
+      "ENG": "QUACK BOMBS",
+      "SPA": "BOMBAS CUAC",
+      "LAT": "PATIBOMBAS",
+      "FRE": "CANETON À RETARDEMENT",
+      "GER": "QUAK-BOMBEN",
+      "RUS": "КРЯКОБОМБЫ",
+      "BRZ": "BOMBAS QUÁ",
+      "KOR": "꽥꽥 폭탄",
+      "JAP": "ガーガー爆弾",
+      "CHS": "爆弹鸭"
+    }
+  },
+  {
+    "id": 175,
+    "key": "UPG_QuackBombs_CDesc",
+    "en": "Explosive Bullets after getting a Shield",
+    "langs": {
+      "ENG": "Explosive Bullets after getting a Shield",
+      "SPA": "Balas explosivas tras conseguir un escudo",
+      "LAT": "Balas explosivas luego de obtener un escudo",
+      "FRE": "Balles explosives avec un bouclier",
+      "GER": "Explosive Kugeln nach einem Schild",
+      "RUS": "Взрывчатые пули после получения щита",
+      "BRZ": "Projéteis explosivos após obter um escudo",
+      "KOR": "보호막 획득 후 폭발성 총알 공격",
+      "JAP": "シールドを得てから爆発弾",
+      "CHS": "获得护盾后发射爆炸子弹"
+    }
+  },
+  {
+    "id": 176,
+    "key": "UPG_QuackBombs_TDesc",
+    "en": "After gaining a Shield, your next shot is an Explosive Bullet (+1 per Stack)",
+    "langs": {
+      "ENG": "After gaining a Shield, your next shot is an Explosive Bullet (+1 per Stack)",
+      "SPA": "Tras conseguir un escudo, tu siguiente disparo es una bala explosiva (+1 por acumulación)",
+      "LAT": "Después de obtener un escudo, tu siguiente disparo es una bala explosiva (+1 por acumulación).",
+      "FRE": "Vous tirez une balle explosive lorsque vous obtenez un bouclier (+1 à chaque cumul).",
+      "GER": "Wenn du einen Schild erhältst, ist deine nächste Kugel explosiv (+1 pro gestapelte Einheit)",
+      "RUS": "После получения щита следующая пуля становится взрывчатой (+1 за заряд)",
+      "BRZ": "Após ganhar um escudo, seu próximo tiro é um projétil explosivo (+1 por acúmulo)",
+      "KOR": "보호막 획득 후 다음 공격이 폭발 총알(스택당 +1)",
+      "JAP": "シールドを得た後に発射する銃弾が爆発弾になる(スタックごとに+1)",
+      "CHS": "获得护盾后的下一发子弹必定为爆炸子弹（每层 +1 爆炸子弹数量）"
+    }
+  },
+  {
+    "id": 177,
+    "key": "UPG_HigherDuck_Name",
+    "en": "HIGHER DUCK",
+    "langs": {
+      "ENG": "HIGHER DUCK",
+      "SPA": "PATAS LARGAS",
+      "LAT": "PATILARGO",
+      "FRE": "CANNES DE SERIN",
+      "GER": "HÖHENENTE",
+      "RUS": "ПРЫГОУТКА",
+      "BRZ": "PATO NAS ALTURAS",
+      "KOR": "높이 나는 오리",
+      "JAP": "あひるの高みへ",
+      "CHS": "跳高鸭"
+    }
+  },
+  {
+    "id": 178,
+    "key": "UPG_HigherDuck_CDesc",
+    "en": "Jump Higher",
+    "langs": {
+      "ENG": "Jump Higher",
+      "SPA": "Salta más alto",
+      "LAT": "Salta más alto",
+      "FRE": "Saut plus haut",
+      "GER": "Höher springen",
+      "RUS": "Высокие прыжки",
+      "BRZ": "Pule mais alto",
+      "KOR": "점프 높이 증가",
+      "JAP": "より高くジャンプ",
+      "CHS": "跳得更高"
+    }
+  },
+  {
+    "id": 179,
+    "key": "UPG_HigherDuck_TDesc",
+    "en": "Your Jetpack is 20% Stronger",
+    "langs": {
+      "ENG": "Your Jetpack is 20% Stronger",
+      "SPA": "Tu propulsor es un 20 % más potente",
+      "LAT": "Tu propulsor es un 20 % más potente.",
+      "FRE": "Votre jetpack est 20 % plus puissant.",
+      "GER": "Dein Jetpack ist um 20 % stärker",
+      "RUS": "Реактивный ранец на 20% мощнее",
+      "BRZ": "Sua mochila a jato é 20% mais potente",
+      "KOR": "제트팩 성능 20% 향상",
+      "JAP": "ジェットパックが20%強力になる",
+      "CHS": "你的喷气背包功率提升 20%"
+    }
+  },
+  {
+    "id": 180,
+    "key": "UPG_DuckHole_Name",
+    "en": "DUCK HOLE",
+    "langs": {
+      "ENG": "DUCK HOLE",
+      "SPA": "AGUJERO PATO",
+      "LAT": "PATAGUJERO",
+      "FRE": "DESTRUCTEUR",
+      "GER": "ENTENLOCH",
+      "RUS": "УТКОДЫРА",
+      "BRZ": "BURACO DO PATO",
+      "KOR": "오리 블랙홀",
+      "JAP": "あひるホール",
+      "CHS": "鸭洞"
+    }
+  },
+  {
+    "id": 181,
+    "key": "UPG_DuckHole_CDesc",
+    "en": "Create a Black Hole after a pentakill",
+    "langs": {
+      "ENG": "Create a Black Hole after a pentakill",
+      "SPA": "Crea un agujero negro después de matar a 5",
+      "LAT": "Crea un agujero negro luego de matar a 5",
+      "FRE": "Trou noir après 5 éliminations",
+      "GER": "Erzeuge nach einem Pentakill ein Schwarzes Loch",
+      "RUS": "За убийство 5 врагов открыватеся чёрная дыра",
+      "BRZ": "Crie um buraco negro após cinco eliminações",
+      "KOR": "5연속 처치 시 블랙홀 생성",
+      "JAP": "ペンタキル後にブラックホールを生成",
+      "CHS": "在五杀后创造一个黑洞"
+    }
+  },
+  {
+    "id": 182,
+    "key": "UPG_DuckHole_TDesc",
+    "en": "Killing 5 Enemies within 1 Second Creates a Black Hole (Increase duration and size per Stack)",
+    "langs": {
+      "ENG": "Killing 5 Enemies within 1 Second Creates a Black Hole (Increase duration and size per Stack)",
+      "SPA": "Matar a 5 enemigos en 1 segundo crea un agujero negro (su duración y tamaño aumentan con cada acumulación)",
+      "LAT": "Matar a 5 enemigos en 1 segundo crea un agujero negro (su duración y tamaño aumentan con cada acumulación).",
+      "FRE": "Éliminez 5 ennemis en 1 seconde pour créer un trou noir (la taille et la durée augmentent à chaque cumul).",
+      "GER": "Wenn du in 1 Sekunde 5 Gegner tötest, erzeugst du ein Schwarzes Loch (größer und von längerer Dauer pro gestapelte Einheit)",
+      "RUS": "При убийстве 5 врагов за 1 сек. открывается чёрная дыра (больше длительность и размер за заряд)",
+      "BRZ": "Eliminar 5 inimigos em 1 s cria um buraco negro (aumenta a duração e o tamanho por acúmulo)",
+      "KOR": "1초 내에 적을 5연속 처치하면 블랙홀 생성(스택당 지속 시간 및 크기 증가)",
+      "JAP": "1秒以内に5体の敵を倒すとブラックホールを生成する(スタックごとに持続時間とサイズが増加する)",
+      "CHS": "在 1 秒内击杀 5 名敌人会创造一个黑洞（持续时间与体积随层数增加）"
+    }
+  },
+  {
+    "id": 183,
+    "key": "UPG_PayDuck_Name",
+    "en": "PAYDUCK",
+    "langs": {
+      "ENG": "PAYDUCK",
+      "SPA": "PATAPUM",
+      "LAT": "PATAPUM",
+      "FRE": "PLUMAGE DÉTONANT",
+      "GER": "RACHEENTE",
+      "RUS": "ВЗРЫВОУТКА",
+      "BRZ": "PATO-BOMBA",
+      "KOR": "페이덕",
+      "JAP": "ペイダック",
+      "CHS": "复仇鸭"
+    }
+  },
+  {
+    "id": 184,
+    "key": "UPG_PayDuck_CDesc",
+    "en": "Your Shield Explodes",
+    "langs": {
+      "ENG": "Your Shield Explodes",
+      "SPA": "Tu escudo explota",
+      "LAT": "Tu escudo explota",
+      "FRE": "Explosion du bouclier",
+      "GER": "Dein Schild explodiert",
+      "RUS": "Ваш щит взрывается",
+      "BRZ": "Seu escudo explode",
+      "KOR": "보호막 폭발",
+      "JAP": "シールド爆発",
+      "CHS": "你的护盾会爆炸"
+    }
+  },
+  {
+    "id": 185,
+    "key": "UPG_PayDuck_TDesc",
+    "en": "Explode when you take damage (70% bigger Explosion per Stack)",
+    "langs": {
+      "ENG": "Explode when you take damage (70% bigger Explosion per Stack)",
+      "SPA": "Hay una explosión cuando recibes daño (+70 % de radio de explosión con cada acumulación)",
+      "LAT": "El escudo explota cuando recibes daño (+70 % de radio de explosión con cada acumulación).",
+      "FRE": "Explosez lorsque vous subissez des dégâts (explosion 70 % plus grande à chaque cumul).",
+      "GER": "Explodiert, wenn du Schaden erleidest (70 % größere Explosion pro gestapelte Einheit)",
+      "RUS": "Взрыв при получении урона (на 70% больше за заряд)",
+      "BRZ": "Explode ao receber dano (explosão 70% maior por acúmulo)",
+      "KOR": "피해를 입으면 폭발(스택당 폭발 범위 70% 증가)",
+      "JAP": "ダメージを受けると爆発する(スタックごとに爆発が70%増加)",
+      "CHS": "受到伤害时制造爆炸（每层增加爆炸规模 70%）"
+    }
+  },
+  {
+    "id": 186,
+    "key": "UPG_QuickQuack_Name",
+    "en": "QUICK-QUACK",
+    "langs": {
+      "ENG": "QUICK-QUACK",
+      "SPA": "DINÁMICUAC",
+      "LAT": "RAPICUAC",
+      "FRE": "PIAF VÉLOCE",
+      "GER": "SCHNELL-QUAK",
+      "RUS": "БЫСТРОКРЯК",
+      "BRZ": "PATO VELOZ",
+      "KOR": "더블 꽥꽥",
+      "JAP": "クイックガーガー",
+      "CHS": "快枪鸭"
+    }
+  },
+  {
+    "id": 187,
+    "key": "UPG_QuickQuack_CDesc",
+    "en": "DOUBLE Attack Speed",
+    "langs": {
+      "ENG": "DOUBLE Attack Speed",
+      "SPA": "Velocidad de ataque doble",
+      "LAT": "Velocidad de ataque doble",
+      "FRE": "Vitesse d'attaque doublée",
+      "GER": "DOPPELTES Angriffstempo",
+      "RUS": "ДВОЙНАЯ скорость атаки",
+      "BRZ": "Velocidade de ataque dobrada",
+      "KOR": "공격 속도 2배 증가",
+      "JAP": "攻撃速度2倍",
+      "CHS": "攻击速度翻倍"
+    }
+  },
+  {
+    "id": 188,
+    "key": "UPG_QuickQuack_TDesc",
+    "en": "Double your Attack Speed",
+    "langs": {
+      "ENG": "Double your Attack Speed",
+      "SPA": "Dobla tu velocidad de ataque",
+      "LAT": "Duplica tu velocidad de ataque.",
+      "FRE": "Doublez votre vitesse d'attaque.",
+      "GER": "Verdoppelt dein Angriffstempo",
+      "RUS": "Скорость атаки удваивается",
+      "BRZ": "Dobre sua velocidade de ataque",
+      "KOR": "공격 속도 2배 증가",
+      "JAP": "攻撃速度が2倍になる",
+      "CHS": "你的攻击速度加倍"
+    }
+  },
+  {
+    "id": 189,
+    "key": "UPG_SlowQuack_Name",
+    "en": "SLOW-QUACK",
+    "langs": {
+      "ENG": "SLOW-QUACK",
+      "SPA": "TRANQUICUAC",
+      "LAT": "LENTICUAC",
+      "FRE": "KRONERGIVORE",
+      "GER": "ZEIT-QUAK",
+      "RUS": "МЕДЛЕННОКРЯК",
+      "BRZ": "PATO ENERGIZADO",
+      "KOR": "슬로우 꽥꽥",
+      "JAP": "スロウガーガー",
+      "CHS": "悠闲鸭"
+    }
+  },
+  {
+    "id": 190,
+    "key": "UPG_SlowQuack_CDesc",
+    "en": "Amplify max. Krono-Energy by x1.5",
+    "langs": {
+      "ENG": "Amplify max. Krono-Energy by x1.5",
+      "SPA": "Multiplica tu máx. de kronoenergía por 1,5",
+      "LAT": "Multiplica la kronoenergía máxima por 1,5",
+      "FRE": "Kronergie max multipliée par 1,5",
+      "GER": "Verstärkt die max. Krono-Energie auf das 1,5-Fache",
+      "RUS": "Умножение максимальной кроноэнергии на 1,5",
+      "BRZ": "Aumenta a energia-krono máx. em x1,5",
+      "KOR": "최대 크로노 에너지 1.5배 증폭",
+      "JAP": "最大クロノエネルギーを1.5倍に増幅",
+      "CHS": "你的最大时空能量 x1.5"
+    }
+  },
+  {
+    "id": 191,
+    "key": "UPG_SlowQuack_TDesc",
+    "en": "Amplify your max. Krono-Energy by 1.5x after other increases\n",
+    "langs": {
+      "ENG": "Amplify your max. Krono-Energy by 1.5x after other increases\n",
+      "SPA": "Multiplica tu máx. de kronoenergía por 1,5 tras otros aumentos",
+      "LAT": "Multiplica tu kronoenergía máxima por 1,5 después de otros aumentos.",
+      "FRE": "Multipliez votre kronergie max par 1,5 après d'autres augmentations.",
+      "GER": "Verstärkt deine max. Krono-Energie nach anderen Steigerungen auf das 1,5-Fache",
+      "RUS": "Максимальная кроноэнергиия увеличивается в 1,5 раза после остальных прибавок",
+      "BRZ": "Amplifique sua energia-krono máxima em x1,5 após outros aumentos",
+      "KOR": "다른 증가 적용 후 최대 크로노 에너지 1.5배 증폭",
+      "JAP": "他の増加後に最大クロノエネルギーを1.5倍に増幅する",
+      "CHS": "在计算其他加成后，将你的最大时空能量放大为 1.5 倍"
+    }
+  },
+  {
+    "id": 192,
+    "key": "UPG_GravityQuack_Name",
+    "en": "GRAVITY QUACK",
+    "langs": {
+      "ENG": "GRAVITY QUACK",
+      "SPA": "GRAVEDAD CUAC",
+      "LAT": "GRAVEDAD CUAC",
+      "FRE": "DRANAC",
+      "GER": "SCHWERKRAFT-QUAK",
+      "RUS": "ГРАВИКРЯК",
+      "BRZ": "QUÁ-VIDADE",
+      "KOR": "중력 꽥꽥",
+      "JAP": "重力あひる",
+      "CHS": "重力鸭"
+    }
+  },
+  {
+    "id": 193,
+    "key": "UPG_GravityQuack_CDesc",
+    "en": "Invert Gravity when you dash while in Krono-Time",
+    "langs": {
+      "ENG": "Invert Gravity when you dash while in Krono-Time",
+      "SPA": "Invierte la gravedad al impulsarse durante el kronotiempo",
+      "LAT": "Invierte la gravedad cuando te impulsas durante el kronotiempo",
+      "FRE": "Gravité inversée si vous tracez pendant le kronotempo",
+      "GER": "Kehrt die Schwerkraft um, wenn du bei Krono-Zeit sprintest",
+      "RUS": "При рывке в кроновремени гравитация инвертируется",
+      "BRZ": "Inverte a gravidade ao usar Ímpeto no tempo-krono",
+      "KOR": "크로노 타임 중 대시 시 중력 반전",
+      "JAP": "クロノタイム時にダッシュすると重力が反転",
+      "CHS": "在时空缓冲状态下冲刺时反转重力"
+    }
+  },
+  {
+    "id": 194,
+    "key": "UPG_GravityQuack_TDesc",
+    "en": "Invert Gravity when you Dash while in Krono-Time (Consumes 20% less energy per stack)",
+    "langs": {
+      "ENG": "Invert Gravity when you Dash while in Krono-Time (Consumes 20% less energy per stack)",
+      "SPA": "Invierte la gravedad al impulsarse durante el kronotiempo (cuesta un 20 % menos de energía con cada acumulación)",
+      "LAT": "Invierte la gravedad cuando te impulsas durante el kronotiempo (consume un 20 % menos de energía por acumulación).",
+      "FRE": "Inversez la gravité lorsque vous tracez pendant le kronotempo (-20 % d'énergie consommée à chaque cumul).",
+      "GER": "Kehrt die Schwerkraft um, wenn du bei Krono-Zeit sprintest (20 % weniger Energieverbrauch pro gestapelte Einheit)",
+      "RUS": "При рывке в кроновремени гравитация инвертируется (тратится на 20% меньше энергии за заряд)",
+      "BRZ": "Inverte a gravidade ao usar Ímpeto em tempo-krono (consome menos 20% de energia por acúmulo)",
+      "KOR": "크로노 타임 중 대시 시 중력 반전(스택당 에너지 소모 20% 감소)",
+      "JAP": "クロノタイム時にダッシュすると重力が反転する(スタックごとに使用エネルギーが20%減少)",
+      "CHS": "在时空缓冲状态下冲刺时反转重力（每层减少 20% 能量消耗）"
+    }
+  },
+  {
+    "id": 195,
+    "key": "UPG_Duckannon_Name",
+    "en": "DUCKANNON",
+    "langs": {
+      "ENG": "DUCKANNON",
+      "SPA": "CUACAÑÓN",
+      "LAT": "CUACAÑÓN",
+      "FRE": "CANACANON",
+      "GER": "QUAKANONE",
+      "RUS": "УТКОПУШКА",
+      "BRZ": "PATO-CANHÃO",
+      "KOR": "오리 대포",
+      "JAP": "あひるキャノン",
+      "CHS": "鸭农炮"
+    }
+  },
+  {
+    "id": 196,
+    "key": "UPG_Duckannon_CDesc",
+    "en": "Shoot Multi Bullets",
+    "langs": {
+      "ENG": "Shoot Multi Bullets",
+      "SPA": "Dispara varias balas",
+      "LAT": "Dispara varias balas",
+      "FRE": "Balles multiples",
+      "GER": "Verschieße mehrfache Kugeln",
+      "RUS": "Стреляет несколькими пулями",
+      "BRZ": "Dispare vários projéteis",
+      "KOR": "다중 총알 발사",
+      "JAP": "複数銃弾発射",
+      "CHS": "发射多重子弹"
+    }
+  },
+  {
+    "id": 197,
+    "key": "UPG_Duckannon_TDesc",
+    "en": "Shoot +1 Bullets in a cone",
+    "langs": {
+      "ENG": "Shoot +1 Bullets in a cone",
+      "SPA": "Dispara 1 bala más formando un cono",
+      "LAT": "Dispara 1 bala más en forma de cono.",
+      "FRE": "Canardez +1 balle en cône.",
+      "GER": "Verschieße trichterförmig 1 Kugel mehr",
+      "RUS": "Дополнительная пуля",
+      "BRZ": "Dispara +1 projétil em um cone",
+      "KOR": "원뿔 형태로 총알 +1 발사",
+      "JAP": "扇状に銃弾+1を発射する",
+      "CHS": "以锥形范围发射 +1 发子弹"
+    }
+  },
+  {
+    "id": 198,
+    "key": "UPG_PocketDuck_Name",
+    "en": "SUPER DUCKIE",
+    "langs": {
+      "ENG": "SUPER DUCKIE",
+      "SPA": "SUPERPATO",
+      "LAT": "SUPERPATO",
+      "FRE": "SUPER COIN COIN",
+      "GER": "SUPERENTE",
+      "RUS": "СУПЕРУТОЧКА",
+      "BRZ": "SUPER-PATINHO",
+      "KOR": "슈퍼 오리",
+      "JAP": "スーパーあひる",
+      "CHS": "超级鸭鸭"
+    }
+  },
+  {
+    "id": 199,
+    "key": "UPG_PocketDuck_CDesc",
+    "en": "Chance for enemies to drop a SUPER DUCKIE",
+    "langs": {
+      "ENG": "Chance for enemies to drop a SUPER DUCKIE",
+      "SPA": "Los enemigos pueden soltar un Superpato",
+      "LAT": "Los enemigos pueden soltar un Superpato",
+      "FRE": "Chance d'obtenir un Super Coin Coin grâce aux ennemis",
+      "GER": "Chance, dass Gegner eine SUPERENTE fallen lassen",
+      "RUS": "Шанс получить от врагов СУПЕРУТОЧКУ",
+      "BRZ": "Uma chance de os inimigos largarem um SUPER-PATINHO",
+      "KOR": "적이 슈퍼 오리를 드롭할 확률",
+      "JAP": "敵がスーパーあひるを落とす可能性",
+      "CHS": "敌人有几率掉落超级鸭鸭"
+    }
+  },
+  {
+    "id": 200,
+    "key": "UPG_PocketDuck_TDesc",
+    "en": "2% Chance for enemies to drop a Super Duckie (+2% per Stack)",
+    "langs": {
+      "ENG": "2% Chance for enemies to drop a Super Duckie (+2% per Stack)",
+      "SPA": "2 % de probabilidad de que los enemigos suelten un Superpato (+2 % por acumulación)",
+      "LAT": "2 % de probabilidad de que los enemigos suelten un Superpato (+2 % por acumulación).",
+      "FRE": "Les ennemis ont 2 % de chances de vous octroyer un Super Coin Coin (+2 % à chaque cumul).",
+      "GER": "Chance von 2 %, dass Gegner eine Superente fallen lassen (+2 % pro gestapelte Einheit)",
+      "RUS": "Враги роняют СУПЕРУТОЧКУ с шансом 2% (+2% за заряд)",
+      "BRZ": "2% de chance de os inimigos largarem um Super-Patinho (+2% por acúmulo)",
+      "KOR": "적이 2% 확률로 슈퍼 오리 드롭(스택당 +2%)",
+      "JAP": "2%の確率で敵がスーパーあひるを落とす(スタックごとに+2%)",
+      "CHS": "敌人有 2% 几率掉落超级鸭鸭（每层 +2% 掉落率）"
+    }
+  },
+  {
+    "id": 201,
+    "key": "UPG_FlashyDuck_Name",
+    "en": "FLASHY DUCK",
+    "langs": {
+      "ENG": "FLASHY DUCK",
+      "SPA": "PATIDIFUSO",
+      "LAT": "PATO VELOZ",
+      "FRE": "INSAISISSABLE",
+      "GER": "BLITZENTE",
+      "RUS": "МЕЛЬКОУТКА",
+      "BRZ": "PATO EXIBIDO",
+      "KOR": "번쩍 오리",
+      "JAP": "派手なあひる",
+      "CHS": "闪电鸭"
+    }
+  },
+  {
+    "id": 202,
+    "key": "UPG_FlashyDuck_CDesc",
+    "en": "Extra Dash",
+    "langs": {
+      "ENG": "Extra Dash",
+      "SPA": "Impulso extra",
+      "LAT": "Impulso extra",
+      "FRE": "Tracez davantage",
+      "GER": "Extra-Sprint",
+      "RUS": "Доп. рывок",
+      "BRZ": "Ímpeto extra",
+      "KOR": "추가 대시",
+      "JAP": "ダッシュアップ",
+      "CHS": "额外冲刺次数"
+    }
+  },
+  {
+    "id": 203,
+    "key": "UPG_FlashyDuck_TDesc",
+    "en": "You can Dash more times in a row (+1 per Stack)",
+    "langs": {
+      "ENG": "You can Dash more times in a row (+1 per Stack)",
+      "SPA": "Puedes impulsarte más veces seguidas (+1 por acumulación)",
+      "LAT": "Puedes impulsarte más veces seguidas (+1 por acumulación).",
+      "FRE": "Tracez plusieurs fois d'affilée (+1 à chaque cumul).",
+      "GER": "Du kannst öfter hintereinander sprinten (+1-mal pro gestapelte Einheit)",
+      "RUS": "Можно делать несколько рывков подряд (+1 за заряд)",
+      "BRZ": "É possível usar Ímpeto mais vezes seguidas (+1 por acúmulo)",
+      "KOR": "연속 대시 횟수 증가(스택당 +1)",
+      "JAP": "連続でできるダッシュ数が増加する(スタックごとに+1)",
+      "CHS": "你可以连续冲刺更多次数（每层冲刺次数 + 1）"
+    }
+  },
+  {
+    "id": 204,
+    "key": "UPG_ZenDuck_Name",
+    "en": "ZEN DUCK",
+    "langs": {
+      "ENG": "ZEN DUCK",
+      "SPA": "EQUILICUAC",
+      "LAT": "PATO ZEN",
+      "FRE": "BEC ZEN",
+      "GER": "ZEN-ENTE",
+      "RUS": "ДЗЕН-УТКА",
+      "BRZ": "PATO ZEN",
+      "KOR": "도인 오리",
+      "JAP": "禅あひる",
+      "CHS": "禅意鸭"
+    }
+  },
+  {
+    "id": 205,
+    "key": "UPG_ZenDuck_CDesc",
+    "en": "Recharge Krono-Energy over Time",
+    "langs": {
+      "ENG": "Recharge Krono-Energy over Time",
+      "SPA": "Recargas kronoenergía con el tiempo",
+      "LAT": "Recarga kronoenergía con el tiempo",
+      "FRE": "Recharge de kronergie progressive",
+      "GER": "Lädt mit der Zeit Krono-Energie auf",
+      "RUS": "Кроноэнергия постепенно восстанавливается",
+      "BRZ": "Recarrega energia-krono ao longo do tempo",
+      "KOR": "시간이 지나면서 크로노 에너지 재충전",
+      "JAP": "時間とともにクロノエネルギーを回復",
+      "CHS": "持续回复时空能量"
+    }
+  },
+  {
+    "id": 206,
+    "key": "UPG_ZenDuck_TDesc",
+    "en": "Recharge Krono-Energy over Time (+1 per Stack)",
+    "langs": {
+      "ENG": "Recharge Krono-Energy over Time (+1 per Stack)",
+      "SPA": "Recargas kronoenergía con el tiempo (+1 por acumulación)",
+      "LAT": "Recarga kronoenergía con el tiempo (+1 por acumulación).",
+      "FRE": "Rechargez progressivement votre kronergie (+1 à chaque cumul).",
+      "GER": "Lädt mit der Zeit Krono-Energie auf (+1 pro gestapelte Einheit)",
+      "RUS": "Кроноэнергия постепенно восстанавливается (+1 за заряд)",
+      "BRZ": "Recarregue a energia-krono ao longo do tempo (+1 por acúmulo)",
+      "KOR": "시간이 지나면서 크로노 에너지 재충전(스택당 +1)",
+      "JAP": "時間とともにクロノエネルギーを回復する(スタックごとに+1)",
+      "CHS": "持续回复时空能量（每层回复次数 +1）"
+    }
+  },
+  {
+    "id": 207,
+    "key": "UPG_DuckLoad_Name",
+    "en": "DUCK LOAD",
+    "langs": {
+      "ENG": "DUCK LOAD",
+      "SPA": "PATICARGA",
+      "LAT": "PATICARGA",
+      "FRE": "PROTECTEUR",
+      "GER": "ENTEN-LADUNG",
+      "RUS": "УТКОЗАРЯД",
+      "BRZ": "PATO CARREGADO",
+      "KOR": "오리의 길",
+      "JAP": "あひるロード",
+      "CHS": "加油鸭"
+    }
+  },
+  {
+    "id": 208,
+    "key": "UPG_DuckLoad_CDesc",
+    "en": "Recharge Krono-Energy when you grab a shield",
+    "langs": {
+      "ENG": "Recharge Krono-Energy when you grab a shield",
+      "SPA": "Recarga kronoenergía al recoger un escudo",
+      "LAT": "Recarga kronoenergía al recoger un escudo",
+      "FRE": "Recharge de kronergie avec un bouclier",
+      "GER": "Lädt Krono-Energie auf, wenn du einen Schild greifst",
+      "RUS": "Перезарядка кроноэнергии со щитом",
+      "BRZ": "Recarrega energia-krono ao pegar um escudo",
+      "KOR": "보호막 획득 시 크로노 에너지 재충전",
+      "JAP": "シールドを得るとクロノエネルギーを回復",
+      "CHS": "获得护盾时补充时空能量"
+    }
+  },
+  {
+    "id": 209,
+    "key": "UPG_DuckLoad_TDesc",
+    "en": "Refill 30 Krono-Energy when grabbing a shield (+30 per Stack)",
+    "langs": {
+      "ENG": "Refill 30 Krono-Energy when grabbing a shield (+30 per Stack)",
+      "SPA": "Recarga 30 de kronoenergía al recoger un escudo (+30 por acumulación)",
+      "LAT": "Repone 30 de kronoenergía cuando recoges un escudo (+30 por acumulación).",
+      "FRE": "Récupérez 30 points de kronergie lorsque vous obtenez un bouclier (+30 à chaque cumul).",
+      "GER": "Füllt 30 Krono-Energie auf, wenn du einen Schild greifst (+30 pro gestapelte Einheit)",
+      "RUS": "Взяв щит, вы получаете 30 ед. кроноэнергии (+30 за заряд)",
+      "BRZ": "Recarregue 30 de energia-krono ao pegar um escudo (+30 por acúmulo)",
+      "KOR": "보호막 획득 시 크로노 에너지 30 재충전(스택당 +30)",
+      "JAP": "シールドを得るとクロノエネルギーを30回復する(スタックごとに+30)",
+      "CHS": "获得护盾时补充 30 时空能量（每层 + 30 能量）"
+    }
+  },
+  {
+    "id": 210,
+    "key": "UPG_QuantumPhoenix_Name",
+    "en": "QUANTUM PHOENIX",
+    "langs": {
+      "ENG": "QUANTUM PHOENIX",
+      "SPA": "FÉNIX CUÁCTICO",
+      "LAT": "FÉNIX CUÁCTICO",
+      "FRE": "SAUVETEUR",
+      "GER": "QUANTEN-PHÖNIX",
+      "RUS": "КВАНТОВЫЙ ФЕНИКС",
+      "BRZ": "FÊNIX QUÂNTICA",
+      "KOR": "퀀텀 피닉스",
+      "JAP": "量子フェニックス",
+      "CHS": "量子凤凰"
+    }
+  },
+  {
+    "id": 211,
+    "key": "UPG_QuantumPhoenix_CDesc",
+    "en": "Save your run",
+    "langs": {
+      "ENG": "Save your run",
+      "SPA": "Te salva la partida",
+      "LAT": "Te salva la partida",
+      "FRE": "Dernier cœur conservé",
+      "GER": "Rette deinen Lauf",
+      "RUS": "Спасение забега",
+      "BRZ": "Salve sua sessão",
+      "KOR": "게임 저장권",
+      "JAP": "ライフを落とさない",
+      "CHS": "救你一命"
+    }
+  },
+  {
+    "id": 212,
+    "key": "UPG_QuantumPhoenix_TDesc",
+    "en": "Survive your last heart",
+    "langs": {
+      "ENG": "Survive your last heart",
+      "SPA": "Sobrevive a tu último corazón",
+      "LAT": "Sobrevive con tu último corazón.",
+      "FRE": "Conservez votre dernier cœur.",
+      "GER": "Überlebe dein letztes Herz",
+      "RUS": "Последнее сердце восстанавливается",
+      "BRZ": "Sobreviva em seu último coração",
+      "KOR": "마지막 생명 연장",
+      "JAP": "一度だけ最後のライフがなくならない",
+      "CHS": "保住你的最后一颗心"
+    }
+  },
+  {
+    "id": 213,
+    "key": "UPG_SlowDuck_Name",
+    "en": "SLOW DUCK",
+    "langs": {
+      "ENG": "SLOW DUCK",
+      "SPA": "PATO LENTO",
+      "LAT": "PATO LENTO",
+      "FRE": "P'TIT SOMME",
+      "GER": "LAHME ENTE",
+      "RUS": "МЕДЛЕННОУТКА",
+      "BRZ": "PATO LENTO",
+      "KOR": "느린 오리",
+      "JAP": "スロウあひる",
+      "CHS": "慢慢来鸭"
+    }
+  },
+  {
+    "id": 214,
+    "key": "UPG_SlowDuck_CDesc",
+    "en": "Super Krono-Time",
+    "langs": {
+      "ENG": "Super Krono-Time",
+      "SPA": "Superkronotiempo",
+      "LAT": "Superkronotiempo",
+      "FRE": "Kronotempo plus lent",
+      "GER": "Super-Krono-Zeit",
+      "RUS": "Замедленное кроновремя",
+      "BRZ": "Super tempo-krono",
+      "KOR": "슈퍼 크로노 타임",
+      "JAP": "スーパークロノタイム",
+      "CHS": "超级时空缓冲"
+    }
+  },
+  {
+    "id": 215,
+    "key": "UPG_SlowDuck_TDesc",
+    "en": "Krono-Time is 30% slower",
+    "langs": {
+      "ENG": "Krono-Time is 30% slower",
+      "SPA": "El kronotiempo es un 30 % más lento",
+      "LAT": "El kronotiempo es un 30 % más lento.",
+      "FRE": "Le kronotempo est 30 % plus lent.",
+      "GER": "Krono-Zeit ist 30 % langsamer",
+      "RUS": "Кроновремя течёт на 30% медленнее",
+      "BRZ": "O tempo-krono é 30% mais lento",
+      "KOR": "크로노 타임 30% 감속",
+      "JAP": "クロノタイムが30%ゆっくりになる",
+      "CHS": "时空缓冲速度减慢 30%"
+    }
+  },
+  {
+    "id": 216,
+    "key": "UPG_GamblerDuck_Name",
+    "en": "GAMBLER DUCK",
+    "langs": {
+      "ENG": "GAMBLER DUCK",
+      "SPA": "LUDÓPATO",
+      "LAT": "LUDÓPATA",
+      "FRE": "FLAMBEUR",
+      "GER": "SPIELER-ENTE",
+      "RUS": "ИГРОУТКА",
+      "BRZ": "PATO APOSTADOR",
+      "KOR": "도박사 오리",
+      "JAP": "ギャンブルあひる",
+      "CHS": "赌徒鸭"
+    }
+  },
+  {
+    "id": 217,
+    "key": "UPG_GamblerDuck_CDesc",
+    "en": "Get 1+ Re-Roll",
+    "langs": {
+      "ENG": "Get 1+ Re-Roll",
+      "SPA": " +1 cambio de patitos",
+      "LAT": "Obtén +1 reintento",
+      "FRE": "Nouveau choix de caneton",
+      "GER": "1-mal neu wählen",
+      "RUS": "Доп. замена",
+      "BRZ": "Receba +1 rolagem",
+      "KOR": "다시 굴림 +1 획득",
+      "JAP": "リロール+1",
+      "CHS": "重掷次数 +1"
+    }
+  },
+  {
+    "id": 218,
+    "key": "UPG_GamblerDuck_TDesc",
+    "en": "Get 1+ Re-Roll when choosing Ducklings per stack",
+    "langs": {
+      "ENG": "Get 1+ Re-Roll when choosing Ducklings per stack",
+      "SPA": "Cambia los patitos a escoger por otros nuevos +1 vez por acumulación",
+      "LAT": "Obtén +1 reintento por acumulación al elegir patitos.",
+      "FRE": "Obtenez +1 nouveau choix de caneton à chaque cumul.",
+      "GER": "Bei der Wahl von Entlingen pro gestapelte Einheit 1-mal neu wählen",
+      "RUS": "Ещё 1 замена при выборе утят за заряд",
+      "BRZ": "Receba +1 rolagem ao escolher patinhos por acúmulo",
+      "KOR": "스택당 새끼 오리 선택 시 다시 굴림 +1 획득",
+      "JAP": "あひるの子を選ぶ際にスタックごとにリロール+1を得る",
+      "CHS": "在选择小鸭时增加 1 次重掷次数（每层 +1 次数）"
+    }
+  },
+  {
+    "id": 219,
+    "key": "UPG_NeoDuck_Name",
+    "en": "NEO DUCK",
+    "langs": {
+      "ENG": "NEO DUCK",
+      "SPA": "NEOPATO",
+      "LAT": "NEOPATO",
+      "FRE": "NEO AILÉ",
+      "GER": "NEO-ENTE",
+      "RUS": "НЕОУТКА",
+      "BRZ": "NEO PATO",
+      "KOR": "네오 오리",
+      "JAP": "ネオあひる",
+      "CHS": "新星鸭"
+    }
+  },
+  {
+    "id": 220,
+    "key": "UPG_NeoDuck_CDesc",
+    "en": "Faster while in  Krono-Time",
+    "langs": {
+      "ENG": "Faster while in  Krono-Time",
+      "SPA": "Más rapidez durante el kronotiempo",
+      "LAT": "Más rapidez durante el kronotiempo",
+      "FRE": "Plus rapide pendant le kronotempo",
+      "GER": "Bei KRONO-Zeit bist du schneller",
+      "RUS": "Быстрее в кроновремени",
+      "BRZ": "Mais rápido no tempo-krono",
+      "KOR": "크로노 타임 중 이동 속도 증가",
+      "JAP": "クロノタイム時に速度アップ",
+      "CHS": "在时空缓冲状态下提升速度"
+    }
+  },
+  {
+    "id": 221,
+    "key": "UPG_NeoDuck_TDesc",
+    "en": "Faster while in Krono-Time",
+    "langs": {
+      "ENG": "Faster while in Krono-Time",
+      "SPA": "Eres más rápida durante el kronotiempo",
+      "LAT": "Eres más rápida durante el kronotiempo.",
+      "FRE": "Vous êtes plus rapide pendant le kronotempo.",
+      "GER": "Bei KRONO-Zeit bist du schneller",
+      "RUS": "Вы двигаетесь быстрее в кроновремени",
+      "BRZ": "Mais rápido no tempo-krono",
+      "KOR": "크로노 타임 중 이동 속도 증가",
+      "JAP": "クロノタイム時に速度が増加する",
+      "CHS": "在时空缓冲状态下提升速度"
+    }
+  },
+  {
+    "id": 222,
+    "key": "UPG_DruidDuck_Name",
+    "en": "DRUID DUCK",
+    "langs": {
+      "ENG": "DRUID DUCK",
+      "SPA": "PATO DRUIDA",
+      "LAT": "PATO DRUIDA",
+      "FRE": "CANARD DRUIDE",
+      "GER": "DRUIDEN-ENTE",
+      "RUS": "УТКА-ДРУИД",
+      "BRZ": "PATO DRUIDA",
+      "KOR": "드루이드 오리",
+      "JAP": "ドルイドあひる",
+      "CHS": "德鲁伊鸭"
+    }
+  },
+  {
+    "id": 223,
+    "key": "UPG_DruidDuck_CDesc",
+    "en": "Kronits give more energy",
+    "langs": {
+      "ENG": "Kronits give more energy",
+      "SPA": "Los kronitos otorgan más energía",
+      "LAT": "Los kronitos otorgan más energía",
+      "FRE": "Plus d'énergie grâce aux kronokristos",
+      "GER": "Kronits geben mehr Energie",
+      "RUS": "Крониты дают больше энергии",
+      "BRZ": "Kronacos dão mais energia",
+      "KOR": "크로닛이 에너지 추가 제공",
+      "JAP": "クロニットで得るエネルギーアップ",
+      "CHS": "时间水晶给予你更多能量"
+    }
+  },
+  {
+    "id": 224,
+    "key": "UPG_DruidDuck_TDesc",
+    "en": "Kronits give +5 more energy per stack",
+    "langs": {
+      "ENG": "Kronits give +5 more energy per stack",
+      "SPA": "Los kronitos otorgan 5 más de energía por acumulación",
+      "LAT": "Los kronitos otorgan +5 de energía por acumulación.",
+      "FRE": "Obtenez +5 d'énergie grâce aux kronokristos à chaque cumul.",
+      "GER": "Kronits geben 5 Energie zusätzlich pro gestapelte Einheit",
+      "RUS": "Крониты дают +5 ед. энергии за заряд",
+      "BRZ": "Kronacos fornecem +5 de energia por acúmulo",
+      "KOR": "스택당 크로닛이 에너지 +5 이상 추가 제공",
+      "JAP": "クロニットで得るエネルギーがスタックごとに5増加する",
+      "CHS": "时间水晶给予你更多能量（每层 +5 能量）"
+    }
+  },
+  {
+    "id": 225,
+    "key": "UPG_TurtleDuck_Name",
+    "en": "TURTLE DUCK",
+    "langs": {
+      "ENG": "TURTLE DUCK",
+      "SPA": "PATORTUGO",
+      "LAT": "PATORTUGO",
+      "FRE": "CARAPACE",
+      "GER": "PANZER-ENTE",
+      "RUS": "УТКА-ЧЕРЕПАХА",
+      "BRZ": "PATO TARTARUGA",
+      "KOR": "거북이 오리",
+      "JAP": "タートルあひる",
+      "CHS": "龟壳鸭"
+    }
+  },
+  {
+    "id": 226,
+    "key": "UPG_TurtleDuck_CDesc",
+    "en": "Deflect Bullets",
+    "langs": {
+      "ENG": "Deflect Bullets",
+      "SPA": "Desvía balas",
+      "LAT": "Desvía las balas",
+      "FRE": "Balles déviées",
+      "GER": "Lenke Kugeln ab",
+      "RUS": "Отбивает пули",
+      "BRZ": "Desvio de projéteis",
+      "KOR": "총알 반사",
+      "JAP": "銃弾反射",
+      "CHS": "偏转子弹"
+    }
+  },
+  {
+    "id": 227,
+    "key": "UPG_TurtleDuck_TDesc",
+    "en": "Get a force shield that deflects bullets (Bigger per stack)",
+    "langs": {
+      "ENG": "Get a force shield that deflects bullets (Bigger per stack)",
+      "SPA": "Obtén un campo de fuerza que desvía las balas (más grande con cada acumulación)",
+      "LAT": "Obtén un campo de fuerza que desvía las balas (se agranda con cada acumulación).",
+      "FRE": "Obtenez un bouclier de force qui fait dévier les balles (plus grand à chaque cumul).",
+      "GER": "Erhalte einen Kraftschild, der Kugeln ablenkt (größer pro gestapelte Einheit)",
+      "RUS": "Получите силовой щит, отражающий пули (больше за заряд)",
+      "BRZ": "Obtenha um escudo de energia que desvia projéteis (maior por acúmulo)",
+      "KOR": "총알을 반사하는 보호막 획득(스택당 크기 증가)",
+      "JAP": "銃弾を反射するフォースシールドを得る(スタックごとに大きくなる)",
+      "CHS": "获得能偏转子弹的力场护盾（体积随层数增加而扩大）"
+    }
+  },
+  {
+    "id": 228,
+    "key": "UPG_Quackgnet_Name",
+    "en": "QUACKGNET",
+    "langs": {
+      "ENG": "QUACKGNET",
+      "SPA": "RED CUÁCTICA",
+      "LAT": "CUAGNETO",
+      "FRE": "AIMANT PALMÉ",
+      "GER": "QUAKGNET",
+      "RUS": "КРЯКНИТ",
+      "BRZ": "MAGNEPÁTICO",
+      "KOR": "자석 오리",
+      "JAP": "ガーガー網",
+      "CHS": "磁力鸭"
+    }
+  },
+  {
+    "id": 229,
+    "key": "UPG_Quackgnet_CDesc",
+    "en": "Absorb Kronits from a distance",
+    "langs": {
+      "ENG": "Absorb Kronits from a distance",
+      "SPA": "Absorbe kronitos desde lejos",
+      "LAT": "Absorbe kronitos desde lejos",
+      "FRE": "Absorption de kronokristos à distance",
+      "GER": "Zieht Kronits aus Entfernung an",
+      "RUS": "Поглощение кронитов издали",
+      "BRZ": "Absorva kronacos à distância",
+      "KOR": "원거리에서 크로닛 흡수",
+      "JAP": "遠くからクロニットを吸収",
+      "CHS": "从远距离吸取时间水晶"
+    }
+  },
+  {
+    "id": 230,
+    "key": "UPG_Quackgnet_TDesc",
+    "en": "Absorb Kronits from a distance (Bigger range per stack)",
+    "langs": {
+      "ENG": "Absorb Kronits from a distance (Bigger range per stack)",
+      "SPA": "Absorbe kronitos desde lejos (mayor alcance con cada acumulación)",
+      "LAT": "Absorbe kronitos desde lejos (mayor alcance con cada acumulación).",
+      "FRE": "Absorbez les kronokristos à distance (plus grande portée à chaque cumul).",
+      "GER": "Zieht Kronits aus Entfernung an (mehr Reichweite pro gestapelte Einheit)",
+      "RUS": "Вы поглощаете крониты издали (дальность увеличивается за заряд)",
+      "BRZ": "Absorva kronacos à distância (maior alcance por acúmulo)",
+      "KOR": "원거리에서 크로닛 흡수(스택당 범위 증가)",
+      "JAP": "遠くからクロニットを吸収する(スタックごとに範囲が増加する)",
+      "CHS": "从远距离吸取时间水晶（距离随层数增加）"
+    }
+  },
+  {
+    "id": 231,
+    "key": "UPG_HomingQuacks_Name",
+    "en": "HOMING QUACKS",
+    "langs": {
+      "ENG": "HOMING QUACKS",
+      "SPA": "TELÉPATO",
+      "LAT": "TELECUAC",
+      "FRE": "CANARD FUNESTE",
+      "GER": "ZIELERQUACKUNG",
+      "RUS": "НАВОДЯЩИЕСЯ КРЯКИ",
+      "BRZ": "QUÁ QUÁ TELEGUIADO",
+      "KOR": "꽥꽥 유도탄",
+      "JAP": "ホーミングガーガー",
+      "CHS": "导航鸭"
+    }
+  },
+  {
+    "id": 232,
+    "key": "UPG_HomingQuacks_CDesc",
+    "en": "Homing Bullets",
+    "langs": {
+      "ENG": "Homing Bullets",
+      "SPA": "Balas teledirigidas",
+      "LAT": "Balas teledirigidas",
+      "FRE": "Balles à tête chercheuse",
+      "GER": "Zielsuchende Kugeln",
+      "RUS": "Самонаводящиеся пули",
+      "BRZ": "Projéteis teleguiados",
+      "KOR": "유도 총알",
+      "JAP": "自動追尾銃弾",
+      "CHS": "追踪子弹"
+    }
+  },
+  {
+    "id": 233,
+    "key": "UPG_HomingQuacks_TDesc",
+    "en": "Your bullets move towards enemies (Stronger per stack)",
+    "langs": {
+      "ENG": "Your bullets move towards enemies (Stronger per stack)",
+      "SPA": "Tus balas buscan a los enemigos (se hacen más fuertes con cada acumulación)",
+      "LAT": "Tus balas buscan a los enemigos (se potencian con cada acumulación).",
+      "FRE": "Vos balles se dirigent vers les ennemis (plus puissantes à chaque cumul).",
+      "GER": "Deine Kugeln richten sich nach Gegnern aus (stärker pro gestapelte Einheit)",
+      "RUS": "Пули сами летят во врагов (сильнее за заряд)",
+      "BRZ": "Seus projéteis se movem em direção aos inimigos (mais fortes por acúmulo)",
+      "KOR": "총알이 적을 따라 이동(스택당 강화)",
+      "JAP": "銃弾が敵に向かっていく(スタックごとにより強力になる)",
+      "CHS": "你的子弹必定飞向敌人（威力随层数增加）"
+    }
+  },
+  {
+    "id": 234,
+    "key": "QUO_Narrative_W1_P3_7_01",
+    "en": "SIMULATION ENDS HERE",
+    "langs": {
+      "ENG": "SIMULATION ENDS HERE",
+      "SPA": "LA SIMULACIÓN ACABA AQUÍ",
+      "LAT": "AQUÍ TERMINA LA SIMULACIÓN",
+      "FRE": "FIN DE LA SIMULATION",
+      "GER": "ENDE DER SIMULATION",
+      "RUS": "СИМУЛЯЦИЯ ОКОНЧЕНА",
+      "BRZ": "A SIMULAÇÃO TERMINA AQUI",
+      "KOR": "시뮬레이션 여기서 종료",
+      "JAP": "シミュレーションはここまで",
+      "CHS": "模拟到此结束"
+    }
+  },
+  {
+    "id": 235,
+    "key": "QUO_Narrative_W1_P3_7_02",
+    "en": "REALITY IS A SIMULATION AS WELL",
+    "langs": {
+      "ENG": "REALITY IS A SIMULATION AS WELL",
+      "SPA": "LA REALIDAD TAMBIÉN ES UNA SIMULACIÓN",
+      "LAT": "LA REALIDAD TAMBIÉN ES UNA SIMULACIÓN",
+      "FRE": "NOUS VIVONS DANS UNE SIMULATION",
+      "GER": "AUCH DIE REALITÄT IST EINE SIMULATION",
+      "RUS": "РЕАЛЬНОСТЬ — ТОЖЕ СИМУЛЯЦИЯ",
+      "BRZ": "A REALIDADE TAMBÉM É UMA SIMULAÇÃO",
+      "KOR": "현실도 결국 시뮬레이션일 뿐",
+      "JAP": "現実もシミュレーションだ",
+      "CHS": "但现实也是一种模拟"
+    }
+  },
+  {
+    "id": 236,
+    "key": "QUO_Narrative_W1_P3_7_03",
+    "en": "THE WORLD NEEDS YOU",
+    "langs": {
+      "ENG": "THE WORLD NEEDS YOU",
+      "SPA": "EL MUNDO TE NECESITA",
+      "LAT": "EL MUNDO TE NECESITA",
+      "FRE": "LE MONDE A BESOIN DE VOUS",
+      "GER": "DIE WELT BRAUCHT DICH",
+      "RUS": "МИР НУЖДАЕТСЯ В ВАС",
+      "BRZ": "O MUNDO PRECISA DE VOCÊ",
+      "KOR": "세상이 당신을 기다립니다",
+      "JAP": "世界が君を必要としている",
+      "CHS": "世界需要你"
+    }
+  },
+  {
+    "id": 237,
+    "key": "QUO_Narrative_W1_P3_7_04",
+    "en": "YOU SHOULD NOT BE HERE",
+    "langs": {
+      "ENG": "YOU SHOULD NOT BE HERE",
+      "SPA": "NO DEBERÍAS ESTAR AQUÍ",
+      "LAT": "NO DEBERÍAS ESTAR AQUÍ",
+      "FRE": "VOUS N'AVEZ RIEN À FAIRE ICI",
+      "GER": "DU SOLLTEST NICHT HIER SEIN",
+      "RUS": "ВАМ СЮДА НЕЛЬЗЯ",
+      "BRZ": "VOCÊ NÃO DEVERIA ESTAR AQUI",
+      "KOR": "여기를 떠나세요",
+      "JAP": "ここにいるべきではない",
+      "CHS": "你不应该在这里"
+    }
+  },
+  {
+    "id": 238,
+    "key": "QUO_Narrative_W1_P3_7_05",
+    "en": "SEIZE THE DAY",
+    "langs": {
+      "ENG": "SEIZE THE DAY",
+      "SPA": "APROVECHA EL MOMENTO",
+      "LAT": "APROVECHA EL MOMENTO",
+      "FRE": "CARPE DIEM",
+      "GER": "NUTZE DEN TAG",
+      "RUS": "НЕ ТРАТЬТЕ ВРЕМЯ",
+      "BRZ": "CURTA O DIA",
+      "KOR": "이 순간을 즐기세요",
+      "JAP": "今を生きろ",
+      "CHS": "珍惜你的时间"
+    }
+  },
+  {
+    "id": 239,
+    "key": "QUO_Narrative_W1_P3_7_06",
+    "en": "GO DO IT",
+    "langs": {
+      "ENG": "GO DO IT",
+      "SPA": "PONTE A ELLO",
+      "LAT": "VE Y HAZLO",
+      "FRE": "AU BOULOT",
+      "GER": "TU ES JETZT",
+      "RUS": "ВПЕРЁД",
+      "BRZ": "FAÇA ISSO",
+      "KOR": "행동하세요",
+      "JAP": "さあ行け",
+      "CHS": "做该做的事吧"
+    }
+  },
+  {
+    "id": 240,
+    "key": "QUO_Narrative_W1_P3_7_07",
+    "en": "NOTHINGNESS",
+    "langs": {
+      "ENG": "NOTHINGNESS",
+      "SPA": "LA NADA",
+      "LAT": "LA NADA MISMA",
+      "FRE": "C'EST LE NÉANT",
+      "GER": "NICHTSHEIT",
+      "RUS": "НИЧТО",
+      "BRZ": "DESESPERANÇA",
+      "KOR": "빈 공간",
+      "JAP": "虚無",
+      "CHS": "即使毫无价值"
+    }
+  },
+  {
+    "id": 241,
+    "key": "QUO_Narrative_W1_P3_7_08",
+    "en": "NOTHINGNESS",
+    "langs": {
+      "ENG": "NOTHINGNESS",
+      "SPA": "LA NADA",
+      "LAT": "LA NADA MISMA",
+      "FRE": "LE VIDE ABYSSAL",
+      "GER": "NICHTSHEIT",
+      "RUS": "НИЧТО",
+      "BRZ": "DESESPERANÇA",
+      "KOR": "빈 공간",
+      "JAP": "虚無",
+      "CHS": "即使毫无意义"
+    }
+  },
+  {
+    "id": 242,
+    "key": "CDT_DuckParadox",
+    "en": "Credits",
+    "langs": {
+      "ENG": "Credits",
+      "SPA": "Créditos",
+      "LAT": "Créditos",
+      "FRE": "Crédits",
+      "GER": "Mitwirkende",
+      "RUS": "Авторы",
+      "BRZ": "Créditos",
+      "KOR": "만든 사람들",
+      "JAP": "クレジット",
+      "CHS": "制作人员"
+    }
+  },
+  {
+    "id": 243,
+    "key": "CDT_ThanksForPlaying",
+    "en": "THANKS FOR PLAYING",
+    "langs": {
+      "ENG": "THANKS FOR PLAYING",
+      "SPA": "GRACIAS POR JUGAR",
+      "LAT": "GRACIAS POR JUGAR",
+      "FRE": "MERCI D'AVOIR JOUÉ",
+      "GER": "DANKE FÜRS SPIELEN",
+      "RUS": "СПАСИБО ЗА ИГРУ",
+      "BRZ": "AGRADECEMOS POR JOGAR",
+      "KOR": "플레이해 주셔서 감사합니다",
+      "JAP": "プレイしていただきありがとうございます",
+      "CHS": "感谢您的游玩"
+    }
+  },
+  {
+    "id": 244,
+    "key": "CDT_GameDevelopment",
+    "en": "Game Development",
+    "langs": {
+      "ENG": "Game Development",
+      "SPA": "Desarrollo del juego",
+      "LAT": "Desarrollo del juego",
+      "FRE": "Développement",
+      "GER": "Spielentwicklung",
+      "RUS": "Разработка",
+      "BRZ": "Desenvolvimento do Jogo",
+      "KOR": "게임 개발",
+      "JAP": "ゲーム開発",
+      "CHS": "游戏开发"
+    }
+  },
+  {
+    "id": 245,
+    "key": "CDT_ProjectLead",
+    "en": "Project Lead - Creative, Tech, & Art Director",
+    "langs": {
+      "ENG": "Project Lead - Creative, Tech, & Art Director",
+      "SPA": "Responsabilidad del proyecto: dirección creativa, tecnológica y artística",
+      "LAT": "Supervisión del proyecto: Dirección creativa, tecnológica y artística",
+      "FRE": "Gestion de projet : direction créative, technique et artistique",
+      "GER": "Projektleitung – Creative, Tech und Art Director",
+      "RUS": "Руководитель проекта; творческий, технический и художественный руководитель",
+      "BRZ": "Líder de Projeto - Diretor(a) Criativo(a), Técnico(a) e de Arte",
+      "KOR": "프로젝트 리드 - 크리에이티브, 테크 및 아트 디렉터",
+      "JAP": "プロジェクトリーダー - クリエイティブ、テクノロジー、アートディレクター",
+      "CHS": "项目负责人 - 创意、技术与美术总监"
+    }
+  },
+  {
+    "id": 246,
+    "key": "CDT_GameDesignProduction",
+    "en": "Game Design & Production",
+    "langs": {
+      "ENG": "Game Design & Production",
+      "SPA": "Producción y diseño del juego",
+      "LAT": "Diseño y producción del juego",
+      "FRE": "Game design et production",
+      "GER": "Spieldesign und Produktion",
+      "RUS": "Геймдизайн и производство",
+      "BRZ": "Design e Produção de Jogo",
+      "KOR": "게임 디자인 및 제작",
+      "JAP": "ゲームデザイン＆プロダクション",
+      "CHS": "游戏设计与制作"
+    }
+  },
+  {
+    "id": 247,
+    "key": "CDT_AdditionalDesignProgramming",
+    "en": "Additional Design & Programming",
+    "langs": {
+      "ENG": "Additional Design & Programming",
+      "SPA": "Programación y diseño adicionales",
+      "LAT": "Diseño y programación adicionales",
+      "FRE": "Design et programmation supplémentaires",
+      "GER": "Zusätzliches Design und Programmierung",
+      "RUS": "Доп. дизайн и программирование",
+      "BRZ": "Design e Programação Adicional",
+      "KOR": "추가 디자인 및 프로그래밍",
+      "JAP": "追加デザイン＆プログラミング",
+      "CHS": "辅助设计与编程"
+    }
+  },
+  {
+    "id": 248,
+    "key": "CDT_AdditionalLevelDesign",
+    "en": "Additional Level Design & Programming",
+    "langs": {
+      "ENG": "Additional Level Design & Programming",
+      "SPA": "Programación y diseño de niveles adicionales",
+      "LAT": "Diseño y programación de niveles adicionales",
+      "FRE": "Level design et programmation supplémentaires",
+      "GER": "Zusätzliches Leveldesign und Programmierung",
+      "RUS": "Доп. дизайн и программирование уровней",
+      "BRZ": "Design e Programação de Nível Adicional",
+      "KOR": "추가 레벨 디자인 및 프로그래밍",
+      "JAP": "追加レベルデザイン＆プログラミング",
+      "CHS": "辅助关卡设计与编程"
+    }
+  },
+  {
+    "id": 249,
+    "key": "CDT_AudioDirectorComposer",
+    "en": "Audio Director & Composer",
+    "langs": {
+      "ENG": "Audio Director & Composer",
+      "SPA": "Composición y dirección de sonido",
+      "LAT": "Composición y dirección de sonido",
+      "FRE": "Direction audio et composition",
+      "GER": "Audio Director und Komponist",
+      "RUS": "Композитор и звукорежиссёр",
+      "BRZ": "Diretor(a) e Compositor(a) de Áudio",
+      "KOR": "오디오 감독 및 작곡",
+      "JAP": "オーディオディレクター＆作曲",
+      "CHS": "音频总监与作曲"
+    }
+  },
+  {
+    "id": 250,
+    "key": "CDT_AdditionalSoundDesign",
+    "en": "Additional Sound Design",
+    "langs": {
+      "ENG": "Additional Sound Design",
+      "SPA": "Diseño de sonido adicional",
+      "LAT": "Diseño de sonido adicional",
+      "FRE": "Sound design supplémentaire",
+      "GER": "Zusätzliches Sounddesign",
+      "RUS": "Доп. звуковой дизайн",
+      "BRZ": "Design de Som Adicional",
+      "KOR": "추가 사운드 디자인",
+      "JAP": "追加サウンドデザイン",
+      "CHS": "辅助音频设计"
+    }
+  },
+  {
+    "id": 251,
+    "key": "CDT_AdditionalProgramming",
+    "en": "Additional Programming",
+    "langs": {
+      "ENG": "Additional Programming",
+      "SPA": "Programación adicional",
+      "LAT": "Programación adicional",
+      "FRE": "Programmation supplémentaire",
+      "GER": "Zusätzliche Programmierung",
+      "RUS": "Доп. программирование",
+      "BRZ": "Programação Adicional",
+      "KOR": "추가 프로그래밍",
+      "JAP": "追加プログラミング",
+      "CHS": "辅助编程"
+    }
+  },
+  {
+    "id": 252,
+    "key": "CDT_AdditionalPixelArt",
+    "en": "Additional Pixel art & Programming",
+    "langs": {
+      "ENG": "Additional Pixel art & Programming",
+      "SPA": "Programación y creación de gráficos pixelados adicionales",
+      "LAT": "Programación y gráficos pixelados adicionales",
+      "FRE": "Pixel art et programmation supplémentaires",
+      "GER": "Zusätzliche Pixel-Art und Programmierung",
+      "RUS": "Доп. пиксельная графика и программирование",
+      "BRZ": "Pixel Art e Programação Adicional",
+      "KOR": "추가 픽셀 아트 및 프로그래밍",
+      "JAP": "追加ピクセルアート＆プログラミング",
+      "CHS": "辅助像素美术与编程"
+    }
+  },
+  {
+    "id": 253,
+    "key": "CDT_ProductionManagement",
+    "en": "Production Management",
+    "langs": {
+      "ENG": "Production Management",
+      "SPA": "Gestión de la producción",
+      "LAT": "Gestión de producción",
+      "FRE": "Gestion de production",
+      "GER": "Produktionsmanagement",
+      "RUS": "Управление производством",
+      "BRZ": "Gerenciamento de Produção",
+      "KOR": "제작 관리",
+      "JAP": "プロダクション管理",
+      "CHS": "产品管理"
+    }
+  },
+  {
+    "id": 254,
+    "key": "CDT_OriginalGameJamTeam",
+    "en": "Original GameJam Team",
+    "langs": {
+      "ENG": "Original GameJam Team",
+      "SPA": "Equipo original",
+      "LAT": "Equipo original de la Game Jam",
+      "FRE": "Équipe d'origine (GameJam)",
+      "GER": "Das ursprüngliche GameJam-Team",
+      "RUS": "Оригинальная команда GameJam",
+      "BRZ": "Equipe GameJam Original",
+      "KOR": "최초 GameJam 팀",
+      "JAP": "オリジナルGameJamチーム",
+      "CHS": "初始 GameJam 团队"
+    }
+  },
+  {
+    "id": 255,
+    "key": "CDT_LeadProgrammers",
+    "en": "Lead Programmers",
+    "langs": {
+      "ENG": "Lead Programmers",
+      "SPA": "Responsables de programación",
+      "LAT": "Programación principal",
+      "FRE": "Programmation principale",
+      "GER": "Leitende Programmierer",
+      "RUS": "Ведущие программисты",
+      "BRZ": "Programadores Principais",
+      "KOR": "리드 프로그래머",
+      "JAP": "リードプログラマー",
+      "CHS": "首席程序员"
+    }
+  },
+  {
+    "id": 256,
+    "key": "CDT_ConceptArtPixelArtAnimation",
+    "en": "Concept Art, Pixel Art & Animation",
+    "langs": {
+      "ENG": "Concept Art, Pixel Art & Animation",
+      "SPA": "Arte conceptual, gráficos pixelados y animaciones",
+      "LAT": "Arte conceptual, gráficos pixelados y animaciones",
+      "FRE": "Concept art, pixel art et animation",
+      "GER": "Concept Art, Pixel-Art und Animation",
+      "RUS": "Концепт-арт, пиксельная графика и анимация",
+      "BRZ": "Arte Conceitual, Pixel Art e Animação",
+      "KOR": "콘셉트 아트, 픽셀 아트 및 애니메이션",
+      "JAP": "コンセプトアート、ピクセルアート、アニメーション",
+      "CHS": "概念美术、像素美术与动画"
+    }
+  },
+  {
+    "id": 257,
+    "key": "CDT_VFXArtist",
+    "en": "VFX Artist",
+    "langs": {
+      "ENG": "VFX Artist",
+      "SPA": "Creación de efectos especiales",
+      "LAT": "Creación de efectos especiales",
+      "FRE": "Artiste VFX",
+      "GER": "VFX-Artist",
+      "RUS": "Художник по спецэффектам",
+      "BRZ": "Artista de Efeitos Visuais",
+      "KOR": "VFX 아티스트",
+      "JAP": "VFXアーティスト",
+      "CHS": "视频特效师"
+    }
+  },
+  {
+    "id": 258,
+    "key": "CDT_ProductionManager",
+    "en": "Production Manager",
+    "langs": {
+      "ENG": "Production Manager",
+      "SPA": "Gestión de producción",
+      "LAT": "Responsable de producción",
+      "FRE": "Responsable production",
+      "GER": "Produktionsleitung",
+      "RUS": "Управляющий производством",
+      "BRZ": "Gerente de Produção",
+      "KOR": "제작 매니저",
+      "JAP": "プロダクションマネージャー",
+      "CHS": "制作经理"
+    }
+  },
+  {
+    "id": 259,
+    "key": "CDT_DevelopmentDirector",
+    "en": "Development Director",
+    "langs": {
+      "ENG": "Development Director",
+      "SPA": "Dirección de desarrollo",
+      "LAT": "Dirección de desarrollo",
+      "FRE": "Dir. du développement",
+      "GER": "Entwicklungsleitung",
+      "RUS": "Руководитель разработки",
+      "BRZ": "Diretor(a) de Desenvolvimento",
+      "KOR": "개발 디렉터",
+      "JAP": "開発ディレクター",
+      "CHS": "开发主管"
+    }
+  },
+  {
+    "id": 260,
+    "key": "CDT_StudioDirector",
+    "en": "Studio Director",
+    "langs": {
+      "ENG": "Studio Director",
+      "SPA": "Dirección del estudio",
+      "LAT": "Dirección del estudio",
+      "FRE": "Dir. du studio",
+      "GER": "Studioleitung",
+      "RUS": "Руководитель студии",
+      "BRZ": "Diretor(a) do Estúdio",
+      "KOR": "스튜디오 디렉터",
+      "JAP": "スタジオディレクター",
+      "CHS": "工作室总监"
+    }
+  },
+  {
+    "id": 261,
+    "key": "CDT_PublishedBy",
+    "en": "Published by Midwest Games",
+    "langs": {
+      "ENG": "Published by Midwest Games",
+      "SPA": "Publicación: Midwest Games",
+      "LAT": "Publicación: Midwest Games",
+      "FRE": "Édité par Midwest Games",
+      "GER": "Publisher Midwest Games",
+      "RUS": "Издатель Midwest Games",
+      "BRZ": "Publicado por Midwest Games",
+      "KOR": "퍼블리싱 Midwest Games",
+      "JAP": "発行元：Midwest Games",
+      "CHS": "发行商：Midwest Games"
+    }
+  },
+  {
+    "id": 262,
+    "key": "CDT_CEO",
+    "en": "CEO",
+    "langs": {
+      "ENG": "CEO",
+      "SPA": "CEO",
+      "LAT": "Dirección ejecutiva",
+      "FRE": "PDG",
+      "GER": "CEO",
+      "RUS": "Генеральный директор",
+      "BRZ": "CEO",
+      "KOR": "CEO",
+      "JAP": "最高経営責任者",
+      "CHS": "首席执行官"
+    }
+  },
+  {
+    "id": 263,
+    "key": "CDT_CPO",
+    "en": "CPO",
+    "langs": {
+      "ENG": "CPO",
+      "SPA": "CPO",
+      "LAT": "Dirección de personal",
+      "FRE": "Dir. de produit",
+      "GER": "CPO",
+      "RUS": "Руководитель производства",
+      "BRZ": "CPO",
+      "KOR": "CPO",
+      "JAP": "最高人材活用責任者",
+      "CHS": "首席产品官"
+    }
+  },
+  {
+    "id": 264,
+    "key": "CDT_CMO",
+    "en": "CMO",
+    "langs": {
+      "ENG": "CMO",
+      "SPA": "CMO",
+      "LAT": "Dirección de marketing",
+      "FRE": "Dir. du marketing",
+      "GER": "CMO",
+      "RUS": "Руководитель отдела маркетинга",
+      "BRZ": "CMO",
+      "KOR": "CMO",
+      "JAP": "最高マーケティング責任者",
+      "CHS": "首席市场官"
+    }
+  },
+  {
+    "id": 265,
+    "key": "CDT_COO",
+    "en": "COO",
+    "langs": {
+      "ENG": "COO",
+      "SPA": "COO",
+      "LAT": "Dirección de operaciones",
+      "FRE": "Dir. des opérations",
+      "GER": "COO",
+      "RUS": "Главный операционный директор",
+      "BRZ": "COO",
+      "KOR": "COO",
+      "JAP": "最高業務執行責任者",
+      "CHS": "首席运营官"
+    }
+  },
+  {
+    "id": 266,
+    "key": "CDT_QALead",
+    "en": "QA Lead",
+    "langs": {
+      "ENG": "QA Lead",
+      "SPA": "Responsable de control de calidad",
+      "LAT": "Supervisión de control de calidad",
+      "FRE": "Responsable de l'AQ",
+      "GER": "Leitung QS",
+      "RUS": "Ведущий специалист QA",
+      "BRZ": "Líder de QA",
+      "KOR": "QA 리드",
+      "JAP": "QAリーダー",
+      "CHS": "质量控制主管"
+    }
+  },
+  {
+    "id": 267,
+    "key": "CDT_CommunityLead",
+    "en": "Community Manager",
+    "langs": {
+      "ENG": "Community Manager",
+      "SPA": "Gestión de la comunidad",
+      "LAT": "Gestión de la comunidad",
+      "FRE": "Community manager",
+      "GER": "Community-Manager",
+      "RUS": "Комьюнити-менеджер",
+      "BRZ": "Gestor(a) da Comunidade",
+      "KOR": "커뮤니티 매니저",
+      "JAP": "コミュニティマネージャー",
+      "CHS": "社区经理"
+    }
+  },
+  {
+    "id": 268,
+    "key": "CDT_ProducerGamePlatforms",
+    "en": "Producer - Game Platforms",
+    "langs": {
+      "ENG": "Producer - Game Platforms",
+      "SPA": "Producción: plataformas de juego",
+      "LAT": "Producción: plataformas de juego",
+      "FRE": "Production : plateformes de jeu",
+      "GER": "Produzent – Spieleplattformen",
+      "RUS": "Продюсер (игровые платформы)",
+      "BRZ": "Produtor(a) - Plataformas de Jogos",
+      "KOR": "프로듀서 - 게임 플랫폼",
+      "JAP": "プロデューサー - ゲームプラットフォーム",
+      "CHS": "制作人 - 游戏平台"
+    }
+  },
+  {
+    "id": 269,
+    "key": "CDT_SocialContentStrategist",
+    "en": "Social Content Strategist",
+    "langs": {
+      "ENG": "Social Content Strategist",
+      "SPA": "Estrategia de contenidos sociales",
+      "LAT": "Estrategia de contenido social",
+      "FRE": "Gestionnaire de contenu",
+      "GER": "Social-Content-Strategie",
+      "RUS": "Стратег по развитию соцсетей",
+      "BRZ": "Estrategista de Conteúdo Social",
+      "KOR": "소셜 콘텐츠 기획 전문가",
+      "JAP": "ソーシャルコンテンツ・ストラテジスト",
+      "CHS": "社交内容策略师"
+    }
+  },
+  {
+    "id": 270,
+    "key": "CDT_MarketingManager",
+    "en": "Marketing Manager",
+    "langs": {
+      "ENG": "Marketing Manager",
+      "SPA": "Gestión de marketing",
+      "LAT": "Gestión de marketing",
+      "FRE": "Responsable marketing",
+      "GER": "Marketingmanager",
+      "RUS": "Менеджер по маркетингу",
+      "BRZ": "Gerente de Marketing",
+      "KOR": "마케팅 매니저",
+      "JAP": "マーケティングマネージャー",
+      "CHS": "市场营销经理"
+    }
+  },
+  {
+    "id": 271,
+    "key": "CDT_LocalizationProducer",
+    "en": "Localization Producer",
+    "langs": {
+      "ENG": "Localization Producer",
+      "SPA": "Producción de localización",
+      "LAT": "Producción de localización",
+      "FRE": "Production : localisation",
+      "GER": "Produzent Lokalisierung",
+      "RUS": "Продюсер локализации",
+      "BRZ": "Produtor(a) de Localização",
+      "KOR": "현지화 프로듀서",
+      "JAP": "ローカリゼーション・プロデューサー",
+      "CHS": "本地化制作人"
+    }
+  },
+  {
+    "id": 272,
+    "key": "CDT_AdditionalSupport",
+    "en": "Additional Support From:",
+    "langs": {
+      "ENG": "Additional Support From:",
+      "SPA": "Apoyo adicional de:",
+      "LAT": "Apoyo adicional de:",
+      "FRE": "Aide supplémentaire :",
+      "GER": "Weitere Unterstützung von:",
+      "RUS": "Доп. поддержка:",
+      "BRZ": "Suporte Adicional de:",
+      "KOR": "추가 지원:",
+      "JAP": "追加サポート：",
+      "CHS": "辅助支持："
+    }
+  },
+  {
+    "id": 273,
+    "key": "CDT_PublicRelations",
+    "en": "Public Relations by ÜberStrategist",
+    "langs": {
+      "ENG": "Public Relations by ÜberStrategist",
+      "SPA": "Relaciones públicas: ÜberStrategist",
+      "LAT": "Relaciones públicas: ÜberStrategist",
+      "FRE": "Relations publiques par ÜberStrategist",
+      "GER": "Öffentlichkeitsarbeit von ÜberStrategist",
+      "RUS": "PR: ÜberStrategist",
+      "BRZ": "Relações Públicas por ÜberStrategist",
+      "KOR": "홍보 담당: ÜberStrategist",
+      "JAP": "広報：ÜberStrategist",
+      "CHS": "公共关系：ÜberStrategist"
+    }
+  },
+  {
+    "id": 274,
+    "key": "CDT_Testing",
+    "en": "Testing by GlobalStep LLC",
+    "langs": {
+      "ENG": "Testing by GlobalStep LLC",
+      "SPA": "Pruebas: GlobalStep LLC",
+      "LAT": "Pruebas: GlobalStep LLC",
+      "FRE": "Testing par GlobalStep LLC",
+      "GER": "Spieltests von GlobalStep LLC",
+      "RUS": "Тестирование: GlobalStep LLC",
+      "BRZ": "Testes por GlobalStep  LLC",
+      "KOR": "테스트 담당: GlobalStep LLC",
+      "JAP": "テスト：GlobalStep  LLC",
+      "CHS": "测试：GlobalStep LLC"
+    }
+  },
+  {
+    "id": 275,
+    "key": "CDT_SeniorVPDeliveryOperations",
+    "en": "Senior Vice President - Delivery and Operations",
+    "langs": {
+      "ENG": "Senior Vice President - Delivery and Operations",
+      "SPA": "Vicepresidencia sénior de operaciones y ejecución",
+      "LAT": "Vicepresidencia sénior de operaciones y ejecución",
+      "FRE": "Vice-présidence (senior) : livraison et opérations",
+      "GER": "Senior Vice President – Bereitstellungen und Abläufe",
+      "RUS": "Старший вице-президент по выпуску и операциям",
+      "BRZ": "Vice-presidente de Entrega e Operações Sênior",
+      "KOR": "수석 부사장 - 배송 및 운영",
+      "JAP": "配信および業務担当上級副社長",
+      "CHS": "高级副总裁 - 交付与运营"
+    }
+  },
+  {
+    "id": 276,
+    "key": "CDT_QADirector",
+    "en": "QA Director",
+    "langs": {
+      "ENG": "QA Director",
+      "SPA": "Dirección de control de calidad",
+      "LAT": "Dirección de control de calidad",
+      "FRE": "Dir. de l'AQ",
+      "GER": "Direktor QS",
+      "RUS": "Руководитель отдела QA",
+      "BRZ": "Diretor(a) de QA",
+      "KOR": "QA 디렉터",
+      "JAP": "QAディレクター",
+      "CHS": "质量保证主管"
+    }
+  },
+  {
+    "id": 277,
+    "key": "CDT_QAOperationsManager",
+    "en": "QA Operations Manager",
+    "langs": {
+      "ENG": "QA Operations Manager",
+      "SPA": "Gestión de operaciones de control de calidad",
+      "LAT": "Gestión de operaciones de control de calidad",
+      "FRE": "Dir. des opérations (AQ)",
+      "GER": "Betriebsmanager QS",
+      "RUS": "Менеджер операций QA",
+      "BRZ": "Gerente de Operações de QA",
+      "KOR": "QA 운영 매니저",
+      "JAP": "QA業務マネージャー",
+      "CHS": "质量保证运营经理"
+    }
+  },
+  {
+    "id": 278,
+    "key": "CDT_QAProjectLead",
+    "en": "QA Project Lead",
+    "langs": {
+      "ENG": "QA Project Lead",
+      "SPA": "Responsable de proyectos de control de calidad",
+      "LAT": "Supervisión de proyectos de control de calidad",
+      "FRE": "Gestion de projet (AQ)",
+      "GER": "Projektleitung QS",
+      "RUS": "Руководитель проекта QA",
+      "BRZ": "Líder de Projetos de QA",
+      "KOR": "QA 프로젝트 리드",
+      "JAP": "QAプロジェクトリーダー",
+      "CHS": "质量保证项目负责人"
+    }
+  },
+  {
+    "id": 279,
+    "key": "CDT_FQATesters",
+    "en": "FQA Testers",
+    "langs": {
+      "ENG": "FQA Testers",
+      "SPA": "Pruebas de control de calidad funcional",
+      "LAT": "Pruebas de control de calidad funcional",
+      "FRE": "Testing (AQ fonctionnelle)",
+      "GER": "Tester Funktionale QS",
+      "RUS": "Функциональное тестирование",
+      "BRZ": "Testes de FQA",
+      "KOR": "FQA 테스터",
+      "JAP": "FQAテスター",
+      "CHS": "最终质量保证测试人员"
+    }
+  },
+  {
+    "id": 280,
+    "key": "CDT_TranslationLQA",
+    "en": "Translation and LQA by Terra Localizations",
+    "langs": {
+      "ENG": "Translation and LQA by Terra Localizations",
+      "SPA": "Traducción y control de calidad lingüístico: Terra Localizations",
+      "LAT": "Traducción y control de calidad lingüística: Terra Localizations",
+      "FRE": "Traduction et assurance qualité linguistique par Terra Localizations",
+      "GER": "Übersetzung und Linguistische QS von Terra Localizations",
+      "RUS": "Перевод и QA перевода: Terra Localizations",
+      "BRZ": "Tradução e LQA por Terra Localizations",
+      "KOR": "번역 및 LQA: Terra Localizations",
+      "JAP": "翻訳およびLQA：Terra Localizations",
+      "CHS": "翻译与本地化：Terra Localizations"
+    }
+  },
+  {
+    "id": 281,
+    "key": "CDT_BusinessDevManager",
+    "en": "Business Development Manager",
+    "langs": {
+      "ENG": "Business Development Manager",
+      "SPA": "Gestión de desarrollo de negocio",
+      "LAT": "Gestión de desarrollo de negocio",
+      "FRE": "Responsable du développement commercial",
+      "GER": "Business Development Manager",
+      "RUS": "Менеджер по развитию бизнеса",
+      "BRZ": "Gerente de Desenvolvimento de Negócios",
+      "KOR": "사업 개발 매니저",
+      "JAP": "事業開発担当マネージャー",
+      "CHS": "业务开发经理"
+    }
+  },
+  {
+    "id": 282,
+    "key": "CDT_CEOTerra",
+    "en": "CEO",
+    "langs": {
+      "ENG": "CEO",
+      "SPA": "CEO",
+      "LAT": "Dirección ejecutiva",
+      "FRE": "PDG",
+      "GER": "CEO",
+      "RUS": "Генеральный директор",
+      "BRZ": "CEO",
+      "KOR": "CEO",
+      "JAP": "最高経営責任者",
+      "CHS": "首席执行官"
+    }
+  },
+  {
+    "id": 283,
+    "key": "CDT_COOTerra",
+    "en": "Chief Operating Officer",
+    "langs": {
+      "ENG": "Chief Operating Officer",
+      "SPA": "Dirección de operaciones",
+      "LAT": "Dirección de operaciones",
+      "FRE": "Dir. des opérations",
+      "GER": "Chief Operating Officer",
+      "RUS": "Главный операционный директор",
+      "BRZ": "Diretor(a) de Operações",
+      "KOR": "최고 운영 책임자",
+      "JAP": "最高業務執行責任者",
+      "CHS": "首席运营官"
+    }
+  },
+  {
+    "id": 284,
+    "key": "CDT_DirectorLocalization",
+    "en": "Director of Localization",
+    "langs": {
+      "ENG": "Director of Localization",
+      "SPA": "Dirección de localización",
+      "LAT": "Dirección de localización",
+      "FRE": "Dir. de la localisation",
+      "GER": "Leitung Lokalisierung",
+      "RUS": "Руководитель отдела локализации",
+      "BRZ": "Diretor(a) de Localização",
+      "KOR": "현지화 디렉터",
+      "JAP": "ローカリゼーションディレクター",
+      "CHS": "本地化主管"
+    }
+  },
+  {
+    "id": 285,
+    "key": "CDT_LanguageSpecialistzhCN",
+    "en": "Language Specialists - Simplified Chinese",
+    "langs": {
+      "ENG": "Language Specialists - Simplified Chinese",
+      "SPA": "Especialistas lingüísticos: chino simplificado",
+      "LAT": "Especialistas lingüísticos de chino simplificado",
+      "FRE": "Traduction : chinois simplifié",
+      "GER": "Linguisten – Vereinfachtes Chinesisch",
+      "RUS": "Перевод и редактура — китайский упрощённый",
+      "BRZ": "Especialistas de Idiomas - Chinês Simplificado",
+      "KOR": "언어 전문가 - 중국어(간체)",
+      "JAP": "言語スペシャリスト - 簡体中国語",
+      "CHS": "本地化人员 - 简体中文"
+    }
+  },
+  {
+    "id": 286,
+    "key": "CDT_LanguageSpecialistzhTW",
+    "en": "Language Specialists - Traditional Chinese",
+    "langs": {
+      "ENG": "Language Specialists - Traditional Chinese",
+      "SPA": "Especialistas lingüísticos: chino tradicional",
+      "LAT": "Especialistas lingüísticos de chino tradicional",
+      "FRE": "Traduction : chinois traditionnel",
+      "GER": "Linguisten – Traditionelles Chinesisch",
+      "RUS": "Перевод и редактура — китайский традиционный",
+      "BRZ": "Especialistas de Idiomas - Chinês Tradicional",
+      "KOR": "언어 전문가 - 중국어(번체)",
+      "JAP": "言語スペシャリスト - 繁体中国語",
+      "CHS": "本地化人员 - 繁体中文"
+    }
+  },
+  {
+    "id": 287,
+    "key": "CDT_LanguageSpecialistJA",
+    "en": "Language Specialists - Japanese",
+    "langs": {
+      "ENG": "Language Specialists - Japanese",
+      "SPA": "Especialistas lingüísticos: japonés",
+      "LAT": "Especialistas lingüísticos de japonés",
+      "FRE": "Traduction : japonais",
+      "GER": "Linguisten – Japanisch",
+      "RUS": "Перевод и редактура — японский",
+      "BRZ": "Especialistas de Idiomas - Japonês",
+      "KOR": "언어 전문가 - 일본어",
+      "JAP": "言語スペシャリスト - 日本語",
+      "CHS": "本地化人员 - 日语"
+    }
+  },
+  {
+    "id": 288,
+    "key": "CDT_LanguageSpecialistKO",
+    "en": "Language Specialists - Korean",
+    "langs": {
+      "ENG": "Language Specialists - Korean",
+      "SPA": "Especialistas lingüísticos: coreano",
+      "LAT": "Especialistas lingüísticos de coreano",
+      "FRE": "Traduction : coréen",
+      "GER": "Linguisten – Koreanisch",
+      "RUS": "Перевод и редактура — корейский",
+      "BRZ": "Especialistas de Idiomas - Coreano",
+      "KOR": "언어 전문가 - 한국어",
+      "JAP": "言語スペシャリスト - 韓国語",
+      "CHS": "本地化人员 - 韩语"
+    }
+  },
+  {
+    "id": 289,
+    "key": "CDT_LanguageSpecialistDE",
+    "en": "Language Specialists - German",
+    "langs": {
+      "ENG": "Language Specialists - German",
+      "SPA": "Especialistas lingüísticos: alemán",
+      "LAT": "Especialistas lingüísticos de alemán",
+      "FRE": "Traduction : allemand",
+      "GER": "Linguisten – Deutsch",
+      "RUS": "Перевод и редактура — немецкий",
+      "BRZ": "Especialistas de Idiomas - Alemão",
+      "KOR": "언어 전문가 - 독일어",
+      "JAP": "言語スペシャリスト - ドイツ語",
+      "CHS": "本地化人员 - 德语"
+    }
+  },
+  {
+    "id": 290,
+    "key": "CDT_LanguageSpecialistFR",
+    "en": "Language Specialists - French",
+    "langs": {
+      "ENG": "Language Specialists - French",
+      "SPA": "Especialistas lingüísticos: francés",
+      "LAT": "Especialistas lingüísticos de francés",
+      "FRE": "Traduction : français",
+      "GER": "Linguisten – Französisch",
+      "RUS": "Перевод и редактура — французский",
+      "BRZ": "Especialistas de Idiomas - Francês",
+      "KOR": "언어 전문가 - 프랑스어",
+      "JAP": "言語スペシャリスト - フランス語",
+      "CHS": "本地化人员 - 法语"
+    }
+  },
+  {
+    "id": 291,
+    "key": "CDT_LanguageSpecialistesES",
+    "en": "Language Specialists - Spanish - Spain",
+    "langs": {
+      "ENG": "Language Specialists - Spanish - Spain",
+      "SPA": "Especialistas lingüísticos: español de España",
+      "LAT": "Especialistas lingüísticos de español de España",
+      "FRE": "Traduction : espagnol (Espagne)",
+      "GER": "Linguisten – Spanisch (Spanien)",
+      "RUS": "Перевод и редактура — испанский (Испания)",
+      "BRZ": "Especialistas de Idiomas - Espanhol (Espanha)",
+      "KOR": "언어 전문가 - 스페인어(스페인)",
+      "JAP": "言語スペシャリスト - スペイン語（スペイン）",
+      "CHS": "本地化人员 - 西班牙语（西班牙）"
+    }
+  },
+  {
+    "id": 292,
+    "key": "CDT_LanguageSpecialistptBR",
+    "en": "Language Specialists - Portuguese - Brazil",
+    "langs": {
+      "ENG": "Language Specialists - Portuguese - Brazil",
+      "SPA": "Especialistas lingüísticos: portugués de Brasil",
+      "LAT": "Especialistas lingüísticos de portugués de Brasil",
+      "FRE": "Traduction : portugais (Brésil)",
+      "GER": "Linguisten – Portugiesisch (Brasilien)",
+      "RUS": "Перевод и редактура — португальский (Бразилия)",
+      "BRZ": "Especialistas de Idiomas - Português (Brasil)",
+      "KOR": "언어 전문가 - 포르투갈어(브라질)",
+      "JAP": "言語スペシャリスト - ブラジルポルトガル語",
+      "CHS": "本地化人员 - 葡萄牙语（巴西）"
+    }
+  },
+  {
+    "id": 293,
+    "key": "CDT_LanguageSpecialistRU",
+    "en": "Language Specialists - Russian",
+    "langs": {
+      "ENG": "Language Specialists - Russian",
+      "SPA": "Especialistas lingüísticos: ruso",
+      "LAT": "Especialistas lingüísticos de ruso",
+      "FRE": "Traduction : russe",
+      "GER": "Linguisten – Russisch",
+      "RUS": "Перевод и редактура — русский",
+      "BRZ": "Especialistas de Idiomas - Russo",
+      "KOR": "언어 전문가 - 러시아어",
+      "JAP": "言語スペシャリスト - ロシア語",
+      "CHS": "本地化人员 - 俄语"
+    }
+  },
+  {
+    "id": 294,
+    "key": "CDT_LanguageSpecialistesLA",
+    "en": "Language Specialists - Spanish - Latin America",
+    "langs": {
+      "ENG": "Language Specialists - Spanish - Latin America",
+      "SPA": "Especialistas lingüísticos: español de Latinoamérica",
+      "LAT": "Especialistas lingüísticos de español de Latinoamérica",
+      "FRE": "Traduction : espagnol (Amérique latine)",
+      "GER": "Linguisten – Spanisch (Lateinamerika)",
+      "RUS": "Перевод и редактура — испанский (Латинская Америка)",
+      "BRZ": "Especialistas de Idiomas - Espanhol (América Latina)",
+      "KOR": "언어 전문가 - 스페인어(라틴 아메리카)",
+      "JAP": "言語スペシャリスト - スペイン語（中南米）",
+      "CHS": "本地化人员 - 西班牙语（拉丁美洲）"
+    }
+  },
+  {
+    "id": 295,
+    "key": "CDT_OperationsCoordinators",
+    "en": "Operations Coordinators",
+    "langs": {
+      "ENG": "Operations Coordinators",
+      "SPA": "Coordinadores de operaciones",
+      "LAT": "Coordinación de operaciones",
+      "FRE": "Coordination des opérations",
+      "GER": "Operations Coordinators",
+      "RUS": "Координаторы операционного отдела",
+      "BRZ": "Coordenadores de Operação",
+      "KOR": "운영 코디네이터",
+      "JAP": "業務コーディネーター",
+      "CHS": "运营协调"
+    }
+  },
+  {
+    "id": 296,
+    "key": "CDT_LocalizationProjectManagers",
+    "en": "Localization Project Managers",
+    "langs": {
+      "ENG": "Localization Project Managers",
+      "SPA": "Gestores de proyectos de localización",
+      "LAT": "Gestión de proyectos de localización",
+      "FRE": "Gestion de localisation",
+      "GER": "Projektmanager Lokalisierung",
+      "RUS": "Менеджеры локализации",
+      "BRZ": "Gerentes de Projetos de Localização",
+      "KOR": "현지화 프로젝트 매니저",
+      "JAP": "ローカリゼーションプロジェクトマネージャー",
+      "CHS": "本地化项目经理"
+    }
+  },
+  {
+    "id": 297,
+    "key": "CDT_SeniorLocalizationPMs",
+    "en": "Senior Localization Project Managers",
+    "langs": {
+      "ENG": "Senior Localization Project Managers",
+      "SPA": "Gestores sénior de proyectos de localización",
+      "LAT": "Gestión sénior de proyectos de localización",
+      "FRE": "Gestion de localisation (senior)",
+      "GER": "Leitende Projektmanager Lokalisierung",
+      "RUS": "Старшие менеджеры локализации",
+      "BRZ": "Gerentes de Projetos de Localização Seniores",
+      "KOR": "수석 현지화 프로젝트 매니저",
+      "JAP": "ローカリゼーションシニアプロジェクトマネージャー",
+      "CHS": "高级本地化项目经理"
+    }
+  },
+  {
+    "id": 298,
+    "key": "CDT_AudioLocalizationPMs",
+    "en": "Audio Localization Support Manager",
+    "langs": {
+      "ENG": "Audio Localization Support Manager",
+      "SPA": "Gestión de apoyo para la localización de audio",
+      "LAT": "Gestión de apoyo de localización de audio",
+      "FRE": "Gestion de localisation audio",
+      "GER": "Support-Manager Audiolokalisierung",
+      "RUS": "Управляющий поддержкой аудиолокализации",
+      "BRZ": "Gerente de Suporte de Localização de Áudio",
+      "KOR": "오디오 현지화 지원 매니저",
+      "JAP": "オーディオローカリゼーションサポートマネージャー",
+      "CHS": "音频本地化支持经理"
+    }
+  },
+  {
+    "id": 299,
+    "key": "CDT_LinguisticLeads",
+    "en": "Linguistic Leads",
+    "langs": {
+      "ENG": "Linguistic Leads",
+      "SPA": "Responsables lingüísticos",
+      "LAT": "Dirección lingüística",
+      "FRE": "Gestion linguistique",
+      "GER": "Linguistische Leitung",
+      "RUS": "Ведущие специалисты локализации",
+      "BRZ": "Líderes Linguísticos",
+      "KOR": "언어 부문 리드",
+      "JAP": "言語担当リーダー",
+      "CHS": "译员主管"
+    }
+  },
+  {
+    "id": 300,
+    "key": "CDT_MultilingualQAManagers",
+    "en": "Multilingual Quality Assurance Managers",
+    "langs": {
+      "ENG": "Multilingual Quality Assurance Managers",
+      "SPA": "Gestores de control de calidad multilingüe",
+      "LAT": "Gestión de control de calidad multilingüe",
+      "FRE": "Gestion de l'AQ multilingue",
+      "GER": "Manager Mehrsprachen-QS",
+      "RUS": "Менеджеры многоязыкового QA",
+      "BRZ": "Gerentes de Controle de Qualidade (QA) Multilíngue",
+      "KOR": "다국어 품질 보증 매니저",
+      "JAP": "多言語QAマネージャー",
+      "CHS": "多语种质量保证经理"
+    }
+  },
+  {
+    "id": 301,
+    "key": "CDT_SeniorMultilingualQAManagers",
+    "en": "Senior Multilingual Quality Assurance Managers",
+    "langs": {
+      "ENG": "Senior Multilingual Quality Assurance Managers",
+      "SPA": "Gestores sénior de control de calidad multilingüe",
+      "LAT": "Gestión sénior de control de calidad multilingüe",
+      "FRE": "Gestion de l'AQ multilingue (senior)",
+      "GER": "Leitende Manager Mehrsprachen-QS",
+      "RUS": "Старшие менеджеры многоязыкового QA",
+      "BRZ": "Gerentes de Controle de Qualidade (QA) Multilíngue Seniores",
+      "KOR": "수석 다국어 품질 보증 매니저",
+      "JAP": "多言語QAシニアマネージャー",
+      "CHS": "高级多语种质量保证经理"
+    }
+  },
+  {
+    "id": 302,
+    "key": "CDT_SolutionsArchitect",
+    "en": "Solutions Architect",
+    "langs": {
+      "ENG": "Solutions Architect",
+      "SPA": "Arquitectura de soluciones",
+      "LAT": "Arquitectura de soluciones",
+      "FRE": "Architecte de solutions",
+      "GER": "Solutions Architect",
+      "RUS": "Архитектор решений",
+      "BRZ": "Arquiteto(a) de Soluções",
+      "KOR": "솔루션 아키텍트",
+      "JAP": "ソリューションアーキテクト",
+      "CHS": "解决方案架构师"
+    }
+  },
+  {
+    "id": 303,
+    "key": "CDT_ITDepartment",
+    "en": "IT Department",
+    "langs": {
+      "ENG": "IT Department",
+      "SPA": "Departamento de informática",
+      "LAT": "Departamento de informática",
+      "FRE": "Département informatique",
+      "GER": "IT-Abteilung",
+      "RUS": "Отдел ИТ",
+      "BRZ": "Departamento de TI",
+      "KOR": "IT 부서",
+      "JAP": "IT部門",
+      "CHS": "IT 部门"
+    }
+  },
+  {
+    "id": 304,
+    "key": "CDT_MagicGamesSpecialThanks",
+    "en": "Magic Games Special Thanks",
+    "langs": {
+      "ENG": "Magic Games Special Thanks",
+      "SPA": "Agradecimientos especiales de Magic Games",
+      "LAT": "Agradecimientos especiales de Magic Games",
+      "FRE": "Remerciements spéciaux de Magic Games",
+      "GER": "Magic Games – Besonderer Dank",
+      "RUS": "Особая благодарность от Magic Games",
+      "BRZ": "Agradecimentos Especiais da Magic Games",
+      "KOR": "Magic Games 감사한 분들",
+      "JAP": "Magic Games Special Thanks",
+      "CHS": "Magic Games 特别感谢名单"
+    }
+  },
+  {
+    "id": 305,
+    "key": "CDT_MidwestGamesSpecialThanks",
+    "en": "Midwest Games Special Thanks",
+    "langs": {
+      "ENG": "Midwest Games Special Thanks",
+      "SPA": "Agradecimientos especiales de Midwest Games",
+      "LAT": "Agradecimientos especiales de Midwest Games",
+      "FRE": "Remerciements spéciaux de Midwest Games",
+      "GER": "Midwest Games – Besonderer Dank",
+      "RUS": "Особая благодарность от Midwest Games",
+      "BRZ": "Agradecimentos Especiais da Midwest Games",
+      "KOR": "Midwest Games 감사한 분들",
+      "JAP": "Midwest Games Special Thanks",
+      "CHS": "Midwest Games 特别感谢名单"
+    }
+  },
+  {
+    "id": 306,
+    "key": "CDT_ChangingWhereGames",
+    "en": "Changing where games come from takes a community of people. Many individuals put their money and time towards supporting the growth of Midwest Games. Our thanks goes far beyond what we can say in a few sentences, but we’ll say it anyway. Thank you.",
+    "langs": {
+      "ENG": "Changing where games come from takes a community of people. Many individuals put their money and time towards supporting the growth of Midwest Games. Our thanks goes far beyond what we can say in a few sentences, but we’ll say it anyway. Thank you.",
+      "SPA": "Para cambiar el origen de los juegos, se necesita una comunidad. Son muchas las personas que invierten tiempo y dinero en fomentar el crecimiento de Midwest Games. El agradecimiento que sentimos no se puede expresar con palabras, pero, aun así, lo vamos a decir: muchas gracias.",
+      "LAT": "Para cambiar el origen de los juegos se necesita una comunidad. Son muchas las personas que invierten tiempo y dinero en apoyar el crecimiento de Midwest Games. El agradecimiento que sentimos no se puede expresar con unas pocas palabras, pero igual lo diremos: gracias.",
+      "FRE": "L'ouverture de l'industrie vidéoludique est un effort collectif, et de nombreuses personnes ont investi du temps et de l'argent pour aider Midwest Games à se lancer. Ces quelques mots ne suffiront pas à témoigner notre gratitude, mais nous tenons tout de même à vous dire merci.",
+      "GER": "Um die Spielwelt neu zu erfinden, bedarf es eine Gemeinschaft von Menschen. Viele Leute haben das Wachstum von Midwest Games durch ihr Geld und ihre Zeit unterstützt. Unser Dank kann nicht in ein paar Sätzen zusammengefasst werden, aber wir sagen es trotzdem. Vielen Dank!",
+      "RUS": "Чтобы дать играм новое происхождение, нужно целое сообщество. Многие вложили время и деньги в развитие Midwest Games. Мы благодарны куда больше, чем можем выразить в нескольких фразах, но всё равно поблагодарим. Спасибо!",
+      "BRZ": "Modificar a origem dos jogos requer uma comunidade de pessoas. Muitas delas investem o próprio dinheiro e tempo para apoiar o crescimento da Midwest Games. Nossos agradecimentos vão muito além do que as palavras são capazes de expressar, mas vamos agradecer mesmo assim. Obrigado.",
+      "KOR": "게임 만들어지는 곳을 변화시키는 데에는 공동체의 노력이 필요합니다. 많은 분들이 Midwest Games의 성장을 위해 물심양면으로 지원해 주셨습니다. 저희의 감사한 마음을 짧은 문장으로 다 표현할 수는 없지만, 그럼에도 불구하고 이렇게 전하고자 합니다. 감사합니다.",
+      "JAP": "ゲームの創造に変革を起こすためには、多くの人々を必要とします。多くの方々がMidwest Gamesの成長を支援するために費用と時間を費やしてくださいました。私たちの感謝の気持ちはわずかな文章では語りつくせるものではありませんが、ここに謝意を表したいと思います。ありがとうございます。",
+      "CHS": "开发商的发展壮大，永远与外界的鼎力支持息息相关。许多人投入了资金和时间来支持 Midwest Games 的发展。我们的感谢远非三言两语所能表达，但我们还是要说：感谢诸位。"
+    }
+  },
+  {
+    "id": 307,
+    "key": "CDT_ShesUnstoppable",
+    "en": "\"She's Unstoppable\"",
+    "langs": {
+      "ENG": "\"She's Unstoppable\"",
+      "SPA": "\"She's Unstoppable\"",
+      "LAT": "\"She's Unstoppable\"",
+      "FRE": "« She's Unstoppable »",
+      "GER": "„She's Unstoppable“",
+      "RUS": "«She's Unstoppable»",
+      "BRZ": "\"She's Unstoppable\"",
+      "KOR": "\"She's Unstoppable\"",
+      "JAP": "「She's Unstoppable」",
+      "CHS": "\"She's Unstoppable\""
+    }
+  },
+  {
+    "id": 308,
+    "key": "CDT_WrittenPerformed",
+    "en": "Written and Performed by Chris Klimecky (BMI)",
+    "langs": {
+      "ENG": "Written and Performed by Chris Klimecky (BMI)",
+      "SPA": "Composición e interpretación de Chris Klimecky (BMI)",
+      "LAT": "Composición e interpretación de Chris Klimecky (BMI)",
+      "FRE": "Bande-son écrite et réalisée par Chris Klimecky (BMI)",
+      "GER": "Geschrieben und gesungen von Chris Klimecky (BMI)",
+      "RUS": "Автор и исполнитель: Chris Klimecky (BMI)",
+      "BRZ": "Escrito e Apresentado por Chris Klimecky (BMI)",
+      "KOR": "작사, 작곡, 연주: Chris Klimecky (BMI)",
+      "JAP": "作曲、演奏：Chris Klimecky（BMI）",
+      "CHS": "创作与表演：Chris Klimecky（BMI）"
+    }
+  },
+  {
+    "id": 309,
+    "key": "CDT_UsedUnderLicense",
+    "en": "Used Under License - chrisklimecky.com",
+    "langs": {
+      "ENG": "Used Under License - chrisklimecky.com",
+      "SPA": "Uso bajo licencia: chrisklimecky.com",
+      "LAT": "Uso bajo licencia: chrisklimecky.com",
+      "FRE": "Sous licence : chrisklimecky.com",
+      "GER": "Unter der Lizenz von – chrisklimecky.com",
+      "RUS": "Используется по лицензии — chrisklimecky.com",
+      "BRZ": "Usado sob Licença - chrisklimecky.com",
+      "KOR": "라이선스 하에 사용됨 - chrisklimecky.com",
+      "JAP": "ライセンスの下に使用 - chrisklimecky.com",
+      "CHS": "根据许可使用 - chrisklimecky.com"
+    }
+  },
+  {
+    "id": 310,
+    "key": "CDT_MadewithUnity",
+    "en": "Made with Unity",
+    "langs": {
+      "ENG": "Made with Unity",
+      "SPA": "Hecho con Unity",
+      "LAT": "Hecho con Unity",
+      "FRE": "Développé avec Unity",
+      "GER": "Mit Unity entwickelt",
+      "RUS": "Сделано на Unity",
+      "BRZ": "Feito pela Unity",
+      "KOR": "Unity로 제작",
+      "JAP": "Made with Unity",
+      "CHS": "使用 Unity 制作"
+    }
+  },
+  {
+    "id": 311,
+    "key": "CDT_MagicGamesWebsite",
+    "en": "www.magicgames.gg",
+    "langs": {
+      "ENG": "www.magicgames.gg",
+      "SPA": "www.magicgames.gg",
+      "LAT": "www.magicgames.gg",
+      "FRE": "www.magicgames.gg",
+      "GER": "www.magicgames.gg",
+      "RUS": "www.magicgames.gg",
+      "BRZ": "www.magicgames.gg",
+      "KOR": "www.magicgames.gg",
+      "JAP": "www.magicgames.gg",
+      "CHS": "www.magicgames.gg"
+    }
+  },
+  {
+    "id": 312,
+    "key": "CDT_MWGWebsite",
+    "en": "www.midwestgames.com",
+    "langs": {
+      "ENG": "www.midwestgames.com",
+      "SPA": "www.midwestgames.com",
+      "LAT": "www.midwestgames.com",
+      "FRE": "www.midwestgames.com",
+      "GER": "www.midwestgames.com",
+      "RUS": "www.midwestgames.com",
+      "BRZ": "www.midwestgames.com",
+      "KOR": "www.midwestgames.com",
+      "JAP": "www.midwestgames.com",
+      "CHS": "www.midwestgames.com"
+    }
+  },
+  {
+    "id": 313,
+    "key": "CDT_AllRightsReserved",
+    "en": "© 2024 - All rights reserved",
+    "langs": {
+      "ENG": "© 2024 - All rights reserved",
+      "SPA": "© 2024 - All rights reserved",
+      "LAT": "© 2024 - Todos los derechos reservados",
+      "FRE": "© 2024 - Tous droits réservés",
+      "GER": "© 2024 – Alle Rechte vorbehalten",
+      "RUS": "© 2024 — все права защищены",
+      "BRZ": "© 2024 - All rights reserved",
+      "KOR": "© 2024 - All rights reserved",
+      "JAP": "© 2024 - All rights reserved",
+      "CHS": "© 2024 - 版权所有"
+    }
+  },
+  {
+    "id": 314,
+    "key": "GUI_Complete",
+    "en": "COMPLETE",
+    "langs": {
+      "ENG": "COMPLETE",
+      "SPA": "COMPLETADO",
+      "LAT": "COMPLETADO",
+      "FRE": "TERMINÉ",
+      "GER": "ABGESCHLOSSEN",
+      "RUS": "ОБУЧЕНИЕ ЗАВЕРШЕНО!",
+      "BRZ": "CONCLUÍDO",
+      "KOR": "완료",
+      "JAP": "完了",
+      "CHS": "已完成"
+    }
+  }
+]

@@ -8,7 +8,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 
 | Engine / Runtime | Games | Injection Route | Key Tools Used |
 | :--- | :--- | :--- | :--- |
-| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero, Moonlighter | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
+| **Unity Mono** | Shogun Showdown, Bō: Path of the Teal Lotus, 9 Years of Shadows, Ogu & the Secret Forest, Voidwrought, Knightica, Neon Abyss, Cris Tales, Enter the Gungeon, Next Up Hero, Moonlighter, Duck Paradox | **BepInEx 5.4.23 + HarmonyX** (`winhttp.dll` Doorstop) | ILSpy, dnSpy, MonoMod, HarmonyX, C# |
 | **Unity Mono (Reflection & Keepers)** | Eastern Exorcist, Figment, Figment 2: Creed Valley, Jotun: Valhalla Edition, River City Girls | **Mono Metadata Reflection & Singleton Roots** | Cheat Engine Lua, Mono Data Collector |
 | **Unity 6 IL2CPP (DX11)** | Down in Bermuda | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui, UnityPy |
 | **Unity 2020.3 IL2CPP (D3D11)** | Midnight Fight Express | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui |
@@ -232,6 +232,13 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - 102 new glyphs were composed from the game's own letters and marks (plus drawn hook, breve, horn, dot and the bar of d) in `fontmain`, `fonthud` and `fontkid`. For characters at or above 0x100 the HUD font reads rect, offsets and advance from `fontmain.fnt` but draws from the `fonthud` texture, so the two carry identical rects. The sheets are DXT1 with 1-bit transparency and are re-encoded with a transparency-aware encoder; `alltex.wad` is append-only, with 4 lines added to the `.wix` index. The third flag in `hudelements.png` is redrawn as a red flag with a yellow star.
   - Both installers check each file is original or ours and refuse anything else or a running game. They work in either order. Tested in a sandbox (22 of 22 checks for the Vietnamese pack) and in one real-folder run each.
   - Not proven: god mode against enemies and hazards, the radar beyond gold bars, Adventure levels, and most Vietnamese screens (pause menu, shops, death screen).
+
+### 2.26 Unity 2021 Mono BepInEx 5 Trainer & Runtime SDF Localization Slot (Duck Paradox)
+* **Target Game**: *Duck Paradox* (Magic Games / Midwest Games, GOG build `1.0.0.2`, `gameId=1816031813`, `buildId=57983711867172359`, Unity `2021.1.12f1` Mono x64; `Duck Paradox.exe` SHA-256 `6521B27D...006E71`, `Assembly-CSharp.dll` `43644411...74CC7`; `LeaderboardsService` is already an offline stub).
+* **Mechanism**:
+  - **Trainer (`DuckParadoxTrainer.dll`)**: HarmonyX hooks `Player.TakeDamage`/`die`/`ConsumeFuel`, `OxygenComponent.LoseOxygen`, `PlayerModeDefault.ExecuteInputJump`/`HandleMovement`/`UpdateDashStatus`, `PlayerModeDuck`, `Enemy.TakeDamage`, and `BossHealth.ApplyDamage`, paired with a top-right draggable IMGUI menu (`y=200` clearing stage HUD counters; `F11`/`Insert`, `F12` EN/VI) and 2D screen-space ESP markers + `HideTilemap` alpha fade (`0.22f`) without mutating permanent save upgrade flags (`upgradeExtraJumps` restored on toggle OFF).
+  - **Vietnamese Pack (`DuckParadoxVietnamese.dll`)**: Extracts all `315` keys from `sharedassets0.assets` `LanguageDictionary`, injects `TIẾNG VIỆT` as an 11th `eSupportedLanguage` slot (index `10`) into `LocalizationService.Awake` and `SettingsController.PrevLanguage`/`NextLanguage`, overrides `LocalizationFontCollection.GetFontAsset` with a runtime-compiled `BeVietnamPro-Bold.ttf` (`SIL OFL 1.1`, `527` glyphs, `HideFlags.HideAndDontSave`) SDF font asset, and localizes `TimeMachine.ChargeTimeMachine` (`"Sẵn sàng!"`). Both packs share `DuckParadox_core_manifest.txt` and pass Order A & Order B sandbox coexistence round-trips cleanly (`Uninstall.ps1` resets registry `PlayerPrefs` `Lang_h* >= 10` back to `0`).
+  - **Untested / Limits**: Regular non-boss `Enemy` combat waves (`enemies=0` at tested spawn timings, so `F7`/`F10` on regular `Enemy` relies on C# hook inspection while `F7` was live-tested on `BossHealth`), physical keyboard `SendInput` (desktop locked; hotkeys tested via opt-in `DP_SELFTEST_CMD` bridge), Steam/Epic builds (refused by hash check).
 
 ---
 

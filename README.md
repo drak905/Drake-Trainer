@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-46%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-47%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -73,12 +73,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **44** | **[Treasure of Nadia](trainers/44.Treasure-of-Nadia)** | RPG Maker MV 1.6.1 / NW.js 0.29 (GOG build 25067903; 18+ adult game) | One plugin (`DrakeTrainer.js` + `DrakeTrainer.ini`) and one line in `www\js\plugins.js` (merge script shared with the Vietnamese pack); no game file replaced | In-Game Menu (`F1`), Add Money (`F6`, +10,000 per press), Unlimited Money (`F7`), Unlimited Items (`F8`, owned items kept at 99), Move Speed x2 (`F9`), Show Items on the Map (`F10`), No-clip (`F11`, stands in for God Mode and Unlimited Jump: the game has no health, fights or jumping), Menu Language EN/VI (`F12`); tried with real keys on a scratch copy; in the real folder it loaded, showed the menu and logged F1, F6, F10, F11, F12; not tested: full screen and stretch overlay position, gamepad, saving and loading with a feature on, long play, speed during events, every shop, other game versions; cheated money and item counts stay in the save | [View](trainers/44.Treasure-of-Nadia) |
 | **45** | **[The Smurfs 2 - The Prisoner of the Green Stone](trainers/45.The-Smurfs-2-Green-Stone)** | Unreal Engine 4.27 (`UE427CustoSM2`, GOG build `1.03.01`) | UE4SS v4.0.0 Lua Mod (`dwmapi.dll`) + mid-right clickable UMG HUD; no game file modified | Mid-Right Panel (`F11` / `Insert`), God Mode (`F1`), +10,000 Green Crystals & +50 Flora (`F2`), Unlimited Crystals & Flora (`F3`), Unlimited Jump & Air Dash (`F4`), 1.5x/2x/3x Move Speed (`F5`), World Item ESP (`F6`, up to 24 nearest crystals/stones/portals), One-Hit Kill (`F7`), No Overheat & Max Signature (`F8`), Full Heal (`F9`), Kill Nearby Enemies (`F10`); verified live in `L_01_Forest_Master` via `dev.lua` instrumentation bridge (`F1`, `F2`, `F4`, `F5`, `F6`, `F8`, `F9`, `F11`); not tested live: `F7`/`F10` against spawned enemies, `F3` floor below 99,999, physical keyboard input on locked desktop; cheated currency writes into active save | [View](trainers/45.The-Smurfs-2-Green-Stone) |
 | **46** | **[Spelunky HD](trainers/46.Spelunky)** | Native 32-bit game, Direct3D 9 (GOG build gog-9) | Native Proxy DLL (`dinput8.dll`) + MinHook (D3D9 `Present` / `Reset`) + Dear ImGui; adds only `dinput8.dll` and `SpelunkyTrainer.ini`; `Spelunky.exe` and `Data\` not edited; the installer accepts only the original exe and the Vietnamese-pack exe | In-Game Menu (`F9`), God Mode (`F1`: hearts locked at 20, no landing damage; a crush still kills), Add Money (`F2`, +10000 per press), Unlimited Jump (`F3`), Unlimited Money / Bombs / Ropes (`F4`), Run Speed x2 (`F5`), Item Radar (`F6`: gold bars only), Refill (`F7`), Menu Language VI/EN (`F11`); tried live on a scratch copy and in the real folder with the Vietnamese pack; not tested: god mode against enemies, spikes, pits, lava and explosions, radar beyond gold bars, Adventure levels (only Tutorial 1 played), Steam build, multiplayer; offline single player only | [View](trainers/46.Spelunky) |
+| **47** | **[Duck Paradox](trainers/47.Duck-Paradox)** | Unity 2021.1.12f1 Mono x64 (GOG build 1.0.0.2) | BepInEx 5.4.23.3 + HarmonyX Plugin (`winhttp.dll`); zero vanilla binary or asset edits | In-Game Menu (`F11` / `Insert`, top-right y=200), God Mode (`F1`), +10k Survival Pts / +5 Lives / Fuel & TM (`F2`), Unlimited Fuel / Lives / Pts / Special Ammo (`F3`), Unlimited Jump & Air Dash (`F4`), Speed Cycle 2x/3x/1.5x (`F5`), Items & Secrets ESP (`F6`, hides `HideTilemap`), One-Hit Kill (`F7`: live verified on `BossHealth`; regular `Enemy` hook inspected only), Full Heal & Shield (`F8`), Charge Time Machine (`F9`), Kill All (`F10`), Menu Language EN/VI (`F12`); verified live alongside Vietnamese pack via `DP_SELFTEST_CMD` due to locked desktop; GOG offline single-player build only | [View](trainers/47.Duck-Paradox) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 31 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 32 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -91,6 +92,7 @@ In addition to trainers, this repository preserves 31 complete Vietnamese langua
 | **Dead Cells** | v1.0.0 | PAK Asset Injection & HashLink String Hook | [translations/DeadCells-Vietnamese-v1](translations/DeadCells-Vietnamese-v1) |
 | **Death's Gambit: Afterlife** | v1.0.0 | New Language Column in the Game's Own Table + Noto Serif Font (`xdelta3` patch) | [translations/DeathsGambit-Vietnamese-v1](translations/DeathsGambit-Vietnamese-v1) |
 | **Down in Bermuda** | v1.0.0 | `winmm.dll` Proxy + MinHook + il2cpp API (Français (Canada) Slot Replaced with **Tiếng Việt**, all 400 texts of the game's text database, NotoSansCJK font while active; no game file changed; seen on Options, Controls, Credits, Achievements, title and first dialogue; machine-assisted, not read by a native speaker) | [translations/DownInBermuda-Vietnamese-v1](translations/DownInBermuda-Vietnamese-v1) |
+| **Duck Paradox** | v1.0.0 | BepInEx 5 Plugin (`TIẾNG VIỆT` added as 11th language at index `10`, 315/315 `LanguageDictionary` keys + runtime `Be Vietnam Pro Bold` SDF font, 527 glyphs, SIL OFL 1.1; auto-selected on first run; resets `PlayerPrefs` `Lang >= 10` on uninstall; shares BepInEx core with trainer; verified live on Menu, Options, Hub, World 1, Survival, and Boss; machine-assisted) | [translations/DuckParadox-Vietnamese-v1](translations/DuckParadox-Vietnamese-v1) |
 | **Enter the Gungeon** | v1.0.0 | BepInEx 5 Plugin (`TIẾNG VIỆT` as 12th language, 5,920 texts + bitmap Noto Sans font; shares the BepInEx core with the trainer) | [translations/EnterTheGungeon-Vietnamese-v1](translations/EnterTheGungeon-Vietnamese-v1) |
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
 | **Guacamelee! 2** | v1.0.0 | 10th Language Entry **Tiếng Việt** (Exe Patch + `misc.dat` Language Column + Font Glyphs; hash-checked install and uninstall; about 3,190 texts; machine-assisted; **not seen in the game**) | [translations/Guacamelee2-Vietnamese-v1](translations/Guacamelee2-Vietnamese-v1) |
@@ -146,8 +148,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (77 packages)
-├── trainers/                          # Organized trainer projects (46 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (79 packages)
+├── trainers/                          # Organized trainer projects (47 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -193,10 +195,11 @@ Drake-Trainer/
 │   ├── 43.Space-Grunts-2/
 │   ├── 44.Treasure-of-Nadia/
 │   ├── 45.The-Smurfs-2-Green-Stone/
-│   └── 46.Spelunky/
+│   ├── 46.Spelunky/
+│   └── 47.Duck-Paradox/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (31 games)
+└── translations/                      # Preserved Vietnamese localization packs (32 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -207,6 +210,7 @@ Drake-Trainer/
     ├── DeadCells-Vietnamese-v1/
     ├── DeathsGambit-Vietnamese-v1/
     ├── DownInBermuda-Vietnamese-v1/
+    ├── DuckParadox-Vietnamese-v1/
     ├── EnterTheGungeon-Vietnamese-v1/
     ├── GhostSong-Vietnamese-v1/
     ├── Guacamelee-STCE-Vietnamese-v1/

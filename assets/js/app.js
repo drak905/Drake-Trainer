@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 46 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 47 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">46</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">47</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">31</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">32</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -98,6 +98,7 @@
       tr_nadia: 'Chữ tiếng Việt cho Treasure of Nadia (bản GOG, versionId 25067903; game người lớn 18+). Một plugin (DrakeVI.js) cùng một bảng chữ thay chữ Anh bằng chữ Việt khi đang chơi. Không sửa file dữ liệu nào của game, nên file save không đổi. Phông GameFont được trỏ sang mplus-1m-regular.ttf, đã có sẵn trong game và đủ dấu tiếng Việt (gamefont.css gốc được giữ thành .orig). Gói dịch menu, tùy chọn, thuật ngữ hệ thống, tên vật phẩm, địa điểm, gợi ý, lựa chọn trả lời và hộp thoại: 8,025 từ Anh trong 1,332 dòng. Lời thoại cốt truyện vẫn là tiếng Anh trong gói này, cũng như chữ trong ảnh, giọng nói, video, tên nhân vật và vài tên mục menu và cửa hàng; dòng nào chưa có bản dịch sẽ hiện tiếng Anh. Đã thấy trên màn hình trong thư mục game thật (tiếng Việt): menu đầu (game mới, tiếp tục, tùy chọn, ủng hộ, credits), màn Tùy chọn đủ các dòng và ON/OFF, và câu hỏi đầu tiên với lựa chọn Có/Không. Các lần xem này làm với bản dựng trước khi vài dòng menu được bỏ khỏi bảng công khai. CHƯA thấy: điện thoại, gợi ý, màn vật phẩm, cửa hàng, chế tạo, bản đồ, credits, lưu và tải game, thư và nhật ký đổi phông (plugin đổi sang phông game), và dòng rất dài (hộp thoại phải mở trang thứ hai). Cài trước hay sau trainer đều được (kiểm tra trình cài trong sandbox: 32 trên 32, cũng chạy trên gói công khai cuối cùng). Uninstall.bat trả plugins.js và gamefont.css về y như cũ. GOG Galaxy sửa chữa sẽ khôi phục chúng: hãy chạy lại Install.bat. Bản dịch có máy hỗ trợ, chưa có người đọc soát.',
       tr_smurfs2: 'Chữ tiếng Việt cho The Smurfs 2 - The Prisoner of the Green Stone (bản GOG 1.03.01, Unreal Engine 4.27). Gói là một file pak bổ sung (pakchunk99-WindowsNoEditor_P.pak, 287 KB, không cần UE4SS) dịch đủ 2.764 dòng (2.397 chuỗi duy nhất) trong Game.locres (khe en) kèm font Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph dạng .ufont thô UE 4.27) hiển thị đầy đủ dấu thanh không lỗi ô vuông. Không sửa file .exe hay .pak gốc, không đụng tới file save. Giữ Options > Ngôn Ngữ ở Mặc Định (hoặc Tiếng Việt). Đã xem trực tiếp trong game thật cùng Trainer: màn hình chờ (Nhấn Space để Xì Trum!), menu chính (Chơi Mới, Tải, Đội Ngũ Thực Hiện, Thoát), chọn ô lưu, cài đặt & Ngôn ngữ (Trợ Năng, Điều Khiển, Hình Ảnh, Mặc Định, Đặt lại), màn hình tải Trái Tim Khu Rừng và hội thoại/nhiệm vụ trong L_01_Forest_Master. Vài nhãn cứng nằm ngoài Game.locres như "Options" và "Return" giữ nguyên tiếng Anh; cửa hàng nâng cấp, bách khoa và các chương sau chỉ kiểm tra bằng script check_chunk (0 lỗi), chưa mở từng màn. Bản dịch có máy hỗ trợ, chưa có người đọc soát. Dùng chung với Trainer theo thứ tự cài nào cũng được.',
       tr_spelunky: 'Chữ tiếng Việt cho Spelunky HD (bản GOG gog-9; Spelunky.exe SHA-256 F2C2D430...BE29). Tiếng Việt thay chỗ tiếng Ý: trong Settings > Language hãy chọn lá cờ thứ ba, nay là cờ đỏ sao vàng (tên ngôn ngữ là hình ảnh nên lá cờ là nhãn duy nhất). Hoặc đặt Language: thành 2 trong Data\\config.txt. Khi cài gói thì không còn tiếng Ý; Uninstall.bat trả lại đúng từng byte. Toàn bộ 1.259 dòng chữ của game đã được dịch, trừ 26 tên chủ tiệm giữ nguyên (đã dịch 1.233 dòng). Chữ nằm trong hình ảnh (logo, một số hình menu) vẫn là tiếng Anh. Đã thêm 102 chữ cái mới vào ba phông bitmap của game (fontmain, fonthud, fontkid); các chữ cũ không đổi. Game đọc chữ theo từng byte, nên gói sửa 48 byte của Spelunky.exe: chỉ tệp Ý / Việt được đọc theo UTF-8, còn tiếng Pháp, Đức, Tây Ban Nha và Anh đọc như cũ. Exe gốc được giữ thành Spelunky.exe.VANILLA nên Uninstall.bat có thể khôi phục. Gói còn đổi Data\\Localization\\italian.pct, Data\\Textures\\alltex.wad (nối thêm 4 hình ở cuối), alltex.wad.wix, fontmain.fnt, fonthud.fnt và fontkid.fnt, mỗi tệp đều có bản sao lưu *.VANILLA. Gói không đụng tới dinput8.dll và SpelunkyTrainer.*. Đã thấy trong game (bản sao thử, 1280x720): màn hình chờ, menu chính, trợ giúp, Settings với lá cờ đỏ, chọn nhân vật, thông báo nhặt đồ, các trang nhật ký và tiêu đề hướng dẫn với đủ dấu. Một lần mở game ở thư mục thật: truyện giới thiệu và menu chính bằng tiếng Việt. 22 trên 22 kiểm tra của trình cài đạt, cả khi có trainer theo hai thứ tự. CHƯA thấy: menu tạm dừng, cửa hàng, màn chết, các trang nhật ký về sau, phông chữ trẻ em trong game, chữ của 5 thế giới còn lại, màn nhiều người chơi và menu tay cầm. Chữ đã được dịch và qua các kiểm tra bằng script, nhưng chưa ai xem trên màn hình. Chỉ bản GOG gog-9 (trình cài từ chối exe khác; bản Steam không được hỗ trợ). GOG Galaxy Verify / Repair sẽ gỡ gói này: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
+      tr_duckparadox: 'Thêm TIẾNG VIỆT làm ngôn ngữ thứ 11 (chỉ mục 10) trong TÙY CHỌN > NGÔN NGỮ cho Duck Paradox (bản GOG 1.0.0.2, gameId 1816031813, Unity 2021.1.12f1 Mono). Không sửa bất kỳ file gốc nào của game: plugin BepInEx 5 (DuckParadoxVietnamese.dll) nạp toàn bộ 315 khóa dịch từ LanguageDictionary (sharedassets0.assets) và dựng font TextMeshPro SDF Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph) lúc chạy, tự động chuyển sang Tiếng Việt trong lần đầu mở game và đặt lại PlayerPrefs Lang >= 10 về Tiếng Anh (0) khi gỡ. Đã kiểm chứng chụp màn hình trực tiếp cùng Trainer trên Menu chính, Tùy chọn (khắc phục gọn nhãn Âm Thanh FX), Hub, màn World 1 & thẻ nâng cấp, chế độ Survival và màn Boss (EL REY PATOTECA / Sẵn sàng!). Hình ảnh logo gốc và các tên riêng/chơi chữ giữ nguyên; dùng chung ổn định với Trainer theo bất kỳ thứ tự cài đặt nào.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -6074,6 +6075,150 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Spelunky-Vietnamese-v1.zip",
           "summary": "Vietnamese text for Spelunky HD (GOG build gog-9; Spelunky.exe SHA-256 F2C2D430...BE29). Vietnamese replaces the Italian slot: in Settings > Language pick the third flag, now a red flag with a yellow star (the language names are pictures, so the flag is the only label). Or set Language: to 2 in Data\\config.txt. Italian is gone while the pack is installed; Uninstall.bat brings it back byte for byte. All 1,259 game texts are translated except the 26 shopkeeper names, which stay as they are (1,233 translated). Words drawn inside pictures (the logo, some menu art) stay English. 102 new letters were added to the game's three bitmap fonts (fontmain, fonthud, fontkid); the old letters are unchanged. The game reads text as single bytes, so the pack changes 48 bytes of Spelunky.exe: only the Italian / Vietnamese file is read as UTF-8, and French, German, Spanish and English are read as before. The original exe is kept as Spelunky.exe.VANILLA, so Uninstall.bat can restore it. The pack also changes Data\\Localization\\italian.pct, Data\\Textures\\alltex.wad (4 pictures appended at the end), alltex.wad.wix, fontmain.fnt, fonthud.fnt and fontkid.fnt, each backed up as *.VANILLA. It never touches dinput8.dll or SpelunkyTrainer.*. Seen in the game (scratch copy, 1280x720): title, main menu, help, Settings with the red flag, character select, a pickup message, journal pages and the tutorial title with all marks. One real-folder start: the Vietnamese intro story and main menu. 22 of 22 installer checks passed, also with the trainer in both orders. NOT seen: the pause menu, shops, the death screen, the later journal pages, the kid font in game, the text of the other 5 worlds, multiplayer screens and gamepad menus. The text was translated and passed the script checks, but nobody looked at it on screen. GOG build gog-9 only (the installer refuses other exes; the Steam build is not supported). A GOG Galaxy Verify / Repair removes the pack: run Install.bat again. Machine-assisted translation, not read by a native speaker.",
           "summary_vi": "Chữ tiếng Việt cho Spelunky HD (bản GOG gog-9; Spelunky.exe SHA-256 F2C2D430...BE29). Tiếng Việt thay chỗ tiếng Ý: trong Settings > Language hãy chọn lá cờ thứ ba, nay là cờ đỏ sao vàng (tên ngôn ngữ là hình ảnh nên lá cờ là nhãn duy nhất). Hoặc đặt Language: thành 2 trong Data\\config.txt. Khi cài gói thì không còn tiếng Ý; Uninstall.bat trả lại đúng từng byte. Toàn bộ 1.259 dòng chữ của game đã được dịch, trừ 26 tên chủ tiệm giữ nguyên (đã dịch 1.233 dòng). Chữ nằm trong hình ảnh (logo, một số hình menu) vẫn là tiếng Anh. Đã thêm 102 chữ cái mới vào ba phông bitmap của game (fontmain, fonthud, fontkid); các chữ cũ không đổi. Game đọc chữ theo từng byte, nên gói sửa 48 byte của Spelunky.exe: chỉ tệp Ý / Việt được đọc theo UTF-8, còn tiếng Pháp, Đức, Tây Ban Nha và Anh đọc như cũ. Exe gốc được giữ thành Spelunky.exe.VANILLA nên Uninstall.bat có thể khôi phục. Gói còn đổi Data\\Localization\\italian.pct, Data\\Textures\\alltex.wad (nối thêm 4 hình ở cuối), alltex.wad.wix, fontmain.fnt, fonthud.fnt và fontkid.fnt, mỗi tệp đều có bản sao lưu *.VANILLA. Gói không đụng tới dinput8.dll và SpelunkyTrainer.*. Đã thấy trong game (bản sao thử, 1280x720): màn hình chờ, menu chính, trợ giúp, Settings với lá cờ đỏ, chọn nhân vật, thông báo nhặt đồ, các trang nhật ký và tiêu đề hướng dẫn với đủ dấu. Một lần mở game ở thư mục thật: truyện giới thiệu và menu chính bằng tiếng Việt. 22 trên 22 kiểm tra của trình cài đạt, cả khi có trainer theo hai thứ tự. CHƯA thấy: menu tạm dừng, cửa hàng, màn chết, các trang nhật ký về sau, phông chữ trẻ em trong game, chữ của 5 thế giới còn lại, màn nhiều người chơi và menu tay cầm. Chữ đã được dịch và qua các kiểm tra bằng script, nhưng chưa ai xem trên màn hình. Chỉ bản GOG gog-9 (trình cài từ chối exe khác; bản Steam không được hỗ trợ). GOG Galaxy Verify / Repair sẽ gỡ gói này: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+        }
+      },
+      {
+        "id": "duck-paradox",
+        "title": "Duck Paradox",
+        "version": "v1.0.0",
+        "engine": "Unity 2021.1 (Mono)",
+        "injection": "BepInEx 5.4.23.3 + HarmonyX Plugin (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/duck-paradox.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DuckParadox-Trainer-v1.zip",
+        "repoFolder": "trainers/47.Duck-Paradox",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Action",
+          "Platformer",
+          "Roguelike",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 (v5.4.23.3) HarmonyX in-game trainer for Duck Paradox (GOG build 1.0.0.2, gameId 1816031813, buildId 57983711867172359, Unity 2021.1.12f1 Mono x64). Deploys via winhttp.dll + BepInEx\\plugins\\DuckParadoxTrainer.dll without editing Duck Paradox.exe, UnityPlayer.dll, or Assembly-CSharp.dll, and includes a draggable EN/VI IMGUI overlay panel (top-right y=200, clearing the stage HUD; toggle with F11 / Insert, F12 switches menu language). Supports God Mode (F1), +10,000 Survival Pts / +5 Lives / Fuel / Time Machine charge (F2), Unlimited Fuel / Lives / Pts / Shield / Special Ammo & zero cooldown (F3), Unlimited Jump & Air Dash (F4), 1.5x/2x/3x Move Speed cycle across Human & Duck forms (F5), Pickups / Ducks / Portals / Secret Walls ESP with HideTilemap fade (F6), One-Hit Kill Enemies & Bosses (F7), Full Heal / Shield / Fuel (F8), Instant Charge Time Machine (F9), and Kill All Enemies / Boss (F10). Coexists cleanly with DuckParadox-Vietnamese-v1 through shared DuckParadox_core_manifest.txt in any install/uninstall order.",
+        "description_vi": "Trainer BepInEx 5 (v5.4.23.3) HarmonyX chạy ngay trong game cho Duck Paradox (bản GOG 1.0.0.2, gameId 1816031813, buildId 57983711867172359, Unity 2021.1.12f1 Mono x64). Nạp qua winhttp.dll + BepInEx\\plugins\\DuckParadoxTrainer.dll, hoàn toàn không chỉnh sửa Duck Paradox.exe, UnityPlayer.dll hay Assembly-CSharp.dll, kèm menu IMGUI song ngữ Anh/Việt kéo thả ở góc phải trên (y=200, tránh đè HUD; F11 / Insert để ẩn/hiện, F12 đổi ngôn ngữ menu). Hỗ trợ Bất tử (F1), Cộng +10.000 Điểm / +5 Mạng / Nhiên liệu & Sạc máy (F2), Nhiên liệu, Mạng, Điểm, Khiên & Đạn đặc biệt vô hạn (F3), Nhảy & Lướt trên không vô hạn (F4), Tốc độ di chuyển 2.0x/3.0x/1.5x cả dạng người & vịt (F5), ESP hiện vật phẩm, vịt, cổng & làm mờ tường ẩn (F6), Đánh 1 phát chết quái/boss (F7), Hồi đầy máu & khiên (F8), Sạc đầy Cỗ Máy Thời Gian tức thì (F9), và Diệt quái / Trùm (F10). Dùng chung lõi BepInEx với gói Việt hóa DuckParadox-Vietnamese-v1 theo bất kỳ thứ tự cài đặt nào.",
+        "features": [
+          "God Mode (F1): blocks Player.TakeDamage, Player.die, OxygenComponent.LoseOxygen",
+          "Add Resources (F2): +10,000 Survival pts, +5 lives (cap 99), full fuel & +50 TM charge",
+          "Unlimited Fuel / Lives / Pts (F3): blocks fuel loss, keeps >=9 lives, >=99,999 pts, shield & >=9 special ammo",
+          "Unlimited Jump & Air Dash (F4): infinite mid-air jumps & full dash / RiftSlash charges without editing save upgrades",
+          "Move Speed cycle (F5): 2.0x -> 3.0x -> 1.5x -> 1.0x OFF for both human & duck modes",
+          "Show Items & Secrets ESP (F6): markers for Duck, Duckling, Pickups, Shield, KronoBit, TimeMachine, Portal & HideTilemap reveal (alpha 0.22)",
+          "One-Hit Kill (F7): 999,999 damage on Enemy.TakeDamage & BossHealth.ApplyDamage",
+          "Full Heal & Shield (F8): restores lives (>=3), shield, fuel & oxygen",
+          "Charge Time Machine (F9): triggers TimeMachine.ChargeTimeMachine() immediately",
+          "Kill All Enemies / Boss (F10): damages active non-duck enemies & bosses",
+          "In-Game Panel (F11 / Insert) & EN/VI Menu Switch (F12)"
+        ],
+        "features_vi": [
+          "Bất tử (F1): chặn Player.TakeDamage, Player.die và OxygenComponent.LoseOxygen",
+          "Cộng tài nguyên (F2): +10.000 điểm Survival, +5 mạng (tối đa 99), đầy nhiên liệu & +50 sạc máy",
+          "Nhiên liệu, Mạng & Điểm vô hạn (F3): chặn tụt nhiên liệu, giữ >=9 mạng, >=99.999 điểm, khiên & >=9 đạn đặc biệt",
+          "Nhảy & Lướt vô hạn (F4): nhảy trên không và lướt RiftSlash không giới hạn mà không sửa nâng cấp save",
+          "Tốc độ di chuyển (F5): xoay vòng 2.0x -> 3.0x -> 1.5x -> 1.0x Tắt cho cả dạng người và vịt",
+          "Hiện vật phẩm & bí mật ESP (F6): đánh dấu Vịt, Vịt con, Đạn, Khiên, KronoBit, Máy thời gian, Cổng & làm mờ tường ẩn (alpha 0.22)",
+          "Đánh 1 phát chết (F7): gây 999.999 sát thương qua Enemy.TakeDamage & BossHealth.ApplyDamage",
+          "Hồi đầy máu & khiên (F8): khôi phục mạng (>=3), bật lại khiên, đầy nhiên liệu & oxy",
+          "Sạc đầy Cỗ Máy Thời Gian (F9): kích hoạt TimeMachine.ChargeTimeMachine() ngay lập tức",
+          "Diệt mọi quái & trùm (F10): sát thương toàn bộ quái thường và boss đang có trong màn",
+          "Menu trong game (F11 / Insert) & Chuyển ngôn ngữ EN/VI (F12)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F1",
+            "effect": "God Mode (toggle): blocks incoming damage and oxygen loss. Verified live in World 1 & Survival: TakeDamage(1) kept 3->3 lives (blocked 0->1; 287->288 in Survival).",
+            "effect_vi": "Bất tử (bật/tắt): chặn sát thương và mất oxy. Đã kiểm chứng trực tiếp ở World 1 & Survival: TakeDamage(1) giữ nguyên 3 mạng (số lần chặn 0->1)."
+          },
+          {
+            "key": "F2",
+            "effect": "Add +10,000 Pts / +5 Lives / Fuel / TM charge (press). Verified live: World 1 lives 3->8; Survival HUD score 99,999->109,999.",
+            "effect_vi": "Cộng +10k Điểm / +5 Mạng (bấm). Đã kiểm chứng trực tiếp: World 1 tăng 3->8 mạng; màn Survival hiện ĐIỂM 109999 trên HUD."
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Fuel / Lives / Pts / Special Ammo (toggle). Verified live: ConsumeFuel(50) kept fuel 100/100.",
+            "effect_vi": "Nhiên liệu, Mạng & Điểm vô hạn (bật/tắt). Đã kiểm chứng: ConsumeFuel(50) vẫn giữ nguyên 100/100 nhiên liệu."
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Jump & Air Dash (toggle). Verified live: extraJumps=99, mid-air resets 0->2 without saving cheat upgrades.",
+            "effect_vi": "Nhảy & Lướt vô hạn (bật/tắt). Đã kiểm chứng: extraJumps=99, giữ lơ lửng không cạn lượt nhảy (reset 0->2) và không ghi bẩn file save."
+          },
+          {
+            "key": "F5",
+            "effect": "Move Speed Multiplier (cycle 2.0x -> 3.0x -> 1.5x -> OFF). Verified live: 330.0 -> 660.0 -> 990.0 -> 495.0 -> 330.0.",
+            "effect_vi": "Tăng Tốc Độ (xoay vòng 2.0x -> 3.0x -> 1.5x -> Tắt). Đã kiểm chứng trực tiếp: 330.0 -> 660.0 -> 990.0 -> 495.0 -> 330.0."
+          },
+          {
+            "key": "F6",
+            "effect": "Show Items & Secrets ESP (toggle). Verified live in World 1 stages (esp=8 & esp=6): shields, TimeMachine, pickups, secret blocks & HideTilemap alpha fade.",
+            "effect_vi": "Hiện Vật Phẩm & Bí Mật ESP (bật/tắt). Đã kiểm chứng trực tiếp ở World 1 (esp=8 & esp=6): đánh dấu Khiên, Cỗ máy thời gian, vật phẩm & làm mờ tường ẩn."
+          },
+          {
+            "key": "F7",
+            "effect": "One-Hit Kill Enemies/Boss (toggle): Verified live on BossHealth in Level_world2_BOSS (bOhk=True, ohkCount=1); regular Enemy hook verified by C# signature/prefix check only (0 active enemies in tested spawns).",
+            "effect_vi": "Đánh 1 Phát Chết Quái/Trùm (bật/tắt): Đã kiểm chứng trực tiếp trên BossHealth tại Level_world2_BOSS (bOhk=True, ohkCount=1); hook trên quái Enemy thường mới kiểm qua mã C# (vị trí kiểm thử có 0 quái thường)."
+          },
+          {
+            "key": "F8",
+            "effect": "Full Heal, Shield & Fuel (press). Verified live restoring broken shield (True->False->True) and refilling fuel.",
+            "effect_vi": "Hồi Đầy Máu, Khiên & Nhiên Liệu (bấm). Đã kiểm chứng bật lại khiên đã vỡ (True->False->True) và nạp đầy nhiên liệu."
+          },
+          {
+            "key": "F9",
+            "effect": "Charge Time Machine (press). Verified live: tmCharged=True (updates Time Machine indicator to 'Sẵn sàng!' in Vietnamese mode).",
+            "effect_vi": "Sạc Đầy Cỗ Máy Thời Gian (bấm). Đã kiểm chứng trực tiếp: tmCharged=True (hiện chữ 'Sẵn sàng!' trong gói Việt hóa)."
+          },
+          {
+            "key": "F10",
+            "effect": "Kill All Enemies / Boss (press): damages active non-duck enemies and bosses. Tested returning 0 when no regular enemies stood spawned; BossHealth OHK tested via F7.",
+            "effect_vi": "Diệt Mọi Quái & Trùm (bấm): tiêu diệt quái thường không phải vịt và trừ máu boss. Mới thử khi màn chỉ có boss (F7 đã kiểm tra BossHealth; quái thường chưa gặp đợt spawn)."
+          },
+          {
+            "key": "F11 / Insert",
+            "effect": "Hide / Show the top-right draggable trainer overlay panel.",
+            "effect_vi": "Ẩn / Hiện menu trainer kéo thả ở góc phải trên."
+          },
+          {
+            "key": "F12",
+            "effect": "Toggle trainer menu language between English and Tiếng Việt (saved in drake.duckparadox.trainer.cfg).",
+            "effect_vi": "Chuyển đổi ngôn ngữ menu trainer giữa Tiếng Anh và Tiếng Việt."
+          }
+        ],
+        "store": "GOG",
+        "gameBuild": "GOG 1.0.0.2 (gameId 1816031813, buildId 57983711867172359, Unity 2021.1.12f1 Mono x64), Duck Paradox.exe SHA-256 6521B27D...006E71, Assembly-CSharp.dll SHA-256 43644411...74CC7, BepInEx 5.4.23.3",
+        "gameBuild_vi": "Bản GOG 1.0.0.2 (gameId 1816031813, buildId 57983711867172359, Unity 2021.1.12f1 Mono x64), Duck Paradox.exe SHA-256 6521B27D...006E71, Assembly-CSharp.dll SHA-256 43644411...74CC7, BepInEx 5.4.23.3",
+        "tested": "Verified live in GOG 1.0.0.2 windowed (1280x720) alongside DuckParadox-Vietnamese-v1 across Main Menu, Options, HUB Level, Level_world1_phase1_1, phase2_1, Level_X Survival Mode, and Level_world2_BOSS (PrintWindow captures + telemetry): F1 God Mode (3->3 lives, blocked 0->1 & Survival 287->288), F2 (+5 lives, Survival HUD 99,999->109,999), F3 ConsumeFuel(50) blocked (100->100), F4 (99 extraJumps, 0->2 air resets), F5 speed cycle (330->660->990->495->330), F6 ESP (esp=8 & 6 markers + HideTilemap reveal), F7 One-Hit Kill on BossHealth in Level_world2_BOSS (bOhk=True, ohkCount=1), F8 shield restore (True->False->True), F9 Time Machine charge (tmCharged=True), F11 hide/show, F12 EN/VI menu switch. Hotkey actions were triggered via the opt-in DP_SELFTEST_CMD bridge because the test host desktop is locked against Win32 SendInput. Untested live: F7 & F10 against active non-boss Enemy wave spawns (tested timings had enemies=0; checked by C# hook inspection), Steam/Epic builds (refused by hash check). Coexistence install/uninstall verified in both orders with 0 leftover files and exact vanilla hashes.",
+        "tested_vi": "Đã kiểm chứng chạy thật trên bản GOG 1.0.0.2 chế độ cửa sổ (1280x720) cùng gói Việt hóa qua Main Menu, Options, HUB Level, Level_world1_phase1_1, phase2_1, Level_X Survival Mode và Level_world2_BOSS (ảnh chụp PrintWindow + log): F1 Bất tử (3->3 mạng, chặn 0->1 & Survival 287->288), F2 (+5 mạng, Survival HUD 99.999->109.999), F3 chặn ConsumeFuel(50) giữ 100/100, F4 (99 lần nhảy, reset 0->2), F5 xoay tốc độ (330->660->990->495->330), F6 ESP (esp=8 & 6 mốc + làm mờ tường ẩn), F7 Đánh 1 phát chết BossHealth tại Level_world2_BOSS (bOhk=True, ohkCount=1), F8 bật lại khiên (True->False->True), F9 sạc đầy Cỗ Máy Thời Gian, F11 ẩn/hiện menu, F12 đổi menu EN/VI. Do máy kiểm thử bị khóa desktop nên thao tác phím được gửi qua biến môi trường thử nghiệm DP_SELFTEST_CMD. Chưa kiểm chứng thực tế: F7 & F10 trên đợt quái Enemy thường đang sống (thời điểm đo có enemies=0, đã kiểm qua mã hook), bản Steam/Epic (bị từ chối bởi kiểm tra mã băm). Đã kiểm thử cài/gỡ chung với gói Việt hóa theo cả hai thứ tự (0 file thừa, giữ nguyên mã băm gốc).",
+        "warnings": [
+          "Offline single-player only (LeaderboardsService is an offline stub in this GOG build). Steam/Epic builds with differing hashes are rejected.",
+          "Back up %USERPROFILE%\\AppData\\LocalLow\\Magic Games\\Duck Paradox and HKCU\\Software\\Magic Games\\Duck Paradox before testing if you want clean saves.",
+          "Winhttp.dll / BepInEx 5 loader files may trigger false positives on strict heuristic antivirus scanners."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng chơi đơn offline (LeaderboardsService trong bản GOG này là stub ngoại tuyến). Các bản Steam/Epic khác mã băm sẽ bị từ chối.",
+          "Hãy sao lưu %USERPROFILE%\\AppData\\LocalLow\\Magic Games\\Duck Paradox và nhánh registry HKCU\\Software\\Magic Games\\Duck Paradox nếu muốn giữ save sạch.",
+          "Một số phần mềm diệt virus có thể báo nhầm file nạp winhttp.dll / BepInEx 5."
+        ],
+        "install": [
+          "Close Duck Paradox, download and extract DuckParadox-Trainer-v1.zip anywhere on your PC.",
+          "Double-click Install.bat (auto-detects GOG Registry 1816031813 and common game folders, or drag your game folder onto Install.bat).",
+          "Launch Duck Paradox.exe or start via GOG Galaxy. Press F11 / Insert to toggle the menu and F12 for EN/VI."
+        ],
+        "install_vi": [
+          "Đóng game Duck Paradox, tải và giải nén DuckParadox-Trainer-v1.zip vào bất kỳ thư mục nào.",
+          "Bấm đúp Install.bat (tự tìm bản GOG qua Registry 1816031813 và ổ đĩa, hoặc kéo thả thư mục game vào cửa sổ).",
+          "Mở Duck Paradox.exe hoặc qua GOG Galaxy. Bấm F11 / Insert để ẩn/hiện menu và F12 đổi EN/VI."
+        ],
+        "uninstall": "Close the game and run Uninstall.bat. Removes DuckParadoxTrainer.dll and drake.duckparadox.trainer.cfg cleanly, and removes the shared BepInEx core only if no other BepInEx plugin remains.",
+        "uninstall_vi": "Tắt game rồi chạy Uninstall.bat. Xóa sạch DuckParadoxTrainer.dll và drake.duckparadox.trainer.cfg, và chỉ gỡ lõi BepInEx dùng chung khi không còn plugin nào khác (giữ nguyên file gốc và gói Việt hóa nếu vẫn cài).",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DuckParadox-Vietnamese-v1.zip",
+          "summary": "BepInEx 5 Vietnamese language pack (DuckParadoxVietnamese.dll + DuckParadoxVI\\vi.tsv + BeVietnamPro-Bold.ttf, SIL OFL 1.1, zero original game files modified). Translates all 315 LanguageDictionary keys from sharedassets0.assets, adds TIẾNG VIỆT as the 11th language (slot 10) in Options -> Language, auto-selects it on first launch, and builds a 527-glyph runtime TMP SDF fallback font covering all Vietnamese marks cleanly. Verified live on Main Menu, Options (zero overlap after shortening STG_SFX), Hub, World 1 stages & upgrade cards, Survival HUD, and Boss arena. Title logo artwork and intentional proper nouns/puns stay original; Uninstall.bat resets PlayerPrefs Lang >= 10 back to English (0). Machine-assisted translation; coexists with DuckParadox-Trainer-v1 in any order.",
+          "summary_vi": "Gói Việt hóa dùng plugin BepInEx 5 (DuckParadoxVietnamese.dll + DuckParadoxVI\\vi.tsv + BeVietnamPro-Bold.ttf, SIL OFL 1.1, không sửa file gốc nào của game). Dịch toàn bộ 315 khóa trong LanguageDictionary (sharedassets0.assets), thêm TIẾNG VIỆT làm ngôn ngữ thứ 11 (chỉ mục 10) trong TÙY CHỌN -> NGÔN NGỮ, tự động chọn trong lần đầu mở game và tạo font TextMeshPro SDF 527 glyph khi chạy để hiển thị sắc nét mọi dấu tiếng Việt. Đã kiểm chứng trực tiếp trên Menu chính, Tùy chọn, Hub, màn World 1 & thẻ nâng cấp, chế độ Survival và màn Boss. Logo ảnh gốc và một số tên riêng/chơi chữ được giữ nguyên; Uninstall.bat tự đặt lại PlayerPrefs Lang >= 10 về Tiếng Anh (0). Bản dịch có máy hỗ trợ; dùng chung với Trainer theo mọi thứ tự."
         }
       }
     ]/* FALLBACK-DATA-END */;
