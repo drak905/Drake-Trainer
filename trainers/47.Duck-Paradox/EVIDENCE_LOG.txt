@@ -1,0 +1,51 @@
+Duck Paradox — Reverse Engineering Evidence Log
+==============================================
+Target Directory : E:\GOGGalaxy\Duck Paradox
+Engine           : Unity 2021.1.12f1 (Mono, x64) + Unity.InputSystem + TextMeshPro + FMOD
+GOG Build        : gameId=1816031813, buildId=57983711867172359, GameState.CUR_VERSION="1.0.0.2"
+Duck Paradox.exe : SHA-256 6521B27D46583A9BADF3CA9E1B0EB551CFE066E0ABDE08CAD8F5DD3FDC006E71
+UnityPlayer.dll  : SHA-256 6B84CB2B34E1148A683F39C544B71B7F6FE740BE8BB28770BAEFFD6DCE2D28A2
+Assembly-CSharp  : SHA-256 4364441179337B26AC99CC9E2B770C5EF7882361976C2FCD66F5C024A0274CC7
+
+[EV-01] Survival & God Mode (Player / OxygenComponent):
+  - Player (MonoBehaviour, Assembly-CSharp.dll):
+    * fields: godMode (bool), fuelState (PlayerFuelState), shieldIsActive (bool), gravityInverted (bool),
+      playerAimGun (PlayerAimGun), pmDefault (PlayerModeDefault), pmDuck (PlayerModeDuck),
+      mode (PlayerMode), isSurvivalMode, isInHubWorld, isInLabWorld
+    * static fields: dead (bool), canControlPlayer (bool), enemyNearPlayer (bool)
+    * methods: TakeDamage(int damage), die(), ConsumeFuel(int), ActivateShield(), ActivateGodMode(), DeactivateGodMode(), chargeEnergyWithKronos(int)
+  - OxygenComponent: _maxOxigen, _curOxigen, LoseOxygen(), ResetOxygen()
+
+[EV-02] Points, Lives, Fuel, Ammo & Upgrades:
+  - GameStateService (Singleton): Lives { get; set; } -> gameState.lives, Shield, ImpossibleModeActive
+  - PointsScript (Survival Mode / Hub purchases): scoreValue (int), globalDuckPrice (int)
+  - PlayerFuelState: currentFuel (float), maxFuel (float, initialMaxFuel = 100f)
+  - PlayerAimGun: gigaLaserCharges (int), explosiveBulletCharges (int), bulletTypesIndex (int), pocketDuckinatorCooldown (float)
+  - bulletCounter: static float numberOfBullets, static addBullets(int)
+
+[EV-03] Movement, Unlimited Jump & Air Dash (PlayerModeDefault / PlayerModeDuck):
+  - PlayerModeDefault:
+    * fields: initialMovementSpeed (330f), curMovementSpeed (float), maxHorzVelocity (21.3f), maxSpeed (25f),
+      jumpVelocity (13f), dashCooldown (0.5f), maxDashCharges (1), dashCharges (int),
+      upgradeExtraJumps (int), doubleJump (bool), isGrounded (bool)
+    * methods: ExecuteInputJump(bool _canceled), HandleMovement(), UpdateDashStatus(float _dt)
+  - RiftSlash: static bool groundCharge
+  - PlayerModeDuck: maxSpeed (330f), dragSpeed (330f)
+
+[EV-04] Enemies, Bosses, Time Machine, Pickups & Secrets:
+  - Enemy: health (int), maxHealth (int), shieldIsActive (bool), readyToTakeDamage (bool), lastDamage (float),
+    cagedDuck (bool), dead (bool), TakeDamage(int damage, Vector3? hitPos = null), Die()
+  - BossHealth: currentHP (int), maxHP (int), IsDead, ApplyDamage(int _damage)
+  - TimeMachine: soulsAbsorbed (int), soulsNeeded (int), isCharged (bool), soulsText (TextMeshProUGUI),
+    chargeEnergyWithKronos(int), ChargeTimeMachine()
+  - SecretPathBlock / HideTilemap (secret area reveal), WorldUpgradeDrop, WeaponPickUp, PickUpOneUse,
+    shieldPickUp, CollectibleView, KronoBit, Duck, Duckling, LevelPortal
+
+[EV-05] Localization & Fonts:
+  - Localization.eSupportedLanguage (0..9 = ENG, SPA, LAT, FRE, GER, RUS, BRZ, KOR, JAP, CHS)
+  - Localization.LocalizationService: Awake() populates m_RuntimeDictionary (Dictionary<string, List<string>>),
+    CurrentLang, SetLanguage(eSupportedLanguage), LoadLanguage(), KEY_LANGUAGE = "Lang" (PlayerPrefs)
+  - Localization.LocalizationFontCollection: GetFontAsset(string _fontKey, eSupportedLanguage _lang)
+  - SettingsController: PrevLanguage(), NextLanguage(), ChangeLanguage(int), SetLanguageToConfirmationPopUp()
+  - sharedassets0.assets -> LanguageDictionary MonoBehaviour (315 keys across STG_, GUI_, GMP_, HUB_, STS_, CTR_, SLD_, UPG_, QUO_, CDT_, globalChars)
+  - Original fonts LanaPixel / PixelOperator miss 94..102 Vietnamese chars -> replaced for lang=10 via runtime BeVietnamPro-Bold.ttf TMP_FontAsset (SIL OFL 1.1, 527 glyphs, 0 missing)

@@ -1,0 +1,20 @@
+Third-Party Notices (BepInEx 5 Loader & HarmonyX)
+=================================================
+
+This portable patch bundles unmodified runtime components of:
+
+1. BepInEx 5.4.23.3 (x64 Mono)
+   License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   Source: https://github.com/BepInEx/BepInEx
+
+2. Unity Doorstop (`winhttp.dll`, `doorstop_config.ini`, `.doorstop_version`)
+   License: CC0 / Unlicense / MIT (see BepInEx distribution)
+   Source: https://github.com/NeighTools/UnityDoorstop
+
+3. HarmonyX (`0Harmony.dll`, `0Harmony20.dll`, `HarmonyXInterop.dll`) & MonoMod / Mono.Cecil
+   License: MIT License
+   Source: https://github.com/BepInEx/HarmonyX
+
+The trainer plugin (`DuckParadoxTrainer.dll`) and Vietnamese language plugin
+(`DuckParadoxVietnamese.dll`) are independent runtime plugins loaded dynamically by BepInEx
+without modifying any original game binary or asset archive.
