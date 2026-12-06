@@ -5630,5 +5630,145 @@
       "summary": "BepInEx 5 Vietnamese language pack (DuckParadoxVietnamese.dll + DuckParadoxVI\\vi.tsv + BeVietnamPro-Bold.ttf, SIL OFL 1.1, zero original game files modified). Translates all 315 LanguageDictionary keys from sharedassets0.assets, adds TIẾNG VIỆT as the 11th language (slot 10) in Options -> Language, auto-selects it on first launch, and builds a 527-glyph runtime TMP SDF fallback font covering all Vietnamese marks cleanly. Verified live on Main Menu, Options (zero overlap after shortening STG_SFX), Hub, World 1 stages & upgrade cards, Survival HUD, and Boss arena. Title logo artwork and intentional proper nouns/puns stay original; Uninstall.bat resets PlayerPrefs Lang >= 10 back to English (0). Machine-assisted translation; coexists with DuckParadox-Trainer-v1 in any order.",
       "summary_vi": "Gói Việt hóa dùng plugin BepInEx 5 (DuckParadoxVietnamese.dll + DuckParadoxVI\\vi.tsv + BeVietnamPro-Bold.ttf, SIL OFL 1.1, không sửa file gốc nào của game). Dịch toàn bộ 315 khóa trong LanguageDictionary (sharedassets0.assets), thêm TIẾNG VIỆT làm ngôn ngữ thứ 11 (chỉ mục 10) trong TÙY CHỌN -> NGÔN NGỮ, tự động chọn trong lần đầu mở game và tạo font TextMeshPro SDF 527 glyph khi chạy để hiển thị sắc nét mọi dấu tiếng Việt. Đã kiểm chứng trực tiếp trên Menu chính, Tùy chọn, Hub, màn World 1 & thẻ nâng cấp, chế độ Survival và màn Boss. Logo ảnh gốc và một số tên riêng/chơi chữ được giữ nguyên; Uninstall.bat tự đặt lại PlayerPrefs Lang >= 10 về Tiếng Anh (0). Bản dịch có máy hỗ trợ; dùng chung với Trainer theo mọi thứ tự."
     }
+  },
+  {
+    "id": "framed-collection",
+    "title": "FRAMED Collection",
+    "version": "v1.0.0",
+    "engine": "Custom C++ (32-bit x86, SDL2 + OpenGL 3.0)",
+    "injection": "Native Proxy DLL (version.dll) + MinHook + Dear ImGui",
+    "thumbnail": "assets/thumbnails/framed-collection.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/FramedCollection-Trainer-v1.zip",
+    "repoFolder": "trainers/48.FRAMED-Collection",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Puzzle",
+      "Atmospheric",
+      "Native C++",
+      "Native 32-bit",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable 32-bit x86 native proxy trainer (bin\\version.dll forwarding all 17 Windows VERSION.dll exports cleanly) for FRAMED Collection (GOG buildId 59864470185306663, gameId 1974250642; SDL2 + OpenGL 3.0). Leaves Framed.exe, SDL2.dll, glew32.dll, OpenAL32.dll, and all asset archives untouched while hooking SDL2 / WGL OpenGL 3.0 (#version 130) + MinHook game hooks to render a bilingual EN/VI Dear ImGui control panel (F11 hide/show, F12 EN/VI). Features God Mode / Never Fail (F1), Unlock All FRAMED 1 & FRAMED 2 Chapters (F2), Unlock All Locked Panels (F3), Free Edit During Playback & Immovable Override (F4), Playback Speed Multiplier 0.5x–4.0x (F5), Live Comic Panel Bounding ESP + Status Pill (F6), Instant Win Scene (F7), Prev/Next Chapter Jump (F8/F9), and Native Fast-Forward (F10). Pairs seamlessly with FramedCollection-Vietnamese-v1 (zero shared files).",
+    "description_vi": "Trainer proxy gốc 32-bit x86 (bin\\version.dll chuyển tiếp đầy đủ 17 export VERSION.dll của Windows) cho FRAMED Collection (bản GOG buildId 59864470185306663, gameId 1974250642; engine C++ SDL2 + OpenGL 3.0). Hoàn toàn không chỉnh sửa Framed.exe, SDL2.dll, glew32.dll, OpenAL32.dll hay file tài nguyên nào, tích hợp MinHook + Dear ImGui OpenGL 3.0 (#version 130) với bảng điều khiển song ngữ Anh/Việt (F11 ẩn/hiện, F12 đổi EN/VI). Hỗ trợ Bất tử / Không thất bại (F1), Mở khóa toàn bộ màn FRAMED 1 & FRAMED 2 (F2), Mở khóa mọi ô truyện bị khóa (F3), Chỉnh sửa tự do khi đang chạy (F4), Chỉnh tốc độ phát 0.5x–4.0x (F5), Khung ESP đánh dấu vị trí & trạng thái từng ô truyện (F6), Thắng màn tức thì (F7), Nhảy màn trước/sau (F8/F9), và Tua nhanh gốc (F10). Hoạt động song song độc lập với gói Việt hóa FramedCollection-Vietnamese-v1.",
+    "features": [
+      "God Mode / Never Fail (F1): blocks runner failure states cleanly (A/B live verified in Scene 3)",
+      "Unlock All Chapters (F2): unlocks all FRAMED 1 (22 chapters) & FRAMED 2 stages (highestUnlocked=9008)",
+      "Unlock All Panels (F3): overrides locked panel constraints for full rearrangement",
+      "Free Edit Anytime (F4): allows dragging and swapping panels even while scenes are playing",
+      "Playback Speed Multiplier (F5): cycles 1.0x -> 2.0x -> 3.0x -> 4.0x -> 0.5x -> 1.0x via delta-time hooks",
+      "Comic Panel ESP & HUD Pill (F6): draws exact bounding boxes (#1..#N [LOCK]) + non-overlapping bottom-left badge",
+      "Instant Win Scene (F7), Prev Scene (F8), Next Scene (F9) with safe launcher guard",
+      "Native Fast-Forward (F10): toggles engine fastForward mode",
+      "Draggable EN/VI Dear ImGui Menu (F11 Hide/Show, F12 Language Switch, clean Segoe UI Vietnamese font)"
+    ],
+    "features_vi": [
+      "Bất tử / Không thất bại (F1): chặn trạng thái thua màn (đã kiểm chứng đối chứng A/B tại Scene 3)",
+      "Mở khóa tất cả màn (F2): mở khóa toàn bộ chương FRAMED 1 (22 màn) & FRAMED 2 (highestUnlocked=9008)",
+      "Mở khóa mọi ô truyện (F3): bỏ qua trạng thái khóa ô để sắp xếp lại tự do",
+      "Chỉnh sửa tự do mọi lúc (F4): cho phép kéo và đổi chỗ các khung truyện ngay cả khi nhân vật đang chạy",
+      "Tốc độ phát (F5): xoay vòng 1.0x -> 2.0x -> 3.0x -> 4.0x -> 0.5x -> 1.0x qua hook thời gian",
+      "Khung ESP ô truyện & thanh trạng thái (F6): vẽ viền đánh số từng khung (#1..#N [KHÓA]) ở góc dưới trái không che UI",
+      "Thắng màn tức thì (F7), Về màn trước (F8), Qua màn sau (F9) có kiểm tra an toàn tại Launcher",
+      "Tua nhanh gốc (F10): bật/tắt cờ fastForward của engine",
+      "Menu Dear ImGui kéo thả Anh/Việt (F11 ẩn/hiện, F12 đổi ngôn ngữ, hiển thị Segoe UI Tiếng Việt sắc nét)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode / Never Fail (toggle): prevents failing when a character is caught. A/B live verified in FRAMED 1 Scene 3 (ID 3): OFF failed at playIdx=1; ON stayed didFail=False and completed Scene 3 into Scene 4.",
+        "effect_vi": "Bất tử / Không thất bại (bật/tắt): chặn thua màn khi bị cảnh sát phát hiện. Đã kiểm chứng A/B tại Scene 3: tắt F1 thua ở playIdx=1; bật F1 chạy xuyên suốt 0->6 sang Scene 4."
+      },
+      {
+        "key": "F2",
+        "effect": "Unlock All Chapters (press): sets highestUnlocked=9008 and gameCompleted=True across FRAMED 1 & 2. Visually verified in Chapter Select (all 22 FRAMED 1 chapters unlocked).",
+        "effect_vi": "Mở khóa toàn bộ chương (bấm): đặt highestUnlocked=9008 và gameCompleted=True cho cả FRAMED 1 & 2 (đã xác nhận ảnh chụp màn Chọn màn)."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlock All Panels (toggle): overrides GetLockedPanels and IsPanelSpecialLocked so locked comic panels remain editable (rl=0 verified live in FRAMED 2 Scene 1).",
+        "effect_vi": "Mở khóa mọi ô truyện (bật/tắt): bỏ qua GetLockedPanels và IsPanelSpecialLocked để kéo thả các ô bị khóa (xác nhận rl=0 tại FRAMED 2 Scene 1)."
+      },
+      {
+        "key": "F4",
+        "effect": "Free Edit Anytime (toggle): overrides GetUnmovablePanels and IsPanelImmovable for live editing during playback (ia=1 verified live in FRAMED 2 Scene 1).",
+        "effect_vi": "Chỉnh sửa tự do mọi lúc (bật/tắt): bỏ qua GetUnmovablePanels và IsPanelImmovable khi đang phát (xác nhận ia=1 tại FRAMED 2 Scene 1)."
+      },
+      {
+        "key": "F5",
+        "effect": "Speed Multiplier (cycle 1.0x -> 2.0x -> 3.0x -> 4.0x -> 0.5x -> 1.0x). Verified live cycling through 3.0x, 4.0x, 0.5x, 1.0x, 2.0x.",
+        "effect_vi": "Tốc độ phát (xoay vòng 1.0x -> 2.0x -> 3.0x -> 4.0x -> 0.5x -> 1.0x). Đã kiểm chứng trực tiếp đủ 5 nấc tốc độ."
+      },
+      {
+        "key": "F6",
+        "effect": "Comic Panel ESP & HUD Pill (toggle): highlights panel frames (#1..#N [LOCK]) and draws a clean bottom-left status badge. Verified visually in FRAMED 1 (6 panels) and FRAMED 2 (3 panels).",
+        "effect_vi": "ESP khung truyện & thẻ trạng thái (bật/tắt): viền đánh số ô (#1..#N [KHÓA]) kèm thẻ góc dưới trái (kiểm chứng ảnh trên FRAMED 1 và FRAMED 2)."
+      },
+      {
+        "key": "F7",
+        "effect": "Instant Win Scene (press): triggers immediate chapter victory and transitions forward (verified live sceneId 3 -> 4).",
+        "effect_vi": "Thắng màn tức thì (bấm): hoàn thành ngay màn hiện tại và chuyển sang màn kế tiếp (kiểm chứng sceneId 3 -> 4)."
+      },
+      {
+        "key": "F8",
+        "effect": "Previous Scene (press): jumps back one chapter cleanly (verified live sceneId 4 -> 3).",
+        "effect_vi": "Quay lại màn trước (bấm): lùi lại 1 chương (kiểm chứng sceneId 4 -> 3)."
+      },
+      {
+        "key": "F9",
+        "effect": "Next Scene / Skip (press): jumps ahead one chapter (verified live sceneId 3 -> 4; launcher gm+0x57C null-guarded).",
+        "effect_vi": "Chuyển màn sau / Bỏ qua (bấm): nhảy tới chương kế tiếp (kiểm chứng sceneId 3 -> 4; có kiểm tra an toàn tại Launcher)."
+      },
+      {
+        "key": "F10",
+        "effect": "Native Fast-Forward (toggle): switches the game's internal fastForward flag (verified fastForward=True).",
+        "effect_vi": "Tua nhanh gốc của game (bật/tắt): bật cờ fastForward nội bộ của engine."
+      },
+      {
+        "key": "F11",
+        "effect": "Hide / Show the draggable Dear ImGui trainer overlay.",
+        "effect_vi": "Ẩn / Hiện bảng điều khiển trainer Dear ImGui có thể kéo thả."
+      },
+      {
+        "key": "F12",
+        "effect": "Toggle trainer menu language between English and Tiếng Việt.",
+        "effect_vi": "Chuyển đổi ngôn ngữ menu trainer giữa Tiếng Anh và Tiếng Việt."
+      }
+    ],
+    "store": "GOG",
+    "gameBuild": "GOG buildId 59864470185306663 (gameId 1974250642, 32-bit x86 MSVC 2013, SDL2 + OpenGL 3.0), bin\\Framed.exe SHA-256 DC2E4826...8092, bin\\SDL2.dll FA3C8E8E...ECB",
+    "gameBuild_vi": "Bản GOG buildId 59864470185306663 (gameId 1974250642, 32-bit x86 MSVC 2013, SDL2 + OpenGL 3.0), bin\\Framed.exe SHA-256 DC2E4826...8092, bin\\SDL2.dll FA3C8E8E...ECB",
+    "tested": "Verified live in GOG FRAMED Collection (E:\\GOGGalaxy\\FRAMED Collection, 1920x1080 glReadPixels captures + FRAMED_SELFTEST_CMD/LOG telemetry) alongside FramedCollection-Vietnamese-v1: clean normal launch produces 0 FramedTrainer.log files; ASLR proxy load verified (bin\\version.dll 17/17 VERSION exports); A/B live F1 God Mode proof in FRAMED 1 Scene 3 (OFF failed at playIdx=1 -> StopPlay; ON completed playIdx 0->6 -> Scene 4); F2 unlocked all 22 FRAMED 1 chapters (highestUnlocked=9008); F3/F4 (rl=0, ia=1 in FRAMED 2 Scene 1 ID 2001); F5 speed cycle (3.0/4.0/0.5/1.0/2.0x); F6 ESP verified visually on FRAMED 1 (6 panels) & FRAMED 2 (3 panels); F7/F8/F9 (3->4->3->4) + Launcher null-guard; F10 fastForward=True; F11/F12 UI toggle. Untested / Limits: non-GOG builds rejected by SHA-256 check; physical SendInput not used (locked test host); automated click on Settings stayed on Settings so controls_pc.png (2880x1620) was inspected offline in controls_preview.png and deployed into assets\\mod\\ui\\settings\\controls_pc.png rather than live-captured on the Controls sub-screen; only opening chapters played rather than full FRAMED 1 & 2 playthroughs. Both portable ZIPs passed Order A/B sandbox coexistence checks (44 files SHA256SUMS each), wrong-EXE rejection, standalone ziglang rebuild, and real-folder auto-detect install with all 4 vanilla binary hashes intact.",
+    "tested_vi": "Đã kiểm chứng chạy thật trên bản GOG FRAMED Collection (1920x1080 chụp qua glReadPixels + log FRAMED_SELFTEST_CMD) cùng gói Việt hóa: khởi động bình thường không sinh file log thừa; proxy bin\\version.dll nạp sạch đủ 17 export; đối chứng A/B Bất tử F1 tại FRAMED 1 Scene 3 (tắt F1 thua ở playIdx=1; bật F1 hoàn tất 0->6 sang Scene 4); F2 mở khóa đủ 22 màn FRAMED 1; F3/F4 xác nhận rl=0, ia=1 tại FRAMED 2 Scene 1; F5 xoay tốc độ 3.0/4.0/0.5/1.0/2.0x; F6 ESP hiển thị chính xác 6 khung FRAMED 1 & 3 khung FRAMED 2; F7/F8/F9 (3->4->3->4); F10 tua nhanh; F11/F12. Chưa thử / giới hạn: bản ngoài GOG bị từ chối bởi kiểm tra mã băm; thao tác tự động gửi qua FRAMED_SELFTEST_CMD do máy test khóa desktop; lần bấm tự động vào Cài đặt chưa chuyển sang màn Điều khiển nên controls_pc.png (2880x1620) được kiểm tra ảnh nguồn ở controls_preview.png và triển khai sẵn trong assets\\mod\\ui\\settings\\controls_pc.png; chỉ chơi các màn đầu thay vì trọn bộ FRAMED 1 & 2. Cả hai file ZIP di động đều vượt qua kiểm tra cài/gỡ Order A & Order B trên sandbox, từ chối EXE sai, biên dịch lại mã nguồn độc lập và giữ nguyên 4 mã băm file gốc.",
+    "warnings": [
+      "Offline single-player GOG build only (buildId 59864470185306663). Other versions/stores failing the SHA-256 check are refused by Install.bat.",
+      "Using F2 (Unlock All) or F7/F9 updates local progress in %USERPROFILE%\\Saved Games\\FRAMED Collection — back up that folder first if you want clean saves.",
+      "Proxy DLLs (bin\\version.dll) may trigger false positives on strict heuristic antivirus scanners; full rebuildable C++ source is included."
+    ],
+    "warnings_vi": [
+      "Chỉ hỗ trợ bản GOG offline (buildId 59864470185306663). Các bản/nền tảng khác mã băm sẽ bị Install.bat từ chối để tránh lỗi.",
+      "Dùng F2 (Mở khóa màn) hoặc F7/F9 sẽ lưu tiến trình vào %USERPROFILE%\\Saved Games\\FRAMED Collection — hãy sao lưu thư mục này trước nếu cần giữ save sạch.",
+      "DLL proxy (bin\\version.dll) có thể bị phần mềm diệt virus báo nhầm; mã nguồn C++ đầy đủ đi kèm để bạn tự biên dịch kiểm chứng."
+    ],
+    "install": [
+      "Close FRAMED Collection, download and extract FramedCollection-Trainer-v1.zip anywhere on your PC.",
+      "Double-click Install.bat (auto-detects GOG Registry 1974250642 and common drive paths, or drag the game folder onto Install.bat).",
+      "Launch Framed.exe or start via GOG Galaxy. Press F11 to toggle the ImGui panel and F12 to switch EN/VI."
+    ],
+    "install_vi": [
+      "Đóng game FRAMED Collection, tải và giải nén FramedCollection-Trainer-v1.zip vào bất kỳ thư mục nào.",
+      "Bấm đúp Install.bat (tự tìm bản GOG qua Registry 1974250642 và ổ đĩa, hoặc kéo thả thư mục game vào Install.bat).",
+      "Mở Framed.exe hoặc chạy qua GOG Galaxy. Nhấn F11 để ẩn/hiện bảng menu và F12 để đổi Anh/Việt."
+    ],
+    "uninstall": "Close FRAMED Collection and run Uninstall.bat. Removes bin\\version.dll, FramedTrainer.ini, FramedTrainer.log, and FramedTrainer_install_manifest.txt cleanly while preserving vanilla binaries and any installed Vietnamese pack.",
+    "uninstall_vi": "Đóng game rồi chạy Uninstall.bat. Xóa sạch bin\\version.dll, FramedTrainer.ini, FramedTrainer.log và FramedTrainer_install_manifest.txt, giữ nguyên toàn bộ file gốc và gói Việt hóa nếu có.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/FramedCollection-Vietnamese-v1.zip",
+      "summary": "Native assets\\mod\\ Vietnamese localization pack (36 PNG textures + BeVietnamPro-Bold OFL font license, zero executable or vanilla archive modifications). Uses the engine's built-in Win32File::ResolveFilePath priority lookup (../assets/mod/ before ../assets/<lang>/) to localize the Collection Launcher, Settings menu, Quit confirmation dialogs, Chapter Select headers, and PC Controls diagram cleanly. Live 1920x1080 screenshots verified the Collection Launcher, Settings screen, FRAMED 1 Chapter Select, and FRAMED 1 & 2 gameplay alongside the trainer; settings\\controls_pc.png (2880x1620) was verified via compiled controls_preview.png and staged under payload\\assets\\mod\\ui\\settings\\controls_pc.png (automated click stayed on Settings instead of entering the Controls sub-screen). Fully reversible in any order alongside FramedCollection-Trainer-v1.",
+      "summary_vi": "Gói Việt hóa dùng cơ chế nạp mod gốc assets\\mod\\ của engine (36 ảnh PNG giao diện + giấy phép font Be Vietnam Pro OFL, hoàn toàn không sửa EXE hay gói tài nguyên gốc). Tận dụng hàm Win32File::ResolveFilePath sẵn có của game (ưu tiên ../assets/mod/ trước ../assets/<lang>/) để Việt hóa Màn hình chính Bộ sưu tập, Cài đặt, Hộp thoại xác nhận thoát, Chọn màn và Sơ đồ điều khiển PC. Đã kiểm chứng ảnh chụp 1920x1080 trực tiếp cùng Trainer trên Màn hình chính, Cài đặt, Chọn màn FRAMED 1 và màn chơi FRAMED 1 & 2; ảnh sơ đồ điều khiển settings\\controls_pc.png (2880x1620) đã kiểm tra qua bản dựng controls_preview.png và đặt sẵn trong assets\\mod\\ui\\settings\\controls_pc.png (nút tự động vào Điều khiển chưa chuyển màn khi test). Gỡ sạch và dùng chung hoàn toàn độc lập với Trainer theo mọi thứ tự."
+    }
   }
 ]
