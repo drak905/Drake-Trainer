@@ -1,0 +1,263 @@
+# Space Grunts 2 Vietnamese: hard-coded text. English<TAB>Vietnamese. "=" rule with {0} wildcards, "*" fragment (case-sensitive substring, longest first).
+# --- Globals / heroes ---
+Best runs overall	Kỷ lục chung
+Best runs Roak	Kỷ lục Roak
+Best runs Grimm	Kỷ lục Grimm
+Best runs Gadget	Kỷ lục Gadget
+Best runs Bibot	Kỷ lục Bibot
+Best runs Today	Kỷ lục hôm nay
+Best runs Yesterday	Kỷ lục hôm qua
+Best runs Day before	Kỷ lục hôm kia
+Battle ready, extra strength in attack and defense.	Sẵn sàng chiến đấu, thêm sức mạnh tấn công và phòng thủ.
+Leader of the bunch. Very good eye for rare items.	Thủ lĩnh của nhóm. Rất tinh mắt với vật phẩm hiếm.
+The tech nerd, improved skills on all tech related items.	Mọt công nghệ, kỹ năng tốt hơn với mọi vật phẩm công nghệ.
+An Alien with super-human skills	Một người ngoài hành tinh với kỹ năng siêu phàm
+*Cybernetic	Người máy
+*Creature	Sinh vật
+*Humanoid	Hình người
+*Cyber	Người máy
+Inventory is full	Kho đồ đã đầy
+# --- MonsterEntity / PlayerEntity messages ---
+Crashed ship	Tàu rơi
+Debris	Mảnh vỡ
+Spiderweb	Mạng nhện
+Statue	Tượng
+Crawlspace	Khoảng trống
+Turbine	Tua-bin
+Incubator	Lò ấp
+Armory	Kho vũ khí
+Exit	Lối ra
+Healing spores!	Bào tử chữa lành!
+Poison spores!	Bào tử độc!
+Strong sweet smell.	Mùi ngọt nồng.
+[YELLOW]Web of time[] used	Đã dùng [YELLOW]Mạng thời gian[]
+[YELLOW]Level up![]	[YELLOW]Lên cấp![]
+# --- myCanvas ---
+Inventory	Kho đồ
+=translocating space {0}%	đang dịch chuyển không gian {0}%
+Seed:	Hạt giống:
+Last pickups:	Vừa nhặt:
+Cards in deck (left/right to select):	Thẻ trong bộ bài (trái/phải để chọn):
+Cards in deck:	Thẻ trong bộ bài:
+Active modifier cards:	Thẻ cải tiến đang dùng:
+Abort! - Beam me up	Hủy! - Đưa tôi lên
+[YELLOW]Who to beam down?	[YELLOW]Đưa ai xuống?
+[YELLOW]Customize	[YELLOW]Tùy chỉnh
+*Level 	Màn 
+Orangepixel NEWS:	TIN Orangepixel:
+*.. click me	.. bấm vào đây
+More info	Xem thêm
+Close	Đóng
+*tip:	Mẹo: 
+*Strength:	Sức mạnh:
+*Defense:	Phòng thủ:
+*Tech:	Công nghệ:
+*Life:	Máu:
+# --- uicards ---
+Attack	Tấn công
+Tech	Công nghệ
+Defense	Phòng thủ
+Passive	Bị động
+Buffs	Tăng cường
+Unset	Chưa đặt
+IDLE	NGHỈ
+Beam out!	Rời đi!
+Retreat	Rút lui
+Do nothing.\nAnd [YELLOW]shuffle[] first [YELLOW]2 cards[] to bottom of deck.	Không làm gì.\nVà [YELLOW]xáo[] [YELLOW]2 thẻ[] đầu xuống đáy bộ bài.
+Do nothing.	Không làm gì.
+Retreat.	Rút lui.
+Beam out to last safe spot.	Rời về chỗ an toàn gần nhất.
+*Attack:[YELLOW]	Tấn công:[YELLOW]
+*\nDefense:[YELLOW]	\nPhòng thủ:[YELLOW]
+*\nTech:[YELLOW]	\nCông nghệ:[YELLOW]
+Blind.	Mù.
+Angry.	Giận dữ.
+Sick.	Bệnh.
+Confused.	Choáng.
+Sleeping.	Đang ngủ.
+*\n Deal [YELLOW]	\n Gây [YELLOW]
+* damage[].	 sát thương[].
+*?damage[].	? sát thương[].
+*[] defence.	[] phòng thủ.
+*\n Gain 	\n Hồi 
+*\n Lose 	\n Mất 
+*\n [YELLOW]+1 card[]	\n [YELLOW]+1 thẻ[]
+*\n ends round.	\n kết thúc lượt.
+*\n DAMAGED	\n HỎNG
+Sick	Bệnh
++1 attack skill	+1 kỹ năng tấn công
++1 defense skill	+1 kỹ năng phòng thủ
++1 tech skill	+1 kỹ năng công nghệ
+[YELLOW]invincible[]: +10 defend points to whole deck.	[YELLOW]bất khả chiến bại[]: +10 điểm phòng thủ cho cả bộ bài.
+[YELLOW]power juice[]: +4 attack points to whole deck.	[YELLOW]nước tăng lực[]: +4 điểm tấn công cho cả bộ bài.
+[YELLOW]adrenaline[]: full health restored.	[YELLOW]adrenaline[]: hồi đầy máu.
+[YELLOW]acid[]: -6 damage.	[YELLOW]axit[]: -6 sát thương.
+[YELLOW]strength[]: alien gains double health.	[YELLOW]sức mạnh[]: quái vật được gấp đôi máu.
+[YELLOW]sleep[]: alien fell a sleep.	[YELLOW]ngủ[]: quái vật ngủ gục.
+[YELLOW]weaken[]: alien lost health.	[YELLOW]làm yếu[]: quái vật mất máu.
+[YELLOW]smash[]: alien loses your HP amount.	[YELLOW]đập[]: quái vật mất lượng HP bằng của bạn.
+# --- challenges / char mod ---
+Challenges	Thử thách
+~d:select	~d:chọn
+~1:back	~1:quay lại
+~6:back	~6:quay lại
+*Points available: [YELLOW]	Điểm còn lại: [YELLOW]
+Increases drop rate on attack cards, and more attack points	Tăng tỉ lệ rơi thẻ tấn công và thêm điểm tấn công
+Strength:	Sức mạnh:
+Increases your defensive skills and higher defense points on cards	Tăng kỹ năng phòng thủ và điểm phòng thủ trên thẻ
+Defense:	Phòng thủ:
+Increases drop rate on Tech cards and more usage from tech cards	Tăng tỉ lệ rơi thẻ công nghệ và số lần dùng thẻ công nghệ
+Tech:	Công nghệ:
+Your starting HP.	HP khởi đầu của bạn.
+Life:	Máu:
+PLAY	CHƠI
+# --- codex ---
+Deck of Cards	Bộ bài
+=completed: {0} %	hoàn thành: {0} %
+You will unlock cards by playing them during your games.\nNew cards are introduced when your character levels up.	Bạn mở khóa thẻ bằng cách chơi chúng trong ván.\nThẻ mới xuất hiện khi nhân vật lên cấp.
+=card {0} / {1} (buffs)	thẻ {0} / {1} (tăng cường)
+=card {0} / {1} (passive)	thẻ {0} / {1} (bị động)
+=card {0} / {1}	thẻ {0} / {1}
+Locked	Đã khóa
+Rarity: Special skill card	Độ hiếm: thẻ kỹ năng đặc biệt
+Rarity: very rare	Độ hiếm: rất hiếm
+Rarity: rare	Độ hiếm: hiếm
+Rarity: normal	Độ hiếm: thường
+Rarity: common	Độ hiếm: phổ biến
+Ok	OK
+Alien Research	Nghiên cứu quái vật
+Unlock alien information by scanning with your tricorder card.\nResearch progress is made by defeating enough of them in battle.\nCompleted research will make the species easier to defeat.	Mở khóa thông tin quái vật bằng cách quét với thẻ tricorder.\nTiến độ nghiên cứu tăng khi hạ đủ nhiều con trong trận.\nNghiên cứu xong sẽ giúp hạ loài đó dễ hơn.
+=Alien {0} / {1}	Quái vật {0} / {1}
+No information available.	Chưa có thông tin.
+Research: completed. Weakness found.	Nghiên cứu: xong. Đã tìm ra điểm yếu.
+Easier to defeat in battle.	Dễ hạ gục hơn trong trận.
+Research:	Nghiên cứu:
+Battle them to increase research.	Đánh chúng để tăng nghiên cứu.
+Entities	Thực thể
+=Entity {0} / {1}	Thực thể {0} / {1}
+# --- continue / game over / stats ---
+Continue game?	Tiếp tục ván chơi?
+*Challenge:	Thử thách:
+*Playtime:	Thời gian chơi:
+* hours 	 giờ 
+* minutes	 phút
+* seconds....	 giây....
+* seconds.	 giây.
+* days, 	 ngày, 
+Modifiers	Cải tiến
+* saved game.	 ván đã lưu.
+Start new game	Bắt đầu ván mới
+Well done Captain!	Làm tốt lắm Đội trưởng!
+Mission successful	Nhiệm vụ thành công
+You died	Bạn đã chết
+killed by:	bị hạ bởi:
+try again	thử lại
+exit	thoát
+Statistics	Thống kê
+Play a few games first :)	Hãy chơi vài ván trước :)
+Most killed by:	Hay bị hạ bởi:
+Favorite class	Lớp yêu thích
+Total playtime	Tổng thời gian chơi
+Average playtime	Thời gian chơi trung bình
+# --- controller setup ---
+Keyboard setup	Cài đặt bàn phím
+press key for:	nhấn phím cho:
+Select	Chọn
+Gamepad setup	Cài đặt tay cầm
+press button for:	nhấn nút cho:
+back	quay lại
+okay	được
+reset default	đặt lại mặc định
+Left	Trái
+Right	Phải
+Up	Lên
+Down	Xuống
+Confirm	Xác nhận
+Cancel	Hủy
+Mapview	Bản đồ
+Action	Hành động
+Pause	Tạm dừng
+Map	Bản đồ
+# --- daily / leaderboards ---
+Play	Chơi
+Normal game	Ván thường
+*New daily in:	Ván hằng ngày mới sau:
+*Daily Run (	Hằng ngày (
+*Daily run	Hằng ngày
+fetching Daily run scores...	đang tải điểm hằng ngày...
+player	người chơi
+level	màn
+time	thời gian
+not connected	chưa kết nối
+not logged in	chưa đăng nhập
+You can unlock this character\nby signing up to the [YELLOW]Orangepixel newsletter[] for free!\nsign up at [YELLOW]www.orangepixel.net[]\nand you should receive the unlock instructions\nwithin 24 hours by email!\n\nCome and join the Elite-Grunts!	Bạn có thể mở khóa nhân vật này\nbằng cách đăng ký [YELLOW]bản tin Orangepixel[] miễn phí!\nđăng ký tại [YELLOW]www.orangepixel.net[]\nvà bạn sẽ nhận hướng dẫn mở khóa\ntrong vòng 24 giờ qua email!\n\nHãy gia nhập Elite-Grunts!
+no personal best	chưa có kỷ lục cá nhân
+fetching scores...	đang tải điểm...
+your best	tốt nhất của bạn
+Stats+Data	Thống kê+Dữ liệu
+# --- deck / dialogs ---
+* in deck	 trong bộ bài
+No cards to use here	Không có thẻ để dùng ở đây
+Set as safe spot	Đặt làm chỗ an toàn
+Teleporter activated	Đã bật dịch chuyển
+Beam to last safe spot	Về chỗ an toàn gần nhất
+Leave spot	Rời chỗ này
+~4 to close	~4 để đóng
+* to close	 để đóng
+*Type: [YELLOW]	Loại: [YELLOW]
+Rarity: Very common.	Độ hiếm: Rất phổ biến.
+Rarity: Normal.	Độ hiếm: Thường.
+Rarity: [YELLOW]Rare[].	Độ hiếm: [YELLOW]Hiếm[].
+Rarity: [RED]Very rare[].	Độ hiếm: [RED]Rất hiếm[].
+Strength: [GREEN]Weak[].	Sức mạnh: [GREEN]Yếu[].
+Strength: [YELLOW]Normal[].	Sức mạnh: [YELLOW]Vừa[].
+Strength: [RED]Strong[].	Sức mạnh: [RED]Mạnh[].
+Aggression: [GREEN]low[].	Hung hăng: [GREEN]thấp[].
+Aggression: [YELLOW]normal[].	Hung hăng: [YELLOW]vừa[].
+Aggression: [RED]high[].	Hung hăng: [RED]cao[].
+=Speed: [YELLOW]+{0}[] turns.	Tốc độ: [YELLOW]+{0}[] lượt.
+Special weakness: [YELLOW]EMP[].	Điểm yếu đặc biệt: [YELLOW]EMP[].
+Special: drops [YELLOW]mini bombs[].	Đặc biệt: rơi [YELLOW]bom mini[].
+=Found {0}	Tìm thấy {0}
+Perma unlock a new buff:	Mở khóa vĩnh viễn một tăng cường mới:
+Pick a buff for this round:	Chọn một tăng cường cho lượt này:
+Pick a modifier card:	Chọn một thẻ cải tiến:
+# --- credits / settings ---
+Who made this?	Ai làm ra game này?
+Code + Graphics:	Lập trình + Đồ họa:
+Music:	Nhạc:
+Sound effects:	Hiệu ứng âm thanh:
+Fonts:	Phông chữ:
+Special Thanks:	Cảm ơn đặc biệt:
+Gravity - John Watson	Tiny5 - Gissio (OFL)
+Pixelize - xfragg3r	Việt hóa - Drake-Trainer
+*fullscreen	toàn màn hình
+*Fullscreen	Toàn màn hình
+# --- settings ---
+*window 	cửa sổ 
+fullscreen	toàn màn hình
+Options	Tùy chọn
+Graphics	Đồ họa
+Input	Điều khiển
+Sounds	Âm thanh
+Codex	Bách khoa
+Credits	Đội ngũ
+Touchbutton setup	Cài đặt nút cảm ứng
+Audio	Âm thanh
+Reset Tutorials	Đặt lại hướng dẫn
+Gamma	Gamma
+Gamepad deadzone	Vùng chết tay cầm
+Music volume	Âm lượng nhạc
+Ambient	Âm nền
+Sound volume	Âm lượng hiệu ứng
+Mute Captain voice	Tắt giọng Đội trưởng
+Entity information	Thông tin thực thể
+Leaderboards	Bảng xếp hạng
+Achievements	Thành tựu
+drag and drop the buttons	kéo thả các nút
+reset defaults	đặt lại mặc định
+change button size	đổi cỡ nút
+Transparency	Độ trong suốt
+Slide+Tap to move	Trượt+Chạm để di chuyển
+~4 to continue	~4 để tiếp tục
+* to continue	 để tiếp tục

@@ -1,0 +1,31 @@
+{
+  "name": "Space Grunts 2 Vietnamese pack",
+  "version": "1",
+  "built": "2026-12-06T10:10:15",
+  "game": "Space Grunts II v2.0.1b (GOG 1682258648)",
+  "game_dat_sha256": "0E32B2492D543D182DC2FE06056333600A634E9D05FC95386FBCC5FEC0DCCB27",
+  "launcher_change": "config.json: \"SpaceGrunts2VI.jar\" inserted at the FRONT of classPath (mainClass untouched)",
+  "files": {
+    "FONT_LICENSE_NOTES.txt": "65e38525d22d013ef733917e021580a51ba12a1b5bc4a15b9b000ce5581a4e30",
+    "Install.bat": "4ec7b8441bd6262b7352cc60f4468401b0804d88296446c61cfd83c8e0138cd7",
+    "README.md": "7d1c1d510428778385e71c5483571b0a2d59ed105813c0782574586c1437d651",
+    "Uninstall.bat": "dea9a6488bbc7d2088b4a5788a3c0ef5b67f23409032af0f28faa534026feaee",
+    "config-merge.ps1": "90c0cc38a1f0b34b796b84bdcbe49edd789fbe8b67b763230b38e9ce8ddf919a",
+    "install.ps1": "46cda4d0f0ad82d658e74451c6d696fa4b81da7b8b8691a2b27a1315147806d0",
+    "payload/SpaceGrunts2VI.jar": "b77ba9fdd6490c23e1999ee8185ede5f245b74b252274a8423131698d588edfa",
+    "source/BUILD.txt": "728bc59e57e0085bd907414d53ddb9d73c829aa1d5cfed1b529f60d0e9e99e41",
+    "source/GUI.java": "47c7a48dd38e175098d171e23ed9b482dc3e2905b9a18c732f2d64a7f3b5ec10",
+    "source/Local.java": "cc613c48ea703ee70729f0989c580552d5db37f8a459d09a2148a18126e90a17",
+    "source/ViText.java": "662226203168e4b8b41e5891248d25ad0f76a4af457f7c13ca06bf0da438e035",
+    "source/fonts/OFL.txt": "690fda321d0ebce403249c8d61dadddcee09dc8813424cc5a8f982efcff9a9a3",
+    "source/sg2vi.properties": "a0c3208d71f62e0422cd4e5c9e45ea6dff35a28742155d5b94212003497b2d05",
+    "source/strings_vi.tsv": "375d22d72946a116aad864a71c4af63ab0d9f6baba910e27c7d02df378c38389",
+    "source/tools/ViTextTest.java": "8d1e2a2d52e98e876b6f4233f3d3ceec2aa614627d612eca9eeb69246a7d2bd6",
+    "source/tools/build_fonts.py": "1495e33d3bf5f1eaa7a689d94e712b9e6702fe2a516d2f3f56b71cd2bf7fd547",
+    "source/tools/bundle_tool.py": "749a300f5b73fa1cfcf71a2abaae9549fd87247668df39660d1a2a6f74ec93ae",
+    "source/tools/extract_literals.py": "6e4907480999bc68ce90da0c6da4f293ce35dbcf3e7d0788254391a927df343b",
+    "source/tools/fit_check.py": "d7c5d9c831d3b2b3fef93e0039382e439556f08ce82923ee002705ac76c942cf",
+    "source/tools/make_jar.py": "e53a414c9e071f54416b9c1e770e065a9e13dcf540fd6fe02e8a78469d9525ca",
+    "uninstall.ps1": "cb8a78f780f0a7db50f1a2e293a1bbce10912d9b9f5c321201bf0ed0ae3bce4b"
+  }
+}
