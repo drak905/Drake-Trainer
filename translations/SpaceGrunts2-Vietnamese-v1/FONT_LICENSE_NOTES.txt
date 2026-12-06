@@ -1,0 +1,36 @@
+Space Grunts 2 Vietnamese pack v1 - font and asset licence notes
+================================================================
+
+1. Fonts. The game draws all text with TrueType fonts (FreeType). Its four fonts (cyrillic.ttf = RetroVille NC,
+   GravityRegular5.ttf and GravityBold8.ttf = Gravity by John Watson, piXelize.ttf = Pixelize by xfragg3r) have no
+   Vietnamese letters, so this pack ships four replacement files with the same names. All four are made from ONE font:
+
+   Tiny5 (pixel font), copyright 2022-2024 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5),
+   licensed under the SIL Open Font License 1.1 (full text: source\fonts\OFL.txt).
+   Source file: google/fonts, ofl/tiny5/Tiny5[BLED,JITT,ROND,wdth,wght].ttf (variable font).
+
+   What was changed (script source\tools\build_fonts.py): one static instance was cut from the variable font
+   (weight 400, or 500 for GravityBold8.ttf), reduced to Latin, Latin Extended and Vietnamese letters (U+0020-024F,
+   U+1E00-1EFF and a few punctuation marks), and the units-per-em and line metrics were changed so that one design
+   pixel is exactly one screen pixel at the size the game asks for. The letter shapes are not changed.
+   The OFL asks that a modified font does not use the Reserved Font Name; the files keep the game's old file names
+   only so that the game loads them, they are not sold, and the font data inside still names Tiny5.
+
+   The fonts of the original game (RetroVille, Gravity, Pixelize) are NOT copied into this pack.
+
+2. SpaceGrunts2VI.jar contains
+   - com/orangepixel/utils/GUI.class    modified copy of the game's text renderer (source\GUI.java, derived from the CFR
+     decompile of spacegrunts2.dat, with the Vietnamese glyph set, the translation lookup call and the F11 switch added)
+   - com/orangepixel/utils/Local.class  modified copy of the game's language loader (source\Local.java)
+   - com/orangepixel/utils/ViText.class translation lookup and F11 switch (original code)
+   - locals/sg2vi.properties            the Vietnamese version of the game's 444 text entries (original translation)
+   - strings_vi.tsv                     the Vietnamese version of the hard-coded text (original translation)
+   - cyrillic.ttf, GravityRegular5.ttf, GravityBold8.ttf, piXelize.ttf   the four fonts above
+
+3. The game, its code, its art and its text belong to Orangepixel (Pascal Bestebroer). This pack is a fan translation for
+   people who own the game. It contains a derived copy of two classes and a translation of the game's text, and none of
+   the game's other files, art, music, sound or levels. spacegrunts2.dat, spacegrunts2.exe and the jre folder are never
+   modified by the installer.
+
+4. The pack's own code and the translation text are released under the same terms as the rest of the Drake-Trainer
+   repository (see its LICENSE). The game's rights are not changed by this.

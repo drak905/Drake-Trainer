@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-42%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-43%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -69,12 +69,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **40** | **[Midnight Fight Express](trainers/40.Midnight-Fight-Express)** | Unity 2020.3.32f1 IL2CPP (x64, D3D11; GOG build 1.021) | Native Proxy DLL (`version.dll`) + MinHook (8 hooks, il2cpp classes found by name) + Dear ImGui (D3D11) | In-Game Menu (`F9` / `Insert`), God Mode (`F1`), Add Money + skill points (`F2`), Unlimited Money (`F3`), No Fall Death + Unlimited Stamina (`F4`), 2x Move Speed (`F5`), Show Pickups / Weapons / Characters (`F6`, unproven), Full Heal + Rage (`F7`), Unlimited Ammo + Unbreakable Weapons (`F8`, not tested), Menu Language VI / EN (`F11`); tried with real keys in a real game start, not tested: F6, F8, one-hit kill, god mode against real hits, F4 against a real fall, GOG Galaxy closed; the game has no jump button; cheats can affect GOG achievements and leaderboards; money stays in the save | [View](trainers/40.Midnight-Fight-Express) |
 | **41** | **[Meganoid](trainers/41.Meganoid)** | Java 17 / libGDX 1.13.1 (packr launcher; GOG build v2.2.3) | Second jar (`MeganoidTrainer.jar`) + wrapper main class (`drake.meganoid.Boot`) set in `app\Meganoid.json`; the game listener is swapped by reflection; no game file changed | In-Game Menu (`F9`), God Mode (`F1`), +100 Diamonds (`F2`), Unlimited Diamonds (`F3`), Unlimited Jump (`F4`), Unlimited Items (`F5`), 2x Move Speed (`F6`, player only), Show Hidden Items + Lights On (`F7`, the game has no map), Full Heal (`F8`), Log (`F12`); tried with real keys in a real game start; not tested: F1 against real enemies and hazards, firing the F5 weapons, F7 on a hidden item, F4 and F6 in the real folder (scratch copy only), GOG Galaxy closed, gamepad; cheated values stay in the run save; Steam achievements could unlock if Steam runs | [View](trainers/41.Meganoid) |
 | **42** | **[Space Grunts](trainers/42.Space-Grunts)** | Java 8u262 / libGDX 1.12.1 (packr launcher; GOG build v1.7.5) | Second jar (`SpaceGruntsTrainer.jar`) + wrapper main class (`drake.spacegrunts.Boot`) set in `config.json`; the game listener is swapped by reflection; no game file changed | In-Game Menu (`F9`), God Mode (`F1`), Add Money (`F2`: +1 level-up point and +2 key cards, the game is turn-based with no money), Unlimited Ammo / Key Cards / Items (`F3`), Unlimited Jump (`F4`: unlimited teleporter and home beacon), Speed x2 (`F5`: monsters skip every second round), Show Whole Map (`F6`), Full Heal (`F8`), Log (`F12`); tried with real keys on a scratch copy and in the real folder; not tested: F1 against real monsters and hazards, F5 with monsters in view, F6 item markers, fullscreen, GOG Galaxy closed, gamepad; cheated values stay in the run save | [View](trainers/42.Space-Grunts) |
+| **43** | **[Space Grunts 2](trainers/43.Space-Grunts-2)** | Java 8u262 / libGDX 1.11.0 (packr launcher; GOG build v2.0.1b) | Second jar (`SpaceGrunts2Trainer.jar`) + wrapper main class (`drake.spacegrunts2.Boot`) set in `config.json`; the game listener is swapped by reflection; no game file changed | In-Game Menu (`F9`), God Mode (`F1`), Add Money (`F2`: one level-up per press, the game is turn-based with no money), Unlimited Cards / Items / Keys (`F3`), Unlimited Jump (`F4`: Teleport and Beam Out cards that never run out), Speed x2 (`F5`: extra map step per monster round and extra card per fight round), Show Whole Level (`F6`), Full Heal (`F8`), Log (`F12`); tried with real keys on a scratch copy, real folder only install, hook and menu; not tested: god mode in long fights and against hazards, Teleport landing place, F5 with monsters in view, F6 item markers, fullscreen, other characters, GOG Galaxy closed, gamepad; F3 + F5 card cap at 6 per turn; cheated values stay in the run save; the game's own newsletter pop-up on quit is left alone | [View](trainers/43.Space-Grunts-2) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 27 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 28 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -98,6 +99,7 @@ In addition to trainers, this repository preserves 27 complete Vietnamese langua
 | **Midnight Fight Express** | v1.0.0 | Extra Language (`Tiếng Việt` as the 10th language after Portuguese (Brazil); `winmm.dll` proxy with MinHook on LocalizationManager, 3,189 strings, English fallback; no game file changed, no language removed; GOG build 1.021; main menu, language list and settings seen in the real game, more scenes in a scratch copy; not seen: combat HUD, skills, level summary, credits; switch to English before uninstalling; machine-assisted, not read by a native speaker) | [translations/MidnightFightExpress-Vietnamese-v1](translations/MidnightFightExpress-Vietnamese-v1) |
 | **Meganoid** | v1.0.0 | Extra Language (Vietnamese shown once installed, no language menu; `MeganoidVI.jar` at the front of `classPath` shadows the game's `GUI` text class; 67 Vietnamese capitals added to the game font sheet; 372 strings + 14 wildcard rules, English fallback; `F11` switches Vietnamese / English; GOG build v2.2.3; title, options, settings, credits start, dialogue, item pages and game over seen; not seen: shops, hack station, intermissions, gamepad setup, high scores, load game; text in images stays English; machine-assisted, not read by a native speaker) | [translations/Meganoid-Vietnamese-v1](translations/Meganoid-Vietnamese-v1) |
 | **Space Grunts** | v1.0.0 | Extra Language (Vietnamese shown once installed, no language menu; `SpaceGruntsVI.jar` at the front of `classPath` shadows the game's `GUI` text class; 67 Vietnamese capitals added to the game font sheet; about 530 strings + 28 wildcard rules, English fallback; `F11` switches Vietnamese / English; GOG build v1.7.5; menus, options, keyboard setup, character select, dialogue, tutorial box, inventory, map, pause and data menus seen; not seen: monster datacard pages, log entries, trade, CPU screen, item pop-ups, death screen, leaderboards; text in images stays English; machine-assisted, not read by a native speaker) | [translations/SpaceGrunts-Vietnamese-v1](translations/SpaceGrunts-Vietnamese-v1) |
+| **Space Grunts 2** | v1.0.0 | Extra Language (Vietnamese shown once installed, no language menu; `SpaceGrunts2VI.jar` at the front of `classPath` shadows the game's `GUI` and `Local` classes; the four TrueType fonts replaced by Tiny5 (SIL OFL 1.1, licence kept in the pack); 444 bundle entries + 199 hard-coded texts, 9 rules and 42 fragments, English fallback; `F11` switches Vietnamese / English; GOG build v2.0.1b; menus, character select, tutorials, HUD, pause menu with cards, a card battle, statistics, codex menu, options and keyboard setup seen; not seen: game over, leaderboards, daily run, Alien Research and Entities pages, audio page, F11 inside a level; text in images stays English; machine-assisted, not read by a native speaker) | [translations/SpaceGrunts2-Vietnamese-v1](translations/SpaceGrunts2-Vietnamese-v1) |
 | **Neon Abyss** | v1.0.0 | BepInEx 5 Plugin (I2 language `vi` added at run time + run-time TMP font from LiberationSans, 2,631 terms; shares the BepInEx core with the trainer) | [translations/NeonAbyss-Vietnamese-v1](translations/NeonAbyss-Vietnamese-v1) |
 | **Next Up Hero** | v1.0.0 | BepInEx 5 Plugin (I2 language `Vietnamese` added at run time as the 12th language, 1,436 terms) + Exo 2 font for UI.Text and pre-baked TextMeshPro atlases (hash-checked install and uninstall; shares the BepInEx core with the trainer) | [translations/NextUpHero-Vietnamese-v1](translations/NextUpHero-Vietnamese-v1) |
 | **9 Years of Shadows** | v1.0.0 | BepInEx Font Injector & UI String Table | [translations/NineYearsOfShadows-Vietnamese-v1](translations/NineYearsOfShadows-Vietnamese-v1) |
@@ -138,8 +140,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (69 packages)
-├── trainers/                          # Organized trainer projects (42 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (71 packages)
+├── trainers/                          # Organized trainer projects (43 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -181,10 +183,11 @@ Drake-Trainer/
 │   ├── 39.Berserk-Boy/
 │   ├── 40.Midnight-Fight-Express/
 │   ├── 41.Meganoid/
-│   └── 42.Space-Grunts/
+│   ├── 42.Space-Grunts/
+│   └── 43.Space-Grunts-2/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (27 games)
+└── translations/                      # Preserved Vietnamese localization packs (28 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -209,6 +212,7 @@ Drake-Trainer/
     ├── NineYearsOfShadows-Vietnamese-v1/
     ├── RogueLegacy-Vietnamese-v1/
     ├── SpaceGrunts-Vietnamese-v1/
+    ├── SpaceGrunts2-Vietnamese-v1/
     ├── Voidwrought-Vietnamese-v1/
     ├── WizardOfLegend-Vietnamese-v1/
     └── WonderBoyDT-Vietnamese-v1/
