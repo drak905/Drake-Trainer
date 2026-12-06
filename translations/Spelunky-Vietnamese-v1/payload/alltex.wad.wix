@@ -1,0 +1,224 @@
+!group ATSTART
+hudelements.png 71062626 368966
+effects.png 363598 385252
+errordec.png 748850 231889
+noN.png 980739 2857
+gamertagscroll.png 983596 51296
+hudicons.png 1034892 50823
+menuheader.png 1085715 76990
+charselectbars.png 1162705 311012
+journalmons.png 1473717 953432
+journalitems.png 2427149 392730
+icetile.jpg 2819879 27509
+shine.jpg 2847388 26060
+!group LEADERBOARD
+leaderbar.png 2873448 11366
+TU_leaderpics.png 2884814 149622
+stoneframe1.png 3034436 462545
+stoneframe2.png 3496981 455221
+genericmenu.jpg 3952202 227080
+!group HELPNOPTIONS
+howtoplay.png 4179282 211031
+controller.png 4390313 125853
+stoneframe1.png 3034436 462545
+stoneframe2.png 3496981 455221
+genericmenu.jpg 3952202 227080
+!group JOURNAL
+bookentries.png 4516166 304079
+bookpages.png 4820245 653918
+journalbgs.png 5474163 1368596
+levelsketch.png 6842759 1778761
+bookbg.png 8621520 383025
+shadowpage.png 9004545 3937
+!group GAMEOVER
+bookgameover.png 9008482 623425
+bookbg.png 8621520 383025
+!group PROFILE
+bookprofile.png 9631907 707241
+levelsketch.png 6842759 1778761
+bookbg.png 8621520 383025
+!group ALLTILES
+alltiles.png 10339148 4642545
+alltilesN.jpg 14981693 2560344
+!group FONTS
+fontmain_0.dds 70406882 262272
+fonthud_0.dds 70669154 262272
+fontkid_0.dds 70931426 131200
+!group ANYLEVEL
+book.png 17870101 1567060
+pauseheader.png 19437161 161682
+TU_exitdoors.png 19598843 420737
+exitdoorsN.jpg 20019580 241080
+shadows.png 20260660 50637
+holes.png 20311297 286571
+explosion.jpg 20597868 95456
+effectsbig.png 20693324 232232
+shotgunblast.jpg 20925556 43791
+rubble.png 20969347 560244
+shopbox.png 21529591 4607
+water.png 21534198 34398
+playerhud.png 21568596 174514
+moneyhud.png 21743110 98834
+shopwheel.png 21841944 156170
+coffin.png 21998114 46378
+ankh.png 22044492 83031
+breakankh.png 22127523 64453
+noticebar.png 22191976 3587
+playerhudPRO.png 22195563 27598
+!group TUNNEL
+scrollpaper.png 22223161 211669
+scrollroll.png 22434830 61037
+tunnelguy.png 22495867 135036
+tunneltitle.png 22630903 86461
+!group MAINMENU
+mainmenu_arch.png 22717364 371569
+mainmenu_doorback.png 23088933 90737
+mainmenu_doorandrocks.png 23179670 718292
+mainmenu_statuesanddirt.png 23897962 747293
+mainmenu_cavesides.png 24645255 195543
+mainmenu_menuspear.png 24840798 44028
+mainmenu_chainsign.png 24884826 208846
+dustring.png 25093672 137069
+!group CHARSELECT
+charselectbg.png 25230741 1409369
+charselectdoor.png 26640110 43966
+csrope.png 26684076 9151
+readybubble.png 26693227 8869
+!group TITLE
+dustring.png 25093672 137069
+titlelayers.png 26702096 409094
+temptitle.jpg 27111190 145394
+titlebat.png 27256584 136451
+trialplank.png 27393035 76069
+spelunkylogo.png 27469104 303889
+!group TRIAL
+nagscreen.png 27772993 1452897
+trialscreens.jpg 29225890 752355
+!group DEATHMATCH
+dmicons.png 29978245 37144
+stoneframe1.png 3034436 462545
+stoneframe2.png 3496981 455221
+deathmatchmenu.jpg 30015389 267887
+dmresultsbg.jpg 30283276 250386
+stonepillar.png 30533662 93639
+dmscore.png 30627301 73807
+dmsplash.png 30701108 24395
+dmbanner.png 30725503 78357
+lobbyring.png 30803860 262572
+minesmallbg.png 31066432 835572
+!group INTRO
+desert.png 31902004 632074
+desertsky.jpg 32534078 50464
+desertskynight.jpg 32584542 62891
+deserttrees.png 32647433 282964
+desert2.png 32930397 580929
+minebg.jpg 33511326 26008
+effectsbig.png 20693324 232232
+!group TUTORIAL
+char_white.png 33537334 643722
+tutorialcave.png 34181056 823797
+tutorialpics1.png 35004853 1967524
+tutbuttons.png 36972377 23083
+book.png 17870101 1567060
+bookbg.png 8621520 383025
+bookpages.png 4820245 653918
+shadowpage.png 9004545 3937
+!group TUTORIALPICS
+tutorialpics2.png 36995460 1882607
+book.png 17870101 1567060
+bookbg.png 8621520 383025
+bookpages.png 4820245 653918
+shadowpage.png 9004545 3937
+!group ITEMS
+items.png 38878067 1514125
+itemsN.jpg 40392192 321248
+!group MONSTERS
+monsters.png 40713440 719074
+monsters2.png 41432514 804714
+monsters3.png 42237228 572400
+monsters4.png 42809628 652684
+monsters5.png 43462312 867134
+monstersbig.png 44329446 710369
+monstersbig2.png 45039815 708423
+monstersbig3.png 45748238 669607
+monstersbig4.png 46417845 2598639
+monstersbig5.png 49016484 614072
+monstersbig6.png 49630556 621069
+char_slave.png 50251625 512927
+!group PLAYERS
+char_orange.png 50764552 770172
+char_red.png 51534724 708752
+char_green.png 52243476 704793
+char_blue.png 52948269 768404
+char_white.png 33537334 643722
+char_yellow.png 53716673 628781
+char_pink.png 54345454 586276
+char_brown.png 54931730 683886
+char_purple.png 55615616 637207
+char_black.png 56252823 588158
+char_cyan.png 56840981 630403
+char_lime.png 57471384 677372
+char_dlc1.png 58148756 703523
+char_dlc2.png 58852279 622041
+char_dlc3.png 59474320 602643
+char_dlc4.png 60076963 779771
+char_dlc5.png 60856734 544762
+char_dlc6.png 61401496 671664
+char_dlc7.png 62073160 314511
+char_dlc8.png 62387671 615143
+!group LOBBY
+lobbyring.png 30803860 262572
+lobbyart.png 63002814 239415
+lobbyartcolor.png 63242229 258611
+doorburst.png 63500840 178825
+maindoor.png 63679665 331548
+journal.png 64011213 352333
+dustring.png 25093672 137069
+!group MINE
+minesmallbg.png 31066432 835572
+minebg.jpg 33511326 26008
+!group LUSH
+lushsmallbg.png 64363546 724832
+beehivebg.jpg 65088378 39209
+lushbg.jpg 65127587 67379
+templebg.jpg 65194966 57477
+worm.png 65252443 584473
+!group ICE
+icesmallbg.png 65836916 772065
+icesmallbgN.jpg 66608981 74294
+icebg.png 66683275 57646
+mothershipbg.jpg 66740921 28637
+worm.png 65252443 584473
+!group TEMPLE
+templesmallbg.png 66769558 786848
+templebg.jpg 65194966 57477
+olmec.png 67556406 95659
+olmecN.jpg 67652065 55657
+olmecpieces.png 67707722 225404
+!group HELL
+hellsmallbg.png 67933126 841998
+hellbg.jpg 68775124 60195
+templebg.jpg 65194966 57477
+!group WORM
+wormsmallbg.png 68835319 526899
+cogsmallbgN.jpg 69362218 257879
+lushbg.jpg 65127587 67379
+icebg.png 66683275 57646
+wormbg.png 69620097 36870
+wormbgN.jpg 69656967 42272
+acid.png 69699239 34030
+coffinworm.png 69733269 35384
+!group COG
+cogbg.png 69768653 40900
+cogbgN.png 69809553 79358
+wormsmallbg.png 68835319 526899
+cogsmallbgN.jpg 69362218 257879
+!group MSHIP
+mothershipbg.jpg 66740921 28637
+wormsmallbg.png 68835319 526899
+coffincryo.png 69888911 23859
+!group ENDING
+finaltreasure.png 69912770 170617
+volcano.png 70083387 286682
+yangpic.png 70370069 36813
+lobbyart.png 63002814 239415

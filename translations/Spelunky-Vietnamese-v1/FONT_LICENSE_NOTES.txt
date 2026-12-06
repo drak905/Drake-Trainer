@@ -1,0 +1,22 @@
+Spelunky Vietnamese pack v1 - font notes
+=========================================
+
+What was added
+- 102 new letters in each of the game's three bitmap fonts (fontmain = Quorum Blk BT, fonthud = Square 721 Blk, fontkid = Tekton Pro),
+  306 glyphs in total: Vietnamese letters with marks (ạ ả ấ ầ ẩ ẫ ậ ă ắ ằ ẳ ẵ ặ ẹ ẻ ẽ ế ề ể ễ ệ ỉ ị ĩ ọ ỏ ố ồ ổ ỗ ộ ơ ớ ờ ở ỡ ợ ụ ủ ư ứ ừ ử ữ ự ỳ ỵ ỷ ỹ, đ and their capitals).
+- The old glyphs are not changed. Their pixels are kept byte for byte in the new sheets; the sheets only get more rows at the bottom
+  (512x512 -> 512x1024 for fontmain and fonthud, 512x256 -> 512x512 for fontkid).
+
+How the new glyphs were made
+- No other font file was used and no font was downloaded. Every new glyph is built from the game's OWN letters and marks:
+  the plain letter (a e i o u y, capitals) plus the acute, grave, tilde and circumflex marks cut out of the game's own accented letters
+  (á à ã â and capitals), placed by script.
+- The few marks the fonts do not have (hook above, breve, horn, dot below, the bar of đ) were drawn by script as simple strokes
+  and given the same white fill and grey outline as the font (see source\build_font.py).
+- Because the glyph shapes come from the game's fonts, they stay under whatever rights the game's fonts carry (fonts licensed by the
+  game's makers). This pack contains only the changed sheets, so it must only be used with a legally owned copy of Spelunky HD.
+  No open-licence font was needed, so there is no extra licence to carry.
+
+Not changed
+- Text inside pictures (menu art, logo) stays English.
+- The trainer's overlay uses its own font and is not related to these fonts.

@@ -5358,5 +5358,133 @@
       "summary": "Standalone Vietnamese override pak (pakchunk99-WindowsNoEditor_P.pak, 287 KB, zero UE4SS needed): translates all 2,764 entries (2,397 unique non-empty strings) in Game.locres (en slot, Langs/EN='Tiếng Việt') and bundles Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyphs, raw UE 4.27 .ufont) so every Vietnamese mark renders without boxes. Keep Options -> Ngôn Ngữ -> Mặc Định (Default). Verified live with screenshots on Title Screen, Main Menu, Save Slots, Settings/Language, Loading Card, and L_01_Forest_Master cutscene/quest UI; static Blueprint labels 'Options' and 'Return' stay English; upgrade shop/Codex/late chapters were verified by script parity check (0 errors) rather than opened screen-by-screen. Machine-assisted translation, not proofread by a human. Coexists cleanly with SM2_Trainer in any install order.",
       "summary_vi": "Gói Việt hóa độc lập dạng override pak (pakchunk99-WindowsNoEditor_P.pak, 287 KB, không cần UE4SS): dịch đủ 2.764 dòng (2.397 chuỗi duy nhất) trong Game.locres (khe en, Langs/EN='Tiếng Việt') kèm font Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph dạng .ufont chuẩn UE 4.27) hiển thị tròn trịa mọi dấu tiếng Việt không lỗi ô vuông. Hãy giữ Options -> Ngôn Ngữ ở Mặc Định. Đã chụp kiểm chứng trực tiếp trên Màn hình chờ, Menu chính, Ô lưu, Tùy chọn/Ngôn ngữ, Màn hình tải và hội thoại/nhiệm vụ trong L_01_Forest_Master; vài nhãn Blueprint cứng như 'Options' và 'Return' giữ nguyên tiếng Anh; cửa hàng nâng cấp, bách khoa và các chương sau mới kiểm bằng script (0 lỗi), chưa mở từng màn. Bản dịch có máy hỗ trợ, chưa có người đọc soát. Dùng chung ổn định với Trainer theo bất kỳ thứ tự cài đặt nào."
     }
+  },
+  {
+    "id": "spelunky-hd",
+    "title": "Spelunky HD",
+    "version": "v1.0.0",
+    "engine": "Native 32-bit game (Direct3D 9, GOG build gog-9)",
+    "injection": "Native Proxy DLL (dinput8.dll) + MinHook + Dear ImGui D3D9",
+    "thumbnail": "assets/thumbnails/spelunky.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Spelunky-Trainer-v1.zip",
+    "repoFolder": "trainers/46.Spelunky",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Platformer",
+      "Roguelike",
+      "Native 32-bit",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable in-game trainer for Spelunky HD (GOG build gog-9, https://www.gog.com/game/spelunky; Spelunky.exe SHA-256 F2C2D430...BE29). It also works with the exe of the Vietnamese pack v1 (BF97A3ED...8C69); the installer refuses any other exe. It is a 32-bit dinput8.dll proxy: it loads before the game, hooks Direct3D 9 Present and Reset with MinHook and draws the menu with Dear ImGui (a system font, none shipped). Spelunky.exe and the Data folder are not edited. The installer adds only dinput8.dll and SpelunkyTrainer.ini to the game folder (the game later writes SpelunkyTrainer.log). Press F9 for the menu. Every feature has its own key (F1 to F7), all start OFF, and F11 switches the menu between Vietnamese and English. The features work for player 1 in Adventure mode. Offline, single player only: do not use it while submitting leaderboard scores. Tried live on a scratch copy and in the real folder with the Vietnamese pack: the menu, F2, F3, F4, F5, F6 (gold bars, Tutorial 1), F7 and F1 (hearts and a fall). God mode does not stop a crush, and its protection against enemies and hazards was not tested. The radar shows gold bars only. Only the Tutorial was played, not a full Adventure level. The Steam build is not supported.",
+    "description_vi": "Trainer chạy ngay trong game cho Spelunky HD (bản GOG gog-9, https://www.gog.com/game/spelunky; Spelunky.exe SHA-256 F2C2D430...BE29). Cũng dùng được với exe của gói Việt hóa v1 (BF97A3ED...8C69); trình cài từ chối mọi exe khác. Đây là một proxy dinput8.dll 32-bit: nó nạp trước game, hook Direct3D 9 Present và Reset bằng MinHook và vẽ menu bằng Dear ImGui (dùng phông hệ thống, không kèm phông). Spelunky.exe và thư mục Data không bị sửa. Trình cài chỉ thêm dinput8.dll và SpelunkyTrainer.ini vào thư mục game (game sẽ tự ghi thêm SpelunkyTrainer.log). Nhấn F9 để mở menu. Mỗi tính năng có một phím riêng (F1 đến F7), tất cả mặc định TẮT, và F11 chuyển menu giữa tiếng Việt và tiếng Anh. Các tính năng áp dụng cho người chơi 1 ở chế độ Adventure. Chỉ chơi offline, một người: đừng dùng khi gửi điểm lên bảng xếp hạng. Đã thử trực tiếp trên bản sao thử và trong thư mục thật có gói Việt hóa: menu, F2, F3, F4, F5, F6 (thỏi vàng, Tutorial 1), F7 và F1 (tim và cú rơi). Bất tử không chặn chết do bị ép, và khả năng chống quái và bẫy CHƯA được thử. Rađa chỉ hiện thỏi vàng. Mới chơi Tutorial, chưa chơi một màn Adventure đầy đủ. Bản Steam không được hỗ trợ.",
+    "features": [
+      "In-game menu (F9)",
+      "God Mode (F1): hearts locked at 20, no landing damage; crush still kills",
+      "Add money (F2): +10000 per press",
+      "Unlimited jump (F3)",
+      "Unlimited money, bombs and ropes (F4)",
+      "Run speed x2 (F5)",
+      "Item radar (F6): gold bars only",
+      "Refill hearts, bombs and ropes (F7)",
+      "Menu language Vietnamese / English (F11)"
+    ],
+    "features_vi": [
+      "Menu trong game (F9)",
+      "Bất tử (F1): khóa tim ở 20, không mất máu khi rơi; bị ép vẫn chết",
+      "Cộng tiền (F2): +10000 mỗi lần bấm",
+      "Nhảy vô hạn (F3)",
+      "Vàng, bom và dây vô hạn (F4)",
+      "Chạy nhanh x2 (F5)",
+      "Rađa vật phẩm (F6): chỉ thỏi vàng",
+      "Hồi đầy tim, bom và dây (F7)",
+      "Ngôn ngữ menu Việt / Anh (F11)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F9",
+        "effect": "Show / hide the trainer menu. Seen: the menu draws over the game (scratch copy and the real folder). Every feature starts OFF.",
+        "effect_vi": "Hiện / ẩn menu trainer. Đã thấy: menu vẽ đè lên game (bản sao thử và thư mục game thật). Mọi tính năng mặc định TẮT."
+      },
+      {
+        "key": "F1",
+        "effect": "God mode (toggle): hearts locked at 20 and the landing-damage decrement removed. Seen: hearts stayed at 20 and a 6-tile fall landed without loss. Does NOT stop a crush / being embedded in rock (confirmed to kill). NOT tested: a real enemy hit (the snake test was not conclusive), spikes, pits, lava, explosions, boss and special levels. Treat them as possibly deadly.",
+        "effect_vi": "Bất tử (bật / tắt): khóa tim ở 20 và bỏ phần trừ máu khi rơi. Đã thấy: tim giữ ở 20 và rơi 6 ô không mất máu. KHÔNG chặn chết do bị ép / kẹt vào đá (đã xác nhận vẫn chết). CHƯA thử: bị quái đánh thật (thử với con rắn chưa kết luận được), gai, hố, dung nham, nổ, màn trùm và màn đặc biệt. Hãy coi các trường hợp đó là có thể gây chết."
+      },
+      {
+        "key": "F2",
+        "effect": "Add money (press): +10000 gold per press (`add_money` in the ini). Seen: gold 0 to 10000.",
+        "effect_vi": "Cộng tiền (bấm một lần): +10000 vàng mỗi lần (chỉnh `add_money` trong ini). Đã thấy: vàng 0 lên 10000."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited jump (toggle): press the jump key again in the air (Z by default, `jump_key` in the ini). Seen: highest point 94.0 to 96.7 with 5 presses in the air.",
+        "effect_vi": "Nhảy vô hạn (bật / tắt): bấm lại phím nhảy khi đang ở trên không (mặc định Z, chỉnh `jump_key` trong ini). Đã thấy: điểm cao nhất 94,0 lên 96,7 sau 5 lần bấm trên không."
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited money, bombs and ropes (toggle). Seen in an earlier test block.",
+        "effect_vi": "Vàng, bom và dây vô hạn (bật / tắt). Đã thấy trong một đợt thử trước đó."
+      },
+      {
+        "key": "F5",
+        "effect": "Run speed x2 (toggle). Seen: step per frame 0.06 to 0.12, and it stops at the same wall.",
+        "effect_vi": "Chạy nhanh x2 (bật / tắt). Đã thấy: bước mỗi khung 0,06 lên 0,12 và vẫn dừng ở cùng bức tường."
+      },
+      {
+        "key": "F6",
+        "effect": "Item radar (toggle): a box at the bottom-left, you are the centre dot. Shows gold BARS only; gold nuggets, gems, chests, crates and the exit are not shown, and a few stale objects may appear. Seen in Tutorial 1: the markers matched the 4 gold bars on the crates. NOT tested in Adventure levels. The scan costs about 50 ms every 0.75 s.",
+        "effect_vi": "Rađa vật phẩm (bật / tắt): hộp ở góc dưới bên trái, chấm giữa là bạn. Chỉ hiện THỎI VÀNG; vàng cục, đá quý, rương, thùng và lối ra chưa hiện, và có thể hiện vài vật cũ đã mất. Đã thấy ở Tutorial 1: các chấm khớp 4 thỏi vàng trên các thùng. CHƯA thử ở các màn Adventure. Mỗi lần quét tốn khoảng 50 ms, 0,75 giây một lần."
+      },
+      {
+        "key": "F7",
+        "effect": "Refill hearts, bombs and ropes (press). Seen: hearts 20, bombs 99, ropes 99.",
+        "effect_vi": "Hồi đầy tim, bom và dây (bấm một lần). Đã thấy: tim 20, bom 99, dây 99."
+      },
+      {
+        "key": "F11",
+        "effect": "Menu language: Vietnamese / English. Seen: the menu in Vietnamese, and the English switch in the scratch copy.",
+        "effect_vi": "Ngôn ngữ menu: Tiếng Việt / Tiếng Anh. Đã thấy: menu tiếng Việt, và chuyển sang tiếng Anh trên bản sao thử."
+      }
+    ],
+    "store": "GOG",
+    "gameBuild": "GOG build gog-9 (Spelunky.exe SHA-256 F2C2D430...BE29; Direct3D 9, 32-bit). Store: https://www.gog.com/game/spelunky",
+    "gameBuild_vi": "Bản GOG gog-9 (Spelunky.exe SHA-256 F2C2D430...BE29; Direct3D 9, 32-bit). Cửa hàng: https://www.gog.com/game/spelunky",
+    "tested": "Tried live in the game (Windows, GOG gog-9) on a scratch copy and in the real folder with the Vietnamese pack installed. Seen: F9 menu over the game; F11 Vietnamese and English menu text; F2 gold 0 to 10000; F3 highest point 94.0 to 96.7 with 5 presses in the air; F4 unlimited money, bombs and ropes (earlier test block); F5 step per frame 0.06 to 0.12, stopping at the same wall; F7 hearts 20, bombs 99, ropes 99; F1 hearts stayed at 20 and a 6-tile fall landed without loss; F6 in Tutorial 1 the markers matched the 4 gold bars on the crates. Installer and uninstaller in a sandbox folder: install on the original, then the Vietnamese pack; the Vietnamese pack, then the trainer; running twice; uninstall back to the base; a foreign dinput8.dll saved and restored; a modified exe refused. In the real folder (Vietnamese pack installed): one install, one start with the trainer loaded (log shows the hook and the overlay ready, the menu in Vietnamese), then uninstall; the file list (path, size, time) was identical to the list taken before. NOT tested: god mode against a real enemy (the snake test was not conclusive), spikes, pits or falling out of the level, lava, explosions, boss and special levels, and any other path that sets health to 0 directly (a crush or being embedded in rock is CONFIRMED to still kill); the radar for anything but gold bars (nuggets, gems, chests, crates, exit); any full Adventure level (only Tutorial 1 was played); the Steam build and other exe builds; multiplayer, Deathmatch and the daily challenge; the release build in a live level (live tests used the debug build, same game code; the release dll was only run in the real folder to the main menu); installing the trainer first and the Vietnamese pack after it in the real folder (sandbox only).",
+    "tested_vi": "Đã thử trực tiếp trong game (Windows, GOG gog-9) trên bản sao thử và trong thư mục thật có cài gói Việt hóa. Đã thấy: menu F9 hiện đè lên game; chữ menu tiếng Việt và tiếng Anh bằng F11; F2 vàng 0 lên 10000; F3 điểm cao nhất 94,0 lên 96,7 sau 5 lần bấm trên không; F4 vàng, bom và dây vô hạn (đợt thử trước); F5 bước mỗi khung 0,06 lên 0,12 và dừng ở cùng bức tường; F7 tim 20, bom 99, dây 99; F1 tim giữ ở 20 và rơi 6 ô không mất máu; F6 ở Tutorial 1 các chấm khớp 4 thỏi vàng trên các thùng. Trình cài và gỡ trong thư mục thử: cài lên bản gốc rồi cài gói Việt hóa; gói Việt hóa rồi trainer; chạy hai lần; gỡ về như ban đầu; dinput8.dll lạ được lưu và trả lại; exe đã bị sửa bị từ chối. Trong thư mục thật (đã cài gói Việt hóa): một lần cài, một lần mở game với trainer đã nạp (log cho thấy hook và lớp phủ sẵn sàng, menu tiếng Việt), rồi gỡ; danh sách tệp (đường dẫn, kích thước, thời gian) giống hệt danh sách lấy trước đó. CHƯA thử: bất tử khi bị quái đánh thật (thử với con rắn chưa kết luận được), gai, hố hoặc rơi khỏi màn, dung nham, nổ, màn trùm và màn đặc biệt, và mọi đường khác đặt máu về 0 trực tiếp (bị ép hoặc kẹt vào đá ĐÃ XÁC NHẬN vẫn chết); rađa với bất cứ thứ gì ngoài thỏi vàng (vàng cục, đá quý, rương, thùng, lối ra); một màn Adventure đầy đủ (mới chơi Tutorial 1); bản Steam và các bản exe khác; nhiều người chơi, Deathmatch và thử thách hằng ngày; bản release trong một màn chơi (các lần thử trực tiếp dùng bản debug, cùng mã game; dll release chỉ chạy trong thư mục thật tới menu chính); cài trainer trước rồi gói Việt hóa sau trong thư mục thật (chỉ thử trong thư mục thử).",
+    "warnings": [
+      "Only the GOG build gog-9 is supported (Spelunky.exe SHA-256 F2C2D430...BE29, or the Vietnamese pack's exe BF97A3ED...8C69). The installer refuses any other exe. The Steam build and other builds are NOT supported.",
+      "God mode keeps hearts at 20 and removes landing damage. A crush or being embedded in rock still kills (confirmed). Spikes, pits, lava, explosions, boss levels and real enemy hits were NOT tested, so treat them as possibly deadly.",
+      "The radar (F6) shows gold bars only, not nuggets, gems, chests, crates or the exit. It was only checked in the Tutorial, not in Adventure levels. Adventure levels were not played with the trainer.",
+      "Offline, single player only, player 1 in Adventure mode. Do not use it while submitting leaderboard scores. Multiplayer, Deathmatch and the daily challenge are not supported. Use at your own risk.",
+      "The installer adds dinput8.dll and SpelunkyTrainer.ini to the game folder. A different dinput8.dll already there is saved as dinput8.dll.pre-trainer.bak and restored on uninstall. The installer refuses to run while the game is open. A GOG Galaxy Verify / Repair removes the trainer files: run Install.bat again."
+    ],
+    "warnings_vi": [
+      "Chỉ hỗ trợ bản GOG gog-9 (Spelunky.exe SHA-256 F2C2D430...BE29, hoặc exe của gói Việt hóa BF97A3ED...8C69). Trình cài từ chối mọi exe khác. Bản Steam và các bản khác KHÔNG được hỗ trợ.",
+      "Bất tử giữ tim ở 20 và bỏ sát thương khi rơi. Bị ép hoặc kẹt vào đá vẫn chết (đã xác nhận). Gai, hố, dung nham, nổ, màn trùm và bị quái đánh thật CHƯA được thử, nên hãy coi là có thể gây chết.",
+      "Rađa (F6) chỉ hiện thỏi vàng, không hiện vàng cục, đá quý, rương, thùng hay lối ra. Mới kiểm tra ở Tutorial, chưa ở các màn Adventure. Các màn Adventure chưa được chơi thử với trainer.",
+      "Chỉ chơi offline, một người, người chơi 1 ở chế độ Adventure. Đừng dùng khi gửi điểm lên bảng xếp hạng. Không hỗ trợ nhiều người chơi, Deathmatch và thử thách hằng ngày. Tự chịu rủi ro khi dùng.",
+      "Trình cài thêm dinput8.dll và SpelunkyTrainer.ini vào thư mục game. dinput8.dll khác đã có sẵn được lưu thành dinput8.dll.pre-trainer.bak và trả lại khi gỡ. Trình cài từ chối chạy khi game đang mở. GOG Galaxy Verify / Repair sẽ xóa các tệp của trainer: hãy chạy lại Install.bat."
+    ],
+    "install": [
+      "Close the game, then download the ZIP and extract it anywhere (keep all files together).",
+      "Run Install.bat. It finds the GOG folder by itself, or drag the game folder (the one with Spelunky.exe) onto Install.bat. It refuses any Spelunky.exe other than GOG gog-9 (original, or with the Vietnamese pack v1).",
+      "Start the game from GOG as usual and press F9 to show or hide the trainer menu. The Vietnamese pack can be installed before or after the trainer."
+    ],
+    "install_vi": [
+      "Đóng game, rồi tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+      "Chạy Install.bat. Nó tự tìm thư mục GOG, hoặc bạn kéo thả thư mục game (thư mục có Spelunky.exe) lên Install.bat. Nó từ chối mọi Spelunky.exe khác GOG gog-9 (bản gốc, hoặc bản đã cài gói Việt hóa v1).",
+      "Mở game từ GOG như bình thường rồi nhấn F9 để hiện / ẩn menu trainer. Có thể cài gói Việt hóa trước hoặc sau trainer."
+    ],
+    "uninstall": "Close the game and run Uninstall.bat. It removes only the trainer files (dinput8.dll, SpelunkyTrainer.ini and the log) and restores a saved dinput8.dll.pre-trainer.bak. The Vietnamese pack is left as it is.",
+    "uninstall_vi": "Đóng game rồi chạy Uninstall.bat. Nó chỉ xóa các tệp của trainer (dinput8.dll, SpelunkyTrainer.ini và log) và trả lại dinput8.dll.pre-trainer.bak nếu có. Gói Việt hóa được giữ nguyên.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Spelunky-Vietnamese-v1.zip",
+      "summary": "Vietnamese text for Spelunky HD (GOG build gog-9; Spelunky.exe SHA-256 F2C2D430...BE29). Vietnamese replaces the Italian slot: in Settings > Language pick the third flag, now a red flag with a yellow star (the language names are pictures, so the flag is the only label). Or set Language: to 2 in Data\\config.txt. Italian is gone while the pack is installed; Uninstall.bat brings it back byte for byte. All 1,259 game texts are translated except the 26 shopkeeper names, which stay as they are (1,233 translated). Words drawn inside pictures (the logo, some menu art) stay English. 102 new letters were added to the game's three bitmap fonts (fontmain, fonthud, fontkid); the old letters are unchanged. The game reads text as single bytes, so the pack changes 48 bytes of Spelunky.exe: only the Italian / Vietnamese file is read as UTF-8, and French, German, Spanish and English are read as before. The original exe is kept as Spelunky.exe.VANILLA, so Uninstall.bat can restore it. The pack also changes Data\\Localization\\italian.pct, Data\\Textures\\alltex.wad (4 pictures appended at the end), alltex.wad.wix, fontmain.fnt, fonthud.fnt and fontkid.fnt, each backed up as *.VANILLA. It never touches dinput8.dll or SpelunkyTrainer.*. Seen in the game (scratch copy, 1280x720): title, main menu, help, Settings with the red flag, character select, a pickup message, journal pages and the tutorial title with all marks. One real-folder start: the Vietnamese intro story and main menu. 22 of 22 installer checks passed, also with the trainer in both orders. NOT seen: the pause menu, shops, the death screen, the later journal pages, the kid font in game, the text of the other 5 worlds, multiplayer screens and gamepad menus. The text was translated and passed the script checks, but nobody looked at it on screen. GOG build gog-9 only (the installer refuses other exes; the Steam build is not supported). A GOG Galaxy Verify / Repair removes the pack: run Install.bat again. Machine-assisted translation, not read by a native speaker.",
+      "summary_vi": "Chữ tiếng Việt cho Spelunky HD (bản GOG gog-9; Spelunky.exe SHA-256 F2C2D430...BE29). Tiếng Việt thay chỗ tiếng Ý: trong Settings > Language hãy chọn lá cờ thứ ba, nay là cờ đỏ sao vàng (tên ngôn ngữ là hình ảnh nên lá cờ là nhãn duy nhất). Hoặc đặt Language: thành 2 trong Data\\config.txt. Khi cài gói thì không còn tiếng Ý; Uninstall.bat trả lại đúng từng byte. Toàn bộ 1.259 dòng chữ của game đã được dịch, trừ 26 tên chủ tiệm giữ nguyên (đã dịch 1.233 dòng). Chữ nằm trong hình ảnh (logo, một số hình menu) vẫn là tiếng Anh. Đã thêm 102 chữ cái mới vào ba phông bitmap của game (fontmain, fonthud, fontkid); các chữ cũ không đổi. Game đọc chữ theo từng byte, nên gói sửa 48 byte của Spelunky.exe: chỉ tệp Ý / Việt được đọc theo UTF-8, còn tiếng Pháp, Đức, Tây Ban Nha và Anh đọc như cũ. Exe gốc được giữ thành Spelunky.exe.VANILLA nên Uninstall.bat có thể khôi phục. Gói còn đổi Data\\Localization\\italian.pct, Data\\Textures\\alltex.wad (nối thêm 4 hình ở cuối), alltex.wad.wix, fontmain.fnt, fonthud.fnt và fontkid.fnt, mỗi tệp đều có bản sao lưu *.VANILLA. Gói không đụng tới dinput8.dll và SpelunkyTrainer.*. Đã thấy trong game (bản sao thử, 1280x720): màn hình chờ, menu chính, trợ giúp, Settings với lá cờ đỏ, chọn nhân vật, thông báo nhặt đồ, các trang nhật ký và tiêu đề hướng dẫn với đủ dấu. Một lần mở game ở thư mục thật: truyện giới thiệu và menu chính bằng tiếng Việt. 22 trên 22 kiểm tra của trình cài đạt, cả khi có trainer theo hai thứ tự. CHƯA thấy: menu tạm dừng, cửa hàng, màn chết, các trang nhật ký về sau, phông chữ trẻ em trong game, chữ của 5 thế giới còn lại, màn nhiều người chơi và menu tay cầm. Chữ đã được dịch và qua các kiểm tra bằng script, nhưng chưa ai xem trên màn hình. Chỉ bản GOG gog-9 (trình cài từ chối exe khác; bản Steam không được hỗ trợ). GOG Galaxy Verify / Repair sẽ gỡ gói này: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+    }
   }
 ]

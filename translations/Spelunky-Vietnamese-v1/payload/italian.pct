@@ -1,0 +1,2518 @@
+IDS_INTRO1_1
+Khi mặt trời cháy rực trên cao,
+IDS_INTRO1_2
+Với sa mạc trải dài phía sau,
+IDS_INTRO1_3
+Sau khi kiểm tra lại bản đồ lần nữa,
+IDS_INTRO1_4
+Môi nứt nẻ và phủ đầy cát,
+IDS_INTRO1_5
+Với số phận dẫn lối từng bước,
+IDS_INTRO1_6
+Nhét tấm ảnh phai màu vào túi,
+IDS_INTRO1_7
+Khi nhớ lại lời cuối của cha,
+IDS_INTRO1_8
+Ký ức đang dần phai nhạt,
+IDS_INTRO2_1
+tôi dũng cảm sải bước tới định mệnh,
+IDS_INTRO2_2
+tôi siết chặt cây roi bên hông,
+IDS_INTRO2_3
+tôi uống cạn chỗ nước còn lại,
+IDS_INTRO2_4
+tôi thấy cửa hang,
+IDS_INTRO2_5
+tôi cau mày,
+IDS_INTRO2_6
+tôi trả tiền người dẫn đường,
+IDS_INTRO2_7
+tôi xuống khỏi lạc đà,
+IDS_INTRO2_8
+tôi nheo mắt nhìn vào bóng tối,
+IDS_INTRO3_1
+Và nghĩ về nàng lần cuối.
+IDS_INTRO3_2
+Và giữ chặt mũ trước gió.
+IDS_INTRO3_3
+Và một cơn lạnh buốt chụp lấy tôi.
+IDS_INTRO3_4
+Và tự hỏi mình sẽ ở dưới đó bao lâu.
+IDS_INTRO3_5
+Và thề sẽ trở về trong chiến thắng.
+IDS_INTRO3_6
+Và thề là nghe thấy tiếng người phía trước.
+IDS_INTRO3_7
+Và cảm thấy các vị thần mỉm cười với tôi.
+IDS_INTRO3_8
+Và đó là lúc mọi chuyện bắt đầu.
+IDS_TITLEGUIDE
+Nhấn @A để bắt đầu.
+IDS_BACK
+@B Quay lại
+IDS_MAINMENU_PLAYGAME
+Chơi game
+IDS_MAINMENU_ADVENTURE
+Phiêu lưu
+IDS_MAINMENU_DEATHMATCH
+Đấu Sinh Tử
+IDS_MAINMENU_PLAYERPROFILE
+Chỉ số người chơi
+IDS_MAINMENU_LEADERBOARDS
+Bảng xếp hạng
+IDS_MAINMENU_ACHIEVEMENTS
+Thành tựu
+IDS_MAINMENU_HELPANDOPTIONS
+Trợ giúp & Tùy chọn
+IDS_MAINMENU_UNLOCK
+Mở bản đầy đủ
+IDS_MAINMENU_RETURN
+Menu chính
+IDS_MAINMENU_ADVENTUREDESC
+Dấn thân tìm kho báu huyền thoại của Olmec! Đi một mình hoặc rủ bạn bè.
+IDS_MAINMENU_DEATHMATCHDESC
+Thi đấu sinh tử xem ai là nhà thám hiểm cừ nhất.
+IDS_PAUSED_RESUME
+Tiếp tục game
+IDS_PAUSED_RESTART
+Chơi lại game
+IDS_PAUSED_EXIT
+Thoát game
+IDS_HOWTOPLAY1_1
+Bạn bắt đầu với bốn máu. Hết máu là chuyến thám hiểm kết thúc.
+IDS_HOWTOPLAY1_2
+Dây thừng giúp bạn leo lên chỗ cao và xuống hố an toàn. Nhấn @Y để ném.
+IDS_HOWTOPLAY1_3
+Bom phá được tường. Nhấn @B để ném... nhưng cẩn thận nhé!
+IDS_HOWTOPLAY1_4
+Roi da là thứ phòng thân tốt nhất trước quái vật trong hang. Nhấn @X để tấn công.
+IDS_HOWTOPLAY2_1
+Thùng gỗ vứt khắp hang. Quất mở ra để tìm đồ giúp bạn phiêu lưu.
+IDS_HOWTOPLAY2_2
+Thùng hay có dây thừng và bom, nhưng nếu may bạn sẽ thấy đồ xịn hơn!
+IDS_HOWTOPLAY2_3
+Rương đầy đá quý! Đa số khóa yếu, quất một phát là mở.
+IDS_HOWTOPLAY2_4
+Điểm của bạn tính theo chiến lợi phẩm gom được. Hãy tích thật nhiều vàng và đá quý!
+IDS_HOWTOPLAY3_1
+Đây là chủ tiệm. Bạn mua đủ thứ ở tiệm ông ấy, nhưng đừng chọc giận ông.
+IDS_HOWTOPLAY3_2
+Đồ bán có dấu đô la phía trên. Vài tiệm bán vũ khí, như khẩu súng săn này.
+IDS_HOWTOPLAY3_3
+Bạn dùng chiến lợi phẩm để mua đồ trong tiệm. Nhớ tiêu cho khôn!
+IDS_HOWTOPLAY3_4
+Tiệm còn bán nhiều đồ nghề hữu ích. Như la bàn này chỉ bạn hướng ra lối thoát.
+IDS_HOWTOPLAY4_1
+Cuối mỗi màn là lối xuống sâu hơn trong hang. Đó là mục tiêu của bạn!
+IDS_HOWTOPLAY4_2
+Các tiểu thư xinh đẹp bị kẹt dưới này. Đưa họ đến lối ra an toàn, họ sẽ thưởng máu cho bạn.
+IDS_HOWTOPLAY4_3
+Bạn cũng có thể mang tượng vàng ra lối thoát để lấy nhiều tiền. Chúng thường có bẫy chết người canh giữ.
+IDS_HOWTOPLAY4_4
+Đó là những điều cơ bản, còn nhiều thứ để khám phá khi chơi! Chúc vui!
+IDS_JOURNAL
+Nhật ký
+IDS_JOURNAL_PLACES
+Địa điểm
+IDS_JOURNAL_MONSTERS
+Quái vật
+IDS_JOURNAL_ITEMS
+Vật phẩm
+IDS_JOURNAL_TRAPS
+Bẫy
+IDS_VERIFY_AREYOUSURE
+Bạn chắc chứ?
+IDS_VERIFY_NO
+Không
+IDS_VERIFY_YES
+Có
+IDS_LEADERBOARDS_HIGHSCORES
+ĐIỂM CAO
+IDS_LEADERBOARDS_FASTESTTIMES
+THỜI GIAN NHANH
+IDS_LEADERBOARDS_WEEKLYSCORES
+ĐIỂM TUẦN
+IDS_LEADERBOARDS_WEEKLYTIMES
+THỜI GIAN TUẦN
+IDS_LEADERBOARDS_INVALID
+BẢNG KHÔNG HỢP LỆ
+IDS_LEADERBOARDS_RANK
+HẠNG
+IDS_LEADERBOARDS_GAMERTAG
+GAMERTAG
+IDS_LEADERBOARDS_CHARACTER
+NHÂN VẬT
+IDS_LEADERBOARDS_LEVEL
+MÀN
+IDS_LEADERBOARDS_SCORE
+ĐIỂM
+IDS_LEADERBOARDS_FRIENDS
+Bạn bè
+IDS_LEADERBOARDS_MYSCORES
+Điểm của tôi
+IDS_LEADERBOARDS_OVERALL
+Tổng thể
+IDS_LEADERBOARDS_READING
+Đang đọc bảng xếp hạng...
+IDS_LEADERBOARDS_FRIENDSNOTRANKED
+Bạn bè của bạn chưa có hạng trên bảng này.
+IDS_LEADERBOARDS_NOTRANKED
+Bạn chưa có hạng trên bảng này.
+IDS_PLAYERPROFILE_LASTGAMEPLAYED
+Ván chơi gần nhất
+IDS_PLAYERPROFILE_PLAYS
+Lượt chơi:
+IDS_PLAYERPROFILE_DEATHS
+Số lần chết:
+IDS_PLAYERPROFILE_WINS
+Thắng:
+IDS_PLAYERPROFILE_AVGSCORE
+Điểm TB:
+IDS_PLAYERPROFILE_BESTSCORE
+Điểm cao nhất:
+IDS_PLAYERPROFILE_BESTTIME
+Nhanh nhất:
+IDS_PLAYERPROFILE_LEVEL
+Màn:
+IDS_PLAYERPROFILE_SCORE
+Điểm:
+IDS_CONTROLS
+ĐIỀU KHIỂN
+IDS_CONTROLS_WHIP
+Roi/Hành động
+IDS_CONTROLS_JUMP
+Nhảy
+IDS_CONTROLS_ROPE
+Dây thừng
+IDS_CONTROLS_BOMB
+Bom
+IDS_CONTROLS_RUN
+Chạy
+IDS_CONTROLS_PURCHASE
+Mua/Cửa
+IDS_CONTROLS_UNUSED
+Không dùng
+IDS_JOURNAL_TUTORIAL1
+Xin chào! Tên tôi là Yang, và đây là nhật ký của tôi. Những tấm bản đồ bụi bặm và tin đồn về kho báu kỳ diệu đã dẫn tôi tới đây, sâu dưới sa mạc.
+IDS_JOURNAL_TUTORIAL2
+Nơi này có gì đó rất lạ... cách bố trí cứ thay đổi liên tục. Tôi chưa bao giờ thấy cùng một căn phòng hai lần!
+IDS_JOURNAL_TUTORIAL3
+Có thể đó là Lời Nguyền Olmec huyền thoại, thứ người ta bảo nhốt người ta trong hang mãi mãi!
+IDS_JOURNAL_TUTORIAL4
+Tôi gạt ý nghĩ đó đi và tập trung vào kho báu. Nếu thành thạo di chuyển và chiến đấu cơ bản, tôi biết mình sẽ rời đây thành người giàu có!
+IDS_JOURNAL_TUTORIAL5
+Hành trình khó hơn tôi tưởng. Tôi đã rơi xuống hố gai, giẫm phải bẫy, và bị quái vật tấn công...
+IDS_JOURNAL_TUTORIAL6
+Vậy mà dù chuyện gì xảy ra, tôi vẫn tỉnh dậy ở lối vào hầm mỏ! Cứ như cái chết cũng lạc đường dưới này.
+IDS_JOURNAL_TUTORIAL7
+Dù những chuyện này rờn rợn, tôi vẫn tập trung vào việc trước mắt. Háo hức, tôi tiến bước, đuổi theo danh vọng và tài lộc.
+IDS_JOURNAL_TUTORIAL8
+Hôm nọ tôi thoáng thấy một thiên đường xanh tươi ở cuối hầm mỏ.
+IDS_JOURNAL_TUTORIAL9
+Sao một nơi như vậy lại tồn tại sâu dưới lòng đất? Và phía bên kia có gì?
+IDS_JOURNAL_TUTORIAL10
+Lái buôn trong hang kể về những cảnh tượng còn tuyệt vời hơn ở sâu bên dưới... tàn tích cổ xưa và những thành phố bằng vàng! Chỉ nghĩ thôi tim tôi đã đập nhanh hơn!
+IDS_JOURNAL_TUTORIAL11
+Gửi người cầm cuốn nhật ký này: mong bạn thấy nó hữu ích. Nó đã giúp tôi nhiều nhưng tôi không cần nữa.
+IDS_JOURNAL_TUTORIAL12
+Tôi sắp xuống hang lần cuối, hy vọng vậy. Tôi sẽ không trở về cho tới khi mang theo Kho Báu Tối Thượng!
+IDS_JOURNAL_TUTORIAL13
+Hay còn có những niềm vui lớn hơn đang chờ khám phá? Chỉ có một cách để biết!
+IDS_JOURNAL_TUTORIAL14
+Cầm lấy chìa khóa này. Nó mở lối vào hầm mỏ. Theo tôi nếu bạn dám!*Chúc khám phá vui vẻ!*-Yang
+IDS_JOURNAL_KILLS
+Hạ gục:
+IDS_JOURNAL_KILLEDBY
+Bị hạ bởi:
+IDS_JOURNAL_ENTRY
+Mục 
+IDS_JOURNAL_SNAKE
+Rắn
+IDS_JOURNAL_SNAKE_DESC
+Nỗi khiếp sợ của mọi nhà thám hiểm. Nó thích trốn trong bình gốm.
+IDS_JOURNAL_COBRA
+Rắn hổ mang
+IDS_JOURNAL_COBRA_DESC
+Con rắn chết người với chiếc mũ trùm đặc trưng và nọc độc phun ra.
+IDS_JOURNAL_BAT
+Dơi
+IDS_JOURNAL_BAT_DESC
+Nó thích ăn côn trùng hơn, nhưng đói quá thì cũng tấn công người.
+IDS_JOURNAL_SPIDER
+Nhện
+IDS_JOURNAL_SPIDER_DESC
+To hơn nhện trong nhà thường thấy. Đừng để nó đánh úp bạn.
+IDS_JOURNAL_HANGSPIDER
+Nhện Giăng Tơ
+IDS_JOURNAL_HANGSPIDER_DESC
+Nó treo mình trên trần bằng sợi tơ mềm.
+IDS_JOURNAL_GIANTSPIDER
+Nhện Khổng Lồ
+IDS_JOURNAL_GIANTSPIDER_DESC
+Con nhện to bằng chiếc xe hơi! Nó bẫy con mồi trong mạng nhện dính.
+IDS_JOURNAL_SKELETON
+Bộ Xương
+IDS_JOURNAL_SKELETON_DESC
+Bộ xương sống bước ra thẳng từ ác mộng của bạn.
+IDS_JOURNAL_SCORPION
+Bọ Cạp
+IDS_JOURNAL_SCORPION_DESC
+Loài nhện săn mồi có ngòi độc ở đuôi.
+IDS_JOURNAL_CAVEMAN
+Người tiền sử
+IDS_JOURNAL_CAVEMAN_DESC
+Tổ tiên nguyên thủy của loài người.
+IDS_JOURNAL_DAMSEL
+Tiểu thư
+IDS_JOURNAL_DAMSEL_DESC
+Đưa tiểu thư yếu đuối tới lối ra và bạn sẽ được thưởng một nụ hôn!
+IDS_JOURNAL_SHOPKEEPER
+Chủ tiệm
+IDS_JOURNAL_SHOPKEEPER_DESC
+Gã lái buôn cáu bẳn này bán gì cũng được nếu đúng giá. Ông ghét kẻ ăn cắp!
+IDS_JOURNAL_TUNNELMAN
+Người Đào Hầm
+IDS_JOURNAL_TUNNELMAN_DESC
+Gã vui tính kiếm sống bằng việc đào hầm tới tận đáy hang.
+IDS_JOURNAL_SCARAB
+Bọ Hung
+IDS_JOURNAL_SCARAB_DESC
+Côn trùng bay bằng vàng ròng, được thờ ở vài nền văn hóa.
+IDS_JOURNAL_TIKIMAN
+Người Tiki
+IDS_JOURNAL_TIKIMAN_DESC
+Chỉ là gã ăn thịt người đeo mặt nạ cầm boomerang khổng lồ.
+IDS_JOURNAL_FROG
+Ếch
+IDS_JOURNAL_FROG_DESC
+Một con ếch hang to... hay là cóc nhỉ? Kệ.
+IDS_JOURNAL_FIREFROG
+Ếch Lửa
+IDS_JOURNAL_FIREFROG_DESC
+Loài ếch hiếm chứa đầy khí đầm lầy dễ nổ.
+IDS_JOURNAL_GIANTFROG
+Ếch Khổng Lồ
+IDS_JOURNAL_GIANTFROG_DESC
+Loài lưỡng cư cỡ lớn này cất con của nó trong miệng.
+IDS_JOURNAL_MANTRAP
+Cây Ăn Thịt
+IDS_JOURNAL_MANTRAP_DESC
+Loài cây ăn thịt thèm thịt người.
+IDS_JOURNAL_PIRANHA
+Cá Piranha
+IDS_JOURNAL_PIRANHA_DESC
+Một đàn có thể rỉa con bò còn trơ xương trong hai phút.
+IDS_JOURNAL_JAWS
+Lão Ngoạm
+IDS_JOURNAL_JAWS_DESC
+Con cá huyền thoại này đã lấy mạng nhiều nhà thám hiểm.
+IDS_JOURNAL_BEE
+Ong Sát Thủ
+IDS_JOURNAL_BEE_DESC
+Con ong có ngòi to cỡ cây lao. Nó bảo vệ tổ rất dữ.
+IDS_JOURNAL_QUEENBEE
+Ong Chúa
+IDS_JOURNAL_QUEENBEE_DESC
+Hoàng gia loài ong. Bụng nàng có thể dính sữa ong chúa thơm ngon.
+IDS_JOURNAL_SNAIL
+Ốc Sên
+IDS_JOURNAL_SNAIL_DESC
+Loài thân mềm nhầy nhụa phun bong bóng axit khi bị chọc giận.
+IDS_JOURNAL_MONKEY
+Khỉ
+IDS_JOURNAL_MONKEY_DESC
+Trò nghịch của nó là nguyên nhân hàng đầu gây thương tích cho dân thám hiểm rừng.
+IDS_JOURNAL_GOLDMONKEY
+Khỉ Vàng
+IDS_JOURNAL_GOLDMONKEY_DESC
+Loài linh trưởng thân thiện nhưng khó bắt, thích lên đường phiêu lưu.
+IDS_JOURNAL_JIANGSHI
+Jiang Shi
+IDS_JOURNAL_JIANGSHI_DESC
+Xác sống bất an này tấn công người để hút tinh khí.
+IDS_JOURNAL_GREENKNIGHT
+Hiệp Sĩ Xanh
+IDS_JOURNAL_GREENKNIGHT_DESC
+Ai hay thứ gì ở trong bộ giáp bị ma ám này?
+IDS_JOURNAL_BLACKKNIGHT
+Hiệp Sĩ Đen
+IDS_JOURNAL_BLACKKNIGHT_DESC
+Chúa tể lâu đài. Ông chiến đấu đầy tự tin và không bỏ cuộc cho tới chết.
+IDS_JOURNAL_VAMPIRE
+Ma Cà Rồng
+IDS_JOURNAL_VAMPIRE_DESC
+Kẻ hút máu bất tử có sức mạnh phi phàm. Hắn biến được thành dơi.
+IDS_JOURNAL_GHOST
+Ma
+IDS_JOURNAL_GHOST_DESC
+Bóng ma đáng sợ ám các hang. Nó từ đâu ra vậy?
+IDS_JOURNAL_CELL
+Vi Khuẩn
+IDS_JOURNAL_CELL_DESC
+Sinh vật đơn bào nguy hiểm ăn chất thối rữa.
+IDS_JOURNAL_WORMEGG
+Trứng Sâu
+IDS_JOURNAL_WORMEGG_DESC
+Đầy những con sâu con. Ghê quá!
+IDS_JOURNAL_WORMBABY
+Sâu Con
+IDS_JOURNAL_WORMBABY_DESC
+Giờ trông nhỏ, nhưng sâu lớn dài tới vài dặm.
+IDS_JOURNAL_YETI
+Yeti
+IDS_JOURNAL_YETI_DESC
+Sinh vật tinh nghịch nhưng tiếc là không biết sức mình.
+IDS_JOURNAL_YETIKING
+Vua Yeti
+IDS_JOURNAL_YETIKING_DESC
+Vua yeti là con yeti nào to nhất.
+IDS_JOURNAL_MAMMOTH
+Voi Ma Mút
+IDS_JOURNAL_MAMMOTH_DESC
+Con thú lông xù tưởng đã tuyệt chủng. Hơi thở như bão tuyết!
+IDS_JOURNAL_ALIEN
+Dị Nhân
+IDS_JOURNAL_ALIEN_DESC
+Kẻ xâm lược từ vũ trụ... xuống đây làm gì vậy?
+IDS_JOURNAL_UFO
+UFO
+IDS_JOURNAL_UFO_DESC
+Đĩa bay chạy bằng công nghệ ngoài hành tinh bí ẩn.
+IDS_JOURNAL_ALIENTANK
+Xe Tăng Dị Nhân
+IDS_JOURNAL_ALIENTANK_DESC
+Tỷ lệ sống sót của lái xe tăng thấp chưa từng có.
+IDS_JOURNAL_ALIENLORD
+Chúa Dị Nhân
+IDS_JOURNAL_ALIENLORD_DESC
+Sinh vật ngoại cảm mạnh chỉ huy một phi thuyền lớn.
+IDS_JOURNAL_ALIENQUEEN
+Nữ Hoàng Dị Nhân
+IDS_JOURNAL_ALIENQUEEN_DESC
+Kẻ chủ mưu cuộc xâm lăng. Cô có năng lực ngoại cảm phi thường.
+IDS_JOURNAL_HAWKMAN
+Người Chim Ưng
+IDS_JOURNAL_HAWKMAN_DESC
+Thủ lĩnh nguy hiểm của giáo phái Olmec. Luôn tìm người để hiến tế.
+IDS_JOURNAL_CROCMAN
+Người Cá Sấu
+IDS_JOURNAL_CROCMAN_DESC
+Lính canh đền tinh nhuệ này có phép thuật khiến ông rất khó giết.
+IDS_JOURNAL_MAGMAMAN
+Người Magma
+IDS_JOURNAL_MAGMAMAN_DESC
+Nguyên tố lửa đã tạo thân thể từ dung nham.
+IDS_JOURNAL_SCORPIONFLY
+Ruồi Bọ Cạp
+IDS_JOURNAL_SCORPIONFLY_DESC
+Nguy hiểm dưới đất cũng như trên không.
+IDS_JOURNAL_MUMMY
+Xác Ướp
+IDS_JOURNAL_MUMMY_DESC
+Chúa mộ bị nguyền mang mối hận rất cũ.
+IDS_JOURNAL_ANUBIS
+Anubis
+IDS_JOURNAL_ANUBIS_DESC
+Vị thần đầu chó rừng cai quản thế giới người chết.
+IDS_JOURNAL_ANUBISII
+Anubis II
+IDS_JOURNAL_ANUBISII_DESC
+Hóa thân thứ hai của Anubis. Hắn làm mọi thứ để bảo vệ kho báu âm phủ.
+IDS_JOURNAL_OLMEC
+Olmec
+IDS_JOURNAL_OLMEC_DESC
+Truyền thuyết kể Lời Nguyền Olmec nhốt người ta trong hang.
+IDS_JOURNAL_VLAD
+Vlad
+IDS_JOURNAL_VLAD_DESC
+Hoàng tử bóng tối của ma cà rồng. Tháp của hắn canh cửa Địa Ngục.
+IDS_JOURNAL_IMP
+Tiểu Quỷ
+IDS_JOURNAL_IMP_DESC
+Tay sai thấp kém của âm phủ. Việc của nó là đổ đầy hố dung nham.
+IDS_JOURNAL_DEVIL
+Quỷ
+IDS_JOURNAL_DEVIL_DESC
+Quỷ xanh dẫn các linh hồn lạc tới tòa án của Vua Yama.
+IDS_JOURNAL_SUCCUBUS
+Nữ Quỷ
+IDS_JOURNAL_SUCCUBUS_DESC
+Tình nhân của Vlad. Cô quyến rũ cả nam lẫn nữ để phục vụ chủ nhân.
+IDS_JOURNAL_OXFACE
+Mặt Bò
+IDS_JOURNAL_OXFACE_DESC
+Cánh tay trái của Vua Yama. Mặt hắn là mặt bò.
+IDS_JOURNAL_HORSEHEAD
+Đầu Ngựa
+IDS_JOURNAL_HORSEHEAD_DESC
+Cánh tay phải của Vua Yama. Đầu hắn là đầu ngựa.
+IDS_JOURNAL_KINGYAMA
+Vua Yama
+IDS_JOURNAL_KINGYAMA_DESC
+Chúa tể Địa Ngục! Hắn trừng phạt kẻ bị nguyền từ ngai vàng đẫm máu.
+IDS_JOURNAL_MINES
+Hầm Mỏ
+IDS_JOURNAL_MINES_DESC
+Hầm mỏ bỏ hoang với nhiều giếng sâu.
+IDS_JOURNAL_LUSH
+Rừng Rậm
+IDS_JOURNAL_LUSH_DESC
+Cây ở đây tìm ra cách mọc mà không cần ánh nắng.
+IDS_JOURNAL_ICE
+Hang Băng
+IDS_JOURNAL_ICE_DESC
+Những tảng băng lơ lửng trên vực sâu không đáy.
+IDS_JOURNAL_TEMPLE
+Đền Thờ
+IDS_JOURNAL_TEMPLE_DESC
+Tàn tích này có lẽ đã ở đây hàng ngàn năm. Ai xây nên?
+IDS_JOURNAL_HELL
+Địa Ngục
+IDS_JOURNAL_HELL_DESC
+Âm phủ. Sheol. Hades. Chắc chắn một điều: dưới này NÓNG!
+IDS_JOURNAL_CEMETARY
+Nghĩa Địa
+IDS_JOURNAL_CEMETARY_DESC
+Nơi cằn cỗi này là nhà của đủ loại xác sống.
+IDS_JOURNAL_CASTLE
+Lâu Đài Ma Ám
+IDS_JOURNAL_CASTLE_DESC
+Xưa kia, các hiệp sĩ ở đây bị nguyền sống mãi mãi.
+IDS_JOURNAL_MARKET
+Chợ Đen
+IDS_JOURNAL_MARKET_DESC
+Bạn có thể mua vài món độc nhất vô nhị ở nơi ẩn giấu này...
+IDS_JOURNAL_WORM
+Sâu
+IDS_JOURNAL_WORM_DESC
+Vào đầu này, ra đầu kia.
+IDS_JOURNAL_YETICAVE
+Hang Yeti
+IDS_JOURNAL_YETICAVE_DESC
+Nhà của một gia đình yeti. Hèn gì có mùi!
+IDS_JOURNAL_MOTHERSHIP
+Tàu Mẹ
+IDS_JOURNAL_MOTHERSHIP_DESC
+Phi thuyền ngoài hành tinh to khủng khiếp.
+IDS_JOURNAL_COG
+Thành Phố Vàng
+IDS_JOURNAL_COG_DESC
+Thành Phố Vàng! Vậy là truyền thuyết có thật!
+IDS_JOURNAL_ROPEPILE
+Cuộn Dây Thừng
+IDS_JOURNAL_ROPEPILE_DESC
+Dây thừng là đồ nghề thiết yếu của nhà thám hiểm. Tuyệt cho chỗ khó với!
+IDS_JOURNAL_BOMBBAG
+Túi Bom
+IDS_JOURNAL_BOMBBAG_DESC
+Một túi ba quả bom.
+IDS_JOURNAL_BOMBBOX
+Hộp Bom
+IDS_JOURNAL_BOMBBOX_DESC
+Hộp chứa mười hai quả bom.
+IDS_JOURNAL_SPECTACLES
+Kính Mắt
+IDS_JOURNAL_SPECTACLES_DESC
+Cặp kính đẹp giúp bạn thấy những thứ bình thường không thấy.
+IDS_JOURNAL_CLIMBINGGLOVES
+Găng Leo Trèo
+IDS_JOURNAL_CLIMBINGGLOVES_DESC
+Bảo vệ tay và giúp bạn bám cả những bức tường trơn nhất.
+IDS_JOURNAL_PITCHERSMITT
+Găng Ném Bóng
+IDS_JOURNAL_PITCHERSMITT_DESC
+Nâng cao kỹ năng ném và bắt của bạn!
+IDS_JOURNAL_SPRINGSHOES
+Giày Lò Xo
+IDS_JOURNAL_SPRINGSHOES_DESC
+Mỗi bước chân đều nảy tưng tưng.
+IDS_JOURNAL_SPIKESHOES
+Giày Đinh
+IDS_JOURNAL_SPIKESHOES_DESC
+Giày leo núi gắn đinh nhọn dưới đế.
+IDS_JOURNAL_CAMERA
+Máy Ảnh
+IDS_JOURNAL_CAMERA_DESC
+Máy ảnh đắt nhất thị trường. Cười lên nào!
+IDS_JOURNAL_COMPASS
+La Bàn
+IDS_JOURNAL_COMPASS_DESC
+La bàn này luôn chỉ đường tới lối ra.
+IDS_JOURNAL_PASTE
+Keo Dán
+IDS_JOURNAL_PASTE_DESC
+Bôi lên bom và chúng sẽ dính vào hầu như mọi thứ.
+IDS_JOURNAL_MATTOCK
+Cuốc Chim
+IDS_JOURNAL_MATTOCK_DESC
+Dụng cụ sắc đào rất tốt, nhưng làm ẩu.
+IDS_JOURNAL_MACHETE
+Dao Rựa
+IDS_JOURNAL_MACHETE_DESC
+Chém, thái, cắt quái vật như bánh mì thiu!
+IDS_JOURNAL_BOOMERANG
+Boomerang
+IDS_JOURNAL_BOOMERANG_DESC
+Vũ khí được người Tiki ưa chuộng. (Gần) như luôn bay về!
+IDS_JOURNAL_CRYSKNIFE
+Dao Crys
+IDS_JOURNAL_CRYSKNIFE_DESC
+Lưỡi dao sắc như dao cạo làm từ răng sâu. Nó thay roi da của bạn.
+IDS_JOURNAL_WEBGUN
+Súng Tơ Nhện
+IDS_JOURNAL_WEBGUN_DESC
+Khẩu súng bắn mạng nhện dính.
+IDS_JOURNAL_SHOTGUN
+Súng Săn
+IDS_JOURNAL_SHOTGUN_DESC
+Súng săn 12 ly thông thường.
+IDS_JOURNAL_FREEZERAY
+Súng Đóng Băng
+IDS_JOURNAL_FREEZERAY_DESC
+Một phát bắn đóng băng mọi thứ cứng ngắc.
+IDS_JOURNAL_LASERGUN
+Pháo Plasma
+IDS_JOURNAL_LASERGUN_DESC
+Đỉnh cao thiết kế vũ khí ngoài hành tinh. Khẩu này mạnh lắm!
+IDS_JOURNAL_PARACHUTE
+Dù
+IDS_JOURNAL_PARACHUTE_DESC
+Tự bung ra khi bạn rơi.
+IDS_JOURNAL_CAPE
+Áo Choàng
+IDS_JOURNAL_CAPE_DESC
+Trông rất phong độ và còn giúp bạn lơ lửng trên không.
+IDS_JOURNAL_TELEPORTER
+Máy Dịch Chuyển
+IDS_JOURNAL_TELEPORTER_DESC
+Công nghệ tương lai! Nhưng chưa hoàn thiện đâu...
+IDS_JOURNAL_JETPACK
+Jetpack
+IDS_JOURNAL_JETPACK_DESC
+Cách di chuyển ngầu nhất. Nhiên liệu tự nạp khi bạn đứng trên đất.
+IDS_JOURNAL_SHIELD
+Khiên
+IDS_JOURNAL_SHIELD_DESC
+Giáp bảo vệ tối thượng! Đạn đại bác cũng không xuyên qua.
+IDS_JOURNAL_VLADSWINGS
+Áo Choàng Của Vlad
+IDS_JOURNAL_VLADSWINGS_DESC
+Áo choàng đẫm máu của Vlad Xiên Cọc. Còn phong độ hơn áo thường.
+IDS_JOURNAL_ROYALJELLY
+Sữa Ong Chúa
+IDS_JOURNAL_ROYALJELLY_DESC
+Mật ngọt thơm ngon do ong làm ra. Dân sành ăn khắp nơi rất quý.
+IDS_JOURNAL_IDOL
+Tượng Vàng
+IDS_JOURNAL_IDOL_DESC
+Tượng vàng được canh bằng bẫy chết người. Mang ra lối ra để nhận thưởng lớn!
+IDS_JOURNAL_KAPALA
+Kapala
+IDS_JOURNAL_KAPALA_DESC
+Chiếc cốc làm từ sọ người. Dùng trong các nghi lễ đẫm máu.
+IDS_JOURNAL_VLADSAMULET
+Bùa Của Vlad
+IDS_JOURNAL_VLADSAMULET_DESC
+Bùa phép bảo vệ chủ nhân khỏi lửa.
+IDS_JOURNAL_UDJATEYE
+Mắt Udjat
+IDS_JOURNAL_UDJATEYE_DESC
+Con mắt là biểu tượng cổ xưa của quyền lực hoàng gia. Nó còn công dụng nào khác không?
+IDS_JOURNAL_ANKH
+Ankh
+IDS_JOURNAL_ANKH_DESC
+Cổ vật ma thuật tượng trưng cho sự sống vĩnh cửu.
+IDS_JOURNAL_HEDJET
+Hedjet
+IDS_JOURNAL_HEDJET_DESC
+Vương miện trắng của pharaoh. Người đội vào được các khu vực bí mật.
+IDS_JOURNAL_SCEPTRE
+Quyền Trượng
+IDS_JOURNAL_SCEPTRE_DESC
+Ai cầm trượng của Anubis sẽ nắm sinh tử.
+IDS_JOURNAL_BOOKOFDEAD
+Sách Người Chết
+IDS_JOURNAL_BOOKOFDEAD_DESC
+Anubis II canh giữ ở Thành Phố Vàng. Nó mở lối vào âm phủ.
+IDS_JOURNAL_SPIKES
+Gai
+IDS_JOURNAL_SPIKES_DESC
+Những mũi nhọn này để lại lỗ to trên kẻ xui xẻo rơi trúng.
+IDS_JOURNAL_ARROWTRAP
+Bẫy Tên
+IDS_JOURNAL_ARROWTRAP_DESC
+Bẫy cơ bản. Bắn tên khi có vật di chuyển phía trước.
+IDS_JOURNAL_BOULDER
+Tảng Đá Lăn
+IDS_JOURNAL_BOULDER_DESC
+Cái bẫy công phu để trừng phạt kẻ trộm.
+IDS_JOURNAL_TIKITRAP
+Bẫy Tiki
+IDS_JOURNAL_TIKITRAP_DESC
+Gai nhọn hai bên xiên bất cứ thứ gì tới quá gần.
+IDS_JOURNAL_ACID
+Axit
+IDS_JOURNAL_ACID_DESC
+Axit dạ dày ăn mòn từ từ làm cháy thịt. Coi chừng bong bóng!
+IDS_JOURNAL_SPRING
+Lò Xo
+IDS_JOURNAL_SPRING_DESC
+Thiết bị ngoài hành tinh dùng để di chuyển và giải trí.
+IDS_JOURNAL_MINE
+Mìn
+IDS_JOURNAL_MINE_DESC
+Thiết bị nổ kích hoạt khi lại gần. Gỡ nhanh lên!
+IDS_JOURNAL_TURRET
+Tháp Súng
+IDS_JOURNAL_TURRET_DESC
+Một phần hệ thống phòng thủ tiêu chuẩn của tàu vũ trụ.
+IDS_JOURNAL_FORCEFIELD
+Khiên Năng Lượng
+IDS_JOURNAL_FORCEFIELD_DESC
+Rào laser mạnh có thể phản cả đạn plasma.
+IDS_JOURNAL_CRUSHTRAP
+Bẫy Nghiền
+IDS_JOURNAL_CRUSHTRAP_DESC
+Khối đá nặng này mang linh hồn lính canh cung điện pharaoh.
+IDS_JOURNAL_CEILINGTRAP
+Bẫy Trần
+IDS_JOURNAL_CEILINGTRAP_DESC
+Khi trần bắt đầu rơi, tốt nhất đừng nhảy chơi!
+IDS_JOURNAL_FLAMETRAP
+Bẫy Lửa
+IDS_JOURNAL_FLAMETRAP_DESC
+Phun các luồng lửa thành từng đợt ngắn.
+IDS_JOURNAL_SPIKEBALL
+Bóng Gai
+IDS_JOURNAL_SPIKEBALL_DESC
+Quả cầu xích chết người đu đưa với quyết tâm địa ngục.
+IDS_JOURNAL_LAVA
+Dung Nham
+IDS_JOURNAL_LAVA_DESC
+Đá nóng chảy chảy sâu dưới đất. Nhiệt làm tan gần như mọi thứ!
+IDS_STARTMSG
+Các bức tường đang xê dịch...
+IDS_JOURNALPICKUP
+Bạn nhặt được nhật ký! Nhấn @- để mở.
+IDS_LEVELFEELING_CEMETARY
+Người chết không yên nghỉ...
+IDS_LEVELFEELING_MARKET
+Chào mừng đến Chợ Đen!
+IDS_LEVELFEELING_CASTLE
+Có tiếng sói tru từ xa...
+IDS_LEVELFEELING_SNAKEPIT
+Tôi nghe thấy rắn... Tôi ghét rắn!
+IDS_LEVELFEELING_SPIDER
+Da tôi nổi gai ốc...
+IDS_LEVELFEELING_JULY
+Cảm giác như ngày Quốc khánh Mỹ...
+IDS_LEVELFEELING_YETICAVE
+Trong này có mùi lông ướt.
+IDS_LEVELFEELING_SACPIT
+Có tiếng cầu nguyện dâng Kali!
+IDS_LEVELFEELING_VLAD
+Cảm giác buồn nôn khủng khiếp ập đến!
+IDS_LEVELFEELING_LAKE
+Tôi nghe tiếng nước chảy xiết!
+IDS_LEVELFEELING_ASHIP
+Tôi cảm thấy có linh hồn ở đây!
+IDS_LEVELFEELING_DARK
+Tôi chẳng thấy gì cả!
+IDS_TRYAGAIN
+Thử lại nào!
+IDS_SHOPKEEPER_NAME1
+Ahkmed
+IDS_SHOPKEEPER_NAME2
+Bob
+IDS_SHOPKEEPER_NAME3
+Cosmo
+IDS_SHOPKEEPER_NAME4
+Darwin
+IDS_SHOPKEEPER_NAME5
+Error
+IDS_SHOPKEEPER_NAME6
+Frank
+IDS_SHOPKEEPER_NAME7
+Garth
+IDS_SHOPKEEPER_NAME8
+Hakim
+IDS_SHOPKEEPER_NAME9
+Iggy
+IDS_SHOPKEEPER_NAME10
+Jimbo
+IDS_SHOPKEEPER_NAME11
+Kevin
+IDS_SHOPKEEPER_NAME12
+Lou
+IDS_SHOPKEEPER_NAME13
+Max
+IDS_SHOPKEEPER_NAME14
+Nacho
+IDS_SHOPKEEPER_NAME15
+Omar
+IDS_SHOPKEEPER_NAME16
+Pancho
+IDS_SHOPKEEPER_NAME17
+Quincy
+IDS_SHOPKEEPER_NAME18
+Ron
+IDS_SHOPKEEPER_NAME19
+Sparky
+IDS_SHOPKEEPER_NAME20
+Tarn
+IDS_SHOPKEEPER_NAME21
+Ulf
+IDS_SHOPKEEPER_NAME22
+Vern
+IDS_SHOPKEEPER_NAME23
+Willy
+IDS_SHOPKEEPER_NAME24
+Xorn
+IDS_SHOPKEEPER_NAME25
+Yoshi
+IDS_SHOPKEEPER_NAME26
+Ziggy
+IDS_SHOPWELCOME0A
+Chào mừng đến Tiệm Tạp Hóa của Ahkmed!
+IDS_SHOPWELCOME0B
+Chào mừng đến Tiệm Đặc Biệt của Ahkmed!
+IDS_SHOPWELCOME0C
+Chào mừng đến Tiệm Quần Áo của Ahkmed!
+IDS_SHOPWELCOME0D
+Chào mừng đến Tiệm Bom của Ahkmed!
+IDS_SHOPWELCOME0E
+Chào mừng đến Tiệm Vũ Khí của Ahkmed!
+IDS_SHOPWELCOME0F
+Chào mừng đến Tiệm Hôn của Ahkmed!
+IDS_SHOPWELCOME0G
+Chào mừng đến Tiệm Thuê Người của Ahkmed!
+IDS_SHOPWELCOME0H
+Chào mừng đến Vòng Quay Trúng Thưởng của Ahkmed!
+IDS_SHOPWELCOME0I
+Chào mừng đến Tiệm Tạp Hóa của Ahkmed!
+IDS_SHOPWELCOME1A
+Chào mừng đến Tiệm Tạp Hóa của Bob!
+IDS_SHOPWELCOME1B
+Chào mừng đến Tiệm Đặc Biệt của Bob!
+IDS_SHOPWELCOME1C
+Chào mừng đến Tiệm Quần Áo của Bob!
+IDS_SHOPWELCOME1D
+Chào mừng đến Tiệm Bom của Bob!
+IDS_SHOPWELCOME1E
+Chào mừng đến Tiệm Vũ Khí của Bob!
+IDS_SHOPWELCOME1F
+Chào mừng đến Tiệm Hôn của Bob!
+IDS_SHOPWELCOME1G
+Chào mừng đến Tiệm Thuê Người của Bob!
+IDS_SHOPWELCOME1H
+Chào mừng đến Vòng Quay Trúng Thưởng của Bob!
+IDS_SHOPWELCOME1I
+Chào mừng đến Tiệm Tạp Hóa của Bob!
+IDS_SHOPWELCOME2A
+Chào mừng đến Tiệm Tạp Hóa của Cosmo!
+IDS_SHOPWELCOME2B
+Chào mừng đến Tiệm Đặc Biệt của Cosmo!
+IDS_SHOPWELCOME2C
+Chào mừng đến Tiệm Quần Áo của Cosmo!
+IDS_SHOPWELCOME2D
+Chào mừng đến Tiệm Bom của Cosmo!
+IDS_SHOPWELCOME2E
+Chào mừng đến Tiệm Vũ Khí của Cosmo!
+IDS_SHOPWELCOME2F
+Chào mừng đến Tiệm Hôn của Cosmo!
+IDS_SHOPWELCOME2G
+Chào mừng đến Tiệm Thuê Người của Cosmo!
+IDS_SHOPWELCOME2H
+Chào mừng đến Vòng Quay Trúng Thưởng của Cosmo!
+IDS_SHOPWELCOME2I
+Chào mừng đến Tiệm Tạp Hóa của Cosmo!
+IDS_SHOPWELCOME3A
+Chào mừng đến Tiệm Tạp Hóa của Darwin!
+IDS_SHOPWELCOME3B
+Chào mừng đến Tiệm Đặc Biệt của Darwin!
+IDS_SHOPWELCOME3C
+Chào mừng đến Tiệm Quần Áo của Darwin!
+IDS_SHOPWELCOME3D
+Chào mừng đến Tiệm Bom của Darwin!
+IDS_SHOPWELCOME3E
+Chào mừng đến Tiệm Vũ Khí của Darwin!
+IDS_SHOPWELCOME3F
+Chào mừng đến Tiệm Hôn của Darwin!
+IDS_SHOPWELCOME3G
+Chào mừng đến Tiệm Thuê Người của Darwin!
+IDS_SHOPWELCOME3H
+Chào mừng đến Vòng Quay Trúng Thưởng của Darwin!
+IDS_SHOPWELCOME3I
+Chào mừng đến Tiệm Tạp Hóa của Darwin!
+IDS_SHOPWELCOME4A
+Chào mừng đến Tiệm Tạp Hóa của Error!
+IDS_SHOPWELCOME4B
+Chào mừng đến Tiệm Đặc Biệt của Error!
+IDS_SHOPWELCOME4C
+Chào mừng đến Tiệm Quần Áo của Error!
+IDS_SHOPWELCOME4D
+Chào mừng đến Tiệm Bom của Error!
+IDS_SHOPWELCOME4E
+Chào mừng đến Tiệm Vũ Khí của Error!
+IDS_SHOPWELCOME4F
+Chào mừng đến Tiệm Hôn của Error!
+IDS_SHOPWELCOME4G
+Chào mừng đến Tiệm Thuê Người của Error!
+IDS_SHOPWELCOME4H
+Chào mừng đến Vòng Quay Trúng Thưởng của Error!
+IDS_SHOPWELCOME4I
+Chào mừng đến Tiệm Tạp Hóa của Error!
+IDS_SHOPWELCOME5A
+Chào mừng đến Tiệm Tạp Hóa của Frank!
+IDS_SHOPWELCOME5B
+Chào mừng đến Tiệm Đặc Biệt của Frank!
+IDS_SHOPWELCOME5C
+Chào mừng đến Tiệm Quần Áo của Frank!
+IDS_SHOPWELCOME5D
+Chào mừng đến Tiệm Bom của Frank!
+IDS_SHOPWELCOME5E
+Chào mừng đến Tiệm Vũ Khí của Frank!
+IDS_SHOPWELCOME5F
+Chào mừng đến Tiệm Hôn của Frank!
+IDS_SHOPWELCOME5G
+Chào mừng đến Tiệm Thuê Người của Frank!
+IDS_SHOPWELCOME5H
+Chào mừng đến Vòng Quay Trúng Thưởng của Frank!
+IDS_SHOPWELCOME5I
+Chào mừng đến Tiệm Tạp Hóa của Frank!
+IDS_SHOPWELCOME6A
+Chào mừng đến Tiệm Tạp Hóa của Garth!
+IDS_SHOPWELCOME6B
+Chào mừng đến Tiệm Đặc Biệt của Garth!
+IDS_SHOPWELCOME6C
+Chào mừng đến Tiệm Quần Áo của Garth!
+IDS_SHOPWELCOME6D
+Chào mừng đến Tiệm Bom của Garth!
+IDS_SHOPWELCOME6E
+Chào mừng đến Tiệm Vũ Khí của Garth!
+IDS_SHOPWELCOME6F
+Chào mừng đến Tiệm Hôn của Garth!
+IDS_SHOPWELCOME6G
+Chào mừng đến Tiệm Thuê Người của Garth!
+IDS_SHOPWELCOME6H
+Chào mừng đến Vòng Quay Trúng Thưởng của Garth!
+IDS_SHOPWELCOME6I
+Chào mừng đến Tiệm Tạp Hóa của Garth!
+IDS_SHOPWELCOME7A
+Chào mừng đến Tiệm Tạp Hóa của Hakim!
+IDS_SHOPWELCOME7B
+Chào mừng đến Tiệm Đặc Biệt của Hakim!
+IDS_SHOPWELCOME7C
+Chào mừng đến Tiệm Quần Áo của Hakim!
+IDS_SHOPWELCOME7D
+Chào mừng đến Tiệm Bom của Hakim!
+IDS_SHOPWELCOME7E
+Chào mừng đến Tiệm Vũ Khí của Hakim!
+IDS_SHOPWELCOME7F
+Chào mừng đến Tiệm Hôn của Hakim!
+IDS_SHOPWELCOME7G
+Chào mừng đến Tiệm Thuê Người của Hakim!
+IDS_SHOPWELCOME7H
+Chào mừng đến Vòng Quay Trúng Thưởng của Hakim!
+IDS_SHOPWELCOME7I
+Chào mừng đến Tiệm Tạp Hóa của Hakim!
+IDS_SHOPWELCOME8A
+Chào mừng đến Tiệm Tạp Hóa của Iggy!
+IDS_SHOPWELCOME8B
+Chào mừng đến Tiệm Đặc Biệt của Iggy!
+IDS_SHOPWELCOME8C
+Chào mừng đến Tiệm Quần Áo của Iggy!
+IDS_SHOPWELCOME8D
+Chào mừng đến Tiệm Bom của Iggy!
+IDS_SHOPWELCOME8E
+Chào mừng đến Tiệm Vũ Khí của Iggy!
+IDS_SHOPWELCOME8F
+Chào mừng đến Tiệm Hôn của Iggy!
+IDS_SHOPWELCOME8G
+Chào mừng đến Tiệm Thuê Người của Iggy!
+IDS_SHOPWELCOME8H
+Chào mừng đến Vòng Quay Trúng Thưởng của Iggy!
+IDS_SHOPWELCOME8I
+Chào mừng đến Tiệm Tạp Hóa của Iggy!
+IDS_SHOPWELCOME9A
+Chào mừng đến Tiệm Tạp Hóa của Jimbo!
+IDS_SHOPWELCOME9B
+Chào mừng đến Tiệm Đặc Biệt của Jimbo!
+IDS_SHOPWELCOME9C
+Chào mừng đến Tiệm Quần Áo của Jimbo!
+IDS_SHOPWELCOME9D
+Chào mừng đến Tiệm Bom của Jimbo!
+IDS_SHOPWELCOME9E
+Chào mừng đến Tiệm Vũ Khí của Jimbo!
+IDS_SHOPWELCOME9F
+Chào mừng đến Tiệm Hôn của Jimbo!
+IDS_SHOPWELCOME9G
+Chào mừng đến Tiệm Thuê Người của Jimbo!
+IDS_SHOPWELCOME9H
+Chào mừng đến Vòng Quay Trúng Thưởng của Jimbo!
+IDS_SHOPWELCOME9I
+Chào mừng đến Tiệm Tạp Hóa của Jimbo!
+IDS_SHOPWELCOME10A
+Chào mừng đến Tiệm Tạp Hóa của Kevin!
+IDS_SHOPWELCOME10B
+Chào mừng đến Tiệm Đặc Biệt của Kevin!
+IDS_SHOPWELCOME10C
+Chào mừng đến Tiệm Quần Áo của Kevin!
+IDS_SHOPWELCOME10D
+Chào mừng đến Tiệm Bom của Kevin!
+IDS_SHOPWELCOME10E
+Chào mừng đến Tiệm Vũ Khí của Kevin!
+IDS_SHOPWELCOME10F
+Chào mừng đến Tiệm Hôn của Kevin!
+IDS_SHOPWELCOME10G
+Chào mừng đến Tiệm Thuê Người của Kevin!
+IDS_SHOPWELCOME10H
+Chào mừng đến Vòng Quay Trúng Thưởng của Kevin!
+IDS_SHOPWELCOME10I
+Chào mừng đến Tiệm Tạp Hóa của Kevin!
+IDS_SHOPWELCOME11A
+Chào mừng đến Tiệm Tạp Hóa của Lou!
+IDS_SHOPWELCOME11B
+Chào mừng đến Tiệm Đặc Biệt của Lou!
+IDS_SHOPWELCOME11C
+Chào mừng đến Tiệm Quần Áo của Lou!
+IDS_SHOPWELCOME11D
+Chào mừng đến Tiệm Bom của Lou!
+IDS_SHOPWELCOME11E
+Chào mừng đến Tiệm Vũ Khí của Lou!
+IDS_SHOPWELCOME11F
+Chào mừng đến Tiệm Hôn của Lou!
+IDS_SHOPWELCOME11G
+Chào mừng đến Tiệm Thuê Người của Lou!
+IDS_SHOPWELCOME11H
+Chào mừng đến Vòng Quay Trúng Thưởng của Lou!
+IDS_SHOPWELCOME11I
+Chào mừng đến Tiệm Tạp Hóa của Lou!
+IDS_SHOPWELCOME12A
+Chào mừng đến Tiệm Tạp Hóa của Max!
+IDS_SHOPWELCOME12B
+Chào mừng đến Tiệm Đặc Biệt của Max!
+IDS_SHOPWELCOME12C
+Chào mừng đến Tiệm Quần Áo của Max!
+IDS_SHOPWELCOME12D
+Chào mừng đến Tiệm Bom của Max!
+IDS_SHOPWELCOME12E
+Chào mừng đến Tiệm Vũ Khí của Max!
+IDS_SHOPWELCOME12F
+Chào mừng đến Tiệm Hôn của Max!
+IDS_SHOPWELCOME12G
+Chào mừng đến Tiệm Thuê Người của Max!
+IDS_SHOPWELCOME12H
+Chào mừng đến Vòng Quay Trúng Thưởng của Max!
+IDS_SHOPWELCOME12I
+Chào mừng đến Tiệm Tạp Hóa của Max!
+IDS_SHOPWELCOME13A
+Chào mừng đến Tiệm Tạp Hóa của Nacho!
+IDS_SHOPWELCOME13B
+Chào mừng đến Tiệm Đặc Biệt của Nacho!
+IDS_SHOPWELCOME13C
+Chào mừng đến Tiệm Quần Áo của Nacho!
+IDS_SHOPWELCOME13D
+Chào mừng đến Tiệm Bom của Nacho!
+IDS_SHOPWELCOME13E
+Chào mừng đến Tiệm Vũ Khí của Nacho!
+IDS_SHOPWELCOME13F
+Chào mừng đến Tiệm Hôn của Nacho!
+IDS_SHOPWELCOME13G
+Chào mừng đến Tiệm Thuê Người của Nacho!
+IDS_SHOPWELCOME13H
+Chào mừng đến Vòng Quay Trúng Thưởng của Nacho!
+IDS_SHOPWELCOME13I
+Chào mừng đến Tiệm Tạp Hóa của Nacho!
+IDS_SHOPWELCOME14A
+Chào mừng đến Tiệm Tạp Hóa của Omar!
+IDS_SHOPWELCOME14B
+Chào mừng đến Tiệm Đặc Biệt của Omar!
+IDS_SHOPWELCOME14C
+Chào mừng đến Tiệm Quần Áo của Omar!
+IDS_SHOPWELCOME14D
+Chào mừng đến Tiệm Bom của Omar!
+IDS_SHOPWELCOME14E
+Chào mừng đến Tiệm Vũ Khí của Omar!
+IDS_SHOPWELCOME14F
+Chào mừng đến Tiệm Hôn của Omar!
+IDS_SHOPWELCOME14G
+Chào mừng đến Tiệm Thuê Người của Omar!
+IDS_SHOPWELCOME14H
+Chào mừng đến Vòng Quay Trúng Thưởng của Omar!
+IDS_SHOPWELCOME14I
+Chào mừng đến Tiệm Tạp Hóa của Omar!
+IDS_SHOPWELCOME15A
+Chào mừng đến Tiệm Tạp Hóa của Pancho!
+IDS_SHOPWELCOME15B
+Chào mừng đến Tiệm Đặc Biệt của Pancho!
+IDS_SHOPWELCOME15C
+Chào mừng đến Tiệm Quần Áo của Pancho!
+IDS_SHOPWELCOME15D
+Chào mừng đến Tiệm Bom của Pancho!
+IDS_SHOPWELCOME15E
+Chào mừng đến Tiệm Vũ Khí của Pancho!
+IDS_SHOPWELCOME15F
+Chào mừng đến Tiệm Hôn của Pancho!
+IDS_SHOPWELCOME15G
+Chào mừng đến Tiệm Thuê Người của Pancho!
+IDS_SHOPWELCOME15H
+Chào mừng đến Vòng Quay Trúng Thưởng của Pancho!
+IDS_SHOPWELCOME15I
+Chào mừng đến Tiệm Tạp Hóa của Pancho!
+IDS_SHOPWELCOME16A
+Chào mừng đến Tiệm Tạp Hóa của Quincy!
+IDS_SHOPWELCOME16B
+Chào mừng đến Tiệm Đặc Biệt của Quincy!
+IDS_SHOPWELCOME16C
+Chào mừng đến Tiệm Quần Áo của Quincy!
+IDS_SHOPWELCOME16D
+Chào mừng đến Tiệm Bom của Quincy!
+IDS_SHOPWELCOME16E
+Chào mừng đến Tiệm Vũ Khí của Quincy!
+IDS_SHOPWELCOME16F
+Chào mừng đến Tiệm Hôn của Quincy!
+IDS_SHOPWELCOME16G
+Chào mừng đến Tiệm Thuê Người của Quincy!
+IDS_SHOPWELCOME16H
+Chào mừng đến Vòng Quay Trúng Thưởng của Quincy!
+IDS_SHOPWELCOME16I
+Chào mừng đến Tiệm Tạp Hóa của Quincy!
+IDS_SHOPWELCOME17A
+Chào mừng đến Tiệm Tạp Hóa của Ron!
+IDS_SHOPWELCOME17B
+Chào mừng đến Tiệm Đặc Biệt của Ron!
+IDS_SHOPWELCOME17C
+Chào mừng đến Tiệm Quần Áo của Ron!
+IDS_SHOPWELCOME17D
+Chào mừng đến Tiệm Bom của Ron!
+IDS_SHOPWELCOME17E
+Chào mừng đến Tiệm Vũ Khí của Ron!
+IDS_SHOPWELCOME17F
+Chào mừng đến Tiệm Hôn của Ron!
+IDS_SHOPWELCOME17G
+Chào mừng đến Tiệm Thuê Người của Ron!
+IDS_SHOPWELCOME17H
+Chào mừng đến Vòng Quay Trúng Thưởng của Ron!
+IDS_SHOPWELCOME17I
+Chào mừng đến Tiệm Tạp Hóa của Ron!
+IDS_SHOPWELCOME18A
+Chào mừng đến Tiệm Tạp Hóa của Sparky!
+IDS_SHOPWELCOME18B
+Chào mừng đến Tiệm Đặc Biệt của Sparky!
+IDS_SHOPWELCOME18C
+Chào mừng đến Tiệm Quần Áo của Sparky!
+IDS_SHOPWELCOME18D
+Chào mừng đến Tiệm Bom của Sparky!
+IDS_SHOPWELCOME18E
+Chào mừng đến Tiệm Vũ Khí của Sparky!
+IDS_SHOPWELCOME18F
+Chào mừng đến Tiệm Hôn của Sparky!
+IDS_SHOPWELCOME18G
+Chào mừng đến Tiệm Thuê Người của Sparky!
+IDS_SHOPWELCOME18H
+Chào mừng đến Vòng Quay Trúng Thưởng của Sparky!
+IDS_SHOPWELCOME18I
+Chào mừng đến Tiệm Tạp Hóa của Sparky!
+IDS_SHOPWELCOME19A
+Chào mừng đến Tiệm Tạp Hóa của Tarn!
+IDS_SHOPWELCOME19B
+Chào mừng đến Tiệm Đặc Biệt của Tarn!
+IDS_SHOPWELCOME19C
+Chào mừng đến Tiệm Quần Áo của Tarn!
+IDS_SHOPWELCOME19D
+Chào mừng đến Tiệm Bom của Tarn!
+IDS_SHOPWELCOME19E
+Chào mừng đến Tiệm Vũ Khí của Tarn!
+IDS_SHOPWELCOME19F
+Chào mừng đến Tiệm Hôn của Tarn!
+IDS_SHOPWELCOME19G
+Chào mừng đến Tiệm Thuê Người của Tarn!
+IDS_SHOPWELCOME19H
+Chào mừng đến Vòng Quay Trúng Thưởng của Tarn!
+IDS_SHOPWELCOME19I
+Chào mừng đến Tiệm Tạp Hóa của Tarn!
+IDS_SHOPWELCOME20A
+Chào mừng đến Tiệm Tạp Hóa của Ulf!
+IDS_SHOPWELCOME20B
+Chào mừng đến Tiệm Đặc Biệt của Ulf!
+IDS_SHOPWELCOME20C
+Chào mừng đến Tiệm Quần Áo của Ulf!
+IDS_SHOPWELCOME20D
+Chào mừng đến Tiệm Bom của Ulf!
+IDS_SHOPWELCOME20E
+Chào mừng đến Tiệm Vũ Khí của Ulf!
+IDS_SHOPWELCOME20F
+Chào mừng đến Tiệm Hôn của Ulf!
+IDS_SHOPWELCOME20G
+Chào mừng đến Tiệm Thuê Người của Ulf!
+IDS_SHOPWELCOME20H
+Chào mừng đến Vòng Quay Trúng Thưởng của Ulf!
+IDS_SHOPWELCOME20I
+Chào mừng đến Tiệm Tạp Hóa của Ulf!
+IDS_SHOPWELCOME21A
+Chào mừng đến Tiệm Tạp Hóa của Verne!
+IDS_SHOPWELCOME21B
+Chào mừng đến Tiệm Đặc Biệt của Verne!
+IDS_SHOPWELCOME21C
+Chào mừng đến Tiệm Quần Áo của Verne!
+IDS_SHOPWELCOME21D
+Chào mừng đến Tiệm Bom của Verne!
+IDS_SHOPWELCOME21E
+Chào mừng đến Tiệm Vũ Khí của Verne!
+IDS_SHOPWELCOME21F
+Chào mừng đến Tiệm Hôn của Verne!
+IDS_SHOPWELCOME21G
+Chào mừng đến Tiệm Thuê Người của Verne!
+IDS_SHOPWELCOME21H
+Chào mừng đến Vòng Quay Trúng Thưởng của Verne!
+IDS_SHOPWELCOME21I
+Chào mừng đến Tiệm Tạp Hóa của Verne!
+IDS_SHOPWELCOME22A
+Chào mừng đến Tiệm Tạp Hóa của Willy!
+IDS_SHOPWELCOME22B
+Chào mừng đến Tiệm Đặc Biệt của Willy!
+IDS_SHOPWELCOME22C
+Chào mừng đến Tiệm Quần Áo của Willy!
+IDS_SHOPWELCOME22D
+Chào mừng đến Tiệm Bom của Willy!
+IDS_SHOPWELCOME22E
+Chào mừng đến Tiệm Vũ Khí của Willy!
+IDS_SHOPWELCOME22F
+Chào mừng đến Tiệm Hôn của Willy!
+IDS_SHOPWELCOME22G
+Chào mừng đến Tiệm Thuê Người của Willy!
+IDS_SHOPWELCOME22H
+Chào mừng đến Vòng Quay Trúng Thưởng của Willy!
+IDS_SHOPWELCOME22I
+Chào mừng đến Tiệm Tạp Hóa của Willy!
+IDS_SHOPWELCOME23A
+Chào mừng đến Tiệm Tạp Hóa của Xorn!
+IDS_SHOPWELCOME23B
+Chào mừng đến Tiệm Đặc Biệt của Xorn!
+IDS_SHOPWELCOME23C
+Chào mừng đến Tiệm Quần Áo của Xorn!
+IDS_SHOPWELCOME23D
+Chào mừng đến Tiệm Bom của Xorn!
+IDS_SHOPWELCOME23E
+Chào mừng đến Tiệm Vũ Khí của Xorn!
+IDS_SHOPWELCOME23F
+Chào mừng đến Tiệm Hôn của Xorn!
+IDS_SHOPWELCOME23G
+Chào mừng đến Tiệm Thuê Người của Xorn!
+IDS_SHOPWELCOME23H
+Chào mừng đến Vòng Quay Trúng Thưởng của Xorn!
+IDS_SHOPWELCOME23I
+Chào mừng đến Tiệm Tạp Hóa của Xorn!
+IDS_SHOPWELCOME24A
+Chào mừng đến Tiệm Tạp Hóa của Yoshi!
+IDS_SHOPWELCOME24B
+Chào mừng đến Tiệm Đặc Biệt của Yoshi!
+IDS_SHOPWELCOME24C
+Chào mừng đến Tiệm Quần Áo của Yoshi!
+IDS_SHOPWELCOME24D
+Chào mừng đến Tiệm Bom của Yoshi!
+IDS_SHOPWELCOME24E
+Chào mừng đến Tiệm Vũ Khí của Yoshi!
+IDS_SHOPWELCOME24F
+Chào mừng đến Tiệm Hôn của Yoshi!
+IDS_SHOPWELCOME24G
+Chào mừng đến Tiệm Thuê Người của Yoshi!
+IDS_SHOPWELCOME24H
+Chào mừng đến Vòng Quay Trúng Thưởng của Yoshi!
+IDS_SHOPWELCOME24I
+Chào mừng đến Tiệm Tạp Hóa của Yoshi!
+IDS_SHOPWELCOME25A
+Chào mừng đến Tiệm Tạp Hóa của Ziggy!
+IDS_SHOPWELCOME25B
+Chào mừng đến Tiệm Đặc Biệt của Ziggy!
+IDS_SHOPWELCOME25C
+Chào mừng đến Tiệm Quần Áo của Ziggy!
+IDS_SHOPWELCOME25D
+Chào mừng đến Tiệm Bom của Ziggy!
+IDS_SHOPWELCOME25E
+Chào mừng đến Tiệm Vũ Khí của Ziggy!
+IDS_SHOPWELCOME25F
+Chào mừng đến Tiệm Hôn của Ziggy!
+IDS_SHOPWELCOME25G
+Chào mừng đến Tiệm Thuê Người của Ziggy!
+IDS_SHOPWELCOME25H
+Chào mừng đến Vòng Quay Trúng Thưởng của Ziggy!
+IDS_SHOPWELCOME25I
+Chào mừng đến Tiệm Tạp Hóa của Ziggy!
+IDS_BUY_ITEM_ROPEPILE
+Mua cuộn dây thừng
+IDS_BUY_ITEM_BOMBBAG
+Mua túi bom
+IDS_BUY_ITEM_BOMBBOX
+Mua hộp bom
+IDS_BUY_ITEM_SPECTACLES
+Mua kính mắt
+IDS_BUY_ITEM_CLIMBINGGLOVES
+Mua găng leo
+IDS_BUY_ITEM_PITCHERSMITT
+Mua găng bắt bóng
+IDS_BUY_ITEM_SPRINGSHOES
+Mua giày lò xo
+IDS_BUY_ITEM_SPIKESHOES
+Mua giày đinh
+IDS_BUY_ITEM_CAMERA
+Mua máy ảnh
+IDS_BUY_ITEM_COMPASS
+Mua la bàn
+IDS_BUY_ITEM_PASTE
+Mua keo dán
+IDS_BUY_ITEM_MATTOCK
+Mua cuốc chim
+IDS_BUY_ITEM_MACHETE
+Mua dao rựa
+IDS_BUY_ITEM_BOOMERANG
+Mua boomerang
+IDS_BUY_ITEM_CRYSKNIFE
+Mua dao Crys
+IDS_BUY_ITEM_WEBGUN
+Mua súng tơ nhện
+IDS_BUY_ITEM_SHOTGUN
+Mua súng săn
+IDS_BUY_ITEM_FREEZERAY
+Mua súng băng
+IDS_BUY_ITEM_LASERGUN
+Mua pháo plasma
+IDS_BUY_ITEM_PARACHUTE
+Mua dù
+IDS_BUY_ITEM_CAPE
+Mua áo choàng
+IDS_BUY_ITEM_TELEPORTER
+Mua máy dịch chuyển
+IDS_BUY_ITEM_JETPACK
+Mua jetpack
+IDS_BUY_ITEM_SHIELD
+Mua khiên
+IDS_BUY_ITEM_VLADSWINGS
+Mua áo choàng Vlad
+IDS_BUY_ITEM_ROYALJELLY
+Mua sữa ong chúa
+IDS_BUY_ITEM_IDOL
+Mua tượng vàng
+IDS_BUY_ITEM_KAPALA
+Mua kapala
+IDS_BUY_ITEM_VLADSAMULET
+Mua bùa Vlad
+IDS_BUY_ITEM_UDJATEYE
+Mua mắt udjat
+IDS_BUY_ITEM_ANKH
+Mua ankh
+IDS_BUY_ITEM_HEDJET
+Mua hedjet
+IDS_BUY_ITEM_SCEPTRE
+Mua quyền trượng
+IDS_BUY_ITEM_BOOKOFDEAD
+Mua Sách Người Chết
+IDS_BUY_DAMSEL
+Mua tiểu thư
+IDS_BUY_KISS
+Mua nụ hôn
+IDS_BUY_SLAVE1
+Mua Atlas
+IDS_BUY_SLAVE2
+Mua Barca
+IDS_BUY_SLAVE3
+Mua Clovis
+IDS_BUY_SLAVE4
+Mua Dunder
+IDS_BUY_SLAVE5
+Mua Eirik
+IDS_BUY_SLAVE6
+Mua Fink
+IDS_BUY_SLAVE7
+Mua Grom
+IDS_BUY_SLAVE8
+Mua Ham
+IDS_BUY_SLAVE9
+Mua Ivan
+IDS_BUY_SLAVE10
+Mua Jax
+IDS_BUY_SLAVE11
+Mua Karl
+IDS_BUY_SLAVE12
+Mua Lurch
+IDS_BUY_SLAVE13
+Mua Manfred
+IDS_BUY_SLAVE14
+Mua Nurdle
+IDS_BUY_SLAVE15
+Mua Onyx
+IDS_BUY_SLAVE16
+Mua Perseus
+IDS_BUY_SLAVE17
+Mua Quincy
+IDS_BUY_SLAVE18
+Mua Rastan
+IDS_BUY_SLAVE19
+Mua Steve
+IDS_BUY_SLAVE20
+Mua Thundar
+IDS_BUY_SLAVE21
+Mua Ulrik
+IDS_BUY_SLAVE22
+Mua Voxel
+IDS_BUY_SLAVE23
+Mua Wolf
+IDS_BUY_SLAVE24
+Mua Xom
+IDS_BUY_SLAVE25
+Mua Yor
+IDS_BUY_SLAVE26
+Mua Zorgoth
+IDS_SHOPMSG_WONPRIZE
+Bạn trúng giải!
+IDS_SHOPMSG_WONMONEY
+Bạn trúng ít tiền!
+IDS_SHOPMSG_YOULOST
+Bạn thua rồi!
+IDS_SHOPMSG_JACKPOT
+Bạn trúng độc đắc!
+IDS_SHOPMSG_THIEF
+Đứng lại, đồ trộm!
+IDS_SHOPMSG_TERRORIST
+Khủng bố!
+IDS_SHOPMSG_YOULLPAY
+Bạn sẽ trả giá cho tội ác!
+IDS_SHOPMSG_ONLYI
+Này, không được làm vậy!
+IDS_SHOPMSG_GOODLUCK
+Chúc may mắn!
+IDS_SHOPMSG_THANKYOU
+Cảm ơn đã mua hàng!
+IDS_SHOPMSG_NOMONEY
+Bạn không đủ tiền!
+IDS_SHOPMSG_SLURP
+Ục ục!
+IDS_SHOPMSG_SMOOCH
+Chụt!
+IDS_SHOPMSG_INLOVE
+Chắc bạn đang yêu!
+IDS_SHOPMSG_ALLYOURS
+Anh ta là của bạn.
+IDS_TUNNELMAN
+Người Đào Hầm
+IDS_TUNNELMAN1
+Chào bạn! Tôi là Người Đào Hầm.
+IDS_TUNNELMAN2
+Mỗi lần bạn góp một ít tiền cũng được. Tôi sẽ nhớ bạn đã trả bao nhiêu.
+IDS_TUNNELMAN3_1
+Bạn thấy sao?*Tôi còn cần $
+IDS_TUNNELMAN3_2
+ để đào lối tắt này.
+IDS_TUNNELMAN4
+Tiếc quá. Tôi sẽ chẳng bao giờ xong đường hầm này.
+IDS_TUNNELMAN5
+Cảm ơn! Bạn sẽ không hối hận đâu.
+IDS_TUNNELMAN6
+Tuyệt! Giờ đường hầm sẽ xong trong nháy mắt!
+IDS_DONATION
+QUYÊN GÓP
+IDS_DONATION_GUIDE
+@L Đổi số tiền*@A Xác nhận
+IDS_KALI_ACCEPTS
+Kali nhận lễ hiến tế của bạn!
+IDS_KALI_INVIGORATED
+Bạn thấy sảng khoái!
+IDS_KALI_BESTOWS
+Bà ban cho bạn một món quà!
+IDS_KALI_SATCHEL
+Túi của bạn nặng trĩu!
+IDS_KALI_ECSTATIC
+Bà có vẻ cực kỳ vui với bạn.
+IDS_KALI_HAPPY
+Bà có vẻ vui với bạn.
+IDS_KALI_FORGIVEN
+Bà đã tha thứ cho bạn.
+IDS_KALI_PLEASED
+Bà có vẻ hài lòng với bạn.
+IDS_KALI_ANGRY
+Bà có vẻ giận bạn.
+IDS_KALI_VERY_ANGRY
+Bà có vẻ rất giận bạn.
+IDS_KALI_ANGERED
+Bạn đã chọc giận Kali!
+IDS_KALI_STILL_ECSTATIC
+Nhưng bà vẫn cực kỳ vui với bạn.
+IDS_KALI_STILL_HAPPY
+Nhưng bà vẫn vui với bạn.
+IDS_KALI_STILL_PLEASED
+Nhưng bà vẫn hài lòng với bạn.
+IDS_LABEL_LEVEL
+Màn:
+IDS_LABEL_MONEY
+Tiền:
+IDS_LABEL_TIME
+Giờ:
+IDS_LABEL_DAMSELS
+Tiểu thư:
+IDS_LABEL_KILLS
+Hạ gục
+IDS_LABEL_TOTALDEATHS
+Tổng lần chết:
+IDS_MSG_SAVING
+Đang lưu game...
+IDS_GUIDE_CONTINUE
+@A Tiếp tục
+IDS_GAMEOVER
+Hết game
+IDS_GAMEOVER_AMAZING
+Tuyệt vời
+IDS_GAMEOVER_SPLENDID
+Xuất sắc
+IDS_GAMEOVER_NOTBAD
+Cũng khá!
+IDS_GAMEOVER_OKAY
+Tạm được
+IDS_GAMEOVER_OHDEAR
+Ôi trời...
+IDS_GAMEOVER_SOCLOSE
+Suýt nữa!
+IDS_GAMEOVER_SNAKEBITE
+Rắn cắn
+IDS_GAMEOVER_SPIDERBITE
+Nhện cắn
+IDS_GAMEOVER_BITTEN
+Bị cắn
+IDS_GAMEOVER_BEATENUP
+Bị đánh
+IDS_GAMEOVER_STOMPED
+Bị giẫm
+IDS_GAMEOVER_STUNG
+Bị đốt
+IDS_GAMEOVER_EATEN
+Bị ăn
+IDS_GAMEOVER_ZAPPED
+Bị điện giật
+IDS_GAMEOVER_CLAWED
+Bị cào
+IDS_GAMEOVER_CURSED
+Bị nguyền
+IDS_GAMEOVER_BRAINFRIED
+Cháy não
+IDS_GAMEOVER_SLIMED
+Bị nhớt
+IDS_GAMEOVER_BURNED
+Bị thiêu
+IDS_GAMEOVER_POKED
+Bị đâm
+IDS_GAMEOVER_SEDUCED
+Bị quyến rũ
+IDS_GAMEOVER_HAUNTED
+Bị ma ám
+IDS_GAMEOVER_BRAINDAMAGE
+Tổn thương não
+IDS_GAMEOVER_LONGFALL
+Ngã từ cao
+IDS_GAMEOVER_BLOWNUP
+Nổ tung
+IDS_GAMEOVER_IMPALED
+Bị xiên
+IDS_GAMEOVER_ARROW
+Trúng tên
+IDS_GAMEOVER_CRUSHED
+Bị đè bẹp
+IDS_GAMEOVER_SHATTERED
+Vỡ Tan
+IDS_GAMEOVER_ABYSS
+Vực Thẳm
+IDS_GAMEOVER_BURNEDUP
+Cháy Rụi
+IDS_GAMEOVER_BLASTED
+Nổ Tung
+IDS_GAMEOVER_DEATH
+Cái Chết
+IDS_GAMEOVERDESC_MULTIHELL
+Không thể tin được! Chúng ta đã xuống tới cõi âm!
+IDS_GAMEOVERDESC_MULTITEMPLE
+Chúng ta đã tới đền thờ! Chiến thắng chung đã nằm trong tầm tay!
+IDS_GAMEOVERDESC_MULTIICE
+Cùng nhau tới hang băng là một thành tích đấy.
+IDS_GAMEOVERDESC_MULTILUSH
+Chà, ít ra chúng ta cũng ra khỏi hầm mỏ!
+IDS_GAMEOVERDESC_MULTIMINES
+Chúng ta cần luyện thêm tinh thần đồng đội!
+IDS_GAMEOVERDESC_WORM
+Hy vọng tôi có vị ngon!
+IDS_GAMEOVERDESC_MINESEND
+Cuối hầm mỏ đã ở ngay trước mắt! Giá mà tôi sống thêm chút nữa...
+IDS_GAMEOVERDESC_LUSHEND
+Không khí đang lạnh đi nhiều... Tôi suýt tới được khu vực tiếp theo!
+IDS_GAMEOVERDESC_ICEEND
+Tôi nghe thấy tiếng tụng niệm lầm bầm vọng lên từ bên dưới...
+IDS_GAMEOVERDESC_OLMEC
+Hình như tôi không phải đối thủ của Olmec hùng mạnh. Lần sau nhé!
+IDS_GAMEOVERDESC_KALI
+Chính Nữ Thần Đen đã ném tôi vào hư vô.
+IDS_GAMEOVERDESC_SNAKE1
+Rắn! Tôi ghét rắn!
+IDS_GAMEOVERDESC_SNAKE2
+Tôi gục vì nọc rắn chết người.
+IDS_GAMEOVERDESC_BAT
+Một con dơi đã gặm tôi đến chết.
+IDS_GAMEOVERDESC_SPIDER
+Tôi gục vì bị nhện cắn.
+IDS_GAMEOVERDESC_GIANTSPIDER
+Đó là con nhện lớn nhất tôi từng thấy!
+IDS_GAMEOVERDESC_SKELETON
+Tôi bị bộ xương cào chết.
+IDS_GAMEOVERDESC_SCORPION
+Tôi bị bọ cạp chích!
+IDS_GAMEOVERDESC_CAVEMAN
+Một người tiền sử đã đấm tôi đến chết.
+IDS_GAMEOVERDESC_SHOPKEEPER
+Lẽ ra tôi không nên chọc giận chủ tiệm đó...
+IDS_GAMEOVERDESC_YETI
+Một con yeti đã đấm tôi đến chết.
+IDS_GAMEOVERDESC_TIKIMAN
+Một người tiki đã đấm tôi đến chết.
+IDS_GAMEOVERDESC_HAWKMAN
+Một người chim ưng đã đấm tôi đến chết.
+IDS_GAMEOVERDESC_FROG
+Tôi bị ếch đè bẹp.
+IDS_GAMEOVERDESC_MANTRAP
+Tôi bị cây ăn thịt nuốt chửng.
+IDS_GAMEOVERDESC_PIRANHA
+Tôi bị cá piranha gặm đến chết.
+IDS_GAMEOVERDESC_JAWS
+Tôi bị quái vật sông huyền thoại xé xác.
+IDS_GAMEOVERDESC_BEE
+Chắc tôi dị ứng với ong.
+IDS_GAMEOVERDESC_ACID
+Thịt tôi đang tan chảy khỏi xương.
+IDS_GAMEOVERDESC_JIANGSHI
+Một con jiang shi đã hút cạn sinh lực của tôi.
+IDS_GAMEOVERDESC_KNIGHT
+Tôi được chào đón kiểu thời trung cổ.
+IDS_GAMEOVERDESC_PSYCHICBLAST
+Một luồng sóng tâm linh mạnh đã làm óc tôi nhũn ra.
+IDS_GAMEOVERDESC_MUMMY
+Một xác ướp cổ đã trả thù nhân loại.
+IDS_GAMEOVERDESC_ANUBIS
+Tôi bị thần đầu chó rừng Anubis tiêu diệt.
+IDS_GAMEOVERDESC_VAMPIRE
+Tôi cảm thấy nhân tính cạn dần vì vết cắn của ma cà rồng...
+IDS_GAMEOVERDESC_YETIKING
+Tôi bị vua yeti đánh tơi tả.
+IDS_GAMEOVERDESC_ALIEN
+Thật xấu hổ, tôi bị một người ngoài hành tinh bé xíu giết.
+IDS_GAMEOVERDESC_MAGMAMAN
+Tôi bị người dung nham thiêu chết.
+IDS_GAMEOVERDESC_VLAD
+Tôi đối đầu Vlad Xiên Cọc và thua.
+IDS_GAMEOVERDESC_IMP
+Tôi bị tay sai Địa Ngục gặm đến chết!
+IDS_GAMEOVERDESC_DEVIL
+Một con quỷ xanh đã chọc thủng tôi bằng sừng của nó.
+IDS_GAMEOVERDESC_GHOST
+Tôi đang ở đâu? Tôi không cảm thấy cơ thể mình...
+IDS_GAMEOVERDESC_BRAINDAMAGE
+Có thứ gì cứng đập vào đầu tôi.
+IDS_GAMEOVERDESC_LONGFALL
+Tôi gãy hết mọi cái xương.
+IDS_GAMEOVERDESC_EXPLOSION
+Tôi không chạy kịp.
+IDS_GAMEOVERDESC_SPIKES
+Tôi ngã xuống bẫy chông.
+IDS_GAMEOVERDESC_ARROW
+Một mũi tên đã xuyên vào nội tạng sống còn của tôi.
+IDS_GAMEOVERDESC_TIKITRAP
+Tôi bước quá gần bẫy tiki.
+IDS_GAMEOVERDESC_CRUSHED
+Tôi bị nghiền thành bột nhão.
+IDS_GAMEOVERDESC_FROZEN
+Cơ thể đóng băng của tôi vỡ thành triệu mảnh.
+IDS_GAMEOVERDESC_ABYSS
+Cứu với, tôi vẫn đang rơi!
+IDS_GAMEOVERDESC_LAVA
+Tôi bị cháy thành than.
+IDS_GAMEOVERDESC_UFO
+Tôi bị tia laser của UFO thiêu rụi.
+IDS_GAMEOVERDESC_SLAMMED
+Tôi bị đập mạnh vào tường.
+IDS_GAMEOVERDESC_DIED
+Tôi lại chết rồi.
+IDS_LOCKED
+Khóa
+IDS_UNLOCK
+Mua bản đầy đủ để mở khóa
+IDS_ARENA_MINES1
+Thợ Mỏ Nguy Hiểm
+IDS_ARENA_MINES2
+Bánh Nhiều Lớp
+IDS_ARENA_MINES3
+Rock n' Roll
+IDS_ARENA_MINES4
+Thùng Gỗ
+IDS_ARENA_MINES5
+Mái Vòm
+IDS_ARENA_MINES6
+Đá Rơi
+IDS_ARENA_MINES7
+Hố Nhện
+IDS_ARENA_MINES8
+Thang
+IDS_ARENA_LUSH1
+Kinh Hoàng Tiki
+IDS_ARENA_LUSH2
+Nhà Trên Cây
+IDS_ARENA_LUSH3
+Dây Leo
+IDS_ARENA_LUSH4
+Pháo Đài
+IDS_ARENA_LUSH5
+Bể Dìm
+IDS_ARENA_LUSH6
+Tarzan
+IDS_ARENA_LUSH7
+Sắn Dây
+IDS_ARENA_LUSH8
+Ngọn Đồi
+IDS_ARENA_ICE1
+Đền Băng
+IDS_ARENA_ICE2
+Nảy Mặt Trăng
+IDS_ARENA_ICE3
+Đừng Rơi!
+IDS_ARENA_ICE4
+Yên Tĩnh
+IDS_ARENA_ICE5
+Nảy Tử Thần
+IDS_ARENA_ICE6
+Phủ Sương
+IDS_ARENA_ICE7
+Lồng Lạnh
+IDS_ARENA_ICE8
+Rơi Đi!
+IDS_ARENA_TEMPLE1
+Đền Bẫy
+IDS_ARENA_TEMPLE2
+Hố Lửa
+IDS_ARENA_TEMPLE3
+Phòng
+IDS_ARENA_TEMPLE4
+Hộp Tử Thần
+IDS_ARENA_TEMPLE5
+Áp Lực
+IDS_ARENA_TEMPLE6
+Máy Nghiền
+IDS_ARENA_TEMPLE7
+Pachinko
+IDS_ARENA_TEMPLE8
+Đi Trên Lửa
+IDS_ARENA_HELL1
+Máy Xay
+IDS_ARENA_HELL2
+Căng Thẳng
+IDS_ARENA_HELL3
+Diabolika
+IDS_ARENA_HELL4
+Ziggurat
+IDS_ARENA_HELL5
+Cây Tử Thần
+IDS_ARENA_HELL6
+Bức Tường
+IDS_ARENA_HELL7
+Cánh Đồng Thịt
+IDS_ARENA_HELL8
+Hết Đường Trốn
+IDS_ARENA_SPECIAL1
+Bể Axit
+IDS_ARENA_SPECIAL2
+Tử Cung
+IDS_ARENA_SPECIAL3
+Mô Sẹo
+IDS_ARENA_SPECIAL4
+Ruột
+IDS_ARENA_SPECIAL5
+Giật Điện
+IDS_ARENA_SPECIAL6
+Tế Bào
+IDS_ARENA_SPECIAL7
+Nảy Mặt Trăng II
+IDS_ARENA_SPECIAL8
+Thang Máy
+IDS_PLAYER_WINS1
+NGƯỜI CHƠI 1 THẮNG!
+IDS_PLAYER_WINS2
+NGƯỜI CHƠI 2 THẮNG!
+IDS_PLAYER_WINS3
+NGƯỜI CHƠI 3 THẮNG!
+IDS_PLAYER_WINS4
+NGƯỜI CHƠI 4 THẮNG!
+IDS_NOBODY_WINS
+KHÔNG AI THẮNG!
+IDS_DMRESULTS_GUIDE
+@X Đổi đấu trường      @A Vòng sau      @B Menu chính
+IDS_DMWINNER_GUIDE
+@A Chơi lại      @B Menu chính
+IDS_TRIALNAG1
+Bạn sắp tới khu vực mới! Nghĩa là có quái vật, bẫy và kho báu mới!
+IDS_TRIALNAG2
+Tiếc là đây chỉ là bản chơi thử... hãy lấy bản đầy đủ và thử tài ngay!
+IDS_TRIALNAG3
+Thử thách bạn bè bằng chơi chung và đấu sinh tử trên 48 đấu trường mở khóa được!
+IDS_TRIALNAG4
+Theo Yang tới Kho Báu của Olmec và giải mã bao bí ẩn của Spelunky!
+IDS_ERROR_NOTCONNECTEDPOST
+Bạn chưa kết nối Xbox LIVE. Điểm của bạn sẽ không được đưa lên bảng xếp hạng.
+IDS_ERROR_NOTCONNECTEDVIEW
+Bạn chưa kết nối Xbox LIVE. Hãy kết nối để xem bảng xếp hạng.
+IDS_ERROR_SIGNEDOUT
+Một người chơi đã đăng xuất hoặc đổi gamer profile. Bạn đã quay về màn hình chính.
+IDS_ERROR_NOTCONNECTEDCONTENT
+Đăng nhập Xbox LIVE để dùng nội dung trực tuyến.
+IDS_ERROR_NOTCONNECTEDLOCAL
+Đăng nhập Xbox LIVE để đăng điểm lên bảng xếp hạng.
+IDS_WARNING_MULTINOSAVE
+Tiến trình chơi nhiều người không được lưu. Điểm của bạn cũng sẽ không lên bảng xếp hạng.
+IDS_WARNING_NODEVICE
+Bạn chưa chọn thiết bị. Game sẽ không được lưu. Bạn vẫn muốn tiếp tục chứ?
+IDS_LEVEL_TUTORIAL_1
+HƯỚNG DẪN 1
+IDS_LEVEL_TUTORIAL_2
+HƯỚNG DẪN 2
+IDS_LEVEL_TUTORIAL_3
+HƯỚNG DẪN CUỐI
+IDS_LEVEL_1_1
+HẦM MỎ 1-1
+IDS_LEVEL_1_2
+HẦM MỎ 1-2
+IDS_LEVEL_1_3
+HẦM MỎ 1-3
+IDS_LEVEL_1_4
+HẦM MỎ 1-4
+IDS_LEVEL_2_1
+RỪNG 2-1
+IDS_LEVEL_2_2
+RỪNG 2-2
+IDS_LEVEL_2_3
+RỪNG 2-3
+IDS_LEVEL_2_4
+RỪNG 2-4
+IDS_LEVEL_3_1
+HANG BĂNG 3-1
+IDS_LEVEL_3_2
+HANG BĂNG 3-2
+IDS_LEVEL_3_3
+HANG BĂNG 3-3
+IDS_LEVEL_3_4
+HANG BĂNG 3-4
+IDS_LEVEL_4_1
+ĐỀN THỜ 4-1
+IDS_LEVEL_4_2
+ĐỀN THỜ 4-2
+IDS_LEVEL_4_3
+ĐỀN THỜ 4-3
+IDS_LEVEL_4_4
+ĐỀN THỜ 4-4
+IDS_LEVEL_5_1
+ĐỊA NGỤC 5-1
+IDS_LEVEL_5_2
+ĐỊA NGỤC 5-2
+IDS_LEVEL_5_3
+ĐỊA NGỤC 5-3
+IDS_LEVEL_5_4
+ĐỊA NGỤC 5-4
+IDS_LEVEL_MARKET
+CHỢ ĐEN
+IDS_LEVEL_CASTLE
+LÂU ĐÀI MA
+IDS_LEVEL_MOTHERSHIP
+TÀU MẸ
+IDS_LEVEL_WORM
+SÂU
+IDS_LEVEL_COG
+THÀNH PHỐ VÀNG
+IDS_COMPLETED_1_1
+HOÀN THÀNH 1-1!
+IDS_COMPLETED_1_2
+HOÀN THÀNH 1-2!
+IDS_COMPLETED_1_3
+HOÀN THÀNH 1-3!
+IDS_COMPLETED_1_4
+HOÀN THÀNH 1-4!
+IDS_COMPLETED_2_1
+HOÀN THÀNH 2-1!
+IDS_COMPLETED_2_2
+HOÀN THÀNH 2-2!
+IDS_COMPLETED_2_3
+HOÀN THÀNH 2-3!
+IDS_COMPLETED_2_4
+HOÀN THÀNH 2-4!
+IDS_COMPLETED_3_1
+HOÀN THÀNH 3-1!
+IDS_COMPLETED_3_2
+HOÀN THÀNH 3-2!
+IDS_COMPLETED_3_3
+HOÀN THÀNH 3-3!
+IDS_COMPLETED_3_4
+HOÀN THÀNH 3-4!
+IDS_COMPLETED_4_1
+HOÀN THÀNH 4-1!
+IDS_COMPLETED_4_2
+HOÀN THÀNH 4-2!
+IDS_COMPLETED_4_3
+HOÀN THÀNH 4-3!
+IDS_COMPLETED_4_4
+HOÀN THÀNH 4-4!
+IDS_COMPLETED_5_1
+HOÀN THÀNH 5-1!
+IDS_COMPLETED_5_2
+HOÀN THÀNH 5-2!
+IDS_COMPLETED_5_3
+HOÀN THÀNH 5-3!
+IDS_COMPLETED_MARKET
+XONG CHỢ ĐEN!
+IDS_COMPLETED_CASTLE
+XONG LÂU ĐÀI!
+IDS_COMPLETED_MOTHERSHIP
+XONG TÀU MẸ!
+IDS_COMPLETED_WORM
+XONG CON SÂU!
+IDS_COMPLETED_COG
+XONG THÀNH PHỐ VÀNG!
+IDS_LEVEL_ENTRANCE
+LỐI VÀO
+IDS_LABEL_LOOT
+Kho báu
+IDS_DEATHMATCH_GETREADY
+SẴN SÀNG...
+IDS_DEATHMATCH_GO
+CHIẾN!
+IDS_DEATHMATCH_STANDINGS
+BẢNG XẾP HẠNG
+IDS_DEATHMATCH_SELECTARENA
+@A Chọn đấu trường
+IDS_DEATHMATCH_RANDOMARENA
+@X Ngẫu nhiên
+IDS_DEATHMATCH_BEGINMATCH
+@A Bắt đầu
+IDS_DEATHMATCH_CHANGEARENA
+@B Đổi đấu trường
+IDS_DEATHMATCH_WINS
+Thắng
+IDS_DEATHMATCH_LIFE
+Máu
+IDS_DEATHMATCH_BOMBS
+Bom
+IDS_DEATHMATCH_ROPE
+Dây
+IDS_DEATHMATCH_BOTS
+Bot
+IDS_DEATHMATCH_ON
+BẬT
+IDS_DEATHMATCH_OFF
+TẮT
+IDS_ENDING_YANG1
+Chào bạn, người săn kho báu! Tôi là Yang!
+IDS_ENDING_YANG2
+Tôi thấy bạn mang theo nhật ký của tôi! Giờ chắc nó chứa đầy những điều kỳ diệu.
+IDS_ENDING_YANG3
+Bạn đã vất vả mới tới được đây, nên chắc bạn đang mong một phần thưởng lớn.
+IDS_ENDING_YANG4
+Chà, với ngần ấy thời gian ở dưới này, tôi đã nhận ra vài điều...
+IDS_ENDING_YANG5
+Hành trình chính là phần thưởng, và sự thành thạo là kho báu lớn nhất!
+IDS_ENDING_YANG6
+Mà thôi, vàng cũng khá tuyệt đấy chứ!
+IDS_ENDING_YANG7
+Ha ha ha! Giờ ra khỏi đây thôi, kẻo khớp xương tôi cứng mất!
+IDS_JOURNAL_VALUE
+Giá trị:
+IDS_GUIDE_BACK
+@B Quay lại
+IDS_GUIDE_MAINMENU
+@B Về Menu chính
+IDS_SETTINGS
+CÀI ĐẶT
+IDS_ENDING_HERO
+Bạn sẽ được nhớ đến như một anh hùng.
+IDS_ENDING_MADEIT
+BẠN ĐÃ LÀM ĐƯỢC!
+IDS_ENDING_THANKS
+Cảm ơn đã chơi!
+IDS_LEVELEND_CONTINUE
+@A Sang màn tiếp theo
+IDS_SPIN_WHEEL
+Quay Vòng
+IDS_CHOOSE_ADVENTURER
+CHỌN NHÀ THÁM HIỂM
+IDS_CONTROLS_MOVE
+@L Di chuyển
+IDS_GUIDE_UNLOCK
+@X Mở khóa bản đầy đủ
+IDS_MINES
+HẦM MỎ
+IDS_LUSH
+RỪNG
+IDS_ICE
+BĂNG
+IDS_TEMPLE
+ĐỀN THỜ
+IDS_HELL
+ĐỊA NGỤC
+IDS_SPECIAL
+ĐẶC BIỆT
+IDS_ARENA_DLC1
+TRỨNG
+IDS_ARENA_DLC2
+SÂU NON
+IDS_ARENA_DLC3
+NHỘNG
+IDS_ARENA_DLC4
+LỚN
+IDS_CREDITS
+ĐỘI NGŨ
+IDS_CREDITS_SPELUNKY
+SPELUNKY
+IDS_CREDITS_LEAD_DESIGN
+Thiết kế chính
+IDS_CREDITS_DESIGN
+Thiết kế
+IDS_CREDITS_LEAD_PROGRAMMING
+Lập trình chính
+IDS_CREDITS_PROGRAMMING
+Lập trình
+IDS_CREDITS_LEAD_GRAPHICS
+Đồ họa chính
+IDS_CREDITS_ADD_GRAPHICS
+Đồ họa bổ sung
+IDS_CREDITS_MUSIC
+Âm nhạc
+IDS_CREDITS_SFX
+Hiệu ứng âm thanh
+IDS_CREDITS_XBLA_TEAM
+Đội Xbox LIVE Arcade
+IDS_CREDITS_PRODUCER
+Nhà sản xuất
+IDS_CREDITS_TEST_LEAD
+Trưởng nhóm test
+IDS_CREDITS_RELEASE_MGMT
+Quản lý phát hành
+IDS_CREDITS_PRODUCT_PLANNING
+Đội Kế hoạch sản phẩm và Kinh doanh
+IDS_CREDITS_MARKETING
+Tiếp thị
+IDS_CREDITS_EXEC_PRODUCER
+Giám đốc sản xuất
+IDS_CREDITS_MILESTONE
+Kiểm thử nghiệm thu mốc
+IDS_CREDITS_EUROPE_LOC
+Đội bản địa hóa châu Âu
+IDS_CREDITS_ASIA_LOC
+Đội bản địa hóa châu Á
+IDS_CREDITS_SPECIAL_THANKS
+Cảm ơn đặc biệt
+IDS_CREDITS_AS_ALWAYS
+Và như mọi khi...
+IDS_CREDITS_THE_PLAYER
+Bạn, người chơi!
+IDS_CREDITS_THANKS
+Cảm ơn đã chơi!
+IDS_HELP_AND_OPTIONS
+TRỢ GIÚP & TÙY CHỌN
+IDS_HNO_HOW_TO_PLAY
+Cách chơi
+IDS_HNO_CONTROLS
+Điều khiển
+IDS_HNO_SETTINGS
+Cài đặt
+IDS_HNO_CREDITS
+Đội ngũ
+IDS_REMAP_CONTROLS
+GÁN LẠI ĐIỀU KHIỂN
+IDS_REMAP_CONTROLS_WHIP
+Roi/Hành động: 
+IDS_REMAP_CONTROLS_JUMP
+Nhảy: 
+IDS_REMAP_CONTROLS_ROPE
+Dây: 
+IDS_REMAP_CONTROLS_BOMB
+Bom: 
+IDS_REMAP_CONTROLS_RUN
+Chạy: 
+IDS_REMAP_CONTROLS_PURCHASE
+Mua/Cửa: 
+IDS_GUIDE_REMAP_CONTROLS
+@A Gán lại điều khiển
+IDS_GUIDE_DEFAULT_CONTROLS
+@X Điều khiển mặc định
+IDS_PRESS_ANY_BUTTON
+Nhấn nút bất kỳ
+IDS_SETTINGS_SFX
+Âm lượng SFX
+IDS_SETTINGS_MUSIC
+Âm lượng nhạc
+IDS_SETTINGS_BRIGHTNESS
+Độ sáng màn hình
+IDS_SETTINGS_DAMSEL
+Kiểu tiểu thư
+IDS_GUIDE_RESET_SETTINGS
+@X Cài đặt mặc định
+IDS_DM_PLAYER_1_WINS
+NGƯỜI CHƠI 1 THẮNG!
+IDS_DM_PLAYER_2_WINS
+NGƯỜI CHƠI 2 THẮNG!
+IDS_DM_PLAYER_3_WINS
+NGƯỜI CHƠI 3 THẮNG!
+IDS_DM_PLAYER_4_WINS
+NGƯỜI CHƠI 4 THẮNG!
+IDS_DM_NOBODY_WINS
+KHÔNG AI THẮNG!
+IDS_HOW_TO_PLAY_1
+CÁCH CHƠI (1/4)
+IDS_HOW_TO_PLAY_2
+CÁCH CHƠI (2/4)
+IDS_HOW_TO_PLAY_3
+CÁCH CHƠI (3/4)
+IDS_HOW_TO_PLAY_4
+CÁCH CHƠI (4/4)
+IDS_GUIDE_FILTER
+@X Đổi bộ lọc
+IDS_PURCHASE_A
+Nhấn @A để mua.
+IDS_PURCHASE_B
+Nhấn @B để mua.
+IDS_PURCHASE_X
+Nhấn @X để mua.
+IDS_PURCHASE_Y
+Nhấn @Y để mua.
+IDS_PURCHASE_LB
+Nhấn @{ để mua.
+IDS_PURCHASE_RB
+Nhấn @} để mua.
+IDS_PURCHASE_LT
+Nhấn @[ để mua.
+IDS_PURCHASE_RT
+Nhấn @] để mua.
+IDS_JOURNAL_POWDERKEG
+Hộp Thuốc Súng
+IDS_JOURNAL_POWDERKEG_DESC
+Chứa đầy thuốc súng đen. Cẩn thận khi dùng!
+IDS_CHILL
+Một cơn ớn lạnh chạy dọc sống lưng!
+IDS_JOURNAL_ENTRY_ADDED
+Đã thêm mục nhật ký
+IDS_CHARACTER_UNLOCKED
+Mở khóa nhân vật mới
+IDS_ENDING_YANG_NOWORDS
+...
+IDS_ENDING_SCORE
+Điểm cuối:
+IDS_ENDING_TIME
+Thời gian:
+IDS_GUIDE_SELECTCHAR
+@A Chọn nhân vật
+IDS_SCEPTRE_FITS
+Quyền trượng vừa khít, nhưng chẳng có gì xảy ra!
+IDS_WRONG_KEY
+Chìa khóa không vừa cửa này.
+IDS_ANUBIS_WARNING
+Chết đi, kẻ phạm thánh!
+IDS_LOCKED_ARENA
+??????
+IDS_LEVELFEELING_COG
+Tôi làm được rồi!
+IDS_SHOPBUYIDOL
+Để tôi gỡ nó khỏi tay bạn nhé!
+IDS_HEADER_BOMBS
+BOM
+IDS_HEADER_ROPES
+DÂY
+IDS_HEADER_MONEY
+TIỀN
+IDS_CONTROLS_PICKUP
+Giữ hướng xuống trên @L và nhấn @S để nhặt đồ và người.
+IDS_WARNING_UNSAVED
+Bạn chắc chứ? Mọi tiến trình chưa lưu của người chơi sẽ mất.
+IDS_WARNING_NOTSAVED
+Bạn chắc chứ? Điểm sẽ không được lưu.
+IDS_ERROR_CORRUPTDLC
+Không tải được DLC, có thể nó bị hỏng. Hãy tải lại từ Xbox LIVE Marketplace.
+IDS_ERROR_WRITING
+Có lỗi khi ghi lên bảng xếp hạng. Thử lại?
+IDS_ERROR_NEWSTORAGE
+Thiết bị lưu trữ đã bị tháo ra. Bạn có muốn chọn thiết bị lưu trữ mới không?
+IDS_ERROR_CORRUPTSAVE
+Tệp lưu có vẻ bị hỏng và không tải được. Bạn có muốn ghi đè bằng tệp lưu mới không?
+IDS_ERROR_BADSTORAGE
+Thiết bị lưu trữ có vẻ bị hỏng và không truy cập được. Bạn có muốn chọn thiết bị khác không?
+IDS_ERROR_NOTSAVED
+Game của bạn sẽ không được lưu.
+IDS_ERROR_CANTSAVED
+Game không lưu được. Bạn có muốn chọn thiết bị lưu trữ khác không?
+IDS_ERROR_FULLDEVICE
+Thiết bị đích đã đầy. Bạn có muốn chọn thiết bị lưu trữ khác không?
+IDS_GUIDE_YES
+@A Có
+IDS_GUIDE_NO
+@B Không
+IDS_GUIDE_OK
+@A OK
+IDS_GUIDE_CONNECT
+@A Kết nối Xbox LIVE
+IDS_GUIDE_NOSAVE
+@B Tiếp tục mà không lưu điểm
+IDS_SHORTCUT_BOMBS
+Tôi đang đào đường tắt, nhưng một tảng đá lớn chắn mất lối đi.
+IDS_SHORTCUT_BOMB1
+Bạn cho tôi một quả bom để nổ tung nó được không?
+IDS_SHORTCUT_BOMB2
+Bạn cho tôi hai quả bom để nổ tung nó được không?
+IDS_SHORTCUT_BOMB3
+Bạn cho tôi ba quả bom để nổ tung nó được không?
+IDS_SHORTCUT_ROPES
+Tôi đang đào đường tắt, nhưng một cái hố sâu chắn đường.
+IDS_SHORTCUT_ROPE1
+Bạn cho tôi một sợi dây thừng để xuống an toàn được không?
+IDS_SHORTCUT_ROPE2
+Bạn cho tôi hai sợi dây thừng để xuống an toàn được không?
+IDS_SHORTCUT_ROPE3
+Bạn cho tôi ba sợi dây thừng để xuống an toàn được không?
+IDS_SHORTCUT_MONEY1
+Tôi đang đào đường tắt, nhưng đồ nghề của tôi bị hỏng.
+IDS_SHORTCUT_MONEY2
+Bạn cho tôi $10000 để mua đồ mới được không?
+IDS_SHORTCUT_FAIL
+Tiếc quá, hình như bạn không đủ! Để lần sau nhé!
+IDS_SHORTCUT_SHOTGUN_NEXT1
+Lần sau gặp tôi, bạn mang cho tôi một khẩu súng săn được không?
+IDS_SHORTCUT_SHOTGUN_NEXT2
+Tôi cần thứ gì đó để tự vệ trước lũ quái vật dưới này.
+IDS_SHORTCUT_SHOTGUN
+Tôi đang đào đường tắt, nhưng dưới đó có nhiều quái vật lắm.
+IDS_SHORTCUT_SHOTGUN_HAVE
+Tôi thấy bạn có mang súng săn! Cho tôi nhé?
+IDS_SHORTCUT_KEY_NEXT1
+Lần sau gặp tôi, bạn mang cho tôi chìa khóa vàng ở Hầm Mỏ được không?
+IDS_SHORTCUT_KEY_NEXT2
+Tôi cần nó để vào một căn phòng khóa sắp tới.
+IDS_SHORTCUT_KEY
+Tôi đang đào đường tắt, nhưng gặp một cánh cửa khóa.
+IDS_SHORTCUT_KEY_HAVE
+Chìa khóa bạn đang cầm có vẻ vừa đấy! Cho tôi nhé?
+IDS_GAMEOVERDESC_YAMA
+Linh hồn tôi bị Vua Cõi Âm phán là không xứng.
+IDS_GUIDE_QUICKRESTART
+@X Chơi lại nhanh
+IDS_GUIDE_SELECT
+@A Chọn
+IDS_GUIDE_DONATE
+@A Quyên góp
+IDS_GUIDE_CANCEL
+@B Hủy
+IDS_CREDITS_DESIGNDIRECTOR
+Giám đốc thiết kế
+IDS_CREDITS_DIRECTORXBLA
+Giám đốc phát hành MGS XBLA
+IDS_CREDITS_BIZDEV
+Phát triển kinh doanh
+IDS_CREDITS_PORTFOLIODIRECTOR
+Giám đốc danh mục
+IDS_CREDITS_PRODUCTMANAGER
+Quản lý sản phẩm
+IDS_CREDITS_COMMUNITYMANAGER
+Quản lý cộng đồng
+IDS_CREDITS_EXPERISTTESTLEADS
+Trưởng nhóm Experis
+IDS_CREDITS_EXPERISSOFTTEST
+Kỹ sư kiểm thử phần mềm Experis
+IDS_CREDITS_EXPERISSOFTDEV
+Kỹ sư phát triển phần mềm kiểm thử Experis
+IDS_CREDITS_EXPERISTESTASSOC
+Nhân viên kiểm thử Experis
+IDS_GAMEOVER_SACRIFICED
+Bị Hiến Tế
+IDS_GAMEOVERDESC_SACRIFICED
+Tôi đã hiến thân cho Nữ Thần Đen.
+IDS_GAMEOVER_OLDAGE
+Tuổi Già
+IDS_GAMEOVER_UNKNOWN
+Không Rõ
+IDS_TRIAL_VERSION
+BẢN DÙNG THỬ
+IDS_ARENA_DLC_1_1
+Hòn Đảo
+IDS_ARENA_DLC_1_2
+Máy Ép
+IDS_ARENA_DLC_1_3
+Mảnh Vỡ
+IDS_ARENA_DLC_1_4
+Khách Sạn
+IDS_ARENA_DLC_1_5
+Heliopolis
+IDS_ARENA_DLC_1_6
+Khu 52
+IDS_ARENA_DLC_1_7
+Sẵn Sàng Nổ
+IDS_ARENA_DLC_1_8
+Mastodon
+IDS_ARENA_DLC_2_1
+Phòng Nguy Hiểm
+IDS_ARENA_DLC_2_2
+Hố Bẫy
+IDS_ARENA_DLC_2_3
+Hầm Chứa
+IDS_ARENA_DLC_2_4
+Ổ Áp Xe
+IDS_ARENA_DLC_2_5
+Đấu Thương
+IDS_ARENA_DLC_2_6
+Quá Đơn Giản
+IDS_ARENA_DLC_2_7
+Vươn Lên
+IDS_ARENA_DLC_2_8
+Jetpack
+IDS_ARENA_DLC_3_1
+Thiên Đường Băng
+IDS_ARENA_DLC_3_2
+Hố Khai Quật
+IDS_ARENA_DLC_3_3
+Tiệc Nướng
+IDS_ARENA_DLC_3_4
+Máy Ép Rác
+IDS_ARENA_DLC_3_5
+Bước Nhẹ
+IDS_ARENA_DLC_3_6
+Vo Ve
+IDS_ARENA_DLC_3_7
+Đền Kali
+IDS_ARENA_DLC_3_8
+Giác Ngộ
+IDS_PAUSED_ENDADVENTURE
+Kết thúc phiêu lưu
+IDS_GAMEOVER_KILLEDBY
+Bị giết bởi:
+IDS_GUIDE_UNLOCKFULL
+@A Mở khóa bản đầy đủ
+IDS_GUIDE_GAMERCARD
+@A Gamer Card
+IDS_ERROR_TRIALACHIEVEMENT
+Bạn đã nhận một Thành tích! Nâng cấp lên bản đầy đủ để mở khóa nó.
+IDS_ERROR_FAILTOSIGNIN
+Bạn phải đăng nhập gamer profile để chơi Spelunky.
+IDS_MAINMENU_DOWNLOADCONTENT
+Tải nội dung
+IDS_SIGN_CONSTRUCTION
+ĐANG XÂY DỰNG!*Tương lai là Trạm Đường Tắt! Gặp tôi cuối Hầm Mỏ nếu muốn giúp!*-Người Đào Hầm
+IDS_SHORTCUT_HINT
+Đường tắt của tôi đưa bạn tới nơi cần đến, nhưng dùng nó thì Thời gian nhanh nhất sẽ không lên bảng xếp hạng... xin lỗi!
+IDS_SHORTCUT_HINT2
+Này, sao bạn đánh tôi? Tôi đang giúp bạn mà!
+IDS_GAMEOVERDESC_FRIEND
+Ít ra tôi đã có một người bạn!
+IDS_GAMEOVERDESC_COG
+Đó là ngôi mộ tuyệt mỹ nhất thế giới...
+IDS_GAMEOVERDESC_YANG
+Yang nói đúng... bố cục các hang cứ thay đổi liên tục!
+IDS_GAMEOVERDESC_TOUGH
+Khó thật, nhưng tôi không bỏ cuộc!
+IDS_GAMEOVERDESC_FAR
+Tuyệt! Đó là chỗ xa nhất tôi từng tới!
+IDS_GAMEOVERDESC_BREAK
+Phù, tôi cần nghỉ một chút...
+IDS_LEADERBOARDS_SHORTCUTS
+Hãy phá đảo mà không dùng lối tắt trước.
+IDS_TRIALNAG1B
+Cảm ơn đã chơi Spelunky! Mong bạn đã vui!
+IDS_TRIALNAG2B
+Đây mới là bản chơi thử... hãy lấy bản đầy đủ và thử tài ngay!
+IDS_ERROR_ACHIEVEMENT_FAIL
+Game không ghi được vào gamer profile của bạn. Không lưu được một Thành tích. Thử lại?
+IDS_PAUSED
+TẠM DỪNG
+IDS_LEADERBOARDS_TIME
+THỜI GIAN
+IDS_WARNING_AUTOSAVING
+Game này có tự động lưu. Khi thấy biểu tượng này, đừng tắt máy hay rút thiết bị lưu trữ.
+IDS_GAMEOVER_SHOT
+Bị Bắn
+IDS_GAMEOVER_POISONED
+Trúng Độc
+IDS_CREDITS_WITHHELPFROM
+Với sự giúp đỡ của
+IDS_SHOPMSG_THANKSWRAP
+Cảm ơn! Tôi gói đẹp cho bạn rồi nhé!
+IDS_SAVEGAMENAME
+Dữ liệu lưu Spelunky
+IDS_UNLOCKINFULL
+Mở khóa ở bản đầy đủ
+IDS_JUNGLE
+RỪNG RẬM
+IDS_LEVEL_2_1B
+RỪNG RẬM 2-1
+IDS_LEVEL_2_2B
+RỪNG RẬM 2-2
+IDS_LEVEL_2_3B
+RỪNG RẬM 2-3
+IDS_LEVEL_2_4B
+RỪNG RẬM 2-4
+IDS_JOURNAL_JUNGLE
+Rừng Rậm
+IDS_BUY_ITEM_MYSTERYBOX
+Mua Hộp Bí Ẩn
+IDS_LEVEL_OLMEC
+HANG Ổ OLMEC
+IDS_COMPLETED_OLMEC
+HOÀN THÀNH HANG Ổ!
+IDS_LEVEL_YAMA
+NGAI CỦA YAMA
+IDS_PAUSED_ENDDEATHMATCH
+Kết thúc Đấu Sinh Tử
+IDS_WARNING_DEATHMATCHBOTS
+Đấu Sinh Tử không có bot cần ít nhất hai người chơi để bắt đầu.
+IDS_ERROR_AVASSET_FAIL
+Game không ghi được vào hồ sơ game thủ của bạn. Không lưu được Giải Thưởng Avatar. Thử lại?
+IDS_ERROR_TRIALAVASSET
+Bạn đã nhận Giải Thưởng Avatar! Nâng cấp lên bản đầy đủ ngay để mở khóa.
+IDS_WARNING_SAVEOVERWRITE
+Bạn có thật sự muốn ghi đè game đã lưu? Bản lưu trước sẽ mất!
+IDS_PLAYERPROFILE_SPECIALWINS
+Thắng đặc biệt:
+IDS_ERROR_RESET_SAVE
+Thao tác này sẽ xóa file lưu game của bạn, gồm mọi thống kê, lối tắt đã mở, mục nhật ký và nhân vật. Bạn có thật sự muốn làm vậy?
+IDS_ERROR_RESET_SAVE_2
+Bạn có chắc chắn không? Đây là cảnh báo cuối cùng...
+IDS_USER_DETAILS
+@A Hồ sơ người dùng
+IDS_SCORE_DETAILS
+@A Chi tiết điểm
+IDS_ERROR_LB_READFAIL
+Không đọc được bảng xếp hạng.
+IDS_PREV_DAILY
+Ngày trước
+IDS_NEXT_DAILY
+Ngày sau
+IDS_BUT_PREV_DAILY
+@< Ngày trước
+IDS_BUT_NEXT_DAILY
+@> Ngày sau
+IDS_TOP_TEN_DAILY
+: mười điểm cao nhất mỗi ngày
+IDS_FINDING_LEADERBOARD
+ĐANG TÌM BẢNG XẾP HẠNG...
+IDS_DAILY_ALLTIME
+NGÀY - MỌI THỜI ĐẠI
+IDS_AVG_OF_DAILY
+(Trung bình mười điểm cao nhất mỗi ngày)
+IDS_ANY_KEY
+Nhấn phím bất kỳ
+IDS_KEY_ACTION
+ROI/HÀNH ĐỘNG:
+IDS_KEY_JUMP
+NHẢY:
+IDS_KEY_BOMB
+BOM:
+IDS_KEY_ROPE
+DÂY:
+IDS_KEY_RUN
+CHẠY:
+IDS_KEY_SPECIAL
+MUA/CỬA:
+IDS_KEY_UP
+LÊN:
+IDS_KEY_DOWN
+XUỐNG:
+IDS_KEY_LEFT
+TRÁI:
+IDS_KEY_RIGHT
+PHẢI:
+IDS_KEY_PAUSE
+DỪNG:
+IDS_KEY_JOURNAL
+NHẬT KÝ:
+IDS_RESET_SAVE
+@X Xóa dữ liệu lưu
+IDS_DEATHMATCH_GHOSTS
+Hồn ma
+IDS_DEATHMATCH_TARGETS
+Mục tiêu
+IDS_DEATHMATCH_CUSTOM_CRATES
+@X Tùy chỉnh đồ trong thùng
+IDS_DEATHMATCH_TOGGLE_ITEM
+@A Bật/tắt đồ
+IDS_DEATHMATCH_TOGGLE_ALL
+@X Bật/tắt tất cả
+IDS_DEATHMATCH_RETURN_OPTIONS
+@B Về Tùy chọn
+IDS_SETTINGS_LANGUAGE
+Ngôn ngữ
+IDS_SETTINGS_WINDOWED
+Cửa sổ
+IDS_SETTINGS_FULLSCREEN
+Toàn màn hình
+IDS_SETTINGS_TITLE_RESOLUTION
+ĐỘ PHÂN GIẢI
+IDS_HNO_RESOLUTION
+Độ phân giải
+IDS_MAINMENU_DAILY_CHALLENGE
+Thử thách mỗi ngày
+IDS_MAINMENU_DAILYDESC
+Thi đấu với các nhà thám hiểm online trong cuộc phiêu lưu hôm nay. Bạn chỉ có một lần thôi!
+IDS_MAINMENU_DAILYCHECKING
+Đang kiểm tra điểm thử thách hôm nay. Vui lòng chờ.
+IDS_MAINMENU_DAILYLOCKED
+Bạn đã chơi thử thách hôm nay rồi. Mai thử lại nhé!
+IDS_GUIDE_REMAP_KEYS
+@A Gán lại phím
+IDS_GUIDE_DEFAULT_KEYS
+@X Phím mặc định
+IDS_ARENA_X1
+CỤ HAY CẮN
+IDS_ARENA_X2
+VUA YETI
+IDS_ARENA_X3
+NỮ HOÀNG ALIEN
+IDS_BUY_CARL
+Làm phiền Carl
+IDS_ARENAS_UNLOCKED
+Mở khóa đấu trường Đấu Sinh Tử
+IDS_GAMEOVER_VIEW_LEADERBOARD
+@A Xem bảng xếp hạng
+IDS_LEADERBOARDS_PLAYER
+NGƯỜI CHƠI
+IDS_CHARSELECT_P1
+Người chơi 1
+IDS_CHARSELECT_P2
+Người chơi 2
+IDS_CHARSELECT_P3
+Người chơi 3
+IDS_CHARSELECT_P4
+Người chơi 4
+IDS_GRAPHICS
+ĐỒ HỌA
+IDS_HNO_GRAPHICS
+Đồ họa
+IDS_APPLY_SCREEN
+Áp dụng cài đặt màn hình
+IDS_FULLSCREEN_FX
+Hiệu ứng toàn màn hình
+IDS_DYNAMIC_SHADOWS
+Bóng đổ động
+IDS_UPDATED
+Đã cập nhật
+IDS_HIGH
+CAO
+IDS_LOW
+THẤP
+IDS_QUICKSTART
+@X Bắt đầu nhanh
+IDS_REMAP_INVERT_RUN_OFF
+Đảo chiều chạy: TẮT
+IDS_REMAP_INVERT_RUN_ON
+Đảo chiều chạy: BẬT
+IDS_KEY_RUN_INVERT_OFF
+Đảo chiều: TẮT
+IDS_KEY_RUN_INVERT_ON
+Đảo chiều: BẬT
+IDS_HUD_STYLE
+Kiểu HUD
+IDS_HUD_STANDARD
+TIÊU CHUẨN
+IDS_HUD_PRO
+PRO

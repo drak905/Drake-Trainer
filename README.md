@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-45%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-46%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -72,12 +72,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **43** | **[Space Grunts 2](trainers/43.Space-Grunts-2)** | Java 8u262 / libGDX 1.11.0 (packr launcher; GOG build v2.0.1b) | Second jar (`SpaceGrunts2Trainer.jar`) + wrapper main class (`drake.spacegrunts2.Boot`) set in `config.json`; the game listener is swapped by reflection; no game file changed | In-Game Menu (`F9`), God Mode (`F1`), Add Money (`F2`: one level-up per press, the game is turn-based with no money), Unlimited Cards / Items / Keys (`F3`), Unlimited Jump (`F4`: Teleport and Beam Out cards that never run out), Speed x2 (`F5`: extra map step per monster round and extra card per fight round), Show Whole Level (`F6`), Full Heal (`F8`), Log (`F12`); tried with real keys on a scratch copy, real folder only install, hook and menu; not tested: god mode in long fights and against hazards, Teleport landing place, F5 with monsters in view, F6 item markers, fullscreen, other characters, GOG Galaxy closed, gamepad; F3 + F5 card cap at 6 per turn; cheated values stay in the run save; the game's own newsletter pop-up on quit is left alone | [View](trainers/43.Space-Grunts-2) |
 | **44** | **[Treasure of Nadia](trainers/44.Treasure-of-Nadia)** | RPG Maker MV 1.6.1 / NW.js 0.29 (GOG build 25067903; 18+ adult game) | One plugin (`DrakeTrainer.js` + `DrakeTrainer.ini`) and one line in `www\js\plugins.js` (merge script shared with the Vietnamese pack); no game file replaced | In-Game Menu (`F1`), Add Money (`F6`, +10,000 per press), Unlimited Money (`F7`), Unlimited Items (`F8`, owned items kept at 99), Move Speed x2 (`F9`), Show Items on the Map (`F10`), No-clip (`F11`, stands in for God Mode and Unlimited Jump: the game has no health, fights or jumping), Menu Language EN/VI (`F12`); tried with real keys on a scratch copy; in the real folder it loaded, showed the menu and logged F1, F6, F10, F11, F12; not tested: full screen and stretch overlay position, gamepad, saving and loading with a feature on, long play, speed during events, every shop, other game versions; cheated money and item counts stay in the save | [View](trainers/44.Treasure-of-Nadia) |
 | **45** | **[The Smurfs 2 - The Prisoner of the Green Stone](trainers/45.The-Smurfs-2-Green-Stone)** | Unreal Engine 4.27 (`UE427CustoSM2`, GOG build `1.03.01`) | UE4SS v4.0.0 Lua Mod (`dwmapi.dll`) + mid-right clickable UMG HUD; no game file modified | Mid-Right Panel (`F11` / `Insert`), God Mode (`F1`), +10,000 Green Crystals & +50 Flora (`F2`), Unlimited Crystals & Flora (`F3`), Unlimited Jump & Air Dash (`F4`), 1.5x/2x/3x Move Speed (`F5`), World Item ESP (`F6`, up to 24 nearest crystals/stones/portals), One-Hit Kill (`F7`), No Overheat & Max Signature (`F8`), Full Heal (`F9`), Kill Nearby Enemies (`F10`); verified live in `L_01_Forest_Master` via `dev.lua` instrumentation bridge (`F1`, `F2`, `F4`, `F5`, `F6`, `F8`, `F9`, `F11`); not tested live: `F7`/`F10` against spawned enemies, `F3` floor below 99,999, physical keyboard input on locked desktop; cheated currency writes into active save | [View](trainers/45.The-Smurfs-2-Green-Stone) |
+| **46** | **[Spelunky HD](trainers/46.Spelunky)** | Native 32-bit game, Direct3D 9 (GOG build gog-9) | Native Proxy DLL (`dinput8.dll`) + MinHook (D3D9 `Present` / `Reset`) + Dear ImGui; adds only `dinput8.dll` and `SpelunkyTrainer.ini`; `Spelunky.exe` and `Data\` not edited; the installer accepts only the original exe and the Vietnamese-pack exe | In-Game Menu (`F9`), God Mode (`F1`: hearts locked at 20, no landing damage; a crush still kills), Add Money (`F2`, +10000 per press), Unlimited Jump (`F3`), Unlimited Money / Bombs / Ropes (`F4`), Run Speed x2 (`F5`), Item Radar (`F6`: gold bars only), Refill (`F7`), Menu Language VI/EN (`F11`); tried live on a scratch copy and in the real folder with the Vietnamese pack; not tested: god mode against enemies, spikes, pits, lava and explosions, radar beyond gold bars, Adventure levels (only Tutorial 1 played), Steam build, multiplayer; offline single player only | [View](trainers/46.Spelunky) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 30 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 31 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -104,6 +105,7 @@ In addition to trainers, this repository preserves 30 complete Vietnamese langua
 | **Space Grunts 2** | v1.0.0 | Extra Language (Vietnamese shown once installed, no language menu; `SpaceGrunts2VI.jar` at the front of `classPath` shadows the game's `GUI` and `Local` classes; the four TrueType fonts replaced by Tiny5 (SIL OFL 1.1, licence kept in the pack); 444 bundle entries + 199 hard-coded texts, 9 rules and 42 fragments, English fallback; `F11` switches Vietnamese / English; GOG build v2.0.1b; menus, character select, tutorials, HUD, pause menu with cards, a card battle, statistics, codex menu, options and keyboard setup seen; not seen: game over, leaderboards, daily run, Alien Research and Entities pages, audio page, F11 inside a level; text in images stays English; machine-assisted, not read by a native speaker) | [translations/SpaceGrunts2-Vietnamese-v1](translations/SpaceGrunts2-Vietnamese-v1) |
 | **Treasure of Nadia** | v1.0.0 | Extra Language (plugin `DrakeVI.js` + text table swap English for Vietnamese at run time; no game data file edited, saves unaffected; GameFont pointed to the shipped M+ font, original kept as `.orig`; menus, options, system terms, items, places, hints, choices and message boxes: 8,025 English words in 1,332 lines; story talk stays English in this pack; title menu, options screen and first Yes/No question seen in the real folder; not seen: phone, hints, item screens, shops, crafting, map, credits, saving and loading; machine-assisted, not proofread by a person) | [translations/Nadia-Vietnamese-v1](translations/Nadia-Vietnamese-v1) |
 | **The Smurfs 2 - The Prisoner of the Green Stone** | v1.0.0 | Standalone Override Pak (`pakchunk99-WindowsNoEditor_P.pak`, no UE4SS) Replacing `en` Locres (`2,764` entries / `2,397` unique strings) + Be Vietnam Pro Bold Font (SIL OFL 1.1, 527 glyphs, raw offset-0 `.ufont`); keep Options -> Ngôn Ngữ on `Mặc Định` (Default); seen live: start prompt, main menu, save slots, settings/language, loading card, and 3D quest/dialogue UI in `L_01_Forest_Master`; static Blueprint labels `Options` and `Return` stay English; shops, Codex and late chapters checked by script parity (`0` errors) only | [translations/Smurfs2-Vietnamese-v1](translations/Smurfs2-Vietnamese-v1) |
+| **Spelunky HD** | v1.0.0 | Extra Language (Vietnamese replaces the Italian slot, third flag in Settings > Language is a red flag with a yellow star; `Spelunky.exe` patched in 48 bytes so only the Italian / Vietnamese file is read as UTF-8, original kept as `.VANILLA`; 1,259 keys, 1,233 translated and 26 shopkeeper names kept; 102 new glyphs added to the three bitmap fonts; `alltex.wad` append-only; GOG build gog-9 only; title, main menu, help, Settings, character select, pickup text, journal pages and tutorial title seen, plus one real-folder start; not seen: pause menu, shops, death screen, later journal pages, the other 5 worlds, multiplayer screens; text in images stays English; machine-assisted, not read by a native speaker) | [translations/Spelunky-Vietnamese-v1](translations/Spelunky-Vietnamese-v1) |
 | **Neon Abyss** | v1.0.0 | BepInEx 5 Plugin (I2 language `vi` added at run time + run-time TMP font from LiberationSans, 2,631 terms; shares the BepInEx core with the trainer) | [translations/NeonAbyss-Vietnamese-v1](translations/NeonAbyss-Vietnamese-v1) |
 | **Next Up Hero** | v1.0.0 | BepInEx 5 Plugin (I2 language `Vietnamese` added at run time as the 12th language, 1,436 terms) + Exo 2 font for UI.Text and pre-baked TextMeshPro atlases (hash-checked install and uninstall; shares the BepInEx core with the trainer) | [translations/NextUpHero-Vietnamese-v1](translations/NextUpHero-Vietnamese-v1) |
 | **9 Years of Shadows** | v1.0.0 | BepInEx Font Injector & UI String Table | [translations/NineYearsOfShadows-Vietnamese-v1](translations/NineYearsOfShadows-Vietnamese-v1) |
@@ -144,8 +146,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (75 packages)
-├── trainers/                          # Organized trainer projects (45 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (77 packages)
+├── trainers/                          # Organized trainer projects (46 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -190,10 +192,11 @@ Drake-Trainer/
 │   ├── 42.Space-Grunts/
 │   ├── 43.Space-Grunts-2/
 │   ├── 44.Treasure-of-Nadia/
-│   └── 45.The-Smurfs-2-Green-Stone/
+│   ├── 45.The-Smurfs-2-Green-Stone/
+│   └── 46.Spelunky/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (30 games)
+└── translations/                      # Preserved Vietnamese localization packs (31 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -221,6 +224,7 @@ Drake-Trainer/
     ├── Smurfs2-Vietnamese-v1/
     ├── SpaceGrunts-Vietnamese-v1/
     ├── SpaceGrunts2-Vietnamese-v1/
+    ├── Spelunky-Vietnamese-v1/
     ├── Voidwrought-Vietnamese-v1/
     ├── WizardOfLegend-Vietnamese-v1/
     └── WonderBoyDT-Vietnamese-v1/
