@@ -5100,7 +5100,7 @@
     "id": "treasure-of-nadia",
     "title": "Treasure of Nadia",
     "version": "v1.0.0",
-    "engine": "RPG Maker MV 1.6.1 / NW.js 0.29 (GOG build 25067903)",
+    "engine": "RPG Maker MV / NW.js",
     "injection": "Plugin (DrakeTrainer.js) + one line in www\\js\\plugins.js",
     "thumbnail": "assets/thumbnails/treasure-of-nadia.jpg",
     "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Nadia-Trainer-v1.zip",
