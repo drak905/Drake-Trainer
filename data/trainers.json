@@ -4835,5 +4835,134 @@
       "summary": "Vietnamese text for Meganoid 2017 (GOG v2.2.3). There is no language menu: once the pack is installed, the game shows Vietnamese, and F11 switches between Vietnamese and English at any time (the choice is kept for the next start). The pack is one file, MeganoidVI.jar, put at the front of classPath in app\\Meganoid.json; Meganoid.exe, Meganoid.jar and runtime\\ are not changed and mainClass is left alone. The game's pixel font has no accented letters, so the pack adds 67 Vietnamese capitals (A, E, I, O, U, Y with all marks, and Đ) made by script from the game's own glyphs. The game draws capitals only. Translation table: 372 strings and 14 wildcard rules, about 2,640 English words; a missing string shows in English. Seen in the game: the title prompt, options, stats, settings, keyboard setup, the first lines of the credits, the intro dialogue, the in-game hint, the item pickup page, the database list and an item page, the game-over screen, and F11 to English and back. In the real folder with the trainer installed, the Vietnamese title and the trainer F9 menu were both seen in one game. NOT seen: shop and replicator prompts, the hack station, world intermission texts, gamepad setup, high scores, load game, and the entity and world database pages (translated and checked by script only). Text inside pictures (logo, the HACK sign, level art) and the trainer menu stay English. Lines with marks are 1 to 2 pixels taller, so a few long texts may wrap to one more line. Works together with the trainer in either install order (sandbox test, 0 failures). GOG build v2.2.3 only (Meganoid.jar SHA-256 84D888AB...C75738). A GOG Galaxy repair or update restores app\\Meganoid.json: run Install.bat again. Uninstall.bat was tested in the sandbox, not on the real folder. Machine-assisted translation, not read by a native speaker.",
       "summary_vi": "Chữ tiếng Việt cho Meganoid 2017 (GOG v2.2.3). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, MeganoidVI.jar, đặt ở đầu classPath trong app\\Meganoid.json; Meganoid.exe, Meganoid.jar và runtime\\ không bị sửa và mainClass giữ nguyên. Phông pixel của game không có chữ có dấu, nên gói thêm 67 chữ hoa tiếng Việt (A, E, I, O, U, Y đủ dấu và Đ) được tạo bằng script từ chính các ký tự của game. Game chỉ vẽ chữ hoa. Bảng dịch: 372 chuỗi và 14 quy tắc ký tự đại diện, khoảng 2.640 từ tiếng Anh; chuỗi nào thiếu thì hiện tiếng Anh. Đã thấy trong game: dòng nhắc ở màn hình chính, tùy chọn, thống kê, cài đặt, cài phím, vài dòng đầu của credits, hội thoại mở đầu, gợi ý trong game, trang nhặt vật phẩm, danh sách cơ sở dữ liệu và một trang vật phẩm, màn hình kết thúc, và F11 sang tiếng Anh rồi về lại. Trong thư mục game thật có cài trainer, màn hình chính tiếng Việt và menu F9 của trainer đều hiện trong cùng một game. CHƯA thấy: lời nhắc ở cửa hàng và máy nhân bản, trạm hack, văn bản chuyển thế giới, cài tay cầm, bảng điểm cao, nạp game, và các trang cơ sở dữ liệu thực thể và thế giới (đã dịch và chỉ kiểm tra bằng script). Chữ nằm trong hình (logo, biển HACK, hình màn chơi) và menu trainer vẫn là tiếng Anh. Dòng có dấu cao hơn 1 đến 2 pixel nên vài đoạn dài có thể xuống thêm một dòng. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi). Chỉ bản GOG v2.2.3 (Meganoid.jar SHA-256 84D888AB...C75738). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả app\\Meganoid.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
     }
+  },
+  {
+    "id": "space-grunts",
+    "title": "Space Grunts",
+    "version": "v1.0.0",
+    "engine": "Java 8 / libGDX 1.12.1 (packr launcher, GOG v1.7.5)",
+    "injection": "Second jar + wrapper main class (config.json) with listener swap by reflection",
+    "thumbnail": "assets/thumbnails/space-grunts.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SpaceGrunts-Trainer-v1.zip",
+    "repoFolder": "trainers/42.Space-Grunts",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
+    "tags": [
+      "Roguelike",
+      "Turn-Based",
+      "Java / libGDX",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "Portable in-game trainer for Space Grunts by Orangepixel (GOG build v1.7.5, game id 1538951699; Java 8u262, libGDX 1.12.1, packr launcher). The trainer is a second jar (SpaceGruntsTrainer.jar) plus a wrapper main class (drake.spacegrunts.Boot) set in config.json. spacegrunts.exe, spacegrunts.dat and jre\\ are not changed. Press F9 for the menu, with one key per feature (F1 to F6, F8, F12). F11 is left to the Vietnamese pack. Space Grunts is turn-based and has no money, no jumping and no walking speed, so three features use the closest thing the game has: F2 gives +1 level-up point and +2 key cards, F4 keeps an unlimited teleporter (and a home beacon) in your bag, and F5 makes the monsters skip every second round so you act twice per monster move. Cheated values (life, ammo, key cards, items) are written into your saved run when the game saves. A GOG Galaxy repair or update restores config.json, so run Install.bat again. Tried with real key presses in a real game start: the menu, F1 (forced hit only), F2, F3, F4, F5 (turn counter only, no monsters in view), F6, F8 and F12, on a scratch copy and in the real folder. Works with the Vietnamese pack in either install order (27 of 27 installer checks on a fake folder; one real start with both loaded).",
+    "description_vi": "Trainer chạy ngay trong game cho Space Grunts của Orangepixel (bản GOG v1.7.5, game id 1538951699; Java 8u262, libGDX 1.12.1, launcher packr). Trainer là một file jar thứ hai (SpaceGruntsTrainer.jar) cùng một class main bọc ngoài (drake.spacegrunts.Boot) đặt trong config.json. spacegrunts.exe, spacegrunts.dat và jre\\ không bị sửa. Nhấn F9 để mở menu, mỗi tính năng một phím (F1 đến F6, F8, F12). F11 dành cho gói Việt hóa. Space Grunts là game theo lượt, không có tiền, không có nhảy và không có tốc độ đi bộ, nên ba tính năng dùng thứ gần nhất mà game có: F2 cho +1 điểm lên cấp và +2 thẻ khóa, F4 luôn giữ trong túi một teleporter vô hạn (và một home beacon), và F5 làm quái bỏ qua mỗi vòng thứ hai để bạn hành động hai lần cho mỗi lần quái di chuyển. Giá trị đã gian lận (máu, đạn, thẻ khóa, vật phẩm) được ghi vào save của lượt chơi khi game lưu. GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả config.json về bản gốc, hãy chạy lại Install.bat. Đã thử bằng phím thật trong lần mở game thật: menu, F1 (chỉ đòn ép buộc), F2, F3, F4, F5 (chỉ bộ đếm lượt, không có quái trong tầm nhìn), F6, F8 và F12, trên bản sao thử và trong thư mục game thật. Dùng chung được với gói Việt hóa theo cả hai thứ tự cài (27 trên 27 kiểm tra của trình cài trên thư mục giả; một lần mở game thật có nạp cả hai).",
+    "features": [
+      "In-game menu (F9)",
+      "God Mode (F1)",
+      "Add money (F2): +1 level-up point and +2 key cards, the game has no money",
+      "Unlimited ammo, key cards and items (F3)",
+      "Unlimited jump (F4): unlimited teleporter and home beacon, the game has no jump",
+      "Speed x2 (F5): monsters skip every second round, the game has no walking speed",
+      "Show the whole map (F6)",
+      "Full heal (F8)",
+      "Status log (F12)"
+    ],
+    "features_vi": [
+      "Menu trong game (F9)",
+      "Bất tử (F1)",
+      "Thêm tiền (F2): +1 điểm lên cấp và +2 thẻ khóa, game không có tiền",
+      "Đạn, thẻ khóa và vật phẩm vô hạn (F3)",
+      "Nhảy vô hạn (F4): teleporter và home beacon vô hạn, game không có nhảy",
+      "Tốc độ x2 (F5): quái bỏ qua mỗi vòng thứ hai, game không có tốc độ đi bộ",
+      "Hiện toàn bộ bản đồ (F6)",
+      "Hồi đầy máu (F8)",
+      "Log trạng thái (F12)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F9",
+        "effect": "Show / hide the trainer menu. Seen: the menu draws over the game, with ON / off marks and a status line at the bottom left (scratch copy and the real folder). Auto-hides after 12 s unless F9 was pressed. The menu text is English only.",
+        "effect_vi": "Hiện / ẩn menu trainer. Đã thấy: menu vẽ đè lên game, có dấu ON / off và một dòng trạng thái ở góc dưới bên trái (bản sao thử và thư mục game thật). Tự ẩn sau 12 giây nếu không bấm F9. Menu chỉ có tiếng Anh."
+      },
+      {
+        "key": "F1",
+        "effect": "God mode (toggle). Seen: life stays full, a forced hit of 3 did nothing (18 to 18), and with F1 off a forced hit of 1 took 1 life (18 to 17). NOT tested against a real monster, acid, radiation, explosion or web.",
+        "effect_vi": "Bất tử (bật / tắt). Đã thấy: máu luôn đầy, một đòn ép buộc 3 máu không có tác dụng (18 giữ 18), và khi tắt F1 một đòn ép buộc 1 máu trừ 1 máu (18 xuống 17). CHƯA thử với quái, axit, bức xạ, vụ nổ hay mạng nhện thật."
+      },
+      {
+        "key": "F2",
+        "effect": "\"Add money\" (press): the game is turn-based and has no money, so one press gives +1 level-up point and +2 key cards. Seen: points 0 to 1 and key cards 0 to 2. NOT tested: spending the point.",
+        "effect_vi": "\"Thêm tiền\" (bấm một lần): game theo lượt và không có tiền, nên mỗi lần bấm cho +1 điểm lên cấp và +2 thẻ khóa. Đã thấy: điểm 0 lên 1 và thẻ khóa 0 lên 2. CHƯA thử: tiêu điểm đó."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited ammo, key cards and items (toggle). Seen: ammo 0/0/0 to 99/99/99, key cards 0 to 9, and eight items (small and big absorber, shot doubler, triple shot, battle suit, super regen, gas mask, invisibility) set to 100 (permanent); switching off cleared the items. NOT tested: shooting with the ammo, opening a door with the key cards, being hit with the absorbers on.",
+        "effect_vi": "Đạn, thẻ khóa và vật phẩm vô hạn (bật / tắt). Đã thấy: đạn 0/0/0 lên 99/99/99, thẻ khóa 0 lên 9, và tám vật phẩm (small và big absorber, shot doubler, triple shot, battle suit, super regen, gas mask, invisibility) đặt ở 100 (vĩnh viễn); tắt đi thì vật phẩm được xóa. CHƯA thử: bắn bằng đạn đó, mở cửa bằng thẻ khóa, bị đánh khi bật absorber."
+      },
+      {
+        "key": "F4",
+        "effect": "\"Unlimited jump\" (toggle): the game has no jump, so it keeps a teleporter and a home beacon in your bag (unlimited teleporter). Seen: both were put in the bag; after walking 2 tiles, using the teleporter moved the hero back (93,34 to 93,32) and a new teleporter was in the bag at once. NOT tested: a beacon placed on another tile, and the in-game inventory key.",
+        "effect_vi": "\"Nhảy vô hạn\" (bật / tắt): game không có nhảy, nên phím này luôn giữ trong túi một teleporter và một home beacon (teleporter vô hạn). Đã thấy: cả hai được đưa vào túi; sau khi đi 2 ô, dùng teleporter đưa nhân vật về lại (93,34 về 93,32) và một teleporter mới có ngay trong túi. CHƯA thử: beacon đặt ở ô khác, và phím kho đồ trong game."
+      },
+      {
+        "key": "F5",
+        "effect": "\"Speed x2\" (toggle): the game has no walking speed, so the monsters skip every second round and you act twice per monster move. Seen: 6 turns with F5 on skipped the monster round 3 times. NOT tested with monsters in view, so the effect on real monsters was not seen.",
+        "effect_vi": "\"Tốc độ x2\" (bật / tắt): game không có tốc độ đi bộ, nên quái bỏ qua mỗi vòng thứ hai và bạn hành động hai lần cho mỗi lần quái di chuyển. Đã thấy: 6 lượt khi bật F5 bỏ qua vòng quái 3 lần. CHƯA thử khi có quái trong tầm nhìn, nên chưa thấy tác dụng thật lên quái."
+      },
+      {
+        "key": "F6",
+        "effect": "Show the whole map (toggle). Seen: the map screen (key M) showed more of the level layout after F6 (one outlined room before, several after). NOT seen: item markers on the map; secret rooms were not checked.",
+        "effect_vi": "Hiện toàn bộ bản đồ (bật / tắt). Đã thấy: màn hình bản đồ (phím M) hiện thêm bố cục màn sau khi nhấn F6 (trước đó một phòng có viền, sau đó nhiều phòng). CHƯA thấy: dấu vật phẩm trên bản đồ; phòng bí mật chưa được kiểm tra."
+      },
+      {
+        "key": "F8",
+        "effect": "Full heal (press). Seen: 17 to 18 on the scratch copy; in the real folder it ran at full health (18 to 18).",
+        "effect_vi": "Hồi đầy máu (bấm một lần). Đã thấy: 17 lên 18 trên bản sao thử; trong thư mục game thật nó chạy khi đã đầy máu (18 giữ 18)."
+      },
+      {
+        "key": "F12",
+        "effect": "Write a status block to SpaceGruntsTrainer\\spacegrunts_trainer.log. Seen: the log gets the block (scratch copy and the real folder).",
+        "effect_vi": "Ghi khối trạng thái vào SpaceGruntsTrainer\\spacegrunts_trainer.log. Đã thấy: log có thêm khối đó (bản sao thử và thư mục game thật)."
+      }
+    ],
+    "store": "GOG",
+    "gameBuild": "GOG build v1.7.5 (spacegrunts.dat SHA-256 BF9FFDD2...074016, Java 8u262, libGDX 1.12.1)",
+    "gameBuild_vi": "Bản GOG v1.7.5 (spacegrunts.dat SHA-256 BF9FFDD2...074016, Java 8u262, libGDX 1.12.1)",
+    "tested": "Tried in the game with real keyboard events, reading the log, the HUD or a screenshot: on a scratch copy of the GOG build (GOG Galaxy running, window 1080x720, character Captain, level 1) and in one real start in the game folder. Seen: F9 menu over the game; F1 forced hit of 3 blocked (18 to 18; with F1 off a hit of 1 took 18 to 17); F2 points 0 to 1 and key cards 0 to 2; F3 ammo 0 to 99, key cards 0 to 9 and eight items at 100, cleared when switched off; F4 teleporter and beacon in the bag, teleporter moved the hero back 2 tiles and was refilled; F5 6 turns skipped the monster round 3 times; F6 map screen showed more of the level; F8 17 to 18; F12 log block. NOT tested: F1 against a real monster, acid, radiation, explosion or web; spending the F2 point; shooting with the F3 ammo, opening a door with the key cards, being hit with the absorbers on; F4 with a beacon on another tile; F5 with monsters in view (turn counter only); F6 item markers on the map and secret rooms; fullscreen (the overlay was seen at 1080x720 only); other characters and later levels; GOG Galaxy closed; a game controller; Steam build; other game versions; long sessions; saving and loading a cheated run.",
+    "tested_vi": "Đã thử trong game bằng sự kiện bàn phím thật, đọc log, HUD hoặc ảnh chụp màn hình: trên một bản sao thử của bản GOG (GOG Galaxy đang chạy, cửa sổ 1080x720, nhân vật Captain, màn 1) và trong một lần mở game thật ở thư mục game. Đã thấy: menu F9 hiện đè lên game; F1 chặn đòn ép buộc 3 máu (18 giữ 18; khi tắt F1 một đòn 1 máu làm 18 xuống 17); F2 điểm 0 lên 1 và thẻ khóa 0 lên 2; F3 đạn 0 lên 99, thẻ khóa 0 lên 9 và tám vật phẩm ở 100, được xóa khi tắt; F4 teleporter và beacon vào túi, teleporter đưa nhân vật về lại 2 ô và được bổ sung ngay; F5 6 lượt bỏ qua vòng quái 3 lần; F6 màn hình bản đồ hiện thêm bố cục màn; F8 17 lên 18; F12 khối log. CHƯA thử: F1 với quái, axit, bức xạ, vụ nổ hay mạng nhện thật; tiêu điểm của F2; bắn bằng đạn của F3, mở cửa bằng thẻ khóa, bị đánh khi bật absorber; F4 với beacon đặt ở ô khác; F5 khi có quái trong tầm nhìn (chỉ bộ đếm lượt); dấu vật phẩm trên bản đồ của F6 và phòng bí mật; toàn màn hình (lớp phủ chỉ thấy ở 1080x720); nhân vật khác và các màn sau; tắt GOG Galaxy; tay cầm; bản Steam; phiên bản game khác; chơi lâu; lưu và nạp lại save đã gian lận.",
+    "warnings": [
+      "Only the GOG build v1.7.5 is supported (spacegrunts.dat SHA-256 BF9FFDD2...074016). The installer refuses any other spacegrunts.dat, an unknown config.json layout, and refuses to run while the game is running. Steam builds and other versions were not tested.",
+      "Cheated life, ammo, key cards and items are written into your saved run when the game saves (the game deletes the saved run when your character dies). Back up %APPDATA%\\spacegrunts and %APPDATA%\\spacegruntssavedgame first if you care about your progress.",
+      "The GOG build uploads nothing. A Steam build of the same game might unlock achievements or send scores; this pack is made for the GOG build only.",
+      "A GOG Galaxy repair or update restores config.json and both packs stop loading. Run Install.bat again.",
+      "God mode against real monsters and hazards, F5 against real monsters, F6 item markers and fullscreen are NOT tested. Single-player only, use at your own risk."
+    ],
+    "warnings_vi": [
+      "Chỉ hỗ trợ bản GOG v1.7.5 (spacegrunts.dat SHA-256 BF9FFDD2...074016). Trình cài từ chối mọi spacegrunts.dat khác, cấu trúc config.json lạ, và từ chối chạy khi game đang chạy. Bản Steam và các phiên bản khác chưa được thử.",
+      "Máu, đạn, thẻ khóa và vật phẩm đã gian lận được ghi vào save của lượt chơi khi game lưu (game xóa save lượt chơi khi nhân vật chết). Hãy sao lưu %APPDATA%\\spacegrunts và %APPDATA%\\spacegruntssavedgame trước nếu bạn quan tâm tiến độ.",
+      "Bản GOG không gửi gì lên mạng. Bản Steam của game này có thể mở thành tựu hoặc gửi điểm; gói này chỉ làm cho bản GOG.",
+      "GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả config.json về bản gốc và cả hai gói ngừng nạp. Hãy chạy lại Install.bat.",
+      "Bất tử trước quái và bẫy thật, F5 trước quái thật, dấu vật phẩm của F6 và toàn màn hình CHƯA được thử. Chỉ dùng chơi đơn, tự chịu rủi ro."
+    ],
+    "install": [
+      "Close the game, then download the ZIP and extract it anywhere (keep all files together).",
+      "Run Install.bat. It finds the game through the GOG registry key, or drag the game folder (the one with spacegrunts.exe) onto Install.bat. It checks spacegrunts.dat and refuses any build other than GOG v1.7.5.",
+      "Start the game as usual (GOG Galaxy shortcut or spacegrunts.exe), start a level and press F9 for the trainer menu. The keys work only while you play a level (not in menus, the pause menu or a pop-up).",
+      "Back up your save first (see the warnings)."
+    ],
+    "install_vi": [
+      "Đóng game, rồi tải tệp ZIP và giải nén ở bất kỳ đâu (giữ các tệp cùng nhau).",
+      "Chạy Install.bat. Nó tìm thư mục game qua khóa registry của GOG, hoặc bạn kéo thả thư mục game (thư mục có spacegrunts.exe) lên Install.bat. Nó kiểm tra spacegrunts.dat và từ chối mọi bản khác GOG v1.7.5.",
+      "Mở game như bình thường (shortcut GOG Galaxy hoặc spacegrunts.exe), vào một màn chơi rồi nhấn F9 để mở menu trainer. Các phím chỉ có tác dụng khi bạn đang chơi trong màn (không phải menu, menu tạm dừng hay hộp thông báo).",
+      "Hãy sao lưu save trước (xem phần cảnh báo)."
+    ],
+    "uninstall": "Close the game and run Uninstall.bat. It removes only the trainer (SpaceGruntsTrainer.jar, the SpaceGruntsTrainer folder and its entry in config.json) and leaves the Vietnamese pack as it is. Saves are never touched, so cheated values already written to your save stay in the save.",
+    "uninstall_vi": "Đóng game rồi chạy Uninstall.bat. Nó chỉ gỡ trainer (SpaceGruntsTrainer.jar, thư mục SpaceGruntsTrainer và mục của nó trong config.json) và giữ nguyên gói Việt hóa. Save không bao giờ bị đụng tới, nên các giá trị đã gian lận ghi vào save vẫn nằm trong save.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SpaceGrunts-Vietnamese-v1.zip",
+      "summary": "Vietnamese text for Space Grunts v1.7.5 (GOG build, game id 1538951699). There is no language menu: once the pack is installed, the game shows Vietnamese, and F11 switches between Vietnamese and English at any time (the choice is kept for the next start). The pack is one file, SpaceGruntsVI.jar, put at the front of classPath in config.json; spacegrunts.exe, spacegrunts.dat and jre\\ are not changed and mainClass is left alone. The game's pixel font has no accented letters, so the pack adds 67 Vietnamese capitals (A, E, I, O, U, Y with all marks, and Đ) made by script from the game's own glyphs. The game draws capitals only. Translation table: about 530 strings and 28 rules for texts the game builds (counters, \"killed by ...\", level names), about 2,340 English words; a missing string shows in English. Seen in the game: the title prompt, main menu, new game / daily menu, options, keyboard setup, character select (names, descriptions, skill labels), the intro dialogue, the first tutorial box, the empty inventory, the level map screen, the pause menu, the stats and data menu, the stored datacards list, the empty moonbase log, and F11 to English and back (in menus and in a level). In the real folder with the trainer installed, the Vietnamese menu, the trainer F9 menu and F11 were all seen in one game. NOT seen: monster datacard pages, moonbase log entries, the weapon and skill upgrade pages, survivor trade, the CPU screen, item pickup pop-ups, the death screen, leaderboards, the statistics page, daily-run screens, touch and gamepad hints (translated and checked by script only). Text inside pictures (the logo, HUD labels such as \"2 HIT\", level art) and the trainer menu stay English. Lines with marks are 1 pixel taller. Works together with the trainer in either install order (sandbox test, 0 failures, also with the real trainer installer). GOG build v1.7.5 only (spacegrunts.dat SHA-256 BF9FFDD2...074016). A GOG Galaxy repair or update restores config.json: run Install.bat again. Uninstall.bat was tested in the sandbox, not on the real folder. Machine-assisted translation, not read by a native speaker.",
+      "summary_vi": "Chữ tiếng Việt cho Space Grunts v1.7.5 (bản GOG, game id 1538951699). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, SpaceGruntsVI.jar, đặt ở đầu classPath trong config.json; spacegrunts.exe, spacegrunts.dat và jre\\ không bị sửa và mainClass giữ nguyên. Phông pixel của game không có chữ có dấu, nên gói thêm 67 chữ hoa tiếng Việt (A, E, I, O, U, Y đủ dấu và Đ) được tạo bằng script từ chính các ký tự của game. Game chỉ vẽ chữ hoa. Bảng dịch: khoảng 530 chuỗi và 28 quy tắc cho chữ game tự ghép (số đếm, \"bị ... giết\", tên màn), khoảng 2.340 từ tiếng Anh; chuỗi nào thiếu thì hiện tiếng Anh. Đã thấy trong game: dòng nhắc ở màn hình chính, menu chính, menu game mới / hằng ngày, tùy chọn, cài phím, chọn nhân vật (tên, mô tả, nhãn kỹ năng), hội thoại mở đầu, khung hướng dẫn đầu tiên, kho đồ trống, màn bản đồ, menu tạm dừng, menu thống kê và dữ liệu, danh sách thẻ dữ liệu đã lưu, nhật ký căn cứ trống, và F11 sang tiếng Anh rồi về lại (trong menu và trong màn chơi). Trong thư mục game thật có cài trainer, menu tiếng Việt, menu F9 của trainer và F11 đều hiện trong cùng một game. CHƯA thấy: trang thẻ dữ liệu quái vật, mục nhật ký căn cứ, trang nâng cấp vũ khí và kỹ năng, trao đổi với người sống sót, màn CPU, thông báo nhặt vật phẩm, màn chết, bảng xếp hạng, trang thống kê, màn chơi hằng ngày, gợi ý cảm ứng và tay cầm (đã dịch và chỉ kiểm tra bằng script). Chữ nằm trong hình (logo, nhãn như \"2 HIT\", hình màn chơi) và menu trainer vẫn là tiếng Anh. Dòng có dấu cao hơn 1 pixel. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi, cả với trình cài trainer thật). Chỉ bản GOG v1.7.5 (spacegrunts.dat SHA-256 BF9FFDD2...074016). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả config.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+    }
   }
 ]

@@ -1,0 +1,23 @@
+Space Grunts Vietnamese pack v1 - font and asset licence notes
+=============================================================
+
+1. No third-party font is used or shipped.
+   The Vietnamese capital letters (67 glyphs: A E I O U Y with all marks, plus D with stroke) are made by
+   the script source\tools\build_font.py from the game's own bitmap font (uipcfont.png, copied out of
+   spacegrunts.dat at build time). The tone marks, hat, breve, horn and stroke are a few pixels drawn by
+   the script. No outside artwork or font file was copied.
+
+2. SpaceGruntsVI.jar contains
+   - com/orangepixel/utils/GUI.class      a modified copy of the game's text renderer
+     (source\GUI.java, derived from the CFR decompile of spacegrunts.dat, with the Vietnamese changes added)
+   - com/orangepixel/utils/ViText.class   translation lookup and F11 switch (original code)
+   - uipcfont.png                         the game's font sheet + the generated Vietnamese glyphs
+   - strings_vi.tsv                       the Vietnamese translation text (original work)
+
+3. The game, its code, its art and its font sheet belong to Orangepixel (Pascal Bestebroer).
+   This pack contains a derived copy of the font sheet and of one class. It is a fan translation for
+   people who own the game. It does not contain the game's other files, music, sound or levels.
+   spacegrunts.dat, spacegrunts.exe and the jre folder are never modified by the installer.
+
+4. The pack's own code and the translation text are released under the same terms as the rest of
+   the Drake-Trainer repository (see its LICENSE). The game's rights are not changed by this.

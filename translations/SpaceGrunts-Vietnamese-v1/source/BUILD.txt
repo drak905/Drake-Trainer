@@ -1,0 +1,4 @@
+Build (JDK 8+): extract uipcfont.png from spacegrunts.dat (a zip) -> python tools/build_font.py uipcfont_orig.png uipcfont.png;
+javac --release 8 -encoding UTF-8 -cp spacegrunts.dat -d classes GUI.java ViText.java; python tools/make_jar.py strings_vi.tsv SpaceGruntsVI.jar
+(make_jar.py expects build/classes and build/uipcfont.png next to the vi folder; adjust the paths.)
+GUI.java is the CFR decompile of com.orangepixel.utils.GUI from spacegrunts.dat v1.7.5 with the Vietnamese changes.

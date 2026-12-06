@@ -1,0 +1,26 @@
+{
+  "name": "Space Grunts Vietnamese pack",
+  "version": "1",
+  "built": "2026-12-06T07:17:59",
+  "game": "Space Grunts v1.7.5 (GOG 1538951699)",
+  "game_dat_sha256": "BF9FFDD25DD9EA58F29247BF7A48C0BE6CCEC513344C9623EB6CE2C506074016",
+  "launcher_change": "config.json: \"SpaceGruntsVI.jar\" inserted at the FRONT of classPath (mainClass untouched)",
+  "files": {
+    "FONT_LICENSE_NOTES.txt": "1e50085bcc652c191bcb801430043caa93f9c2949bdb517be41536764882ed9e",
+    "Install.bat": "a6fdc8197afbbc1e6f826cf0006ad89e01570e8920435c1b35391bd7be36a739",
+    "README.md": "0c0cac76e3cee16f53bcf305ec4502baeb95fe9fc65ca665e89e53d7eb01bdfe",
+    "Uninstall.bat": "f4bcb2e9c4d71237f6d1dce3d208bf449eb5226d42b30c17a192a2fa83bebf30",
+    "config-merge.ps1": "292ab6448757aa106971d937a33aba513e81cf908fae95ffdb0b3b6ad0e56c3c",
+    "install.ps1": "3500eeb5b2ae902d27f20fd07813e68ee74559ff66cc06c613dcc7e0a67f17d9",
+    "payload/SpaceGruntsVI.jar": "b78022465e2d56ac6956301e4916c87391b82bafb7171e4e7389ffb1ca689c40",
+    "source/BUILD.txt": "4142cdd2f19100ef814d54176e183b2fdb32364ee66cbfb0ee5deea60041df60",
+    "source/GUI.java": "582322bfc1263905de6f882ca867dc6ce24a866b5515579a69ba40d789bb20dc",
+    "source/ViText.java": "04b2f3cb716e448cf839de16d585498dab1c4d5d96434e2c7ab932b10a8a34c6",
+    "source/strings_vi.tsv": "6a79c3d3d6438054628f522733cf22a969d841685c9bd0e468413da134df5712",
+    "source/tools/build_font.py": "782f54872a45fa0b573a0b9f9aee35d3ea41ce6d863e8a84a14d305d331cfd36",
+    "source/tools/fit_check.py": "1b1db912672e02bdbea67d11f9dbe4c5519201959b9f480bc7eee381f2c7ca0a",
+    "source/tools/make_jar.py": "88b3543620634117c2f555d7a2ade945f49a0f6bf2cc3451c8b67616d2547031",
+    "source/tools/merge_tsv.py": "42089707d5548056cad3608fc4ffbf8e8624040a2163a67369b781af5975ae88",
+    "uninstall.ps1": "8d58a9fbc4fade4d9df108b65ffd260b61c9f74f2d1c0f6b24675912919fdcc0"
+  }
+}
