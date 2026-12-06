@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 44 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 45 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">44</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">45</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">29</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">30</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -96,6 +96,7 @@
       tr_spacegrunts: 'Chữ tiếng Việt cho Space Grunts v1.7.5 (bản GOG, game id 1538951699). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, SpaceGruntsVI.jar, đặt ở đầu classPath trong config.json; spacegrunts.exe, spacegrunts.dat và jre\ không bị sửa và mainClass giữ nguyên. Phông pixel của game không có chữ có dấu, nên gói thêm 67 chữ hoa tiếng Việt (A, E, I, O, U, Y đủ dấu và Đ) được tạo bằng script từ chính các ký tự của game. Game chỉ vẽ chữ hoa. Bảng dịch: khoảng 530 chuỗi và 28 quy tắc cho chữ game tự ghép (số đếm, "bị ... giết", tên màn), khoảng 2.340 từ tiếng Anh; chuỗi nào thiếu thì hiện tiếng Anh. Đã thấy trong game: dòng nhắc ở màn hình chính, menu chính, menu game mới / hằng ngày, tùy chọn, cài phím, chọn nhân vật (tên, mô tả, nhãn kỹ năng), hội thoại mở đầu, khung hướng dẫn đầu tiên, kho đồ trống, màn bản đồ, menu tạm dừng, menu thống kê và dữ liệu, danh sách thẻ dữ liệu đã lưu, nhật ký căn cứ trống, và F11 sang tiếng Anh rồi về lại (trong menu và trong màn chơi). Trong thư mục game thật có cài trainer, menu tiếng Việt, menu F9 của trainer và F11 đều hiện trong cùng một game. CHƯA thấy: trang thẻ dữ liệu quái vật, mục nhật ký căn cứ, trang nâng cấp vũ khí và kỹ năng, trao đổi với người sống sót, màn CPU, thông báo nhặt vật phẩm, màn chết, bảng xếp hạng, trang thống kê, màn chơi hằng ngày, gợi ý cảm ứng và tay cầm (đã dịch và chỉ kiểm tra bằng script). Chữ nằm trong hình (logo, nhãn như "2 HIT", hình màn chơi) và menu trainer vẫn là tiếng Anh. Dòng có dấu cao hơn 1 pixel. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi, cả với trình cài trainer thật). Chỉ bản GOG v1.7.5 (spacegrunts.dat SHA-256 BF9FFDD2...074016). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả config.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tr_spacegrunts2: 'Chữ tiếng Việt cho Space Grunts II v2.0.1b (bản GOG, game id 1682258648). Game không có menu ngôn ngữ: cài gói xong là game hiện tiếng Việt, và F11 chuyển qua lại giữa tiếng Việt và tiếng Anh bất cứ lúc nào (lựa chọn được nhớ cho lần mở sau). Gói chỉ có một tệp, SpaceGrunts2VI.jar, đặt ở đầu classPath trong config.json; spacegrunts2.exe, spacegrunts2.dat và thư mục jre không bị sửa và mainClass giữ nguyên. Game vẽ chữ bằng phông TrueType không có chữ tiếng Việt, nên gói thay bốn tệp phông bằng Tiny5, một phông pixel (SIL Open Font License 1.1, Gissio) đã cắt đúng cỡ điểm ảnh; tệp giấy phép được giữ trong gói. Cả 444 mục chữ của game đều được dịch (399 mục có chữ, 45 mục trống trong bản gốc), cùng 199 câu viết sẵn trong mã và 9 quy tắc / 42 đoạn cho chữ game tự ghép (số đếm, dòng sát thương, thời gian chơi). Tên nhân vật và quái vật giữ tiếng Anh. Đã thấy trong game (bản sao thử, 1920x1080): hộp tin tức của game, màn hình chờ và menu chính, menu Chơi, chọn nhân vật, màn tùy chỉnh, các khung hướng dẫn đầu, giao diện trong màn và kho đồ trống, menu tạm dừng với danh sách thẻ và mô tả thẻ, một trận đấu thẻ, thống kê, menu và trang bộ bài của bách khoa, tùy chọn, trang đồ họa, cài đặt phím, trang đầu phần giới thiệu tác giả, và F11 sang tiếng Anh rồi về lại ở menu chính. Trong thư mục game thật có cài trainer, menu chính tiếng Việt, menu F9 của trainer và F11 đều hiện trong cùng một game. CHƯA thấy: màn game over và chết, bảng xếp hạng, ván hằng ngày, trang Nghiên cứu quái vật và Thực thể của bách khoa, trang âm thanh, cài đặt tay cầm và cảm ứng, các trang còn lại của phần giới thiệu, màn Steam / trực tuyến, các hướng dẫn và chương về sau, và F11 ngay trong màn chơi. Chữ nằm trong hình (logo, "Lvl" trên thẻ nhân vật, hình thẻ) và menu trainer vẫn là tiếng Anh. Chữ thẻ 5 px đọc được ở 1080p và nhỏ ở 720p. Dùng chung được với trainer theo thứ tự cài nào cũng được (thử trong sandbox, 0 lỗi, cả với trình cài trainer thật). Chỉ bản GOG v2.0.1b (spacegrunts2.dat SHA-256 0E32B249...DCCB27). GOG Galaxy sửa chữa hoặc cập nhật game sẽ trả config.json về bản gốc: hãy chạy lại Install.bat. Uninstall.bat đã thử trong sandbox, chưa thử trên thư mục game thật. Game tự hiện hộp đăng ký bản tin khi thoát; gói không đụng tới. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tr_nadia: 'Chữ tiếng Việt cho Treasure of Nadia (bản GOG, versionId 25067903; game người lớn 18+). Một plugin (DrakeVI.js) cùng một bảng chữ thay chữ Anh bằng chữ Việt khi đang chơi. Không sửa file dữ liệu nào của game, nên file save không đổi. Phông GameFont được trỏ sang mplus-1m-regular.ttf, đã có sẵn trong game và đủ dấu tiếng Việt (gamefont.css gốc được giữ thành .orig). Gói dịch menu, tùy chọn, thuật ngữ hệ thống, tên vật phẩm, địa điểm, gợi ý, lựa chọn trả lời và hộp thoại: 8,025 từ Anh trong 1,332 dòng. Lời thoại cốt truyện vẫn là tiếng Anh trong gói này, cũng như chữ trong ảnh, giọng nói, video, tên nhân vật và vài tên mục menu và cửa hàng; dòng nào chưa có bản dịch sẽ hiện tiếng Anh. Đã thấy trên màn hình trong thư mục game thật (tiếng Việt): menu đầu (game mới, tiếp tục, tùy chọn, ủng hộ, credits), màn Tùy chọn đủ các dòng và ON/OFF, và câu hỏi đầu tiên với lựa chọn Có/Không. Các lần xem này làm với bản dựng trước khi vài dòng menu được bỏ khỏi bảng công khai. CHƯA thấy: điện thoại, gợi ý, màn vật phẩm, cửa hàng, chế tạo, bản đồ, credits, lưu và tải game, thư và nhật ký đổi phông (plugin đổi sang phông game), và dòng rất dài (hộp thoại phải mở trang thứ hai). Cài trước hay sau trainer đều được (kiểm tra trình cài trong sandbox: 32 trên 32, cũng chạy trên gói công khai cuối cùng). Uninstall.bat trả plugins.js và gamefont.css về y như cũ. GOG Galaxy sửa chữa sẽ khôi phục chúng: hãy chạy lại Install.bat. Bản dịch có máy hỗ trợ, chưa có người đọc soát.',
+      tr_smurfs2: 'Chữ tiếng Việt cho The Smurfs 2 - The Prisoner of the Green Stone (bản GOG 1.03.01, Unreal Engine 4.27). Gói là một file pak bổ sung (pakchunk99-WindowsNoEditor_P.pak, 287 KB, không cần UE4SS) dịch đủ 2.764 dòng (2.397 chuỗi duy nhất) trong Game.locres (khe en) kèm font Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph dạng .ufont thô UE 4.27) hiển thị đầy đủ dấu thanh không lỗi ô vuông. Không sửa file .exe hay .pak gốc, không đụng tới file save. Giữ Options > Ngôn Ngữ ở Mặc Định (hoặc Tiếng Việt). Đã xem trực tiếp trong game thật cùng Trainer: màn hình chờ (Nhấn Space để Xì Trum!), menu chính (Chơi Mới, Tải, Đội Ngũ Thực Hiện, Thoát), chọn ô lưu, cài đặt & Ngôn ngữ (Trợ Năng, Điều Khiển, Hình Ảnh, Mặc Định, Đặt lại), màn hình tải Trái Tim Khu Rừng và hội thoại/nhiệm vụ trong L_01_Forest_Master. Vài nhãn cứng nằm ngoài Game.locres như "Options" và "Return" giữ nguyên tiếng Anh; cửa hàng nâng cấp, bách khoa và các chương sau chỉ kiểm tra bằng script check_chunk (0 lỗi), chưa mở từng màn. Bản dịch có máy hỗ trợ, chưa có người đọc soát. Dùng chung với Trainer theo thứ tự cài nào cũng được.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -5805,6 +5806,145 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Nadia-Vietnamese-v1.zip",
           "summary": "Vietnamese text for Treasure of Nadia (GOG build, versionId 25067903; 18+ adult game). A plugin (DrakeVI.js) and a text table swap English text for Vietnamese while the game runs. No game data file is edited, so saves are not changed. The game font GameFont is pointed to mplus-1m-regular.ttf, which already ships with the game and has all Vietnamese letters (the original gamefont.css is kept as .orig). Covers menus, options, system terms, item names, places, hints, answer choices and message boxes: 8,025 English words in 1,332 lines. Story talk stays English in this pack, and so do text inside pictures, voices, videos, character names and a few menu and shop titles; a line with no translation shows in English. Seen in the real game folder (Vietnamese on screen): the title menu (new game, continue, options, supporter, credits), the options screen with every row and ON/OFF, and the first question with Yes/No choices. These screen checks were made with the build before a few menu lines were left out of the public table. NOT seen: phone, hints, item screens, shops, crafting, the map screen, the credits, saving and loading, letters and diaries that switch fonts (the plugin swaps them to the game font), and very long lines (the box should open a second page). Installs on top of the trainer or under it, in either order (sandbox installer checks: 32 of 32, also run on the final public pack). Uninstall.bat puts plugins.js and gamefont.css back byte for byte. A GOG Galaxy repair restores them: run Install.bat again. Machine-assisted translation, not proofread by a person.",
           "summary_vi": "Chữ tiếng Việt cho Treasure of Nadia (bản GOG, versionId 25067903; game người lớn 18+). Một plugin (DrakeVI.js) cùng một bảng chữ thay chữ Anh bằng chữ Việt khi đang chơi. Không sửa file dữ liệu nào của game, nên file save không đổi. Phông GameFont được trỏ sang mplus-1m-regular.ttf, đã có sẵn trong game và đủ dấu tiếng Việt (gamefont.css gốc được giữ thành .orig). Gói dịch menu, tùy chọn, thuật ngữ hệ thống, tên vật phẩm, địa điểm, gợi ý, lựa chọn trả lời và hộp thoại: 8,025 từ Anh trong 1,332 dòng. Lời thoại cốt truyện vẫn là tiếng Anh trong gói này, cũng như chữ trong ảnh, giọng nói, video, tên nhân vật và vài tên mục menu và cửa hàng; dòng nào chưa có bản dịch sẽ hiện tiếng Anh. Đã thấy trên màn hình trong thư mục game thật (tiếng Việt): menu đầu (game mới, tiếp tục, tùy chọn, ủng hộ, credits), màn Tùy chọn đủ các dòng và ON/OFF, và câu hỏi đầu tiên với lựa chọn Có/Không. Các lần xem này làm với bản dựng trước khi vài dòng menu được bỏ khỏi bảng công khai. CHƯA thấy: điện thoại, gợi ý, màn vật phẩm, cửa hàng, chế tạo, bản đồ, credits, lưu và tải game, thư và nhật ký đổi phông (plugin đổi sang phông game), và dòng rất dài (hộp thoại phải mở trang thứ hai). Cài trước hay sau trainer đều được (kiểm tra trình cài trong sandbox: 32 trên 32, cũng chạy trên gói công khai cuối cùng). Uninstall.bat trả plugins.js và gamefont.css về y như cũ. GOG Galaxy sửa chữa sẽ khôi phục chúng: hãy chạy lại Install.bat. Bản dịch có máy hỗ trợ, chưa có người đọc soát."
+        }
+      },
+      {
+        "id": "the-smurfs-2-green-stone",
+        "title": "The Smurfs 2 - The Prisoner of the Green Stone",
+        "version": "v1.0.0",
+        "engine": "Unreal Engine 4.27",
+        "injection": "UE4SS v4.0.0 Lua Mod (dwmapi.dll)",
+        "thumbnail": "assets/thumbnails/the-smurfs-2.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Smurfs2-Trainer-v1.zip",
+        "repoFolder": "trainers/45.The-Smurfs-2-Green-Stone",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Adventure",
+          "Platformer",
+          "Action-Adventure",
+          "Unreal Engine",
+          "UE4SS",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable UE4SS (v4.0.0) Lua in-game trainer for The Smurfs 2 - The Prisoner of the Green Stone (GOG build 1.03.01, gameId 1906012961, buildId 56997659418857909, Unreal Engine 4.27 x64). Deploys via dwmapi.dll + ue4ss\\Mods\\SM2_Trainer\\Scripts\\*.lua with zero modifications to SM2.exe, SM2-Win64-Shipping.exe, or game .pak files, and includes a draggable mid-right UMG overlay panel toggled with F11 / Insert. Supports God Mode, Add Crystals / Flora Moula, Unlimited Resources floor, Unlimited Jump & Air Dash, 1.5x/2x/3x Move Speed, 3D-to-2D World Item ESP with cluster de-overlap, One-Hit Kill, No Weapon Overheat & Max Signature, Full Heal, and Kill Nearby Enemies. Coexists with the standalone Vietnamese override pak in either install order (verified in automated sandbox round-trip tests and together in-game).",
+        "description_vi": "Trainer Lua dùng UE4SS (v4.0.0) chạy ngay trong game cho The Smurfs 2 - The Prisoner of the Green Stone (bản GOG 1.03.01, gameId 1906012961, buildId 56997659418857909, Unreal Engine 4.27 x64). Nạp qua dwmapi.dll + ue4ss\\Mods\\SM2_Trainer\\Scripts\\*.lua, hoàn toàn không sửa SM2.exe, SM2-Win64-Shipping.exe hay file .pak gốc, kèm bảng điều khiển UMG kéo thả ở cạnh phải màn hình (bật/tắt bằng F11 / Insert). Hỗ trợ Bất tử, Cộng Pha Lê / Flora Moula, Giữ tài nguyên không cạn, Nhảy & Lướt trên không vô hạn, Tốc độ di chuyển 1.5x/2x/3x, Đánh dấu vật phẩm 3D ESP, Đánh 1 phát chết, Không quá nhiệt & Đầy kỹ năng Signature, Hồi đầy máu và Diệt quái xung quanh. Dùng chung ổn định với gói Việt hóa độc lập theo bất kỳ thứ tự cài đặt nào.",
+        "features": [
+          "God Mode (F1): Damage hooks + SetIsInvulnerable & cheat flag",
+          "Add Crystals (F2): +10,000 Green Crystals & +50 Flora Moula",
+          "Unlimited Crystals & Flora (F3): keeps minimum 99,999 / 999",
+          "Unlimited Jump & Air Dash (F4): 99 jumps + instant dash reset",
+          "Move Speed cycle (F5): 2.0x -> 3.0x -> 1.5x -> 1.0x OFF",
+          "Show All Items on Map ESP (F6): 24 nearest crystals, stones & portals",
+          "One-Hit Kill Enemies (F7): scales non-player hits to 999,999",
+          "No Overheat & Max Signature (F8): zero MixoSpark heat + full charge",
+          "Full Heal & Cool (F9): instant 100% HP, cool weapon & full charge",
+          "Kill Nearby Enemies (F10): 35m AoE damage burst",
+          "In-Game Panel Toggle (F11 / Insert): show / hide overlay"
+        ],
+        "features_vi": [
+          "Bất tử (F1): chặn sát thương và bật cờ bất tử của SM2HealthComponent",
+          "Cộng Pha Lê (F2): +10.000 Pha Lê Xanh & +50 Flora Moula mỗi lần bấm",
+          "Pha Lê & Flora vô hạn (F3): tự giữ tối thiểu 99.999 / 999",
+          "Nhảy & Lướt vô hạn (F4): 99 lần nhảy + xóa hồi chiêu lướt",
+          "Tốc độ di chuyển (F5): chuyển vòng 2.0x -> 3.0x -> 1.5x -> 1.0x (Tắt)",
+          "Hiện vật phẩm trên bản đồ ESP (F6): đánh dấu pha lê, đá xanh & cổng quanh bạn",
+          "Đánh 1 phát chết (F7): tăng sát thương lên quái thành 999.999",
+          "Không quá nhiệt & Đầy Signature (F8): làm mát súng và nạp đầy chiêu",
+          "Hồi đầy máu & Làm mát (F9): hồi 100% HP và làm mát ngay lập tức",
+          "Diệt quái xung quanh (F10): sát thương phạm vi 35m quanh người chơi",
+          "Menu trong game (F11 / Insert): ẩn / hiện bảng điều khiển"
+        ],
+        "hotkeys": [
+          {
+            "key": "F1",
+            "effect": "God Mode (toggle): blocks incoming damage hooks and enables invulnerability. Verified live: ApplyDamage(25.0) kept HP 80/80 (blocked count 0->1); turning OFF let HP drop to 55.",
+            "effect_vi": "Bất tử (bật/tắt): chặn các hook sát thương và bật trạng thái bất tử. Đã kiểm chứng: ApplyDamage(25.0) giữ nguyên máu 80/80 (số lần chặn 0->1); tắt đi máu tụt xuống 55."
+          },
+          {
+            "key": "F2",
+            "effect": "Add Crystals (press): adds +10,000 Green Crystals (SoftCurrency) and +50 Flora Moula (HardCurrency). Verified live in L_01_Forest_Master: 999,999 -> 1,009,999 / 1,000,049 on HUD.",
+            "effect_vi": "Cộng Pha Lê (bấm): thêm +10.000 Pha Lê Xanh và +50 Flora Moula. Đã thấy tăng trực tiếp trong màn L_01_Forest_Master: 999.999 -> 1.009.999 / 1.000.049."
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Crystals & Flora (toggle): tops up currencies when below 99,999 / 999 without reducing higher values.",
+            "effect_vi": "Pha Lê & Flora vô hạn (bật/tắt): tự bù nếu thấp hơn 99.999 / 999 và không trừ nếu đang cao hơn."
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Jump & Air Dash (toggle): sets JumpComponent MaxJumps/RemainingJumps to 99 and clears DashComponent cooldown. Verified live: DecreaseRemainingJumps kept 99 jumps; OFF restored MaxJumps=2.",
+            "effect_vi": "Nhảy & Lướt vô hạn (bật/tắt): đặt số lần nhảy tối đa 99 và xóa hồi chiêu lướt. Đã kiểm chứng hook giữ 99 nhảy; tắt đi trả về MaxJumps=2."
+          },
+          {
+            "key": "F5",
+            "effect": "Move Speed cycle (press): cycles 2.0x -> 3.0x -> 1.5x -> OFF via MaxWalkSpeed & RefreshTotalMoveSpeed hook. Verified live: 545 -> 1090 -> 1635 -> 817.5 -> 545.",
+            "effect_vi": "Tốc độ chạy (bấm): xoay vòng 2.0x -> 3.0x -> 1.5x -> Tắt qua MaxWalkSpeed và hook RefreshTotalMoveSpeed. Đã kiểm chứng: 545 -> 1090 -> 1635 -> 817.5 -> 545."
+          },
+          {
+            "key": "F6",
+            "effect": "World Item ESP (toggle): projects up to 24 nearest crystals, Green Stones, Big Crystals, Flora spots, hearts and portals onto screen with cluster de-overlap (611-626 candidates found in L_01_Forest_Master).",
+            "effect_vi": "Hiện vật phẩm ESP (bật/tắt): chiếu lên màn hình 24 pha lê, đá xanh, Big Crystal, Flora và cổng gần nhất kèm lọc chồng nhãn (tìm thấy 611-626 điểm trong L_01_Forest_Master)."
+          },
+          {
+            "key": "F7",
+            "effect": "One-Hit Kill Enemies (toggle): hook sets non-player vulnerable ApplyDamage to 999,999. Hook registered=true; live enemy HP reduction not tested against a spawned enemy.",
+            "effect_vi": "Đánh 1 phát chết (bật/tắt): nâng sát thương ApplyDamage lên quái thành 999.999. Hook đã nạp thành công; chưa thử trực tiếp trên quái đang sống trong giao chiến."
+          },
+          {
+            "key": "F8",
+            "effect": "No Overheat & Max Signature (toggle): resets MixoSpark overheat via ForceOverheatValue(0.0, false) and keeps Signature ability ready.",
+            "effect_vi": "Không quá nhiệt & Đầy Signature (bật/tắt): đặt lại quá nhiệt súng MixoSpark và luôn sẵn sàng kỹ năng Signature."
+          },
+          {
+            "key": "F9",
+            "effect": "Full Heal & Cool (press): refills HP to 100%, clears overheat, and charges Signature. Verified live: healed 55 -> 80 HP.",
+            "effect_vi": "Hồi đầy máu & Làm mát (bấm): hồi 100% HP, làm mát súng và nạp đầy Signature. Đã kiểm chứng: hồi từ 55 về 80 HP."
+          },
+          {
+            "key": "F10",
+            "effect": "Kill Nearby Enemies (press): deals 999,999 damage to SM2EnemyBase actors within 3,500 uu (35m). Not tested on a live enemy encounter.",
+            "effect_vi": "Diệt quái xung quanh (bấm): gây 999.999 sát thương trong bán kính 35m. Chưa thử trực tiếp trong trận đánh có quái."
+          },
+          {
+            "key": "F11 / Insert",
+            "effect": "Show / Hide Trainer Panel (also supports mouse click/drag when cursor is visible in menus).",
+            "effect_vi": "Ẩn / Hiện bảng Trainer (cũng hỗ trợ nhấn chuột và kéo thả tiêu đề khi đang mở menu có con trỏ)."
+          }
+        ],
+        "store": "GOG",
+        "gameBuild": "GOG v1.03.01 (gameId 1906012961, buildId 56997659418857909, UE 4.27.2), SM2-Win64-Shipping.exe SHA-256 4ED48419...3D49C0, UE4SS 4.0.0",
+        "gameBuild_vi": "Bản GOG 1.03.01 (gameId 1906012961, buildId 56997659418857909, UE 4.27.2), SM2-Win64-Shipping.exe SHA-256 4ED48419...3D49C0, UE4SS 4.0.0",
+        "tested": "Verified live alongside the Vietnamese pack in GOG build 1.03.01 windowed (1280x720) with PrintWindow captures and runtime instrumentation in /Game/SM2/Maps/01_Forest/L_01_Forest_Master: all 6 native hooks registered, F1 God Mode blocked injected ApplyDamage(25.0), F9 Full Heal restored 55->80 HP, F2 added +10,000/+50 crystals visibly on HUD, F4 Jump hook preserved 99 jumps and restored 2 when OFF, F5 Speed scaled 545->1090->1635->817.5->545, F6 ESP projected up to 24 de-overlapped markers out of 626 candidates, F8 verified ShootComponent & Signature readiness, and F11 toggled the HUD. Because the automated verification desktop was locked against Win32 SendInput, actions were triggered via the temporary dev instrumentation bridge rather than physical F-key presses. Untested live: F7 OHK and F10 Kill Nearby against spawned SM2EnemyBase enemies (L_01_Forest_Master spawn had 0 active enemies), F3 currency floor below 99,999, and GOG Galaxy overlay launch. Sandbox installer coexistence verified in both install/uninstall orders with 0 leftover files and unchanged vanilla hashes.",
+        "tested_vi": "Đã kiểm chứng chạy thật song song cùng gói Việt hóa trên bản GOG 1.03.01 chế độ cửa sổ (1280x720) kèm ảnh chụp PrintWindow và log trong màn /Game/SM2/Maps/01_Forest/L_01_Forest_Master: cả 6 native hook nạp thành công, F1 Bất tử chặn sát thương ApplyDamage(25.0), F9 hồi 55->80 HP, F2 cộng +10.000/+50 pha lê hiển thị trực tiếp trên HUD, F4 giữ 99 lượt nhảy và trả về 2 khi tắt, F5 tốc độ đổi đúng 545->1090->1635->817.5->545, F6 ESP chiếu 24 điểm gần nhất đã lọc chồng từ 626 ứng viên, F8 xác nhận ShootComponent & Signature, F11 ẩn/hiện bảng. Do máy kiểm thử bị khóa màn hình nên Win32 SendInput không vào được cửa sổ, các thao tác trong màn chơi được kích hoạt qua cầu lệnh thử nghiệm tạm thời thay cho phím F vật lý. Chưa kiểm chứng thực tế: F7/F10 hạ quái SM2EnemyBase đang sống (vị trí xuất phát của L_01_Forest_Master không có quái), F3 tự bù khi dưới 99.999, và chạy trực tiếp qua GOG Galaxy client. Đã kiểm thử cài/gỡ chung với gói Việt hóa trong sandbox theo cả hai thứ tự (0 file thừa, giữ nguyên mã băm bản gốc).",
+        "warnings": [
+          "Offline single-player only. Back up %LOCALAPPDATA%\\SM2\\Saved\\SaveGames before testing.",
+          "F2 (Add Crystals) and F3 (Unlimited Resources floor) write into active SM2PlayerState currency, which persists if the game saves afterwards.",
+          "Antivirus software may flag dwmapi.dll / UE4SS.dll heuristically."
+        ],
+        "warnings_vi": [
+          "Chỉ dùng chơi đơn ngoại tuyến. Hãy sao lưu %LOCALAPPDATA%\\SM2\\Saved\\SaveGames trước khi dùng.",
+          "F2 (Cộng Pha Lê) và F3 (Tiền vô hạn) thay đổi trực tiếp ví trong SM2PlayerState và sẽ được lưu lại nếu game lưu sau đó.",
+          "Một số trình diệt virus có thể cảnh báo nhầm dwmapi.dll / UE4SS.dll."
+        ],
+        "install": [
+          "Close The Smurfs 2 if it is running, download and unzip Smurfs2-Trainer-v1.zip anywhere.",
+          "Double-click Install.bat. It auto-detects GOG Registry (1906012961) and common GOG/Epic/Steam folders across all drives, or drag your game folder onto Install.bat.",
+          "Launch SM2.exe or via GOG Galaxy. Press F11 / Insert anytime to hide or show the mid-right menu."
+        ],
+        "install_vi": [
+          "Đóng game nếu đang mở, tải và giải nén Smurfs2-Trainer-v1.zip ở bất kỳ đâu.",
+          "Chạy đúp Install.bat (tự tìm bản GOG qua Registry 1906012961 và các thư mục game phổ biến, hoặc kéo thả thư mục game lên Install.bat).",
+          "Mở SM2.exe hoặc qua GOG Galaxy. Bấm F11 / Insert bất kỳ lúc nào để ẩn hoặc hiện bảng điều khiển cạnh phải."
+        ],
+        "uninstall": "Close the game and run Uninstall.bat. Removes SM2_Trainer cleanly and only removes the UE4SS loader if no other UE4SS mod remains installed. Vanilla game files and the Vietnamese pak are untouched.",
+        "uninstall_vi": "Đóng game và chạy Uninstall.bat. Gỡ sạch SM2_Trainer và chỉ xóa bộ nạp UE4SS nếu không còn mod UE4SS nào khác. File gốc của game và gói Việt hóa hoàn toàn nguyên vẹn.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Smurfs2-Vietnamese-v1.zip",
+          "summary": "Standalone Vietnamese override pak (pakchunk99-WindowsNoEditor_P.pak, 287 KB, zero UE4SS needed): translates all 2,764 entries (2,397 unique non-empty strings) in Game.locres (en slot, Langs/EN='Tiếng Việt') and bundles Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyphs, raw UE 4.27 .ufont) so every Vietnamese mark renders without boxes. Keep Options -> Ngôn Ngữ -> Mặc Định (Default). Verified live with screenshots on Title Screen, Main Menu, Save Slots, Settings/Language, Loading Card, and L_01_Forest_Master cutscene/quest UI; static Blueprint labels 'Options' and 'Return' stay English; upgrade shop/Codex/late chapters were verified by script parity check (0 errors) rather than opened screen-by-screen. Machine-assisted translation, not proofread by a human. Coexists cleanly with SM2_Trainer in any install order.",
+          "summary_vi": "Gói Việt hóa độc lập dạng override pak (pakchunk99-WindowsNoEditor_P.pak, 287 KB, không cần UE4SS): dịch đủ 2.764 dòng (2.397 chuỗi duy nhất) trong Game.locres (khe en, Langs/EN='Tiếng Việt') kèm font Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph dạng .ufont chuẩn UE 4.27) hiển thị tròn trịa mọi dấu tiếng Việt không lỗi ô vuông. Hãy giữ Options -> Ngôn Ngữ ở Mặc Định. Đã chụp kiểm chứng trực tiếp trên Màn hình chờ, Menu chính, Ô lưu, Tùy chọn/Ngôn ngữ, Màn hình tải và hội thoại/nhiệm vụ trong L_01_Forest_Master; vài nhãn Blueprint cứng như 'Options' và 'Return' giữ nguyên tiếng Anh; cửa hàng nâng cấp, bách khoa và các chương sau mới kiểm bằng script (0 lỗi), chưa mở từng màn. Bản dịch có máy hỗ trợ, chưa có người đọc soát. Dùng chung ổn định với Trainer theo bất kỳ thứ tự cài đặt nào."
         }
       }
     ]/* FALLBACK-DATA-END */;

@@ -1,0 +1,1268 @@
+[
+  {
+    "id": 0,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_5_L1_ZOZ",
+    "en": "Aaaaaaaah! Take that!"
+  },
+  {
+    "id": 1,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_6_L4_ZOZ",
+    "en": "Aaaaah! You’re finished!"
+  },
+  {
+    "id": 2,
+    "ns": "Barks",
+    "key": "GAM_PLAYERHIT_4_L1_BET",
+    "en": "Aaaargh!"
+  },
+  {
+    "id": 3,
+    "ns": "Barks",
+    "key": "GAM_ENDOVERHEAT_1_L1_BET",
+    "en": "Ah, the SmurfoMix has cooled down!"
+  },
+  {
+    "id": 4,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_6_L3_ZOZ",
+    "en": "Admire my determination!"
+  },
+  {
+    "id": 5,
+    "ns": "Barks",
+    "key": "GAM_TEACHFLORA_3_L1_TEM",
+    "en": "Oh, a new substance to collect!"
+  },
+  {
+    "id": 6,
+    "ns": "Barks",
+    "key": "GAM_PELLE_1_L1_TEM",
+    "en": "Oh! Okay, it was only a shovel!"
+  },
+  {
+    "id": 7,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_2_L1_BRIC",
+    "en": "Oh, it must be that way."
+  },
+  {
+    "id": 8,
+    "ns": "Barks",
+    "key": "GAM_REACTMOUNTAIN_5_L1_BET",
+    "en": "Avalanche alert!"
+  },
+  {
+    "id": 9,
+    "ns": "Barks",
+    "key": "GAM_ARENA_5_L1_BET",
+    "en": "Come on, hang on!"
+  },
+  {
+    "id": 10,
+    "ns": "Barks",
+    "key": "GAM_STAYONSprint_2_L1_BET",
+    "en": "Come on!"
+  },
+  {
+    "id": 11,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_2_L1_TEM",
+    "en": "Time for a clean sweep!"
+  },
+  {
+    "id": 12,
+    "ns": "Barks",
+    "key": "GAM_AFK_2_L1_BRIC",
+    "en": "Quick, I need to stretch my legs"
+  },
+  {
+    "id": 13,
+    "ns": "Barks",
+    "key": "GAM_AFK_1_L1_LUN",
+    "en": "Come on, wake up!"
+  },
+  {
+    "id": 14,
+    "ns": "Barks",
+    "key": "GAM_CONTINUEQUEST_1_L1_GAR",
+    "en": "It’s time to get back to it!"
+  },
+  {
+    "id": 15,
+    "ns": "Barks",
+    "key": "GAM_AFK_1_L1_BET",
+    "en": "Hello, is anyone there?"
+  },
+  {
+    "id": 16,
+    "ns": "Barks",
+    "key": "GAM_IDLE_3_L1_GAR",
+    "en": "Hello?! We have a creature to deal with"
+  },
+  {
+    "id": 17,
+    "ns": "Barks",
+    "key": "GAM_HONEY_2_L1_BET",
+    "en": "So, can we move yet?"
+  },
+  {
+    "id": 18,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_1_L1_TEM",
+    "en": "Improve your SmurfoMix if you don’t want things to go wrong."
+  },
+  {
+    "id": 19,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_2_L1_GAR",
+    "en": "Improve your SmurfoMix. That’s my last piece of advice for you."
+  },
+  {
+    "id": 20,
+    "ns": "Barks",
+    "key": "GAM_PLAYERHIT_5_L1_BET",
+    "en": "Ha!"
+  },
+  {
+    "id": 21,
+    "ns": "Barks",
+    "key": "GAM_OCCUPIED_2_L1_GAR",
+    "en": "Grr! Come back later."
+  },
+  {
+    "id": 22,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_GAR",
+    "en": "Stop messing around... I need to pay attention to the quantities for my next recipe."
+  },
+  {
+    "id": 23,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_2_L1_LUN",
+    "en": "Have you forgotten to improve your SmurfoMix?"
+  },
+  {
+    "id": 24,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_3_L2_ZOZ",
+    "en": "Attack!"
+  },
+  {
+    "id": 25,
+    "ns": "Barks",
+    "key": "GAM_GLISSE_3_L1_LUN",
+    "en": "Look out!"
+  },
+  {
+    "id": 26,
+    "ns": "Barks",
+    "key": "GAM_IDLE_3_L1_GDSCH",
+    "en": "Watch out for the roots, or the Vileaf will catch you!"
+  },
+  {
+    "id": 27,
+    "ns": "Barks",
+    "key": "GAM_OVERHEATEDWARNING_1_L1_BET",
+    "en": "Watch out, it’s going to overheat!"
+  },
+  {
+    "id": 28,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_2_L1_BET",
+    "en": "Watch out, Papa Smurf will scold you if you don’t improve the SmurfoMix..."
+  },
+  {
+    "id": 29,
+    "ns": "Barks",
+    "key": "GAM_NMEHORSCHAMPS_1_L1_BET",
+    "en": "Look out, I’m being attacked!"
+  },
+  {
+    "id": 30,
+    "ns": "Barks",
+    "key": "GAM_ARENA_2_L1_BET",
+    "en": "Watch out, it’s going to smurf!"
+  },
+  {
+    "id": 31,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_BRIC",
+    "en": "With more resources, I could cause the biggest revolution in the Cursed Land!"
+  },
+  {
+    "id": 32,
+    "ns": "Barks",
+    "key": "GAM_PUDDDLESTEP_2_L1_BET",
+    "en": "Ow, that hurts! Horrible mud."
+  },
+  {
+    "id": 33,
+    "ns": "Barks",
+    "key": "GAM_PLAYERHIT_1_L1_BET",
+    "en": "Ow!"
+  },
+  {
+    "id": 34,
+    "ns": "Barks",
+    "key": "GAM_PUDDDLESTEP_4_L1_BRIC",
+    "en": "Ow! Let’s get out of here!"
+  },
+  {
+    "id": 35,
+    "ns": "Barks",
+    "key": "GAM_ARENAEND_1_L1_BET",
+    "en": "Where are you, little creatures?"
+  },
+  {
+    "id": 36,
+    "ns": "Barks",
+    "key": "GAM_DUMBShoot_2_L1_BET",
+    "en": "Bang, bang!"
+  },
+  {
+    "id": 37,
+    "ns": "Barks",
+    "key": "GAM_WATER_1_L1_BET",
+    "en": "Blub, blub, blub"
+  },
+  {
+    "id": 38,
+    "ns": "Barks",
+    "key": "GAM_CSUSE_1_L1_BET",
+    "en": "Enjoy! Haha"
+  },
+  {
+    "id": 39,
+    "ns": "Barks",
+    "key": "GAM_AFK_1_L1_BRIC",
+    "en": "Now’s not the time for sleeping!"
+  },
+  {
+    "id": 40,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_LUN",
+    "en": "So, what about me? When do I get to stretch my legs?"
+  },
+  {
+    "id": 41,
+    "ns": "Barks",
+    "key": "GAM_AFK_1_L1_TEM",
+    "en": "I’m starting to get impatient!"
+  },
+  {
+    "id": 42,
+    "ns": "Barks",
+    "key": "GAM_REACTFOREST_4_L1_TEM",
+    "en": "Boo!"
+  },
+  {
+    "id": 43,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_1_L1_BRIC",
+    "en": "Congratulations on your adventure in the mountains!"
+  },
+  {
+    "id": 44,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_6_L1_ZOZ",
+    "en": "The joke’s over!"
+  },
+  {
+    "id": 45,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_1_L1_LUN",
+    "en": "It’s much cleaner now!"
+  },
+  {
+    "id": 46,
+    "ns": "Barks",
+    "key": "GAM_IDLE_2_L1_TEM",
+    "en": "That’s good. It’s important to meditate."
+  },
+  {
+    "id": 47,
+    "ns": "Barks",
+    "key": "GAM_PUDDDLESTEP_1_L1_BET",
+    "en": "It’s weird, I’m moving slower..."
+  },
+  {
+    "id": 48,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_2_L1_BET",
+    "en": "Great! I can go this way!"
+  },
+  {
+    "id": 49,
+    "ns": "Barks",
+    "key": "GAM_TAKESLIFE_3_L1_BRIC",
+    "en": "Great, I’m wide awake!"
+  },
+  {
+    "id": 50,
+    "ns": "Barks",
+    "key": "GAM_ENDOVERHEAT_2_L1_BET",
+    "en": "Alright, the SmurfoMix is ready!"
+  },
+  {
+    "id": 51,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_1_L1_BET",
+    "en": "Great, no more crystals!"
+  },
+  {
+    "id": 52,
+    "ns": "Barks",
+    "key": "GAM_NODAMAGE_2_L1_BRIC",
+    "en": "That’s what you call a perfect round!"
+  },
+  {
+    "id": 53,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_2_L1_TEM",
+    "en": "I’m sure it’s in this direction!"
+  },
+  {
+    "id": 54,
+    "ns": "Barks",
+    "key": "GAM_COLLECTIBLE_1_L1_TEM",
+    "en": "It’s in the bag!"
+  },
+  {
+    "id": 55,
+    "ns": "Barks",
+    "key": "GAM_REACTFOREST_3_L1_TEM",
+    "en": "Is it Halloween already?"
+  },
+  {
+    "id": 56,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_1_L1_BRIC",
+    "en": "I can smell it’s the right path!"
+  },
+  {
+    "id": 57,
+    "ns": "Barks",
+    "key": "GAM_NODAMAGE_2_L1_BET",
+    "en": "I’m the best, ha!"
+  },
+  {
+    "id": 58,
+    "ns": "Barks",
+    "key": "GAM_IDLE_3_L1_BET",
+    "en": "This is my favorite place too, haha."
+  },
+  {
+    "id": 59,
+    "ns": "Barks",
+    "key": "GAM_ARENA_4_L1_BET",
+    "en": "On with the show!"
+  },
+  {
+    "id": 60,
+    "ns": "Barks",
+    "key": "GAM_REACTVOLCANO_1_L1_LUN",
+    "en": "This doesn’t feel right..."
+  },
+  {
+    "id": 61,
+    "ns": "Barks",
+    "key": "GAM_ELITESPAWN_2_L1_BRIC",
+    "en": "He looks tough!"
+  },
+  {
+    "id": 62,
+    "ns": "Barks",
+    "key": "GAM_ACHIEVEMENT_1_L1_TEM",
+    "en": "Who’s the best?"
+  },
+  {
+    "id": 63,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_2_L1_TEM",
+    "en": "That’s very brave, but honestly, you should go improve your SmurfoMix."
+  },
+  {
+    "id": 64,
+    "ns": "Barks",
+    "key": "GAM_IDLE_4_L1_GDSCH",
+    "en": "It’s very kind of you to keep your elders company."
+  },
+  {
+    "id": 65,
+    "ns": "Barks",
+    "key": "GAM_IDLE_3_L1_TEM",
+    "en": "Is it your custom to stand still for hours?"
+  },
+  {
+    "id": 66,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_3_L1_TEM",
+    "en": "That’s it, go!"
+  },
+  {
+    "id": 67,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_2_L1_BET",
+    "en": "The snow was smurftastic!"
+  },
+  {
+    "id": 68,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_2_L1_LUN",
+    "en": "Map or not, I always know where I’m going!"
+  },
+  {
+    "id": 69,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_1_L1_GDSCH",
+    "en": "The clone was tough but you succeeded. Well done!"
+  },
+  {
+    "id": 70,
+    "ns": "Barks",
+    "key": "GAM_DEATH_2_L1_LUN",
+    "en": "A minor hitch..."
+  },
+  {
+    "id": 71,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_2_L1_LUN",
+    "en": "It was only a clone, but what a fight!"
+  },
+  {
+    "id": 72,
+    "ns": "Barks",
+    "key": "GAM_CSUSE_1_L1_LUN",
+    "en": "That’s going to hurt!"
+  },
+  {
+    "id": 73,
+    "ns": "Barks",
+    "key": "GAM_NEWENTRYCODEX_1_L2_GDSCH",
+    "en": "This new information is smurftastic!"
+  },
+  {
+    "id": 74,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_2_L6_ZOZ",
+    "en": "Now I’m REALLY angry!"
+  },
+  {
+    "id": 75,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_GDSCH",
+    "en": "This is definitely some strange magic."
+  },
+  {
+    "id": 76,
+    "ns": "Barks",
+    "key": "GAM_CSAVAILABLE_3_L1_BRIC",
+    "en": "Loading completed!"
+  },
+  {
+    "id": 77,
+    "ns": "Barks",
+    "key": "GAM_LAVAFALL_2_L1_BET",
+    "en": "Hot, hot, hot!"
+  },
+  {
+    "id": 78,
+    "ns": "Barks",
+    "key": "GAM_GLISSE_3_L1_BET",
+    "en": "Hot stuff!"
+  },
+  {
+    "id": 79,
+    "ns": "Barks",
+    "key": "GAM_IDLE_2_L1_BET",
+    "en": "A staring contest? Coooooool"
+  },
+  {
+    "id": 80,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_1_L1_LUN",
+    "en": "Monsters?? Where??"
+  },
+  {
+    "id": 81,
+    "ns": "Barks",
+    "key": "GAM_DEFI_2_L1_BET",
+    "en": "Challenge this waaaaay!"
+  },
+  {
+    "id": 82,
+    "ns": "Barks",
+    "key": "GAM_OCCUPIED_1_L1_BRIC",
+    "en": "Sorry, come back and see me later."
+  },
+  {
+    "id": 83,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_1_L1_LUN",
+    "en": "I never thought Dimwitty was that tough."
+  },
+  {
+    "id": 84,
+    "ns": "Barks",
+    "key": "GAM_NEWVAGUE_1_L1_BET",
+    "en": "More enemies!"
+  },
+  {
+    "id": 85,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_1_L1_BRIC",
+    "en": "A little longer."
+  },
+  {
+    "id": 86,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_SCHFET",
+    "en": "Again! Again!"
+  },
+  {
+    "id": 87,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_BET",
+    "en": "Can I come with you?"
+  },
+  {
+    "id": 88,
+    "ns": "Barks",
+    "key": "GAM_POUSSOBOOM_1_L1_BET",
+    "en": "And Bam!"
+  },
+  {
+    "id": 89,
+    "ns": "Barks",
+    "key": "GAM_SPLASHJump_2_L1_BET",
+    "en": "And whap!"
+  },
+  {
+    "id": 90,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_1_L1_TEM",
+    "en": "Back again, are you?"
+  },
+  {
+    "id": 91,
+    "ns": "Barks",
+    "key": "GAM_LILY_2_L1_BET",
+    "en": "Jackpot!"
+  },
+  {
+    "id": 92,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_2_L1_BRIC",
+    "en": "When I think that Dimwitty came back..."
+  },
+  {
+    "id": 93,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_1_L1_GAR",
+    "en": "Are you really going to set off with such a basic SmurfoMix?"
+  },
+  {
+    "id": 94,
+    "ns": "Barks",
+    "key": "GAM_Dash_3_L1_BET",
+    "en": "And hop!"
+  },
+  {
+    "id": 95,
+    "ns": "Barks",
+    "key": "GAM_ACHIEVEMENT_1_L1_LUN",
+    "en": "And a reward for the smartest!"
+  },
+  {
+    "id": 96,
+    "ns": "Barks",
+    "key": "GAM_ARENAEND_2_L1_BRIC",
+    "en": "All done, haha!"
+  },
+  {
+    "id": 97,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_1_L1_BET",
+    "en": "All cleaned up"
+  },
+  {
+    "id": 98,
+    "ns": "Barks",
+    "key": "GAM_NEWVAGUE_2_L1_BET",
+    "en": "And it goes on and on!"
+  },
+  {
+    "id": 99,
+    "ns": "Barks",
+    "key": "GAM_IDLE_2_L1_LUN",
+    "en": "Er.. is everything okay? You’re starting to scare me..."
+  },
+  {
+    "id": 100,
+    "ns": "Barks",
+    "key": "GAM_COLLECTIBLE_2_L1_BRIC",
+    "en": "Exactly what I needed!"
+  },
+  {
+    "id": 101,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_1_L7_ZOZ",
+    "en": "Let’s finish this once and for all!"
+  },
+  {
+    "id": 102,
+    "ns": "Barks",
+    "key": "GAM_CSAVAILABLE_3_L1_LUN",
+    "en": "Battle vial ready!"
+  },
+  {
+    "id": 103,
+    "ns": "Barks",
+    "key": "GAM_REACTMOUNTAIN_2_L1_BET",
+    "en": "Brrrrrrrr"
+  },
+  {
+    "id": 104,
+    "ns": "Barks",
+    "key": "GAM_WATER_2_L1_BET",
+    "en": "Glug, glug, glug"
+  },
+  {
+    "id": 105,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_5_L4_ZOZ",
+    "en": "Taste my fists!"
+  },
+  {
+    "id": 106,
+    "ns": "Barks",
+    "key": "GAM_TEACHLIANE_1_L1_TEM",
+    "en": "This substance will help me charge my shot for maximum damage!"
+  },
+  {
+    "id": 107,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_1_L1_BRIC",
+    "en": "Ha! Yet another victory for the SmurfoMix!"
+  },
+  {
+    "id": 108,
+    "ns": "Barks",
+    "key": "GAM_Jump_2_L1_BET",
+    "en": "Hey"
+  },
+  {
+    "id": 109,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_1_L2_ZOZ",
+    "en": "Happy to meet you! Now, scram!"
+  },
+  {
+    "id": 110,
+    "ns": "Barks",
+    "key": "GAM_IDLE_3_L1_BRIC",
+    "en": "Hm... Stand up straight, please. Half an apple for the hips... A quarter Smurf for the shoulders... Perfect."
+  },
+  {
+    "id": 111,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_1_L1_LUN",
+    "en": "Hm, my analyses smurf me that you should improve your SmurfoMix."
+  },
+  {
+    "id": 112,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_1_L1_BRIC",
+    "en": "Hm, a slight inaccuracy due to the angle of the handle. I need to take care of that."
+  },
+  {
+    "id": 113,
+    "ns": "Barks",
+    "key": "GAM_Jump_1_L1_BET",
+    "en": "Hmph"
+  },
+  {
+    "id": 114,
+    "ns": "Barks",
+    "key": "GAM_PLAYERHIT_3_L1_BET",
+    "en": "Hmph!"
+  },
+  {
+    "id": 115,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_1_L1_ZOZ",
+    "en": "Hmph! Don’t even try it, bluey!"
+  },
+  {
+    "id": 116,
+    "ns": "Barks",
+    "key": "GAM_DEFI_1_L1_LUN",
+    "en": "Hmph, I knew it. There’s a challenge here."
+  },
+  {
+    "id": 117,
+    "ns": "Barks",
+    "key": "GAM_BUMPER_2_L1_BET",
+    "en": "Yee-hop!"
+  },
+  {
+    "id": 118,
+    "ns": "Barks",
+    "key": "GAM_TEACHLIANE_2_L1_TEM",
+    "en": "Hey, that’s true, I can charge my shot!"
+  },
+  {
+    "id": 119,
+    "ns": "Barks",
+    "key": "GAM_AFK_2_L1_TEM",
+    "en": "Er, weren’t we going on an adventure?"
+  },
+  {
+    "id": 120,
+    "ns": "Barks",
+    "key": "GAM_UPGRADEREADY_1_L4_BRIC",
+    "en": "Hey! I’ve got new stuff for you!"
+  },
+  {
+    "id": 121,
+    "ns": "Barks",
+    "key": "GAM_CSUSE_2_L1_TEM",
+    "en": "Heeeey! Let’s go!"
+  },
+  {
+    "id": 122,
+    "ns": "Barks",
+    "key": "GAM_REACTVOLCANO_2_L1_LUN",
+    "en": "It’s starting to get warm."
+  },
+  {
+    "id": 123,
+    "ns": "Barks",
+    "key": "GAM_DEFI_2_L1_TEM",
+    "en": "There must be a special portal nearby..."
+  },
+  {
+    "id": 124,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_1_L4_ZOZ",
+    "en": "It’s already too late, you’re wasting your time!"
+  },
+  {
+    "id": 125,
+    "ns": "Barks",
+    "key": "GAM_IDLE_1_L1_GDSCH",
+    "en": "It’s important to take a siesta, yes it is."
+  },
+  {
+    "id": 126,
+    "ns": "Barks",
+    "key": "GAM_NEWENTRYCODEX_1_L3_GDSCH",
+    "en": "I must remember to make a copy for our records."
+  },
+  {
+    "id": 127,
+    "ns": "Barks",
+    "key": "GAM_TECHWEAK_1_L1_TEM",
+    "en": "I must target the weak point!"
+  },
+  {
+    "id": 128,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_2_L1_BRIC",
+    "en": "Not enough power."
+  },
+  {
+    "id": 129,
+    "ns": "Barks",
+    "key": "GAM_DEATH_2_L1_BRIC",
+    "en": "I need more elbow grease..."
+  },
+  {
+    "id": 130,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_POET",
+    "en": "Coming soon! A song for the one we love to fight, the biggest rascal, who makes us shake and proves us right."
+  },
+  {
+    "id": 131,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_BET",
+    "en": "That’s pretty, I love fireflies."
+  },
+  {
+    "id": 132,
+    "ns": "Barks",
+    "key": "GAM_NEWENTRYCODEX_1_L1_GDSCH",
+    "en": "I’ve smurfed your new discoveries in the Codex."
+  },
+  {
+    "id": 133,
+    "ns": "Barks",
+    "key": "GAM_NEWENTRYCODEX_1_L6_GDSCH",
+    "en": "I have new information to share with you!"
+  },
+  {
+    "id": 134,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_2_L1_BET",
+    "en": "I’ve lost my carrot again..."
+  },
+  {
+    "id": 135,
+    "ns": "Barks",
+    "key": "GAM_DEATH_2_L1_TEM",
+    "en": "I feel dizzy..."
+  },
+  {
+    "id": 136,
+    "ns": "Barks",
+    "key": "GAM_UPGRADEREADY_1_L1_BRIC",
+    "en": "I have loads of improvements to smurf you!"
+  },
+  {
+    "id": 137,
+    "ns": "Barks",
+    "key": "GAM_IDLE_3_L1_LUN",
+    "en": "Do I have something on my face?"
+  },
+  {
+    "id": 138,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_GDSCH",
+    "en": "I’d like to try out this SmurfoMix one day..."
+  },
+  {
+    "id": 139,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_5_L3_ZOZ",
+    "en": "I hope you’ve prepared some bandages!"
+  },
+  {
+    "id": 140,
+    "ns": "Barks",
+    "key": "GAM_PUDDDLESTEP_2_L1_LUN",
+    "en": "I hope it doesn’t stain too badly."
+  },
+  {
+    "id": 141,
+    "ns": "Barks",
+    "key": "GAM_UPGRADEREADY_1_L3_BRIC",
+    "en": "I think you’ll really like this modification."
+  },
+  {
+    "id": 142,
+    "ns": "Barks",
+    "key": "GAM_AFK_2_L1_BET",
+    "en": "Do I have to wait much longer?"
+  },
+  {
+    "id": 143,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_1_L1_TEM",
+    "en": "I need to wait a little longer..."
+  },
+  {
+    "id": 144,
+    "ns": "Barks",
+    "key": "GAM_TECHWEAK_2_L1_TEM",
+    "en": "I must aim at the hat, that’s the weak point!"
+  },
+  {
+    "id": 145,
+    "ns": "Barks",
+    "key": "GAM_ALMOSTDEAD_1_L1_TEM",
+    "en": "I’ve got no energy"
+  },
+  {
+    "id": 146,
+    "ns": "Barks",
+    "key": "GAM_ALMOSTDEAD_1_L1_BRIC",
+    "en": "I’ve got no energy..."
+  },
+  {
+    "id": 147,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_2_L1_GAR",
+    "en": "I wonder how he managed to get back from the mountains."
+  },
+  {
+    "id": 148,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_1_L1_TEM",
+    "en": "I wonder if the Girls could use it for our next expedition?"
+  },
+  {
+    "id": 149,
+    "ns": "Barks",
+    "key": "GAM_TAKESLIFE_2_L1_BET",
+    "en": "I feel better!"
+  },
+  {
+    "id": 150,
+    "ns": "Barks",
+    "key": "GAM_TAKESLIFE_2_L1_TEM",
+    "en": "I feel stronger than ever!"
+  },
+  {
+    "id": 151,
+    "ns": "Barks",
+    "key": "GAM_TAKESLIFE_1_L1_TEM",
+    "en": "Now I feel fit again!"
+  },
+  {
+    "id": 152,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_2_L5_ZOZ",
+    "en": "I haven’t said my last word yet!"
+  },
+  {
+    "id": 153,
+    "ns": "Barks",
+    "key": "GAM_OCCUPIED_2_L1_BRIC",
+    "en": "I’m not available at the moment."
+  },
+  {
+    "id": 154,
+    "ns": "Barks",
+    "key": "GAM_UPGRADEREADY_1_L5_BRIC",
+    "en": "I can improve your SmurfoMix!"
+  },
+  {
+    "id": 155,
+    "ns": "Barks",
+    "key": "GAM_UPGRADE_1_L1_BET",
+    "en": "I can increase the power of the SmurfoMix!"
+  },
+  {
+    "id": 156,
+    "ns": "Barks",
+    "key": "GAM_TEACHMIEL_1_L1_TEM",
+    "en": "I can use the StickAll Substance on the CrystoBeasts too!"
+  },
+  {
+    "id": 157,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_2_L1_LUN",
+    "en": "I can carry on. Let’s go!"
+  },
+  {
+    "id": 158,
+    "ns": "Barks",
+    "key": "GAM_CSAVAILABLE_1_L1_TEM",
+    "en": "I can use my bow!"
+  },
+  {
+    "id": 159,
+    "ns": "Barks",
+    "key": "GAM_ACHIEVEMENT_1_L1_BRIC",
+    "en": "I knew we could do it!"
+  },
+  {
+    "id": 160,
+    "ns": "Barks",
+    "key": "GAM_ALMOSTDEAD_2_L1_BRIC",
+    "en": "I can feel the last of my strength going..."
+  },
+  {
+    "id": 161,
+    "ns": "Barks",
+    "key": "GAM_TAKESLIFE_2_L1_BRIC",
+    "en": "I’m ready to fight!"
+  },
+  {
+    "id": 162,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_3_L1_TEM",
+    "en": "I’m on the right path."
+  },
+  {
+    "id": 163,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_2_L1_BET",
+    "en": "I’m on the right path!"
+  },
+  {
+    "id": 164,
+    "ns": "Barks",
+    "key": "GAM_ALMOSTDEAD_2_L1_BET",
+    "en": "I’m all flat..."
+  },
+  {
+    "id": 165,
+    "ns": "Barks",
+    "key": "GAM_ALMOSTDEAD_1_L1_BET",
+    "en": "I’m whacked..."
+  },
+  {
+    "id": 166,
+    "ns": "Barks",
+    "key": "GAM_PUDDDLESTEP_2_L1_TEM",
+    "en": "I’m exposed here, I have to get out."
+  },
+  {
+    "id": 167,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_4_L1_ZOZ",
+    "en": "I still have my eye on you!"
+  },
+  {
+    "id": 168,
+    "ns": "Barks",
+    "key": "GAM_IDLE_2_L1_GAR",
+    "en": "Am I disturbing you?"
+  },
+  {
+    "id": 169,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_LUN",
+    "en": "Please don’t smurf in my direction. Thank you."
+  },
+  {
+    "id": 170,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_4_L3_ZOZ",
+    "en": "I can see you everywhere!"
+  },
+  {
+    "id": 171,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_1_L1_BET",
+    "en": "I can’t find my carrots..."
+  },
+  {
+    "id": 172,
+    "ns": "Barks",
+    "key": "GAM_REACTVOLCANO_4_L1_LUN",
+    "en": "I’m going to melt on the spot!"
+  },
+  {
+    "id": 173,
+    "ns": "Barks",
+    "key": "GAM_REACTFOREST_5_L1_TEM",
+    "en": "The air’s damp here!"
+  },
+  {
+    "id": 174,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_2_L3_ZOZ",
+    "en": "That was just an appetizer, let’s get on with the main course!"
+  },
+  {
+    "id": 175,
+    "ns": "Barks",
+    "key": "GAM_DEFI_1_L1_BRIC",
+    "en": "The Green Stone is reacting. A challenge is nearby!"
+  },
+  {
+    "id": 176,
+    "ns": "Barks",
+    "key": "GAM_TEACHCOLLECTIBLE_1_L1_TEM",
+    "en": "The Green Stone seems to react to this..."
+  },
+  {
+    "id": 177,
+    "ns": "Barks",
+    "key": "GAM_REACTFOREST_2_L1_TEM",
+    "en": "The forest seems less peaceful..."
+  },
+  {
+    "id": 178,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_1_L1_GAR",
+    "en": "Does the forest bring back memories?"
+  },
+  {
+    "id": 179,
+    "ns": "Barks",
+    "key": "GAM_REACTMOUNTAIN_6_L1_BET",
+    "en": "The snow is coming down!"
+  },
+  {
+    "id": 180,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_3_L1_LUN",
+    "en": "It’s a long road but at least I’m going the right way."
+  },
+  {
+    "id": 181,
+    "ns": "Barks",
+    "key": "GAM_CONTINUEQUEST_3_L1_GAR",
+    "en": "The next adventure is this way!"
+  },
+  {
+    "id": 182,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_1_L1_LUN",
+    "en": "The path is clear!"
+  },
+  {
+    "id": 183,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_1_L1_LUN",
+    "en": "Let’s leave the mixture to sit for a while."
+  },
+  {
+    "id": 184,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_SCHFET",
+    "en": "Dimwitty is surprising..."
+  },
+  {
+    "id": 185,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_1_L1_TEM",
+    "en": "The path is open!"
+  },
+  {
+    "id": 186,
+    "ns": "Barks",
+    "key": "GAM_DEFI_1_L1_TEM",
+    "en": "The portal of challenge is there!"
+  },
+  {
+    "id": 187,
+    "ns": "Barks",
+    "key": "GAM_BLOCKERCLEAN_2_L1_BRIC",
+    "en": "Clear the path!"
+  },
+  {
+    "id": 188,
+    "ns": "Barks",
+    "key": "GAM_CSAVAILABLE_1_L1_LUN",
+    "en": "My vial is ready!"
+  },
+  {
+    "id": 189,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_3_L1_BET",
+    "en": "Where did it go?"
+  },
+  {
+    "id": 190,
+    "ns": "Barks",
+    "key": "GAM_DEFI_2_L1_BRIC",
+    "en": "My indicators are showing a challenge..."
+  },
+  {
+    "id": 191,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_3_L1_BET",
+    "en": "Hm. I think I’m going the right way."
+  },
+  {
+    "id": 192,
+    "ns": "Barks",
+    "key": "GAM_UPGRADELVL_1_L1_BET",
+    "en": "I always forget to improve my SmurfoMix too..."
+  },
+  {
+    "id": 193,
+    "ns": "Barks",
+    "key": "GAM_IDLE_2_L1_GDSCH",
+    "en": "I’m quite fond of that angle, too."
+  },
+  {
+    "id": 194,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_BRIC",
+    "en": "I want to smurf with the SmurfoMix too!"
+  },
+  {
+    "id": 195,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_1_L1_GRO",
+    "en": "I don’t like the forest... That’s right."
+  },
+  {
+    "id": 196,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_2_L1_GRO",
+    "en": "I don’t like snow."
+  },
+  {
+    "id": 197,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_1_L1_GRO",
+    "en": "I don’t like green."
+  },
+  {
+    "id": 198,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_3_L1_GRO",
+    "en": "I don’t like the interstellar void."
+  },
+  {
+    "id": 199,
+    "ns": "Barks",
+    "key": "GAM_GREENSTONEATK_2_L1_GRO",
+    "en": "I don’t like fun things."
+  },
+  {
+    "id": 200,
+    "ns": "Barks",
+    "key": "GAM_CSAVAILABLE_2_L1_TEM",
+    "en": "My bow is at the ready!"
+  },
+  {
+    "id": 201,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_2_L1_TEM",
+    "en": "My bow isn’t available at the moment"
+  },
+  {
+    "id": 202,
+    "ns": "Barks",
+    "key": "GAM_RIGHTWAY_1_L1_TEM",
+    "en": "My instincts tell me it’s this way."
+  },
+  {
+    "id": 203,
+    "ns": "Barks",
+    "key": "GAM_CSCOOLDOWN_2_L1_LUN",
+    "en": "My mixture isn’t ready yet."
+  },
+  {
+    "id": 204,
+    "ns": "Barks",
+    "key": "GAM_DEATH_1_L1_LUN",
+    "en": "Sleep, here I come..."
+  },
+  {
+    "id": 205,
+    "ns": "Barks",
+    "key": "GAM_ELITESPAWN_2_L1_BET",
+    "en": "Not even scared!"
+  },
+  {
+    "id": 206,
+    "ns": "Barks",
+    "key": "GAM_NODAMAGE_1_L1_BET",
+    "en": "Not a scratch!"
+  },
+  {
+    "id": 207,
+    "ns": "Barks",
+    "key": "GAM_LASTLEVELPLAYED_2_L1_POET",
+    "en": "In Dimwitty don’t doubt, he’s intrepid and stout!"
+  },
+  {
+    "id": 208,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_2_L1_LUN",
+    "en": "Cleaning completed!"
+  },
+  {
+    "id": 209,
+    "ns": "Barks",
+    "key": "GAM_PUDDLECLEAR_2_L1_BRIC",
+    "en": "Clean in no time!"
+  },
+  {
+    "id": 210,
+    "ns": "Barks",
+    "key": "GAM_STOLASPHASE_2_L4_ZOZ",
+    "en": "No, no, no. That’s not how it goes!"
+  }
+]

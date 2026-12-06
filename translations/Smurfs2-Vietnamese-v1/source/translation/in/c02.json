@@ -1,0 +1,1406 @@
+[
+  {
+    "id": 362,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Left Bracket",
+    "en": "Left Bracket"
+  },
+  {
+    "id": 363,
+    "ns": "TRC",
+    "key": "ALL_ID_GUI_MENU_CORRUPTED_DATA_All",
+    "en": "(corrupted data)"
+  },
+  {
+    "id": 364,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Right Bracket",
+    "en": "Right Bracket"
+  },
+  {
+    "id": 365,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Comma",
+    "en": "Comma"
+  },
+  {
+    "id": 366,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Minus",
+    "en": "Minus"
+  },
+  {
+    "id": 367,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Period",
+    "en": "The save slot is corrupted and can not be used to store save data. Do you want to retry saving the game progress?"
+  },
+  {
+    "id": 368,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Slash",
+    "en": "Slash"
+  },
+  {
+    "id": 369,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Semicolon",
+    "en": "Semicolon"
+  },
+  {
+    "id": 370,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Equals",
+    "en": "Equals"
+  },
+  {
+    "id": 371,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_7",
+    "en": "Go to the Boiling Baths"
+  },
+  {
+    "id": 372,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Left Alt",
+    "en": "Left Alt"
+  },
+  {
+    "id": 373,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Right Alt",
+    "en": "Right Alt"
+  },
+  {
+    "id": 374,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_L3_SHORT",
+    "en": "Press LS"
+  },
+  {
+    "id": 375,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_R3_SHORT",
+    "en": "Press RS"
+  },
+  {
+    "id": 376,
+    "ns": "TRC",
+    "key": "PS4_ENGAGEMENT",
+    "en": "Press the cross button"
+  },
+  {
+    "id": 377,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_R3",
+    "en": "Press the right stick"
+  },
+  {
+    "id": 378,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_L3",
+    "en": "Press the left stick"
+  },
+  {
+    "id": 379,
+    "ns": "TRC",
+    "key": "PS4_ENGAGEMENT_SPECIFIC_INPUT",
+    "en": "Press {jump}"
+  },
+  {
+    "id": 380,
+    "ns": "TRC",
+    "key": "XB1_ENGAGEMENT",
+    "en": "Press the A button"
+  },
+  {
+    "id": 381,
+    "ns": "TRC",
+    "key": "SWITCH_ENGAGEMENT_SOLO",
+    "en": "PRESS THE SL + SR BUTTONS"
+  },
+  {
+    "id": 382,
+    "ns": "TRC",
+    "key": "SWITCH_ENGAGEMENT_HANDHELD",
+    "en": "PRESS THE ZL + ZR BUTTONS"
+  },
+  {
+    "id": 383,
+    "ns": "TRC",
+    "key": "PC_ENGAGEMENT",
+    "en": "Press any key"
+  },
+  {
+    "id": 384,
+    "ns": "TRC",
+    "key": "SWITCH_ENGAGEMENT_HANDHELD_SPECIFIC_INPUT",
+    "en": "PRESS {aim} + {shoot}"
+  },
+  {
+    "id": 385,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_4",
+    "en": "Climb the Snowy Mountains"
+  },
+  {
+    "id": 386,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Arriere2",
+    "en": "Back"
+  },
+  {
+    "id": 387,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Arriere",
+    "en": "Back (movement)"
+  },
+  {
+    "id": 388,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Scroll Lock",
+    "en": "Scroll Lock"
+  },
+  {
+    "id": 389,
+    "ns": "TRC",
+    "key": "XB1_PROFILE_NONE",
+    "en": "No profile loaded, the game will not be saved"
+  },
+  {
+    "id": 390,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Avant2",
+    "en": "Forward"
+  },
+  {
+    "id": 391,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Avant",
+    "en": "Forward (movement)"
+  },
+  {
+    "id": 392,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_D_PAD",
+    "en": "D-Pad"
+  },
+  {
+    "id": 393,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Down",
+    "en": "Down"
+  },
+  {
+    "id": 394,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Right Mouse Button",
+    "en": "Right Mouse Button"
+  },
+  {
+    "id": 395,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Left Mouse Button",
+    "en": "Left Mouse Button"
+  },
+  {
+    "id": 396,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_SHARE",
+    "en": "Share button"
+  },
+  {
+    "id": 397,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Camera Zoom In",
+    "en": "Camera Zoom In"
+  },
+  {
+    "id": 398,
+    "ns": "TRC",
+    "key": "ALL_AUTOSAVE_NOTIF_All",
+    "en": "This game saves data automatically at certain points. Do not switch off the power when this icon is displayed."
+  },
+  {
+    "id": 399,
+    "ns": "TRC",
+    "key": "CONSOLE_PROFILE_CHANGE",
+    "en": "Change Profile"
+  },
+  {
+    "id": 400,
+    "ns": "TRC",
+    "key": "XB1_PROFILE_CHANGE_SUCCESS",
+    "en": "User change successful, returning to main title"
+  },
+  {
+    "id": 401,
+    "ns": "TRC",
+    "key": "PC_LOADING_PROFILE",
+    "en": "Loading profile... Please wait."
+  },
+  {
+    "id": 402,
+    "ns": "TRC",
+    "key": "SWITCH_LOADING_PROFILE",
+    "en": "Loading profile… Do not power off your Nintendo Switch™."
+  },
+  {
+    "id": 403,
+    "ns": "TRC",
+    "key": "XSX_LOADING_PROFILE",
+    "en": "Loading profile… Do not power off your Xbox Series."
+  },
+  {
+    "id": 404,
+    "ns": "TRC",
+    "key": "PS5_LOADING_PROFILE",
+    "en": "Loading profile… Do not power off your PlayStation®5 console."
+  },
+  {
+    "id": 405,
+    "ns": "TRC",
+    "key": "PS4_LOADING_PROFILE",
+    "en": "Loading profile… Do not power off your PlayStation®4 system."
+  },
+  {
+    "id": 406,
+    "ns": "TRC",
+    "key": "XB1_LOADING_PROFILE",
+    "en": "Loading profile… Do not power off your Xbox One."
+  },
+  {
+    "id": 407,
+    "ns": "TRC",
+    "key": "PS4_LOADING",
+    "en": "Loading... Do not power off your PlayStation®4 system."
+  },
+  {
+    "id": 408,
+    "ns": "TRC",
+    "key": "SWITCH_LOADING",
+    "en": "Loading… Do not power off your Nintendo Switch™."
+  },
+  {
+    "id": 409,
+    "ns": "TRC",
+    "key": "XB1_LOADING",
+    "en": "Loading… Do not power off your Xbox One."
+  },
+  {
+    "id": 410,
+    "ns": "TRC",
+    "key": "XSX_LOADING",
+    "en": "Loading… Do not power off your Xbox Series."
+  },
+  {
+    "id": 411,
+    "ns": "TRC",
+    "key": "PC_LOADING",
+    "en": "Loading… Please do not turn off your computer."
+  },
+  {
+    "id": 412,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Right Ctrl",
+    "en": "Right Ctrl"
+  },
+  {
+    "id": 413,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Left Ctrl",
+    "en": "Left Ctrl"
+  },
+  {
+    "id": 414,
+    "ns": "TRC",
+    "key": "PS4_RICH_PRESENCE_MENU",
+    "en": "In Menus"
+  },
+  {
+    "id": 415,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Droite2",
+    "en": "Right"
+  },
+  {
+    "id": 416,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Droite",
+    "en": "Right (movement)"
+  },
+  {
+    "id": 417,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Page Up",
+    "en": "Page Up"
+  },
+  {
+    "id": 418,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse Motion",
+    "en": "Mouse Motion"
+  },
+  {
+    "id": 419,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Movements Mouse Down",
+    "en": "Move Mouse Down"
+  },
+  {
+    "id": 420,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Movements Mouse Right",
+    "en": "Move Mouse Right"
+  },
+  {
+    "id": 421,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Movements Mouse Left",
+    "en": "Move Mouse Left"
+  },
+  {
+    "id": 422,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Movements Mouse Up",
+    "en": "Move Mouse Up"
+  },
+  {
+    "id": 423,
+    "ns": "TRC",
+    "key": "PS4_RICH_PRESENCE_SOLO",
+    "en": "In a game"
+  },
+  {
+    "id": 424,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_0",
+    "en": "Smurf the world !"
+  },
+  {
+    "id": 425,
+    "ns": "TRC",
+    "key": "PS5_LOADING",
+    "en": "Smurfing to a new adventure"
+  },
+  {
+    "id": 426,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Space",
+    "en": "Space"
+  },
+  {
+    "id": 427,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_2",
+    "en": "Explore the Abandoned Barn"
+  },
+  {
+    "id": 428,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_End",
+    "en": "End"
+  },
+  {
+    "id": 429,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Page Down",
+    "en": "Page Down"
+  },
+  {
+    "id": 430,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Gauche2",
+    "en": "Left"
+  },
+  {
+    "id": 431,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Gauche",
+    "en": "Left (movement)"
+  },
+  {
+    "id": 432,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Right Gui",
+    "en": "Right Gui"
+  },
+  {
+    "id": 433,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Left Gui",
+    "en": "Left Gui"
+  },
+  {
+    "id": 434,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Quote",
+    "en": "Quote"
+  },
+  {
+    "id": 435,
+    "ns": "TRC",
+    "key": "SWITCH_RECONNECTPLAYERS",
+    "en": "Unable to connect all the players’ controllers. Would you like to return to the main menu?"
+  },
+  {
+    "id": 436,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Print Screen",
+    "en": "Print Screen"
+  },
+  {
+    "id": 437,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Insert",
+    "en": "Insert"
+  },
+  {
+    "id": 438,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_8",
+    "en": "Inspect Smurf Paradise"
+  },
+  {
+    "id": 439,
+    "ns": "TRC",
+    "key": "PS4_OPTIONTEXT_VIBRATION",
+    "en": "Vibration intensity"
+  },
+  {
+    "id": 440,
+    "ns": "TRC",
+    "key": "SWITCH_CONTROLLER_NAME_HANDHELD",
+    "en": "Joy-Con™ controllers"
+  },
+  {
+    "id": 441,
+    "ns": "TRC",
+    "key": "SWITCH_CONTROLLER_NAME_SOLO_RIGHT",
+    "en": "right Joy-Con™"
+  },
+  {
+    "id": 442,
+    "ns": "TRC",
+    "key": "SWITCH_CONTROLLER_NAME_SOLO_LEFT",
+    "en": "left Joy-Con™"
+  },
+  {
+    "id": 443,
+    "ns": "TRC",
+    "key": "ALL_ID_GUI_MENU_CORRUPTED_DATA_INFO_All",
+    "en": "The selected slot contains corrupted data and cannot be loaded."
+  },
+  {
+    "id": 444,
+    "ns": "TRC",
+    "key": "ALL_ID_GUI_MENU_CORRUPTED_DATA_INFO_DELETE_All",
+    "en": "The selected slot contains corrupted data. Please delete the data before starting a new game."
+  },
+  {
+    "id": 445,
+    "ns": "TRC",
+    "key": "CONSOLE_SAVE_FAIL",
+    "en": "Save failed"
+  },
+  {
+    "id": 446,
+    "ns": "TRC",
+    "key": "ALL_ID_GUI_MENU_CORRUPTED_CUSTOM_BINDINGS_All",
+    "en": "The controller setup data is corrupted and cannot be loaded. Do you want to delete the corrupted data?"
+  },
+  {
+    "id": 447,
+    "ns": "TRC",
+    "key": "ALL_ID_GUI_MENU_CORRUPTED_SETTINGS_All",
+    "en": "The settings data is corrupted and cannot be loaded. Do you want to delete the corrupted data?"
+  },
+  {
+    "id": 448,
+    "ns": "TRC",
+    "key": "PS4_Trophy_Sentence",
+    "en": "List of trophies"
+  },
+  {
+    "id": 449,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Middle Mouse Button",
+    "en": "Middle Mouse Button"
+  },
+  {
+    "id": 450,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse Scroll Down",
+    "en": "Mouse Scroll Down"
+  },
+  {
+    "id": 451,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse Scroll Right",
+    "en": "Mouse Scroll Right"
+  },
+  {
+    "id": 452,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse Scroll Left",
+    "en": "Mouse Scroll Left"
+  },
+  {
+    "id": 453,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse Scroll Up",
+    "en": "Mouse Scroll Up"
+  },
+  {
+    "id": 454,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Up",
+    "en": "Up"
+  },
+  {
+    "id": 455,
+    "ns": "TRC",
+    "key": "CONSOLE_PROFILE_NEW",
+    "en": "New profile"
+  },
+  {
+    "id": 456,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_1",
+    "en": "Explore the Heart of the Forest"
+  },
+  {
+    "id": 457,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_SHARE_SHORT",
+    "en": "Share"
+  },
+  {
+    "id": 458,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad Multiply",
+    "en": "Numpad Multiply"
+  },
+  {
+    "id": 459,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad Plus",
+    "en": "Numpad Plus"
+  },
+  {
+    "id": 460,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad Divide",
+    "en": "Numpad Divide"
+  },
+  {
+    "id": 461,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 0",
+    "en": "Numpad 0"
+  },
+  {
+    "id": 462,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 1",
+    "en": "Numpad 1"
+  },
+  {
+    "id": 463,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 2",
+    "en": "Numpad 2"
+  },
+  {
+    "id": 464,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 3",
+    "en": "Numpad 3"
+  },
+  {
+    "id": 465,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 4",
+    "en": "Numpad 4"
+  },
+  {
+    "id": 466,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 5",
+    "en": "Numpad 5"
+  },
+  {
+    "id": 467,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 6",
+    "en": "Numpad 6"
+  },
+  {
+    "id": 468,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 7",
+    "en": "Numpad 7"
+  },
+  {
+    "id": 469,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 8",
+    "en": "Numpad 8"
+  },
+  {
+    "id": 470,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad 9",
+    "en": "Numpad 9"
+  },
+  {
+    "id": 471,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad Enter",
+    "en": "Numpad Enter"
+  },
+  {
+    "id": 472,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad Minus",
+    "en": "Numpad Minus"
+  },
+  {
+    "id": 473,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Numpad Period",
+    "en": "Numpad Period"
+  },
+  {
+    "id": 474,
+    "ns": "TRC",
+    "key": "SWITCH_CONTROLLER_DISCO_HANDHELD",
+    "en": "Reconnect your Joy-Con™ controllers."
+  },
+  {
+    "id": 475,
+    "ns": "TRC",
+    "key": "SWITCH_CONTROLLER_DISCO_",
+    "en": "Reconnect your Pro Controller."
+  },
+  {
+    "id": 476,
+    "ns": "TRC",
+    "key": "PS4_CONTROLLER_DISCO",
+    "en": "Reconnect your DUALSHOCK®4 wireless controller"
+  },
+  {
+    "id": 477,
+    "ns": "TRC",
+    "key": "XB1_CONTROLLER_DISCO",
+    "en": "Reconnect your Xbox Wireless controller."
+  },
+  {
+    "id": 478,
+    "ns": "TRC",
+    "key": "PS5_CONTROLLER_DISCO",
+    "en": "Reconnect your wireless controller"
+  },
+  {
+    "id": 479,
+    "ns": "TRC",
+    "key": "PC_CONTROLLER_DISCO",
+    "en": "Reconnect your controller."
+  },
+  {
+    "id": 480,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Return",
+    "en": "Return"
+  },
+  {
+    "id": 481,
+    "ns": "TRC",
+    "key": "CONSOLE_MENU_BACK",
+    "en": "BACK TO MAIN MENU"
+  },
+  {
+    "id": 482,
+    "ns": "TRC",
+    "key": "XB1_ENGAGEMENT_RETURN_TO",
+    "en": "Returning to main title"
+  },
+  {
+    "id": 483,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_10",
+    "en": "Astral Nothingness"
+  },
+  {
+    "id": 484,
+    "ns": "TRC",
+    "key": "ALLSAVE_IN_PROGRESS",
+    "en": "Saving"
+  },
+  {
+    "id": 485,
+    "ns": "TRC",
+    "key": "PS5_SAVE",
+    "en": "Saving... Do not power off your PlayStation®5 console."
+  },
+  {
+    "id": 486,
+    "ns": "TRC",
+    "key": "PS4_SAVE",
+    "en": "Saving... Do not power off your PlayStation®4 system."
+  },
+  {
+    "id": 487,
+    "ns": "TRC",
+    "key": "SWITCH_SAVE",
+    "en": "Saving... Please do not turn off your Nintendo Switch™."
+  },
+  {
+    "id": 488,
+    "ns": "TRC",
+    "key": "XB1_SAVE",
+    "en": "Saving... Do not power off your Xbox One."
+  },
+  {
+    "id": 489,
+    "ns": "TRC",
+    "key": "XSX_SAVE",
+    "en": "Saving... Do not power off your Xbox Series."
+  },
+  {
+    "id": 490,
+    "ns": "TRC",
+    "key": "PC_SAVE",
+    "en": "Saving... Please wait."
+  },
+  {
+    "id": 491,
+    "ns": "TRC",
+    "key": "CONSOLE_SAVE_SUCCESS",
+    "en": "Saved successfully"
+  },
+  {
+    "id": 492,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Right Shift",
+    "en": "Right Shift"
+  },
+  {
+    "id": 493,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Left Shift",
+    "en": "Left Shift"
+  },
+  {
+    "id": 494,
+    "ns": "TRC",
+    "key": "CONSOLE_PROFILE_NOCO",
+    "en": "If you continue without connecting, your progress will not be saved."
+  },
+  {
+    "id": 495,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_9",
+    "en": "Scour the Land of Fire"
+  },
+  {
+    "id": 496,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse X1",
+    "en": "Mouse X1"
+  },
+  {
+    "id": 497,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Mouse X2",
+    "en": "Mouse X2"
+  },
+  {
+    "id": 498,
+    "ns": "TRC",
+    "key": "XB1_ACHIEVEMENTS",
+    "en": "Achievements"
+  },
+  {
+    "id": 499,
+    "ns": "TRC",
+    "key": "SWITCH_SAVE_DEL",
+    "en": "Deleting save… Do not power off your Nintendo Switch™."
+  },
+  {
+    "id": 500,
+    "ns": "TRC",
+    "key": "XSX_SAVE_DEL",
+    "en": "Deleting save… Do not power off your Xbox Series."
+  },
+  {
+    "id": 501,
+    "ns": "TRC",
+    "key": "PS5_SAVE_DEL",
+    "en": "Deleting save… Do not power off your PlayStation®5 console."
+  },
+  {
+    "id": 502,
+    "ns": "TRC",
+    "key": "PS4_SAVE_DEL",
+    "en": "Deleting save… Do not power off your PlayStation®4 system."
+  },
+  {
+    "id": 503,
+    "ns": "TRC",
+    "key": "XB1_SAVE_DEL",
+    "en": "Deleting save… Do not power off your Xbox One."
+  },
+  {
+    "id": 504,
+    "ns": "TRC",
+    "key": "PC_SAVE_DEL",
+    "en": "Deleting save file... Please wait."
+  },
+  {
+    "id": 505,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_6",
+    "en": "Survive the Vertiginous Descent"
+  },
+  {
+    "id": 506,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Grave",
+    "en": "Grave"
+  },
+  {
+    "id": 507,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_VIEW_BUTTON",
+    "en": "View button"
+  },
+  {
+    "id": 508,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_MENU_BUTTON",
+    "en": "Menu button"
+  },
+  {
+    "id": 509,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_PS",
+    "en": "PS button"
+  },
+  {
+    "id": 510,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_XBOX_BUTTON",
+    "en": "Xbox button"
+  },
+  {
+    "id": 511,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_5",
+    "en": "Cross the Depths of the Mountain"
+  },
+  {
+    "id": 512,
+    "ns": "TRC",
+    "key": "PS4_TROPHIES",
+    "en": "Trophies"
+  },
+  {
+    "id": 513,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Caps Lock",
+    "en": "Caps Lock"
+  },
+  {
+    "id": 514,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Num Lock",
+    "en": "Num Lock"
+  },
+  {
+    "id": 515,
+    "ns": "TRC",
+    "key": "PS5_ACTIVITY_3",
+    "en": "Sail the Enchanted River"
+  },
+  {
+    "id": 516,
+    "ns": "TRC",
+    "key": "XB1_CONTROLLER_OTHER_PROFILE",
+    "en": "Your Xbox wireless controller has been paired with another profile; would you like to switch over to this new profile? Choosing YES will disconnect the previous profile."
+  },
+  {
+    "id": 517,
+    "ns": "TRC",
+    "key": "PS5_CONTROLLER_OTHER_PROFILE",
+    "en": "Your wireless controller has been paired with another profile; would you like to switch over to this new profile? Choosing YES will disconnect the previous profile."
+  },
+  {
+    "id": 518,
+    "ns": "TRC",
+    "key": "PS4_CONTROLLER_OTHER_PROFILE",
+    "en": "Your DUALSHOCK®4 wireless controller has been paired with another profile; would you like to switch over to this new profile? Choosing YES will disconnect the previous profile."
+  },
+  {
+    "id": 519,
+    "ns": "TRC",
+    "key": "CONSOLE_PROFILE_DISCO",
+    "en": "Your profile has been disconnected. Returning to the title screen."
+  },
+  {
+    "id": 520,
+    "ns": "TRC",
+    "key": "SWITCH_FORBIDSOLOJOYCON",
+    "en": "You cannot use a single Joy-Con in solo mode. Connect two Joy-Cons to continue."
+  },
+  {
+    "id": 521,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Backslash",
+    "en": "Backslash"
+  },
+  {
+    "id": 522,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_PRESS_RSTICK_SHORT",
+    "en": "press the Right Stick"
+  },
+  {
+    "id": 523,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_PRESS_LSTICK_SHORT",
+    "en": "press the Left Stick"
+  },
+  {
+    "id": 524,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_LIGHT",
+    "en": "light bar"
+  },
+  {
+    "id": 525,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_DOWN_SHORT",
+    "en": "down"
+  },
+  {
+    "id": 526,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_BATTERY",
+    "en": "battery"
+  },
+  {
+    "id": 527,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_CHARGE",
+    "en": "charging terminals"
+  },
+  {
+    "id": 528,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_+",
+    "en": "+ Button"
+  },
+  {
+    "id": 529,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_-",
+    "en": "- Button"
+  },
+  {
+    "id": 530,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_A",
+    "en": "A Button"
+  },
+  {
+    "id": 531,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_B",
+    "en": "B Button"
+  },
+  {
+    "id": 532,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_HOME",
+    "en": "HOME Button"
+  },
+  {
+    "id": 533,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_L",
+    "en": "L Button"
+  },
+  {
+    "id": 534,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_R",
+    "en": "R Button"
+  },
+  {
+    "id": 535,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_SOLO_SL",
+    "en": "SL Button"
+  },
+  {
+    "id": 536,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_SOLO_SR",
+    "en": "SR Button"
+  },
+  {
+    "id": 537,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_SYNC",
+    "en": "SYNC button"
+  },
+  {
+    "id": 538,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_X",
+    "en": "X Button"
+  },
+  {
+    "id": 539,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_Y",
+    "en": "Y Button"
+  },
+  {
+    "id": 540,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_ZL",
+    "en": "ZL Button"
+  },
+  {
+    "id": 541,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_ZR",
+    "en": "ZR Button"
+  },
+  {
+    "id": 542,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_DOWN",
+    "en": "Down Button"
+  },
+  {
+    "id": 543,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_RELEASE",
+    "en": "release button"
+  },
+  {
+    "id": 544,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_CAPTURE_SHORT",
+    "en": "Capture Button"
+  },
+  {
+    "id": 545,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_RIGHT",
+    "en": "Right Button"
+  },
+  {
+    "id": 546,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_LEFT",
+    "en": "Left Button"
+  },
+  {
+    "id": 547,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_SOLO_UP",
+    "en": "Up Button"
+  },
+  {
+    "id": 548,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_SQUARE_SHORT",
+    "en": "square"
+  },
+  {
+    "id": 549,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_CIRCLE_SHORT",
+    "en": "circle"
+  },
+  {
+    "id": 550,
+    "ns": "TRC",
+    "key": "XB1_PROFILE_CHANGE",
+    "en": "Change user"
+  },
+  {
+    "id": 551,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_CROSS_SHORT",
+    "en": "cross"
+  },
+  {
+    "id": 552,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_+CONTROLPAD_SHORT",
+    "en": "right"
+  },
+  {
+    "id": 553,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_LEFT_SHORT",
+    "en": "left"
+  },
+  {
+    "id": 554,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_RT",
+    "en": "right trigger"
+  },
+  {
+    "id": 555,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_LT",
+    "en": "left trigger"
+  },
+  {
+    "id": 556,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_RB",
+    "en": "right bumper"
+  },
+  {
+    "id": 557,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_LB",
+    "en": "left bumper"
+  },
+  {
+    "id": 558,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_SOLO_UP_SHORT",
+    "en": "up"
+  },
+  {
+    "id": 559,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_SPEAKER",
+    "en": "speaker"
+  },
+  {
+    "id": 560,
+    "ns": "TRC",
+    "key": "CONSOLE_AGE_RESTRICTION",
+    "en": "Unable to play due to the age restriction."
+  },
+  {
+    "id": 561,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_LEFT_STICK_SHORT",
+    "en": "stick"
+  },
+  {
+    "id": 562,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_RIGHT_STICK",
+    "en": "right stick"
+  },
+  {
+    "id": 563,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_LEFT_STICK",
+    "en": "left stick"
+  },
+  {
+    "id": 564,
+    "ns": "TRC",
+    "key": "PC_CONTROLLER_NAME",
+    "en": "controller"
+  },
+  {
+    "id": 565,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_+CONTROLPAD",
+    "en": "+ Control Pad"
+  },
+  {
+    "id": 566,
+    "ns": "TRC",
+    "key": "SWITCH_CONTROLLER_NAME_",
+    "en": "Pro Controller"
+  },
+  {
+    "id": 567,
+    "ns": "TRC",
+    "key": "PS5_CONTROLLER_NAME",
+    "en": "Wireless controller"
+  },
+  {
+    "id": 568,
+    "ns": "TRC",
+    "key": "PS4_CONTROLLER_NAME",
+    "en": "DUALSHOCK®4 wireless controller"
+  },
+  {
+    "id": 569,
+    "ns": "TRC",
+    "key": "XB1_CONTROLLER_NAME",
+    "en": "Xbox Wireless controller"
+  },
+  {
+    "id": 570,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_TOUCHPAD",
+    "en": "touch pad"
+  },
+  {
+    "id": 571,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_JACK",
+    "en": "headset jack"
+  },
+  {
+    "id": 572,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_JACK",
+    "en": "stereo headset jack"
+  },
+  {
+    "id": 573,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_SOLO_STICK",
+    "en": "Stick"
+  },
+  {
+    "id": 574,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_RSTICK_SHORT_SHORT",
+    "en": "Right Stick"
+  },
+  {
+    "id": 575,
+    "ns": "TRC",
+    "key": "SWITCH_KEY_BINDING_LSTICK_SHORT",
+    "en": "Left Stick"
+  },
+  {
+    "id": 576,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_A",
+    "en": "A button"
+  },
+  {
+    "id": 577,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_B",
+    "en": "B button"
+  },
+  {
+    "id": 578,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_L1",
+    "en": "L1 button"
+  },
+  {
+    "id": 579,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_L2",
+    "en": "L2 button"
+  },
+  {
+    "id": 580,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_L3",
+    "en": "L3 button"
+  },
+  {
+    "id": 581,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_OPTIONS",
+    "en": "OPTIONS button"
+  },
+  {
+    "id": 582,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_R1",
+    "en": "R1 button"
+  },
+  {
+    "id": 583,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_R2",
+    "en": "R2 button"
+  },
+  {
+    "id": 584,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_R3",
+    "en": "R3 button"
+  },
+  {
+    "id": 585,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_SHARE",
+    "en": "SHARE button"
+  },
+  {
+    "id": 586,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_X",
+    "en": "X button"
+  },
+  {
+    "id": 587,
+    "ns": "TRC",
+    "key": "XB1_KEY_BINDING_Y",
+    "en": "Y button"
+  },
+  {
+    "id": 588,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_DOWN",
+    "en": "down button"
+  },
+  {
+    "id": 589,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_SQUARE",
+    "en": "square button"
+  },
+  {
+    "id": 590,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_CIRCLE",
+    "en": "circle button"
+  },
+  {
+    "id": 591,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_CREATE",
+    "en": "create button"
+  },
+  {
+    "id": 592,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_CROSS",
+    "en": "cross button"
+  },
+  {
+    "id": 593,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_OPTIONS",
+    "en": "options button"
+  },
+  {
+    "id": 594,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_DOWN",
+    "en": "down directional button"
+  },
+  {
+    "id": 595,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_RIGHT",
+    "en": "right directional button"
+  }
+]

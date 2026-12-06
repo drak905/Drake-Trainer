@@ -1,0 +1,674 @@
+[
+  {
+    "id": 954,
+    "ns": "UI",
+    "key": "Codex_UIText_StolasStory",
+    "en": "Several years ago, a powerful alchemist created a homunculus named Stolas. Filled with spagyric essence, the creature can instantly break down and transform components of various materials. Confined to a laboratory, Stolas worked diligently for many years under the alchemist's guidance. However, the homunculus became increasingly curious about life beyond the old shack, which he only knew about through vague descriptions from his creator. \n\nStolas was entirely devoted to the alchemist and obediently stayed hidden within the laboratory. Growing weary of his situation and yearning for freedom, Stolas secretly conducted various experiments to gain more power and independence. However, his creator soon discovered the homunculus' secret endeavors... Fearful of Stolas' newfound power and desire for freedom, the alchemist used a «captivity stone» to imprison him. The stone turned green, reflecting Stolas' unique color and abilities. Trapped, he lay dormant within the Green Stone for years. Over time, his powers, which continued to function despite his imprisonment, allowed several alchemists to harness them for their own experiments. \n\nDuring their visit to Gargamel's hovel, the Smurfs accidentally shatter the Green Stone, freeing Stolas, who escapes through a magical portal. Panicked, Gargamel's only desire is to re-imprison him. But is Stolas truly as malevolent as Gargamel makes him out to be?"
+  },
+  {
+    "id": 955,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name13",
+    "en": "Floating Islands"
+  },
+  {
+    "id": 956,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_FPS",
+    "en": "Unlimited"
+  },
+  {
+    "id": 957,
+    "ns": "UI",
+    "key": "TUTO_CAPASIGN_FOR1_2",
+    "en": "Inflicting damage and beating CrystoBeasts recharges the Smurf’s signature capacity."
+  },
+  {
+    "id": 958,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_7",
+    "en": "Inspect the barn"
+  },
+  {
+    "id": 959,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Inspect",
+    "en": "Inspect"
+  },
+  {
+    "id": 960,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Screenshakes_Sliders",
+    "en": "Camera Shake Intensity"
+  },
+  {
+    "id": 961,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Vibration_Sliders",
+    "en": "Vibration Intensity"
+  },
+  {
+    "id": 962,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_15",
+    "en": "Interact with the miners’ objects to advance"
+  },
+  {
+    "id": 963,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_InverseCam_H",
+    "en": "Invert Horizontal Camera Axis"
+  },
+  {
+    "id": 964,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Gyroscope_InverseSensiH",
+    "en": "Invert Horizontal Gyroscope Axis"
+  },
+  {
+    "id": 965,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_InverseCam_V",
+    "en": "Invert Vertical Camera Axis"
+  },
+  {
+    "id": 966,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Gyroscope_InverseSensiV",
+    "en": "Invert Vertical Gyroscope Axis"
+  },
+  {
+    "id": 967,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOID_4",
+    "en": "When it rains, it pours..."
+  },
+  {
+    "id": 968,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_PopUp_ConfirmationText",
+    "en": "Play on level {Level}?"
+  },
+  {
+    "id": 969,
+    "ns": "UI",
+    "key": "Flow_ChallFlowSummary_PopUp_SelectSmurf",
+    "en": "Play with {Smurf}?"
+  },
+  {
+    "id": 970,
+    "ns": "UI",
+    "key": "SystemMenu_Difficulty_PopUp_Confirmation",
+    "en": "Playing on {Difficulty}? Don’t panic, you can change it later if you like!"
+  },
+  {
+    "id": 971,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription01",
+    "en": "Just after the liberation of Stolas, Storm pursues him through the first portal and explores the forest."
+  },
+  {
+    "id": 972,
+    "ns": "UI",
+    "key": "SystemMenu_MaxCurrency",
+    "en": "This upgrade cannot be upgraded any more!"
+  },
+  {
+    "id": 973,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Description2",
+    "en": "All challenges available in the «Icy Ambush” chapter."
+  },
+  {
+    "id": 974,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Description1",
+    "en": "All challenges available in the «Smurf Forest” chapter."
+  },
+  {
+    "id": 975,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Description4",
+    "en": "All challenges available in the «Astral Nothingness” chapter."
+  },
+  {
+    "id": 976,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Description3",
+    "en": "All challenges available in the «Volcanic Panic” chapter."
+  },
+  {
+    "id": 977,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_EssenceStolas",
+    "en": "The essence of Stolas"
+  },
+  {
+    "id": 978,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_EssenceNeant",
+    "en": "The essence of nothingness"
+  },
+  {
+    "id": 979,
+    "ns": "UI",
+    "key": "Codex_UIText_Soft Currency",
+    "en": "The essence of nothingness allows you to improve the SmurfoMix's stats. Give them a try!"
+  },
+  {
+    "id": 980,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_EssenceVitale",
+    "en": "The vital essence"
+  },
+  {
+    "id": 981,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa1_Capa1Description",
+    "en": "Using the Hurricane Arrow triggers a slowdown!"
+  },
+  {
+    "id": 982,
+    "ns": "UI",
+    "key": "General_NamePlace_Volcano3",
+    "en": "Volcanic Panic"
+  },
+  {
+    "id": 983,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa2_Capa2DescriptionCrystal",
+    "en": "The Carott’n has even more health points!"
+  },
+  {
+    "id": 984,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa2_Capa2Description",
+    "en": "The Carott’n has more health points!"
+  },
+  {
+    "id": 985,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa3_Capa3Description",
+    "en": "The Carott’n conjures up a Flora Medicina when it is fully consumed by a CrystoBeast!"
+  },
+  {
+    "id": 986,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa3_Capa3DescriptionCrystal",
+    "en": "The Carott’n conjures up a Flora Substantia when it is fully consumed!"
+  },
+  {
+    "id": 987,
+    "ns": "UI",
+    "key": "Codex_UIText_Miel",
+    "en": "The StickAll offers a very high rate of fire but has a reduced range. Its special effect allows you to immobilize enemies!"
+  },
+  {
+    "id": 988,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Cristallisation",
+    "en": "The Crystallization"
+  },
+  {
+    "id": 989,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_PierreVerte",
+    "en": "The Green Stone"
+  },
+  {
+    "id": 990,
+    "ns": "UI",
+    "key": "Codex_UIText_PierreVerte",
+    "en": "The Green Stone is currently in the clutches of Gargamel. He is using it for his Philosopher's Stone project. It appears that he knows more about the Stone than he lets on. Unfortunately, during their visit to Gargamel's hovel, the Smurfs accidentally break the Green Stone, unleashing an entity named Stolas, who escapes through a magical portal. Stolas' goal is to free himself from his magical bond with the Stone and no longer be a slave to alchemists. To achieve this, Stolas needs essence of life harvested from the fauna and flora across the Cursed Land. \n\nBy harvesting this essence, Stolas transforms matter and alters the environment. If he goes on, it won't just be a patch of land that he will destroy, but the entire Cursed Land! The Smurfs must now prevent Stolas from destroying the world by gathering enough essence of nothingness. This corruption spreads across nature through strange crystals and formidable enemies... With enough essence, Gargamel intends to rebuild a new Green Stone to imprison Stolas and put an end to his vengeance."
+  },
+  {
+    "id": 991,
+    "ns": "UI",
+    "key": "TIPS_COMBAT_GLOBAL_3",
+    "en": "Dash allows you to escape from tough situations in a flash!"
+  },
+  {
+    "id": 992,
+    "ns": "UI",
+    "key": "TIPS_SUBSTANCE_GLOBAL_8",
+    "en": "The CatchAll Substance allows you to attract both obstacles and CrystoBeasts."
+  },
+  {
+    "id": 993,
+    "ns": "UI",
+    "key": "TIPS_SUBSTANCE_GLOBAL_2",
+    "en": "The StickAll Substance is very effective at short range."
+  },
+  {
+    "id": 994,
+    "ns": "UI",
+    "key": "TIPS_SUBSTANCE_GLOBAL_3",
+    "en": "The StickAll Substance allows you to secure obstacles."
+  },
+  {
+    "id": 995,
+    "ns": "UI",
+    "key": "TIPS_META_GLOBAL_1",
+    "en": "The PushAll Substance is very effective against groups of CrystoBeasts."
+  },
+  {
+    "id": 996,
+    "ns": "UI",
+    "key": "TIPS_SUBSTANCE_GLOBAL_6",
+    "en": "The PushAll Substance allows you to repel obstacles."
+  },
+  {
+    "id": 997,
+    "ns": "UI",
+    "key": "Tuto_CapaSign_05",
+    "en": "The circle is complete!"
+  },
+  {
+    "id": 998,
+    "ns": "UI",
+    "key": "TIPS_UPGRADE_GLOBAL_1",
+    "en": "Curiosity has its upsides. Change the powers regularly to see what you like best!"
+  },
+  {
+    "id": 999,
+    "ns": "UI",
+    "key": "Codex_UIText_Forêt",
+    "en": "The dense and peaceful forest conceals the location of the Smurf Village from unwanted eyes, especially those of Gargamel. Beyond the forest, a farmer named Father Fourchotte has a large field of pumpkins that he sells for the Samhain Festival. Gargamel and Father Fourchotte don't seem to get along which, as you might expect, isn’t surprising! \n\nA little further along the enchanted river, humans are trying to extract gold using a peculiar technique. By harnessing the power of the river's currents, they hope to collect gold flakes and nuggets that will make them rich."
+  },
+  {
+    "id": 1000,
+    "ns": "UI",
+    "key": "Codex_UIText_Masure",
+    "en": "Gargamel's hovel is, much like him, gloomy and dirty: cockroaches roam around the scrolls on the floor, and vials of past experiments sit alongside a half-eaten soup. In short, it is far from being a welcoming place for a little Smurf! Yet, they dare to defy Papa Smurf's orders and venture into the sorcerer's lair in search of the strange Green Stone..."
+  },
+  {
+    "id": 1001,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_DescriptionMountain",
+    "en": "Your pursuit of Stolas continues into Icy Lands! Is it the cold, or are your teeth chattering from fear?"
+  },
+  {
+    "id": 1002,
+    "ns": "UI",
+    "key": "TUTO_CHOPTOU_FOR2_2",
+    "en": "The CatchAll Substance allows you to charge up your shots! The more you charge, the more projectiles you fire."
+  },
+  {
+    "id": 1003,
+    "ns": "UI",
+    "key": "TUTO_CHOPTOU_FOR2_1",
+    "en": "The CatchAll Substance... Catches everything!"
+  },
+  {
+    "id": 1004,
+    "ns": "UI",
+    "key": "TIPS_SUBSTANCE_GLOBAL_1",
+    "en": "The StickAll Substance allows you to immobilize CrystoBeasts."
+  },
+  {
+    "id": 1005,
+    "ns": "UI",
+    "key": "TUTO_POUSSTOU_FOR2_1",
+    "en": "The PushAll Substance spreads between the CrystoBeasts, but also to the environment!"
+  },
+  {
+    "id": 1006,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_LoadSure",
+    "en": "{SlotNum} is empty, do you want to create a new backup and start a game in this slot?"
+  },
+  {
+    "id": 1007,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name3",
+    "en": "Labyrin'Tics"
+  },
+  {
+    "id": 1008,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_3",
+    "en": "Start going downhill"
+  },
+  {
+    "id": 1009,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_MenuText_Language",
+    "en": "Language"
+  },
+  {
+    "id": 1010,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Audio_AudioLanguage",
+    "en": "Audio language"
+  },
+  {
+    "id": 1011,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_BlablaSchtroumpf",
+    "en": "The Smurfie-Talkie"
+  },
+  {
+    "id": 1012,
+    "ns": "UI",
+    "key": "Skin_Name_All_Cristomoth",
+    "en": "Adorable Outfit"
+  },
+  {
+    "id": 1013,
+    "ns": "UI",
+    "key": "Skin_Name_All_Crystal",
+    "en": "Corrupted Outfit"
+  },
+  {
+    "id": 1014,
+    "ns": "UI",
+    "key": "Skin_Name_All_Aviator",
+    "en": "Explorer Outfit"
+  },
+  {
+    "id": 1015,
+    "ns": "UI",
+    "key": "Skin_Name_All_Snow",
+    "en": "Chilly Outfit"
+  },
+  {
+    "id": 1016,
+    "ns": "UI",
+    "key": "Skin_Name_All_Base",
+    "en": "Standard Outfit"
+  },
+  {
+    "id": 1017,
+    "ns": "UI",
+    "key": "Skin_Name_All_Scarecrow",
+    "en": "Farmer Outfit"
+  },
+  {
+    "id": 1018,
+    "ns": "UI",
+    "key": "Skin_Name_All_Spooky",
+    "en": "Terrifying Outfit"
+  },
+  {
+    "id": 1019,
+    "ns": "UI",
+    "key": "Codex_UIText_Pétro Boxer",
+    "en": "The CrystalSlap is quick and agile: keep moving to avoid its attacks and counter-attack when it is stunned. Its whirlwind charge leaves behind small puddles of crystallization on the ground. Be careful where you step!"
+  },
+  {
+    "id": 1020,
+    "ns": "UI",
+    "key": "Codex_UIText_ChampiBoxer",
+    "en": "The CrystalSlap is quick and agile: keep moving to avoid its attacks and counter-attack when it is stunned."
+  },
+  {
+    "id": 1021,
+    "ns": "UI",
+    "key": "Codex_UIText_Crystallizo Boxer",
+    "en": "The CrystalSlap is quick and agile: keep moving to avoid its attacks and counter-attack when it is stunned. Its whirlwind charge leaves behind small crystals on the ground. Destroy them quickly!"
+  },
+  {
+    "id": 1022,
+    "ns": "UI",
+    "key": "TIPS_NME_GLOBAL_6",
+    "en": "The CrystoShift’s abdomen is more fragile."
+  },
+  {
+    "id": 1023,
+    "ns": "UI",
+    "key": "Codex_UIText_Grand Schtroumpf",
+    "en": "Papa Smurf was going about his business peacefully when he is suddenly teleported to Gargamel's hovel. And he won’t like what he is about to discover..."
+  },
+  {
+    "id": 1024,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa1_Capa1Description",
+    "en": "The Alchemical Mixture charges more quickly!"
+  },
+  {
+    "id": 1025,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerC2Description",
+    "en": "The Pusho Boom and the SmurfoSplat reflect the CrystoBeast projectiles!"
+  },
+  {
+    "id": 1026,
+    "ns": "UI",
+    "key": "TIPS_COMBAT_GLOBAL_5",
+    "en": "The Pusho Boom and the SmurfoSplat are very effective if you find yourself overwhelmed by CrystoBeasts."
+  },
+  {
+    "id": 1027,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerC1Description",
+    "en": "The Pusho Boom and the SmurfoSplat stun the CrystoBeasts!"
+  },
+  {
+    "id": 1028,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_13",
+    "en": "Handy Smurf improves his SmurfoMix to prevent temporary overheating"
+  },
+  {
+    "id": 1029,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription06",
+    "en": "Dimwitty must avoid the avalanche started by Stolas and find a portal that will take him back to the Hovel."
+  },
+  {
+    "id": 1030,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_11",
+    "en": "Dimwitty can throw a carrot to attract the CrystoBeasts and create a diversion!"
+  },
+  {
+    "id": 1031,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription05",
+    "en": "Guided by the Smurfs from Gargamel’s hovel, Dimwitty tries his best to find his way..."
+  },
+  {
+    "id": 1032,
+    "ns": "UI",
+    "key": "Codex_UIText_Grognon",
+    "en": "Grouchy would have preferred grumbling quietly to himself rather than being locked up with Gargamel and Brainy."
+  },
+  {
+    "id": 1033,
+    "ns": "UI",
+    "key": "Codex_UIText_Lunettes",
+    "en": "Brainy knew that something was going on behind Papa Smurf’s back… So he secretly follows Handy and Storm to the hovel. To prove that he can also save the world, he won’t hesitate to get involved and fight Stolas and the CrystoBeasts! \n\nSpecial ability: Brainy Smurf can throw his Alchemical Mixture vial to defend himself against attackers. When it explodes, the vial covers a large area, which is very handy for getting rid of numerous CrystoBeasts!"
+  },
+  {
+    "id": 1034,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_12",
+    "en": "Brainy Smurf throws an alchemical vial that can cause damage to a large area."
+  },
+  {
+    "id": 1035,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription08",
+    "en": "Brainy Smurf recognizes a path leading directly to Smurf Paradise."
+  },
+  {
+    "id": 1036,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription07",
+    "en": "Brainy Smurf travels to the Burning Volcano to try to find Stolas and stop his destructive rage."
+  },
+  {
+    "id": 1037,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_SchtroumpfoMix",
+    "en": "The SmurfoMix"
+  },
+  {
+    "id": 1038,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_OverheatDescription",
+    "en": "The SmurfoMix heats up less with each use of the CatchAll."
+  },
+  {
+    "id": 1039,
+    "ns": "UI",
+    "key": "Tuto_Panel_2P_01",
+    "en": "The SmurfoMix has its own little autonomous robot capable of shooting with {Shoot} and aiming with {Aim}!"
+  },
+  {
+    "id": 1040,
+    "ns": "UI",
+    "key": "Tuto_Panel_2P_02",
+    "en": "The SmurfoMix only has one tank: both players can use the substance with {SwitchSubstance}, but only one at a time."
+  },
+  {
+    "id": 1041,
+    "ns": "UI",
+    "key": "TUTO_SUBSTANCE_FOR2_4",
+    "en": "The SmurfoMix can now fire a new substance. Warning: it can only contain one substance at a time."
+  },
+  {
+    "id": 1042,
+    "ns": "UI",
+    "key": "TUTO_SUBSTANCE_FOR2_1",
+    "en": "The SmurfoMix now allows you to fire a StickAll Substance. Warning: Converting shots into StickAll makes the SmurfoMix heat up!"
+  },
+  {
+    "id": 1043,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description6",
+    "en": "Stolas’s clone has retreated to its den to prepare new mischief!"
+  },
+  {
+    "id": 1044,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa3_Capa3Description",
+    "en": "The SmufoMix's overheating level is temporarily held every time you hit a CrystoBeast with a Hurricane Arrow."
+  },
+  {
+    "id": 1045,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa3_Capa3DescriptionCrystal",
+    "en": "The SmurfoMix's overheating level is held for a longer duration!"
+  },
+  {
+    "id": 1046,
+    "ns": "UI",
+    "key": "TUTO_Dash_INTRO_1",
+    "en": "The SmurfoMix can also propel you horizontally"
+  },
+  {
+    "id": 1047,
+    "ns": "UI",
+    "key": "Codex_UIText_Gargamel",
+    "en": "For once, the wizard Gargamel is not the source of all troubles. The old grump had been keeping the Green Stone safely in his possession for his strange experiments, but he did not anticipate that the little Smurfs would come and thwart his plans. He certainly did not expect them to cause enormous problems throughout the entire Cursed Land!"
+  },
+  {
+    "id": 1048,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description18",
+    "en": "The memory of the fight with Stolas remains in the Astral Nothingness, and it seems to be a bit... Fantastical."
+  },
+  {
+    "id": 1049,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerB1Description",
+    "en": "Time is slowed when the shot is completely charged!"
+  },
+  {
+    "id": 1050,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerC2Description",
+    "en": "The CrystoBeasts trigger explosions with each shot they receive from the Green Stone!"
+  },
+  {
+    "id": 1051,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description2",
+    "en": "There are so many CrystoBeasts in this small arena. Keep moving and don’t let them trap you!"
+  },
+  {
+    "id": 1052,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description12",
+    "en": "The CrystoBeasts pave the way through this field of steps!"
+  },
+  {
+    "id": 1053,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa1_Capa1Description",
+    "en": "The CrystoBeasts take damage with every mouthful!"
+  },
+  {
+    "id": 1054,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa1_Capa1DescriptionCrystal",
+    "en": "The CrystoBeasts take even more damage!"
+  },
+  {
+    "id": 1055,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description5",
+    "en": "The CrystoBeasts have agreed to give you a special welcome to their domain: an aerial ballet with CrystoShifts is in store!"
+  },
+  {
+    "id": 1056,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_SlowDescription",
+    "en": "The CrystoBeasts are slowed even more by the StickAll Substance."
+  },
+  {
+    "id": 1057,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_DuoCDescription",
+    "en": "The CrystoBeasts suffer a penalty which makes them extra vulnerable to the Green Stone’s shots!"
+  },
+  {
+    "id": 1058,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerC1Description",
+    "en": "CrystoBeasts hit by the PushAll Substance can be repelled with every shot from the Green Stone!"
+  },
+  {
+    "id": 1059,
+    "ns": "UI",
+    "key": "TIPS_NME_GLOBAL_5",
+    "en": "The CrystoToad takes more damage when you fire at its inflated throat."
+  },
+  {
+    "id": 1060,
+    "ns": "UI",
+    "key": "TUTO_WEAKPOINT_FOR3_1",
+    "en": "CrystoToads are more vulnerable when they inflate their throats."
+  },
+  {
+    "id": 1061,
+    "ns": "UI",
+    "key": "Codex_UIText_Cristotique",
+    "en": "CrystoTics aren't much of a threat when they are alone, but they can be real troublemakers when there are several of them. Don't let them get close to you!"
+  },
+  {
+    "id": 1062,
+    "ns": "UI",
+    "key": "TIPS_COMBAT_GLOBAL_4",
+    "en": "The Portals allow you to instantly travel from one side of the arena to the other!"
+  },
+  {
+    "id": 1063,
+    "ns": "UI",
+    "key": "SystemMenu_TitleScreen_Title_TitleText",
+    "en": "The Smurfs 2: The Prisoner of the Green Stone"
+  },
+  {
+    "id": 1064,
+    "ns": "UI",
+    "key": "Codex_UIText_Prologue",
+    "en": "The Smurfs want to organize a grand party in the village to celebrate their friendship with the Girls. However, Chef, who is overwhelmed by the numerous orders he has to complete, doesn't know which way to turn… Always ready to help, Handy offers to build a snack-making machine for Chef so he can make his cakes instantly. \n\nHandy takes the trusted Smurfizer, previously used to defeat the Vileaf, and makes a few adjustments to make it more suitable for this new task… Baking! Like the Smurfizer, the SmurfoMix can suck up and shoot out various objects. In a shake of a Smurf’s tail, Chef can use the SmurfoMix to gather all his ingredients, mix them, transform them, and fire out a ready-made cake. Unfortunately... This only works on paper. The SmurfoMix lacks power so it can only produce little balls of flour! \n\nAfter conducting some research in Papa Smurf’s lab, Handy finds a way to increase the power of the SmurfoMix: the Green Stone. The object has the power to assemble and transform matter, which is perfect for the SmurfoMix’s functionalities. Without hesitation, Handy, accompanied by Storm, head to Gargamel's hovel in search of the enigmatic Green Stone…"
+  },
+  {
+    "id": 1065,
+    "ns": "UI",
+    "key": "TIPS_COMBAT_GLOBAL_2",
+    "en": "The substances each have their own powers. Don’t forget to change them regularly during a fight!"
+  }
+]

@@ -1,0 +1,1184 @@
+[
+  {
+    "id": 757,
+    "ns": "UI",
+    "key": "Codex_UIText_Pétro Beille",
+    "en": "This little flying CrystoBeast shoots projectiles that are easy to avoid. Well... when there's only one of them. Its projectiles leave behind a small crystallization puddle as they hit the ground. Be careful where you step!"
+  },
+  {
+    "id": 758,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Bumper",
+    "en": "Fungi Bumper"
+  },
+  {
+    "id": 759,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_DuoBDescription",
+    "en": "Change the substance’s behavior to make it even more effective!"
+  },
+  {
+    "id": 760,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_DuoBDescription",
+    "en": "Change the Green Stone’s firing behavior to make it even more effective!"
+  },
+  {
+    "id": 761,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_3",
+    "en": "Change of plan: Go to the mine"
+  },
+  {
+    "id": 762,
+    "ns": "UI",
+    "key": "SystemMenu_Pause_PopUp_Difficulty",
+    "en": "Changing the difficulty will take you back to the last control point? Warning, progress since the last save will be lost!"
+  },
+  {
+    "id": 763,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Cristomoth",
+    "en": "Adorable Hat"
+  },
+  {
+    "id": 764,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Crystal",
+    "en": "Corrupted Hat"
+  },
+  {
+    "id": 765,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Aviator",
+    "en": "Explorer Hat"
+  },
+  {
+    "id": 766,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Snow",
+    "en": "Chilly Hat"
+  },
+  {
+    "id": 767,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Scarecrow",
+    "en": "Farmer Hat"
+  },
+  {
+    "id": 768,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Base",
+    "en": "Smurf Hat"
+  },
+  {
+    "id": 769,
+    "ns": "UI",
+    "key": "Skin_Name_Head_Spooky",
+    "en": "Terrifying Hat"
+  },
+  {
+    "id": 770,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_MapModeChapter",
+    "en": "Chapter"
+  },
+  {
+    "id": 771,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_MenuSubName_Name",
+    "en": "Chapters"
+  },
+  {
+    "id": 772,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa1_Capa1DescriptionCrystal",
+    "en": "Each CrystoBeast beaten with the Alchemical Mixture charges the next Alchemical Mixture!"
+  },
+  {
+    "id": 773,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_9",
+    "en": "Every Smurf has a signature capacity that they can execute with {SignatureCapacity}."
+  },
+  {
+    "id": 774,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa3_Capa3Description",
+    "en": "All damage from Alchemical Mixtures temporarily holds the overheating level of the SmurfoMix."
+  },
+  {
+    "id": 775,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerA2Description",
+    "en": "Each projectile explodes into three small extra projectiles for maximum chaos."
+  },
+  {
+    "id": 776,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerB2Name",
+    "en": "Detonating Charge"
+  },
+  {
+    "id": 777,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerB1Name",
+    "en": "Tactical Charge"
+  },
+  {
+    "id": 778,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LoadingStatus_LoadingText",
+    "en": "Loading"
+  },
+  {
+    "id": 779,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Load",
+    "en": "Load"
+  },
+  {
+    "id": 780,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_16",
+    "en": "Find a visual landmark"
+  },
+  {
+    "id": 781,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerA1Name",
+    "en": "Surgical"
+  },
+  {
+    "id": 782,
+    "ns": "UI",
+    "key": "GameplayMenu_NewModifiers_PopUp_Interactable",
+    "en": "Choose"
+  },
+  {
+    "id": 783,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_GameMode",
+    "en": "Choose game mode"
+  },
+  {
+    "id": 784,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_ScreenChoice",
+    "en": "Screen Choice"
+  },
+  {
+    "id": 785,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_ChangeDifficulty",
+    "en": "Difficulty Selection"
+  },
+  {
+    "id": 786,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name14",
+    "en": "Chasing Waterfalls"
+  },
+  {
+    "id": 787,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name5",
+    "en": "Peak-a-boo"
+  },
+  {
+    "id": 788,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_GraphicsQuality_Cinematic",
+    "en": "Cinematic"
+  },
+  {
+    "id": 789,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Keyboard",
+    "en": "Keyboard"
+  },
+  {
+    "id": 790,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_ContinueConfirm",
+    "en": "Press a button to continue"
+  },
+  {
+    "id": 791,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_9",
+    "en": "Fight Stolas"
+  },
+  {
+    "id": 792,
+    "ns": "UI",
+    "key": "Tuto_CapaSign_04",
+    "en": "Just like with the Powers of the Green Stone, the upgrades for the Signature Capacity require Gems of Nothingness!"
+  },
+  {
+    "id": 793,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Start",
+    "en": "Start"
+  },
+  {
+    "id": 794,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_Completion",
+    "en": "Completion"
+  },
+  {
+    "id": 795,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Confirm",
+    "en": "Confirm"
+  },
+  {
+    "id": 796,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_14",
+    "en": "Continue to use the portals"
+  },
+  {
+    "id": 797,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_21",
+    "en": "Continue moving forward"
+  },
+  {
+    "id": 798,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_3",
+    "en": "Continue exploring"
+  },
+  {
+    "id": 799,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Continue",
+    "en": "Continue"
+  },
+  {
+    "id": 800,
+    "ns": "UI",
+    "key": "General_NamePlace_Défis",
+    "en": "The Vanished Country"
+  },
+  {
+    "id": 801,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_MovementsCamera",
+    "en": "Control Camera"
+  },
+  {
+    "id": 802,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_MenuText_Control",
+    "en": "Controls"
+  },
+  {
+    "id": 803,
+    "ns": "UI",
+    "key": "TUTO_SUBSTANCE_FOR2_2",
+    "en": "Converting your shot into StickAll Substance seems to have reduced its power and it can no longer destroy the crystals. To destroy them, switch back to a Green Stone shot."
+  },
+  {
+    "id": 804,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Cool",
+    "en": "Cool!"
+  },
+  {
+    "id": 805,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_CACNameLong",
+    "en": "Melee"
+  },
+  {
+    "id": 806,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_DuoCName",
+    "en": "Melee increased"
+  },
+  {
+    "id": 807,
+    "ns": "UI",
+    "key": "SystemMenu_Cosmetic_Unlock",
+    "en": "New Skin Unlocked!"
+  },
+  {
+    "id": 808,
+    "ns": "UI",
+    "key": "TIPS_META_GLOBAL_2",
+    "en": "Costumes, gems... The challenges offer many rewards!"
+  },
+  {
+    "id": 809,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Sprint",
+    "en": "Sprint"
+  },
+  {
+    "id": 810,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_VideoCameShort",
+    "en": "Short"
+  },
+  {
+    "id": 811,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_06",
+    "en": "Cost of selected upgrades. Unfortunately you don't have enough {SoftCurrency} for the Health Points upgrades!"
+  },
+  {
+    "id": 812,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_05",
+    "en": "Cost of upgrades"
+  },
+  {
+    "id": 813,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description10",
+    "en": "Here comes the Toad!"
+  },
+  {
+    "id": 814,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name10",
+    "en": "Toad in the Hovel"
+  },
+  {
+    "id": 815,
+    "ns": "UI",
+    "key": "GameplayMenu_Medals__Crystal",
+    "en": "Crystal"
+  },
+  {
+    "id": 816,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristalNeant",
+    "en": "Crystal of nothingness"
+  },
+  {
+    "id": 817,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoBaffe",
+    "en": "CrystoSlap"
+  },
+  {
+    "id": 818,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoBang",
+    "en": "CrystoBang"
+  },
+  {
+    "id": 819,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoBêtes",
+    "en": "CrystoBeasts"
+  },
+  {
+    "id": 820,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoCraps",
+    "en": "CrystoToad"
+  },
+  {
+    "id": 821,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoGuêpe",
+    "en": "CrystoWasp"
+  },
+  {
+    "id": 822,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoMite",
+    "en": "CrystoMite"
+  },
+  {
+    "id": 823,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_CristoPaps",
+    "en": "CrystoShift"
+  },
+  {
+    "id": 824,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Cristotique",
+    "en": "Crystotic"
+  },
+  {
+    "id": 825,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_MenuText_Credits",
+    "en": "Credits"
+  },
+  {
+    "id": 826,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Cursor_Visible",
+    "en": "Cursor Always Visible"
+  },
+  {
+    "id": 827,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa3_Capa3Name",
+    "en": "The Carrot Cycle"
+  },
+  {
+    "id": 828,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa3_Capa3NameCrystal",
+    "en": "The Carrot Cycle (Crystal)"
+  },
+  {
+    "id": 829,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Coeur",
+    "en": "Heart of weakness"
+  },
+  {
+    "id": 830,
+    "ns": "UI",
+    "key": "General_NamePlace_Forest1",
+    "en": "Heart of the Forest"
+  },
+  {
+    "id": 831,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_DMGNameShort",
+    "en": "DMG"
+  },
+  {
+    "id": 832,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Daltonisme_01",
+    "en": "Daltonism"
+  },
+  {
+    "id": 833,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description18Locked",
+    "en": "The last bitter memories hide in the crater."
+  },
+  {
+    "id": 834,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description17Locked",
+    "en": "The heart of its misery hides in the noxious arteries..."
+  },
+  {
+    "id": 835,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description10Locked",
+    "en": "I can hear it croaking from the Hovel. Return to the adventure to find this evil toad!"
+  },
+  {
+    "id": 836,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description14",
+    "en": "With caves hidden behind the waterfalls, the CrystoBeasts seem to have the same pleasures as us..."
+  },
+  {
+    "id": 837,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_8",
+    "en": "Follow the river"
+  },
+  {
+    "id": 838,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_29",
+    "en": "Descend the cliff"
+  },
+  {
+    "id": 839,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_23",
+    "en": "Descend the miners’ staircases"
+  },
+  {
+    "id": 840,
+    "ns": "UI",
+    "key": "General_NamePlace_Mountain 3",
+    "en": "Vertiginous Descent"
+  },
+  {
+    "id": 841,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Daltonisme_04",
+    "en": "Deuteranopia"
+  },
+  {
+    "id": 842,
+    "ns": "UI",
+    "key": "SystemMenu_Pause_Interactable_Difficulty",
+    "en": "Difficulty"
+  },
+  {
+    "id": 843,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_5",
+    "en": "Head for the edge of the forest and take the portal"
+  },
+  {
+    "id": 844,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_VideoCameraLength",
+    "en": "Camera distance"
+  },
+  {
+    "id": 845,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_9",
+    "en": "That’s too bad, you need to find another path..."
+  },
+  {
+    "id": 846,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa3_Capa3NameCrystal",
+    "en": "Double Dose (Crystal)"
+  },
+  {
+    "id": 847,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_DoubleNoun",
+    "en": "Double Jump"
+  },
+  {
+    "id": 848,
+    "ns": "UI",
+    "key": "Stolas_Encounter_01",
+    "en": "Stolas' Double"
+  },
+  {
+    "id": 849,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_QuestHint_Display",
+    "en": "Quest Indicator Duration"
+  },
+  {
+    "id": 850,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_31",
+    "en": "Unblock the path using a substance"
+  },
+  {
+    "id": 851,
+    "ns": "UI",
+    "key": "Flow_ChallStart_Text_Start",
+    "en": "Start of the Challenge"
+  },
+  {
+    "id": 852,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name1",
+    "en": "A First For Everything"
+  },
+  {
+    "id": 853,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa1_Capa1Name",
+    "en": "Accelerated Decoction"
+  },
+  {
+    "id": 854,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_OptionsDefault",
+    "en": "Default"
+  },
+  {
+    "id": 855,
+    "ns": "UI",
+    "key": "Flow_ChallEndWin_Title_Win",
+    "en": "Challenge Complete"
+  },
+  {
+    "id": 856,
+    "ns": "UI",
+    "key": "SystemMenu_Defi_Unlock",
+    "en": "Challenge Unlocked!"
+  },
+  {
+    "id": 857,
+    "ns": "UI",
+    "key": "Flow_ChallEndLose_Title_Text",
+    "en": "Challenge failed"
+  },
+  {
+    "id": 858,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_Challenges",
+    "en": "Challenges"
+  },
+  {
+    "id": 859,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Title2",
+    "en": "Icy Ambush Challenges"
+  },
+  {
+    "id": 860,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_MenuSubName_NameA",
+    "en": "Smurf Forest Challenges"
+  },
+  {
+    "id": 861,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Title4",
+    "en": "Astral Nothingness Challenges"
+  },
+  {
+    "id": 862,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Title3",
+    "en": "Volcanic Panic Challenges"
+  },
+  {
+    "id": 863,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa1_Capa1NameCrystal",
+    "en": "Deflation (Crystal)"
+  },
+  {
+    "id": 864,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_DMGNameLong",
+    "en": "Damage"
+  },
+  {
+    "id": 865,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerC1Name",
+    "en": "Shared Damage"
+  },
+  {
+    "id": 866,
+    "ns": "UI",
+    "key": "Tuto_Deplacement_Camera",
+    "en": "Move around with {Movements} and move the camera with {MoveCamera}"
+  },
+  {
+    "id": 867,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_17",
+    "en": "Hurry, find an exit!"
+  },
+  {
+    "id": 868,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_2P_Cancel",
+    "en": "Disable 2 Player Mode"
+  },
+  {
+    "id": 869,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_DisabledM",
+    "en": "Disabled"
+  },
+  {
+    "id": 870,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerB2Name",
+    "en": "Manual Detonation"
+  },
+  {
+    "id": 871,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_1",
+    "en": "Destroy the crystallization to continue"
+  },
+  {
+    "id": 872,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_8",
+    "en": "Destroy the blocking crystals"
+  },
+  {
+    "id": 873,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_5",
+    "en": "Destroy the blocking crystals to cross"
+  },
+  {
+    "id": 874,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_4",
+    "en": "Destroy the crystallized hearts"
+  },
+  {
+    "id": 875,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Dezoom",
+    "en": "Zoom Out"
+  },
+  {
+    "id": 876,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_SlowNameShort",
+    "en": "STU"
+  },
+  {
+    "id": 877,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_9",
+    "en": "Escape the avalanche"
+  },
+  {
+    "id": 878,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_DuoAName",
+    "en": "Weak Point Effect"
+  },
+  {
+    "id": 879,
+    "ns": "UI",
+    "key": "Tuto_CapaSign_02",
+    "en": "Effects"
+  },
+  {
+    "id": 880,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Audio_SFX",
+    "en": "Special effects"
+  },
+  {
+    "id": 881,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_GraphicsQuality_High",
+    "en": "High"
+  },
+  {
+    "id": 882,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Slot_Empty",
+    "en": "Empty Slot"
+  },
+  {
+    "id": 883,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_10",
+    "en": "Use the VinoFlore to cross"
+  },
+  {
+    "id": 884,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_22",
+    "en": "Take the left-hand path"
+  },
+  {
+    "id": 885,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_5",
+    "en": "Take the miners’ path"
+  },
+  {
+    "id": 886,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_19",
+    "en": "Take the portal"
+  },
+  {
+    "id": 887,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_12",
+    "en": "By leveling up, you can unlock powers that add new ways to play!"
+  },
+  {
+    "id": 888,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription04",
+    "en": "Dimwitty was playing with the SmurfoMix and unfortunately hurtled through the portal towards the Snowy Mountains."
+  },
+  {
+    "id": 889,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription02",
+    "en": "As she tracks Stolas, Storm discovers the presence of several portals leading to a strange place..."
+  },
+  {
+    "id": 890,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa2_Capa2DescriptionCrystal",
+    "en": "Even more little Alchemical Mixtures!"
+  },
+  {
+    "id": 891,
+    "ns": "UI",
+    "key": "Codex_UIText_Ennemies_Title",
+    "en": "Enemies"
+  },
+  {
+    "id": 892,
+    "ns": "UI",
+    "key": "General_NamePlace_Mountain 2",
+    "en": "Depths of the Mountain"
+  },
+  {
+    "id": 893,
+    "ns": "UI",
+    "key": "TUTO_DEFI_FOR1_1",
+    "en": "Enter the portal to attempt a challenge smurfed specially for you!"
+  },
+  {
+    "id": 894,
+    "ns": "UI",
+    "key": "TUTO_OVERHEAT_FOR1_1",
+    "en": "Overheating slows your movements and makes you lose your substance. Wait until the SmurfoMix cools down."
+  },
+  {
+    "id": 895,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_GraphicsQuality_Epic",
+    "en": "Epic"
+  },
+  {
+    "id": 896,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_2P_CancelConfirm",
+    "en": "Are you sure you want to deactivate 2 Player Mode?"
+  },
+  {
+    "id": 897,
+    "ns": "UI",
+    "key": "Flow_ChallEndLose_PopUp_Text2",
+    "en": "Are you sure you want to quit the Challenge and return to the adventure?"
+  },
+  {
+    "id": 898,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_1",
+    "en": "Climb the waterfall"
+  },
+  {
+    "id": 899,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_10",
+    "en": "Climb the mountain"
+  },
+  {
+    "id": 900,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_17",
+    "en": "Climb the structure to get to the heights"
+  },
+  {
+    "id": 901,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name12",
+    "en": "One Step at a Time"
+  },
+  {
+    "id": 902,
+    "ns": "UI",
+    "key": "TIPS_NME_GLOBAL_2",
+    "en": "Try to isolate the CrystoSlaps to make them easier to beat!"
+  },
+  {
+    "id": 903,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Stolas_Essence02",
+    "en": "Essence of Stolas collected!"
+  },
+  {
+    "id": 904,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Stolas_Essence01",
+    "en": "Essence of Stolas collected, return to Handy for new upgrade!"
+  },
+  {
+    "id": 905,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_1",
+    "en": "Explore the forest"
+  },
+  {
+    "id": 906,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_37",
+    "en": "Explore the barn"
+  },
+  {
+    "id": 907,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_11",
+    "en": "Explore the affected area"
+  },
+  {
+    "id": 908,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_6",
+    "en": "Explore the area around the cabin"
+  },
+  {
+    "id": 909,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_22",
+    "en": "Explore the area"
+  },
+  {
+    "id": 910,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_FBLNameShort",
+    "en": "WPT"
+  },
+  {
+    "id": 911,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_CameraAuto_Faible",
+    "en": "Weak"
+  },
+  {
+    "id": 912,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerC1Name",
+    "en": "Weakness"
+  },
+  {
+    "id": 913,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description8Locked",
+    "en": "Faults and crevasses hide the portal you seek!"
+  },
+  {
+    "id": 914,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description11",
+    "en": "Let the sound of the PushAll echo through the valleys of Astral Nothingness!"
+  },
+  {
+    "id": 915,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_Fenetre",
+    "en": "Windowed"
+  },
+  {
+    "id": 916,
+    "ns": "UI",
+    "key": "SystemMenu_Panel_EndGame_Text02",
+    "en": "Windowed Full Screen"
+  },
+  {
+    "id": 917,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_OptionsWindowedFullscreen",
+    "en": "Full Screen Windowed"
+  },
+  {
+    "id": 918,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Close",
+    "en": "Close"
+  },
+  {
+    "id": 919,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Daltonisme",
+    "en": "Color Blindness Filter"
+  },
+  {
+    "id": 920,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name2",
+    "en": "Creeper Arena"
+  },
+  {
+    "id": 921,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_FloraGemmes",
+    "en": "Flora Gems"
+  },
+  {
+    "id": 922,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa0_Name",
+    "en": "Hurricane Arrow"
+  },
+  {
+    "id": 923,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa3_Capa3Name",
+    "en": "Ice Arrow"
+  },
+  {
+    "id": 924,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa3_Capa3NameCrystal",
+    "en": "Ice Arrow (Crystal)"
+  },
+  {
+    "id": 925,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name8",
+    "en": "Gone with the Wind"
+  },
+  {
+    "id": 926,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_AssistAim_Forte",
+    "en": "Strong"
+  },
+  {
+    "id": 927,
+    "ns": "UI",
+    "key": "General_Chapters_ForestName",
+    "en": "Smurf Forest"
+  },
+  {
+    "id": 928,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_9",
+    "en": "Clear a path to the exit portal"
+  },
+  {
+    "id": 929,
+    "ns": "UI",
+    "key": "Codex_UIText_Mini Crapaud",
+    "en": "Elusive and resilient, MiniToads can attack from a distance with their lobbing shot and push you back with a direct shot!"
+  },
+  {
+    "id": 930,
+    "ns": "UI",
+    "key": "Codex_UIText_Mini Crystallizo Crapaud",
+    "en": "Elusive and resilient, MiniToads can attack from a distance with their lobbing shot and push you back with a direct shot! Its projectiles leave behind a small crystal as they hit the ground. Destroy them quickly!"
+  },
+  {
+    "id": 931,
+    "ns": "UI",
+    "key": "Codex_UIText_Mini Pétro Crapaud",
+    "en": "Elusive and resilient, MiniToads can attack from a distance with their lobbing shot and push you back with a direct shot! Its projectiles leave behind a small crystallization puddle as they hit the ground. Be careful where you step!"
+  },
+  {
+    "id": 932,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name9",
+    "en": "A Smurfy Hike"
+  },
+  {
+    "id": 933,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Glaglatique",
+    "en": "Brrrtic"
+  },
+  {
+    "id": 934,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_27",
+    "en": "Slide down or run, but whatever you do, don’t stop!"
+  },
+  {
+    "id": 935,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerA1Name",
+    "en": "Sticky"
+  },
+  {
+    "id": 936,
+    "ns": "UI",
+    "key": "GDSCH",
+    "en": "Papa Smurf"
+  },
+  {
+    "id": 937,
+    "ns": "UI",
+    "key": "General_NamePlace_Forest2",
+    "en": "Abandoned Barn"
+  },
+  {
+    "id": 938,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_Graphics",
+    "en": "Graphics"
+  },
+  {
+    "id": 939,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description9Locked",
+    "en": "Climb to the dizzying peak and vanquish the varmint!"
+  },
+  {
+    "id": 940,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Pouss-o-boum2",
+    "en": "SmurfoSplat"
+  },
+  {
+    "id": 941,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerA2Name",
+    "en": "Big Shot"
+  },
+  {
+    "id": 942,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_BigCristoGuêpe",
+    "en": "Large CrystoWasp"
+  },
+  {
+    "id": 943,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_BigCristotique",
+    "en": "Large Crystotic"
+  },
+  {
+    "id": 944,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerA2Description",
+    "en": "Generate a large quantity of Signature Capacity with each shot at a Weak Point."
+  },
+  {
+    "id": 945,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_MenuText_General",
+    "en": "General"
+  },
+  {
+    "id": 946,
+    "ns": "UI",
+    "key": "Codex_UIText_Big Cristotique",
+    "en": "Usually accompanied by multiple CrystoTics that it uses as a shield, it approaches before launching itself to the ground with a crash, triggering a powerful shockwave."
+  },
+  {
+    "id": 947,
+    "ns": "UI",
+    "key": "Codex_UIText_Big Crystallizo Tique",
+    "en": "Usually accompanied by multiple CrystoTics that it uses as a shield, it approaches before launching itself to the ground with a crash, triggering a powerful shockwave. It leaves behind small crystals when defeated. Destroy them quickly!"
+  },
+  {
+    "id": 948,
+    "ns": "UI",
+    "key": "Codex_UIText_Big Pétro Tique",
+    "en": "Usually accompanied by multiple CrystoTics that it uses as a shield, it approaches before launching itself to the ground with a crash, triggering a powerful shockwave. It leaves behind a small crystallization puddle when they are defeated. Be careful where you step!"
+  },
+  {
+    "id": 949,
+    "ns": "UI",
+    "key": "SGNNameLong_UpgradeNameLong_GreenStone",
+    "en": "Signature Capacity Generation"
+  },
+  {
+    "id": 950,
+    "ns": "UI",
+    "key": "SystemMenu_Difficulty_Difficulty_Easy",
+    "en": "Story"
+  },
+  {
+    "id": 951,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_8",
+    "en": "Use {Aim} to aim with more accuracy."
+  },
+  {
+    "id": 952,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_DescriptionVoid",
+    "en": "It’s time to stop Stolas once and for all. And what better place than Gargamel’s Hovel? Or at least what’s left of it..."
+  },
+  {
+    "id": 953,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_Overwrite1",
+    "en": "There’s already a save in this slot! Do you want to overwrite it and start a new game? Warning, the data in this slot will be lost!"
+  }
+]
