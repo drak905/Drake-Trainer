@@ -1,0 +1,1148 @@
+[
+  {
+    "id": 1265,
+    "ns": "UI",
+    "key": "General_NamePlace_Forest3",
+    "en": "Enchanted River"
+  },
+  {
+    "id": 1266,
+    "ns": "UI",
+    "key": "Codex_UIText_CrapiCrapaud",
+    "en": "Kings of the Mountains, CrystoToads use fog to make their escape and attack from a distance. Get close quickly before it flees to the other side of the arena."
+  },
+  {
+    "id": 1267,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Dash",
+    "en": "Dash"
+  },
+  {
+    "id": 1268,
+    "ns": "UI",
+    "key": "TUTO_BUMPER_FOR1_2",
+    "en": "Do a SmurfoSplat {Pouss-o-boum} or a Dash {Dash} on the FungiBumper to do a super jump"
+  },
+  {
+    "id": 1269,
+    "ns": "UI",
+    "key": "Flow_ChallFlowSummary_DetailPanel_RewardsTitle",
+    "en": "Rewards"
+  },
+  {
+    "id": 1270,
+    "ns": "UI",
+    "key": "Flow_ChallFlowSummary_DetailPanel_PreviousRewards",
+    "en": "Rewards for previous difficulties"
+  },
+  {
+    "id": 1271,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_OverheatDescription",
+    "en": "Reduces the substance's cooling time before it can be used again."
+  },
+  {
+    "id": 1272,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Retry",
+    "en": "Try again"
+  },
+  {
+    "id": 1273,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Reset",
+    "en": "Reset"
+  },
+  {
+    "id": 1274,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_Resolution",
+    "en": "Resolution"
+  },
+  {
+    "id": 1275,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_Resolution",
+    "en": "Screen Resolution"
+  },
+  {
+    "id": 1276,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Defi_Result",
+    "en": "Results"
+  },
+  {
+    "id": 1277,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa1_Capa1Name",
+    "en": "Cold Blood"
+  },
+  {
+    "id": 1278,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa1_Capa1NameCrystal",
+    "en": "Cold Blood (Crystal)"
+  },
+  {
+    "id": 1279,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_JumpNoun",
+    "en": "Jump"
+  },
+  {
+    "id": 1280,
+    "ns": "UI",
+    "key": "TUTO_BUMPER_FOR1_1",
+    "en": "Jump on the FungiBumper"
+  },
+  {
+    "id": 1281,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_VOID_1",
+    "en": "Save Stolas and the Cursed Land!"
+  },
+  {
+    "id": 1282,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_VOLC_2",
+    "en": "Escape from the Volcano"
+  },
+  {
+    "id": 1283,
+    "ns": "UI",
+    "key": "SystemMenu_Save_SaveText_InProgress",
+    "en": "Save in progress"
+  },
+  {
+    "id": 1284,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Schtroumpf_Only",
+    "en": "Smurf"
+  },
+  {
+    "id": 1285,
+    "ns": "UI",
+    "key": "BRIC",
+    "en": "Handy Smurf"
+  },
+  {
+    "id": 1286,
+    "ns": "UI",
+    "key": "SystemMenu_LvlDescription_Masure",
+    "en": "Handy, Storm, Brainy and Dimwitty enter Gargamel's hovel, searching for the Green Stone…"
+  },
+  {
+    "id": 1287,
+    "ns": "UI",
+    "key": "BET",
+    "en": "Dimwitty"
+  },
+  {
+    "id": 1288,
+    "ns": "UI",
+    "key": "GRO",
+    "en": "Grouchy Smurf"
+  },
+  {
+    "id": 1289,
+    "ns": "UI",
+    "key": "POET",
+    "en": "Poet Smurf"
+  },
+  {
+    "id": 1290,
+    "ns": "UI",
+    "key": "Codex_UIText_Poète",
+    "en": "Poet is suffering from a strange ailment called Smurf's Block... or, at least, he was until he was teleported to Gargamel's hovel, where the adrenaline fuels his creativity. Apparently, he was preparing a poem to narrate his friends’ grandiose adventure."
+  },
+  {
+    "id": 1291,
+    "ns": "UI",
+    "key": "SystemMenu_Panel_EndGame_Title02",
+    "en": "Smurf or Smurf?"
+  },
+  {
+    "id": 1292,
+    "ns": "UI",
+    "key": "Start_Input_Switch_Special",
+    "en": "Smurf on {LeftTrigger} + {RightTrigger}!"
+  },
+  {
+    "id": 1293,
+    "ns": "UI",
+    "key": "SystemMenu_TitleScreen_Input_ProceedInput",
+    "en": "Smurf on {LeftTrigger} and {RightTrigger} !"
+  },
+  {
+    "id": 1294,
+    "ns": "UI",
+    "key": "SystemMenu_TitleScreen_Input_PC_ProceedInput",
+    "en": "Smurf on {UiConfirm}!"
+  },
+  {
+    "id": 1295,
+    "ns": "UI",
+    "key": "LUN",
+    "en": "Brainy Smurf"
+  },
+  {
+    "id": 1296,
+    "ns": "UI",
+    "key": "General_NamePlace_Volcano2",
+    "en": "Smurf Paradise"
+  },
+  {
+    "id": 1297,
+    "ns": "UI",
+    "key": "SCHFET",
+    "en": "Smurfette"
+  },
+  {
+    "id": 1298,
+    "ns": "UI",
+    "key": "Codex_UIText_Schtroumpfette",
+    "en": "Smurfette thought she was done with the perilous adventures at Gargamel's hovel, but her rest is short-lived."
+  },
+  {
+    "id": 1299,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_SchtroumpfoMix_Codex",
+    "en": "SmurfoMix"
+  },
+  {
+    "id": 1300,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Cristomoth",
+    "en": "Adorable SmurfoMix"
+  },
+  {
+    "id": 1301,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Crystal",
+    "en": "Corrupted SmurfoMix"
+  },
+  {
+    "id": 1302,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Aviator",
+    "en": "Explorer SmurfoMix"
+  },
+  {
+    "id": 1303,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Snow",
+    "en": "Chilly SmurfoMix"
+  },
+  {
+    "id": 1304,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Base",
+    "en": "Standard SmurfoMix"
+  },
+  {
+    "id": 1305,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Scarecrow",
+    "en": "Farmer SmurfoMix"
+  },
+  {
+    "id": 1306,
+    "ns": "UI",
+    "key": "Skin_Name_Schmix_Spooky",
+    "en": "Terrifying SmurfoMix"
+  },
+  {
+    "id": 1307,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Movements",
+    "en": "Move"
+  },
+  {
+    "id": 1308,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_SensiHCam01",
+    "en": "Horizontal Camera Sensitivity"
+  },
+  {
+    "id": 1309,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_SensiHCam02",
+    "en": "Horizontal Camera Sensitivity While Aiming"
+  },
+  {
+    "id": 1310,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Gyroscope_SensiH",
+    "en": "Horizontal Gyroscope Sensitivity"
+  },
+  {
+    "id": 1311,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_SensiVCam01",
+    "en": "Vertical Camera Sensitivity"
+  },
+  {
+    "id": 1312,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_SensiVCam02",
+    "en": "Vertical Camera Sensitivity While Aiming"
+  },
+  {
+    "id": 1313,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Gyroscope_SensiV",
+    "en": "Vertical Gyroscope Sensitivity"
+  },
+  {
+    "id": 1314,
+    "ns": "UI",
+    "key": "TIPS_MISC_GLOBAL_3",
+    "en": "If the CrystoBeasts are too hard to fight, change the difficulty setting!"
+  },
+  {
+    "id": 1315,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa1_Capa1DescriptionCrystal",
+    "en": "If you don’t have a Substance, activating TurboMix will give you one at random."
+  },
+  {
+    "id": 1316,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_15",
+    "en": "Leave Smurf Forest"
+  },
+  {
+    "id": 1317,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_7",
+    "en": "Leave the forest"
+  },
+  {
+    "id": 1318,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_12",
+    "en": "Leave the snowy forest"
+  },
+  {
+    "id": 1319,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Audio_AudioOutput",
+    "en": "Audio output"
+  },
+  {
+    "id": 1320,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerC1Name",
+    "en": "Stunning Breath"
+  },
+  {
+    "id": 1321,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_MenuText_OptionsSubtitles",
+    "en": "Subtitles"
+  },
+  {
+    "id": 1322,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_UpgradesPanel_StatsName",
+    "en": "Stats"
+  },
+  {
+    "id": 1323,
+    "ns": "UI",
+    "key": "Stolas_Encounter_03",
+    "en": "Weakened Stolas"
+  },
+  {
+    "id": 1324,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription10",
+    "en": "Stolas is losing control... The Hovel is in complete chaos! It's time for the final battle to save the Cursed Land!"
+  },
+  {
+    "id": 1325,
+    "ns": "UI",
+    "key": "Stolas_Encounter_05",
+    "en": "Unyielding Stolas"
+  },
+  {
+    "id": 1326,
+    "ns": "UI",
+    "key": "Stolas_Encounter_04",
+    "en": "Unshakable Stolas"
+  },
+  {
+    "id": 1327,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name18",
+    "en": "Stolas the Magmificent"
+  },
+  {
+    "id": 1328,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_14",
+    "en": "Don’t let Stolas escape!"
+  },
+  {
+    "id": 1329,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_DescriptionForest",
+    "en": "Stolas has escaped from the Green Stone. Track him through the Smurf Forest!"
+  },
+  {
+    "id": 1330,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription09",
+    "en": "Stolas has escaped and the volcano is threatening to erupt again. You must get away!"
+  },
+  {
+    "id": 1331,
+    "ns": "UI",
+    "key": "Stolas_Encounter_02",
+    "en": "Overpowered Stolas"
+  },
+  {
+    "id": 1332,
+    "ns": "UI",
+    "key": "Stolas_Encounter_06",
+    "en": "Tired Stolas"
+  },
+  {
+    "id": 1333,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name6",
+    "en": "Stolas'Tics"
+  },
+  {
+    "id": 1334,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Choptou",
+    "en": "CatchAll Substance"
+  },
+  {
+    "id": 1335,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Coltou",
+    "en": "StickAll Substance"
+  },
+  {
+    "id": 1336,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Pousstou",
+    "en": "PushAll Substance"
+  },
+  {
+    "id": 1337,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_3",
+    "en": "Track Stolas"
+  },
+  {
+    "id": 1338,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_2",
+    "en": "Follow the path leading to Stolas"
+  },
+  {
+    "id": 1339,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_2",
+    "en": "Follow the Smurf path"
+  },
+  {
+    "id": 1340,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_3",
+    "en": "Follow the miners’ path"
+  },
+  {
+    "id": 1341,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_49",
+    "en": "Follow the waterlily from the heights"
+  },
+  {
+    "id": 1342,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_5",
+    "en": "Follow the mine wagon tracks"
+  },
+  {
+    "id": 1343,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_GLOBAL_1",
+    "en": "Tracking Stolas"
+  },
+  {
+    "id": 1344,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_39",
+    "en": "Track Stolas to the attic"
+  },
+  {
+    "id": 1345,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Next",
+    "en": "Next"
+  },
+  {
+    "id": 1346,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_19",
+    "en": "Great, a portal! Take it!"
+  },
+  {
+    "id": 1347,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Input_Delete",
+    "en": "Delete save game"
+  },
+  {
+    "id": 1348,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description2Locked",
+    "en": "On the river bank, you’ll find their lair..."
+  },
+  {
+    "id": 1349,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description6Locked",
+    "en": "The teleportation portal has appeared on the battlefield."
+  },
+  {
+    "id": 1350,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerC2Name",
+    "en": "Overcharged"
+  },
+  {
+    "id": 1351,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_OverheatNameLong",
+    "en": "Overheat"
+  },
+  {
+    "id": 1352,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_50",
+    "en": "Survive the rapids"
+  },
+  {
+    "id": 1353,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_48",
+    "en": "Survive the waves of CrystoBeasts"
+  },
+  {
+    "id": 1354,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_MONT_2",
+    "en": "Survive the avalanche"
+  },
+  {
+    "id": 1355,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_Vsync",
+    "en": "Vertical Synchronization"
+  },
+  {
+    "id": 1356,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectMicro_MenuName_Name",
+    "en": "Select level"
+  },
+  {
+    "id": 1357,
+    "ns": "UI",
+    "key": "SystemMenu_Difficulty_ScreenName_Name",
+    "en": "Select Difficulty"
+  },
+  {
+    "id": 1358,
+    "ns": "UI",
+    "key": "SystemMenu_Save_ScreenName_Name",
+    "en": "Select Save File"
+  },
+  {
+    "id": 1359,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Select",
+    "en": "Select"
+  },
+  {
+    "id": 1360,
+    "ns": "UI",
+    "key": "SystemMenu_UITexte_SelectSmurf",
+    "en": "Select a Smurf"
+  },
+  {
+    "id": 1361,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_SelectLevel",
+    "en": "Select a level"
+  },
+  {
+    "id": 1362,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_07",
+    "en": "Select an upgrade"
+  },
+  {
+    "id": 1363,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Selected",
+    "en": "Selected"
+  },
+  {
+    "id": 1364,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Subtitles_Zoom",
+    "en": "Subtitle Size"
+  },
+  {
+    "id": 1365,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_QuestHint_Temp",
+    "en": "Temporary"
+  },
+  {
+    "id": 1366,
+    "ns": "UI",
+    "key": "TEM",
+    "en": "Storm"
+  },
+  {
+    "id": 1367,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa1_Capa1DescriptionCrystal",
+    "en": "Storm draws her bow much more quickly!"
+  },
+  {
+    "id": 1368,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa2_Capa2Description",
+    "en": "Storm has two Hurricane Arrows!"
+  },
+  {
+    "id": 1369,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa2_Capa2DescriptionCrystal",
+    "en": "Storm has three Hurricane Arrows!"
+  },
+  {
+    "id": 1370,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_LevelInfo_LevelDescription03",
+    "en": "Storm must follow the river, but Stolas is nearby..."
+  },
+  {
+    "id": 1371,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_10",
+    "en": "Storm brings out her bow to fire an arrow that can cause enormous damage to a CrystoBeast."
+  },
+  {
+    "id": 1372,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_Option_Cosmetic",
+    "en": "Outfits"
+  },
+  {
+    "id": 1373,
+    "ns": "UI",
+    "key": "General_Chapters_VolcanoName",
+    "en": "The Land of Fire"
+  },
+  {
+    "id": 1374,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Tir",
+    "en": "Shot"
+  },
+  {
+    "id": 1375,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerB2Name",
+    "en": "Chaotic Shot"
+  },
+  {
+    "id": 1376,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerB2Name",
+    "en": "Concentrated Shot"
+  },
+  {
+    "id": 1377,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerB1Name",
+    "en": "Remote-Controlled Shot"
+  },
+  {
+    "id": 1378,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerB1Description",
+    "en": "Shoot 3 projectiles at once!"
+  },
+  {
+    "id": 1379,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerB2Description",
+    "en": "Shoot slower... But fire a very accurate and devastating projectile!"
+  },
+  {
+    "id": 1380,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_9",
+    "en": "Fire at the VinoFlore"
+  },
+  {
+    "id": 1381,
+    "ns": "UI",
+    "key": "TUTO_LIERROFLORE_FOR1_1",
+    "en": "Fire at the VinoFlore to create a path!"
+  },
+  {
+    "id": 1382,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Shoot",
+    "en": "Shoot"
+  },
+  {
+    "id": 1383,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Gyroscope_Always",
+    "en": "Always"
+  },
+  {
+    "id": 1384,
+    "ns": "UI",
+    "key": "Codex_UIText_Tempête",
+    "en": "Always ready for an adventure, Storm accompanies Handy to retrieve the Green Stone from Gargamel and be the first to try out the incredible invention. \n\nSignature Capacity: Storm can unleash a devastating Hurricane Arrow, allowing her to eliminate a great number of CrystoBeasts in a single strike!"
+  },
+  {
+    "id": 1385,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_DetailPanel_GreenStoneDescription",
+    "en": "All the upgrades for firing the Green Stone, the Pusho Boom and the SmurfoSplat!"
+  },
+  {
+    "id": 1386,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerA2Name",
+    "en": "Piercing"
+  },
+  {
+    "id": 1387,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_5",
+    "en": "Cross Smurf Paradise"
+  },
+  {
+    "id": 1388,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_8",
+    "en": "Cautiously cross the glade"
+  },
+  {
+    "id": 1389,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_10",
+    "en": "Cross the creek"
+  },
+  {
+    "id": 1390,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_11",
+    "en": "Cross the forest"
+  },
+  {
+    "id": 1391,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_2",
+    "en": "Cross the river"
+  },
+  {
+    "id": 1392,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_27",
+    "en": "Cross the irrigated area"
+  },
+  {
+    "id": 1393,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_20",
+    "en": "Cross the tomato field and reach the cabin"
+  },
+  {
+    "id": 1394,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_30",
+    "en": "Cross the glacier"
+  },
+  {
+    "id": 1395,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_6",
+    "en": "Cross the frozen lake"
+  },
+  {
+    "id": 1396,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_19",
+    "en": "Cross the vegetable garden to reach the cabin"
+  },
+  {
+    "id": 1397,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Screenshakes",
+    "en": "Camera Shake"
+  },
+  {
+    "id": 1398,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerB1Name",
+    "en": "Triple Shot"
+  },
+  {
+    "id": 1399,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerA2Name",
+    "en": "Triple"
+  },
+  {
+    "id": 1400,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Daltonisme_03",
+    "en": "Tritanopia"
+  },
+  {
+    "id": 1401,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_INTRO_1",
+    "en": "Find the Green Stone"
+  },
+  {
+    "id": 1402,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_4",
+    "en": "Find your way through the forest"
+  },
+  {
+    "id": 1403,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_36",
+    "en": "Find a way to enter the barn"
+  },
+  {
+    "id": 1404,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_17",
+    "en": "Find a path leading to the cabin"
+  },
+  {
+    "id": 1405,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_46",
+    "en": "Find a path leading to the water source"
+  },
+  {
+    "id": 1406,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_7",
+    "en": "Find a secondary path"
+  },
+  {
+    "id": 1407,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_16",
+    "en": "Find a way to get to the portal"
+  },
+  {
+    "id": 1408,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_24",
+    "en": "Find a way to open the passage"
+  },
+  {
+    "id": 1409,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_28",
+    "en": "Find a way to get back to the Hovel"
+  },
+  {
+    "id": 1410,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_1",
+    "en": "Find a way to get back to Gargamel’s Hovel"
+  },
+  {
+    "id": 1411,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_31",
+    "en": "Find a way to get back to the portal"
+  },
+  {
+    "id": 1412,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_6",
+    "en": "Find a way to cross the canyon (don’t jump)."
+  },
+  {
+    "id": 1413,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_47",
+    "en": "Find a Waterlily to continue on your way"
+  },
+  {
+    "id": 1414,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_1",
+    "en": "Find a landmark"
+  },
+  {
+    "id": 1415,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_1",
+    "en": "Find a path leading to Stolas"
+  },
+  {
+    "id": 1416,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_32",
+    "en": "Find a nearby substance to open the door"
+  },
+  {
+    "id": 1417,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Stolas_Essence03",
+    "en": "You got a new material!"
+  },
+  {
+    "id": 1418,
+    "ns": "UI",
+    "key": "Flow_Menu_PopUp_CantBuy02",
+    "en": "You don't have enough Essence of Nothingness!"
+  },
+  {
+    "id": 1419,
+    "ns": "UI",
+    "key": "Flow_Menu_PopUp_CantBuy",
+    "en": "You don't have enough Gems of Nothingness!"
+  },
+  {
+    "id": 1420,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_7",
+    "en": "You can absorb some plants with {Vacuum} to obtain a substance."
+  },
+  {
+    "id": 1421,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_6",
+    "en": "You can absorb the essence of nothingness left behind by the CrystoBeasts with {Vacuum}."
+  },
+  {
+    "id": 1422,
+    "ns": "UI",
+    "key": "TUTO_SUBSTANCE_FOR2_5",
+    "en": "You can now use a new substance with the SmurfoMix! Warning: The more the SmurfoMix heats up, the more effective it is. But watch out for overheating."
+  },
+  {
+    "id": 1423,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_2",
+    "en": "You can dash using {Dash}, both on the ground and in the air."
+  },
+  {
+    "id": 1424,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa2_Capa2Name",
+    "en": "Extended TurboMix"
+  },
+  {
+    "id": 1425,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa2_Capa2NameCrystal",
+    "en": "Extended TurboMix (Crystal)"
+  },
+  {
+    "id": 1426,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa2_Capa2Description",
+    "en": "TurboMix lasts longer!"
+  },
+  {
+    "id": 1427,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerA1Name",
+    "en": "Head Seeker"
+  },
+  {
+    "id": 1428,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description8",
+    "en": "A breath-taking challenge!"
+  },
+  {
+    "id": 1429,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerA2Description",
+    "en": "A large additional projectile is fired regularly for greater power!"
+  },
+  {
+    "id": 1430,
+    "ns": "UI",
+    "key": "Codex_UIText_Montagne",
+    "en": "This place remains unexplored by the Smurfs as it is far away from their village. The air is crisp, the temperatures are below freezing, and the landscape is covered in a soft white blanket. It is an uninhabitable place where long, treacherous descents lead to crevasses hidden within the mountains. Nevertheless, abandoned objects and certain structures hint at a past human activity related to mining silver..."
+  },
+  {
+    "id": 1431,
+    "ns": "UI",
+    "key": "Codex_UIText_Void",
+    "en": "A lost world where matter disintegrates and regions of the Cursed Land intertwine. The Smurfs and Gargamel are trapped in this timeless realm, a disastrous consequence of Stolas' colossal and destructive powers. Unless Handy comes to their rescue?"
+  },
+  {
+    "id": 1432,
+    "ns": "UI",
+    "key": "GameplayMenu_NewModifiers_PopUp_NewModifiersDescription",
+    "en": "A new pair of Powers has been unlocked for {Substance}. Choose one to give a bonus to your substance! Don’t worry, you can change your mind whenever you like, so you can try them both out to find the power you like best."
+  },
+  {
+    "id": 1433,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description3",
+    "en": "A labyrinth of CrystoBeasts, unpredictable portals, my head is spinning!"
+  },
+  {
+    "id": 1434,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerC1Description",
+    "en": "A CrystoBeast slowed by StickAll also takes much more damage from the Green Stone’s shots!"
+  },
+  {
+    "id": 1435,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description16",
+    "en": "An arena amongst the peaks for a tip-top battle! Here comes a tough challenge!"
+  },
+  {
+    "id": 1436,
+    "ns": "UI",
+    "key": "SystemMenu_Difficulty_Description_Medium",
+    "en": "A manageable adventure. The CrystoBeasts are relatively numerous and moderately tough."
+  },
+  {
+    "id": 1437,
+    "ns": "UI",
+    "key": "SystemMenu_Difficulty_Description_Easy",
+    "en": "A difficulty level that allows you to enjoy the story without too many challenges. The CrystoBeasts aren’t too numerous or too tough."
+  },
+  {
+    "id": 1438,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerB2Description",
+    "en": "An explosion repels everything in front of you with each charged projectile!"
+  },
+  {
+    "id": 1439,
+    "ns": "UI",
+    "key": "Tuto_CapaSign_06",
+    "en": "A new stat upgrade allows you to increase the meter gain of your Signature Capacity!"
+  },
+  {
+    "id": 1440,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_HUB_1",
+    "en": "A new adventure awaits you!"
+  },
+  {
+    "id": 1441,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerC1Description",
+    "en": "Some damage caused by the Green Stone’s shots are applied to all the other CrystoBeasts hit by the CatchAll Substance!"
+  },
+  {
+    "id": 1442,
+    "ns": "UI",
+    "key": "POET_TEXT_ADD_3",
+    "en": "A Poet Smurf production"
+  },
+  {
+    "id": 1443,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description15",
+    "en": "An infinite lake of acid reflects the sky of Astral Nothingness... Fortunately it’s not a swamp and you don’t have to cross it."
+  },
+  {
+    "id": 1444,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_35",
+    "en": "Use the new substance to open the door"
+  },
+  {
+    "id": 1445,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_30",
+    "en": "Use the propagation of the substance by firing at targets"
+  },
+  {
+    "id": 1446,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_24",
+    "en": "Use the substance to stop the water wheel"
+  },
+  {
+    "id": 1447,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_38",
+    "en": "Use the goods elevator to reach the attic"
+  },
+  {
+    "id": 1448,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_13",
+    "en": "Use the portal"
+  },
+  {
+    "id": 1449,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_HUB_1",
+    "en": "Use the portal to the forest."
+  },
+  {
+    "id": 1450,
+    "ns": "UI",
+    "key": "TUTO_CRISTA_FOR1_1",
+    "en": "Use Green Stone shots to break the crystals and clean the zone."
+  },
+  {
+    "id": 1451,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_26",
+    "en": "Use your new substance to beat the CrystoBeasts"
+  },
+  {
+    "id": 1452,
+    "ns": "UI",
+    "key": "TUTO_DOUBLEJump_INTRO_2",
+    "en": "Use {Jump} to do a double jump"
+  },
+  {
+    "id": 1453,
+    "ns": "UI",
+    "key": "TUTO_CAM_INTRO_1",
+    "en": "Use {MoveCamera} to move the camera"
+  },
+  {
+    "id": 1454,
+    "ns": "UI",
+    "key": "TUTO_MOOVE_INTRO_1",
+    "en": "Use {Movements} to move around and.{MoveCamera} to move the camera"
+  },
+  {
+    "id": 1455,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_08",
+    "en": "Use {UiLeft} to select the damage upgrade."
+  }
+]

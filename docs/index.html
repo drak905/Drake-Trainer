@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drake Trainer — High-Performance Game Trainers & In-Game Overlays</title>
-  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 44 games by Drake.">
+  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 45 games by Drake.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
         </div>
       </div>
       <div class="nav-links">
-        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">44</span>)</a>
-        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">29</span>)</a>
+        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">45</span>)</a>
+        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">30</span>)</a>
         <a href="#tech" class="nav-link" data-i18n="nav_arch">Architecture</a>
         <a href="https://github.com/drak905/Drake-Trainer/releases" target="_blank" class="nav-link" data-i18n="nav_downloads">Downloads</a>
         <a href="https://github.com/drak905/Drake-Trainer" target="_blank" class="btn-github">
@@ -47,7 +47,7 @@
       </div>
       <h1 class="hero-title" data-i18n-html="hero_title">High-Performance Game Trainers<br><span class="gradient-text">Engineered for Perfection</span></h1>
       <p class="hero-subtitle" data-i18n-html="hero_sub">
-        Preserving <span id="hero-count">44</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
+        Preserving <span id="hero-count">45</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
       </p>
 
       <!-- Search Bar -->
@@ -61,7 +61,7 @@
 
       <!-- Filter Chips -->
       <div class="filter-chips">
-        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">44</span>)</button>
+        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">45</span>)</button>
         <button class="chip" data-filter="Unity">Unity</button>
         <button class="chip" data-filter="Unreal" data-i18n="chip_unreal">Unreal Engine</button>
         <button class="chip" data-filter="Java">Java / LWJGL</button>
@@ -71,7 +71,7 @@
         <button class="chip" data-filter="Native" data-i18n="chip_native">Native AOT / C++</button>
         <button class="chip" data-filter="Construct" data-i18n="chip_construct">Construct 3 / CDP</button>
         <button class="chip" data-filter="Cheat Engine">Cheat Engine</button>
-        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">29</span>)</button>
+        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">30</span>)</button>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title" data-i18n="trans_title">Preserved Vietnamese Localization Packs</h2>
-        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">29</span> complete localization patches built alongside the reverse engineering suite</p>
+        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">30</span> complete localization patches built alongside the reverse engineering suite</p>
       </div>
     </div>
 
@@ -359,6 +359,16 @@
         <h4>Treasure of Nadia</h4>
         <p data-i18n="tr_nadia">Vietnamese text for Treasure of Nadia (GOG build, versionId 25067903; 18+ adult game). A plugin (DrakeVI.js) and a text table swap English text for Vietnamese while the game runs. No game data file is edited, so saves are not changed. The game font GameFont is pointed to mplus-1m-regular.ttf, which already ships with the game and has all Vietnamese letters (the original gamefont.css is kept as .orig). Covers menus, options, system terms, item names, places, hints, answer choices and message boxes: 8,025 English words in 1,332 lines. Story talk stays English in this pack, and so do text inside pictures, voices, videos, character names and a few menu and shop titles; a line with no translation shows in English. Seen in the real game folder (Vietnamese on screen): the title menu (new game, continue, options, supporter, credits), the options screen with every row and ON/OFF, and the first question with Yes/No choices. These screen checks were made with the build before a few menu lines were left out of the public table. NOT seen: phone, hints, item screens, shops, crafting, the map screen, the credits, saving and loading, letters and diaries that switch fonts (the plugin swaps them to the game font), and very long lines (the box should open a second page). Installs on top of the trainer or under it, in either order (sandbox installer checks: 32 of 32, also run on the final public pack). Uninstall.bat puts plugins.js and gamefont.css back byte for byte. A GOG Galaxy repair restores them: run Install.bat again. Machine-assisted translation, not proofread by a person.</p>
         <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/Nadia-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
+      </div>
+
+      <div class="trans-card">
+        <div class="trans-header">
+          <span class="trans-badge">Unreal Engine 4.27</span>
+          <span class="trans-ver">v1.0.0</span>
+        </div>
+        <h4>The Smurfs 2 - The Prisoner of the Green Stone</h4>
+        <p data-i18n="tr_smurfs2">Vietnamese text for The Smurfs 2 - The Prisoner of the Green Stone (GOG build 1.03.01, Unreal Engine 4.27). Standalone add-on override pak (pakchunk99-WindowsNoEditor_P.pak, 287 KB, zero UE4SS needed) translating all 2,764 entries (2,397 unique non-empty strings) in Game.locres (en slot, Langs/EN=&quot;Tiếng Việt&quot;) and bundling Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyphs, raw UE 4.27 .ufont) so all Vietnamese diacritics render cleanly without boxes. Zero original executables, paks, or save files are changed. Leave Options &gt; Ngôn Ngữ on Mặc Định (Default) or Tiếng Việt. Seen live together with the Trainer in the GOG folder: title prompt, main menu, save-slot picker, settings &amp; language menu, Forest loading card, and live 3D quest/dialogue UI in L_01_Forest_Master. Unlocalized static Blueprint labels (&quot;Options&quot; and &quot;Return&quot;) stay English; upgrade shop, Codex, and later chapters were verified by script parity checks (0 errors) rather than opened screen-by-screen. Machine-assisted translation, not proofread by a person. Coexists with the trainer in either install order.</p>
+        <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/Smurfs2-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
       </div>
 
       <div class="trans-card">

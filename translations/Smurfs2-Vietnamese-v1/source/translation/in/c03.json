@@ -1,0 +1,968 @@
+[
+  {
+    "id": 596,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_LEFT",
+    "en": "left directional button"
+  },
+  {
+    "id": 597,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_UP",
+    "en": "up directional button"
+  },
+  {
+    "id": 598,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_RIGHT",
+    "en": "right button"
+  },
+  {
+    "id": 599,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_LEFT",
+    "en": "left button"
+  },
+  {
+    "id": 600,
+    "ns": "TRC",
+    "key": "PS5_KEY_BINDING_UP",
+    "en": "up button"
+  },
+  {
+    "id": 601,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_TOUCHPAD_BUTTON",
+    "en": "touch pad button"
+  },
+  {
+    "id": 602,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_RESET",
+    "en": "reset button"
+  },
+  {
+    "id": 603,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_TRIANGLE",
+    "en": "triangle button"
+  },
+  {
+    "id": 604,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_DOWN_SHORT",
+    "en": "{down} button"
+  },
+  {
+    "id": 605,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_LEFT_SHORT",
+    "en": "{left} button"
+  },
+  {
+    "id": 606,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_RIGHT _SHORT",
+    "en": "{right} button"
+  },
+  {
+    "id": 607,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_UP_SHORT",
+    "en": "{up} button"
+  },
+  {
+    "id": 608,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_L2_SPECIFIC_INPUT",
+    "en": "{aim}"
+  },
+  {
+    "id": 609,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_R3_SPECIFIC_INPUT",
+    "en": "{centercamera}"
+  },
+  {
+    "id": 610,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_SQUARE_SPECIFIC_INPUT",
+    "en": "{dash}"
+  },
+  {
+    "id": 611,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_CROSS_SPECIFIC_INPUT",
+    "en": "{jump}"
+  },
+  {
+    "id": 612,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_RIGHT_STICK_SPECIFIC_INPUT",
+    "en": "{movecamera}"
+  },
+  {
+    "id": 613,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_LEFT_STICK_SPECIFIC_INPUT",
+    "en": "{move}"
+  },
+  {
+    "id": 614,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_CIRCLE_SPECIFIC_INPUT",
+    "en": "{melee}"
+  },
+  {
+    "id": 615,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_R2_SPECIFIC_INPUT",
+    "en": "{shoot}"
+  },
+  {
+    "id": 616,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_L1_SPECIFIC_INPUT",
+    "en": "{signature}"
+  },
+  {
+    "id": 617,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_L3_SPECIFIC_INPUT",
+    "en": "{sprint}"
+  },
+  {
+    "id": 618,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_TRIANGLE_SPECIFIC_INPUT",
+    "en": "{switchweapon}"
+  },
+  {
+    "id": 619,
+    "ns": "TRC",
+    "key": "PS4_KEY_BINDING_R1_SPECIFIC_INPUT",
+    "en": "{vacuum}"
+  },
+  {
+    "id": 620,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Escape",
+    "en": "Escape"
+  },
+  {
+    "id": 621,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Backspace",
+    "en": "Backspace"
+  },
+  {
+    "id": 622,
+    "ns": "TRC",
+    "key": "PC_KEY_BINDING_Home",
+    "en": "Home"
+  },
+  {
+    "id": 623,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description13Locked",
+    "en": "At the end of the slide, find a new challenge!"
+  },
+  {
+    "id": 624,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_GLOBAL_1",
+    "en": "In pursuit of Stolas!"
+  },
+  {
+    "id": 625,
+    "ns": "UI",
+    "key": "Codex_UIText_Bricoleur",
+    "en": "Searching for a way to amplify the power of the SmurfoMix, Handy devises a plan at Gargamel's hovel to steal a fragment of the Green Stone. However, our little Smurf had no idea what was in store for him... \n\nSignature Capacity: Handy can temporarily modify the SmurfoMix to amplify its power!"
+  },
+  {
+    "id": 626,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_DescriptionTuto",
+    "en": "Looking for the Green Stone, Handy and his team discreetly enter Gargamel's hovel.."
+  },
+  {
+    "id": 627,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_2",
+    "en": "Absorb the flower to heal yourself"
+  },
+  {
+    "id": 628,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_34",
+    "en": "Absorb the new substance"
+  },
+  {
+    "id": 629,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_23",
+    "en": "Absorb the mysterious substance"
+  },
+  {
+    "id": 630,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Absorb",
+    "en": "Absorb"
+  },
+  {
+    "id": 631,
+    "ns": "UI",
+    "key": "TIPS_GPE_GLOBAL_1",
+    "en": "Absorb the Floras or make them explode? That is the question!"
+  },
+  {
+    "id": 632,
+    "ns": "UI",
+    "key": "SystemMenu_Accessibility",
+    "en": "Accessibility"
+  },
+  {
+    "id": 633,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name16",
+    "en": "Tree-Top Turmoil"
+  },
+  {
+    "id": 634,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOID_3",
+    "en": "Hang in there, he’s weakened!"
+  },
+  {
+    "id": 635,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_OverheatDescription",
+    "en": "Accelerates the PushAll Substance’s cooling speed."
+  },
+  {
+    "id": 636,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name15",
+    "en": "Lake Acid"
+  },
+  {
+    "id": 637,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_SwitchSub",
+    "en": "Activate/Deactivate Substance"
+  },
+  {
+    "id": 638,
+    "ns": "UI",
+    "key": "GameplayMenu_Button_Spawn_P2",
+    "en": "Activate 2 Player mode"
+  },
+  {
+    "id": 639,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_EnabledM",
+    "en": "Enabled"
+  },
+  {
+    "id": 640,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_Display",
+    "en": "Display"
+  },
+  {
+    "id": 641,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_6",
+    "en": "Confront Stolas"
+  },
+  {
+    "id": 642,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_13",
+    "en": "Face Stolas"
+  },
+  {
+    "id": 643,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOID_1",
+    "en": "Confront Stolas once and for all!"
+  },
+  {
+    "id": 644,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_8",
+    "en": "Fight the creature"
+  },
+  {
+    "id": 645,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_18",
+    "en": "Fight the creature (it’s not your friend either)"
+  },
+  {
+    "id": 646,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_7",
+    "en": "Fight the CrystoToad"
+  },
+  {
+    "id": 647,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_GLOBAL_3",
+    "en": "Fight CrystoBeasts"
+  },
+  {
+    "id": 648,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_4",
+    "en": "Fight CrystoBeasts (they aren’t your friends)."
+  },
+  {
+    "id": 649,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_43",
+    "en": "Fight CrystoBeasts in an ambush"
+  },
+  {
+    "id": 650,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_33",
+    "en": "Fight CrystoBeasts to collect the substance"
+  },
+  {
+    "id": 651,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_28",
+    "en": "Fight the CrystoBeasts using the new substance"
+  },
+  {
+    "id": 652,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Defis_Timer01",
+    "en": "Defeat all the enemies as quickly as possible!"
+  },
+  {
+    "id": 653,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_AssistAim",
+    "en": "Aim Assist"
+  },
+  {
+    "id": 654,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerC2Name",
+    "en": "Magnet"
+  },
+  {
+    "id": 655,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_DuoCDescription",
+    "en": "Add a bonus effect to the Pusho Boom and the SmurfoSplat!"
+  },
+  {
+    "id": 656,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_DuoADescription",
+    "en": "Add a bonus effect to shots that hit a Weak Point!"
+  },
+  {
+    "id": 657,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_DuoADescription",
+    "en": "Add a super property to your projectiles!"
+  },
+  {
+    "id": 658,
+    "ns": "UI",
+    "key": "Codex_UIText_Beta",
+    "en": "While taking a break, Dimwitty spots Brainy discreetly following Storm and Handy. Brainy asks him to stay in the village but, as usual, Dimwitty does the complete opposite... The other Smurfs will have to help him accomplish his mission, because with Dimwitty, misunderstandings are never far away! \n\nSignature Capacity: It's only stupid if it doesn't work... The Carrot'N lures enemies to the same location for an easier attack!"
+  },
+  {
+    "id": 659,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Upgrade_Max",
+    "en": "Upgrade at max level!"
+  },
+  {
+    "id": 660,
+    "ns": "UI",
+    "key": "SystemMenu_MaxUpgrade",
+    "en": "Upgrade Available!"
+  },
+  {
+    "id": 661,
+    "ns": "UI",
+    "key": "HUD_Gameplay_Notifications_UpgradeAvailable",
+    "en": "Upgrade available!"
+  },
+  {
+    "id": 662,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_MenuName_Name",
+    "en": "Upgrades"
+  },
+  {
+    "id": 663,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_Unlock_Choptou",
+    "en": "Upgrades for CatchAll unlocked!"
+  },
+  {
+    "id": 664,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_Unlock_Coltout",
+    "en": "Upgrades for StickAll unlocked!"
+  },
+  {
+    "id": 665,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_Unlock_Pousstou",
+    "en": "Upgrades for PushAll unlocked!"
+  },
+  {
+    "id": 666,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_Unlock_Capasign",
+    "en": "Upgrades for Signature Capacity unlocked!"
+  },
+  {
+    "id": 667,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_Unlock_PierreVerte",
+    "en": "Upgrades for Green Stone unlocked!"
+  },
+  {
+    "id": 668,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_DebuffDescription",
+    "en": "Improves the Penalty effect applied by the third Power."
+  },
+  {
+    "id": 669,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_11",
+    "en": "Improve the Green Stone's level by increasing its stats."
+  },
+  {
+    "id": 670,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_DetailPanel_InteractableUpgrade",
+    "en": "Upgrade!"
+  },
+  {
+    "id": 671,
+    "ns": "UI",
+    "key": "TIPS_UPGRADE_GLOBAL_2",
+    "en": "Improving the SmurfoMix is the best way to obtain an advantage during a fight."
+  },
+  {
+    "id": 672,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_4",
+    "en": "Briefly press {Pouss-o-boum} to fire the Pusho Boom"
+  },
+  {
+    "id": 673,
+    "ns": "UI",
+    "key": "TUTO_Dash_INTRO_2",
+    "en": "Press {Dash} to dash"
+  },
+  {
+    "id": 674,
+    "ns": "UI",
+    "key": "TUTO_Jump_INTRO_1",
+    "en": "Press {Jump} to jump."
+  },
+  {
+    "id": 675,
+    "ns": "UI",
+    "key": "TUTO_POUSSOBOOM_FOR1_1",
+    "en": "Press {Pouss-o-boum} to fire the Pusho Boom"
+  },
+  {
+    "id": 676,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_01",
+    "en": "Press {Select} to open the menu!"
+  },
+  {
+    "id": 677,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_2P_Join",
+    "en": "Press {Select} to join the game"
+  },
+  {
+    "id": 678,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_14",
+    "en": "Press {Select} to return to the game!"
+  },
+  {
+    "id": 679,
+    "ns": "UI",
+    "key": "Tuto_Crista_FOR1_01",
+    "en": "Press {Shoot} to shoot the crystals."
+  },
+  {
+    "id": 680,
+    "ns": "UI",
+    "key": "TUTO_Sprint_INTRO_1",
+    "en": "Press {Sprint} to sprint"
+  },
+  {
+    "id": 681,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_02",
+    "en": "Press {UiConfirm} to access the Green Stone upgrades!"
+  },
+  {
+    "id": 682,
+    "ns": "UI",
+    "key": "Tuto_CapaSign_01",
+    "en": "Press {Vacuum} to access Signature Capacity upgrades!"
+  },
+  {
+    "id": 683,
+    "ns": "UI",
+    "key": "TUTO_DOUBLEJump_INTRO_1",
+    "en": "Press {Jump} a second time while in the air to double jump."
+  },
+  {
+    "id": 684,
+    "ns": "UI",
+    "key": "Panel_EndQCS_Special_02",
+    "en": "After causing a commotion and tidying up the Hovel, the Smurfs and Gargamel assess the situation."
+  },
+  {
+    "id": 685,
+    "ns": "UI",
+    "key": "Codex_UIText_Epilogue",
+    "en": "After saving Stolas, the Smurfs flee from Gargamel's hovel and return safely to the Village. Stolas now has a new family and can live a new life, free and joyful, far away from the chaos of humans! As for Gargamel, he curses the Smurfs for their victory and wonders how he will ever free himself from that blasted Green Stone..."
+  },
+  {
+    "id": 686,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description5Locked",
+    "en": "After the light of the mushrooms, you’ll find salvation!"
+  },
+  {
+    "id": 687,
+    "ns": "UI",
+    "key": "Panel_EndQCS_Special_03",
+    "en": "After a few minutes hiding in the hovel, the Smurfs decide to talk to Gargamel to assess the situation."
+  },
+  {
+    "id": 688,
+    "ns": "UI",
+    "key": "GameplayMenu_Medals__Argent",
+    "en": "Silver"
+  },
+  {
+    "id": 689,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_7",
+    "en": "Reach the mine"
+  },
+  {
+    "id": 690,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_11",
+    "en": "Reach Miller Smurf’s mill"
+  },
+  {
+    "id": 691,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Warning",
+    "en": "Caution"
+  },
+  {
+    "id": 692,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description13",
+    "en": "Watch your step. It’s starting to heat up!"
+  },
+  {
+    "id": 693,
+    "ns": "UI",
+    "key": "TIPS_OVERHEAT_GLOBAL_1",
+    "en": "Make sure you don’t overheat your SmurfoMix, or you might lose your Substance!"
+  },
+  {
+    "id": 694,
+    "ns": "UI",
+    "key": "TIPS_NME_GLOBAL_1",
+    "en": "Make sure you don’t get overwhelmed by the Crystotics!"
+  },
+  {
+    "id": 695,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description1Locked",
+    "en": "The path twists and reveals the lair..."
+  },
+  {
+    "id": 696,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description12Locked",
+    "en": "At the foot of the stairs is the light of the sacred portal..."
+  },
+  {
+    "id": 697,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description3Locked",
+    "en": "These little varmints gather around the cabin..."
+  },
+  {
+    "id": 698,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description7Locked",
+    "en": "At the heart of the camp, chase them away!"
+  },
+  {
+    "id": 699,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description14Locked",
+    "en": "At the top of the falls, you’ll find these small beasts!"
+  },
+  {
+    "id": 700,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_RoFDescription",
+    "en": "Increase the Green Stone’s firing speed."
+  },
+  {
+    "id": 701,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_RoFDescription",
+    "en": "Increase the StickAll Substance’s firing speed."
+  },
+  {
+    "id": 702,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_RoFDescription",
+    "en": "Increase the PushAll Substance’s firing speed."
+  },
+  {
+    "id": 703,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_SlowDescription",
+    "en": "Increases the duration of stun on the CrystoBeasts."
+  },
+  {
+    "id": 704,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_RoFDescription",
+    "en": "Increase the charge speed for projectiles from the CatchAll."
+  },
+  {
+    "id": 705,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_SGNDescription",
+    "en": "Increase Signature Capacity gain by using the Green Stone."
+  },
+  {
+    "id": 706,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_HPDescription",
+    "en": "Increase the Smurf’s health points."
+  },
+  {
+    "id": 707,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_SlowDescription",
+    "en": "Increases the PushAll Substance’s explosion radius."
+  },
+  {
+    "id": 708,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_DMGDescription",
+    "en": "Increase the CatchAll Substance’s damage."
+  },
+  {
+    "id": 709,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_DMGDescription",
+    "en": "Increase the StickAll Substance’s damage."
+  },
+  {
+    "id": 710,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_DMGDescription",
+    "en": "Increase the PushAll Substance’s damage."
+  },
+  {
+    "id": 711,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_CACDescription",
+    "en": "Increases damage from the Pusho Boom and SmurfoSplat."
+  },
+  {
+    "id": 712,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_DMGDescription",
+    "en": "Increase the Green Stone’s firing damage."
+  },
+  {
+    "id": 713,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_FBLDescription",
+    "en": "Increase damage to Weak Points."
+  },
+  {
+    "id": 714,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_4",
+    "en": "Advance carefully along the cliff"
+  },
+  {
+    "id": 715,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_DescriptionHUB",
+    "en": "Before setting out in search of Stolas, the Smurfs need to prepare at Gargamel's hovel..."
+  },
+  {
+    "id": 716,
+    "ns": "UI",
+    "key": "Codex_UIText_Volcan",
+    "en": "Before Stolas' arrival, this mountain range and its lakes brought joy to humans and sometimes even the Smurfs. Oh yes! To find respite away from their village, our friends built a small lakeside resort called Smurfy Shores in this idyllic landscape. A group of alchemists even settled at the foot of the dormant volcano to study rocks and potential traces of mercury in their pursuit of their Great Works. \n\nHowever, the joy of some and the thirst for knowledge of others was short-lived... Stolas' arrival triggered violent seismic events in the region. The once dormant volcano awakened, unleashing its fury upon the plains; lakes of lava and acid now border a completely desolate landscape..."
+  },
+  {
+    "id": 717,
+    "ns": "UI",
+    "key": "Codex_UIText_Champistoléro",
+    "en": "With its horizontal and vertical attacks, the CrystoBang can quickly create a maze of projectiles. Don't forget to use the Jump and Dash abilities."
+  },
+  {
+    "id": 718,
+    "ns": "UI",
+    "key": "Codex_UIText_Crystallizo Champistoléro",
+    "en": "With its horizontal and vertical attacks, the CrystoBang can quickly create a maze of projectiles. Don't forget to use the Jump and Dash abilities. Its projectiles leave behind a small crystal as they hit the ground. Destroy them quickly!"
+  },
+  {
+    "id": 719,
+    "ns": "UI",
+    "key": "Codex_UIText_Pétro Champistoléro",
+    "en": "With its horizontal and vertical attacks, the CrystoBang can quickly create a maze of projectiles. Don't forget to use the Jump and Dash abilities. Its projectiles leave behind a small crystallization puddle as they hit the ground. Be careful where you step!"
+  },
+  {
+    "id": 720,
+    "ns": "UI",
+    "key": "SystemMenu_Panel_EndGame_Title01",
+    "en": "Adventure Over!"
+  },
+  {
+    "id": 721,
+    "ns": "UI",
+    "key": "AZR",
+    "en": "Azrael"
+  },
+  {
+    "id": 722,
+    "ns": "UI",
+    "key": "General_NamePlace_Volcano1",
+    "en": "Boiling Baths"
+  },
+  {
+    "id": 723,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_Low",
+    "en": "Low"
+  },
+  {
+    "id": 724,
+    "ns": "UI",
+    "key": "Flow_Start_Defi",
+    "en": "Defeat all the enemies to complete the challenge!"
+  },
+  {
+    "id": 725,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description9",
+    "en": "Beat all the CrystoBeasts and dislodge the MiniToad from its place as king of the hill!"
+  },
+  {
+    "id": 726,
+    "ns": "UI",
+    "key": "Codex_UIText_Big Cristobeille",
+    "en": "Much more threatening than the CrystoWasp, the Large CrystoWasp shoots multiple projectiles at once and charges in a straight line to drop them on the Smurf."
+  },
+  {
+    "id": 727,
+    "ns": "UI",
+    "key": "Codex_UIText_Big Crystallizo Beille",
+    "en": "Much more threatening than the CrystoWasp, the Large CrystoWasp shoots multiple projectiles at once and charges in a straight line to drop them on the Smurf. Its projectiles leave behind a small crystal as they hit the ground. Destroy them quickly!"
+  },
+  {
+    "id": 728,
+    "ns": "UI",
+    "key": "Codex_UIText_Big Pétro Beille",
+    "en": "Much more threatening than the CrystoWasp, the Large CrystoWasp shoots multiple projectiles at once and charges in a straight line to drop them on the Smurf. Its projectiles leave behind a small crystallization puddle as they hit the ground. Be careful where you step!"
+  },
+  {
+    "id": 729,
+    "ns": "UI",
+    "key": "SystemMenu_Panel_EndGame_Text01",
+    "en": "Well done, the Cursed Land is saved! However, you still have many things to do: fully upgrade your SmurfoMix and Signature Abilities, completely de-crystallize each level, and successfully complete all challenges at the highest difficulty setting!"
+  },
+  {
+    "id": 730,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description15Locked",
+    "en": "It’s after the circular basin that the CrystoBeasts have something to worry about!"
+  },
+  {
+    "id": 731,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description16Locked",
+    "en": "In the words of Wild Smurf: HOK HOK"
+  },
+  {
+    "id": 732,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description11Locked",
+    "en": "A ruined house by the hill..."
+  },
+  {
+    "id": 733,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_CACNameShort",
+    "en": "MEL"
+  },
+  {
+    "id": 734,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_RoFNameShort",
+    "en": "FIR"
+  },
+  {
+    "id": 735,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_OverheatNameShort",
+    "en": "OVH"
+  },
+  {
+    "id": 736,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_RoFNameShort",
+    "en": "CHA"
+  },
+  {
+    "id": 737,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_RoFNameLong",
+    "en": "Fire rate"
+  },
+  {
+    "id": 738,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_SignatureCapacityAbility",
+    "en": "Signature Capacity"
+  },
+  {
+    "id": 739,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_MenuName_Name",
+    "en": "Signature Capacities"
+  },
+  {
+    "id": 740,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa0_Name",
+    "en": "Carott’n"
+  },
+  {
+    "id": 741,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa2_Capa2Name",
+    "en": "Carrot XXXL"
+  },
+  {
+    "id": 742,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa2_Capa2NameCrystal",
+    "en": "Carrot XXXL (Crystal)"
+  },
+  {
+    "id": 743,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa2_Capa2Name",
+    "en": "Quiver"
+  },
+  {
+    "id": 744,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_TEMCapa2_Capa2NameCrystal",
+    "en": "Quiver (Crystal)"
+  },
+  {
+    "id": 745,
+    "ns": "UI",
+    "key": "Codex_UIText_Moth",
+    "en": "This sky giant has a great number of health points. Use all the tools at your disposal to defeat it!"
+  },
+  {
+    "id": 746,
+    "ns": "UI",
+    "key": "Codex_UIText_Crystallizo Moth",
+    "en": "This sky giant has a great number of health points. Use all the tools at your disposal to defeat it! Its projectiles leave behind a small crystal as they hit the ground. Destroy them quickly!"
+  },
+  {
+    "id": 747,
+    "ns": "UI",
+    "key": "Codex_UIText_Pétro Moth",
+    "en": "This sky giant has a great number of health points. Use all the tools at your disposal to defeat it! Its projectiles leave behind a small crystallization puddle as they hit the ground. Be careful where you step!"
+  },
+  {
+    "id": 748,
+    "ns": "UI",
+    "key": "Codex_UIText_Pétro Tique",
+    "en": "CrystoTics aren't much of a threat when they are alone, but they can be real troublemakers when there are several of them. Don't let them get close to you! They leave behind a small crystallization puddle when they are defeated. Be careful where you step!"
+  },
+  {
+    "id": 749,
+    "ns": "UI",
+    "key": "Codex_UIText_Crystallizo Tique",
+    "en": "CrystoTics aren't much of a threat when they are alone, but they can be real troublemakers when there are several of them. Don't let them get close to you! CrystoTics leave behind small crystals when they are defeated. Destroy them quickly!"
+  },
+  {
+    "id": 750,
+    "ns": "UI",
+    "key": "TIPS_NME_GLOBAL_4",
+    "en": "Some CrystoBeasts have a weak point. The CrystoSlap’s weak point is its hat"
+  },
+  {
+    "id": 751,
+    "ns": "UI",
+    "key": "TUTO_WEAKPOINT_FOR1_1",
+    "en": "This CrystoBeast has a weak point. Try to hit its hat!"
+  },
+  {
+    "id": 752,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOID_5",
+    "en": "This is it!"
+  },
+  {
+    "id": 753,
+    "ns": "UI",
+    "key": "Codex_UIText_Pétro Crapaud",
+    "en": "This pair of CrystoToads creates a barrage of projectiles: focus on one of them before the storm becomes too difficult to manage!"
+  },
+  {
+    "id": 754,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_WarningEmptySlot",
+    "en": "This save game is empty"
+  },
+  {
+    "id": 755,
+    "ns": "UI",
+    "key": "Codex_UIText_Cristobeille",
+    "en": "This little flying CrystoBeast shoots projectiles that are easy to avoid. Well... when there's only one of them."
+  },
+  {
+    "id": 756,
+    "ns": "UI",
+    "key": "Codex_UIText_Crystallizo Beille ",
+    "en": "This little flying CrystoBeast shoots projectiles that are easy to avoid. Well... when there's only one of them. Its projectiles leave behind small crystals as they hit the ground. Destroy them quickly!"
+  }
+]

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": 1456,
+    "ns": "UI",
+    "key": "SystemMenu_Vague_End",
+    "en": "Wave Over!"
+  },
+  {
+    "id": 1457,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerC2Name",
+    "en": "Protective Wind"
+  },
+  {
+    "id": 1458,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Locked",
+    "en": "Locked"
+  },
+  {
+    "id": 1459,
+    "ns": "UI",
+    "key": "GameplayMenu_ConfirmationText_PopUp",
+    "en": "Do you want to buy the upgrade: {UpgradeName}?"
+  },
+  {
+    "id": 1460,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_Load",
+    "en": "Do you want to load the <save> game {SlotNum} </>?"
+  },
+  {
+    "id": 1461,
+    "ns": "UI",
+    "key": "Flow_ChallEndWin_PopUp_Continue",
+    "en": "Do you want to continue and try out higher difficulties?"
+  },
+  {
+    "id": 1462,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_NewEmpty",
+    "en": "Do you want to create a new save and start a new game in this slot?"
+  },
+  {
+    "id": 1463,
+    "ns": "UI",
+    "key": "Flow_ChallFlowSummary_PopUp_LeaveChallenge",
+    "en": "Do you want to quit the Challenge and return to the adventure?"
+  },
+  {
+    "id": 1464,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_ConfirmRestart",
+    "en": "Do you want to restart from the last save point?"
+  },
+  {
+    "id": 1465,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_ReturnMasure",
+    "en": "Do you want to go back to Gargamel's hovel?"
+  },
+  {
+    "id": 1466,
+    "ns": "UI",
+    "key": "Flow_ChallEndLose_PopUp_Text",
+    "en": "Do you want to try again ?"
+  },
+  {
+    "id": 1467,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_ConfirmQuit",
+    "en": "Do you really want to quit the game?"
+  },
+  {
+    "id": 1468,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_ConfirmMainMenu",
+    "en": "Do you really want to go back to the main menu? Unsaved progress will be lost."
+  },
+  {
+    "id": 1469,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_ConfirmDelete",
+    "en": "Do you really want to delete this save game?"
+  },
+  {
+    "id": 1470,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_ConfirMovementsrride",
+    "en": "Do you really want to overwrite this save game?"
+  },
+  {
+    "id": 1471,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Vibration",
+    "en": "Vibration"
+  },
+  {
+    "id": 1472,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_Global",
+    "en": "Video"
+  },
+  {
+    "id": 1473,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description1",
+    "en": "Beat the waves of CrystoBeasts to slow their arrival in the Smurf Forest!"
+  },
+  {
+    "id": 1474,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_aim",
+    "en": "Aim"
+  },
+  {
+    "id": 1475,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradeVine_Stats_RoFNameLong",
+    "en": "Loading Speed"
+  },
+  {
+    "id": 1476,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_Tips_Text",
+    "en": "See the list of Tips"
+  },
+  {
+    "id": 1477,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Audio_AudioVoices",
+    "en": "Voice"
+  },
+  {
+    "id": 1478,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerC2Name",
+    "en": "Health Steal"
+  },
+  {
+    "id": 1479,
+    "ns": "UI",
+    "key": "MainMenu_VolumeGlobal",
+    "en": "Overall Volume"
+  },
+  {
+    "id": 1480,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_HUB_5",
+    "en": "Travel through the next portal"
+  },
+  {
+    "id": 1481,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_3",
+    "en": "Travel through portals"
+  },
+  {
+    "id": 1482,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_HUB_1",
+    "en": "Travel through magic portals to find Stolas"
+  },
+  {
+    "id": 1483,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Cristomoth",
+    "en": "Adorable Clothes"
+  },
+  {
+    "id": 1484,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Crystal",
+    "en": "Corrupted Clothes"
+  },
+  {
+    "id": 1485,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Aviator",
+    "en": "Explorer Clothes"
+  },
+  {
+    "id": 1486,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Snow",
+    "en": "Chilly Clothes"
+  },
+  {
+    "id": 1487,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Scarecrow",
+    "en": "Farmer Clothes"
+  },
+  {
+    "id": 1488,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Base",
+    "en": "Smurf Clothes"
+  },
+  {
+    "id": 1489,
+    "ns": "UI",
+    "key": "Skin_Name_Body_Spooky",
+    "en": "Terrifying Clothes"
+  },
+  {
+    "id": 1490,
+    "ns": "UI",
+    "key": "SystemMenu_DeadZone_LowRight_PS4",
+    "en": "Right stick Low Dead Zone"
+  },
+  {
+    "id": 1491,
+    "ns": "UI",
+    "key": "SystemMenu_DeadZone_LowLeft_PS4",
+    "en": "Left stick Low Dead Zone"
+  },
+  {
+    "id": 1492,
+    "ns": "UI",
+    "key": "SystemMenu_DeadZone_HighRight_PS4",
+    "en": "Right stick High Dead Zone"
+  },
+  {
+    "id": 1493,
+    "ns": "UI",
+    "key": "SystemMenu_DeadZone_HighLeft_PS4",
+    "en": "Left stick High Dead Zone"
+  },
+  {
+    "id": 1494,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Zoom",
+    "en": "Zoom In"
+  },
+  {
+    "id": 1495,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa3_Capa3Name",
+    "en": "Zero Kelvin, Zero Problem"
+  },
+  {
+    "id": 1496,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa3_Capa3NameCrystal",
+    "en": "Zero Kelvin, Zero Problem (Crystal)"
+  },
+  {
+    "id": 1497,
+    "ns": "UI",
+    "key": "TUTO_DOUBLEJump_FOR1_2",
+    "en": "{Jump} to jump / {Jump} again to double jump / {Dash} to do a dash"
+  },
+  {
+    "id": 1498,
+    "ns": "UI",
+    "key": "SystemMenu_PauseScreen_BougerCam_Add",
+    "en": "{MoveCamera} Control Camera"
+  },
+  {
+    "id": 1499,
+    "ns": "UI",
+    "key": "TUTO_UPGRADE_FOR1_1",
+    "en": "{Select} to open the upgrade menu"
+  },
+  {
+    "id": 1500,
+    "ns": "UI",
+    "key": "Tuto_Aim_Crystal",
+    "en": "{Shoot} to shoot the crystals."
+  },
+  {
+    "id": 1501,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_LoadEmpty",
+    "en": "{SlotNum} is empty. Do you want to create a new save and start a game in this slot?"
+  },
+  {
+    "id": 1502,
+    "ns": "UI",
+    "key": "SystemMenu_NoCurrency",
+    "en": "Insufficient {SoftCurrency} !"
+  },
+  {
+    "id": 1503,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_25",
+    "en": "{SwitchSubstance} Alternate between the substances to advance"
+  },
+  {
+    "id": 1504,
+    "ns": "UI",
+    "key": "TUTO_SUBSTANCE_FOR2_3",
+    "en": "{SwitchSubstance} to alternate between the Green Stone and substance"
+  },
+  {
+    "id": 1505,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_Spooky",
+    "en": "« HAAAAAAAAAAAAAAAAAAAAA ! » Scaredy Smurf when Vanity Smurf rings his doorbell every October 31st."
+  },
+  {
+    "id": 1506,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_CristoMoth",
+    "en": "« No CrystoMite was used for the decoration. It's just an imitation. »"
+  },
+  {
+    "id": 1507,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_Spooky",
+    "en": "« It’s astonishingly correct from a scientific point of view... Where did you find your references, Vanity Smurf? » "
+  },
+  {
+    "id": 1508,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_Base",
+    "en": "« What do you mean, you’re cold? Fashion doesn’t concern itself with such insignificant details! »"
+  },
+  {
+    "id": 1509,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_Aviator",
+    "en": "« Take my breath away. » Vanity Smurf, nostalgic..."
+  },
+  {
+    "id": 1510,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_Scarecrow",
+    "en": "« Hey! Give me back that pumpkin! Holy Smurfs! » Farmer chasing Handy"
+  },
+  {
+    "id": 1511,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_Snow",
+    "en": "« I have tears in my eyes... It’s smurftastic. » Vanity Smurf, visibly moved."
+  },
+  {
+    "id": 1512,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_Spooky",
+    "en": "« I hope Handy Smurf will smurf us a version that fires candies... » Greedy, ever since the invention of the SmurfoMix."
+  },
+  {
+    "id": 1513,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_Crystal",
+    "en": "« I don’t smurf clothes, but dreams. » Tailor Smurf."
+  },
+  {
+    "id": 1514,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_Snow",
+    "en": "« You’ll smurf the mountains! » Vanity Smurf hurtling down the snowy slopes."
+  },
+  {
+    "id": 1515,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_Base",
+    "en": "«The traditional Smurf cap, my greatest pride and the biggest enemy of my creativity. »"
+  },
+  {
+    "id": 1516,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_Crystal",
+    "en": "« Crystals? Vanity Smurf’s latest inspiration, a timeless classic. » "
+  },
+  {
+    "id": 1517,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_Base",
+    "en": "« No, Vanity Smurf, I’m not going to look for gold to decorate the handle. » Handy Smurf finalising the plans for the SmurfoMix."
+  },
+  {
+    "id": 1518,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_CristoMoth",
+    "en": "« Oh! So many eyes to smurf my beautiful face! » Vanity, in admiration"
+  },
+  {
+    "id": 1519,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_Scarecrow",
+    "en": "« Was I afraid? Me? Never! » Hefty, surprised, but a good actor."
+  },
+  {
+    "id": 1520,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Head_Aviator",
+    "en": "« Your Smurfiator glasses will embody my passion for generations to come! » Flying Smurf"
+  },
+  {
+    "id": 1521,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_CristoMoth",
+    "en": "« A master of camouflage! You can't tell which is which. » Brainy, even though he is wearing his glasses"
+  },
+  {
+    "id": 1522,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_Aviator",
+    "en": "« A design for the most dangerous zones, where the heat is most intense. » Vanity Smurf’s advice during the exploration of the Volcano."
+  },
+  {
+    "id": 1523,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Body_Scarecrow",
+    "en": "« Holy Smurfs! Is that the new trend? Walking around with a sack of potatoes? » Farmer"
+  },
+  {
+    "id": 1524,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_Crystal",
+    "en": "« It lacks character. It needs more spikes and more aggression! » Gargamel, about the SmurfoMix."
+  },
+  {
+    "id": 1525,
+    "ns": "UI",
+    "key": "GameplayMenu_Cosmetics_Schmix_Snow",
+    "en": "« It would be funnier with a few snowballs inside...  » Jokey, about the SmurfoMix."
+  },
+  {
+    "id": 1526,
+    "ns": "UI",
+    "key": "GameplayMenu_LevelSelectGeneral_DetailPanel_DescriptionVolcano",
+    "en": "Things are heating up! Stolas is preparing to complete his ultimate ritual, so get ready for a real eruption of emotions!"
+  },
+  {
+    "id": 1527,
+    "ns": "UI",
+    "key": "GameplayMenu_Upgrade_Echanger_",
+    "en": "Swap"
+  },
+  {
+    "id": 1528,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Input_Override",
+    "en": "Overwrite save file"
+  },
+  {
+    "id": 1529,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Stats_SlowNameLong",
+    "en": "Stun"
+  },
+  {
+    "id": 1530,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L13_GAR",
+    "en": "Pesky smurfs, it’s you again!"
+  },
+  {
+    "id": 1531,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_3_L4_BRIC",
+    "en": "Smurf the button on the Smurfie-Talkie..."
+  },
+  {
+    "id": 1532,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_3_L17_BET",
+    "en": "...I’m going to the right!"
+  },
+  {
+    "id": 1533,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_10_L4_LUN",
+    "en": "...Mercury! That’s why he visited the volcano!"
+  },
+  {
+    "id": 1534,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L21_POET",
+    "en": "Fearing it’s so, Handy and a couple of friends travel"
+  },
+  {
+    "id": 1535,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L17_POET",
+    "en": "To his problem he finds one answer alone."
+  },
+  {
+    "id": 1536,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_3_L4_POET",
+    "en": "My poem sends courage from a bard, to Handy Smurf, who works so hard."
+  },
+  {
+    "id": 1537,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_3_L1_BET",
+    "en": "HELLOOOO?!"
+  },
+  {
+    "id": 1538,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L24_ZOZ",
+    "en": "Aaaaaaaah! Get ready!"
+  },
+  {
+    "id": 1539,
+    "ns": "VoicedText",
+    "key": "AMB_MONT1_4_L1_BET",
+    "en": "Aaaaaaah stop following me!"
+  },
+  {
+    "id": 1540,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_1_L4_GAR",
+    "en": "Aaaaah, you blasted Smurfs! Blasted Stolas! Get me down!"
+  },
+  {
+    "id": 1541,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_3_L2_SCHFET",
+    "en": "Aaah, Dimwitty, don’t shout, we can hear you fine."
+  },
+  {
+    "id": 1542,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_4_L4_ZOZ",
+    "en": "Aaaah! Nooo! I’m getting weaker!"
+  },
+  {
+    "id": 1543,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC1_5_L4_LUN",
+    "en": "Aargh! Why didn’t I listen to Papa Smurf?"
+  },
+  {
+    "id": 1544,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L14_GAR",
+    "en": "Aargh! You’ll pay for this!"
+  },
+  {
+    "id": 1545,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L8_BRIC",
+    "en": "Hold tight, this may get a bit bumpy!"
+  },
+  {
+    "id": 1546,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT2_2_L2_BET",
+    "en": "Oh, like when we run into that stupid Gargamel and he tries to catch us?"
+  },
+  {
+    "id": 1547,
+    "ns": "VoicedText",
+    "key": "AMB_MONT3_3_L1_BET",
+    "en": "Oh! A new game! The boom boom boom!"
+  },
+  {
+    "id": 1548,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L1_GDSCH",
+    "en": "Oh, Storm! I’m glad to see you again, even though I’d have preferred it to be in happier circumstances..."
+  },
+  {
+    "id": 1549,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L7_TEM",
+    "en": "Oh, well that’s all super reassuring..."
+  },
+  {
+    "id": 1550,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_4_L4_BET",
+    "en": "Really? Then what are we smurfing here?"
+  },
+  {
+    "id": 1551,
+    "ns": "VoicedText",
+    "key": "AMB_INTRO_4_L3_BET",
+    "en": "Oh right. But why can’t we just go and pick them from the tree?"
+  },
+  {
+    "id": 1552,
+    "ns": "VoicedText",
+    "key": "AMB_INTRO_7_L1_BRIC",
+    "en": "Oh, I can see a green light to the right!"
+  },
+  {
+    "id": 1553,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_8_L2_BET",
+    "en": "Oh, there! I can see another portal!"
+  },
+  {
+    "id": 1554,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L21_BET",
+    "en": "Yes, if you like, you can be Fooled Smurf. I don’t think he exists! I’m Dimwitty."
+  },
+  {
+    "id": 1555,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L17_BET",
+    "en": "Oh, right, that’s because I’m talking smurf."
+  },
+  {
+    "id": 1556,
+    "ns": "VoicedText",
+    "key": "AMB_INTRO_1_L2_BET",
+    "en": "Oh yeah, that’s right. Who invited me?"
+  },
+  {
+    "id": 1557,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_3_L4_BET",
+    "en": "Oh yeah, the one that makes the snow fall."
+  },
+  {
+    "id": 1558,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_3_L3_BRIC",
+    "en": "Really? Perhaps it’s more smurfery left behind by the creature?"
+  },
+  {
+    "id": 1559,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L22_ZOZ",
+    "en": "Oh be quiet. I can see straight through your game..."
+  },
+  {
+    "id": 1560,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_5_L1_TEM",
+    "en": "Ah, a healing flower, that’ll smurf me good!"
+  },
+  {
+    "id": 1561,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR3_2_L2_TEM",
+    "en": "Oh, Papa Smurf, I’m really sorry about everything that’s happened. We should never have..."
+  },
+  {
+    "id": 1562,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_4_L3_BET",
+    "en": "Aha, there you go, now you can hear me!"
+  },
+  {
+    "id": 1563,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_3_L2_BET",
+    "en": "Oh, okay..."
+  },
+  {
+    "id": 1564,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_1_L14_BET",
+    "en": "Oh, I get it. You’re pretending you can’t hear me..."
+  },
+  {
+    "id": 1565,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L7_BET",
+    "en": "Hahaha, I’m not a human, I’m a Smurf! How about you?"
+  },
+  {
+    "id": 1566,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_2_L3_BRIC",
+    "en": "Oh... We were right to fear the worst..."
+  },
+  {
+    "id": 1567,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_4_L6_LUN",
+    "en": "Trust me, my talents as an orator have long been proven!"
+  },
+  {
+    "id": 1568,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L14_GDSCH",
+    "en": "And the magical substances you smurfed on the creature and in the forest when you smashed these strange crystals."
+  },
+  {
+    "id": 1569,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L11_POET",
+    "en": "But first we have a new friend to uncover"
+  },
+  {
+    "id": 1570,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_3_L1_TEM",
+    "en": "Right, let’s destroy these horrible crystals!"
+  },
+  {
+    "id": 1571,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC2_3_L3_ZOZ",
+    "en": "Come along, my minions. Collect magical essence for me!"
+  },
+  {
+    "id": 1572,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L11_GDSCH",
+    "en": "Quickly! Hurry! We must smurf out of here!"
+  },
+  {
+    "id": 1573,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_11_L1_ZOZ",
+    "en": "Quickly, I need to collect lots more metal!"
+  },
+  {
+    "id": 1574,
+    "ns": "VoicedText",
+    "key": "AMB_FOR3_5_L2_TEM",
+    "en": "Quick, let’s smurf this portal and get out of here."
+  },
+  {
+    "id": 1575,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_1_L4_TEM",
+    "en": "Quick, let’s split up and smurf the Green Stone."
+  },
+  {
+    "id": 1576,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_3_L1_TEM",
+    "en": "Go on, Handy Smurf!"
+  },
+  {
+    "id": 1577,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L31_ZOZ",
+    "en": "Let’s end this discussion. You already know too much about me. I have no choice but to stop you now."
+  },
+  {
+    "id": 1578,
+    "ns": "VoicedText",
+    "key": "QCS_HUB3_1_L16_GDSCH",
+    "en": "It’s time to act. Let’s find Stolas and try to convince him that we mean him no harm."
+  },
+  {
+    "id": 1579,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_8_L8_GAR",
+    "en": "Go on, scram! Take the next portal and stop bothering me, you wretch."
+  },
+  {
+    "id": 1580,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L1_BRIC",
+    "en": "OK, a little tap with the hammer should be enough."
+  },
+  {
+    "id": 1581,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_3_L12_ZOZ",
+    "en": "So long! I’ve got no time to chat, and you’re not even worth fighting..."
+  },
+  {
+    "id": 1582,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC3_1_L4_LUN",
+    "en": "Hello? Hello?"
+  },
+  {
+    "id": 1583,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_3_L2_TEM",
+    "en": "Hello, Handy Smurf? I’m standing in front of a kind of flower that looks sticky."
+  },
+  {
+    "id": 1584,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_1_L1_GDSCH",
+    "en": "Hello, Dimwitty? What’s that loud noise?"
+  },
+  {
+    "id": 1585,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT2_2_L1_GDSCH",
+    "en": "Hello, Dimwitty? Be careful if you meet Stolas. He’s not your friend, he’s very dangerous."
+  },
+  {
+    "id": 1586,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT2_1_L1_TEM",
+    "en": "Hello, Dimwitty? Why didn’t you listen to us?"
+  },
+  {
+    "id": 1587,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_4_L1_SCHFET",
+    "en": "Hello, Dimwitty? Can you hear us?"
+  },
+  {
+    "id": 1588,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_2_L1_TEM",
+    "en": "Hello, the hovel? The creature or these crystals have smurfed a lot of damage in the forest..."
+  },
+  {
+    "id": 1589,
+    "ns": "VoicedText",
+    "key": "QCS_FOR1_1_L1_TEM",
+    "en": "Hello, the hovel? Some kind of crystals have appeared all over the forest..."
+  },
+  {
+    "id": 1590,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_5_L1_TEM",
+    "en": "Hello guys? There are loads of portals here too..."
+  },
+  {
+    "id": 1591,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_3_L1_TEM",
+    "en": "Hello, guys? Stolas is right in front of me..."
+  },
+  {
+    "id": 1592,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC1_1_L1_GDSCH",
+    "en": "Hello, Brainy Smurf, are you receiving me?"
+  },
+  {
+    "id": 1593,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR3_2_L1_GDSCH",
+    "en": "Hello, Storm, Papa Smurf here."
+  },
+  {
+    "id": 1594,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_1_L1_LUN",
+    "en": "Hello, Storm? What’s smurfed?"
+  },
+  {
+    "id": 1595,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_4_L1_BRIC",
+    "en": "Hello, Storm? Do you know if the village was smurfed by the crystallization?"
+  },
+  {
+    "id": 1596,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_1_L1_BRIC",
+    "en": "Hello, Storm? Can you hear us?"
+  },
+  {
+    "id": 1597,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC3_2_L2_LUN",
+    "en": "Hello Smurfs, can you hear me? This radio silence is smurfily worrying."
+  },
+  {
+    "id": 1598,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC3_1_L1_LUN",
+    "en": "Hello, guys? Stolas has escaped through another portal!"
+  },
+  {
+    "id": 1599,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC3_2_L1_LUN",
+    "en": "Hello, guys? Hello?... Still no answer... Hello?"
+  },
+  {
+    "id": 1600,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_2_L1_BET",
+    "en": "Hello, guys? I can see some mines and a green light."
+  },
+  {
+    "id": 1601,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_1_L7_BET",
+    "en": "Hello? Oh, looks like they’ve hung up..."
+  },
+  {
+    "id": 1602,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_4_L1_BET",
+    "en": "Hello? It’s funny because there’s a lot of wind here. It’s smurfing hard on the edge of the cliff!"
+  },
+  {
+    "id": 1603,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_1_L2_BET",
+    "en": "Hello? Er... I don’t know, there’s walls everywhere..."
+  },
+  {
+    "id": 1604,
+    "ns": "VoicedText",
+    "key": "QCS_FOR1_2_L1_TEM",
+    "en": "Hello there? I’m at Miller Smurf’s mill."
+  },
+  {
+    "id": 1605,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR3_1_L1_TEM",
+    "en": "Hello? I’m in the treetops, on a kind of smurf-rope course..."
+  },
+  {
+    "id": 1606,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC2_1_L1_LUN",
+    "en": "Hello? I’ve just discovered a new area of the “Wild Adventure” course."
+  },
+  {
+    "id": 1607,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_2_L2_LUN",
+    "en": "Hello, guys? I’ve got some bad news..."
+  },
+  {
+    "id": 1608,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_1_L1_GDSCH",
+    "en": "Hello? Dimwitty, you need to tell us exactly where you are..."
+  },
+  {
+    "id": 1609,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_3_L3_BRIC",
+    "en": "Hello? Dimwitty?"
+  },
+  {
+    "id": 1610,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_3_L1_GDSCH",
+    "en": "Hello? Dimwitty? Watch out for those little critters, they aren’t friendly!"
+  },
+  {
+    "id": 1611,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_3_L1_GDSCH",
+    "en": "Hello? Dimwitty? Can you smurf your way?"
+  },
+  {
+    "id": 1612,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_1_L2_SCHFET",
+    "en": "Hello, Brainy Smurf? What’s going on?"
+  },
+  {
+    "id": 1613,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_2_L2_TEM",
+    "en": "Hello? Are you okay, Dimwitty?"
+  },
+  {
+    "id": 1614,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L8_GDSCH",
+    "en": "Come on, let’s concentrate... While you were in the forest, Gargamel and I smurfed some research."
+  },
+  {
+    "id": 1615,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC2_3_L1_BET",
+    "en": "Hellooooo? It’s me!"
+  },
+  {
+    "id": 1616,
+    "ns": "VoicedText",
+    "key": "QCS_MONT3_1_L1_BET",
+    "en": "Hello? I don’t think I’m at Gargamel’s place... I must have missed the right exit, haha."
+  },
+  {
+    "id": 1617,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_2_L3_BET",
+    "en": "Hello? Hm, they must still be pretending they can’t hear me..."
+  },
+  {
+    "id": 1618,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_2_L1_LUN",
+    "en": "Hello, Storm, you’ll never smurf what just happened at the hovel..."
+  },
+  {
+    "id": 1619,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_1_L1_TEM",
+    "en": "Hello, can you smurf me? I can see a cabin in really bad condition. The roof is all collapsed."
+  },
+  {
+    "id": 1620,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR2_2_L1_BRIC",
+    "en": "Hello, Storm? We’ve got news about the slimy puddle that Gargamel smurfed with his flower."
+  },
+  {
+    "id": 1621,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_1_L1_TEM",
+    "en": "I don’t know who you are, but you look dangerous!"
+  },
+  {
+    "id": 1622,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L13_POET",
+    "en": "So what do you think, Stolas? Did you like my dainty prose?"
+  },
+  {
+    "id": 1623,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L5_GAR",
+    "en": "So spare me the apologies and let’s deal with this cursed creature, as it’s still on the loose..."
+  },
+  {
+    "id": 1624,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_1_L9_BRIC",
+    "en": "Press the button on the Smurfie-Talkie, Dimwitty!"
+  },
+  {
+    "id": 1625,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_4_L8_LUN",
+    "en": "Press the button, Dimwitty! Aaaargh, he’s going to drive us all smurf!"
+  }
+]

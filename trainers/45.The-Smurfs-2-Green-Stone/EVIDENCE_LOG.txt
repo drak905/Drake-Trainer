@@ -1,0 +1,51 @@
+The Smurfs 2 - The Prisoner of the Green Stone (SM2) — Reverse Engineering Evidence Log
+=====================================================================================
+Target Directory : E:\GOGGalaxy\The Smurfs 2 - The Prisoner of the Green Stone
+Launcher EXE     : SM2.exe (SHA-256: 0B3AE3430D44F966EF9EE8E7F767B5DAF6969FA61965E6DAB136FFC569344068)
+Shipping EXE     : SM2\Binaries\Win64\SM2-Win64-Shipping.exe (87,798,784 B, SHA-256: 4ED48419012931D0FD90F651A9BD24518D0F16839C7851C053BBEAFA2F3D49C0)
+pakchunk0 Hash   : 992E1D7467102E0FE8FFC81B773363764173696AE250D859D21948CC1BA1F5A4
+Engine / Route   : Unreal Engine 4.27 (UE427CustoSM2) x64 -> UE4SS v4.0.0 (dwmapi.dll) Lua Mod + Unencrypted v11 Override Pak
+Build Metadata   : GOG gameId=1906012961, buildId=56997659418857909, BUILD_ID=46, P4_CHANGELIST=35628
+
+[EV-01] Survival / God Mode / One-Hit Kill / Full Heal:
+  - /Script/SM2.SM2PlayerCharacter:GetHealthComponent() -> /Script/SM2.SM2HealthComponent (.HealthComponent)
+  - USM2HealthComponent properties: CurrentHealth, CurrentMaxHealth, BaseMaxHealth, bIsDead, bIsInvulnerable, bIsInvulnerableCheatActive, OwningPlayer
+  - USM2HealthComponent methods:
+    * ApplyDamage(float damage, AActor* source, EFeedbackIntensity feedbackIntensity, bool attackCanKill, bool ignoreImmunity, ESM2PlayerAttackType playerAttackType) -> bool
+    * ApplyPercentageDamage(float percentageDamage, AActor* source, ...) -> bool
+    * ApplyDelayedDamage(float damage, AActor* source, ..., float delay)
+    * ForceKill(AActor* source, EFeedbackIntensity feedbackIntensity)
+    * SetIsInvulnerable(bool bNewValue) / GetIsInvulnerable()
+    * SetCurrentHealthPercent(float percentage) / SetCustomHealth(float newHealth)
+  - Player vs Enemy disambiguation: compare HealthComponent:GetAddress() against player().HealthComponent:GetAddress()
+
+[EV-02] Currency & Upgrades:
+  - /Script/SM2.SM2PlayerState (via player().PlayerState)
+  - Properties: SoftCurrency (int32), HardCurrency (int32), CumulatedSoftCurrency (int32)
+  - Methods:
+    * AddCurrency(bool bIsSoftCurrency, int32 currencyValue)
+    * GetSoftCurrencyValue() -> int32
+    * GetHardCurrencyValue() -> int32
+    * CanBuyUpgrade(bool bIsSoftCurrency, int32 currencyValue) -> bool
+    * BuyUpgrade(bool bIsSoftCurrency, int32 currencyValue) -> bool
+
+[EV-03] Unlimited Jump, Dash & Move Speed:
+  - /Script/SM2.JumpComponent (player().JumpComponent):
+    * RemainingJumps, MaxJumps, bJumpDisabled, bIsCheating, bUseMaxJump
+    * DecreaseRemainingJumps(), ResetRemainingJumps(), CanJump()
+  - /Script/SM2.DashComponent (player().DashComponent):
+    * RemainingCooldownTime, DashCooldown, DashSpeed, CheatSpeed, bIsCheating, bTouchedGroundSinceLastDash
+  - /Script/SM2.SM2PlayerCharacter + /Script/Engine.CharacterMovementComponent:
+    * CharacterMovement.MaxWalkSpeed, PlayerMoveSpeed, UpdateWalkSpeed / ResetWalkSpeed / RefreshTotalMoveSpeed
+
+[EV-04] Weapons, Overheat, Signature & World Collectible ESP:
+  - /Script/SM2.SM2ShootComponent (player().ShootComponent): ForceOverheatValue(float newValue, bool bAllowOverheating), EndOverheatLock()
+  - /Script/SM2.SM2SignatureComponent (player().SignatureComponent): CurrentCharge, AddChargeAmount(float rawAmount), CanUseAbility()
+  - World ESP classes + APlayerController:ProjectWorldLocationToScreen(FVector, out FVector2D, bool):
+    * SM2FloraMoula (GetRemainingMoula() > 0), SM2Crystal, SM2BigCrystal, SM2CristaHeart, SM2CristaBlocker,
+      SM2SoftCurrency, SM2HardCurrency, SM2Currency, SM2ChallengePortal, SM2TeleportPortal, SM2LevelPortal
+
+[EV-05] Localization & Fonts:
+  - SM2/Content/Localization/Game/en/Game.locres (UE locres version 3: 5 namespaces, 2,764 keys, 2,397 unique non-empty strings)
+  - SM2/Content/SM2/Art/UI/Fonts/SMURFS-CHEWY.ufont (raw TTF, offset 0, 259 glyphs -> missing 102 Vietnamese chars)
+  - Replacement font: BeVietnamPro-Bold.ttf (SIL OFL 1.1, 527 glyphs -> 0 missing across all Vietnamese + EN chars) packed into pakchunk99-WindowsNoEditor_P.pak (V11 Zlib, mount "../../../")

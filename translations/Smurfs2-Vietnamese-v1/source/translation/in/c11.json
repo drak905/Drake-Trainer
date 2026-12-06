@@ -1,0 +1,1016 @@
+[
+  {
+    "id": 1946,
+    "ns": "VoicedText",
+    "key": "SEC_HUB1_3_L5_LUN",
+    "en": "Now, we’re talking about a smurfily dangerous object in the nastiest part of the forest."
+  },
+  {
+    "id": 1947,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_14_L1_TEM",
+    "en": "I recognize this path... Miller Smurf’s mill is nearby!"
+  },
+  {
+    "id": 1948,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L6_LUN",
+    "en": "I know the situation’s quite complicated and confusing, but don’t be smurfed by appearances."
+  },
+  {
+    "id": 1949,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L28_LUN",
+    "en": "I know this must be smurfily hard for you, but I’m begging you. Trust us!"
+  },
+  {
+    "id": 1950,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L12_LUN",
+    "en": "I agree with Storm. We should ask Papa Smurf – and quickly!"
+  },
+  {
+    "id": 1951,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC1_1_L5_LUN",
+    "en": "I agree with you, Papa Smurf! There’s no way Gargamel can imprison Stolas again."
+  },
+  {
+    "id": 1952,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_2_L1_TEM",
+    "en": "I’m in the cabin, guys! There’s nobody here."
+  },
+  {
+    "id": 1953,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_1_L1_TEM",
+    "en": "I’m sorry about everything that happened, Papa Smurf..."
+  },
+  {
+    "id": 1954,
+    "ns": "VoicedText",
+    "key": "SEC_HUB1_1_L6_BRIC",
+    "en": "I’m sorry to have dragged you into this..."
+  },
+  {
+    "id": 1955,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT2_2_L3_GAR",
+    "en": "I’m here and I can hear you, you brainless blue vermin."
+  },
+  {
+    "id": 1956,
+    "ns": "VoicedText",
+    "key": "QCS_MONT3_1_L6_BET",
+    "en": "Do I have to come back? I’ve even made a SnowSmurf!"
+  },
+  {
+    "id": 1957,
+    "ns": "VoicedText",
+    "key": "AMB_MONT1_4_L2_BET",
+    "en": "I’m not good to eat!"
+  },
+  {
+    "id": 1958,
+    "ns": "VoicedText",
+    "key": "QCS_HUB3_1_L13_GDSCH",
+    "en": "I agree with this hypothesis, but we aren’t convinced that it’ll smurf."
+  },
+  {
+    "id": 1959,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L30_ZOZ",
+    "en": "I’m so close to achieving my goal, I’m not going to risk everything now."
+  },
+  {
+    "id": 1960,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_6_L4_LUN",
+    "en": "I’m sure he’ll find a solution."
+  },
+  {
+    "id": 1961,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L16_TEM",
+    "en": "I’m sure there’s another solution..."
+  },
+  {
+    "id": 1962,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_1_L4_BET",
+    "en": "I’m sure it’s Stolas playing a joke. He’s good at jokes."
+  },
+  {
+    "id": 1963,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC1_2_L1_LUN",
+    "en": "I’m still on the path to the pools, guys!"
+  },
+  {
+    "id": 1964,
+    "ns": "VoicedText",
+    "key": "QCS_HUB3_1_L17_LUN",
+    "en": "I’ll volunteer, Papa Smurf!"
+  },
+  {
+    "id": 1965,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L5_ZOZ",
+    "en": "I’m listening."
+  },
+  {
+    "id": 1966,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_7_L3_LUN",
+    "en": "I understand, Grouchy Smurf, but we can’t all chase after Stolas."
+  },
+  {
+    "id": 1967,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_6_L2_LUN",
+    "en": "Am I disturbing you, Poet Smurf?"
+  },
+  {
+    "id": 1968,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_1_L3_TEM",
+    "en": "I’m fine, guys. But the ground collapsed beneath my feet and I fell a long way!"
+  },
+  {
+    "id": 1969,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_1_L3_BET",
+    "en": "I’m going to try to fly to the clouds!"
+  },
+  {
+    "id": 1970,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_5_L2_BET",
+    "en": "I’m going to ask them the way!"
+  },
+  {
+    "id": 1971,
+    "ns": "VoicedText",
+    "key": "AMB_MONT1_2_L1_BET",
+    "en": "I’m going to follow this path..."
+  },
+  {
+    "id": 1972,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_3_L5_BET",
+    "en": "I can see two paths and I don’t know which one to choose..."
+  },
+  {
+    "id": 1973,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_3_L6_LUN",
+    "en": "I see... Thank you, Dimwitty, I’ll try again later."
+  },
+  {
+    "id": 1974,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_6_L6_LUN",
+    "en": "I see... I’ll leave you to be inspired, then."
+  },
+  {
+    "id": 1975,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_1_L7_GAR",
+    "en": "I told you! We have to capture that creature at all costs, and prevent it from harming anything else!"
+  },
+  {
+    "id": 1976,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_2_L4_TEM",
+    "en": "I’ll call you back if I see anything else."
+  },
+  {
+    "id": 1977,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_4_L5_TEM",
+    "en": "I... Er... I don’t actually know, to be honest."
+  },
+  {
+    "id": 1978,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L14_ZOZ",
+    "en": "I... I don’t know."
+  },
+  {
+    "id": 1979,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L20_POET",
+    "en": "Is the stone in the hands of the worst wizard the world has even known?"
+  },
+  {
+    "id": 1980,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC1_4_L3_LUN",
+    "en": "I don’t want toad drool on my white cap!"
+  },
+  {
+    "id": 1981,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_4_L7_GDSCH",
+    "en": "Being dumb sometimes makes things easier, I’ve noticed."
+  },
+  {
+    "id": 1982,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L5_POET",
+    "en": "The land invaded by terrible contamination."
+  },
+  {
+    "id": 1983,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC1_1_L4_GAR",
+    "en": "The creature definitely passed this way and destroyed everything. Soon it will be our turn!"
+  },
+  {
+    "id": 1984,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR2_1_L3_GAR",
+    "en": "The last time I turned up without warning, he threw a bunch of potatoes at me."
+  },
+  {
+    "id": 1985,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_8_L5_GAR",
+    "en": "The person who gave me it thought it was a table lamp, but they couldn’t switch it off, so they sold it to me. That’s all."
+  },
+  {
+    "id": 1986,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_1_L5_BET",
+    "en": "The green apple?"
+  },
+  {
+    "id": 1987,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_10_L2_LUN",
+    "en": "The theory Papa Smurf and Gargamel came up with must be true. He’s not visiting all these areas by chance..."
+  },
+  {
+    "id": 1988,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L1_POET",
+    "en": "The task was long and complicated"
+  },
+  {
+    "id": 1989,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L3_POET",
+    "en": "Let me tell you about a curious tale,"
+  },
+  {
+    "id": 1990,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_6_L1_POET",
+    "en": "Allow me to tell you a curious tale. Of the magic Green Stone and its use as a jail."
+  },
+  {
+    "id": 1991,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_4_L9_BET",
+    "en": "Lalala smurf, lalala can’t hear you!"
+  },
+  {
+    "id": 1992,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC2_3_L6_TEM",
+    "en": "You can’t use the Smurfie-Talkie for that, Dimwitty."
+  },
+  {
+    "id": 1993,
+    "ns": "VoicedText",
+    "key": "QCS_VOID_1_L6_BRIC",
+    "en": "Papa Smurf tried to talk to him, but he wouldn’t listen."
+  },
+  {
+    "id": 1994,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_8_L1_TEM",
+    "en": "The Pusho Boom will make quick smurf of these crystals!"
+  },
+  {
+    "id": 1995,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L15_POET",
+    "en": "Handy’s in the lab sneaking around... Oh look!"
+  },
+  {
+    "id": 1996,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR3_1_L4_GAR",
+    "en": "I don’t know Wild Smurf..."
+  },
+  {
+    "id": 1997,
+    "ns": "VoicedText",
+    "key": "AMB_FOR3_6_L2_TEM",
+    "en": "The SmurfoMix seems to be reacting. Let’s try sucking it up!"
+  },
+  {
+    "id": 1998,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC1_1_L3_LUN",
+    "en": "The path and the forest aren’t in good shape..."
+  },
+  {
+    "id": 1999,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_9_L1_LUN",
+    "en": "The portal! At last!"
+  },
+  {
+    "id": 2000,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_10_L4_BET",
+    "en": "The wind’s picking up!"
+  },
+  {
+    "id": 2001,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L25_ZOZ",
+    "en": "The years passed, I travelled from one alchemist to another, ending up in the hands of this grotesque, balding wizard."
+  },
+  {
+    "id": 2002,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_4_L1_BET",
+    "en": "Those poor miners. Their work is smurfily hard!"
+  },
+  {
+    "id": 2003,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_10_L1_LUN",
+    "en": "During the fight, Stolas talked about an alchemical metal..."
+  },
+  {
+    "id": 2004,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L12_POET",
+    "en": "And to do so, we Smurfs have a lot to discover..."
+  },
+  {
+    "id": 2005,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC1_1_L1_LUN",
+    "en": "Brainy here! I’m on the path that leads to Smurf Paradise!"
+  },
+  {
+    "id": 2006,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_13_L1_TEM",
+    "en": "There! New green crystallized enemies!"
+  },
+  {
+    "id": 2007,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_1_L3_LUN",
+    "en": "There! There! There! The tree!"
+  },
+  {
+    "id": 2008,
+    "ns": "VoicedText",
+    "key": "AMB_MONT3_6_L1_BET",
+    "en": "There! A magic portal!"
+  },
+  {
+    "id": 2009,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_6_L1_LUN",
+    "en": "There! A portal! The smurf is with me!"
+  },
+  {
+    "id": 2010,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC1_1_L5_LUN",
+    "en": "That seems to be something else..."
+  },
+  {
+    "id": 2011,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_2_L1_TEM",
+    "en": "There! The village! And not a word to the others, Gargamel might hear me..."
+  },
+  {
+    "id": 2012,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC2_3_L8_TEM",
+    "en": "Put it down, Dimwitty!"
+  },
+  {
+    "id": 2013,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_3_L11_ZOZ",
+    "en": "Help me? That’s a new one. I suppose you only want to help me by teaming up with that evil alchemist?"
+  },
+  {
+    "id": 2014,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L2_POET",
+    "en": "Wonderful. Get ready and keep your smurfs open, the adventure’s about to begin."
+  },
+  {
+    "id": 2015,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L2_GAR",
+    "en": "Now! Activate the Stone of Captivity!"
+  },
+  {
+    "id": 2016,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L19_POET",
+    "en": "But smurftastrophe! The prized object has flown!"
+  },
+  {
+    "id": 2017,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L20_GDSCH",
+    "en": "We must also repair the damage he caused and smurf this magic essence again..."
+  },
+  {
+    "id": 2018,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L5_POET",
+    "en": "But first, let me introduce the one we really must mention"
+  },
+  {
+    "id": 2019,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L8_GAR",
+    "en": "Now then, what’s all this racket down here?!"
+  },
+  {
+    "id": 2020,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_2_L4_TEM",
+    "en": "But that would give him enormous power."
+  },
+  {
+    "id": 2021,
+    "ns": "VoicedText",
+    "key": "SEC_HUB1_5_L6_GAR",
+    "en": "Mind your own business! What I do in my own home is none of your concern."
+  },
+  {
+    "id": 2022,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_1_L1_LUN",
+    "en": "But all this anger seems counter-productive to me!"
+  },
+  {
+    "id": 2023,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L2_POET",
+    "en": "But finally all of our Smurfs are elated."
+  },
+  {
+    "id": 2024,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L10_GDSCH",
+    "en": "But we need to think about it like a genie smurfing from his lamp."
+  },
+  {
+    "id": 2025,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_8_L3_BET",
+    "en": "There are loads of portals. Which one should I take?"
+  },
+  {
+    "id": 2026,
+    "ns": "VoicedText",
+    "key": "AMB_FOR3_1_L2_TEM",
+    "en": "But no way of knowing where they lead..."
+  },
+  {
+    "id": 2027,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L2_BRIC",
+    "en": "I... Sorry. Is it as bad as it looks?"
+  },
+  {
+    "id": 2028,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_2_L6_BRIC",
+    "en": "But I thought it had been dormant for centuries!"
+  },
+  {
+    "id": 2029,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_1_L5_BET",
+    "en": "But I’m already outdoors, in the mountains. There’s snow everywhere."
+  },
+  {
+    "id": 2030,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_2_L3_BET",
+    "en": "No, they aren’t visitors, it’s Papa Smurf, Smurfette, Grouchy Smurf and Poet Smurf..."
+  },
+  {
+    "id": 2031,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L9_GAR",
+    "en": "No, you stupid idiots! That’s why I fear the worst if it has the same powers as the stone..."
+  },
+  {
+    "id": 2032,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_3_L4_BET",
+    "en": "Of course I can hear you! How smurf of them..."
+  },
+  {
+    "id": 2033,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L13_LUN",
+    "en": "But first you need to stop destroying everything. That’s not the way to get what you want!"
+  },
+  {
+    "id": 2034,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_8_L3_LUN",
+    "en": "What am I saying? The heat’s getting to my brain!"
+  },
+  {
+    "id": 2035,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_1_L1_LUN",
+    "en": "Who said you could smurf here? I’m telling Papa Smurf!"
+  },
+  {
+    "id": 2036,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L30_BET",
+    "en": "What if it doesn’t like being in there? We should probably ask it..."
+  },
+  {
+    "id": 2037,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L6_GAR",
+    "en": "But what’s the point of sharing my precious knowledge with a band of blockheads?"
+  },
+  {
+    "id": 2038,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_1_L7_TEM",
+    "en": "Er?! Dimwitty?!"
+  },
+  {
+    "id": 2039,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_2_L1_ZOZ",
+    "en": "Cursed alchemists! Now they’ve teamed up with a bunch of blue pixies."
+  },
+  {
+    "id": 2040,
+    "ns": "VoicedText",
+    "key": "SEC_HUB1_1_L9_BRIC",
+    "en": "Thanks Storm..."
+  },
+  {
+    "id": 2041,
+    "ns": "VoicedText",
+    "key": "AMB_INTRO_2_L2_AZR",
+    "en": "Meow...."
+  },
+  {
+    "id": 2042,
+    "ns": "VoicedText",
+    "key": "AMB_VOLC3_7_L1_LUN",
+    "en": "Brainy Smurf, the portal is the mission! I must smurf to the top of the volcano!"
+  },
+  {
+    "id": 2043,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L1_GAR",
+    "en": "Despicable little blue vermin! You have no idea what you’ve done!"
+  },
+  {
+    "id": 2044,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC2_2_L3_GAR",
+    "en": "Me? Jealous of the Smurfs? Never."
+  },
+  {
+    "id": 2045,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_3_L1_BET",
+    "en": "I love walking, it’s smurftastic to travel like this!"
+  },
+  {
+    "id": 2046,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_5_L3_BET",
+    "en": "I like Stolas."
+  },
+  {
+    "id": 2047,
+    "ns": "VoicedText",
+    "key": "AMB_FOR3_2_L3_ZOZ",
+    "en": "I, Stolas, seek freedom!"
+  },
+  {
+    "id": 2048,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_5_L1_GRO",
+    "en": "I don’t like Gargamel."
+  },
+  {
+    "id": 2049,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_3_L6_GRO",
+    "en": "I don’t like encouragement!"
+  },
+  {
+    "id": 2050,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_7_L4_GRO",
+    "en": "I don’t like chasing things."
+  },
+  {
+    "id": 2051,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_7_L2_GRO",
+    "en": "I don’t like staying in Gargamel’s house."
+  },
+  {
+    "id": 2052,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_1_L8_GRO",
+    "en": "I don’t like flying."
+  },
+  {
+    "id": 2053,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR3_1_L5_BET",
+    "en": "I know him. He’s a bit strange, but nice!"
+  },
+  {
+    "id": 2054,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_1_L5_BET",
+    "en": "Ooh, I smurf pumpkin soup! Yum!"
+  },
+  {
+    "id": 2055,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_2_L5_LUN",
+    "en": "I have a feeling this is all because of that creature."
+  },
+  {
+    "id": 2056,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_4_L10_BET",
+    "en": "Smurf’s the word!"
+  },
+  {
+    "id": 2057,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR2_1_L2_GAR",
+    "en": "Watch out, Old Man Fork is sensitive! He doesn’t like people barging in without warning!"
+  },
+  {
+    "id": 2058,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L11_GDSCH",
+    "en": "Even if he’s outside it, it’s like there’s an invisible chain binding him to it. Get it?"
+  },
+  {
+    "id": 2059,
+    "ns": "VoicedText",
+    "key": "SEC_HUB1_2_L3_BET",
+    "en": "Although I wish my new friend from the Green Stone could join us..."
+  },
+  {
+    "id": 2060,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_4_L4_BRIC",
+    "en": "Let’s drop it it. You didn’t start all this..."
+  },
+  {
+    "id": 2061,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L12_GAR",
+    "en": "Don’t think you’ve escaped, you wretched Smurfs!"
+  },
+  {
+    "id": 2062,
+    "ns": "VoicedText",
+    "key": "SEC_HUB3_6_L4_LUN",
+    "en": "Don’t forget Dimwitty’s exploits..."
+  },
+  {
+    "id": 2063,
+    "ns": "VoicedText",
+    "key": "QCS_HUB1_1_L18_LUN",
+    "en": "AN ALLIANCE?!?"
+  },
+  {
+    "id": 2064,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_3_L15_LUN",
+    "en": "Don’t make this complicated, Dimwitty, take the nice path, find a portal and get back here..."
+  },
+  {
+    "id": 2065,
+    "ns": "VoicedText",
+    "key": "CM_VOID_1_L4_BRIC",
+    "en": "Don’t speak too soon. Look what’s waiting for us..."
+  },
+  {
+    "id": 2066,
+    "ns": "VoicedText",
+    "key": "AMB_VOID_2_L3_GAR",
+    "en": "Don’t be stupid, we have to recapture Stolas!"
+  },
+  {
+    "id": 2067,
+    "ns": "VoicedText",
+    "key": "SEC_HUB1_1_L7_TEM",
+    "en": "Don’t be too hard on yourself, Handy Smurf. Maybe it’s not that bad!"
+  },
+  {
+    "id": 2068,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_1_L5_GDSCH",
+    "en": "Don’t worry, we’ll stay on our toes..."
+  },
+  {
+    "id": 2069,
+    "ns": "VoicedText",
+    "key": "QCS_VOID_1_L12_SCHFET",
+    "en": "Don’t worry, everything’s fine. We just feel a bit sick..."
+  },
+  {
+    "id": 2070,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_2_L10_SCHFET",
+    "en": "Don’t smurf about it. There’s no use worrying, we don’t know enough about yet."
+  },
+  {
+    "id": 2071,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L19_BRIC",
+    "en": "In Smurf’s name, what was that?"
+  },
+  {
+    "id": 2072,
+    "ns": "VoicedText",
+    "key": "QCS_VOID_1_L1_LUN",
+    "en": "In the name of Smurf, what’s happened here?"
+  },
+  {
+    "id": 2073,
+    "ns": "VoicedText",
+    "key": "AMB_MONT1_3_L1_BET",
+    "en": "In Smurf’s name, how am I going to cross this canyon?"
+  },
+  {
+    "id": 2074,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L6_BRIC",
+    "en": "No, Gargamel. We aren’t all like you!"
+  },
+  {
+    "id": 2075,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_14_L2_BET",
+    "en": "No, no, I’m not a fly!"
+  },
+  {
+    "id": 2076,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L18_GAR",
+    "en": "No, no, no, come back!"
+  },
+  {
+    "id": 2077,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR1_4_L6_BRIC",
+    "en": "No, no, everything’s fine!"
+  },
+  {
+    "id": 2078,
+    "ns": "VoicedText",
+    "key": "QCS_FOR1_1_L3_TEM",
+    "en": "No, not really. They’re the same color but much bigger..."
+  },
+  {
+    "id": 2079,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L9_GAR",
+    "en": "No! Stop!"
+  },
+  {
+    "id": 2080,
+    "ns": "VoicedText",
+    "key": "CM_OUTRO_1_L3_ZOZ",
+    "en": "No! I beg you, please don’t!"
+  },
+  {
+    "id": 2081,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L20_ZOZ",
+    "en": "No! No! You’re trying to fool me, I’m sure of it."
+  },
+  {
+    "id": 2082,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_2_L5_GDSCH",
+    "en": "No! Definitely not!"
+  },
+  {
+    "id": 2083,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L17_GAR",
+    "en": "No, there isn’t! Do we really need to hear every Smurf’s opinion?"
+  },
+  {
+    "id": 2084,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_1_L5_BET",
+    "en": "No, I don’t like Gargamel!"
+  },
+  {
+    "id": 2085,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_1_L5_LUN",
+    "en": "Right in front of me... A huge burning tree!"
+  },
+  {
+    "id": 2086,
+    "ns": "VoicedText",
+    "key": "QCS_FOR2_2_L3_TEM",
+    "en": "No, it looks like he left in a hurry..."
+  },
+  {
+    "id": 2087,
+    "ns": "VoicedText",
+    "key": "QCS_MONT2_1_L6_ZOZ",
+    "en": "No, nobody can teach me anything. I don’t want anything to do with humans."
+  },
+  {
+    "id": 2088,
+    "ns": "VoicedText",
+    "key": "QCS_MONT1_2_L4_BRIC",
+    "en": "No, that must be mining equipment..."
+  },
+  {
+    "id": 2089,
+    "ns": "VoicedText",
+    "key": "QCS_VOID_1_L19_BRIC",
+    "en": "No. It’s up to me to fix what I started. I insist."
+  },
+  {
+    "id": 2090,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L23_POET",
+    "en": "Our poor Smurfs don’t know of the danger to come,"
+  },
+  {
+    "id": 2091,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L6_POET",
+    "en": "Our beloved hero, Handy, and his great new invention."
+  },
+  {
+    "id": 2092,
+    "ns": "VoicedText",
+    "key": "CP_INTRO_1_L8_POET",
+    "en": "This wondrous machine has the power to bake!"
+  },
+  {
+    "id": 2093,
+    "ns": "VoicedText",
+    "key": "QCS_HUB3_1_L8_SCHFET",
+    "en": "We’re going to use all the power in the magic essence smurfed from Stolas and the crystals to direct them at him!"
+  },
+  {
+    "id": 2094,
+    "ns": "VoicedText",
+    "key": "CP_OUTRO_2_L6_POET",
+    "en": "We cleaned up with Smurf participation."
+  },
+  {
+    "id": 2095,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC3_1_L8_LUN",
+    "en": "We don’t have anything in common, particularly when it comes to taste in clothing, food, cruelty and..."
+  },
+  {
+    "id": 2096,
+    "ns": "VoicedText",
+    "key": "QCS_HUB2_1_L13_GAR",
+    "en": "We can make a new one from the fragments I collected in the laboratory"
+  },
+  {
+    "id": 2097,
+    "ns": "VoicedText",
+    "key": "QCS_VOLC2_2_L8_GDSCH",
+    "en": "We’ll help you rebuild it all, Handy Smurf!"
+  },
+  {
+    "id": 2098,
+    "ns": "VoicedText",
+    "key": "AMBTLK_FOR3_2_L3_GDSCH",
+    "en": "We’ll talk about all that later, Storm. The Smurfs and Gargamel have told me all about the situation. How are things going for you?"
+  },
+  {
+    "id": 2099,
+    "ns": "VoicedText",
+    "key": "QCS_HUB3_1_L2_GDSCH",
+    "en": "We’ll see, but for the moment, don’t move an inch, Dimwitty..."
+  },
+  {
+    "id": 2100,
+    "ns": "VoicedText",
+    "key": "SEC_HUB2_2_L7_SCHFET",
+    "en": "We were all smurfing about our business when we found ourselves teleported here..."
+  },
+  {
+    "id": 2101,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC1_2_L5_BET",
+    "en": "We Smurfs know how to have fun!"
+  },
+  {
+    "id": 2102,
+    "ns": "VoicedText",
+    "key": "QCS_FOR3_3_L4_TEM",
+    "en": "Oh! Er... Pardon me, my name is Storm. We haven’t really had the time to introduce ourselves."
+  },
+  {
+    "id": 2103,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_1_L3_TEM",
+    "en": "Oh, stop squabbling!"
+  },
+  {
+    "id": 2104,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L7_BET",
+    "en": "Oh finally some light! I couldn’t smurf a thing in hereto look for the green apples."
+  },
+  {
+    "id": 2105,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT3_4_L8_BET",
+    "en": "Oh, that’s smurf then! Thanks girls!"
+  },
+  {
+    "id": 2106,
+    "ns": "VoicedText",
+    "key": "AMB_FOR2_2_L1_TEM",
+    "en": "Oh, I think I’ve obtained the plant’s property..."
+  },
+  {
+    "id": 2107,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_6_L1_TEM",
+    "en": "Oh, I should be able to heal myself with that flower!"
+  },
+  {
+    "id": 2108,
+    "ns": "VoicedText",
+    "key": "QCS_HUB3_1_L4_BET",
+    "en": "Oh, you really aren’t smurfy..."
+  },
+  {
+    "id": 2109,
+    "ns": "VoicedText",
+    "key": "AMB_FOR1_9_L1_TEM",
+    "en": "Oh no, I used the SmurfoMix too much and it’s overheating!"
+  },
+  {
+    "id": 2110,
+    "ns": "VoicedText",
+    "key": "AMBTLK_MONT1_4_L5_BET",
+    "en": "Oh, who’s talking to me? I can’t hear anything either!"
+  },
+  {
+    "id": 2111,
+    "ns": "VoicedText",
+    "key": "AMB_MONT2_10_L1_BET",
+    "en": "Ooh, it’s windy!"
+  },
+  {
+    "id": 2112,
+    "ns": "VoicedText",
+    "key": "AMBTLK_VOLC2_1_L3_TEM",
+    "en": "Oh, this looks like so much smurf! When can we go?"
+  },
+  {
+    "id": 2113,
+    "ns": "VoicedText",
+    "key": "CM_INTRO_2_L20_GAR",
+    "en": "Woe betide me, this is the end..."
+  },
+  {
+    "id": 2114,
+    "ns": "VoicedText",
+    "key": "AMB_INTRO_1_L6_BRIC",
+    "en": "Oh Smurf me..."
+  }
+]

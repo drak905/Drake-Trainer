@@ -13,7 +13,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **Unity 6 IL2CPP (DX11)** | Down in Bermuda | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui, UnityPy |
 | **Unity 2020.3 IL2CPP (D3D11)** | Midnight Fight Express | **Native Proxy DLLs** (`version.dll` trainer, `winmm.dll` Vietnamese) + **MinHook** + il2cpp C API by name + Dear ImGui (D3D11) | zig cc, MinHook, Dear ImGui |
 | **Unity IL2CPP (DX11)** | Ghost Song | **Native Proxy DLL** (`version.dll`) + **MinHook** + **Dear ImGui (DX11)** | Ghidra, Il2CppDumper, MinHook, DirectX 11 SDK |
-| **Unreal Engine 4** | Afterimage | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
+| **Unreal Engine 4 / 4.27** | Afterimage, The Smurfs 2: The Prisoner of the Green Stone | **UE4SS Mod Loader** (`dwmapi.dll`) + Custom Lua mod | UE4SS, Lua, Unreal Engine 4 Reflection |
 | **Unreal Engine 5** | Mark of the Deep | **UE4SS v4.0.0 Mod Loader** (`dwmapi.dll`) + Custom Lua mod; Vietnamese via override pak | UE4SS, Lua, repak, Unreal Engine 5 Reflection |
 | **Unreal Engine 4 (Native x64)** | Creature in the Well, [REDACTED] | **Native Proxy DLL / Guarded VTable Hook** | Ghidra, Capstone, PDB symbol dump, Cheat Engine |
 | **Chowdren (Construct-to-C++)** | Astral Ascent | **Native Proxy DLL** (`winmm.dll`) + Function cave hooks | Ghidra MCP, Cheat Engine, C |
@@ -214,6 +214,12 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - The Vietnamese pack is the plugin `DrakeVI.js` plus a tab-separated text table. English text is swapped at run time and a missing key stays English, so no `www\data` file is edited and saves are unaffected. `GameFont` is pointed to `mplus-1m-regular.ttf`, which ships with the game.
   - Both installers edit `plugins.js` through one shared merge script, keep the pristine original as `plugins.js.orig` until the last pack is removed, and refuse another game build or a running game. Tested in both install orders on a fake folder and in one real start.
   - Not proven: overlay position in full screen, gamepad, saving and loading with a feature on, and long play.
+
+### 2.24 Unreal Engine 4.27 UE4SS Lua Mod & Raw `.ufont` Override Pak (The Smurfs 2 - The Prisoner of the Green Stone)
+* **Target Game**: *The Smurfs 2 - The Prisoner of the Green Stone* (OSome Studio / Microids, GOG build `1.03.01`, `gameId=1906012961`, `buildId=56997659418857909`, custom UE `4.27.2` `UE427CustoSM2` x64, `SM2-Win64-Shipping.exe` SHA-256 `4ED48419...3D49C0`, unencrypted V11 paks with bundled PDB symbols).
+* **Mechanism**:
+  - **Trainer (`SM2_Trainer`)**: UE4SS v4.0.0 (`dwmapi.dll`, `bUseUObjectArrayCache = false`) loads Lua hooks for `/Script/SM2.SM2HealthComponent` (`ApplyDamage`, `ApplyPercentageDamage`, `ApplyDelayedDamage`, `ForceKill`), `SM2PlayerState` (`AddCurrency`), `JumpComponent` (`DecreaseRemainingJumps`), `DashComponent`, `SM2ShootComponent`, `SM2SignatureComponent`, and `RefreshTotalMoveSpeed`, paired with a `HitTestInvisible` mid-right UMG panel (`hud_x=1500, hud_y=300`) and de-overlapped 24-slot 3D-to-2D World Item ESP.
+  - **Vietnamese Pack (`Smurfs2-Vietnamese-v1`)**: Unlike UE5 `.ufont` containers (which use an `i32` length header before TTF bytes), UE 4.27 stores raw TTF data directly at offset `0`. Packing `BeVietnamPro-Bold.ttf` (527 glyphs, SIL OFL 1.1) verbatim as `SMURFS-CHEWY.ufont` and `FredokaOne-Regular.ufont` alongside a hash-preserving v3 `Game.locres` (`en` slot, `2,764` keys / `2,397` unique strings) in an unencrypted V11 Zlib `pakchunk99-WindowsNoEditor_P.pak` requires zero UE4SS dependency and coexists cleanly with `SM2_Trainer` in either install order.
 
 ---
 

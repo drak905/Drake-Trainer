@@ -1,0 +1,1196 @@
+[
+  {
+    "id": 1066,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_03",
+    "en": "The Green Stone stat upgrades provide various bonuses: shooting damage, fire rate, Pusho Boom damage... They are essential for dealing with tough CrystoBeasts!"
+  },
+  {
+    "id": 1067,
+    "ns": "UI",
+    "key": "Tuto_CapaSign_03",
+    "en": "Upgrades allow you to enhance the effectiveness of your Signature Capacity: special effects, number of uses, etc."
+  },
+  {
+    "id": 1068,
+    "ns": "UI",
+    "key": "Codex_UIText_Lore",
+    "en": "The abilities of the Green Stone provide the fundamental tools to deal with CrystoBeasts: Shooting for long-range combat and Pusho Boom or SmurfoSplat Jump for close-quarters combat!"
+  },
+  {
+    "id": 1069,
+    "ns": "UI",
+    "key": "TUTO_CRISTA_FOR1_2",
+    "en": "The crystals grow in layers of crystallization. Destroy the hearts of the crystals to get rid of the layers!"
+  },
+  {
+    "id": 1070,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa3_Capa3DescriptionCrystal",
+    "en": "Both Powers from “Fire Mode” are activated during TurboMix!"
+  },
+  {
+    "id": 1071,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa3_Capa3Description",
+    "en": "Both Powers from «Special Projectile» are activated during TurboMix!"
+  },
+  {
+    "id": 1072,
+    "ns": "UI",
+    "key": "Codex_UIText_Muguet",
+    "en": "The explosions from the PushAll's shot spread from enemy to enemy, in addition to pushing them in all directions! It can sweep away a group of CrystoBeasts in one go."
+  },
+  {
+    "id": 1073,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Gemmes",
+    "en": "The gems of nothingness"
+  },
+  {
+    "id": 1074,
+    "ns": "UI",
+    "key": "Codex_UIText_Hard Currency",
+    "en": "Gems of Nothingness are used to unlock new powers for the SmurfoMix and to enhance Signature Abilities."
+  },
+  {
+    "id": 1075,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_13",
+    "en": "Powers can be unlocked with {HardCurrency}. You can find them hidden during your adventure, so keep your eyes open!"
+  },
+  {
+    "id": 1076,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerA1Description",
+    "en": "The projectiles stick to the CrystoBeasts and explode mutilple times for even more damage!"
+  },
+  {
+    "id": 1077,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerA1Description",
+    "en": "The projectiles re-direct towards the nearest CrystoBeast!"
+  },
+  {
+    "id": 1078,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerB1Description",
+    "en": "The projectile re-directs itself to the nearest CrystoBeast!"
+  },
+  {
+    "id": 1079,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerC2Description",
+    "en": "Shots from the Green Stone automatically target the CrystoBeasts hit by the CatchAll Substance and produce essence of nothingness!"
+  },
+  {
+    "id": 1080,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerC2Description",
+    "en": "Shooting the Green Stone at a CrystoBeast slowed by StickAll refills your health points!"
+  },
+  {
+    "id": 1081,
+    "ns": "UI",
+    "key": "TIPS_SUBSTANCE_GLOBAL_5",
+    "en": "Shots from the PushAll Substance are powerful enough to push the CrystoBeasts back."
+  },
+  {
+    "id": 1082,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerA1Description",
+    "en": "The shots automatically hit the CrystoBeasts’s weak points."
+  },
+  {
+    "id": 1083,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesVine_Modifiers_PowerA2Description",
+    "en": "The shots go straight through and NEVER stop!"
+  },
+  {
+    "id": 1084,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Lierroflore",
+    "en": "VinoFlore"
+  },
+  {
+    "id": 1085,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_FPSLIMIT",
+    "en": "FPS limit"
+  },
+  {
+    "id": 1086,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Schmix_NoLimit",
+    "en": "SmurfoMix pushed to the limit!"
+  },
+  {
+    "id": 1087,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_VideoCamLong",
+    "en": "Long"
+  },
+  {
+    "id": 1088,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa2_Capa2Description",
+    "en": "When it explodes, Alchemical Mixture creates several other small Alchemical Mixtures around its point of impact!"
+  },
+  {
+    "id": 1089,
+    "ns": "UI",
+    "key": "TIPS_OVERHEAT_GLOBAL_2",
+    "en": "When the SmurfoMix is in the orange heat zone, your Substance is improved."
+  },
+  {
+    "id": 1090,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa1_Capa1Description",
+    "en": "When you activate TurboMix during an Overheat, this cancels penalties, completely cools the SmurfoMix and preserves your Substance!"
+  },
+  {
+    "id": 1091,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa2_Capa2DescriptionCrystal",
+    "en": "When facing CrystoBeasts with the TurboMix, its duration of use is extended!"
+  },
+  {
+    "id": 1092,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_1",
+    "en": "When you’re in the air, press {Jump} to do a second jump."
+  },
+  {
+    "id": 1093,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Luminosity",
+    "en": "Brightness"
+  },
+  {
+    "id": 1094,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_DebuffNameShort",
+    "en": "PEN"
+  },
+  {
+    "id": 1095,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name17",
+    "en": "Magma'Tics"
+  },
+  {
+    "id": 1096,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_ActiveSuck",
+    "en": "Hold to Suck Up"
+  },
+  {
+    "id": 1097,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_ActiveAim",
+    "en": "Hold to Aim"
+  },
+  {
+    "id": 1098,
+    "ns": "UI",
+    "key": "Tuto_Aim_Pousso2",
+    "en": "Hold down {Pouss-o-boum} to perform a SmurfoSplat attack."
+  },
+  {
+    "id": 1099,
+    "ns": "UI",
+    "key": "TUTO_SPLASHJump_FOR1_1",
+    "en": "(Hold) {Pouss-o-boum} to do a SmurfoSplat"
+  },
+  {
+    "id": 1100,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_5",
+    "en": "Hold {Pouss-o-boum} to do a SmurfoSplat"
+  },
+  {
+    "id": 1101,
+    "ns": "UI",
+    "key": "TUTO_CAPASIGN_FOR1_1",
+    "en": "Hold {SignatureCapacity} to nock an arrow with Storm. Release to unnock the arrow."
+  },
+  {
+    "id": 1102,
+    "ns": "UI",
+    "key": "TUTO_HEAL_FOR1_1",
+    "en": "(Hold) {Vacuum} to absorb"
+  },
+  {
+    "id": 1103,
+    "ns": "UI",
+    "key": "Codex_UIText_Stolas",
+    "en": "Despite his impressive size, Stolas has weak points you can exploit on his chest and hands! These are usually protected but they become vulnerable after certain attacks."
+  },
+  {
+    "id": 1104,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_DebuffNameLong",
+    "en": "Penalty"
+  },
+  {
+    "id": 1105,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Gamepad",
+    "en": "Controller"
+  },
+  {
+    "id": 1106,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_20",
+    "en": "Walk along the path"
+  },
+  {
+    "id": 1107,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_Option_QuestHint",
+    "en": "Quest Marker"
+  },
+  {
+    "id": 1108,
+    "ns": "UI",
+    "key": "General_NamePlace_Masure",
+    "en": "Gargamel’s Hovel"
+  },
+  {
+    "id": 1109,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Currency_All",
+    "en": "Nothingness Materials"
+  },
+  {
+    "id": 1110,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Defis_Timer02",
+    "en": "Best Time"
+  },
+  {
+    "id": 1111,
+    "ns": "UI",
+    "key": "GameplayMenu_MainMenu",
+    "en": "Main Menu"
+  },
+  {
+    "id": 1112,
+    "ns": "UI",
+    "key": "SystemMenu_Menu_Gameplay",
+    "en": "Game Menu"
+  },
+  {
+    "id": 1113,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name4",
+    "en": "Honey, I'm Home"
+  },
+  {
+    "id": 1114,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_MiniCraps",
+    "en": "MiniToad"
+  },
+  {
+    "id": 1115,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage",
+    "en": "Display Mode"
+  },
+  {
+    "id": 1116,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_DuoBName",
+    "en": "Fire Mode"
+  },
+  {
+    "id": 1117,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_HideShowControls",
+    "en": "Show/Hide the controls"
+  },
+  {
+    "id": 1118,
+    "ns": "UI",
+    "key": "General_Chapters_MountainName",
+    "en": "Snowy Mountains"
+  },
+  {
+    "id": 1119,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_Medium",
+    "en": "Medium"
+  },
+  {
+    "id": 1120,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Audio_AudioMusic",
+    "en": "Music"
+  },
+  {
+    "id": 1121,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name7",
+    "en": "Mys'Tics"
+  },
+  {
+    "id": 1122,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallGeneral_DetailPanel_Medals",
+    "en": "Medals"
+  },
+  {
+    "id": 1123,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa0_Name",
+    "en": "Alchemical Mixture"
+  },
+  {
+    "id": 1124,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_2",
+    "en": "DON’T GO TO THE MINE"
+  },
+  {
+    "id": 1125,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description17",
+    "en": "Don’t lose your head or you might end up with burned feet!"
+  },
+  {
+    "id": 1126,
+    "ns": "UI",
+    "key": "Codex_UIText_Cristolarve",
+    "en": "Don't be fooled by its harmless and cute appearance... If you wait too long, the CrystoMites will transform into a formidable CristoShift!"
+  },
+  {
+    "id": 1127,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_26",
+    "en": "Don’t be intimidated!"
+  },
+  {
+    "id": 1128,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_12",
+    "en": "Remove the crystallizations from the zone"
+  },
+  {
+    "id": 1129,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_NivSup_Add",
+    "en": "Lvl."
+  },
+  {
+    "id": 1130,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_LVLUP_Short",
+    "en": "Lvl. Up!"
+  },
+  {
+    "id": 1131,
+    "ns": "UI",
+    "key": "SystemMenu_LoadingScreen_PlayerUpgrades_GreenStoneLevel",
+    "en": "Lev. {UpgradeLevel}"
+  },
+  {
+    "id": 1132,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_No",
+    "en": "No"
+  },
+  {
+    "id": 1133,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_GraphicsQuality_Medium",
+    "en": "Normal"
+  },
+  {
+    "id": 1134,
+    "ns": "UI",
+    "key": "GameplayMenu_NewModifiers_PopUp_NewModifiersTitle",
+    "en": "New pair of Powers unlocked!"
+  },
+  {
+    "id": 1135,
+    "ns": "UI",
+    "key": "GameplayMenu_UIText_Defis_Timer03",
+    "en": "New Record!"
+  },
+  {
+    "id": 1136,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_NewGame",
+    "en": "New Game"
+  },
+  {
+    "id": 1137,
+    "ns": "UI",
+    "key": "SystemMenu_New_Entry_Codex",
+    "en": "New Codex Entry!"
+  },
+  {
+    "id": 1138,
+    "ns": "UI",
+    "key": "HUD_Gameplay_Notifications_NewCodexEntry",
+    "en": "New Codex entry!"
+  },
+  {
+    "id": 1139,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Nenuphar",
+    "en": "Waterlily"
+  },
+  {
+    "id": 1140,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_CurrentObjective",
+    "en": "Current Objective"
+  },
+  {
+    "id": 1141,
+    "ns": "UI",
+    "key": "GameplayMenu_Quest_ObjectivePanel_Title",
+    "en": "Objectives"
+  },
+  {
+    "id": 1142,
+    "ns": "UI",
+    "key": "GameplayMenu_NewModifiers_PopUp_InteractableLook",
+    "en": "Observe"
+  },
+  {
+    "id": 1143,
+    "ns": "UI",
+    "key": "SystemMenu_Settings_Video_AO",
+    "en": "Ambient Occlusion"
+  },
+  {
+    "id": 1144,
+    "ns": "UI",
+    "key": "TIPS_NME_GLOBAL_3",
+    "en": "Deal with the CrystoMites quickly so they don’t turn into CrystoShifts!"
+  },
+  {
+    "id": 1145,
+    "ns": "UI",
+    "key": "GameplayMenu_Ok_Button",
+    "en": "OK"
+  },
+  {
+    "id": 1146,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_Shadows",
+    "en": "Shadows"
+  },
+  {
+    "id": 1147,
+    "ns": "UI",
+    "key": "GameplayMenu_Medals__Or",
+    "en": "Gold"
+  },
+  {
+    "id": 1148,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Yes",
+    "en": "Yes"
+  },
+  {
+    "id": 1149,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description7",
+    "en": "Keep your eyes open to find all the CrystoBeasts hidden in the fog!"
+  },
+  {
+    "id": 1150,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_29",
+    "en": "Open the door using the new substance"
+  },
+  {
+    "id": 1151,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_DetailPanel_InteractableOpen",
+    "en": "Open Upgrades"
+  },
+  {
+    "id": 1152,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_HPNameShort",
+    "en": "HP"
+  },
+  {
+    "id": 1153,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_DefaultPreset",
+    "en": "By default"
+  },
+  {
+    "id": 1154,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_HUB_3",
+    "en": "Talk to Handy Smurf"
+  },
+  {
+    "id": 1155,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_HUB_4",
+    "en": "Talk to Gargamel"
+  },
+  {
+    "id": 1156,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_VOLC_1",
+    "en": "Set off to find Stolas"
+  },
+  {
+    "id": 1157,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Slot_1",
+    "en": "Game 1"
+  },
+  {
+    "id": 1158,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Slot_2",
+    "en": "Game 2"
+  },
+  {
+    "id": 1159,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Slot_3",
+    "en": "Game 3"
+  },
+  {
+    "id": 1160,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Skip",
+    "en": "Skip"
+  },
+  {
+    "id": 1161,
+    "ns": "UI",
+    "key": "General_NamePlace_Chapitres",
+    "en": "The Cursed Land"
+  },
+  {
+    "id": 1162,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Gyroscope_Aim",
+    "en": "While Aiming"
+  },
+  {
+    "id": 1163,
+    "ns": "UI",
+    "key": "TIPS_INPUT_GLOBAL_3",
+    "en": "Remember to change substance with {SwitchSubstance} rather than overheating the SmurfoMix."
+  },
+  {
+    "id": 1164,
+    "ns": "UI",
+    "key": "Tips_QuestHint",
+    "en": "Are you lost? Press {QuestHint} to display quest markers!"
+  },
+  {
+    "id": 1165,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Switch_Button",
+    "en": "Swap the Pusho Boom and the Dash"
+  },
+  {
+    "id": 1166,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Switch_ButtonGamepad",
+    "en": "Swap the Pusho Boom and the Dashs (Controller)"
+  },
+  {
+    "id": 1167,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Switch_competence",
+    "en": "Swap the Sprint and the Dash (Keyboard)"
+  },
+  {
+    "id": 1168,
+    "ns": "UI",
+    "key": "Codex_UIText_Personnages",
+    "en": "Characters"
+  },
+  {
+    "id": 1169,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_DeadZone_Custom",
+    "en": "Custom"
+  },
+  {
+    "id": 1170,
+    "ns": "UI",
+    "key": "General_NamePlace_Mountain 1",
+    "en": "Icy Ambush"
+  },
+  {
+    "id": 1171,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_OptionsFullscreen",
+    "en": "Full Screen"
+  },
+  {
+    "id": 1172,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_Full",
+    "en": "Full screen"
+  },
+  {
+    "id": 1173,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa2_Capa2Name",
+    "en": "Alchemical Rain"
+  },
+  {
+    "id": 1174,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_LUNCapa2_Capa2NameCrystal",
+    "en": "Alchemical Rain (Crystal)"
+  },
+  {
+    "id": 1175,
+    "ns": "UI",
+    "key": "Codex_UIText_Lianes",
+    "en": "The more the CatchAll is charged, the more projectiles it will shoot! For each projectile that hits its target, another CrystoBeast is forcefully pulled towards it: the impact then causes damage and stuns."
+  },
+  {
+    "id": 1176,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerB1Description",
+    "en": "Firing becomes more accurate the longer it continues!"
+  },
+  {
+    "id": 1177,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_PowerB2Description",
+    "en": "Firing becomes faster the longer it continues!"
+  },
+  {
+    "id": 1178,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Stats_FBLNameLong",
+    "en": "Weak Point"
+  },
+  {
+    "id": 1179,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_HPNameLong",
+    "en": "Health Points"
+  },
+  {
+    "id": 1180,
+    "ns": "UI",
+    "key": "Lexicon_Important_Name_Portails",
+    "en": "Magic portals"
+  },
+  {
+    "id": 1181,
+    "ns": "UI",
+    "key": "SystemMenu_Difficulty_Description_Hard",
+    "en": "For those seeking a tougher challenge. The CrystoBeasts are plentiful and aggressive!"
+  },
+  {
+    "id": 1182,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_04",
+    "en": "To unlock stat upgrades you need {SoftCurrency}. You can recover some by fighting enemies or destroying crystallization!"
+  },
+  {
+    "id": 1183,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_7",
+    "en": "Pursue Stolas"
+  },
+  {
+    "id": 1184,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_2",
+    "en": "Doesn’t the mine look smurfy, though?"
+  },
+  {
+    "id": 1185,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_Pouss-o-boum1",
+    "en": "Pusho Boom"
+  },
+  {
+    "id": 1186,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_Interactable_Name11",
+    "en": "When PushAll Comes to Shove"
+  },
+  {
+    "id": 1187,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_UpgradesPanel_ModifiersName",
+    "en": "Powers"
+  },
+  {
+    "id": 1188,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_52",
+    "en": "Take the return portal"
+  },
+  {
+    "id": 1189,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_34",
+    "en": "Take the portal to go back to the Hovel"
+  },
+  {
+    "id": 1190,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_40",
+    "en": "Use a Waterlily to follow the river"
+  },
+  {
+    "id": 1191,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_44",
+    "en": "Use a Waterlily to go back to the river"
+  },
+  {
+    "id": 1192,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description4Locked",
+    "en": "These rascals are near the StickAll!"
+  },
+  {
+    "id": 1193,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_8",
+    "en": "Progress CAUTIOUSLY"
+  },
+  {
+    "id": 1194,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_21",
+    "en": "Progress with caution"
+  },
+  {
+    "id": 1195,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_32",
+    "en": "Progress through the environment"
+  },
+  {
+    "id": 1196,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_15",
+    "en": "Progress through the chaotic environment"
+  },
+  {
+    "id": 1197,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_GLOBAL_2",
+    "en": "Move through the Smurf Forest"
+  },
+  {
+    "id": 1198,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_18",
+    "en": "Make your way to the vegetable garden"
+  },
+  {
+    "id": 1199,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_45",
+    "en": "Continue to the next water source"
+  },
+  {
+    "id": 1200,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Modifiers_DuoAName",
+    "en": "Special Projectile"
+  },
+  {
+    "id": 1201,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Daltonisme_02",
+    "en": "Protanopia"
+  },
+  {
+    "id": 1202,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Previous",
+    "en": "Previous"
+  },
+  {
+    "id": 1203,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_HUB_2",
+    "en": "Prepare for adventure"
+  },
+  {
+    "id": 1204,
+    "ns": "UI",
+    "key": "GameplayMenu_TPChallMicro_DetailPanel_Description4",
+    "en": "Ready for a little walk smelling of Honey? Let’s hope the scent doesn’t attract big CrystoBeasts..."
+  },
+  {
+    "id": 1205,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_Affichage_VFX",
+    "en": "VFX Quality"
+  },
+  {
+    "id": 1206,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_GraphicsQuality_GraphicsQuality",
+    "en": "Graphic Quality"
+  },
+  {
+    "id": 1207,
+    "ns": "UI",
+    "key": "Panel_EndQCS_Special_01",
+    "en": "A few minutes later..."
+  },
+  {
+    "id": 1208,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_41",
+    "en": "Leave the Waterlily to continue on your way"
+  },
+  {
+    "id": 1209,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Quit",
+    "en": "Quit"
+  },
+  {
+    "id": 1210,
+    "ns": "UI",
+    "key": "GameplayMenu_Button_Quit_Defi",
+    "en": "Quit the Challenge"
+  },
+  {
+    "id": 1211,
+    "ns": "UI",
+    "key": "Flow_ChallEndWin_PopUp_Leave",
+    "en": "Quit the Challenge and return to the adventure?"
+  },
+  {
+    "id": 1212,
+    "ns": "UI",
+    "key": "GameplayMenu_Quest_MenuName_Name",
+    "en": "Quest"
+  },
+  {
+    "id": 1213,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_SlowNameShort",
+    "en": "SLO"
+  },
+  {
+    "id": 1214,
+    "ns": "UI",
+    "key": "TUTO_DOUBLEJump_FOR1_1",
+    "en": "REMEMBER: {Jump} to jump / {Jump} again to double jump / {Dash} to do a dash"
+  },
+  {
+    "id": 1215,
+    "ns": "UI",
+    "key": "TUTO_DOUBLEJump_FOR1_ALTERNATIVE",
+    "en": "REMEMBER: {Jump} to jump / {Jump} again to double jump / {Pouss-o-boum} to do a dash"
+  },
+  {
+    "id": 1216,
+    "ns": "UI",
+    "key": "TUTO_aim_FOR1_1",
+    "en": "{Shoot} to Fire and {Aim} to Aim, to be more accurate"
+  },
+  {
+    "id": 1217,
+    "ns": "UI",
+    "key": "Tuto_Aim_Pousso",
+    "en": "REMINDER: Briefly press {Pouss-o-boum} to deliver a Pusho Boom strike."
+  },
+  {
+    "id": 1218,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_SlowNameShort",
+    "en": "RAD"
+  },
+  {
+    "id": 1219,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesHoney_Stats_SlowNameLong",
+    "en": "Slow"
+  },
+  {
+    "id": 1220,
+    "ns": "UI",
+    "key": "TUTO_Dash_INTRO_3",
+    "en": "Reminder: {Dash} to dash"
+  },
+  {
+    "id": 1221,
+    "ns": "UI",
+    "key": "TUTO_DOUBLEJump_INTRO_3",
+    "en": "Reminder: {Jump} twice to double jump"
+  },
+  {
+    "id": 1222,
+    "ns": "UI",
+    "key": "TUTO_Jump_INTRO_2",
+    "en": "Reminder: {Jump} to jump"
+  },
+  {
+    "id": 1223,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Stats_SlowNameLong",
+    "en": "Radius"
+  },
+  {
+    "id": 1224,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerC1Name",
+    "en": "Rebound"
+  },
+  {
+    "id": 1225,
+    "ns": "UI",
+    "key": "SystemMenu_UIText_CameraAuto",
+    "en": "Automatic Camera Recentering"
+  },
+  {
+    "id": 1226,
+    "ns": "UI",
+    "key": "General_PlayerMechanics_CenterCamera",
+    "en": "Re-center Camera"
+  },
+  {
+    "id": 1227,
+    "ns": "UI",
+    "key": "SystemMenu_MainMenu_UIText_Restart",
+    "en": "Restart"
+  },
+  {
+    "id": 1228,
+    "ns": "UI",
+    "key": "SystemMenu_Pause_PopUp_Restart",
+    "en": "Restart from the last control point? Warning, progress since the last save will be lost!"
+  },
+  {
+    "id": 1229,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_Last2",
+    "en": "Restart the level"
+  },
+  {
+    "id": 1230,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerA1Name",
+    "en": "Cooling"
+  },
+  {
+    "id": 1231,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa1_Capa1Name",
+    "en": "Emergency cooling"
+  },
+  {
+    "id": 1232,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BRICCapa1_Capa1NameCrystal",
+    "en": "Emergency cooling (Crystal)"
+  },
+  {
+    "id": 1233,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGreenStone_Modifiers_PowerA1Description",
+    "en": "Cool the SmurfoMix with each shot at a Weak Point."
+  },
+  {
+    "id": 1234,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_51",
+    "en": "Join Stolas"
+  },
+  {
+    "id": 1235,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOID_1",
+    "en": "Get to Stolas’s arena"
+  },
+  {
+    "id": 1236,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_25",
+    "en": "Get to the mine entrance"
+  },
+  {
+    "id": 1237,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_5",
+    "en": "Find the abandoned cabin"
+  },
+  {
+    "id": 1238,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_12",
+    "en": "Get to the portal"
+  },
+  {
+    "id": 1239,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOLC_18",
+    "en": "Get to the volcano"
+  },
+  {
+    "id": 1240,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_33",
+    "en": "Get to the miners’ staircases"
+  },
+  {
+    "id": 1241,
+    "ns": "UI",
+    "key": "SystemMenu_Save_Input_Last",
+    "en": "Restore last save"
+  },
+  {
+    "id": 1242,
+    "ns": "UI",
+    "key": "SystemMenu_Save_SaveText_Last2",
+    "en": "Restore save"
+  },
+  {
+    "id": 1243,
+    "ns": "UI",
+    "key": "SystemMenu_Save_PopUp_Last",
+    "en": "Restart from last Checkpoint"
+  },
+  {
+    "id": 1244,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesLily_Modifiers_PowerB2Description",
+    "en": "Release {Shoot} to make projectiles explode on demand! The later the projectiles explode, the more powerful they will be!"
+  },
+  {
+    "id": 1245,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_VOLC_4",
+    "en": "Go to Smurf Paradise"
+  },
+  {
+    "id": 1246,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_DetailPanel_VineDescription",
+    "en": "Reinforce the CatchAll Substance: improve its statistics and add new powers!"
+  },
+  {
+    "id": 1247,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_DetailPanel_HoneyDescription",
+    "en": "Reinforce the StickAll Substance: improve its statistics and add new powers!"
+  },
+  {
+    "id": 1248,
+    "ns": "UI",
+    "key": "GameplayMenu_UpgradesGeneral_DetailPanel_LilyDescription",
+    "en": "Reinforce the PushAll Substance: improve its statistics and add new powers!"
+  },
+  {
+    "id": 1249,
+    "ns": "UI",
+    "key": "OBJ_LongTerm_MONT_1",
+    "en": "Return safe and sound to the Hovel"
+  },
+  {
+    "id": 1250,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_6",
+    "en": "Get back to exploring"
+  },
+  {
+    "id": 1251,
+    "ns": "UI",
+    "key": "SystemMenu__UIText_Resume",
+    "en": "Resume"
+  },
+  {
+    "id": 1252,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_FOR_42",
+    "en": "Continue following the river"
+  },
+  {
+    "id": 1253,
+    "ns": "UI",
+    "key": "Tuto_Aim_Simple",
+    "en": "Hold {Aim} to aim and be more precise."
+  },
+  {
+    "id": 1254,
+    "ns": "UI",
+    "key": "TUTO_LONGJump_INTRO_1",
+    "en": "Hold {Jump} to jump higher"
+  },
+  {
+    "id": 1255,
+    "ns": "UI",
+    "key": "SystemMenu_Amelioration_10",
+    "en": "Hold {UiConfirm} to improve damage!"
+  },
+  {
+    "id": 1256,
+    "ns": "UI",
+    "key": "TIPS_COMBAT_GLOBAL_1",
+    "en": "Keep moving to avoid the CrystoBeasts’ attacks!"
+  },
+  {
+    "id": 1257,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_FOR_10",
+    "en": "Return to Gargamel’s Hovel"
+  },
+  {
+    "id": 1258,
+    "ns": "UI",
+    "key": "SystemMenu_Return_HUB",
+    "en": "Return to the hovel"
+  },
+  {
+    "id": 1259,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_VOID_2",
+    "en": "Find Stolas"
+  },
+  {
+    "id": 1260,
+    "ns": "UI",
+    "key": "OBJ_MidTerm_MONT_4",
+    "en": "Find the miners’ path"
+  },
+  {
+    "id": 1261,
+    "ns": "UI",
+    "key": "OBJ_ShortTerm_MONT_16",
+    "en": "Follow the human tracks"
+  },
+  {
+    "id": 1262,
+    "ns": "UI",
+    "key": "SystemMenu_Pause_PopUp_Leave",
+    "en": "Return to the title screen? Warning, progress since the last save will be lost!"
+  },
+  {
+    "id": 1263,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa1_Capa1Name",
+    "en": "Rich in Vitamin V"
+  },
+  {
+    "id": 1264,
+    "ns": "UI",
+    "key": "GameplayMenu_CapaSign_BETCapa1_Capa1NameCrystal",
+    "en": "Rich in Vitamin V (Crystal)"
+  }
+]
