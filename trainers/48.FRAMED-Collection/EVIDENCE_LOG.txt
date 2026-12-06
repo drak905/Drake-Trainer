@@ -1,0 +1,59 @@
+FRAMED Collection — Reverse Engineering Evidence Log
+======================================================
+Target Directory : E:\GOGGalaxy\FRAMED Collection
+Engine           : Custom C++ SDL2 + OpenGL 3.0 (#version 130, glew32.dll) + OpenAL + FFmpeg (MSVC 2013 x86)
+GOG Build        : gameId=1974250642, buildId=59864470185306663
+bin\Framed.exe   : 18,661,888 B, SHA-256 DC2E48260293C057F6CBD375B39027AE9FBC3A413948627BDB819B0531738092
+bin\SDL2.dll     : SHA-256 FA3C8E8ED970FB6392A83E680D8DC307739EF7B16068FC2448896303E8797ECB
+bin\glew32.dll   : SHA-256 30C9FDFB662F9D65C9E401400F7B100B99518E940FF33C7D16FD03865D3A3022
+bin\OpenAL32.dll : SHA-256 87802322C8E63555C26FE473CE234CE7099745CCB28C02766C2224C726454039
+Save Folder      : %USERPROFILE%\Saved Games\FRAMED Collection (FOLDERID_SavedGames 4c5c32ff-bb9d-43b0-b5b4-2d72e54eaaa4)
+                   Stores game.sav, f2.sav (100-byte repeating XOR key at RVA 0xEBB420), game.settings
+
+[EV-01] Proxy Loader & Rendering Loop:
+  - bin\SDL2.dll imports VERSION.dll -> deploying x86 bin\version.dll forwards all 17 system VERSION.dll exports
+    cleanly without touching Framed.exe or SDL2.dll.
+  - Main loop (0x10A0750): polls SDL_PollEvent (IAT 0x12982F4), steps game Update with 0.016667f timestep
+    -> GameManager::Update (RVA 0xC70740), renders OpenGL, swaps via SDL_GL_SwapWindow (IAT 0x1298360).
+  - Virtual screen coordinate space: [RVA 0x10AE338] = 1280 (W), [RVA 0x10AE334] = 720 (H).
+
+[EV-02] GameManager, Scenes, Progression & Fast-Forward:
+  - g_GameManager (GameManager**): RVA 0x10BD02C (alias 0x10BCFF0).
+  - Offsets: +0x00 saveVersion (0xCA), +0x04 highestUnlockedLevel, +0x08 gameCompleted,
+    +0x09..0x10/+0x18 photos, +0x540 gameState (3=Title, 4=Playing, 5=LevelSelect, 8=Credits),
+    +0x54C activeGame (0=FRAMED 1, 1=FRAMED 2), +0x550 currentSceneId, +0x55E fastForward (bool),
+    +0x574 PanelLayout*, +0x57C CollectionLevelSelectMenu* ([+0x228]=CollectionLevelScrollView*).
+  - Scene tables: FRAMED 1 (47 ints) @ RVA 0xEAA2E0; FRAMED 2 (46 ints) @ RVA 0xEAA140.
+  - GameManager::SaveProgress   : RVA 0xC6F120 (__thiscall, 0 args)
+  - GameManager::OnLevelComplete: RVA 0xC74E50 (__thiscall, 1 arg sceneId, ret 4)
+  - GameManager::OnLevelSelected: RVA 0xC75820 (__stdcall, 1 arg sceneId, ret 4)
+  - GameManager::SetFastForward : RVA 0xC75C90 (__thiscall, 1 arg uint8 on, ret 4)
+  - CollectionLevelScrollView::SetUnlocked: RVA 0xCAF480 (__thiscall, 2 args, ret 8)
+
+[EV-03] God Mode (Fail-Reset Intercept), Speed Scaling & Panel Manipulation:
+  - PanelLayout offsets: +0x08 Panel** begin, +0x0C Panel** end, +0x18 int playIndex (-1=edit, >=0=running),
+    +0x1C int sceneId, +0x20 uint8 didFail.
+  - Panel offsets: +0x00 int panelId, +0x1F7C/+0x1F80 float x/y, +0x1F94/+0x1F98 float w/h,
+    +0x2111 uint8 interactable, +0x2113 uint8 runtimeLocked.
+  - PanelLayout::StopPlay (RVA 0xC8D6C0, __thiscall, 3 args): called with fail state from RVA 0xC91DAD
+    and RVA 0xC92E9A when PanelLayout +0x20 (didFail) is set or lethal sequence triggers.
+    Clearing didFail and blocking/skipping fail reset keeps playback running (God Mode).
+  - PanelLayout::Update (RVA 0xC87690, ecx=PanelLayout*, xmm1=dt) and Scheduler::Update (RVA 0xCA2D40, xmm1=dt):
+    scaling dt (xmm1) multiplies puzzle playback & action transition speed (1.0x / 2.0x / 3.0x / 4.0x / 0.5x).
+  - GetLockedPanels (RVA 0xC98F20, __fastcall(ecx=sceneId)->uint8*), GetUnmovablePanels (RVA 0xC99910),
+    IsPanelSpecialLocked (RVA 0xC9CC60), GetPanelCount (RVA 0xC987D0):
+    overriding lock tables allows moving/swapping/rotating padlocked or pinned panels & editing mid-playback.
+
+[EV-04] Native Asset Mod Loader & Vietnamese Localization:
+  - Win32File::FileExists (RVA 0xC7C60) & ResolveFilePath (RVA 0xC7830) check `../assets/mod/<relPath>`
+    (RVA 0xC74A0) BEFORE `../assets/<lang>/`, `../assets/win/`, and `../assets/base/`.
+  - All 34 PC UI text overlays live in 34 PNG textures (mapped via assets\french\ vs base/win).
+    Replacing them under assets\mod\ui\... requires zero DLL hooks and zero Framed.exe edits.
+
+--- Supplemental Live-Verified Addresses (Gate 2) ---
+PE TimeDateStamp: 0x5B483FE0 (ImageBase 0x00400000, verified under ASLR base 0x00500000)
+PanelSuccess (clip pass callback): 0x108E460 (__cdecl(int panelId, void* pl))
+MarkFail (clip fail callback):     0x108E880 (__cdecl(int panelId, void* pl) sets [pl+0x20]=1)
+PlayNextPanel (advance/win):       0x1092AD0 (__thiscall(void* pl))
+IsPanelImmovable:                  0x109CF40 (__fastcall(int sceneId, int panelId))
+Panel coordinates (+0x1F7C,+0x1F80,+0x1F94,+0x1F98): top-left virtual 1280x720 corners

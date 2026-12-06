@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drake Trainer — High-Performance Game Trainers & In-Game Overlays</title>
-  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 47 games by Drake.">
+  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 48 games by Drake.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
         </div>
       </div>
       <div class="nav-links">
-        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">47</span>)</a>
-        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">32</span>)</a>
+        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">48</span>)</a>
+        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">33</span>)</a>
         <a href="#tech" class="nav-link" data-i18n="nav_arch">Architecture</a>
         <a href="https://github.com/drak905/Drake-Trainer/releases" target="_blank" class="nav-link" data-i18n="nav_downloads">Downloads</a>
         <a href="https://github.com/drak905/Drake-Trainer" target="_blank" class="btn-github">
@@ -47,7 +47,7 @@
       </div>
       <h1 class="hero-title" data-i18n-html="hero_title">High-Performance Game Trainers<br><span class="gradient-text">Engineered for Perfection</span></h1>
       <p class="hero-subtitle" data-i18n-html="hero_sub">
-        Preserving <span id="hero-count">47</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
+        Preserving <span id="hero-count">48</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
       </p>
 
       <!-- Search Bar -->
@@ -61,7 +61,7 @@
 
       <!-- Filter Chips -->
       <div class="filter-chips">
-        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">47</span>)</button>
+        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">48</span>)</button>
         <button class="chip" data-filter="Unity">Unity</button>
         <button class="chip" data-filter="Unreal" data-i18n="chip_unreal">Unreal Engine</button>
         <button class="chip" data-filter="Java">Java / LWJGL</button>
@@ -71,7 +71,7 @@
         <button class="chip" data-filter="Native" data-i18n="chip_native">Native AOT / C++</button>
         <button class="chip" data-filter="Construct" data-i18n="chip_construct">Construct 3 / CDP</button>
         <button class="chip" data-filter="Cheat Engine">Cheat Engine</button>
-        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">32</span>)</button>
+        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">33</span>)</button>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title" data-i18n="trans_title">Preserved Vietnamese Localization Packs</h2>
-        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">32</span> complete localization patches built alongside the reverse engineering suite</p>
+        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">33</span> complete localization patches built alongside the reverse engineering suite</p>
       </div>
     </div>
 
@@ -389,6 +389,16 @@
         <h4>Duck Paradox</h4>
         <p data-i18n="tr_duckparadox">Adds TIẾNG VIỆT as the 11th language slot (index 10) in Options &gt; Language for Duck Paradox (GOG 1.0.0.2, gameId 1816031813, Unity 2021.1.12f1 Mono). Zero original game files modified: a BepInEx 5 plugin (DuckParadoxVietnamese.dll) injects all 315 translated keys from sharedassets0.assets LanguageDictionary and compiles Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyphs) as a runtime TextMeshPro SDF font, auto-selecting Vietnamese on first launch and resetting PlayerPrefs Lang &gt;= 10 back to English (0) on uninstall. Verified live alongside the trainer across Main Menu, Options (clean Âm Thanh FX label), Hub, World 1 stages &amp; upgrade picker, Survival HUD, and Boss arena. Title logo art and original puns stay as source; machine-assisted translation.</p>
         <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/DuckParadox-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
+      </div>
+
+      <div class="trans-card">
+        <div class="trans-header">
+          <span class="trans-badge" data-i18n="badge_custom_cpp">Custom C++</span>
+          <span class="trans-ver">v1.0.0</span>
+        </div>
+        <h4>FRAMED Collection</h4>
+        <p data-i18n="tr_framed">Native UI localization for FRAMED Collection (GOG buildId 59864470185306663, gameId 1974250642) using the engine's built-in mod directory lookup (Win32File::ResolveFilePath searches ../assets/mod/ before ../assets/&lt;lang&gt;/): ships 36 PNG textures rendered with Be Vietnam Pro Bold (SIL OFL 1.1) covering the Collection Launcher, Settings menu, Quit confirmation dialogs, Chapter Select headers, and PC Controls diagram. Zero vanilla executable, DLL, or archive edits, and completely independent of FramedCollection-Trainer-v1 (bin\version.dll) in any install order. Verified via live 1920x1080 glReadPixels captures alongside the trainer on the Collection Launcher (BỘ SƯU TẬP FRAMED), Settings screen (CỬA SỔ, ÂM THANH, ĐIỀU KHIỂN, ĐẶT LẠI TIẾN TRÌNH), FRAMED 1 Chapter Select, and FRAMED 1 &amp; 2 gameplay; settings\controls_pc.png (2880x1620) was verified in compiled controls_preview.png and staged under payload\assets\mod\ui\settings\ (automated click capture stayed on Settings rather than entering the Controls sub-screen).</p>
+        <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/FramedCollection-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
       </div>
 
       <div class="trans-card">
