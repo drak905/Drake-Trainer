@@ -21,6 +21,7 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
 | **HashLink / Heaps** | Dead Cells | **Bytecode Modifier** (HL bytecode structure patcher) | Custom Python bytecode parser & assembler |
 | **Java 8 / LWJGL (Packr)** | Gunslugs 1, Gunslugs 2, Gunslugs 3: Rogue Tactics | **URLClassLoader Prepend** (`config.json` classpath override) | CFR decompiler, javac / JDK 8/21, Packr internals |
 | **Java 17 / libGDX (Packr)** | Meganoid | **Second jar + wrapper main class** (`app\Meganoid.json` `classPath` and `mainClass`); Vietnamese pack: **`GUI` class shadow** (jar at the front of `classPath`) | javac, CFR decompiler, Python (font sheet, jar build) |
+| **Java 8 / libGDX (Packr)** | Space Grunts | **Second jar + wrapper main class** (`config.json` `classPath` and `mainClass`); Vietnamese pack: **`GUI` class shadow** (jar at the front of `classPath`) | javac `--release 8`, CFR decompiler, Python (font sheet, jar build) |
 | **Native AOT (64-bit)** | ScourgeBringer | **Static Module-Anchored Pointer Path** | Module Base Offset + Hardware Data Breakpoint |
 | **Construct 3 / WebView2** | Sol Cesto | **Chrome DevTools Protocol (CDP)** WebSocket Injector | Python websockets / CDP client, Web Worker hook |
 | **Unity Mono (Direct IL)** | Wizard of Legend | **Mono.Cecil IL Injector** (`GameController.Update` hook) | Mono.Cecil 0.11.5, ILSpy, PowerShell |
@@ -184,6 +185,15 @@ Comprehensive documentation of reverse engineering techniques, injection pattern
   - Both installers edit `app\Meganoid.json` by JSON parse, keep the pristine original as `Meganoid.json.orig`, refuse any other `Meganoid.jar` hash, and remove only their own entry. Tested in both install orders on a fake folder and in one real start with both loaded.
   - A decompiler (CFR) moved `CharValue -= 65` into a short-circuit condition, so letters in fonts 2 and 3 were not drawn. It was fixed in the pack source and checked in the running game.
   - Not proven: god mode against real hits, firing the F5 weapons, F7 on a real hidden item, and F4 and F6 in the real game folder.
+
+### 2.21 Java 8 libGDX Wrapper Main Class & GUI Class Shadow (Space Grunts)
+* **Target Game**: *Space Grunts* by Orangepixel (GOG build v1.7.5, game id 1538951699, packr launcher, bundled Java 8u262, libGDX 1.12.1, `spacegrunts.dat` SHA-256 `BF9FFDD2...074016`). It is a plain unsigned jar with a `.dat` extension. The game starts with GOG Galaxy running; starting it without Galaxy was not tested.
+* **Mechanism**:
+  - The trainer is a second jar added at the end of `classPath` in `config.json`, with `mainClass` set to `drake.spacegrunts.Boot`. `Boot` starts a watcher thread and then calls the real `Main.main`. The thread waits for the libGDX window and replaces its `listener` field by reflection with a hook that calls the game's `render()` and then the trainer (keys, effects, overlay). The jar holds two classes in the game's own package (`com.orangepixel.spacegrunts`); both jars share one `URLClassLoader` and the manifest is not sealed, so the package-private game fields are read directly. `spacegrunts.exe`, `spacegrunts.dat` and `jre\` are not changed.
+  - The game is turn-based with no money, jump or walking speed, so the trainer maps them to the nearest thing: +1 level-up point and +2 key cards, a teleporter and home beacon kept in the bag, and a turn switch (the one the game's own time-warp items use) that skips every second monster round.
+  - The Vietnamese pack is `SpaceGruntsVI.jar` at the front of `classPath`. It holds a patched copy of the game's only text renderer, `com.orangepixel.utils.GUI`, which wins over the copy in `spacegrunts.dat`. It adds a translation lookup (exact match, then wildcard rules, English if missing), a taller line step for lines with marks, an F11 language switch, and a larger `uipcfont.png` (512x128) with 67 Vietnamese capitals made from the game's own 3x5 glyphs. `mainClass` is not touched.
+  - Both installers edit `config.json` through one shared parse-and-write merge script, keep the pristine original as `config.json.orig`, refuse any other `spacegrunts.dat` hash, and remove only their own entry. Tested in both install orders on a fake folder and in one real start with both loaded.
+  - Not proven: god mode against real hits, F5 against real monsters, F6 item markers, and fullscreen.
 
 ---
 

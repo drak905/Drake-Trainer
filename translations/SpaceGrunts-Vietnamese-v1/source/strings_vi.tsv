@@ -1,0 +1,535 @@
+# Space Grunts Vietnamese pack: English<TAB>Vietnamese (UTF-8, NFC). \t \n \\ escaped. "=pattern" = wildcard rule.
+You have three main weapon types ||use keys 1 2 and 3 to select weapon	Bạn có ba loại vũ khí chính ||dùng phím 1 2 và 3 để chọn vũ khí
+Usable items are placed in your inventory|press ~5 to access your inventory	Vật phẩm dùng được nằm trong kho đồ|nhấn ~5 để mở kho đồ
+Press ~7 to access an overview map	Nhấn ~7 để xem bản đồ tổng quan
+Use direction keys to turn and walk around	Dùng phím mũi tên để xoay người và đi
+Little arrows indicate interaction, walk against the object to activate	Mũi tên nhỏ báo có thể tương tác, đi vào vật đó để kích hoạt
+Find a computer to activate datacards. Datacards contain info on monsters and surroundings	Tìm một máy tính để kích hoạt thẻ dữ liệu. Thẻ chứa thông tin về quái vật và xung quanh
+progress is automatically saved after each level, but deleted when you die!||hint: do not die	tiến trình tự lưu sau mỗi màn, nhưng sẽ bị xóa khi bạn chết!||gợi ý: đừng chết
+You have three main weapon types ||Use ~0 to cycle through weapons, or LB and RB to switch.	Bạn có ba loại vũ khí chính ||Dùng ~0 để đổi vũ khí, hoặc LB và RB để chuyển.
+Usable items are placed in your inventory|use ~3 to access your inventory	Vật phẩm dùng được nằm trong kho đồ|dùng ~3 để mở kho đồ
+Press ~1 to access an overview map	Nhấn ~1 để xem bản đồ tổng quan
+Use DPAD or Left-stick move around	Dùng DPAD hoặc cần trái để di chuyển
+You have three main weapons types ||use keys 1 2 and 3 to select weapon	Bạn có ba loại vũ khí chính ||dùng phím 1 2 và 3 để chọn vũ khí
+Press RMB or ~7 to access an overview map	Nhấn chuột phải hoặc ~7 để xem bản đồ tổng quan
+Select the spot you want to move or attack and click with left button	Chọn ô muốn đi hoặc tấn công rồi nhấp chuột trái
+You have three main weapon types. Tap the flashing weapon icon to select your weapon	Bạn có ba loại vũ khí chính. Chạm vào biểu tượng vũ khí đang nhấp nháy để chọn vũ khí
+Usable items are placed in your inventory. Tap the flashing backpack to access your inventory	Vật phẩm dùng được nằm trong kho đồ. Chạm vào ba lô đang nhấp nháy để mở kho đồ
+Tap the flashing radar button to access an overview map and pause menu	Chạm vào nút radar đang nhấp nháy để xem bản đồ và menu tạm dừng
+Use directional buttons to move around	Dùng các nút hướng để di chuyển
+I was lucky to get out.. now I'm just trying to survive out here	Tôi may mắn thoát ra được.. giờ chỉ cố sống sót ở đây
+all that experimenting, it just HAD to go wrong. I told them!	toàn thí nghiệm, thể nào cũng hỏng bét. Tôi đã bảo họ rồi!
+everywhere.. aliens..monsters.. oh god.. what happened	đâu đâu cũng.. alien..quái vật.. trời ơi.. chuyện gì đã xảy ra
+are you here to rescue us? all the hallways are so dark	anh đến cứu bọn tôi à? mọi hành lang đều tối om
+they keep coming, where are they coming from??!	chúng cứ kéo đến, chúng từ đâu ra vậy??!
+you better stay here my friend, the lower levels are even worse!	bạn nên ở lại đây, các tầng dưới còn tệ hơn nhiều!
+hihihi.. dna my son! D N A ! that's the key to all!	hihihi.. DNA đó cậu bé! D N A ! đó là chìa khóa của tất cả!
+the big aliens, that's not even possible with just dna modifications!	mấy con alien khổng lồ, chỉ chỉnh sửa DNA thì không thể nào!
+more guys with guns.. last time you guys were here, this happened!	thêm mấy tay cầm súng.. lần trước các anh đến, chuyện này đã xảy ra!
+a weird.. shining.. doorway or gate.. never seen anything like it	một cánh cổng.. phát sáng.. kỳ lạ.. chưa từng thấy thứ gì như vậy
+soldiers and guards went through, but never came back	lính và bảo vệ đã đi qua, nhưng không ai quay về
+we don't know what's on the other side.. but it should be stopped	chúng tôi không biết bên kia có gì.. nhưng phải ngăn nó lại
+those eyes.. don't look into his eyes!	đôi mắt đó.. đừng nhìn vào mắt hắn!
+they hooked it up to the machine.. we.. we did this!	họ nối nó vào cái máy.. chính.. chính chúng ta đã làm vậy!
+it must be destroyed!	phải tiêu diệt nó!
+sealed up areas of the moonbase are still visible on your map	các khu bị phong tỏa của căn cứ vẫn hiện trên bản đồ của bạn
+there are secret dimensions.. aliens took a lot of our gadgets there	có những chiều không gian bí mật.. alien đã lấy nhiều đồ nghề của ta đến đó
+collect those datacards! they will help you identify all these aliens	nhặt các thẻ dữ liệu đi! chúng giúp bạn nhận biết các loài alien này
+damn planet.. if humans die here, they turn into zombies!	hành tinh chết tiệt.. người chết ở đây là biến thành zombie!
+a good tech can use a crowbar and an EMP for some extra power	thợ kỹ thuật giỏi có thể dùng xà beng với EMP để tăng thêm sức mạnh
+that alienstone thing.. I think it opens a door somewhere..	cục đá alien đó.. tôi nghĩ nó mở một cánh cửa ở đâu đó..
+a fighter could combine a battlesuit and invisibility..just saying!	chiến binh có thể kết hợp áo giáp chiến đấu với tàng hình..chỉ nói vậy thôi!
+they say that the alien that caused this is a portal monster.. 	nghe nói con alien gây ra chuyện này là quái vật cổng.. 
+release his chains!! RELEASE.. HIS.. CHAINS!!	thả xích cho hắn!! THẢ.. XÍCH.. CHO HẮN!!
+this is no nuclear throne man! this is so much more!!!	đây không phải nuclear throne đâu bạn! đây còn hơn thế nhiều!!!
+subscribe to our newsletter... uh.. what!?	đăng ký nhận bản tin của chúng tôi... ơ.. gì cơ!?
+save your ammo ! be smart!	tiết kiệm đạn đi ! khôn lên!
+we are doomed! DOOM-ED !	chúng ta tiêu rồi! TIÊU ĐỜI !
+garble garble garble	ọc ọc ọc ọc
+We met survivors who managed to flee the moonbase and are now stranded on the planet surface surrounded by aliens.They only have their instincts helping them stay alive, we need to get transporter ships out here asap!	Chúng tôi gặp những người sống sót đã thoát khỏi căn cứ và giờ mắc kẹt trên bề mặt hành tinh, bị alien vây quanh. Họ chỉ còn bản năng để sống, ta cần đưa tàu vận chuyển đến đây càng sớm càng tốt!
+One of the scientists we met told us he had tried warning the others about stopping the experiments. He didn't mention which experiments, but his eyes were full of fear.	Một nhà khoa học chúng tôi gặp nói ông đã cố cảnh báo mọi người dừng các thí nghiệm. Ông không nói đó là thí nghiệm gì, nhưng mắt ông đầy sợ hãi.
+Most of the survivors we found outside were going crazy, we had trouble talking to them. The fact that the planet is slowly being run over by aliens probably means these guys  won't make it very long..	Phần lớn người sống sót bên ngoài đang phát điên, rất khó nói chuyện với họ. Hành tinh đang bị alien tràn ngập dần, nên chắc họ cũng không trụ được lâu..
+Inside the moonbase we found more survivors, the dark and alien-infested hallways are making it hard to take them with us. We can only keep track of their position and hope they will be here when we return	Trong căn cứ chúng tôi tìm thấy thêm người sống sót, nhưng các hành lang tối tăm đầy alien khiến khó đưa họ theo. Ta chỉ có thể ghi lại vị trí của họ và hy vọng họ còn ở đó khi quay lại
+what ever is going on here, it happened very fast. most survivors have no idea what happened and so we haven't been able to find any answers. We keep on moving towards the inner area's of the base	dù chuyện gì đang xảy ra, nó diễn ra rất nhanh. đa số người sống sót không biết gì nên chúng tôi chưa tìm được câu trả lời. Chúng tôi tiếp tục tiến vào khu trong của căn cứ
+it seems we are getting closer to the core of the infestation. besides the aliens we are now also fighting against humanoid space pirates and marauders. Not sure where they come from	có vẻ ta đang đến gần lõi của ổ dịch. ngoài alien, giờ ta còn phải đánh cả hải tặc không gian hình người và bọn cướp. Không rõ chúng từ đâu ra
+besides a few weird scientists, not much is helping us figure out what the frag has happened here some reports mention DNA experiments, which in my book is never a good thing!	ngoài vài nhà khoa học kỳ quặc, chẳng có gì giúp ta hiểu chuyện quái gì đã xảy ra ở đây một số báo cáo nhắc đến thí nghiệm DNA, mà theo tôi thì chẳng bao giờ là điều tốt!
+what ever it was that they did in this sciense outpost, it now seems to point to military experiments. my guess is they tried to use the power of these aliens..	dù họ đã làm gì ở trạm khoa học này, giờ nó có vẻ liên quan đến thí nghiệm quân sự. tôi đoán họ đã thử dùng sức mạnh của lũ alien này..
+another, most likely, military team was here before us, probably to try and shut things down.. damn fools were in over their heads!	một đội khác, nhiều khả năng là quân đội, đã đến trước ta, có lẽ để đóng cửa nơi này.. lũ ngốc đó đã tự lao đầu vào chỗ chết!
+we have a lead on some sort of doorway being tested on. the reports mention an ancient race creating it. there has not been any proof of this so far..	chúng tôi có manh mối về một loại cánh cổng đang được thử nghiệm. báo cáo nói một chủng tộc cổ đại tạo ra nó. đến nay chưa có bằng chứng..
+the military team apparently went through a doorway and never came back. I noticed some of these human-like aliens wearing military style outfits.. could there be a connection?	hình như đội quân đội đã đi qua một cánh cổng và không bao giờ trở lại. tôi thấy vài alien giống người mặc đồ kiểu quân đội.. có liên quan gì không?
+what ever this is, it's now clear that the doorway is causing all of this. Whatever is on the other side we have to shut it down and close the doorway	dù nó là gì, giờ đã rõ cánh cổng là nguyên nhân của tất cả. bên kia có gì ta cũng phải tắt nó và đóng cổng lại
+it seems like the doorway is some sort of being, with tentacles! the fools have been experimenting on it which caused it to create this mess.. 	có vẻ cánh cổng là một sinh vật nào đó, có xúc tu! lũ ngốc đã thí nghiệm trên nó nên nó gây ra mớ hỗn độn này.. 
+our only solution is to destroy this portal like creature. it should hopefully close the dimensional rift which is causing all these aliens to swarm the moonbase.	cách duy nhất là tiêu diệt sinh vật giống cổng này. hy vọng nó sẽ đóng khe nứt chiều không gian đang khiến alien tràn vào căn cứ.
+we are close. this might be the last entry in the log.. we'll try to close the rift either from this side.. or the other.	ta sắp đến nơi. đây có thể là mục cuối của nhật ký.. ta sẽ cố đóng khe nứt từ phía này.. hoặc phía bên kia.
+funky	kỳ cục
+grumpy	cáu kỉnh
+cheeky	láo xược
+obnoxious	khó ưa
+small	nhỏ
+tiny	bé xíu
+weird	quái dị
+lovable	đáng yêu
+rude	thô lỗ
+dangerous	nguy hiểm
+awesome	siêu ngầu
+manic	điên cuồng
+maniacal	điên loạn
+critter	critter
+tartar	tartar
+drone	drone
+strugger	strugger
+skitter	skitter
+security bot	robot bảo vệ
+activated bot	robot kích hoạt
+alien slime	chất nhầy alien
+laser turret	tháp pháo laser
+cyberalien	cyberalien
+marauder	kẻ cướp
+tallion	tallion
+space pirates	hải tặc không gian
+flames	lửa
+explosion	vụ nổ
+warper	warper
+worm	sâu
+alien plant	cây alien
+bomb critter	critter bom
+spawner	spawner
+acid	axit
+fire spread	lửa lan
+mommy spider	nhện mẹ
+spider	nhện
+zombie	zombie
+reinforcement	quân tiếp viện
+mimick	mimick
+alien pillar	trụ alien
+spiderweb	mạng nhện
+whigo	whigo
+electric fence	hàng rào điện
+radiation	phóng xạ
+cave entrance	cửa hang
+alien goo	keo alien
+exit device	thiết bị thoát
+sluggish	ì ạch
+small alien creatures, aggressive biters. mostly seen outside the base	sinh vật alien nhỏ, hay cắn. thường thấy bên ngoài căn cứ
+we think critters grow into these. less aggressive, but still best to avoid	chúng ta nghĩ critter lớn lên thành loài này. ít hung hăng nhưng nên tránh
+base drones have gone crazy. their aim seems to be off, keep your distance	drone của căn cứ đã phát điên. chúng bắn lệch, hãy giữ khoảng cách
+manipulated aliens, we believe these are controlled by something	alien bị thao túng, chúng ta tin có thứ gì đó điều khiển chúng
+watch out for these, they wait in the corners and spit acid	coi chừng chúng, chúng nấp ở góc và phun axit
+they are on alert, but avoid their sights and you should be fine	chúng đang cảnh giác, tránh tầm nhìn của chúng là ổn
+these old bots are dangerous, luckily they are slow and easily taken care of	mấy robot cũ này nguy hiểm, may là chậm và dễ hạ
+hazardous alien material. left over from experiments. wear protective boots	vật liệu alien nguy hiểm, còn sót lại từ thí nghiệm. hãy đi ủng bảo hộ
+base defence systems	hệ thống phòng thủ của căn cứ
+aggressive cybernetic creatures. heavy duty weapons required	sinh vật điều khiển điện tử hung hãn. cần vũ khí hạng nặng
+damn space pirates, they teleport in trying to grab anything of worth	bọn hải tặc chết tiệt, chúng dịch chuyển đến để cướp mọi thứ có giá
+more dangerous than marauders, they are here for blood and flesh only	nguy hiểm hơn bọn cướp, chúng chỉ muốn máu và thịt
+we believe they control lesser aliens	chúng ta tin chúng điều khiển các alien yếu hơn
+base disintegrators	máy phân hủy của căn cứ
+they own powerful warping technology. hard to hit and dangerous aim	chúng có công nghệ dịch chuyển mạnh. khó bắn trúng và bắn rất nguy hiểm
+alien parasites don't let them cling onto you	ký sinh trùng alien đừng để chúng bám vào bạn
+weird plant type. some spread healing spores, other radiation!	loại cây kỳ lạ. có cây tỏa bào tử chữa lành, có cây tỏa phóng xạ!
+bionically modified critters.. they poop explosives	critter cải tạo sinh học.. chúng ỉa ra chất nổ
+alien portal device which spawns various aliens	cổng alien sinh ra nhiều loại alien
+acid, this will melt through anything	axit, nó ăn mòn mọi thứ
+spreading fire, stay away until it dies out	lửa đang lan, tránh xa đến khi nó tắt
+very dangerous spiders, mix of alien and technology. best run away	nhện rất nguy hiểm, lai giữa alien và công nghệ. tốt nhất là chạy
+small children usually found with their mom nearby.	con nhỏ thường ở gần mẹ của chúng.
+dead inhabitants of the moonbase came back to life	cư dân đã chết của căn cứ sống lại
+reinforcement helping you in clearing out rooms	quân tiếp viện giúp bạn dọn các phòng
+The mimick looks like a crate, but is dangerous!	mimick trông như cái thùng nhưng rất nguy hiểm!
+it sends out some sort of healing power to the aliens	nó phát ra một dạng sức mạnh chữa lành cho alien
+sticky spiderwebs, they slow you down, try melee weapons	mạng nhện dính làm bạn chậm lại, thử dùng vũ khí cận chiến
+runs at inhuman speeds, no way to outrun them	chạy với tốc độ phi nhân, không thể chạy thoát
+an electric fence trap set out by space pirates	bẫy hàng rào điện do hải tặc không gian đặt
+deadly radiation area	khu phóng xạ chết người
+a tunnel to underground caves	đường hầm xuống các hang ngầm
+alien goo, very poisonous	keo alien, rất độc
+Exit Device	Thiết bị thoát
+next evolution of the strugger	bước tiến hóa tiếp theo của strugger
+small absorber	bộ hấp thụ nhỏ
+shot doubler	nhân đôi đạn
+mobile emp	EMP di động
+bionics	bộ phận sinh học
+big absorber	bộ hấp thụ lớn
+regeneration	tái tạo
+triple shot	bắn ba tia
+teleporter	máy dịch chuyển
+invisibility	tàng hình
+small timewarp	đồng hồ thời gian nhỏ
+big timewarp	đồng hồ thời gian lớn
+grunt boots	ủng của lính
+home beacon	đèn hiệu về nhà
+techmine	mìn công nghệ
+datacard	thẻ dữ liệu
+CLR mine	mìn CLR
+alien artifact	cổ vật alien
+berzerker gun	súng điên cuồng
+battle suit	áo giáp chiến đấu
+super regen	siêu tái tạo
+luck amulet	bùa may mắn
+hack key	khóa hack
+tech manual	sách kỹ thuật
+gas mask	mặt nạ khí
+sonic tool	dụng cụ sóng âm
+space cube	khối không gian
+RC drone	drone RC
+flamethrower	súng phun lửa
+decoy duck	vịt mồi
+detector	máy dò
+portalus	portalus
+ancient orb: atlas	quả cầu cổ: bản đồ
+ancient orb: detox	quả cầu cổ: giải độc
+ancient orb: extender	quả cầu cổ: kéo dài
+adrenaline	adrenaline
+tricorder	tricorder
+haste	tăng tốc
+warp	bẻ cong
+pulse	xung
+absorbs minor damages	hấp thụ sát thương nhẹ
+doubles your weapon shots	nhân đôi số đạn bắn
+a short duration EM pulse	xung điện từ ngắn
+enhances your body	tăng cường cơ thể
+absorbs damages	hấp thụ sát thương
+regenerates your health fully	hồi đầy máu cho bạn
+beam out to latest active beacon	dịch chuyển về đèn hiệu gần nhất
+alien tech, become invisible	công nghệ alien, tàng hình
+warp time around you	bẻ cong thời gian quanh bạn
+protect against alien goo	chống keo alien
+used for reinforcement and safe spot	gọi viện binh và tạo chỗ an toàn
+alien dna based explosive	chất nổ từ DNA alien
+find a cpu to access	tìm máy tính để truy cập
+cleaner mine, destroys alien DNA	mìn dọn dẹp, hủy DNA alien
+weird alien artifact	cổ vật alien kỳ lạ
+a lot of damage, costs a lot of ammo	sát thương lớn, tốn nhiều đạn
+improves fire power and acts as shield	tăng hỏa lực và làm khiên
+continously regenerates health	liên tục hồi máu
+increases your luck skill	tăng kỹ năng may mắn
+shuts down systems on a level, need cpu	tắt hệ thống của màn, cần máy tính
+increases your technology skill	tăng kỹ năng công nghệ
+works great against radiation	rất tốt chống phóng xạ
+a screwdriver, can fix damaged items	tua vít, sửa vật phẩm hỏng
+interdimensional storage room	kho liên chiều không gian
+radio controlled explosive-bot	robot nổ điều khiển từ xa
+make it hot	làm cho nóng lên
+old toys working great as decoy	đồ chơi cũ làm mồi nhử rất tốt
+can detect weapon upgrades	dò nâng cấp vũ khí
+can detect hidden rooms	dò phòng ẩn
+can detect spider nests	dò ổ nhện
+creates an anomaly	tạo ra một dị thường
+mystery object	vật bí ẩn
+temporarily adds extra life force	tạm thời thêm sinh lực
+detect life forms and energy	dò sinh vật sống và năng lượng
+super speed	siêu tốc
+super warp	siêu bẻ cong
+super pulse	siêu xung
+beacon activated	đèn hiệu đã bật
+double gun	súng đôi
+rapid fire	bắn nhanh
+blaster	súng blaster
+out of ammo	hết đạn
+fragger II	fragger II
+fragmentor	fragmentor
+x-railer	x-railer
+a weird.. door?	một cánh cửa.. lạ?
+inventory is full!	kho đồ đã đầy!
+a plant? can be good or bad	một cái cây? có thể tốt hay xấu
+healing spores..	bào tử chữa lành..
+radiation!	phóng xạ!
+it looks hollow	nghe có vẻ rỗng
+a cave entrance	một cửa hang
+an anomaly, where does it go?	một dị thường, nó dẫn đến đâu?
+help!	cứu với!
+a crowbar!	một cây xà beng!
+a secret area!	một khu bí mật!
+ventilation back on	đã bật thông gió
+ventilation off..	đã tắt thông gió..
+a lightning rod!	một cột thu lôi!
+teleporter malfunction..	máy dịch chuyển hỏng..
+hidden room nearby	có phòng ẩn gần đây
+spider-nest nearby	có ổ nhện gần đây
+weapon upgrade nearby	có nâng cấp vũ khí gần đây
+a weird golden statue	một bức tượng vàng kỳ lạ
+that warper stole an item!	con warper đó trộm mất đồ!
+damn, a worm on my back!	chết tiệt, có con sâu trên lưng tôi!
+shell based	dùng đạn ghém
+frag based	dùng đạn nổ
+plasma powered	chạy bằng plasma
+improved version of the standard weapon. better range, and improved fire power	phiên bản cải tiến của vũ khí thường. tầm xa hơn, hỏa lực mạnh hơn
+modified double gun, more damage when in the right hands	súng đôi cải tiến, sát thương cao hơn khi ở đúng tay
+alien-tech based blaster, shoots powerfull energy shells with improved range	súng blaster công nghệ alien, bắn đạn năng lượng mạnh với tầm xa hơn
+bigger explosions, larger range, the fragger-II is every Grunts dream	nổ lớn hơn, tầm rộng hơn, fragger-II là giấc mơ của mọi lính
+great for long-distance fights, aim your frags in the middle of an alien crowd for max damage	tuyệt cho đánh xa, nhắm đạn vào giữa đám alien để gây sát thương tối đa
+shoots out a much stronger electromagnetic projectile, doing damage to everything in it's path	bắn ra đạn điện từ mạnh hơn nhiều, gây sát thương mọi thứ trên đường bay
+big medikit	bộ cứu thương lớn
+small medikit	bộ cứu thương nhỏ
+keycard	thẻ khóa
+small shells	đạn ghém nhỏ
+big shells	đạn ghém lớn
+big plasma	plasma lớn
+frags	đạn nổ
+crowbar	xà beng
+ammo box	hộp đạn
+loot crate	thùng đồ
+captain	captain
+strongarm	strongarm
+techjunky	techjunky
+captain (b-skin)	captain (skin B)
+strongarm (b-skin)	strongarm (skin B)
+techjunky (b-skin)	techjunky (skin B)
+a sharp mind when it comes to battle, a clear focus on his surroundings makes him very good at finding usable items	đầu óc sắc bén trong chiến đấu, quan sát xung quanh rất tập trung giúp anh tìm vật phẩm rất giỏi
+if you look up space grunt in the dictionary, it has his picture. less brain, more strength, a great character if you like to kill some aliens	tra từ điển chữ lính không gian sẽ thấy ảnh anh. ít óc, nhiều cơ, rất hợp ai thích bắn alien
+what she lacks in raw firepower, she makes up for in tech knowledge. squeezing the most out of any tech she might find	cô thiếu hỏa lực thô, nhưng bù lại giỏi công nghệ. vắt kiệt sức mạnh từ mọi thiết bị cô tìm được
+using his sharp mind and focus he managed to survive a nasty acid accident in nuclear radiation areas	nhờ đầu óc sắc bén và tập trung, anh sống sót sau tai nạn axit trong khu phóng xạ hạt nhân
+battle-hardened he managed to survive a spider nest using nothing but a damaged battle suit	dày dạn chiến trận, anh sống sót qua ổ nhện chỉ với một bộ giáp chiến đấu hỏng
+her knowledge of damaged tech managed to transform her into a cybernetic being after a teleport incident	nhờ hiểu biết về công nghệ hỏng, cô hóa thành người máy sau sự cố dịch chuyển
+a moon base	một căn cứ mặt trăng
+with a distress signal	với tín hiệu cầu cứu
+that can't go wrong..	chắc không sao đâu..
+guess ripley	chắc là Ripley
+was unavailable?	bận rồi?
+let's take this	lấy cái này đi
+one step	một bước
+at a time	mỗi lần
+get ready!	sẵn sàng đi!
+a gate?	một cánh cổng?
+perhaps this is a bad idea	có lẽ đây là ý tồi
+it looks like	nó trông giống
+a stargate	một stargate
+good thing I watched	may là tôi đã xem
+all SG-1 episodes..	hết các tập SG-1..
+anybody seen that movie	có ai xem phim đó chưa
+with that cave..	với cái hang đó..
+..and those monsters	..và lũ quái đó
+no?	chưa?
+nobody?	không ai sao?
+this is probably a shortcut	chắc đây là đường tắt
+probably?	chắc vậy?
+uhm.. 	ừm.. 
+any ideas?	có ý kiến gì không?
+it's a hole	là một cái hố
+it looks ancient	trông cổ xưa quá
+let's just take the leap	cứ nhảy thôi
+a quantum leap	một bước nhảy lượng tử
+skip	bỏ qua
+~1:skip	~1:bỏ qua
+~6:skip	~6:bỏ qua
+touch to start	chạm để bắt đầu
+press ~0 to start	nhấn ~0 để bắt đầu
+press ~4 to start	nhấn ~4 để bắt đầu
+Play	Chơi
+Stats+data	Dữ liệu
+Options	Tùy chọn
+Quit	Thoát
+Create	Tạo màn
+Load game	Tải game
+New game	Game mới
+Daily run	Hằng ngày
+(not connected)	(chưa kết nối)
+daily done	xong thử thách ngày
+back	về
+choose your grunt!	chọn lính của bạn!
+strength:	sức mạnh:
+(weapon power)	(sức mạnh vũ khí)
+tech    :	kỹ thuật:
+(item usage)	(dùng vật phẩm)
+luck    :	may mắn :
+(item finding)	(tìm vật phẩm)
+locked	khóa
+~d + ~0:select	~d + ~0:chọn
+~1:cancel	~1:hủy
+~d + ~4:select	~d + ~4:chọn
+~6:cancel	~6:hủy
+play	chơi
+paused	tạm dừng
+(daily challenge)	(thử thách ngày)
+Continue	Tiếp tục
+exit game?	thoát game?
+(progress in current level is lost)	(mất tiến trình của màn hiện tại)
+yes	có
+no	không
+options	tùy chọn
+~1:play	~1:chơi
+~8:play	~8:chơi
+recycle dispenser	máy tái chế
+inventory	kho đồ
+no items	không có vật phẩm
+cancel	hủy
+left / right + ~0:select	trái / phải + ~0:chọn
+~3:cancel	~3:hủy
+left / right + ~4:select	trái / phải + ~4:chọn
+recycle for ammo pack?	tái chế thành hộp đạn?
+always active	luôn hoạt động
+damaged	hỏng
+use	dùng
+drop	bỏ
+can't drop	không thể bỏ
+cpu access	truy cập CPU
+read datacard	đọc thẻ dữ liệu
+run hackkey	chạy khóa hack
+~1:back	~1:về
+~6:back	~6:về
+hack-key	khóa hack
+no datacard found	không có thẻ dữ liệu
+systems shut down..	hệ thống đã tắt..
+hit:	đòn:
+life:	máu:
+okay	ok
+~0:okay	~0:ok
+~4 or ~6:okay	~4 hoặc ~6:ok
+weapon upgrade	nâng cấp vũ khí
+~4:okay	~4:ok
+stored datacards	thẻ dữ liệu đã lưu
+no cards collected	chưa có thẻ nào
+moonbase log	nhật ký căn cứ
+no logs	chưa có nhật ký
+statistics	thống kê
+reset	xóa
+~0:reset	~0:xóa
+~4:reset	~4:xóa
+reset statistics?	xóa thống kê?
+this will clear all your statistics and reset them to zero. It will not remove your datacards or other game progress.	việc này sẽ xóa mọi thống kê và đặt về không. Thẻ dữ liệu và tiến trình game khác sẽ không bị xóa.
+Reset statistics? are you sure?	Xóa thống kê? bạn chắc chứ?
+(can not be undone)	(không thể hoàn tác)
+NO!	KHÔNG!
+I found some stuff, want to trade?	Tôi tìm được ít đồ, muốn đổi không?
+I'll trade	Tôi đổi
+for your	lấy của bạn
+would love to trade with you, but you don't seem to have enough room!	rất muốn đổi với bạn, nhưng có vẻ bạn hết chỗ chứa!
+your best	kỷ lục của bạn
+today	hôm nay
+yesterday	hôm qua
+day before	hôm kia
+best runs	lượt chơi tốt nhất
+best captains	captain giỏi nhất
+best strongarms	strongarm giỏi nhất
+best tech junkies	tech junky giỏi nhất
+best B-captains	captain B giỏi nhất
+best B-strongarms	strongarm B giỏi nhất
+best B-tech junkies	tech junky B giỏi nhất
+hi-scores	điểm cao
+not connected	chưa kết nối
+player	người chơi
+level	màn
+time	thời gian
+no personal best	chưa có kỷ lục
+timed out	hết thời gian
+fetching scores 	đang tải điểm 
+~d:select leaderboard	~d:chọn bảng xếp hạng
+instructions	hướng dẫn
+keyboard setup	cài đặt phím
+~d:select	~d:chọn
+~d ~4:select	~d ~4:chọn
+input setup	cài đặt điều khiển
+game design:	thiết kế game:
+code+graphics:	lập trình+đồ họa:
+music:	âm nhạc:
+sound effects:	hiệu ứng âm thanh:
+intro art:	tranh mở đầu:
+special thanks:	cảm ơn đặc biệt:
+an orangepixel game	một game của orangepixel
+skill upgraded	đã nâng kỹ năng
+luck skill +1	kỹ năng may mắn +1
+tech skill +1	kỹ năng công nghệ +1
+inventory space added	thêm chỗ trong kho đồ
+drag and drop the buttons where you want them	kéo thả các nút vào vị trí bạn muốn
+apply	lưu
+resize	cỡ
+   Follow on Facebook	   Theo dõi trên Facebook
+   Follow on Twitter	   Theo dõi trên Twitter
+   Get the newsletter	   Nhận bản tin
+   Support forums	   Diễn đàn hỗ trợ
+best level:	màn cao nhất:
+kills:	hạ được:
+favorite class:	lớp ưa thích:
+most used:	hay dùng:
+most kills by:	hạ nhiều nhất:
+reset default	mặc định
+~0:confirm	~0:xác nhận
+combo: haste	combo: tăng tốc
+double turn speed	tốc độ lượt gấp đôi
+combo: warp	combo: bẻ cong
+combo: pulse	combo: xung
+combo: superbolt	combo: tia siêu cấp
+stats and data	thống kê và dữ liệu
+Datacards	Thẻ dữ liệu
+Statistics	Thống kê
+Global leaderboards	Bảng xếp hạng toàn cầu
+Daily challenge leaderboards	Bảng xếp hạng thử thách ngày
+Achievements progress	Tiến độ thành tựu
+      Google Play login	      Đăng nhập Google Play
+      Achievements	      Thành tựu
+unnamed level	màn chưa đặt tên
+~0:apply	~0:lưu
+~4:apply	~4:lưu
+Resolution	Độ phân giải
+<   fullscreen	<   toàn màn hình
+Keyboard setup	Cài đặt phím
+Touch controls setup	Cài đặt điều khiển cảm ứng
+Music volume	Âm lượng nhạc
+Sound volume	Âm lượng hiệu ứng
+Ambience volume	Âm lượng nền
+High render quality	Đồ họa chất lượng cao
+Low render quality (if bad performance)	Đồ họa thấp (nếu bị giật)
+Credits	Tác giả
+transport to moonbase..	bay đến căn cứ mặt trăng..
+moonbase nearby	gần đến căn cứ
+distress signal	tín hiệu cầu cứu
+approaching moonbase	tiến gần căn cứ
+initialised landing	bắt đầu hạ cánh
+loading...	đang tải...
+left	trái
+right	phải
+up	lên
+down	xuống
+select	chọn
+map	bản đồ
+weapon 1	vũ khí 1
+weapon 2	vũ khí 2
+weapon 3	vũ khí 3
+melee	cận chiến
+=time left:{0}	còn lại:{0}
+=next in:{0}	kế tiếp sau:{0}
+={0} (level {#1} / 4)	{0} (cấp {1} / 4)
+={0} (damaged)	{0} (hỏng)
+={#0} hits	{0} lần trúng
+={#0} hit	{0} lần trúng
+={#0} turns	{0} lượt
+={#0} steps	{0} bước
+={#0} step	{0} bước
+={#0} shots	{0} phát bắn
+={#0} shot	{0} phát bắn
+=damaged {0}	{0} hỏng
+=datacard:{#0} / {#1}	thẻ dữ liệu:{0} / {1}
+=hit:{#0}	đòn:{0}
+=life:{#0}	máu:{0}
+=({0})	({0})
+=card {#0} / {#1} (found:{#2})	thẻ {0} / {1} (đã thấy:{2})
+=progress {#0} / {#1} (found:{#2})	tiến trình {0} / {1} (đã thấy:{2})
+=entry {#0}	mục {0}
+=log entry:{#0} / {#1}	mục nhật ký:{0} / {1}
+=sessions:{#0} ({#1} survived)	lượt chơi:{0} ({1} sống sót)
+=best level:{#0}	màn cao nhất:{0}
+=kills:{#0}	hạ được:{0}
+=avg time:{#0} minutes	thời gian TB:{0} phút
+=press key for:{0}	nhấn phím cho:{0}
+=killed by {0} {1}	bị {1} {0} giết
+=lasted {#0} turns and killed {#1} monsters	sống sót {0} lượt và hạ {1} quái vật
+={#0}. {1}	{0}. {1}
+underground cave	hang ngầm
+ancient temple	đền cổ
+worm dimension	chiều không gian sâu
+landing area	bãi đáp
+path to the base	đường đến căn cứ
+moonbase courtyard	sân căn cứ
+outer moonbase	ngoại vi căn cứ
+cargo bay	khoang hàng
+inner moonbase	nội khu căn cứ
+laboratories	phòng thí nghiệm
+radiation zone	khu phóng xạ
+secure levels	tầng an ninh
+nuclear disposal area	khu xử lý hạt nhân
+lower levels	tầng dưới
+basement	tầng hầm
+the other side	bên kia
+midway	giữa đường
+monster lair	hang quái vật
+portal monster	quái vật cổng

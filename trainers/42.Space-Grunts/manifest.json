@@ -1,0 +1,22 @@
+﻿{
+    "name":  "Space Grunts Trainer",
+    "version":  "1.0",
+    "game":  "Space Grunts (GOG, v1.7.5)",
+    "gog_game_id":  "1538951699",
+    "requires_game_dat_sha256":  "BF9FFDD25DD9EA58F29247BF7A48C0BE6CCEC513344C9623EB6CE2C506074016",
+    "edits":  [
+                  "config.json (classPath entry SpaceGruntsTrainer.jar at the end, mainClass drake.spacegrunts.Boot)"
+              ],
+    "adds":  [
+                 "SpaceGruntsTrainer.jar",
+                 "SpaceGruntsTrainer\\",
+                 "SpaceGrunts_Trainer_install_manifest.txt",
+                 "config.json.orig"
+             ],
+    "never_changes":  [
+                          "spacegrunts.exe",
+                          "spacegrunts.dat",
+                          "jre\\"
+                      ],
+    "trainer_jar_sha256":  "A7A8A5413F3746AC04354DAF1BC7FE082AE0892FC58E9B7091A4D7DBF5C7F7E9"
+}

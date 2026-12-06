@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Drake Trainer — High-Performance Game Trainers & In-Game Overlays</title>
-  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 41 games by Drake.">
+  <meta name="description" content="Preserved suite of custom game trainers, native DLL proxies, BepInEx Harmony plugins, ImGui overlays, and portable patches for 42 games by Drake.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,8 +22,8 @@
         </div>
       </div>
       <div class="nav-links">
-        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">41</span>)</a>
-        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">26</span>)</a>
+        <a href="#catalog" class="nav-link active"><span data-i18n="nav_trainers">Trainers</span> (<span id="total-count-nav">42</span>)</a>
+        <a href="#translations" class="nav-link"><span data-i18n="nav_translations">Translations</span> (<span id="trans-count-nav">27</span>)</a>
         <a href="#tech" class="nav-link" data-i18n="nav_arch">Architecture</a>
         <a href="https://github.com/drak905/Drake-Trainer/releases" target="_blank" class="nav-link" data-i18n="nav_downloads">Downloads</a>
         <a href="https://github.com/drak905/Drake-Trainer" target="_blank" class="btn-github">
@@ -47,7 +47,7 @@
       </div>
       <h1 class="hero-title" data-i18n-html="hero_title">High-Performance Game Trainers<br><span class="gradient-text">Engineered for Perfection</span></h1>
       <p class="hero-subtitle" data-i18n-html="hero_sub">
-        Preserving <span id="hero-count">41</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
+        Preserving <span id="hero-count">42</span> custom in-game trainers, native DLL proxies, BepInEx Harmony plugins, and bytecode patches. Every release is portable, non-destructive, and comes with full rebuildable source code.
       </p>
 
       <!-- Search Bar -->
@@ -61,7 +61,7 @@
 
       <!-- Filter Chips -->
       <div class="filter-chips">
-        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">41</span>)</button>
+        <button class="chip active" data-filter="all"><span data-i18n="chip_all">All</span> (<span id="count-all">42</span>)</button>
         <button class="chip" data-filter="Unity">Unity</button>
         <button class="chip" data-filter="Unreal" data-i18n="chip_unreal">Unreal Engine</button>
         <button class="chip" data-filter="Java">Java / LWJGL</button>
@@ -71,7 +71,7 @@
         <button class="chip" data-filter="Native" data-i18n="chip_native">Native AOT / C++</button>
         <button class="chip" data-filter="Construct" data-i18n="chip_construct">Construct 3 / CDP</button>
         <button class="chip" data-filter="Cheat Engine">Cheat Engine</button>
-        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">26</span>)</button>
+        <button class="chip" data-filter="Has Translation"><span data-i18n="chip_vi">Has VI Translation</span> (<span id="trans-count-chip">27</span>)</button>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title" data-i18n="trans_title">Preserved Vietnamese Localization Packs</h2>
-        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">26</span> complete localization patches built alongside the reverse engineering suite</p>
+        <p class="section-desc" data-i18n-html="trans_desc"><span id="trans-count-desc">27</span> complete localization patches built alongside the reverse engineering suite</p>
       </div>
     </div>
 
@@ -329,6 +329,16 @@
         <h4>Meganoid</h4>
         <p data-i18n="tr_meganoid">Vietnamese text for Meganoid 2017 (GOG v2.2.3). There is no language menu: once the pack is installed, the game shows Vietnamese, and F11 switches between Vietnamese and English at any time (the choice is kept for the next start). The pack is one file, MeganoidVI.jar, put at the front of classPath in app\Meganoid.json; Meganoid.exe, Meganoid.jar and runtime\ are not changed and mainClass is left alone. The game's pixel font has no accented letters, so the pack adds 67 Vietnamese capitals (A, E, I, O, U, Y with all marks, and Đ) made by script from the game's own glyphs. The game draws capitals only. Translation table: 372 strings and 14 wildcard rules, about 2,640 English words; a missing string shows in English. Seen in the game: the title prompt, options, stats, settings, keyboard setup, the first lines of the credits, the intro dialogue, the in-game hint, the item pickup page, the database list and an item page, the game-over screen, and F11 to English and back. In the real folder with the trainer installed, the Vietnamese title and the trainer F9 menu were both seen in one game. NOT seen: shop and replicator prompts, the hack station, world intermission texts, gamepad setup, high scores, load game, and the entity and world database pages (translated and checked by script only). Text inside pictures (logo, the HACK sign, level art) and the trainer menu stay English. Lines with marks are 1 to 2 pixels taller, so a few long texts may wrap to one more line. Works together with the trainer in either install order (sandbox test, 0 failures). GOG build v2.2.3 only (Meganoid.jar SHA-256 84D888AB...C75738). A GOG Galaxy repair or update restores app\Meganoid.json: run Install.bat again. Uninstall.bat was tested in the sandbox, not on the real folder. Machine-assisted translation, not read by a native speaker.</p>
         <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/Meganoid-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
+      </div>
+
+      <div class="trans-card">
+        <div class="trans-header">
+          <span class="trans-badge">Java libGDX</span>
+          <span class="trans-ver">v1.0.0</span>
+        </div>
+        <h4>Space Grunts</h4>
+        <p data-i18n="tr_spacegrunts">Vietnamese text for Space Grunts v1.7.5 (GOG build, game id 1538951699). There is no language menu: once the pack is installed, the game shows Vietnamese, and F11 switches between Vietnamese and English at any time (the choice is kept for the next start). The pack is one file, SpaceGruntsVI.jar, put at the front of classPath in config.json; spacegrunts.exe, spacegrunts.dat and jre\ are not changed and mainClass is left alone. The game's pixel font has no accented letters, so the pack adds 67 Vietnamese capitals (A, E, I, O, U, Y with all marks, and Đ) made by script from the game's own glyphs. The game draws capitals only. Translation table: about 530 strings and 28 rules for texts the game builds (counters, "killed by ...", level names), about 2,340 English words; a missing string shows in English. Seen in the game: the title prompt, main menu, new game / daily menu, options, keyboard setup, character select (names, descriptions, skill labels), the intro dialogue, the first tutorial box, the empty inventory, the level map screen, the pause menu, the stats and data menu, the stored datacards list, the empty moonbase log, and F11 to English and back (in menus and in a level). In the real folder with the trainer installed, the Vietnamese menu, the trainer F9 menu and F11 were all seen in one game. NOT seen: monster datacard pages, moonbase log entries, the weapon and skill upgrade pages, survivor trade, the CPU screen, item pickup pop-ups, the death screen, leaderboards, the statistics page, daily-run screens, touch and gamepad hints (translated and checked by script only). Text inside pictures (the logo, HUD labels such as "2 HIT", level art) and the trainer menu stay English. Lines with marks are 1 pixel taller. Works together with the trainer in either install order (sandbox test, 0 failures, also with the real trainer installer). GOG build v1.7.5 only (spacegrunts.dat SHA-256 BF9FFDD2...074016). A GOG Galaxy repair or update restores config.json: run Install.bat again. Uninstall.bat was tested in the sandbox, not on the real folder. Machine-assisted translation, not read by a native speaker.</p>
+        <a href="https://github.com/drak905/Drake-Trainer/raw/main/packages/SpaceGrunts-Vietnamese-v1.zip" class="trans-link" data-i18n="dl_vi">Download VI Pack (.zip) →</a>
       </div>
 
       <div class="trans-card">
