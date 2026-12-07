@@ -75,6 +75,7 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **46** | **[Spelunky HD](trainers/46.Spelunky)** | Native 32-bit game, Direct3D 9 (GOG build gog-9) | Native Proxy DLL (`dinput8.dll`) + MinHook (D3D9 `Present` / `Reset`) + Dear ImGui; adds only `dinput8.dll` and `SpelunkyTrainer.ini`; `Spelunky.exe` and `Data\` not edited; the installer accepts only the original exe and the Vietnamese-pack exe | In-Game Menu (`F9`), God Mode (`F1`: hearts locked at 20, no landing damage; a crush still kills), Add Money (`F2`, +10000 per press), Unlimited Jump (`F3`), Unlimited Money / Bombs / Ropes (`F4`), Run Speed x2 (`F5`), Item Radar (`F6`: gold bars only), Refill (`F7`), Menu Language VI/EN (`F11`); tried live on a scratch copy and in the real folder with the Vietnamese pack; not tested: god mode against enemies, spikes, pits, lava and explosions, radar beyond gold bars, Adventure levels (only Tutorial 1 played), Steam build, multiplayer; offline single player only | [View](trainers/46.Spelunky) |
 | **47** | **[Duck Paradox](trainers/47.Duck-Paradox)** | Unity 2021.1.12f1 Mono x64 (GOG build 1.0.0.2) | BepInEx 5.4.23.3 + HarmonyX Plugin (`winhttp.dll`); zero vanilla binary or asset edits | In-Game Menu (`F11` / `Insert`, top-right y=200), God Mode (`F1`), +10k Survival Pts / +5 Lives / Fuel & TM (`F2`), Unlimited Fuel / Lives / Pts / Special Ammo (`F3`), Unlimited Jump & Air Dash (`F4`), Speed Cycle 2x/3x/1.5x (`F5`), Items & Secrets ESP (`F6`, hides `HideTilemap`), One-Hit Kill (`F7`: live verified on `BossHealth`; regular `Enemy` hook inspected only), Full Heal & Shield (`F8`), Charge Time Machine (`F9`), Kill All (`F10`), Menu Language EN/VI (`F12`); verified live alongside Vietnamese pack via `DP_SELFTEST_CMD` due to locked desktop; GOG offline single-player build only | [View](trainers/47.Duck-Paradox) |
 | **48** | **[FRAMED Collection](trainers/48.FRAMED-Collection)** | Custom C++ (32-bit x86 MSVC 2013, SDL2 + OpenGL 3.0; GOG buildId `59864470185306663`) | Native Proxy DLL (`bin\version.dll`, all 17 Windows `VERSION.dll` exports forwarded) + MinHook + Dear ImGui (`#version 130`); zero vanilla file edits | In-Game Menu (`F11` hide/show, `F12` EN/VI with Segoe UI Vietnamese font), God Mode (`F1` A/B live verified in Scene 3), Unlock All Chapters (`F2`, 22 FRAMED 1 chapters & `highestUnlocked=9008`), Unlock All Panels (`F3`), Free Edit Anytime (`F4`, verified `rl=0, ia=1` in FRAMED 2 Scene 1), Speed Cycle `0.5x`–`4.0x` (`F5`), Panel Bounding ESP + Status Pill (`F6`), Instant Win (`F7`), Prev/Next Chapter (`F8`/`F9`), Native Fast-Forward (`F10`); verified live via `glReadPixels` (`1920x1080`) + `FRAMED_SELFTEST_CMD` alongside Vietnamese pack; GOG build only | [View](trainers/48.FRAMED-Collection) |
+| **49** | **[Snake Core](trainers/49.Snake-Core)** | Java 17 / libGDX 1.14 | Java bytecode overlay via GOG classpath | God mode, +500 Plasma, unlimited Plasma, persistent pickups and shield, squad speed x2, pickup map, heal squad, bilingual menu | [View](trainers/49.Snake-Core) |
 
 ---
 
@@ -96,6 +97,7 @@ In addition to trainers, this repository preserves 33 complete Vietnamese langua
 | **Duck Paradox** | v1.0.0 | BepInEx 5 Plugin (`TIẾNG VIỆT` added as 11th language at index `10`, 315/315 `LanguageDictionary` keys + runtime `Be Vietnam Pro Bold` SDF font, 527 glyphs, SIL OFL 1.1; auto-selected on first run; resets `PlayerPrefs` `Lang >= 10` on uninstall; shares BepInEx core with trainer; verified live on Menu, Options, Hub, World 1, Survival, and Boss; machine-assisted) | [translations/DuckParadox-Vietnamese-v1](translations/DuckParadox-Vietnamese-v1) |
 | **Enter the Gungeon** | v1.0.0 | BepInEx 5 Plugin (`TIẾNG VIỆT` as 12th language, 5,920 texts + bitmap Noto Sans font; shares the BepInEx core with the trainer) | [translations/EnterTheGungeon-Vietnamese-v1](translations/EnterTheGungeon-Vietnamese-v1) |
 | **FRAMED Collection** | v1.0.0 | Native `assets\mod\` Engine Override (36 PNG UI textures rendered with Be Vietnam Pro Bold OFL via `Win32File::ResolveFilePath` priority lookup; zero EXE/archive edits; live verified on Collection Launcher, Settings, Chapter Select, and FRAMED 1 & 2 gameplay alongside trainer; `settings\controls_pc.png` verified via offline `controls_preview.png` and staged in payload) | [translations/FramedCollection-Vietnamese-v1](translations/FramedCollection-Vietnamese-v1) |
+| **Snake Core** | v1.0.0 | Vietnamese game UI bundle, selected hardcoded labels, and Noto Sans glyphs included with the trainer | [translations/SnakeCore-Vietnamese-v1](translations/SnakeCore-Vietnamese-v1) |
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
 | **Guacamelee! 2** | v1.0.0 | 10th Language Entry **Tiếng Việt** (Exe Patch + `misc.dat` Language Column + Font Glyphs; hash-checked install and uninstall; about 3,190 texts; machine-assisted; **not seen in the game**) | [translations/Guacamelee2-Vietnamese-v1](translations/Guacamelee2-Vietnamese-v1) |
 | **Guacamelee! STCE** | v1.0.0 | Bitmap Font Atlas Replacement & String Dict | [translations/Guacamelee-STCE-Vietnamese-v1](translations/Guacamelee-STCE-Vietnamese-v1) |
@@ -199,7 +201,8 @@ Drake-Trainer/
 │   ├── 45.The-Smurfs-2-Green-Stone/
 │   ├── 46.Spelunky/
 │   ├── 47.Duck-Paradox/
-│   └── 48.FRAMED-Collection/
+│   ├── 48.FRAMED-Collection/
+│   └── 49.Snake-Core/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
 └── translations/                      # Preserved Vietnamese localization packs (33 games)
@@ -216,6 +219,7 @@ Drake-Trainer/
     ├── DuckParadox-Vietnamese-v1/
     ├── EnterTheGungeon-Vietnamese-v1/
     ├── FramedCollection-Vietnamese-v1/
+    ├── SnakeCore-Vietnamese-v1/
     ├── GhostSong-Vietnamese-v1/
     ├── Guacamelee-STCE-Vietnamese-v1/
     ├── Guacamelee2-Vietnamese-v1/

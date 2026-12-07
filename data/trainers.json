@@ -5770,5 +5770,121 @@
       "summary": "Native assets\\mod\\ Vietnamese localization pack (36 PNG textures + BeVietnamPro-Bold OFL font license, zero executable or vanilla archive modifications). Uses the engine's built-in Win32File::ResolveFilePath priority lookup (../assets/mod/ before ../assets/<lang>/) to localize the Collection Launcher, Settings menu, Quit confirmation dialogs, Chapter Select headers, and PC Controls diagram cleanly. Live 1920x1080 screenshots verified the Collection Launcher, Settings screen, FRAMED 1 Chapter Select, and FRAMED 1 & 2 gameplay alongside the trainer; settings\\controls_pc.png (2880x1620) was verified via compiled controls_preview.png and staged under payload\\assets\\mod\\ui\\settings\\controls_pc.png (automated click stayed on Settings instead of entering the Controls sub-screen). Fully reversible in any order alongside FramedCollection-Trainer-v1.",
       "summary_vi": "Gói Việt hóa dùng cơ chế nạp mod gốc assets\\mod\\ của engine (36 ảnh PNG giao diện + giấy phép font Be Vietnam Pro OFL, hoàn toàn không sửa EXE hay gói tài nguyên gốc). Tận dụng hàm Win32File::ResolveFilePath sẵn có của game (ưu tiên ../assets/mod/ trước ../assets/<lang>/) để Việt hóa Màn hình chính Bộ sưu tập, Cài đặt, Hộp thoại xác nhận thoát, Chọn màn và Sơ đồ điều khiển PC. Đã kiểm chứng ảnh chụp 1920x1080 trực tiếp cùng Trainer trên Màn hình chính, Cài đặt, Chọn màn FRAMED 1 và màn chơi FRAMED 1 & 2; ảnh sơ đồ điều khiển settings\\controls_pc.png (2880x1620) đã kiểm tra qua bản dựng controls_preview.png và đặt sẵn trong assets\\mod\\ui\\settings\\controls_pc.png (nút tự động vào Điều khiển chưa chuyển màn khi test). Gỡ sạch và dùng chung hoàn toàn độc lập với Trainer theo mọi thứ tự."
     }
+  },
+  {
+    "id": "snake-core",
+    "title": "Snake Core",
+    "version": "v1.0.0",
+    "engine": "Java 17 / libGDX 1.14",
+    "injection": "Java bytecode overlay (GOG classpath)",
+    "thumbnail": "assets/thumbnails/snake-core.jpg",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SnakeCore-Trainer-Vietnamese-v1.zip",
+    "repoFolder": "trainers/49.Snake-Core",
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0 (included)",
+    "tags": [
+      "Arcade",
+      "Java",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "description": "A bilingual trainer and Vietnamese UI patch for Snake Core on Windows. The installer builds the Java overlay from the local GOG JAR and backs up the launcher configuration for uninstallation.",
+    "description_vi": "Trainer song ngữ và bản Việt hóa giao diện Snake Core trên Windows. Trình cài đặt tạo JAR bổ sung từ bản GOG trên máy và sao lưu cấu hình khởi chạy để có thể gỡ bản vá.",
+    "features": [
+      "God mode (F1)",
+      "Add 500 Plasma (F2)",
+      "Unlimited Plasma (F3)",
+      "Persistent pickups and shield (F4)",
+      "Squad speed x2 (F5)",
+      "Pickup map (F6)",
+      "Heal squad (F7)",
+      "Show or hide the menu (F11)",
+      "Switch between English and Vietnamese (F12)"
+    ],
+    "features_vi": [
+      "Bất tử (F1)",
+      "Thêm 500 Plasma (F2)",
+      "Plasma vô hạn (F3)",
+      "Duy trì vật phẩm và khiên (F4)",
+      "Tốc độ đội hình gấp đôi (F5)",
+      "Bản đồ vật phẩm (F6)",
+      "Hồi máu cả đội (F7)",
+      "Ẩn hoặc hiện menu (F11)",
+      "Chuyển Anh / Việt (F12)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God mode",
+        "effect_vi": "Bất tử"
+      },
+      {
+        "key": "F2",
+        "effect": "Add 500 Plasma",
+        "effect_vi": "Thêm 500 Plasma"
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Plasma",
+        "effect_vi": "Plasma vô hạn"
+      },
+      {
+        "key": "F4",
+        "effect": "Persistent pickups and shield",
+        "effect_vi": "Duy trì vật phẩm và khiên"
+      },
+      {
+        "key": "F5",
+        "effect": "Squad speed x2",
+        "effect_vi": "Tốc độ đội hình gấp đôi"
+      },
+      {
+        "key": "F6",
+        "effect": "Pickup map",
+        "effect_vi": "Bản đồ vật phẩm"
+      },
+      {
+        "key": "F7",
+        "effect": "Heal squad",
+        "effect_vi": "Hồi máu cả đội"
+      },
+      {
+        "key": "F11",
+        "effect": "Show or hide the menu",
+        "effect_vi": "Ẩn hoặc hiện menu"
+      },
+      {
+        "key": "F12",
+        "effect": "Switch between English and Vietnamese",
+        "effect_vi": "Chuyển Anh / Việt"
+      }
+    ],
+    "store": "GOG",
+    "gameBuild": "Snake Core 1.6.1, GOG build 59858667114583676",
+    "gameBuild_vi": "Snake Core 1.6.1, bản GOG 59858667114583676",
+    "warnings": [
+      "Snake Core has no player-controlled jump. Some hardcoded mission, tutorial, and settings text remains in English."
+    ],
+    "warnings_vi": [
+      "Snake Core không có nút nhảy. Một số nội dung nhiệm vụ, hướng dẫn và cài đặt vẫn hiển thị tiếng Anh."
+    ],
+    "install": [
+      "Close Snake Core and extract the portable ZIP.",
+      "Run Install.bat and select the GOG game folder if requested.",
+      "Launch Snake Core.exe. F11 toggles the menu and F12 switches language."
+    ],
+    "install_vi": [
+      "Thoát Snake Core và giải nén gói ZIP.",
+      "Chạy Install.bat và chọn thư mục cài game GOG nếu được hỏi.",
+      "Mở Snake Core.exe. Nhấn F11 để ẩn hoặc hiện menu và F12 để đổi ngôn ngữ."
+    ],
+    "uninstall": "Close the game and run Uninstall.bat to restore its original launcher configuration.",
+    "uninstall_vi": "Thoát game rồi chạy Uninstall.bat để khôi phục cấu hình khởi chạy ban đầu.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SnakeCore-Trainer-Vietnamese-v1.zip",
+      "summary": "Included with the trainer. Translates the built-in localization bundle and selected hardcoded screens, with Vietnamese glyphs from Noto Sans.",
+      "summary_vi": "Tích hợp cùng trainer. Việt hóa bộ chuỗi gốc và một số màn hình có chữ viết trực tiếp trong mã, dùng phông Noto Sans hỗ trợ tiếng Việt."
+    }
   }
 ]
