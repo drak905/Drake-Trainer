@@ -1,0 +1,293 @@
+{
+  "localization_count": 52,
+  "entries": {
+    "3397552": {
+      "English": "Game Programmers",
+      "French": "Game Programmers",
+      "Spanish": ""
+    },
+    "3395440": {
+      "English": "Alexis Grand",
+      "French": "Alexis Grand",
+      "Spanish": ""
+    },
+    "3396718": {
+      "English": "Martin Leprêtre",
+      "French": "Martin Leprêtre",
+      "Spanish": ""
+    },
+    "3398282": {
+      "English": "Producer",
+      "French": "Producer",
+      "Spanish": ""
+    },
+    "3399944": {
+      "English": "Hicham Benrhannou",
+      "French": "Hicham Benrhannou",
+      "Spanish": ""
+    },
+    "3397008": {
+      "English": "Game Designers",
+      "French": "Game Designers",
+      "Spanish": ""
+    },
+    "3398712": {
+      "English": "Quentin Vernet",
+      "French": "Quentin Vernet",
+      "Spanish": ""
+    },
+    "3397654": {
+      "English": "Oliver Esman",
+      "French": "Oliver Esman",
+      "Spanish": ""
+    },
+    "3396906": {
+      "English": "Kilian Dufour",
+      "French": "Kilian Dufour",
+      "Spanish": ""
+    },
+    "3393826": {
+      "English": "Game Artists",
+      "French": "Game Artists",
+      "Spanish": ""
+    },
+    "3394740": {
+      "English": "Guillaume Roux",
+      "French": "Guillaume Roux",
+      "Spanish": ""
+    },
+    "3395708": {
+      "English": "Nicolas Derio",
+      "French": "Nicolas Derio",
+      "Spanish": ""
+    },
+    "3396240": {
+      "English": "Pierre Vrel",
+      "French": "Pierre Vrel",
+      "Spanish": ""
+    },
+    "3394866": {
+      "English": "Alexandre Mansois",
+      "French": "Alexandre Mansois",
+      "Spanish": ""
+    },
+    "3394472": {
+      "English": "Corentin Pauvrasseau",
+      "French": "Corentin Pauvrasseau",
+      "Spanish": ""
+    },
+    "3395218": {
+      "English": "Simon Larguier",
+      "French": "Simon Larguier",
+      "Spanish": ""
+    },
+    "3394112": {
+      "English": "Guillaume Gille",
+      "French": "Guillaume Gille",
+      "Spanish": ""
+    },
+    "3394718": {
+      "English": "Sound Designer",
+      "French": "Sound Designer",
+      "Spanish": ""
+    },
+    "69212": {
+      "English": "Credits",
+      "French": "Crédits",
+      "Spanish": ""
+    },
+    "67098": {
+      "English": "Controls",
+      "French": "Controles",
+      "Spanish": ""
+    },
+    "76754": {
+      "English": "Settings",
+      "French": "Options",
+      "Spanish": ""
+    },
+    "64838": {
+      "English": "Vibrations",
+      "French": "Vibrations",
+      "Spanish": ""
+    },
+    "67610": {
+      "English": "Screenshakes",
+      "French": "Tremblements d'écran",
+      "Spanish": ""
+    },
+    "76170": {
+      "English": "Sound Effects",
+      "French": "Effets sonores",
+      "Spanish": ""
+    },
+    "65176": {
+      "English": "Music",
+      "French": "Musique",
+      "Spanish": ""
+    },
+    "70810": {
+      "English": "Language",
+      "French": "Langue",
+      "Spanish": ""
+    },
+    "64894": {
+      "English": "Quit",
+      "French": "Quitter",
+      "Spanish": ""
+    },
+    "71652": {
+      "English": "Credits",
+      "French": "Crédits",
+      "Spanish": ""
+    },
+    "68718": {
+      "English": "Play",
+      "French": "Jouer",
+      "Spanish": ""
+    },
+    "65432": {
+      "English": "Illuminated Orchestra",
+      "French": "Orchestre Illuminé",
+      "Spanish": ""
+    },
+    "75718": {
+      "English": "Sleeping Hamlet",
+      "French": "Hameau Endormi",
+      "Spanish": ""
+    },
+    "75426": {
+      "English": "Slumbering Palace",
+      "French": "Palais Ensommeillé",
+      "Spanish": ""
+    },
+    "70188": {
+      "English": "Select a Starting Point",
+      "French": "Sélectionnez un point de départ",
+      "Spanish": ""
+    },
+    "-316072": {
+      "English": "Leave the Game",
+      "French": "Quitter le jeu",
+      "Spanish": ""
+    },
+    "65902": {
+      "English": "Settings",
+      "French": "Options",
+      "Spanish": ""
+    },
+    "-316086": {
+      "English": "No",
+      "French": "Non",
+      "Spanish": ""
+    },
+    "-316116": {
+      "English": "Yes",
+      "French": "Oui",
+      "Spanish": ""
+    },
+    "68076": {
+      "English": "Press the A button",
+      "French": "Appuyez sur le bouton A",
+      "Spanish": ""
+    },
+    "87948": {
+      "English": "Main Menu",
+      "French": "Menu Principal",
+      "Spanish": ""
+    },
+    "-1342484": {
+      "English": "Paused",
+      "French": "Pause",
+      "Spanish": ""
+    },
+    "-292802": {
+      "English": "Resume",
+      "French": "Reprendre",
+      "Spanish": ""
+    },
+    "-1342492": {
+      "English": "Back to Main Menu",
+      "French": "Retourner au Menu Principal",
+      "Spanish": ""
+    },
+    "87964": {
+      "English": "Levels",
+      "French": "Niveaux",
+      "Spanish": ""
+    },
+    "-308644": {
+      "English": "Return to Main Menu",
+      "French": "Retourner au Menu",
+      "Spanish": ""
+    },
+    "76782": {
+      "English": "Controls",
+      "French": "Contrôles",
+      "Spanish": "    "
+    },
+    "-1635736": {
+      "English": "Controller highly recommended",
+      "French": "Manette vivement recommandée",
+      "Spanish": "    "
+    },
+    "589128": {
+      "English": "Music Fragments collected",
+      "French": "Fragments de musique collectés",
+      "Spanish": "    "
+    },
+    "987451": {
+      "English": "Thank you very much for playing our game!",
+      "French": "Merci beaucoup d'avoir joué à notre jeu !",
+      "Spanish": "    "
+    },
+    "987452": {
+      "English": "A thankful thought to the educational team of ISART DIGITAL for their help and advice...",
+      "French": "Remerciements à l'équipe pédagogique d'ISART DIGITAL pour leur soutien et leurs conseils...",
+      "Spanish": "    "
+    },
+    "987486": {
+      "English": "And a huge thanks to all our playtesters!",
+      "French": "Et un énorme merci à toutes les personnes qui ont testé notre jeu !",
+      "Spanish": "    "
+    },
+    "987453": {
+      "English": "Thanks to Prisca STALMARSKI for her participation in the musical creation!",
+      "French": "Merci à Prisca STALMARSKI pour sa participation à la création musicale !",
+      "Spanish": "    "
+    },
+    "797302": {
+      "English": "You are",
+      "French": "Vous êtes",
+      "Spanish": "    "
+    }
+  },
+  "places": [
+    {
+      "asset": "PlaceIndication_Hearth_of_Symphonia",
+      "French": "Cœur de Symphonia",
+      "English": "Heart of Symphonia"
+    },
+    {
+      "asset": "PlaceIndication_Illuminated Orchestra",
+      "French": "Orchestre Illuminé",
+      "English": "Illuminated Orchestra"
+    },
+    {
+      "asset": "PlaceIndication_SleepingHamlet",
+      "French": "Hameau Endormi",
+      "English": "Sleeping Hamlet"
+    },
+    {
+      "asset": "PlaceIndication_Slumbering Palace",
+      "French": "Palais Ensommeillé",
+      "English": "Slumbering Palace"
+    },
+    {
+      "asset": "PlaceIndication_SymphoniaBrothel",
+      "French": "Limites du Royaume",
+      "English": "The Edge of the Realm"
+    }
+  ],
+  "collectible_ranks": {}
+}
