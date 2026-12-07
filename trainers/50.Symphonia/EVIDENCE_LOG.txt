@@ -1,0 +1,48 @@
+Symphonia — Reverse Engineering Evidence Log
+==========================================
+Target Directory : E:\GOGGalaxy\Symphonia
+Engine           : Unity 2019.1.8 (2019.1.8.7944413, MonoBleedingEdge x64) + Rewired + FMOD
+GOG Build        : gameId=2069516170, ver=V1.0, buildId=54533854502806685
+Symphonia.exe    : SHA-256 2DEC7E7C07AA345776A7A3DDF0DBC5776B191045578F0A00D3928677EC546DD5
+UnityPlayer.dll  : SHA-256 75BDAB7CCEB92CEE0B4624F0614B1A65B0337DC19F2DF8DC8BD284F288F3A603
+Assembly-CSharp  : SHA-256 ED4289742ED887E3436FC46003FEDBF0E8408BF6F42017198383803716CC21ED
+Scenes           : level0 (DevSceneGoldLast.unity — 21 Room instances, 200 Collectibles, 38 CheckPoints,
+                   477 Killzones, 4 TeleporterSettings, 2 FakeBlocs), level1 (TransitionScene.unity)
+
+[EV-01] Hazard Death & God Mode (Killzone / com.isartdigital.spear.PlayerCharacter):
+  - Killzone (477 instances in level0): OnTriggerEnter2D -> DeathPlayer() -> invokes Killzone.OnDeadZone.
+  - PlayerCharacter: Dead() checks (!isShadow && !m_isDead), sets m_isDead = true, starts Fade -> Revive() -> UnlockPlayer().
+  - Prefix on Killzone.DeathPlayer & PlayerCharacter.Dead blocks lethal trigger/death when GodMode or FreeFly is ON,
+    with safe upward rescue velocity (m_MoveVector.y >= 18f, ResetDash(), SetActionAirborn()) on hazard hit.
+
+[EV-02] Music Fragments & Combo (Collectible / CollectibleCombo / CollectibleCounterScreen):
+  - Collectible (200 instances in level0): OnTriggerEnter2D sets collect = true, increments CollectibleCombo.Instance.m_globalCounter += 1f,
+    refreshes Time = intervalTime, invokes OnCollect, destroys object.
+  - CollectibleCombo: public float m_globalCounter, float time, float intervalTime = 3f, float Combo.
+  - CollectibleCounterScreen: m_englishNobleTitle / m_frenchNobleTitle (5 tiers), m_rankLimit, m_maxCollectible = 200.
+
+[EV-03] Unlimited Jump, Air Dash, Speed & Free Fly (PlayerCharacter / PlayerSettings / CharacterController2D):
+  - PlayerCharacter: private bool m_hasJump, public bool m_HasDashed, protected virtual bool Jump(bool checkGrounded, float initialHorizontalSpeed).
+  - PlayerCharacter.FixedUpdate invokes this.doAction() (DoActionGround / DoActionAirborn / DoActionPropel / DoActionStick).
+  - CharacterController2D.FixedUpdate updates IsGrounded after movement; Teleport(Vector2) moves Rigidbody2D.position directly.
+  - PlayerSettings (PlayerSet ScriptableObject): _groundMaxSpeed = 5.0f, _airMaxSpeed = 5.75f,
+    _groundAcceleration = 95.0f, _airborneAcceleration = 35.0f.
+
+[EV-04] Secrets, Zones & Time Scale (FakeBloc / RoomManager / TeleporterSettings / UIManager):
+  - FakeBloc (2 instances in level0): bool m_hasBeenReveal, fades SpriteRenderer color alpha on reveal.
+  - TeleporterSettings (4 instances in level0): Button_PlayZone1, Button_PlayZone2, Button_PlayZone3 (inactive on
+    SelectStartingPointScreen until initialized -> m_fadeEffect null until Start() or explicit assignment), TriggerTeleporter_Room5_HUB.
+  - RoomManager.Instance: m_currentRoom, m_IndexLevel, SwitchLevel(int, bool).
+  - UIManager.Instance: m_currentScreen, isMainMenuActive, Pause() (Time.timeScale = 0f), UnPause(bool tp).
+
+[EV-05] Localization & Controls Art (Localization.* / UIManager / HorizontalSelection / ControllerScreen / PlaceIndication):
+  - LocalizationData TextAsset: 52 XML entries (<id...> with English, French, empty Spanish slot).
+  - Localization.Languages enum: English (0), French (1), Spanish (2 — unused in vanilla), Unknown (3).
+  - UIManager.WaitForLocalisationInit() coroutine (<WaitForLocalisationInit>d__38) defaults any non-0 PlayerPrefs("Language")
+    to SetLanguage("French") after 3s unless intercepted; UIManager.SetLanguage only knows English vs French.
+  - PlaceIndication.UpdateText(PlaceIndicationData): 5 zone title ScriptableObjects (Heart of Symphonia, Illuminated Orchestra,
+    Sleeping Hamlet, Slumbering Palace, The Edge of the Realm).
+  - ControllerScreen.OnEnable indexes m_controllerPC[PlayerPrefs.GetInt("Language")] (count = 2 -> Index 2 throws unless patched);
+    UI_ControlsENG_XBox (1920x1080 RGBA) localized into UI_ControlsVI_XBox.png with Palatino Linotype.
+  - BASKVILL font misses 18 Vietnamese diacritic characters -> replaced at runtime with OS dynamic serif
+    Font.CreateDynamicFontFromOSFont(["Palatino Linotype", "Times New Roman", "Cambria", "Segoe UI", "Arial"], 40).

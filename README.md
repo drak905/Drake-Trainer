@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-48%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-50%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -76,12 +76,13 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **47** | **[Duck Paradox](trainers/47.Duck-Paradox)** | Unity 2021.1.12f1 Mono x64 (GOG build 1.0.0.2) | BepInEx 5.4.23.3 + HarmonyX Plugin (`winhttp.dll`); zero vanilla binary or asset edits | In-Game Menu (`F11` / `Insert`, top-right y=200), God Mode (`F1`), +10k Survival Pts / +5 Lives / Fuel & TM (`F2`), Unlimited Fuel / Lives / Pts / Special Ammo (`F3`), Unlimited Jump & Air Dash (`F4`), Speed Cycle 2x/3x/1.5x (`F5`), Items & Secrets ESP (`F6`, hides `HideTilemap`), One-Hit Kill (`F7`: live verified on `BossHealth`; regular `Enemy` hook inspected only), Full Heal & Shield (`F8`), Charge Time Machine (`F9`), Kill All (`F10`), Menu Language EN/VI (`F12`); verified live alongside Vietnamese pack via `DP_SELFTEST_CMD` due to locked desktop; GOG offline single-player build only | [View](trainers/47.Duck-Paradox) |
 | **48** | **[FRAMED Collection](trainers/48.FRAMED-Collection)** | Custom C++ (32-bit x86 MSVC 2013, SDL2 + OpenGL 3.0; GOG buildId `59864470185306663`) | Native Proxy DLL (`bin\version.dll`, all 17 Windows `VERSION.dll` exports forwarded) + MinHook + Dear ImGui (`#version 130`); zero vanilla file edits | In-Game Menu (`F11` hide/show, `F12` EN/VI with Segoe UI Vietnamese font), God Mode (`F1` A/B live verified in Scene 3), Unlock All Chapters (`F2`, 22 FRAMED 1 chapters & `highestUnlocked=9008`), Unlock All Panels (`F3`), Free Edit Anytime (`F4`, verified `rl=0, ia=1` in FRAMED 2 Scene 1), Speed Cycle `0.5x`–`4.0x` (`F5`), Panel Bounding ESP + Status Pill (`F6`), Instant Win (`F7`), Prev/Next Chapter (`F8`/`F9`), Native Fast-Forward (`F10`); verified live via `glReadPixels` (`1920x1080`) + `FRAMED_SELFTEST_CMD` alongside Vietnamese pack; GOG build only | [View](trainers/48.FRAMED-Collection) |
 | **49** | **[Snake Core](trainers/49.Snake-Core)** | Java 17 / libGDX 1.14 | Java bytecode overlay via GOG classpath | God mode, +500 Plasma, unlimited Plasma, persistent pickups and shield, squad speed x2, pickup map, heal squad, bilingual menu | [View](trainers/49.Snake-Core) |
+| **50** | **[Symphonia](trainers/50.Symphonia)** | Unity 2019.1.8 Mono x64 (GOG build `V1.0`) | BepInEx 5.4.23.3 + HarmonyX Plugin (`winhttp.dll`); zero vanilla binary or asset edits | In-Game Menu (`F11` / `Insert` top-right, `F12` EN/VI), God Mode / Anti-Hazard (`F1` A/B verified), +25 Music Fragments (`F2`), Unlimited Fragments >= 200 & Combo Freeze (`F3`), Unlimited Jump & Air Dash (`F4`), Move Speed `2x/3x/1.5x` (`F5`), Items & Secrets ESP + `FakeBloc` fade & room pill (`F6`), Collect Room Fragments (`F7`), 2D Free Fly / No-Clip (`F8`), Warp to Next Zone (`F9`), 0.5x Slow-Motion (`F10`); verified live alongside Vietnamese pack via `SYMPHONIA_SELFTEST_CMD` due to locked desktop; GOG `V1.0` offline single-player build only | [View](trainers/50.Symphonia) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 33 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
+In addition to trainers, this repository preserves 35 complete Vietnamese language packs developed alongside the reverse-engineering toolchain:
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -98,6 +99,7 @@ In addition to trainers, this repository preserves 33 complete Vietnamese langua
 | **Enter the Gungeon** | v1.0.0 | BepInEx 5 Plugin (`TIẾNG VIỆT` as 12th language, 5,920 texts + bitmap Noto Sans font; shares the BepInEx core with the trainer) | [translations/EnterTheGungeon-Vietnamese-v1](translations/EnterTheGungeon-Vietnamese-v1) |
 | **FRAMED Collection** | v1.0.0 | Native `assets\mod\` Engine Override (36 PNG UI textures rendered with Be Vietnam Pro Bold OFL via `Win32File::ResolveFilePath` priority lookup; zero EXE/archive edits; live verified on Collection Launcher, Settings, Chapter Select, and FRAMED 1 & 2 gameplay alongside trainer; `settings\controls_pc.png` verified via offline `controls_preview.png` and staged in payload) | [translations/FramedCollection-Vietnamese-v1](translations/FramedCollection-Vietnamese-v1) |
 | **Snake Core** | v1.0.0 | Vietnamese game UI bundle, selected hardcoded labels, and Noto Sans glyphs included with the trainer | [translations/SnakeCore-Vietnamese-v1](translations/SnakeCore-Vietnamese-v1) |
+| **Symphonia** | v1.0.0 | BepInEx 5 Plugin (`Tiếng Việt` added as 3rd language slot `2` in Settings -> Language, 52/52 `LocalizationData` keys, 5 `PlaceIndicationData` zones, 5 noble ranks, On/Off labels + runtime dynamic `Palatino Linotype` serif font replacing `BASKVILL` + `1920x1080` `UI_ControlsVI_XBox.png`; auto-selected on first launch; resets `PlayerPrefs` `Language >= 2` on uninstall; shares BepInEx core with trainer; verified live on Main Menu, Settings, Controls, Credits, Pause, Collectible Screen (`153 / 200`); `PlaceIndication` & late scroll hooked cleanly; logo & `UI_CreditNames` score art stay original; machine-assisted) | [translations/Symphonia-Vietnamese-v1](translations/Symphonia-Vietnamese-v1) |
 | **Ghost Song** | v1.0.0 | Unity TextMeshPro Sub-Mesh Font Fallback | [translations/GhostSong-Vietnamese-v1](translations/GhostSong-Vietnamese-v1) |
 | **Guacamelee! 2** | v1.0.0 | 10th Language Entry **Tiếng Việt** (Exe Patch + `misc.dat` Language Column + Font Glyphs; hash-checked install and uninstall; about 3,190 texts; machine-assisted; **not seen in the game**) | [translations/Guacamelee2-Vietnamese-v1](translations/Guacamelee2-Vietnamese-v1) |
 | **Guacamelee! STCE** | v1.0.0 | Bitmap Font Atlas Replacement & String Dict | [translations/Guacamelee-STCE-Vietnamese-v1](translations/Guacamelee-STCE-Vietnamese-v1) |
@@ -152,8 +154,8 @@ Drake-Trainer/
 ├── .gitignore                         # Build and OS artifact exclusions
 ├── docs/
 │   └── REVERSE_ENGINEERING_NOTES.md   # Detailed technical reversing write-ups per engine
-├── packages/                          # Ready-to-use standalone ZIP archives (81 packages)
-├── trainers/                          # Organized trainer projects (48 games)
+├── packages/                          # Ready-to-use standalone ZIP archives (84 packages)
+├── trainers/                          # Organized trainer projects (50 games)
 │   ├── 01.Afterimage/
 │   ├── 02.Astral-Ascent/
 │   ├── 03.Bo-Path-of-the-Teal-Lotus/
@@ -202,10 +204,11 @@ Drake-Trainer/
 │   ├── 46.Spelunky/
 │   ├── 47.Duck-Paradox/
 │   ├── 48.FRAMED-Collection/
-│   └── 49.Snake-Core/
+│   ├── 49.Snake-Core/
+│   └── 50.Symphonia/
 ├── tools/                             # Reversing bridges and automation
 │   └── vision-trainer/                # Vision-based trainer and Cheat Engine MCP bridge
-└── translations/                      # Preserved Vietnamese localization packs (33 games)
+└── translations/                      # Preserved Vietnamese localization packs (35 games)
     ├── 20XX-Vietnamese-v1/
     ├── Afterimage-Vietnamese-v3.1/
     ├── AstralAscent-Vietnamese-v1/
@@ -237,6 +240,7 @@ Drake-Trainer/
     ├── SpaceGrunts-Vietnamese-v1/
     ├── SpaceGrunts2-Vietnamese-v1/
     ├── Spelunky-Vietnamese-v1/
+    ├── Symphonia-Vietnamese-v1/
     ├── Voidwrought-Vietnamese-v1/
     ├── WizardOfLegend-Vietnamese-v1/
     └── WonderBoyDT-Vietnamese-v1/

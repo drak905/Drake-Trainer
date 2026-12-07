@@ -40,14 +40,14 @@
   const STR = {
     vi: {
       page_title: 'Drake Trainer — Trainer game hiệu năng cao & overlay trong game',
-      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 48 game của Drake.',
+      meta_desc: 'Bộ sưu tập lưu giữ trainer game tùy chỉnh, DLL proxy gốc, plugin BepInEx Harmony, overlay ImGui và bản vá di động cho 50 game của Drake.',
       nav_trainers: 'Trainer',
       nav_translations: 'Bản Việt hóa',
       nav_arch: 'Kiến trúc',
       nav_downloads: 'Tải xuống',
       hero_pill: '100% độc lập • Không cần công cụ ngoài • Hai cách cài chỉ với một cú nhấp',
       hero_title: 'Trainer game hiệu năng cao<br><span class="gradient-text">Chế tác đến từng chi tiết</span>',
-      hero_sub: 'Lưu giữ <span id="hero-count">48</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
+      hero_sub: 'Lưu giữ <span id="hero-count">50</span> trainer tùy chỉnh trong game, DLL proxy gốc, plugin BepInEx Harmony và bản vá bytecode. Mọi bản phát hành đều di động, không phá hủy dữ liệu và kèm mã nguồn đầy đủ để tự biên dịch lại.',
       search_ph: 'Tìm theo tên game, engine, tính năng (ví dụ: Bất tử, ImGui, Unity, Nhảy)...',
       clear_search: 'Xóa tìm kiếm',
       chip_all: 'Tất cả',
@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">33</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">34</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -100,6 +100,7 @@
       tr_spelunky: 'Chữ tiếng Việt cho Spelunky HD (bản GOG gog-9; Spelunky.exe SHA-256 F2C2D430...BE29). Tiếng Việt thay chỗ tiếng Ý: trong Settings > Language hãy chọn lá cờ thứ ba, nay là cờ đỏ sao vàng (tên ngôn ngữ là hình ảnh nên lá cờ là nhãn duy nhất). Hoặc đặt Language: thành 2 trong Data\\config.txt. Khi cài gói thì không còn tiếng Ý; Uninstall.bat trả lại đúng từng byte. Toàn bộ 1.259 dòng chữ của game đã được dịch, trừ 26 tên chủ tiệm giữ nguyên (đã dịch 1.233 dòng). Chữ nằm trong hình ảnh (logo, một số hình menu) vẫn là tiếng Anh. Đã thêm 102 chữ cái mới vào ba phông bitmap của game (fontmain, fonthud, fontkid); các chữ cũ không đổi. Game đọc chữ theo từng byte, nên gói sửa 48 byte của Spelunky.exe: chỉ tệp Ý / Việt được đọc theo UTF-8, còn tiếng Pháp, Đức, Tây Ban Nha và Anh đọc như cũ. Exe gốc được giữ thành Spelunky.exe.VANILLA nên Uninstall.bat có thể khôi phục. Gói còn đổi Data\\Localization\\italian.pct, Data\\Textures\\alltex.wad (nối thêm 4 hình ở cuối), alltex.wad.wix, fontmain.fnt, fonthud.fnt và fontkid.fnt, mỗi tệp đều có bản sao lưu *.VANILLA. Gói không đụng tới dinput8.dll và SpelunkyTrainer.*. Đã thấy trong game (bản sao thử, 1280x720): màn hình chờ, menu chính, trợ giúp, Settings với lá cờ đỏ, chọn nhân vật, thông báo nhặt đồ, các trang nhật ký và tiêu đề hướng dẫn với đủ dấu. Một lần mở game ở thư mục thật: truyện giới thiệu và menu chính bằng tiếng Việt. 22 trên 22 kiểm tra của trình cài đạt, cả khi có trainer theo hai thứ tự. CHƯA thấy: menu tạm dừng, cửa hàng, màn chết, các trang nhật ký về sau, phông chữ trẻ em trong game, chữ của 5 thế giới còn lại, màn nhiều người chơi và menu tay cầm. Chữ đã được dịch và qua các kiểm tra bằng script, nhưng chưa ai xem trên màn hình. Chỉ bản GOG gog-9 (trình cài từ chối exe khác; bản Steam không được hỗ trợ). GOG Galaxy Verify / Repair sẽ gỡ gói này: hãy chạy lại Install.bat. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tr_duckparadox: 'Thêm TIẾNG VIỆT làm ngôn ngữ thứ 11 (chỉ mục 10) trong TÙY CHỌN > NGÔN NGỮ cho Duck Paradox (bản GOG 1.0.0.2, gameId 1816031813, Unity 2021.1.12f1 Mono). Không sửa bất kỳ file gốc nào của game: plugin BepInEx 5 (DuckParadoxVietnamese.dll) nạp toàn bộ 315 khóa dịch từ LanguageDictionary (sharedassets0.assets) và dựng font TextMeshPro SDF Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph) lúc chạy, tự động chuyển sang Tiếng Việt trong lần đầu mở game và đặt lại PlayerPrefs Lang >= 10 về Tiếng Anh (0) khi gỡ. Đã kiểm chứng chụp màn hình trực tiếp cùng Trainer trên Menu chính, Tùy chọn (khắc phục gọn nhãn Âm Thanh FX), Hub, màn World 1 & thẻ nâng cấp, chế độ Survival và màn Boss (EL REY PATOTECA / Sẵn sàng!). Hình ảnh logo gốc và các tên riêng/chơi chữ giữ nguyên; dùng chung ổn định với Trainer theo bất kỳ thứ tự cài đặt nào.',
       tr_framed: 'Việt hóa giao diện cho FRAMED Collection (bản GOG buildId 59864470185306663, gameId 1974250642) qua cơ chế nạp mod gốc của engine (../assets/mod/ được hàm Win32File::ResolveFilePath ưu tiên nạp trước ../assets/<ngôn ngữ>/): gồm 36 ảnh PNG vẽ bằng font Be Vietnam Pro Bold (giấy phép SIL OFL 1.1) cho Màn hình chính Bộ sưu tập, Cài đặt, Hộp thoại xác nhận thoát, Tiêu đề chọn màn và Sơ đồ điều khiển PC. Không sửa bất kỳ file EXE, DLL hay gói dữ liệu gốc nào và hoàn toàn độc lập với Trainer (version.dll), cài/gỡ theo mọi thứ tự. Đã kiểm chứng ảnh chụp 1920x1080 trực tiếp cùng Trainer trên Màn hình chính Bộ sưu tập (BỘ SƯU TẬP FRAMED), Cài đặt (CỬA SỔ, ÂM THANH, ĐIỀU KHIỂN, ĐẶT LẠI TIẾN TRÌNH), Chọn màn FRAMED 1 và màn chơi FRAMED 1 & 2; ảnh settings\\controls_pc.png (2880x1620) đã kiểm tra qua bản dựng controls_preview.png và nằm sẵn trong payload\\assets\\mod\\ui\\settings\\ (lần bấm tự động vào Cài đặt khi test chưa chuyển sang màn Điều khiển).',
+      tr_symphonia: 'Plugin BepInEx 5 thêm Tiếng Việt (vị trí thứ 3, chỉ mục 2) vào Cài đặt > Ngôn ngữ cho Symphonia (bản GOG V1.0, gameId 2069516170, buildId 54533854502806685, Unity 2019.1.8 Mono) mà không sửa bất kỳ file gốc nào của game. Dịch đủ 52 khóa LocalizationData, 5 biển khu vực PlaceIndicationData, 5 cấp danh hiệu Mảnh Nhạc và nhãn Bật/Tắt; tự thay font BASKVILL (thiếu 18 dấu tiếng Việt) bằng font serif hệ thống Palatino Linotype lúc chạy, nới khung chữ/chấm chọn và nạp sơ đồ điều khiển UI_ControlsVI_XBox.png (1920x1080) an toàn. Dùng chung lõi BepInEx với Trainer theo bất kỳ thứ tự cài/gỡ nào; Uninstall.bat đặt lại PlayerPrefs Language >= 2 về Tiếng Anh (0). Đã kiểm chứng chụp ảnh trực tiếp trên Menu Chính, Cài Đặt, Điều Khiển, Ghi Công, Tạm Dừng và Màn Mảnh Nhạc (153 / 200); PlaceIndication & cảnh roll credit cuối game kiểm qua hook; logo game và UI_CreditNames vẽ sẵn giữ nguyên; bản dịch có máy hỗ trợ.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -6476,6 +6477,150 @@
           "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/SnakeCore-Trainer-Vietnamese-v1.zip",
           "summary": "Included with the trainer. Translates the built-in localization bundle and selected hardcoded screens, with Vietnamese glyphs from Noto Sans.",
           "summary_vi": "Tích hợp cùng trainer. Việt hóa bộ chuỗi gốc và một số màn hình có chữ viết trực tiếp trong mã, dùng phông Noto Sans hỗ trợ tiếng Việt."
+        }
+      },
+      {
+        "id": "symphonia",
+        "title": "Symphonia",
+        "version": "v1.0.0",
+        "engine": "Unity 2019.1 (Mono)",
+        "injection": "BepInEx 5.4.23.3 + HarmonyX Plugin (winhttp.dll)",
+        "thumbnail": "assets/thumbnails/symphonia.jpg",
+        "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Symphonia-Trainer-v1.zip",
+        "repoFolder": "trainers/50.Symphonia",
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
+        "tags": [
+          "Platformer",
+          "Precision Platformer",
+          "Music",
+          "Unity",
+          "BepInEx",
+          "In-Game Menu",
+          "Has Translation"
+        ],
+        "description": "Portable BepInEx 5 (v5.4.23.3) HarmonyX in-game trainer for Symphonia (GOG V1.0, gameId 2069516170, buildId 54533854502806685, Unity 2019.1.8 Mono x64). Deploys via winhttp.dll + BepInEx\\plugins\\SymphoniaTrainer.dll without modifying Symphonia.exe, UnityPlayer.dll, or Assembly-CSharp.dll, and renders a draggable top-right EN/VI IMGUI overlay (toggle with F11 / Insert, F12 switches menu language). Includes God Mode / Anti-Hazard rescue bounce (F1), +25 Music Fragments (F2), Unlimited Fragments >= 200 & Combo freeze (F3), Unlimited Jump & Air Dash (F4), 1.5x/2x/3x Move Speed cycle (F5), Items & Secrets ESP with FakeBloc alpha fade & bottom-left room pill (F6), Collect Room Fragments (F7), 2D Free Fly / No-Clip (F8), Warp to Next Zone (F9), and 0.5x Slow-Motion (F10). Coexists cleanly with Symphonia-Vietnamese-v1 via shared Symphonia_core_manifest.txt in any install or uninstall order.",
+        "description_vi": "Trainer BepInEx 5 (v5.4.23.3) HarmonyX chạy ngay trong game cho Symphonia (bản GOG V1.0, gameId 2069516170, buildId 54533854502806685, Unity 2019.1.8 Mono x64). Nạp qua winhttp.dll + BepInEx\\plugins\\SymphoniaTrainer.dll, không chỉnh sửa Symphonia.exe, UnityPlayer.dll hay Assembly-CSharp.dll, đi kèm menu IMGUI song ngữ Anh/Việt kéo thả ở góc trên bên phải (nhấn F11 / Insert để ẩn/hiện, F12 đổi ngôn ngữ menu). Hỗ trợ Bất tử / Chống bẫy đẩy bật lên (F1), Cộng +25 Mảnh Nhạc (F2), Mảnh Nhạc (>= 200) & Combo vô hạn (F3), Nhảy & Lướt trên không vô hạn (F4), Tốc độ di chuyển 2.0x/3.0x/1.5x (F5), ESP hiện Mảnh Nhạc, Điểm Lưu, Cổng & làm mờ tường ẩn FakeBloc kèm thanh trạng thái góc dưới trái (F6), Gom mọi Mảnh Nhạc trong phòng (F7), Bay tự do No-Clip 2D (F8), Dịch chuyển khu vực tiếp theo (F9) và Làm chậm 0.5x (F10). Dùng chung lõi BepInEx qua Symphonia_core_manifest.txt với gói Symphonia-Vietnamese-v1 theo mọi thứ tự.",
+        "features": [
+          "God Mode / Anti-Hazard (F1): blocks Killzone.DeathPlayer & PlayerCharacter.Dead with upward hazard rescue bounce",
+          "Add +25 Music Fragments (F2): adds +25 to CollectibleCombo.m_globalCounter (cap 9999) and refreshes timer",
+          "Unlimited Fragments & Combo (F3): enforces m_globalCounter >= 200 and freezes combo expiration timer",
+          "Unlimited Jump & Air Dash (F4): continuous mid-air jumps (m_hasJump / Jump(false)) & clears m_HasDashed cooldown",
+          "Move Speed Multiplier (F5): cycles 2.0x -> 3.0x -> 1.5x -> 1.0x OFF across PlayerSettings ground/air speeds",
+          "Items & Secrets ESP (F6): highlights Collectibles, FakeBloc secrets (fades hidden walls to alpha 0.25), CheckPoints & Teleporters + room pill",
+          "Collect Room Fragments (F7): collects all uncollected Collectible items in the active room",
+          "Free Fly / No-Clip Mode (F8): free 2D flight through walls/hazards via WASD / Arrow keys / controller stick",
+          "Warp to Next Zone (F9): cycles across the 4 TeleporterSettings destinations with m_fadeEffect null-guard",
+          "Slow-Motion 0.5x (F10): toggles Time.timeScale = 0.5f during active gameplay while respecting pause",
+          "In-Game Panel (F11 / Insert) & EN/VI Menu Switch (F12)"
+        ],
+        "features_vi": [
+          "Bất tử / Chống bẫy (F1): chặn Killzone.DeathPlayer & PlayerCharacter.Dead kèm bật nhảy cứu khi chạm bẫy",
+          "Cộng +25 Mảnh Nhạc (F2): cộng +25 vào CollectibleCombo.m_globalCounter (tối đa 9999) và làm mới combo",
+          "Mảnh Nhạc & Combo vô hạn (F3): giữ tổng mảnh >= 200 và đóng băng bộ đếm hết hạn combo",
+          "Nhảy & Lướt trên không vô hạn (F4): nhảy liên tiếp trên không và xóa hồi chiêu m_HasDashed",
+          "Tăng Tốc Độ Di Chuyển (F5): xoay vòng 2.0x -> 3.0x -> 1.5x -> 1.0x Tắt trên thông số PlayerSettings",
+          "Hiện Vật Phẩm & Bí Mật ESP (F6): đánh dấu Mảnh Nhạc, tường ẩn FakeBloc (làm mờ alpha 0.25), Điểm Lưu, Cổng + thanh trạng thái",
+          "Gom Mảnh Trong Phòng (F7): thu thập toàn bộ Mảnh Nhạc chưa nhặt trong phòng hiện tại",
+          "Bay Tự Do No-Clip (F8): bay tự do 2D xuyên tường theo WASD / Phím mũi tên / cần analog",
+          "Dịch Chuyển Khu Vực (F9): luân chuyển 4 cổng TeleporterSettings (an toàn khi m_fadeEffect chưa khởi tạo)",
+          "Làm Chậm 0.5x (F10): bật/tắt Time.timeScale = 0.5f khi đang chơi mà không phá Pause",
+          "Menu trong game (F11 / Insert) & Đổi ngôn ngữ EN/VI (F12)"
+        ],
+        "hotkeys": [
+          {
+            "key": "F1",
+            "effect": "God Mode / Anti-Hazard (toggle): blocks Killzone.DeathPlayer & PlayerCharacter.Dead. A/B verified live: dead=(False->False), blocked=(0->1) ON vs dead=(False->True) OFF.",
+            "effect_vi": "Bất tử / Chống bẫy (bật/tắt): chặn Killzone.DeathPlayer & PlayerCharacter.Dead. Kiểm chứng A/B trực tiếp: bật giữ dead=(False->False), blocked=(0->1); tắt thành dead=(False->True)."
+          },
+          {
+            "key": "F2",
+            "effect": "Add +25 Music Fragments (press). Verified live in Room 1-1: frags 0 -> 25.",
+            "effect_vi": "Cộng +25 Mảnh Nhạc (bấm). Đã kiểm chứng trực tiếp tại Room 1-1: mảnh tăng 0 -> 25."
+          },
+          {
+            "key": "F3",
+            "effect": "Unlimited Fragments & Combo Lock (toggle): maintains frags >= 200 and freezes combo timer. Verified live: unlim=True, frags=200.",
+            "effect_vi": "Mảnh Nhạc & Combo vô hạn (bật/tắt): giữ tổng mảnh >= 200 và đóng băng đồng hồ combo. Kiểm chứng trực tiếp: frags=200."
+          },
+          {
+            "key": "F4",
+            "effect": "Unlimited Jump & Air Dash (toggle). Verified mid-air in Room 1-1 (grounded=False): dashed=False, vy=7.00, jr=0->1.",
+            "effect_vi": "Nhảy & Lướt vô hạn (bật/tắt). Đã kiểm chứng khi đang lơ lửng tại Room 1-1 (grounded=False): dashed=False, vy=7.00, jr=0->1."
+          },
+          {
+            "key": "F5",
+            "effect": "Move Speed Multiplier (cycle 2.0x -> 3.0x -> 1.5x -> OFF). Verified live: 5.0 -> 10.0 -> 15.0 -> 7.5 -> 5.0 -> 10.0.",
+            "effect_vi": "Tăng Tốc Độ Di Chuyển (xoay vòng 2.0x -> 3.0x -> 1.5x -> Tắt). Đã kiểm chứng: 5.0 -> 10.0 -> 15.0 -> 7.5 -> 5.0 -> 10.0."
+          },
+          {
+            "key": "F6",
+            "effect": "Items & Secrets ESP (toggle): live markers in Room 1-1 (esp=15) & Room 2-7 (esp=43), FakeBloc alpha 0.25 & bottom-left pill hidden over menus.",
+            "effect_vi": "Hiện Vật Phẩm & Bí Mật ESP (bật/tắt): đánh dấu ở Room 1-1 (esp=15) & Room 2-7 (esp=43), làm mờ FakeBloc (0.25) & tự ẩn khi mở menu."
+          },
+          {
+            "key": "F7",
+            "effect": "Collect Room Fragments (press). Verified live in Room 1-1: F7_COLLECTED=6, frags 200 -> 206.",
+            "effect_vi": "Gom Mảnh Trong Phòng (bấm). Đã kiểm chứng tại Room 1-1: gom 6 mảnh (F7_COLLECTED=6, 200 -> 206)."
+          },
+          {
+            "key": "F8",
+            "effect": "Free Fly / No-Clip (toggle): verified fly=True and CharacterController2D.Teleport ((-232.5, 0.6) -> (-229.5, 2.6)).",
+            "effect_vi": "Bay Tự Do / Xuyên Tường (bật/tắt): đã kiểm chứng fly=True và CharacterController2D.Teleport ((-232.5, 0.6) -> (-229.5, 2.6))."
+          },
+          {
+            "key": "F9",
+            "effect": "Warp to Next Zone (press). Verified live: F9_WARP=True transitioning Room 1-1 -> Room 2-7 pos=(418.0, 116.6).",
+            "effect_vi": "Dịch Chuyển Khu Vực Tiếp Theo (bấm). Đã kiểm chứng trực tiếp: F9_WARP=True chuyển từ Room 1-1 sang Room 2-7."
+          },
+          {
+            "key": "F10",
+            "effect": "Slow-Motion 0.5x (toggle). Verified live: Time.timeScale toggled 1.00 -> 0.50 -> 1.00.",
+            "effect_vi": "Làm Chậm 0.5x (bật/tắt). Đã kiểm chứng trực tiếp: Time.timeScale đổi 1.00 -> 0.50 -> 1.00."
+          },
+          {
+            "key": "F11 / Insert",
+            "effect": "Hide / Show the top-right draggable trainer overlay panel.",
+            "effect_vi": "Ẩn / Hiện bảng điều khiển trainer kéo thả ở góc phải trên."
+          },
+          {
+            "key": "F12",
+            "effect": "Switch trainer menu language between English and Tiếng Việt (saved in drake.symphonia.trainer.cfg).",
+            "effect_vi": "Chuyển đổi ngôn ngữ menu trainer giữa Tiếng Anh và Tiếng Việt (lưu trong drake.symphonia.trainer.cfg)."
+          }
+        ],
+        "store": "GOG",
+        "gameBuild": "GOG V1.0 (gameId 2069516170, buildId 54533854502806685, Unity 2019.1.8 Mono x64), Symphonia.exe SHA-256 2DEC7E7C...46DD5, UnityPlayer.dll 75BDAB7C...F3A603, Assembly-CSharp.dll ED428974...CC21ED, BepInEx 5.4.23.3",
+        "gameBuild_vi": "Bản GOG V1.0 (gameId 2069516170, buildId 54533854502806685, Unity 2019.1.8 Mono x64), Symphonia.exe SHA-256 2DEC7E7C...46DD5, UnityPlayer.dll 75BDAB7C...F3A603, Assembly-CSharp.dll ED428974...CC21ED, BepInEx 5.4.23.3",
+        "tested": "Verified live in GOG V1.0 windowed (1280x720) alongside Symphonia-Vietnamese-v1 across Main Menu, Settings, Controls, Credits, Pause Menu, Collectible Screen, and Room 1-1 / Room 2-7 gameplay (PrintWindow captures + SYMPHONIA_SELFTEST_LOG): F1 God Mode A/B (PlayerCharacter.Dead blocked dead=(False->False), blocked=(0->1) ON vs dead=(False->True) OFF), F2 (+25 frags 0->25), F3 (unlim=True, frags=200), F4 mid-air (grounded=False, dashed=False, vy=7.00, jr=0->1), F5 speed cycle (5.0->10.0->15.0->7.5->5.0->10.0), F6 ESP (15 in Room 1-1, 43 in Room 2-7, FakeBloc alpha 0.25, bottom-left pill suppressed over menus), F7 (6 collected, 200->206), F8 FreeFly (fly=True, teleport (-232.5,0.6)->(-229.5,2.6)), F9 Warp (Room 1-1->Room 2-7 pos=(418.0,116.6)), F10 Slow-Motion (1.00->0.50->1.00), F11 hide/show, F12 EN/VI switch, and quiet non-selftest launch (0 stray files). Hotkey actions during automation used opt-in SYMPHONIA_SELFTEST_CMD because the host desktop is locked against Win32 SendInput. Untested live: stepping into every Killzone collider individually (F1 checked via PlayerCharacter.Dead & Killzone.DeathPlayer inspection), physical WASD holds in FreeFly on the locked desktop (checked via Teleport & PrefixPlayerFixedUpdate inspection), PlaceIndication zone banner screenshots (hooked cleanly in code), and non-GOG builds (refused by SHA-256 check). Coexistence install/uninstall verified in both orders with 0 leftover files and exact vanilla hashes.",
+        "tested_vi": "Đã kiểm chứng chạy thật trên bản GOG V1.0 chế độ cửa sổ (1280x720) cùng Symphonia-Vietnamese-v1 qua Menu Chính, Cài Đặt, Điều Khiển, Ghi Công, Tạm Dừng, Màn Mảnh Nhạc và gameplay Room 1-1 / Room 2-7 (ảnh chụp PrintWindow + SYMPHONIA_SELFTEST_LOG): F1 Bất tử A/B (bật chặn PlayerCharacter.Dead dead=(False->False), blocked=(0->1); tắt thành dead=(False->True)), F2 (+25 mảnh 0->25), F3 (frags=200), F4 nhảy/lướt trên không (grounded=False, dashed=False, vy=7.00, jr=0->1), F5 xoay tốc độ (5.0->10.0->15.0->7.5->5.0->10.0), F6 ESP (15 mốc tại Room 1-1, 43 tại Room 2-7, mờ FakeBloc 0.25, tự ẩn trên menu), F7 (gom 6 mảnh 200->206), F8 FreeFly (fly=True, dịch chuyển (-232.5,0.6)->(-229.5,2.6)), F9 Warp (Room 1-1->Room 2-7), F10 Làm chậm (1.00->0.50->1.00), F11 ẩn/hiện, F12 đổi EN/VI, và lần chạy thường không bật selftest (0 file lạ). Thao tác phím khi tự động hóa dùng biến thử nghiệm SYMPHONIA_SELFTEST_CMD do máy test bị khóa desktop chặn SendInput. Chưa kiểm chứng trực tiếp: chạm từng collider Killzone cụ thể ở các phòng sau (F1 đã kiểm qua hook & mã Killzone.DeathPlayer), giữ phím WASD thật khi FreeFly trên máy khóa desktop, ảnh chụp riêng biểu ngữ PlaceIndication (đã hook trong mã) và bản không phải GOG (bị từ chối bởi kiểm tra SHA-256). Đã thử cài/gỡ chung với gói Việt hóa theo cả hai thứ tự (0 file thừa, giữ nguyên mã băm gốc).",
+        "warnings": [
+          "Offline single-player GOG V1.0 only; builds with differing Symphonia.exe / Assembly-CSharp.dll SHA-256 hashes are refused.",
+          "Back up HKCU\\Software\\DefaultCompany\\Symphonia before testing if you want to preserve clean preferences or save data.",
+          "winhttp.dll / BepInEx 5 loader files may trigger false positives on strict heuristic antivirus scanners."
+        ],
+        "warnings_vi": [
+          "Chỉ hỗ trợ bản GOG V1.0 chơi đơn offline; các bản khác mã băm Symphonia.exe / Assembly-CSharp.dll sẽ bị từ chối.",
+          "Hãy sao lưu nhánh registry HKCU\\Software\\DefaultCompany\\Symphonia trước khi thử nếu muốn giữ save/tùy chọn sạch.",
+          "Một số trình diệt virus có thể báo nhầm file nạp winhttp.dll / BepInEx 5."
+        ],
+        "install": [
+          "Close Symphonia, download and extract Symphonia-Trainer-v1.zip anywhere on your PC.",
+          "Double-click Install.bat (auto-detects GOG Registry 2069516170 and common game folders, or drag your game folder onto Install.bat).",
+          "Launch Symphonia.exe or start via GOG Galaxy. Press F11 / Insert to toggle the menu and F12 for EN/VI."
+        ],
+        "install_vi": [
+          "Đóng Symphonia, tải và giải nén Symphonia-Trainer-v1.zip vào bất kỳ thư mục nào.",
+          "Bấm đúp Install.bat (tự nhận diện bản GOG qua Registry 2069516170 và ổ đĩa, hoặc kéo thả thư mục game vào cửa sổ).",
+          "Mở Symphonia.exe hoặc qua GOG Galaxy. Bấm F11 / Insert để ẩn/hiện menu và F12 đổi EN/VI."
+        ],
+        "uninstall": "Close the game and run Uninstall.bat. Removes SymphoniaTrainer.dll and drake.symphonia.trainer.cfg cleanly, and removes the shared BepInEx core only if no other BepInEx plugin remains.",
+        "uninstall_vi": "Đóng game rồi chạy Uninstall.bat. Xóa sạch SymphoniaTrainer.dll và drake.symphonia.trainer.cfg, và chỉ gỡ lõi BepInEx dùng chung khi không còn plugin nào khác.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Symphonia-Vietnamese-v1.zip",
+          "summary": "BepInEx 5 Vietnamese language pack (SymphoniaVietnamese.dll + SymphoniaVI\\{vi.tsv, UI_ControlsVI_XBox.png}, zero original game files modified). Translates all 52 LocalizationData keys, 5 PlaceIndicationData zone banners, 5 CollectibleCounterScreen noble ranks, and On/Off toggles, adding Tiếng Việt as the 3rd language (slot 2) in Settings -> Language (auto-selected on first run; protected against WaitForLocalisationInit fallback). Swaps BASKVILL (missing 18 Vietnamese diacritics) at runtime for dynamic OS serif Palatino Linotype, scales top banners & widens highlight dots cleanly, and displays UI_ControlsVI_XBox.png (1920x1080 RGBA) without index errors. Uninstall.bat resets PlayerPrefs Language >= 2 back to English (0). Title logo artwork, scrolling UI_CreditNames sheet, and personal names stay original; machine-assisted translation.",
+          "summary_vi": "Gói Việt hóa dùng plugin BepInEx 5 (SymphoniaVietnamese.dll + SymphoniaVI\\{vi.tsv, UI_ControlsVI_XBox.png}, không sửa file gốc nào của game). Dịch đủ 52 khóa LocalizationData, 5 tên khu vực PlaceIndicationData, 5 cấp danh hiệu CollectibleCounterScreen và nhãn Bật/Tắt, thêm Tiếng Việt làm ngôn ngữ thứ 3 (ô 2) trong Cài đặt -> Ngôn ngữ (tự bật lần đầu và chặn WaitForLocalisationInit tự chuyển ngược về tiếng Pháp). Thay font BASKVILL (thiếu 18 dấu tiếng Việt) khi chạy bằng font serif hệ thống Palatino Linotype, cân chỉnh chiều rộng khung chọn & thu gọn banner tránh cắt chữ, đồng thời gắn sơ đồ điều khiển UI_ControlsVI_XBox.png (1920x1080). Uninstall.bat tự đặt lại PlayerPrefs Language >= 2 về Tiếng Anh (0). Logo ảnh gốc, bảng tên UI_CreditNames vẽ sẵn và tên riêng thành viên giữ nguyên; bản dịch có hỗ trợ máy."
         }
       }
     ]/* FALLBACK-DATA-END */;
