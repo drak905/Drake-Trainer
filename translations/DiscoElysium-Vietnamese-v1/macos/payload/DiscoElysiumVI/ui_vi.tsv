@@ -1,0 +1,855 @@
+# Disco Elysium macOS Vietnamese UI Dictionary (auto-verified against live GeneralLockitEnglish)
+Abilities/ABILITY_ADJUST_TITLE	Adjust abilities	Điều chỉnh chỉ số
+Abilities/ABILITY_GRADE_1	Terrible	Quá kém
+Abilities/ABILITY_GRADE_2	Weak	Yếu
+Abilities/ABILITY_GRADE_3	Average	Trung bình
+Abilities/ABILITY_GRADE_4	Good	Khá
+Abilities/ABILITY_GRADE_5	Great	Xuất sắc
+Abilities/ABILITY_GRADE_6	Genius	Thiên tài
+Abilities/ABILITY_NAME_FYS	Physique	Thể chất
+Abilities/ABILITY_NAME_INT	Intellect	Trí tuệ
+Abilities/ABILITY_NAME_MOT	Motorics	Vận động
+Abilities/ABILITY_NAME_PSY	Psyche	Tâm lý
+Abilities/ABILITY_SHORT_FYS	Fys	TC
+Abilities/ABILITY_SHORT_INT	Int	TT
+Abilities/ABILITY_SHORT_MOT	Mot	VĐ
+Abilities/ABILITY_SHORT_PSY	Psy	TL
+Abilities/ABILIY_DESC_FYS	Your musculature, how strong you are.	Cơ bắp và sức mạnh thể chất của bạn.
+Abilities/ABILIY_DESC_INT	Raw brain power, how smart you are.	Sức mạnh trí óc thuần túy và độ thông minh của bạn.
+Abilities/ABILIY_DESC_MOT	Your senses, how agile you are.	Giác quan và sự nhanh nhẹn của bạn.
+Abilities/ABILIY_DESC_PSY	Sensitivity, how emotionally intelligent you are.	Độ nhạy cảm và trí tuệ cảm xúc của bạn.
+Buttons/ABILITY_BUTTON_RANDOM_TEXT	Random	Ngẫu nhiên
+Buttons/ABILITY_BUTTON_REVERT_TEXT	Revert	Hoàn tác
+Buttons/ARCHETYPE_BUTTON_CONFIRM_TEXT	Confirm	Xác nhận
+Buttons/ARCHETYPE_BUTTON_CONTINUE_TEXT	Continue	Tiếp tục
+Buttons/BUTTON_BACK_TEXT	Back	Quay lại
+Buttons/BUTTON_NEXT_TEXT	Next	Tiếp theo
+Buttons/CHARSHEET_BUTTON_ACCEPT_TEXT	Accept	Chấp nhận
+Buttons/CHARSHEET_BUTTON_BEGIN_TEXT	Confirm	Xác nhận
+Buttons/CHARSHEET_BUTTON_LEVEL_UP_TEXT	Level Up	Tăng cấp
+Buttons/CHARSHEET_BUTTON_RESET_ALL_TEXT	Reset all	Đặt lại tất cả
+Buttons/CHARSHEET_BUTTON_REVERT_TEXT	Revert	Hoàn tác
+Buttons/CHARSHEET_BUTTON_ROLL_TEXT	Roll	Tung xúc xắc
+Buttons/CHARSHEET_BUTTON_SIGNATURE_TEXT	Set\nsignature	Chọn\nsở trường
+Buttons/CONFIRMATION_BUTTON_CANCEL_TEXT	Cancel	Hủy
+Buttons/CONFIRMATION_BUTTON_CONFIRM_TEXT	Confirm	Xác nhận
+Buttons/CONTAINER_TAKE_ALL_TEXT	TAKE\nALL	LẤY\nTẤT CẢ
+Buttons/DIALOGUE_BUTTON_CONTINUE_END_CONVERSATION_TEXT	End	Kết thúc
+Buttons/DIALOGUE_BUTTON_CONTINUE_LEDGER_DREAM_TEXT	Begin	Bắt đầu
+Buttons/DIALOGUE_BUTTON_CONTINUE_TUTORIAL_TEXT	Begin	Bắt đầu
+Buttons/INVENTORY_BUTTON_INTERACT_READ_TEXT	READ ¶	ĐỌC ¶
+Buttons/INVENTORY_EQUIPMENT_HEADER_TEXT	Equipped	Đang mặc
+Buttons/JOURNAL_MAP_CHURCH_TEXT	CHURCH	NHÀ THỜ
+Buttons/JOURNAL_MAP_FISHERMAN_TEXT	FISHERMAN SHACKS	LÀNG CHÀI
+Buttons/JOURNAL_MAP_LABEL_TEXT	MARTINAISE DISTRICT in JAMROCK QUARTER of REVACHOL SPECIAL ADMINISTRATION REGION	QUẬN MARTINAISE thuộc KHU JAMROCK — ĐẶC KHU HÀNH CHÍNH REVACHOL
+Buttons/JOURNAL_MAP_WATERFRONT_TEXT	MARTINAISE WATERFRONT	BẾN CẢNG MARTINAISE
+Buttons/LOAD_SCREEN_PANEL_SAVING_TEXT	Saving	Đang lưu
+Buttons/LOAD_SCREEN_PANEL_TEXT	Loading	Đang tải
+Buttons/PAWNSHOP_BUTTON_CLOSE_TEXT	Close ▼?	Đóng ▼?
+Buttons/SAVELOAD_BUTTON_DELETE_TEXT	Delete selected	Xóa mục đã chọn
+Buttons/SAVELOAD_BUTTON_LOAD_TEXT	Load	Tải
+Buttons/SAVELOAD_BUTTON_SAVE_TEXT	Save	Lưu
+Buttons/SETTINGS_BUTTON_CONTROLS_TEXT	Controls	Điều khiển
+Buttons/SETTINGS_BUTTON_RESET_SETTINGS_TEXT	Reset settings	Đặt lại cài đặt
+Buttons/SETTINGS_BUTTON_RESET_TUTORIAL_TEXT	Reset tutorials	Đặt lại hướng dẫn
+Buttons/SETTINGS_BUTTON_SETTINGS_TEXT	Settings	Cài đặt
+Buttons/THC_BUTTON_A-Z_TEXT	A-Z	A-Z
+Buttons/THC_BUTTON_CANCEL_TEXT	Stop	Dừng
+Buttons/THC_BUTTON_DATE_TEXT	Date	Ngày
+Buttons/THC_BUTTON_FORGET_TEXT	Forget	Quên đi
+Buttons/THC_BUTTON_INTERNALIZE_TEXT	Internalize	Thấm nhuần
+Buttons/THC_BUTTON_PROBLEM_TEXT	Problem	Vấn đề
+Buttons/THC_BUTTON_SOLUTION_TEXT	Solution	Giải pháp
+Buttons/THC_BUTTON_STATUS_TEXT	Status	Trạng thái
+Buttons/THC_BUTTON_UNLOCK_TEXT	Unlock	Mở khóa
+Buttons/THC_SPLASH_BUTTON_ACCEPT_TEXT	ACCEPT	CHẤP NHẬN
+ANNOTATION_ENDURANCE_HEALED	+{0} Endurance healed	+{0} Sinh lực hồi phục
+ANNOTATION_GAINED_XP	Gained experience: +{0}	Nhận kinh nghiệm: +{0}
+ANNOTATION_ITEM_GAINED	Item gained	Nhận vật phẩm
+ANNOTATION_ITEM_LOST	Item lost	Mất vật phẩm
+ANNOTATION_LEVEL_UP	Level up!	Lên cấp!
+SETTINGS_TWITCH_INTEGRATION	Twitch Integration	Tích hợp Twitch
+ANNOTATION_MONEY_LOST	Money lost	Mất tiền
+ANNOTATION_NEW_TASK	New task	Nhiệm vụ mới
+ANNOTATION_SECRET_TASK_COMPLETE	Secret task complete	Hoàn thành nhiệm vụ ẩn
+ANNOTATION_SLEPT_HOURS	Slept for {0} hours	Đã ngủ {0} tiếng
+ANNOTATION_SUBSTANCE_USED	Substance used	Đã dùng chất kích thích
+ANNOTATION_TASK_COMPLETE	Task complete	Hoàn thành nhiệm vụ
+ANNOTATION_THOUGHT_GAINED	Thought gained	Nhận suy nghĩ mới
+ANNOTATION_VOLITION_REGAINED	+{0} Volition regained	+{0} Tinh thần hồi phục
+ANNOTATION_XP_GAINED_PREFIX	+{0} XP	+{0} XP
+ANNOTATION_XP_GAINED_SUFFIX	gained experience.	kinh nghiệm nhận được.
+BASE_ABILITY_LABEL	Base ability	Chỉ số gốc
+CHARACTER_DETAILS_UNKNOWN	Details yet to be sorted out	Thông tin chi tiết chưa được làm rõ
+CHARACTER_NAME_UNKNOWN	Name Unknown	Chưa rõ tên
+CHARSHEET_CHARACTER_VIEW_TITLE	Character sheet	Hồ sơ nhân vật
+CHARSHEET_CREATION_ABILITIES_TITLE	Ability distribution	Phân bổ chỉ số
+CHARSHEET_CREATION_SKILLS_TITLE	Signature skills	Kỹ năng sở trường
+CHARSHEET_INFO_TAB	Info	Thông tin
+CHARSHEET_OVERVIEW_TAB	Overview	Tổng quan
+CHARSHEET_OVERVIEW_TOTAL	Total	Tổng
+CHARSHEET_PANEL_TITLE	Character sheet	Hồ sơ nhân vật
+CHARSHEET_REVERT_LEVEL_UP_TOOLTIP_DESCRIPTION	Click to revert all spent skill points	Nhấp để hoàn tác toàn bộ điểm kỹ năng vừa cộng
+CHARSHEET_REVERT_LEVEL_UP_TOOLTIP_TITLE	Revert	Hoàn tác
+CHARSHEET_ROLLED_THIS_EXPLANATION	I rolled this.	Tôi đã tự phân bổ chỉ số này.
+CHARSHEET_SET_SIGNATURE_DESC	Click to mark selected skill as signature.	Nhấp để chọn kỹ năng này làm kỹ năng sở trường.
+CHARSHEET_SET_SIGNATURE_TITLE	Set Signature Skill	Chọn Kỹ năng Sở trường
+CHARSHEET_SET_SIGNATURE_TUTORIAL	Select your Signature Skill.\n\nThe skill you select will gain a +1 bonus.\n\nAdditionally, the learning cap for every skill of the same type will be raised by +1.	Chọn Kỹ năng Sở trường của bạn.\n\nKỹ năng bạn chọn sẽ được cộng thưởng +1.\n\nNgoài ra, giới hạn học tập của mọi kỹ năng cùng nhóm cũng được tăng thêm +1.
+CHARSHEET_TOOLTIP_LEVEL_UP_DESC_MAX_SEGM	Max skill segments reached	Đã đạt số bậc kỹ năng tối đa
+CHARSHEET_TOOLTIP_LEVEL_UP_DESC_NO_POINTS	You do not have enough skill points available	Bạn không đủ điểm kỹ năng
+CHARSHEET_TOOLTIP_LEVEL_UP_DESC_SKILL_AVAIL	Skill is available	Kỹ năng sẵn sàng nâng cấp
+CHARSHEET_TOOLTIP_LEVEL_UP_DESC_SKILL_CAP	Skill cap reached	Đã chạm trần giới hạn kỹ năng
+CHARSHEET_TOOLTIP_LEVEL_UP_TITLE_REQ	Level Up Requirement	Điều kiện Nâng cấp
+CHARSHEET_TOOLTIP_REVERT_ABILITIES_TITLE	Clear abilities	Xóa chỉ số
+CHECK_NODE_INVISIBLE	Invisible	Ẩn
+CHECK_NODE_LOCKED	Locked	Đã khóa
+CHECK_RESULT_FAILURE	Failure	Thất bại
+CHECK_RESULT_SUCCESS	Success	Thành công
+CONFIRMATION_TIMER_TEXT	{0} within {1} seconds	{0} trong {1} giây
+CONTAINER_CLOSE_TEXT	CLOSE	ĐÓNG
+COST_OPTION_ENTRY	Money lost: {0}	Mất tiền: {0}
+COST_OPTION_ENTRY_COST	Cost	Chi phí
+COST_OPTION_ENTRY_LOCKED	Locked	Đã khóa
+COST_OPTION_ENTRY_PAID	Paid	Đã trả
+DETECTIVE_NAME_FULLNAME	Harrier Du Bois	Harrier Du Bois
+DETECTIVE_NAME_HARRY	Harry	Harry
+DETECTIVE_NAME_HARRY_INITIALS	HARRY D. B.	HARRY D. B.
+DETECTIVE_NAME_INITIALS	H. D. B.	H. D. B.
+DETECTIVE_NAME_RAPHAEL	Raphaël Ambrosius Costeau	Raphaël Ambrosius Costeau
+DETECTIVE_NAME_TEQUILA	Tequila Sunset	Tequila Sunset
+DISCO_ELYSIUM_TITLE	Disco Elysium	Disco Elysium
+DISPLAY_BASE_FOR_ABILITY	Base	Gốc
+DISPLAY_LABLE_ITEM	Bonus from items	Cộng từ trang bị
+DISPLAY_LABLE_THOUGHTS	Bonus from thoughts	Cộng từ suy nghĩ
+EFFECT_ALL_WHITE_CHECKS_UNLOCKED	All White Checks unlocked	Đã mở khóa mọi Kiểm tra Trắng
+EFFECT_ALL_WHITE_CHECKS_UNLOCKED_FORMAT	All {0} White Checks unlocked	Đã mở khóa toàn bộ {0} Kiểm tra Trắng
+EFFECT_COMMUNISM_XP_BONUS	Left-wing dialogue options give +4 XP	Các lựa chọn đối thoại cánh tả thưởng +4 XP
+EFFECT_DRUGS_ARE_BAD_MKAY	BUGGED: No positive effects from drugs, no negative effects from alcohol	LỖI: Không có tác dụng lợi từ chất kích thích, không có tác hại từ rượu
+EFFECT_FEMALE_WORD	men	đàn ông
+EFFECT_FIND_BETTER_ITEMS	Find better loot in locked containers	Tìm được đồ giá trị hơn trong hòm khóa
+EFFECT_MALE_WORD	woman	phụ nữ
+EFFECT_MAX_LEARNING_CAP_ALL_RAISED	All {0} learning caps raised by {1}	Mọi giới hạn học của {0} tăng thêm {1}
+EFFECT_MAX_LEARNING_CAP_ALL_SET	All {0} learning caps set to {1}	Mọi giới hạn học của {0} đặt thành {1}
+EFFECT_MAX_LEARNING_CAP_FOR_RAISED	Learning cap for {0} raised to {1}	Giới hạn học của {0} tăng lên {1}
+EFFECT_MAX_LEARNING_CAP_RAISED	All learning caps raised to {1}	Tất cả giới hạn học tăng lên {1}
+EFFECT_MODIFIER_SUSPICIOUS	Suspicious modifier	Hệ số đáng ngờ
+EFFECT_MODIFY_CAMERA_MAX_ZOOM_LIMIT	+{0}% zoom out distance	+{0}% tầm thu phóng camera ra xa
+EFFECT_MOUTH_SLOT	Permanently inserts magical chewing tobacco into your mouth	Ngậm vĩnh viễn thuốc lá nhai ma thuật trong miệng
+EFFECT_PASSIVES_SUCCEED	Succeed all {0} passives	Thành công mọi kiểm tra thụ động {0}
+EFFECT_PASSIVE_TARGET_MODIFIER	{0} difficulty to all {1} passives	Độ khó {0} cho mọi kiểm tra thụ động {1}
+EFFECT_REPUTATION_BONUS	+{0} honour points	+{0} điểm danh dự
+EFFECT_SKILL_BONUS_WHEN_UNARMED	Empty hand slots give {0} {1}{2}	Để trống hai tay cho {0} {1}{2}
+EFFECT_SKILL_BONUS_WITHOUT_SHIRT	{1}{2} {0} if shirt slot empty	{1}{2} {0} khi không mặc áo
+EFFECT_STRANGE_EFFECT	Strange effect	Hiệu ứng kỳ lạ
+EFFECT_TARGET_AGAINST	{1}{2} {0} against {3}	{1}{2} {0} khi đối đầu {3}
+EFFECT_THC_CRIT_RANGE_EXPAND	Critical success and failure thresholds lowered by 1	Ngưỡng thành công và thất bại chí mạng giảm đi 1
+EFFECT_THC_ORB_MONEY	+10 cents for every green orb clicked	+10 xu cho mỗi quả cầu xanh lá nhấp vào
+EFFECT_THC_ORB_XP	+{0} XP for every orb clicked	+{0} XP cho mỗi quả cầu nhấp vào
+EFFECT_THC_RED_CHECKS_FAIL	All Red Checks fail	Tất cả Kiểm tra Đỏ đều thất bại
+EFFECT_TOWARDS_WORD	towards	hướng về
+EFFECT_XP_REWARD	+{0} experience on completion	+{0} kinh nghiệm khi hoàn tất
+F!_SCREEN_HELP_TITLE	HELP	TRỢ GIÚP
+F1_SCREEN_C_KEY	CHARACTER SHEET	HỒ SƠ NHÂN VẬT
+F1_SCREEN_ENTER_KEY	Enter	Enter
+F1_SCREEN_HELP_TITLE	HELP	TRỢ GIÚP
+F1_SCREEN_I_KEY	INVENTORY	TÚI ĐỒ
+F1_SCREEN_J_KEY	JOURNAL	NHẬT KÝ
+F1_SCREEN_MENU_TITLE	MENU	MENU
+F1_SCREEN_NUMERIC_KEYS	QUICK SELECT	CHỌN NHANH
+F1_SCREEN_QUICKLOAD_TITLE	QUICK LOAD	TẢI NHANH
+F1_SCREEN_QUICKSAVE_TITLE	QUICK SAVE	LƯU NHANH
+F1_SCREEN_SKILL_CHECKS_FIRST_BULLET	White skill checks can be rerolled\nExplore options or level up to try again	Kiểm tra Trắng có thể thử lại\nKhám phá thêm hoặc tăng cấp để thử lại
+F1_SCREEN_SKILL_CHECKS_SECOND_BULLET	Red skill checks are permanent	Kiểm tra Đỏ chỉ được thử một lần duy nhất
+F1_SCREEN_SKILL_CHECKS_TITLE	SKILL CHECKS	KIỂM TRA KỸ NĂNG
+F1_SCREEN_SKILL_POINTS_FIRST_BULLET	Use points to upgrade skills or unlock and forget thoughts	Dùng điểm kỹ năng để nâng cấp kỹ năng, mở khóa hoặc quên suy nghĩ
+F1_SCREEN_SKILL_POINTS_TITLE	SKILL POINTS	ĐIỂM KỸ NĂNG
+F1_SCREEN_SPACE_KEY	Pres Space to continue	Nhấn Space để tiếp tục
+F1_SCREEN_TAB_KEY	SHOW INTERACTABLE OBJECTS	HIỆN VẬT THỂ TƯƠNG TÁC
+F1_SCREEN_TASKS_FIRST_BULLET	Gain experience by completing tasks or exploring	Nhận kinh nghiệm bằng cách hoàn thành nhiệm vụ hoặc khám phá
+F1_SCREEN_TASKS_SECOND_BULLET	Levelling up grants you points	Lên cấp sẽ thưởng cho bạn điểm kỹ năng
+F1_SCREEN_TASKS_TITLE	TASKS	NHIỆM VỤ
+F1_SCREEN_THOUGHTS_FIRST_BULLET	Active thoughts alter dialogue options	Suy nghĩ đang kích hoạt sẽ thay đổi lựa chọn đối thoại
+F1_SCREEN_THOUGHTS_SECOND_BULLET	Thought bonuses differ for research and completion	Chỉ số cộng khi đang nghiên cứu khác với khi đã hoàn tất
+F1_SCREEN_THOUGHTS_TITLE	THOUGHTS	SUY NGHĨ
+F1_SCREEN_TIME_FIRST_BULLET	Time passes when picking new dialogue options	Thời gian trôi qua khi chọn câu thoại mới
+F1_SCREEN_TIME_SECOND_BULLET	Read books to pass time quicker	Đọc sách để thời gian trôi nhanh hơn
+F1_SCREEN_TIME_TITLE	TIME	THỜI GIAN
+F1_SCREEN_TOOLS_FIRST_BULLET	Substances can be administered during dialogues	Có thể dùng chất kích thích ngay trong lúc đối thoại
+F1_SCREEN_TOOLS_SECOND_BULLET	Tools are context sensitive – equip them before use	Công cụ tùy ngữ cảnh – hãy trang bị trước khi sử dụng
+F1_SCREEN_TOOLS_TITLE	TOOLS	CÔNG CỤ
+F1_SCREEN_T_KEY	THOUGHT CABINET	TỦ SUY NGHĨ
+HC_CONFIRMATION_DISABLING	Do you wish to end Hardcore Mode?	Bạn có muốn tắt Chế độ Hardcore?
+HC_CONFIRMATION_ENABLING	Do you wish to engage Hardcore Mode?	Bạn có muốn bật Chế độ Hardcore?
+HC_OPTION_TITLE	Hardcore Mode	Chế độ Hardcore
+HC_TOOLTIP_CHARSHEET_DESC	Hardcore Mode engaged.	Đang bật Chế độ Hardcore.
+HC_TOOLTIP_DESC	Hardcore Mode is existentially difficult. Checks are harder and healing items are more expensive. Choose your clothes and thoughts wisely. For your sweat and toil, tasks reward a small amount of extra XP.	Chế độ Hardcore mang tính thử thách khắc nghiệt. Kiểm tra kỹ năng khó hơn và thuốc hồi phục đắt đỏ hơn. Hãy chọn trang phục và suy nghĩ thật khôn ngoan. Bù lại, hoàn thành nhiệm vụ cho thêm một lượng XP nhỏ.
+HC_TOOLTIP_TITLE	Hardcore Mode	Chế độ Hardcore
+HEALTH	Health	Sinh lực
+HUD_CABINET_ABBREVIATION	THC	SUY
+HUD_CHARSHEET_ABBREVIATION	CHR	NV
+HUD_DAY	Day	Ngày
+HUD_DAY_TITLE	Day	Ngày
+HUD_INVENTORY_ABBREVIATION	INV	TÚI
+HUD_JOURNAL_ABBREVIATION	JRN	NK
+INTRO_FURIES_QUOTE	’The furies are at home in the mirror; it is their address. Even the clearest water, if deep enough can drown.” - R. S. Thomas	”Những vị thần báo oán ở ngay trong tấm gương; đó là địa chỉ của họ. Ngay cả dòng nước trong nhất, nếu đủ sâu cũng có thể dìm chết người.” - R. S. Thomas
+INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTIONS_NO	You've got no bullets	Bạn không có viên đạn nào
+INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTION_MANY	You've got {0} bullets	Bạn có {0} viên đạn
+INVENTORY_BULLETS_SLOT_TOOLTIP_DESCRIPTION_ONE	You've got 1 bullet	Bạn có 1 viên đạn
+INVENTORY_BULLETS_SLOT_TOOLTIP_TITLE	Bullets	Đạn
+INVENTORY_CLOTHES_HEADER	Clothes	Trang phục
+INVENTORY_EQUIPMENT_BULLETS	Bullets	Đạn
+INVENTORY_EQUIPMENT_GLASSES	Glasses	Kính
+INVENTORY_EQUIPMENT_GLOVES	Gloves	Găng tay
+INVENTORY_EQUIPMENT_HAT	Hat	Mũ
+INVENTORY_EQUIPMENT_HEADER	Equipped	Đang mặc
+INVENTORY_EQUIPMENT_HELD R	Held R	Tay phải
+INVENTORY_EQUIPMENT_HELD_L	Held L	Tay trái
+INVENTORY_EQUIPMENT_JACKET	Jacket	Áo khoác
+INVENTORY_EQUIPMENT_KEYS	Keys	Chìa khóa
+INVENTORY_EQUIPMENT_NECK	Neck	Cổ
+INVENTORY_EQUIPMENT_PANTS	Pants	Quần
+INVENTORY_EQUIPMENT_SHIRT	Shirt	Áo sơ mi
+INVENTORY_EQUIPMENT_SHOES	Shoes	Giày
+INVENTORY_INTERACT_HEADER	Interact	Tương tác
+INVENTORY_INVENTORY_HEADER	Inventory	Túi đồ
+INVENTORY_ITEMS_BONUSES_HEADER	Bonuses from items	Cộng từ vật phẩm
+INVENTORY_ITEMS_HEADER	Items	Vật phẩm
+INVENTORY_KEYS_TITLE	Keys	Chìa khóa
+INVENTORY_NO_KEYS_DESCRIPTION	You’ve got no keys.	Bạn chưa có chìa khóa nào.
+INVENTORY_PLASTIC_BAG_BOTTLES_MORE	bottles	chai
+INVENTORY_PLASTIC_BAG_BOTTLES_ONE	bottle	chai
+INVENTORY_SHOW_ALL_HEADER	Show all	Hiện tất cả
+INVENTORY_TOOLS_HEADER	Tools	Công cụ
+INVENTORY_TOOLTIP_CLOTHING	Clothing	Trang phục
+INVENTORY_TOOLTIP_INTERACT	Interact	Tương tác
+INVENTORY_TOOLTIP_INTRODUCTION_DESCRIPTION	To equip items drag them to their corresponding slot.\n\nConsumables and some items can be interacted with by selecting them and clicking on either INTERACT or CONSUME button.\n\nHeld slot is used for in-dialogue consumption of alcohol and/or drugs.	Để mặc trang bị, hãy kéo chúng vào ô tương ứng.\n\nVật phẩm tiêu hao và một số đồ vật có thể tương tác bằng cách chọn rồi bấm nút TƯƠNG TÁC hoặc SỬ DỤNG.\n\nÔ cầm tay dùng để uống rượu hoặc dùng chất kích thích trong lúc đối thoại.
+INVENTORY_TOOLTIP_INTRODUCTION_TITLE	Inventory	Túi đồ
+INVENTORY_TOOLTIP_ITEMS	Items	Vật phẩm
+INVENTORY_TOOLTIP_PAWN_ALL	Pawn>	Cầm cố>
+INVENTORY_TOOLTIP_PAWN_FOR	Pawn for	Giá cầm cố
+INVENTORY_TOOLTIP_PRICE	Price	Giá
+INVENTORY_TOOLTIP_TOOLS	Tools	Công cụ
+INVENTORY_TOOLTIP_USES_LEFT	Uses left	Số lần dùng còn lại
+JOURNALS_ACTIVE_TAB	Active	Đang làm
+JOURNALS_CHECKS_TAB	Map	Bản đồ
+JOURNALS_DONE_TAB	Done	Đã xong
+JOURNALS_HEADER	Journal	Nhật ký
+JOURNALS_TASKS_TAB	Tasks	Nhiệm vụ
+JOURNAL_MAP_INCOMPLETE_DESCRIPTION	Acquire a copy of the city map	Hãy tìm mua một bản đồ thành phố
+JOURNAL_MAP_INCOMPLETE_RCM	RCM	RCM
+JOURNAL_MAP_INCOMPLETE_TITLE	Map information incomplete	Dữ liệu bản đồ chưa đầy đủ
+JOURNAL_OFFICER_PROFILE_AGE	18y	18n
+JOURNAL_OFFICER_PROFILE_MISSING_TITLE	OFFICER PROFILE\nINCOMPLETE	HỒ SƠ SĨ QUAN\nCHƯA ĐẦY ĐỦ
+JOURNAL_OFFICER_PROFILE_RCM	RCM	RCM
+JOURNAL_OFFICER_PROFILE_TITLE	Officer profile	Hồ sơ sĩ quan
+JOURNAL_OFFICER_PROFILE_WATERMARK	Locate halogen\nwatermarks	Tìm dấu chìm\nhalogen
+JOURNAL_TASK_CANCELLED	Cancelled	Đã hủy
+JOURNAL_TUTORIAL_TEXT	These are found White Checks.\nThose on white are available to try now!	Đây là các Kiểm tra Trắng đã tìm thấy.\nNhững mục màu trắng có thể thử lại ngay bây giờ!
+KIM_BYE_BARK	"Bye."	"Tạm biệt."
+KIM_GOODMORNING_BARK	"Good morning."	"Chào buổi sáng."
+KIM_GOODNIGHT_BARK	"See you in the morning."	"Hẹn gặp anh vào sáng mai."
+KIM_NEVERMIND_BARK	"Nevermind."	"Không có gì đâu."
+LOAD_SAVE_DAY_NAME	Day	Ngày
+MAIN_MENU_CONTINUE	Continue	Tiếp tục
+MAIN_MENU_LOAD	Load Game	Tải Game
+MAIN_MENU_NEW_GAME	New Game	Chơi Mới
+MAIN_MENU_OPTIONS	Options	Tùy chọn
+MAIN_MENU_QUIT_TO_DESKTOP	Quit	Thoát Game
+MAIN_MENU_QUIT_TO_MENU	Main Menu	Menu Chính
+MAIN_MENU_SAVE	Save Game	Lưu Game
+MODIFIABLE_LABEL_DAMAGE	Damage	Sát thương
+MORALE	Morale	Tinh thần
+NEWSPAPER_DEFAULT_OPENER	The Revachol Citizens Militia has lost another officer in its ongoing battle against lawlessness in Martinaise. The officer was reportedly involved in an ongoing investigation into the gruesome lynching of an unknown person behind the Whirling-in-Rags hostel and cafeteria.	Lực lượng Dân quân Công dân Revachol vừa mất thêm một sĩ quan trong cuộc chiến dai dẳng chống lại tình trạng vô luật tại Martinaise. Sĩ quan này được cho là đang điều tra vụ treo cổ man rợ một nạn nhân chưa rõ danh tính phía sau nhà trọ kiêm quán ăn Whirling-in-Rags.
+NEWSPAPER_DEFAULT_TITLE	Officer lost in Martinaise District	Sĩ quan thiệt mạng tại Quận Martinaise
+NEW_GAME_WARNING	If you start a new game, you will loose all your unsaved progress. Are you sure you wish to continue?	Nếu bắt đầu trò chơi mới, bạn sẽ mất toàn bộ tiến trình chưa lưu. Bạn có chắc chắn muốn tiếp tục?
+OFFICER_PROFILE_APOCALYPSE	Apocalypse Cop	Cảnh sát Tận thế
+OFFICER_PROFILE_ART	Art Cop	Cảnh sát Nghệ thuật
+OFFICER_PROFILE_BORING	Boring Cop	Cảnh sát Nhàm chán
+OFFICER_PROFILE_COACH	Coach	Huấn luyện viên
+OFFICER_PROFILE_COMMUNIST	Communist	Cộng sản
+OFFICER_PROFILE_DESTROYER	Destroyer	Kẻ hủy diệt
+OFFICER_PROFILE_DORK	Torque Dork	Mọt Động cơ
+OFFICER_PROFILE_GOODBAD_COP	Good cop/bad cop	Cảnh sát tốt/xấu
+OFFICER_PROFILE_HONOUR	Honour	Danh dự
+OFFICER_PROFILE_KILLED	People killed	Số người bị giết
+OFFICER_PROFILE_LIBERAL	Ultraliberal	Siêu Tự do
+OFFICER_PROFILE_MISSING_TITLE	RANK UNKNOWN	CHƯA RÕ CẤP BẬC
+OFFICER_PROFILE_MORALIST	Moralist	Chủ nghĩa Đạo đức
+OFFICER_PROFILE_NATIONHOOD	Fascist	Phát xít
+OFFICER_PROFILE_SOLVED	Cases solved	Số vụ đã phá
+OFFICER_PROFILE_SORRY	Sorry Cop	Cảnh sát Xin lỗi
+OFFICER_PROFILE_SUPERSTAR	Superstar Cop	Cảnh sát Siêu sao
+OFFICER_PROFILE_TITLE	LIEUTENANT 2X YEFREITOR	TRUNG ÚY YEFREITOR BẬC 2
+OFFICER_PROFILE_YEARS	Years in service	Số năm phục vụ
+PAWNSHOP_CONTAINS_ALTERNATION	Contains	Bao gồm
+PORTRAIT_HARDCORE_TOOLTIP_DESCRIPTION	Hardcore mode is engaged. Good luck.	Chế độ Hardcore đang bật. Chúc may mắn.
+PORTRAIT_HARDCORE_TOOLTIP_TITLE	Hardcore Mode	Chế độ Hardcore
+QUIT_TO_DESKTOP_CONFIRMATION	Do you really want to quit the game?	Bạn có thực sự muốn thoát trò chơi?
+QUIT_TO_MAIN_MENU_CONFIRMATION	Do you really want to go back to main menu?	Bạn có thực sự muốn quay lại menu chính?
+RANK_APPEND_CHARACHTER_CREATION_LABEL	rank	bậc
+RANK_FROM_CHARACHTER_CREATION_LABEL	Rank from character creation	Cấp bậc khi tạo nhân vật
+REAL_CURRENCY	réal	réal
+SAVELOAD_LOAD_TITLE	Load game	Tải game
+SAVELOAD_NEW_SAVE	New save	Bản lưu mới
+SAVELOAD_SAVE_TITLE	Save game	Lưu game
+SETTINGS_ANTI_ALIASING	Anti-aliasing	Khử răng cưa
+SETTINGS_ANTI_ALIASING_2X	2x	2x
+SETTINGS_ANTI_ALIASING_4X	4x	4x
+SETTINGS_ANTI_ALIASING_8X	8x	8x
+SETTINGS_ANTI_ALIASING_OFF	Off	Tắt
+SETTINGS_CAPTURE_MOUSE	Capture mouse	Giữ chuột trong cửa sổ
+SETTINGS_DIALOGUE_VOLUME	Dialogue FX volume	Âm lượng hiệu ứng thoại
+SETTINGS_DISPLAY_MODE	Display mode	Chế độ hiển thị
+SETTINGS_DISPLAY_MODE_FULLSCREEN	Fullscreen	Toàn màn hình
+SETTINGS_DISPLAY_MODE_WINDOWED	Windowed	Cửa sổ
+SETTINGS_DYNAMIC_SHADOWS	Dynamic shadows	Đổ bóng động
+SETTINGS_ENVIRONMENT_FX	Environment FX	Hiệu ứng môi trường
+SETTINGS_ENVIRONMENT_VOLUME	Environment volume	Âm lượng môi trường
+SETTINGS_GAMMA_CORRECTION	Gamma correction	Hiệu chỉnh Gamma
+SETTINGS_LANGUAGE	Language	Ngôn ngữ
+SETTINGS_LANGUAGE_SWITCH	Language Switch	Chuyển ngôn ngữ nhanh
+SETTINGS_LANGUAGE_SWITCH_AND	And	Và
+SETTINGS_LANGUAGE_SWITCH_TOOLTIP	TAP "{0}" OR "{1}" TO SEAMLESSLY SWITCH LANGUAGES IN GAME	BẤM "{0}" HOẶC "{1}" ĐỂ CHUYỂN ĐỔI NGÔN NGỮ NGAY TRONG GAME
+SETTINGS_MASTER_VOLUME	Master volume	Âm lượng tổng
+SETTINGS_MUSIC_VOLUME	Music volume	Âm lượng nhạc nền
+SETTINGS_OPTION_FX_HIGH	High	Cao
+SETTINGS_OPTION_FX_LOW	Low	Thấp
+SETTINGS_OPTION_FX_MEDIUM	Medium	Trung bình
+SETTINGS_OPTION_NO	No	Không
+SETTINGS_OPTION_OFF	Off	Tắt
+SETTINGS_OPTION_ON	On	Bật
+SETTINGS_OPTION_YES	Yes	Có
+SETTINGS_RESOLUTION	Resolution	Độ phân giải
+SETTINGS_SHADER_QUALITY	Shader quality	Chất lượng đổ bóng
+SETTINGS_SHADER_QUALITY_BRILLIANT	Brilliant	Rực rỡ
+SETTINGS_SHADER_QUALITY_MODEST	Modest	Tiết kiệm
+SETTINGS_TEXT_SIZE	Text size	Cỡ chữ
+SETTINGS_TITLE_CONTROLS	Controls	Điều khiển
+SETTINGS_TITLE_SETTINGS	Settings	Cài đặt
+SETTINGS_UI_VOLUME	UI volume	Âm lượng giao diện
+SETTINGS_VOICEOVER	Voiceover	Lồng tiếng
+SETTINGS_VOICEOVER_VOLUME	Voiceover volume	Âm lượng lồng tiếng
+SETTINGS_WEATHER_VOLUME	Weather volume	Âm lượng thời tiết
+SIGNATURE_SKILL_LABEL	Signature Skill	Kỹ năng Sở trường
+SKILL_POINTS_LABEL	Learned skill	Kỹ năng đã học
+TASK_FILLED	Filled	Đã điền
+TASK_FORFEITED	Forfeited	Đã bỏ cuộc
+TASK_RESOLVED	COMPLETED	HOÀN TẤT
+THC_BASIC_SLOT_DESCRIPTION	This is an empty thought slot.	Đây là một ô suy nghĩ trống.
+THC_BASIC_UNLOCKABLE_SLOT_DESCRIPTION	Spend a skill point to unlock a new thought slot.	Dùng 1 điểm kỹ năng để mở khóa ô suy nghĩ mới.
+THC_BASIC_VIEW_TITLE	Thought Cabinet	Tủ Suy nghĩ
+THC_FIXED_BONUS_PREFIX	Bonuses from the thought	Chỉ số cộng từ suy nghĩ
+THC_RESERACH_BONUS_NONE	Temporary research bonus: None	Hiệu ứng nghiên cứu tạm thời: Không
+THC_RESERACH_BONUS_PREFIX	Temporary research bonus	Hiệu ứng nghiên cứu tạm thời
+THC_SPLASH_SCREEN_TITLE	Thought complete	Hoàn tất Suy nghĩ
+THC_THOUGHTS_BONUSES_HEADER	Bonuses from thoughts	Cộng từ suy nghĩ
+THC_THOUGHTS_SORT	Sort thoughts by	Sắp xếp suy nghĩ theo
+THC_THOUGHTS_STATS_HEADER	Thought cabinet	Tủ suy nghĩ
+THC_TOOLTIP_BREAKTHROUGH_IMMINENT	Breakthrough imminent!	Sắp có bước ngoặt!
+THC_TOOLTIP_COST_TO_UNLOCK	Cost to unlock new slot	Chi phí mở ô mới
+THC_TOOLTIP_EXP	Experience	Kinh nghiệm
+THC_TOOLTIP_INFO	Information	Thông tin
+THC_TOOLTIP_RESEARCH_TIME	Research time	Thời gian nghiên cứu
+THC_TOOLTIP_RESEARCH_TIME_REMAINING	Remaining	Còn lại
+THC_TOOLTIP_SKILL_POINTS	Skill points	Điểm kỹ năng
+THC_TOOLTIP_SOLUTION	Solution	Lời giải
+THC_TOOLTIP_TITLE_PREFIX	Total	Tổng
+THC_UNLOCKABLE	Unlockable	Có thể mở khóa
+TOOLTIP HEAL_DAMAGE_ONE_DESC	+1 Health	+1 Sinh lực
+TOOLTIP_ALWAY_LOSES	Always loses	Chắc chắn thua
+TOOLTIP_ALWAY_WINS	Always wins	Chắc chắn thắng
+TOOLTIP_CERTAIN_ODDS	Very High	Rất cao
+TOOLTIP_COST	Cost	Chi phí
+TOOLTIP_CRITICAL_FAILURE	Critical Failure	Thất bại chí mạng
+TOOLTIP_CRITICAL_SUCCESS	Critical Success	Thành công chí mạng
+TOOLTIP_DESCRIPTION_FORGET_NO_SKILL_POINTS	You do not have enough skill points available	Bạn không đủ điểm kỹ năng
+TOOLTIP_DESCRIPTION_INITIALIZATION_NO_SLOT	Unlock a new slot to research the thought	Mở khóa một ô mới để nghiên cứu suy nghĩ
+TOOLTIP_DESCRIPTION_UNLOCK_SLOT_UNLOCKED	Slot is already Unlocked	Ô này đã được mở khóa
+TOOLTIP_DICE	Dice	Xúc xắc
+TOOLTIP_DIFFICULT	Difficult	Khó
+TOOLTIP_EVEN_ODDS	Even	Ngang ngửa
+TOOLTIP_EXPLAIN_PASSIVE	The skills sometimes interpret the world according to your ability.	Các kỹ năng đôi khi tự diễn giải thế giới dựa theo chỉ số của bạn.
+TOOLTIP_EXPLAIN_RED	Red checks can be clicked once and they can not be retried.	Kiểm tra Đỏ chỉ được nhấp một lần và không thể thử lại.
+TOOLTIP_EXPLAIN_WHITE	White checks can be retried when you or your chances improve.	Kiểm tra Trắng có thể thử lại khi bạn hoặc cơ hội được cải thiện.
+TOOLTIP_FAILURE	Failed	Thất bại
+TOOLTIP_FORCE_FAILURE	Inevitably failed	Chắc chắn thất bại
+TOOLTIP_FORCE_SUCCESS	Inevitably succeeded	Chắc chắn thành công
+TOOLTIP_HEAL_DAMAGE_ONE_DESC	+1 Health	+1 Sinh lực
+TOOLTIP_HEAL_DAMAGE_ONE_EFF	Charges: {0}	Số lần dùng: {0}
+TOOLTIP_HEAL_DAMAGE_ONE_SND	aerosol	khí dung
+TOOLTIP_HEAL_DAMAGE_ONE_TITLE	Health	Sinh lực
+TOOLTIP_HEAL_MORALE_ONE_DESC	+1 Morale	+1 Tinh thần
+TOOLTIP_HEAL_MORALE_ONE_EFF	Charges: {0}	Số lần dùng: {0}
+TOOLTIP_HEAL_MORALE_ONE_SND	magnesium	magiê
+TOOLTIP_HEAL_MORALE_ONE_TITLE	Morale	Tinh thần
+TOOLTIP_HOVER_BOOK_READING	Use Interact button in Inventory to inspect the book.	Dùng nút Tương tác trong Túi đồ để đọc sách.
+TOOLTIP_HOVER_COMPLETION_EFFECTS	Completion effects: {0}	Hiệu ứng khi hoàn tất: {0}
+TOOLTIP_HOVER_ITEM_READING	Use Interact button in Inventory to inspect the item.	Dùng nút Tương tác trong Túi đồ để kiểm tra vật phẩm.
+TOOLTIP_HOVER_MINUTES_LEFT	Minutes left: {0}	Số phút còn lại: {0}
+TOOLTIP_HOVER_PRICE	Price: {0}	Giá: {0}
+TOOLTIP_HOVER_RESEARCH_EFFECTS	Research effects: {0}	Hiệu ứng khi nghiên cứu: {0}
+TOOLTIP_HOVER_SUBSTANCE_USED_EFFECTS	Substance use effects: {0}	Hiệu ứng khi dùng chất: {0}
+TOOLTIP_HOVER_USES_LEFT	Uses left: {0}	Lượt dùng còn lại: {0}
+TOOLTIP_IMPOSSIBLE_ODDS	Very Low	Rất thấp
+TOOLTIP_INVENTORY_DESCRIPTION	To equip items drag them to their corresponding slot.\n\nConsumables and some items can be interacted with by selecting them and clicking on either INTERACT or CONSUME button.\n\nHeld slot is used for in-dialogue consumption of alcohol and/or drugs.	Để mặc trang bị, hãy kéo chúng vào ô tương ứng.\n\nVật phẩm tiêu hao và một số đồ vật có thể tương tác bằng cách chọn rồi bấm nút TƯƠNG TÁC hoặc SỬ DỤNG.\n\nÔ cầm tay dùng để uống rượu hoặc dùng chất kích thích trong lúc đối thoại.
+TOOLTIP_INVENTORY_TITLE	Inventory	Túi đồ
+TOOLTIP_LIKELY_ODDS	High	Cao
+TOOLTIP_LOCKED	Locked	Đã khóa
+TOOLTIP_LOCKED_EXPLANATION	Level up skill or find bonuses to retry.	Tăng kỹ năng hoặc tìm điểm cộng thêm để thử lại.
+TOOLTIP_MODIFIERS	Modifiers	Hệ số bổ trợ
+TOOLTIP_PASSIVE	Passive	Thụ động
+TOOLTIP_ROLL	Your Total	Tổng của bạn
+TOOLTIP_SUCCESS	Succeeded	Thành công
+TOOLTIP_TITLE_FORGET_REQ	Forget Requirement	Điều kiện Quên
+TOOLTIP_TITLE_INITIALIZATION_REQ	Initialization Requirement	Điều kiện Nghiên cứu
+TOOLTIP_TITLE_UNLOCK_REQ	Unlock Slot Requirement	Điều kiện Mở ô
+TOOLTIP_TUTO_CHECK_RED	This is a Red Check.\nIt can not be retried.	Đây là Kiểm tra Đỏ.\nKhông thể thử lại.
+TOOLTIP_TUTO_CHECK_WHITE_CLOSED	Put skill points into {0} to open this White Check.	Cộng điểm kỹ năng vào {0} để mở lại Kiểm tra Trắng này.
+TOOLTIP_TUTO_CHECK_WHITE_OPEN	This is a White Check.\nYou may retry it.	Đây là Kiểm tra Trắng.\nBạn có thể thử lại.
+TOOLTIP_UNLIKELY_ODDS	Low	Thấp
+TOOLTIP_VS	vs	đấu
+TOOLTIP_YOU_HAVE	You have	Bạn có
+VISCAL_FENCE_CONCEPT_OF_COOL_CAVALRY	Concept of „cool” franconigerian cavalry?	Ý niệm về kỵ binh Franconigerian „ngầu”?
+VISCAL_FENCE_CRASH	Crash	Va chạm
+VISCAL_FENCE_GUNPOWDER	Gunpowder	Thuốc súng
+VISCAL_FENCE_LAMELLAR	Lamellar	Giáp vảy
+VISCAL_FENCE_REVERSE	Reverse	Đảo ngược
+VISCAL_FENCE_START	Start	Xuất phát
+VISCAL_FENCE_TURN	Turn	Quay đầu
+VISCAL_FOOTPRINTS_FOOTPRINTS	Footprints	Dấu chân
+VISCAL_FOOTPRINTS_PAIRS	8 pairs	8 cặp
+VISCAL_NEST_TRAJECTORIES	Trajectories	Quỹ đạo
+VISCAL_SAMARAN_ACCELERATION	Acceleration	Gia tốc
+VISCAL_SAMARAN_ACCELERATION_EQUATION	0=VT+(1/2)AT2	0=VT+(1/2)AT2
+VISCAL_SAMARAN_BILLBOARD	Billboard	Biển quảng cáo
+VISCAL_SAMARAN_IMPACT	Point of impact	Điểm va chạm
+WEEKDAY_0	Sunday	Chủ Nhật
+WEEKDAY_1	Monday	Thứ Hai
+WEEKDAY_2	Tuesday	Thứ Ba
+WEEKDAY_3	Wednesday	Thứ Tư
+WEEKDAY_4	Thursday	Thứ Năm
+WEEKDAY_5	Friday	Thứ Sáu
+WEEKDAY_6	Saturday	Thứ Bảy
+WEEKDAY_HIDDEN	Hidden	Ẩn
+WEEKDAY_NEW_INFO	New Info Available	Có thông tin mới
+ZAUM_LOGO_TITLE	ZA/UM	ZA/UM
+SETTINGS_VOICEOVER_MODE	Voice Over Mode	Chế độ Lồng tiếng
+SETTINGS_VOICEOVER_MODE_FULL	Full	Đầy đủ
+SETTINGS_VOICEOVER_MODE_PSYCHOLOGICAL	Psychological	Tâm lý
+SETTINGS_VOICEOVER_MODE_CLASSIC	Classic	Cổ điển
+LEGAL_TEXT_PC	Disco Elysium © 2019-2024 Published by Zaum Studio OU.\nDISCO ELYSIUM is a registered trade mark of Zaum Studio OU.\nAll rights reserved.	Disco Elysium © 2019-2024 Phát hành bởi Zaum Studio OU.\nDISCO ELYSIUM là thương hiệu đã đăng ký của Zaum Studio OU.\nBảo lưu mọi quyền.
+LEGAL_TEXT_CONSOLES	Disco Elysium © 2019-2024 Published by Zaum Studio Limited.\nDISCO ELYSIUM is a registered trade mark of Zaum Studio OU.\nAll rights reserved.	Disco Elysium © 2019-2024 Phát hành bởi Zaum Studio Limited.\nDISCO ELYSIUM là thương hiệu đã đăng ký của Zaum Studio OU.\nBảo lưu mọi quyền.
+ANNOTATION_QUICKTRAVEL_ENABLED	Quicktravel Unlocked	Đã mở khóa Di chuyển nhanh
+ANNOTATION_QUICKTRAVEL_FISHING_VILLAGE	Fisherman Shacks	Làng chài
+ANNOTATION_QUICKTRAVEL_CHURCH	Church	Nhà thờ
+MENU_CONSOLES_NEW_GAME	NEW GAME	CHƠI MỚI
+MENU_CONSOLES_CONTINUE	CONTINUE	TIẾP TỤC
+MENU_CONSOLES_AUTOSAVE	AUTOSAVE	TỰ ĐỘNG LƯU
+MENU_CONSOLES_SAVE	SAVE	LƯU GAME
+MENU_CONSOLES_LOAD	LOAD	TẢI GAME
+MENU_CONSOLES_OPTIONS	OPTIONS	TÙY CHỌN
+MENU_CONSOLES_EXIT	EXIT	THOÁT
+MENU_CONSOLES_QUIT	QUIT	THOÁT
+SETTINGS_CONTROLS_TITLE	CONTROLS	ĐIỀU KHIỂN
+SETTINGS_CONTROLS_CONTROLLER	Controller	Tay cầm
+SETTINGS_CONTROLS_GAMEPAD	Gamepad	Tay cầm
+SETTINGS_CONTROLS_STEAM	Steam	Steam
+SETTINGS_CONTROLS_LOGITECH	Logitech	Logitech
+SETTINGS_CONTROLS_XBOX	Xbox	Xbox
+SETTINGS_CONTROLS_DUALSHOCK	DualShock	DualShock
+SETTINGS_CONTROLS_DUALSENSE	DualSense	DualSense
+SETTINGS_CONTROLS_STADIA	Stadia	Stadia
+SETTINGS_CONTROLS_NINTENDO_SWITCH_PRO	Nintendo Switch Pro	Nintendo Switch Pro
+SETTINGS_CONTROLS_KEYBOARD_AND_MOUSE	Keyboard and mouse	Bàn phím và chuột
+SETTINGS_CONTROLS_CHARSHEET	Character sheet	Hồ sơ nhân vật
+SETTINGS_CONTROLS_PAUSE	Pause menu	Menu tạm dừng
+SETTINGS_CONTROLS_INVENTORY	Inventory	Túi đồ
+SETTINGS_CONTROLS_JOURNAL	Journal	Nhật ký
+SETTINGS_CONTROLS_HEAL_MORALE	Heal morale	Hồi Tinh thần
+SETTINGS_CONTROLS_HEAL_HEALTH	Heal health	Hồi Sinh lực
+SETTINGS_CONTROLS_DIALOGUE_NAVIGATION	Dialogue / Menu navigation	Điều hướng đối thoại / Menu
+SETTINGS_CONTROLS_MOVEMENT_NAVIGATION	Movement	Di chuyển
+SETTINGS_CONTROLS_LEFT_ITEM	Left hand item	Vật phẩm tay trái
+SETTINGS_CONTROLS_RIGHT_ITEM	Right hand item	Vật phẩm tay phải
+SETTINGS_CONTROLS_TARGETING_SELECTION	Targeting / Selection	Chọn mục tiêu
+SETTINGS_CONTROLS_HIGHLIGHT_HELP	Highlight / Hold for help overlay	Soi sáng / Giữ để xem trợ giúp
+SETTINGS_CONTROLS_ZOOM_IN	Zoom camera in	Phóng to camera
+SETTINGS_CONTROLS_ACTION	Action / Interact	Hành động / Tương tác
+SETTINGS_CONTROLS_ZOOM_OUT	Zoom camera out	Thu nhỏ camera
+SETTINGS_CONTROLS_ZOOM_RESET	Reset camera zoom	Đặt lại thu phóng camera
+SETTINGS_CONTROLS_CONTEXT	Context sensitive	Tùy ngữ cảnh
+SETTINGS_CONTROLS_TOGGLE_CATEGORY	Toggle menu category	Chuyển mục menu
+SETTINGS_CONTROLS_BACK_CLOSE	Back / Close menu	Quay lại / Đóng menu
+SETTINGS_CONTROLS_OPEN	Open	Mở
+SETTINGS_CONTROLS_CLOSE	Close	Đóng
+SETTINGS_CONTROLS_X_TO_HIGHLIGHT	Use {0} to highlight interactable objects	Dùng {0} để làm nổi bật vật thể tương tác
+SETTINGS_CONTROLS_X_TO_SELECT	Use {0} to make your selection	Dùng {0} để chọn
+SETTINGS_CONTROLS_X_TO_INTERACT	Use {0} to interact	Dùng {0} để tương tác
+SETTINGS_STREAMER_MODE	Streamer mode	Chế độ Streamer
+SETTINGS_ON_OFF	On / Off	Bật / Tắt
+SETTINGS_AUTOSAVE_INTERVAL	Autosave interval	Chu kỳ tự động lưu
+SETTINGS_X_MINUTES	{0} minutes	{0} phút
+SETTINGS_VSYNC	Vsync	VSync
+SETTINGS_TUTORIAL_AGENT	Tutorial agent	Hướng dẫn viên
+SETTINGS_TOGGLE	Toggle	Bật/Tắt
+SETTINGS_RESET	Reset	Đặt lại
+SETTINGS_HOLD_X	Hold {0}	Giữ {0}
+SETTINGS_TAP_X	Tap {0}	Nhấn {0}
+SETTINGS_PUSH_X	Push {0}	Nhấn {0}
+SETTINGS_CLICK_X	Click {0}	Nhấp {0}
+SETTINGS_HIDE_HELP	Hide help	Ẩn trợ giúp
+SETTINGS_GAME_TIP	Game tip	Mẹo chơi
+SETTINGS_REMAP	Remap	Gán lại phím
+SETTINGS_REMAP_CONTROLLS	Remap controls	Đổi nút điều khiển
+SETTINGS_HELP_MENU_TAP_RESET	DOUBLE TAP RESETS	NHẤP ĐÚP ĐỂ ĐẶT LẠI
+SETTINGS_HELP_TARGETING_INTERACTABLES	TARGETING INTERACTABLES	NHẮM VẬT THỂ TƯƠNG TÁC
+SETTINGS_HELP_READ_DESCRIPTION	READ DESCRIPTION	ĐỌC MÔ TẢ
+SETTINGS_HELP_OPEN_BUBBLE	OPEN THOUGHT BUBBLE	MỞ BÓNG SUY NGHĨ
+SETTINGS_HELP_BACK	BACK	QUAY LẠI
+SETTINGS_HELP_ACTION	ACTION	HÀNH ĐỘNG
+SETTINGS_HELP_SKILL	OPEN SKILL MENU	MỞ MENU KỸ NĂNG
+SETTINGS_HELP_JOURNAL	OPEN JOURNAL MENU	MỞ MENU NHẬT KÝ
+SETTINGS_HELP_HEALTH	HEALTH	SINH LỰC
+SETTINGS_HELP_HOLD_TO_REMAP	HOLD TO REMAP	GIỮ ĐỂ GÁN PHÍM
+SETTINGS_HELP_THOUGHTS_TITLE	THOUGHTS	SUY NGHĨ
+SETTINGS_HELP_TOOLS_TITLE	TOOLS	CÔNG CỤ
+SETTINGS_HELP_TIME_TITLE	TIME	THỜI GIAN
+SETTINGS_HELP_TASKS_TITLE	TASKS	NHIỆM VỤ
+SETTINGS_HELP_SKILL_POINTS_TITLE	SKILL POINTS	ĐIỂM KỸ NĂNG
+SETTINGS_HELP_SKILL_CHECKS_TITLE	SKILL CHECKS	KIỂM TRA KỸ NĂNG
+SETTINGS_HELP_THOUGHTS_DESCRIPTION	ACTIVE THOUGHTS ALTER DIALOGUE OPTIONS	SUY NGHĨ ĐANG BẬT THAY ĐỔI CÂU THOẠI
+SETTINGS_HELP_THOUGHTS_DESCRIPTION_2	THOUGHT BONUSES DIFFER FOR RESEARCH AND COMPLETION	HIỆU ỨNG KHI NGHIÊN CỨU KHÁC KHI HOÀN TẤT
+SETTINGS_HELP_TOOLS_DESCRIPTION	SUBSTANCES CAN BE ADMINISTERED DURING DIALOGUE	CÓ THỂ DÙNG CHẤT KÍCH THÍCH TRONG ĐỐI THOẠI
+SETTINGS_HELP_TOOLS_DESCRIPTION_2	TOOLS ARE CONTEXT SENSITIVE - EQUIP THEM BEFORE USE	CÔNG CỤ TÙY NGỮ CẢNH - TRANG BỊ TRƯỚC KHI DÙNG
+SETTINGS_HELP_TIME_DESCRIPTION	TIME PASSES WHEN PICKING NEW DIALOGUE OPTIONS	THỜI GIAN TRÔI KHI CHỌN LỰA CHỌN THOẠI MỚI
+SETTINGS_HELP_TIME_DESCRIPTION_2	READ BOOKS TO PASS TIME QUICKER	ĐỌC SÁCH ĐỂ THỜI GIAN TRÔI NHANH HƠN
+SETTINGS_HELP_TASKS_DESCRIPTION	GAIN EXPERIENCE BY COMPLETING TASKS OR BY EXPLORING	NHẬN KINH NGHIỆM KHI HOÀN TẤT NHIỆM VỤ HOẶC KHÁM PHÁ
+SETTINGS_HELP_TASKS_DESCRIPTION_2	LEVELLING UP GRANTS YOU SKILL POINTS	LÊN CẤP CẤP CHO BẠN ĐIỂM KỸ NĂNG
+SETTINGS_HELP_SKILL_POINTS_DESCRIPTION	USE POINTS TO UNLOCK SKILLS OR UNLOCK OR FORGET THOUGHTS	DÙNG ĐIỂM ĐỂ NÂNG CẤP HOẶC MỞ/QUÊN SUY NGHĨ
+SETTINGS_HELP_SKILL_POINTS_DESCRIPTION_2	WHITE SKILL CHECKS CAN BE REROLLED	KIỂM TRA TRẮNG CÓ THỂ THỬ LẠI
+SETTINGS_HELP_SKILL_CHECKS_DESCRIPTION	EXPLORE OPTIONS OR LEVEL UP TO TRY AGAIN	KHÁM PHÁ HOẶC TĂNG CẤP ĐỂ THỬ LẠI
+SETTINGS_HELP_SKILL_CHECKS_DESCRIPTION_2	RED SKILL CHECKS ARE PERMANENT	KIỂM TRA ĐỎ LÀ VĨNH VIỄN
+SETTINGS_CONTROLS_HELP	Help	Trợ giúp
+SETTINGS_CONTROLS_QUICKSAVE	Quicksave	Lưu nhanh
+SETTINGS_CONTROLS_MOVEMENT	Movement	Di chuyển
+SETTINGS_CONTROLS_THOUGHTS_CABINET	Thought Cabinet	Tủ Suy nghĩ
+SETTINGS_CONTROLS_MAP	Map	Bản đồ
+SETTINGS_CONTROLS_HIGHLIGHT	Highlight	Làm nổi bật
+SETTINGS_CONTROLS_ZOOM_IN_OUT	Zoom In / Zoom Out	Phóng to / Thu nhỏ
+SETTINGS_CONTROLS_BACK	Back	Quay lại
+SETTINGS_CONTROLS_ZOOM_IN_MENU	ZOOM IN / MENU NAVIGATION	PHÓNG TO / ĐIỀU HƯỚNG MENU
+SETTINGS_CONTROLS_ZOOM_OUT_MENU	ZOOM OUT / MENU NAVIGATION	THU NHỎ / ĐIỀU HƯỚNG MENU
+SETTINGS_CONTROLS_CHARSHEET_MENU	CHARACTER SHEET / OPEN MENU	HỒ SƠ NHÂN VẬT / MỞ MENU
+GOOGLE_STADIA_TEXT	No endorsement or affiliation is intended between Stadia and the manufacturers of non-Stadia controllers or consoles. STADIA, the Stadia beacon, Google, and related marks and logos are trademarks of Google LLC. All other trademarks are the property of their respective owners.	Không hàm ý chứng thực hay liên kết nào giữa Stadia và các nhà sản xuất tay cầm hoặc máy chơi game không thuộc Stadia. STADIA, biểu tượng Stadia, Google và các nhãn hiệu liên quan thuộc sở hữu của Google LLC. Mọi nhãn hiệu khác thuộc chủ sở hữu tương ứng.
+SETTINGS_BRIGHTNESS	Brightness	Độ sáng
+SETTINGS_OVERSCAN	Overscan	Overscan
+QUICKTRAVEL_TRAVEL_HERE	Travel here	Đi tới đây
+QUICKTRAVEL_YOU_ARE_HERE	You are here	Bạn đang ở đây
+SETTINGS_HDR	HDR	HDR
+Tips/TIP_1	Don't be afraid to say *weird* things. People are more forgiving to persons of power -- like police officers.	Đừng ngại nói những điều *kỳ quặc*. Người đời dễ bỏ qua cho kẻ nắm quyền lực -- như cảnh sát chẳng hạn.
+Tips/TIP_10	Pick dialogue options that begin with "hold on" or "wait" to gain additional information before the conversation moves on.	Hãy chọn những câu mở đầu bằng "khoan đã" hoặc "chờ chút" để khai thác thêm thông tin trước khi cuộc trò chuyện trôi qua.
+Tips/TIP_11	The 'Map' tab in your Journal lists all the White checks you can re-attempt.	Thẻ 'Bản đồ' trong Nhật ký liệt kê mọi Kiểm tra Trắng mà bạn có thể thử lại.
+Tips/TIP_12	Skill points can also buy new Thought Cabinet slots, or forget old Thoughts!	Điểm kỹ năng cũng dùng để mua thêm ô Tủ Suy nghĩ hoặc quên đi các Suy nghĩ cũ!
+Tips/TIP_13	Equip a flashlight in low light areas.	Hãy trang bị đèn pin ở những khu vực thiếu sáng.
+Tips/TIP_14	Low on Morale? Put points into Volition!	Sắp cạn Tinh thần? Hãy cộng điểm vào Ý chí (Volition)!
+Tips/TIP_15	Low on Health? Put points into Endurance!	Sắp cạn Sinh lực? Hãy cộng điểm vào Sức bền (Endurance)!
+Tips/TIP_16	Police work is tough. Take breaks – talk to strangers, explore!	Nghề cảnh sát rất căng thẳng. Hãy nghỉ ngơi – trò chuyện với người lạ và khám phá xung quanh!
+Tips/TIP_17	You can sleep after 21.00 Sleeping heals all your Health and Morale.	Bạn có thể ngủ sau 21:00. Ngủ giúp hồi phục toàn bộ Sinh lực và Tinh thần.
+Tips/TIP_18	Most people settle for bed after 21.00 or not long after. At night the streets are emptier. By 02.00 everyone’s asleep.	Phần lớn mọi người đi ngủ sau 21:00 không lâu. Ban đêm đường phố vắng vẻ hơn. Đến 02:00 thì ai cũng đã chìm vào giấc ngủ.
+Tips/TIP_19	See a container you can't open? Equip a prybar!	Thấy hòm đồ không mở được? Hãy trang bị xà beng!
+Tips/TIP_2	Need to pass time? Buy a book. Reading passes time quickly.	Cần giết thời gian? Hãy mua một cuốn sách. Đọc sách giúp thời gian trôi nhanh.
+Tips/TIP_20	Revachol is pronounced "RE-va-shol"; Oranje is pronounced "O-RAN-yeh"; Klaasje is pronounced “KLAAS-yeh”	Revachol đọc là "Rơ-va-sôn"; Oranje đọc là "Ô-ran-nhơ"; Klaasje đọc là “Kla-sơ”
+Tips/TIP_5	Can't put more points in a skill? Drugs raise learning caps, but they're *bad* for your health.	Không thể nâng thêm kỹ năng? Chất kích thích giúp mở rộng trần kỹ năng, nhưng lại *có hại* cho sức khỏe.
+Tips/TIP_6	Red checks can be tried only once. Failed White checks can be re-tried by increasing the relevant Skill.	Kiểm tra Đỏ chỉ được thử một lần. Kiểm tra Trắng thất bại có thể thử lại sau khi tăng kỹ năng tương ứng.
+Tips/TIP_7	Most checks have secret difficulty modifiers. Talking to the right person can re-open a closed White check.	Hầu hết các kiểm tra đều có hệ số độ khó ẩn. Nói chuyện với đúng người có thể mở lại một Kiểm tra Trắng đã khóa.
+Tips/TIP_8	Short on money? Equip a plastic bag, collect bottles, and sell them at Frittte!	Thiếu tiền? Hãy cầm túi nilon, nhặt vỏ chai và bán chúng tại cửa hàng Frittte!
+Tips/TIP_9	Need to do something behind Ltn Kitsuragi's back? Sneak out after he's gone to sleep.	Cần làm việc gì đó sau lưng Trung úy Kitsuragi? Hãy lẻn ra ngoài sau khi anh ấy đã đi ngủ.
+Messages/CHARSHEET_FINALIZE_POINTS	Finalize Skill Point distribution?	Chốt phân bổ Điểm Kỹ năng?
+Messages/CONFIRMATION_DELETE_ALL_SAVE	Are you most certainly and definitely willing to part with {0} Save Games?	Bạn có chắc chắn trăm phần trăm muốn xóa sạch {0} Bản lưu Game?
+Messages/CONFIRMATION_DELETE_SAVE	Are you most certainly and definitely willing to part with the Save Game titled {0}?	Bạn có chắc chắn muốn xóa Bản lưu Game mang tên {0}?
+Messages/CONFIRMATION_LOAD	Do you really want to load the saved game titled {0}?	Bạn có thực sự muốn tải bản lưu mang tên {0}?
+Messages/CONFIRMATION_OVERWRITE_SAVE	Do you really wish to reuse bits and replace the contents of the Save Game titled {0}?	Bạn có thực sự muốn ghi đè lên nội dung của Bản lưu Game mang tên {0}?
+Messages/CONFIRMATION_RESET_SETTINGS	Do you want to reset settings?	Bạn có muốn đặt lại toàn bộ cài đặt?
+Messages/CONFIRMATION_RESOLUTION_CHANGE	Do you want to apply the resolution? Select	Bạn có muốn áp dụng độ phân giải này không? Chọn
+Messages/ERROR_EMPTY_NAME_SAVE	Save File Name must not be empty!	Tên file lưu không được để trống!
+Messages/ERROR_INTERNAL_SAVE	Internal save games can not be deleted!	Không thể xóa các bản lưu hệ thống nội bộ!
+Messages/ERROR_NAME_EXISTS_SAVE	Save with that name already exists!	Đã tồn tại bản lưu mang tên này!
+Messages/ERROR_SELECT_LOAD	Select a save game to load!	Hãy chọn một bản lưu để tải!
+Messages/ERROR_SELECT_SAVE	Select a save game to delete!	Hãy chọn một bản lưu để xóa!
+Messages/ERROR_SETTINGS_FILE_CORRUPTED	Settings file is corrupted and can not be read, generating new one.	Tệp cài đặt bị hỏng và không thể đọc, đang tạo tệp mới.
+Messages/NOTIFICATION_AUTOSAVE	Autosave	Tự động lưu
+Messages/NOTIFICATION_BREAKTHOUGH	Breakthrough imminent	Sắp đột phá
+Messages/NOTIFICATION_EXP	Gained Experience	Nhận Kinh nghiệm
+Messages/NOTIFICATION_EXP_SUFFIX	XP	XP
+Messages/NOTIFICATION_FINISHED_TASK_SUFFIX	experience	kinh nghiệm
+Messages/NOTIFICATION_HEALTH_CRITICAL	Health critical!	Sinh lực nguy kịch!
+Messages/NOTIFICATION_HEALTH_DAMAGED	Damaged health	Mất Sinh lực
+Messages/NOTIFICATION_HEALTH_HEALED	Healed health	Hồi Sinh lực
+Messages/NOTIFICATION_HEAL_YOURSELF	Heal yourself now!	Hãy hồi máu ngay!
+Messages/NOTIFICATION_ITEM_GAINED	Item gained	Nhận vật phẩm
+Messages/NOTIFICATION_ITEM_HEALING	Healing item gained	Nhận thuốc hồi Sinh lực
+Messages/NOTIFICATION_ITEM_LOST	Item lost	Mất vật phẩm
+Messages/NOTIFICATION_ITEM_MORALE	Healing item gained	Nhận thuốc hồi Tinh thần
+Messages/NOTIFICATION_KEY_GAINED	Key gained	Nhận chìa khóa
+Messages/NOTIFICATION_LEVEL_UP	New skill point!	Có điểm kỹ năng mới!
+Messages/NOTIFICATION_MONEY_ADDED	Money gained	Nhận tiền
+Messages/NOTIFICATION_MONEY_LOST	Money lost	Mất tiền
+Messages/NOTIFICATION_MORALE_CRITICAL	Morale critical!	Tinh thần nguy kịch!
+Messages/NOTIFICATION_MORALE_DAMAGED	Damaged morale	Mất Tinh thần
+Messages/NOTIFICATION_MORALE_HEALED	Healed morale	Hồi Tinh thần
+Messages/NOTIFICATION_QUICKSAVE	Quicksave	Lưu nhanh
+Messages/NOTIFICATION_SECRET_TASK_COMPLETE	Secret task complete	Hoàn thành nhiệm vụ ẩn
+Messages/NOTIFICATION_SUB_ALCOHOL	Physique raised	Tăng Thể chất
+Messages/NOTIFICATION_SUB_PYRHOLIDON	Psyche raised	Tăng Tâm lý
+Messages/NOTIFICATION_SUB_SMOKES	Intellect raised	Tăng Trí tuệ
+Messages/NOTIFICATION_SUB_SPEED	Motorics raised	Tăng Vận động
+Messages/NOTIFICATION_TASK_COMPLETE	Task complete	Hoàn thành nhiệm vụ
+Messages/NOTIFICATION_TASK_GAINED	Task gained	Nhận nhiệm vụ mới
+Messages/NOTIFICATION_TASK_UPDATED	Task updated	Cập nhật nhiệm vụ
+Messages/NOTIFICATION_TEST_FAILURE	Check failure	Kiểm tra thất bại
+Messages/NOTIFICATION_TEST_SUCCESS	Check success	Kiểm tra thành công
+Messages/NOTIFICATION_THOUGHT_COMPLETE	Thought complete	Hoàn tất Suy nghĩ
+Messages/NOTIFICATION_THOUGHT_GAINED	Thought gained	Nhận Suy nghĩ mới
+Messages/NOTIFICATION_THOUGHT_LOST	Thought lost	Mất Suy nghĩ
+Messages/NOTIFICATION_TUTORIAL_TAB	Hold TAB to highlight	Giữ TAB để soi đồ tương tác
+Messages/OVERWRITE_QUESTION	{0}\n OVERWRITE?	{0}\n GHI ĐÈ?
+Messages/THC_FORGET_THOUGHT	Forget thought for 1 point?\nThought will be lost forever!	Dùng 1 điểm để quên suy nghĩ này?\nSuy nghĩ sẽ mất vĩnh viễn!
+Messages/THC_UNLOCK_SLOT	Spend 1 skill point to unlock new slot?	Dùng 1 điểm kỹ năng để mở khóa ô mới?
+Skills/CHARSHEET_SKILL_TITLE	SET SKILL	CHỌN KỸ NĂNG
+Skills/SKILL_NAME_AUTHORITY	Authority	Uy quyền
+Skills/SKILL_NAME_COMPOSURE	Composure	Điềm tĩnh
+Skills/SKILL_NAME_CONCEPTUALIZATION	Conceptualization	Ý niệm hóa
+Skills/SKILL_NAME_CONVALESCENCE	Convalescence	Hồi phục
+Skills/SKILL_NAME_DRAMA	Drama	Kịch nghệ
+Skills/SKILL_NAME_ELECTROCHEMISTRY	Electrochemistry	Điện hóa sinh
+Skills/SKILL_NAME_EMPATHY	Empathy	Thấu cảm
+Skills/SKILL_NAME_ENCYCLOPEDIA	Encyclopedia	Bách khoa
+Skills/SKILL_NAME_ENDURANCE	Endurance	Sức bền
+Skills/SKILL_NAME_ESPRIT_DE_CORPS	Esprit de Corps	Tinh thần đồng đội
+Skills/SKILL_NAME_HALF_LIGHT	Half Light	Bản năng sinh tồn
+Skills/SKILL_NAME_HEARING	Perception (Hearing)	Tri giác (Thính giác)
+Skills/SKILL_NAME_HE_COORDINATION	Hand/Eye Coordination	Phối hợp Tay/Mắt
+Skills/SKILL_NAME_INLAND_EMPIRE	Inland Empire	Nội tâm huyền bí
+Skills/SKILL_NAME_INTERFACING	Interfacing	Thao tác kỹ thuật
+Skills/SKILL_NAME_LOGIC	Logic	Logic
+Skills/SKILL_NAME_NONE	None	Không có
+Skills/SKILL_NAME_PAIN_THRESHOLD	Pain Threshold	Ngưỡng đau
+Skills/SKILL_NAME_PERCEPTION	Perception	Tri giác
+Skills/SKILL_NAME_PHYSICAL_INSTRUMENT	Physical Instrument	Thể chất
+Skills/SKILL_NAME_REACTION	Reaction Speed	Phản xạ nhanh
+Skills/SKILL_NAME_RHETORIC	Rhetoric	Hùng biện
+Skills/SKILL_NAME_SAVOIR_FAIRE	Savoir Faire	Khéo léo
+Skills/SKILL_NAME_SHIVERS	Shivers	Rùng mình
+Skills/SKILL_NAME_SIGHT	Perception (Sight)	Tri giác (Thị giác)
+Skills/SKILL_NAME_SMELL	Perception (Smell)	Tri giác (Khứu giác)
+Skills/SKILL_NAME_SUGGESTION	Suggestion	Thuyết phục
+Skills/SKILL_NAME_TASTE	Perception (Taste)	Tri giác (Vị giác)
+Skills/SKILL_NAME_VISUAL_CALCULUS	Visual Calculus	Phép tính trực quan
+Skills/SKILL_NAME_VOLITION	Volition	Ý chí
+Newspapers/GIVING_UP/Description	Another police officer resigned from the RCM following a nervous breakdown. He now lives under a bridge, drinking and occasionally throwing excrement at passers-by, shouting, "I never loved that woman!"\n\nWhen asked to comment, former colleagues objected to the theory that his psychological disintegration was precipitated by his wife leaving him. "It's because The Furrows lost that match," said Captain Ptolemy Pryce, once the man's superior officer. "It's because he couldn't get a big gun from acquisitions, and, anyway, police work really burns you out after a while," Satellite-Officer Jean Vicquemare, the deranged former cop's partner, commented. Sergeant Mack Torson, another former colleague, did not propose any theories, merely saying, "Whatever happened to him wasn't about birds. He got f****d, that's all."	Một sĩ quan cảnh sát khác vừa rời khỏi lực lượng RCM sau cơn suy sụp thần kinh. Hiện ông ta sống dưới gầm cầu, uống rượu và thỉnh thoảng ném phân vào người qua đường vừa hét lớn: "Tôi chưa từng yêu người đàn bà đó!"\n\nKhi được hỏi ý kiến, các đồng nghiệp cũ bác bỏ giả thuyết rằng sự tan vỡ tâm lý là do vợ ông ta bỏ đi. "Là tại đội The Furrows thua trận đó," Đại úy Ptolemy Pryce, cựu cấp trên của ông ta, nhận định. "Là tại ông ta không xin được khẩu súng lớn từ kho quân nhu, và nói thật thì làm cảnh sát lâu năm bào mòn con người dữ lắm," Sĩ quan Vệ tinh Jean Vicquemare, đồng đội cũ của gã cảnh sát loạn trí, bình luận. Trung sĩ Mack Torson không đưa ra giả thuyết nào, chỉ nói ngắn gọn: "Chuyện xảy ra với gã chẳng dính dáng gì tới chim chóc đâu. Gã tiêu đời rồi, thế thôi."
+Newspapers/GIVING_UP/Title	COP GIVES UP THE DETECTIVE GENRE FOR SOCIAL REALISM	CẢNH SÁT TỪ BỎ THỂ LOẠI TRINH THÁM ĐỂ THEO CHỦ NGHĨA HIỆN THỰC XÃ HỘI
+Newspapers/HARDIES_SUICIDE/Description	Citizens in shock as a deranged law official, reportedly from the 41st precinct, shot himself in the head last night in the middle of a crowded cafeteria in downtown Martinaise. The exact details of the incident have not been revealed, but first-hand witnesses claim that the officer was *making a point*.\n\n"Can't say I'm surprised," Lawrence Garte, manager of the Whirling-in-Rags cafeteria, where the incident took place, commented. "He was extremely unstable and had threatened to kill himself before."	Người dân bàng hoàng khi một sĩ quan hành pháp mất trí, được cho là thuộc đồn số 41, đã tự bắn vào đầu mình đêm qua ngay giữa quán ăn đông đúc ở trung tâm Martinaise. Chi tiết vụ việc chưa được công bố, nhưng nhân chứng trực tiếp cho rằng viên sĩ quan muốn *chứng minh điều gì đó*.\n\n"Không lấy gì làm ngạc nhiên," Lawrence Garte, quản lý quán Whirling-in-Rags nơi xảy ra sự việc, cho biết. "Anh ta cực kỳ bất ổn và từng dọa tự tử trước đây rồi."
+Newspapers/HARDIES_SUICIDE/Title	DERANGED COP KILLS HIMSELF	CẢNH SÁT LOẠN TRÍ TỰ SÁT
+Newspapers/HARIES_ARREST/Description	Sad news from the district of Martinaise, where the body of a police officer was found floating in a canal. It is believed the officer was pursuing a murder investigation but got caught up in the dockworkers' strike, and was subsequently gunned down under unclear circumstances.\n\n"Such needless loss of life is truly tragic," local union leader Evrart Claire commented, adding that although the event is 'truly horrid,' similar incidents will follow if right-wing vigilantes are allowed to run around unchecked, attempting to 'wiggle their way' into well-organized neighbourhoods.	Tin buồn từ quận Martinaise, nơi thi thể một sĩ quan cảnh sát được phát hiện trôi trên kênh đào. Nạn nhân được cho là đang điều tra một vụ án mạng nhưng vướng vào cuộc đình công của công nhân bến cảng và bị bắn hạ trong tình huống chưa rõ ràng.\n\n"Sự mất mát sinh mạng vô nghĩa như vậy thật sự là bi kịch," lãnh đạo công đoàn địa phương Evrart Claire phát biểu, đồng thời nói thêm rằng dù sự việc rất 'kinh khủng', những chuyện tương tự sẽ còn tiếp diễn nếu các nhóm tự vệ cực hữu được phép tự do tung hoành và tìm cách 'len lỏi' vào các khu phố có tổ chức tốt.
+Newspapers/HARIES_ARREST/Title	MORE DEAD COPS	THÊM CẢNH SÁT TỬ NẠN
+Newspapers/HARIES_ARREST_W_KIM/Description	Sad news from the district of Martinaise as the bodies of two police officers are found floating in the canal. It is believed the officers where pursuing a murder investigation but got caught in the dockworkers strike and were gunned down under unclear circumstances.\n\n"Such needless loss of life is truly tragic," a local union leader Evrart Claire commented and added that although the event is truly horrid, we can expect similar incidents to follow if right-wing vigilantes are allowed to run around uncontrolled and try to wiggle their way into well-organized neighbourhoods.	Tin buồn từ quận Martinaise khi thi thể hai sĩ quan cảnh sát được phát hiện trôi trên kênh đào. Cả hai được cho là đang theo đuổi một vụ điều tra án mạng nhưng bị cuốn vào cuộc đình công bến cảng và bị bắn chết trong hoàn cảnh chưa sáng tỏ.\n\n"Sự mất mát vô nghĩa như vậy thật đáng thương tâm," lãnh đạo công đoàn địa phương Evrart Claire bình luận và cảnh báo những vụ việc tương tự sẽ còn lặp lại nếu các nhóm cực hữu tự phát tiếp tục không bị kiểm soát.
+Newspapers/HARIES_ARREST_W_KIM/Title	MORE DEAD COPS	THÊM CẢNH SÁT TỬ NẠN
+Newspapers/HEART_ATTACK/Description	A detective lieutenant of the RCM passed away yesterday. His death, though abrupt, did not come as a surprise to those who knew him. "He was the heaviest drinker I'd ever met," Captain Ptolemy Pryce, the deceased's superior officer, commented. "That ain't easy on the ticker."\n\n"He loved his liquor, sure," said Detective Chester McLaine, friend and colleague. "But I think before he ever had a heart attack, his heart was broken."\n\nAccording to an official statement given by the RCM, the officer was on the brink of solving a murder case.	Một trung úy thám tử của lực lượng RCM đã qua đời ngày hôm qua. Dù đột ngột, cái chết của ông không khiến những người quen biết bất ngờ. "Anh ta là bợm nhậu nặng đô nhất tôi từng gặp," Đại úy Ptolemy Pryce nói. "Tim gan nào chịu thấu kiểu đó."\n\n"Đúng là anh ấy mê rượu," Thám tử Chester McLaine, bạn và đồng nghiệp, chia sẻ. "Nhưng tôi nghĩ trước khi lên cơn đau tim, trái tim anh ấy đã tan vỡ từ lâu rồi."\n\nTheo tuyên bố chính thức từ RCM, viên sĩ quan đã tiến rất gần đến việc phá một vụ án mạng.
+Newspapers/HEART_ATTACK/Title	COP SUFFERS FINAL HEART ATTACK	THÁM TỬ ĐỘT QUỴ VÌ LÊN CƠN ĐAU TIM CUỐI CÙNG
+Newspapers/INSTIGATOR/Description	The RCM is in mourning after a detective lieutenant lost his life while attempting to arrest a suspect in an ongoing murder investigation in Martinaise. Lieutenant Kim Kitsuragi, the deceased's partner on the case who survived the encounter, said the suspect used a weapon the likes of which he had never seen before to temporarily incapacitate both of them. "I don't think she meant to kill him -- she apologized when she saw what had happened..." he added. "It's just like, to go out like a real cop in the end," said Captain Ptolemy Pryce, the deceased's superior officer.	Lực lượng RCM đang để tang sau khi một trung úy thám tử hy sinh trong lúc tìm cách bắt giữ nghi phạm của một vụ án mạng đang được điều tra tại Martinaise. Trung úy Kim Kitsuragi, đồng đội sống sót sau cuộc đụng độ, cho biết nghi phạm đã sử dụng một loại vũ khí chưa từng thấy để hạ gục tạm thời cả hai người. "Tôi không nghĩ cô ấy cố ý giết anh ấy -- cô ấy đã xin lỗi khi thấy chuyện xảy ra..." anh nói thêm. "Cuối cùng cũng ra đi đúng chất một cảnh sát thực thụ," Đại úy Ptolemy Pryce nhận xét.
+Newspapers/INSTIGATOR/Title	COP DIES IN HEROIC ATTEMPT TO APPREHEND SUSPECT IN MURDER INVESTIGATION	CẢNH SÁT HY SINH ANH DŨNG KHI TRUY BẮT NGHI PHẠM ÁN MẠNG
+Newspapers/INSTIGATOR_ALONE/Description	An officer of the RCM hot on the track of a suspect died yesterday of causes yet to be determined.\n\n "I told him not to go after the suspect without me," said Lieutenant Kim Kitsuragi, the deceased's partner on the case. "But it seems that he wanted to play the hero."  "It's just like him to run straight into the lion's den, fly unzipped and arms flailing," said Satellite-Officer Jean Vicquemare, friend and colleague of the officer. "If ever I saw a man with a death wish..."	Một sĩ quan RCM đang truy dấu nghi phạm đã tử vong hôm qua vì nguyên nhân chưa xác định.\n\n"Tôi đã bảo anh ấy đừng đuổi theo nghi phạm mà không có tôi," Trung úy Kim Kitsuragi nói. "Nhưng xem ra anh ấy muốn đóng vai anh hùng." "Đúng kiểu của gã, lao thẳng vào hang cọp mà quần áo còn xộc xệch," Sĩ quan Jean Vicquemare bình luận.
+Newspapers/INSTIGATOR_ALONE/Title	COP DIES UNDER THE BOARDWALK	CẢNH SÁT TỬ NẠN DƯỚI SÀN GỖ VEN BIỂN
+Newspapers/INSTIGATOR_SUICIDE_ENDING/Description	Today, officer Harrier Du Bois, formerly a lieutenant of the Citizens Militia of Revachol, gives a candid interview -- in which he renounces the Militia, his years of service -- most of which he 'doesn't remember' -- and his own actions on the force. "I'm no longer a cop. I wish I never was. No one should be," says Du Bois, who has fallen on hard times after resigning. "Fuck the RCM. Fuck duty," he adds. Continues on page 4...	Hôm nay, sĩ quan Harrier Du Bois, cựu trung úy Dân quân Công dân Revachol, trả lời phỏng vấn thẳng thắn -- trong đó ông phủ nhận lực lượng Dân quân, quãng đời phục vụ -- phần lớn trong số đó ông 'không nhớ nổi' -- và chính hành động của mình trong ngành. "Tôi không còn là cảnh sát nữa. Ước gì tôi chưa từng làm nghề đó," Du Bois nói sau khi sa sút vì từ chức. "Khốn nạn cái RCM. Khốn nạn cả nghĩa vụ," ông nói thêm. Xem tiếp trang 4...
+Newspapers/INSTIGATOR_SUICIDE_ENDING/Title	POLICE OFFICER, RESPONSIBLE FOR SUICIDE OF SUSPECT, RENOUNCES THE RCM	SĨ QUAN CHỊU TRÁCH NHIỆM VỤ TỰ SÁT CỦA NGHI PHẠM TUYÊN BỐ RỜI BỎ RCM
+Newspapers/ISLAND_GIVING_UP/Description	Another police officer resigned from the RCM following a nervous breakdown. He now lives on a deserted island, living off raw fish and shouting, "I never loved that woman!"\n\nWhen asked to comment, former colleagues objected to the theory that his psychological disintegration was precipitated by his wife leaving him. "It's because The Furrows lost that match," said Captain Ptolemy Pryce, once the man's superior officer. "It's because he couldn't get a big gun from acquisitions, and, anyway, police work really burns you out after a while," Satellite-Officer Jean Vicquemare, the deranged former cop's partner, commented. Sergeant Mack Torson, another former colleague, did not propose any theories, merely saying, "It's all such a shame. He was just getting back on his feet." The officer reportedly broke down while extracting a confession from a suspect in a murder investigation. The suspect is now in police custody.	Một sĩ quan RCM khác vừa từ chức sau cơn suy sụp tinh thần. Hiện ông sống trên một hòn đảo hoang, ăn cá sống và gào lên: "Tôi chưa từng yêu người đàn bà đó!" Theo thông cáo, viên sĩ quan suy sụp sau khi lấy được lời khai nhận tội từ nghi phạm vụ án mạng. Nghi phạm hiện đang bị giam giữ.
+Newspapers/ISLAND_GIVING_UP/Title	COP EXCHANGES THE UNIFORM FOR THE LIFE OF AN ISLAND HERMIT	CẢNH SÁT CỞI ĐỒNG PHỤC ĐỂ SỐNG ĐỜI ẨN SĨ TRÊN ĐẢO HOANG
+Newspapers/ISLAND_HEART_ATTACK/Description	A detective lieutenant of the RCM passed away yesterday. His death, though abrupt, did not come as a surprise to those who knew him. "He was the heaviest drinker I'd ever met," Captain Ptolemy Pryce, the deceased's superior officer, commented. "That ain't easy on the ticker."\n\n"He loved his liquor, sure," said Detective Chester McLaine, friend and colleague. "But I think before he ever had a heart attack, his heart was broken."\n\nAccording to an official statement given by the RCM, the officer was in the middle of extracting a confession from a suspect in a murder investigation at the time. The suspect is now in custody.	Một trung úy thám tử của RCM đã qua đời hôm qua. "Anh ta uống rượu dữ quá," Đại úy Ptolemy Pryce nói. Theo thông cáo chính thức từ RCM, viên sĩ quan đã lấy được lời khai nhận tội của nghi phạm ngay trước khi qua đời. Nghi phạm hiện đã bị bắt giam.
+Newspapers/ISLAND_HEART_ATTACK/Title	HERO COP SUFFERS FINAL HEART ATTACK	CẢNH SÁT ANH HÙNG LÊN CƠN ĐAU TIM CUỐI CÙNG
+Newspapers/MORALIST_QUEST/Description	The condition and whereabouts of an RCM lieutenant extracted by a Coalition aerostatic two weeks ago remain unknown. The dramatic manoeuvre, witnessed by dozens near the north roundabout, has reportedly increased tensions between the citizens of Martinaise, the RCM, and Coalition authorities.\n\nEarly reports that the lieutenant was investigating entroponetic phenomena along the coast have not been confirmed. \n\nAccording to an official statement given by the RCM, the lieutenant was in Martinaise as part of a murder investigation. A Coalition representative declined repeated requests for comment.	Tình trạng và tung tích của một trung úy RCM được khí cầu Liên minh đưa đi hai tuần trước vẫn là bí ẩn. Vụ việc gây căng thẳng giữa cư dân Martinaise, lực lượng RCM và nhà chức trách Liên minh. Đại diện Liên minh từ chối bình luận về các báo cáo liên quan tới hiện tượng entroponetic ven biển.
+Newspapers/MORALIST_QUEST/Title	WEEKS LATER, NO ANSWERS ABOUT EXTRACTED COP	NHIỀU TUẦN TRÔI QUA, VẪN BẶT VÔ ÂM TÍN VỀ SĨ QUAN BỊ TRỤC XUẤT
+Newspapers/NO_MONEY/Description	A deranged "law official" was found sleeping in a trash container behind the *Whirling-in-Rags*, a hostel-cafeteria in Martinaise. Garte, manager of the establishment, had this to say: 'He did ask for a free room. And I said no. I don't make the rules of the game, I just play my part.'	Một "nhân viên công lực" loạn trí bị phát hiện ngủ trong thùng rác phía sau *Whirling-in-Rags*, một nhà trọ kiêm quán ăn tại Martinaise. Quản lý Garte cho biết: 'Anh ta đòi ở miễn phí. Và tôi bảo không. Tôi không đặt ra luật chơi, tôi chỉ làm tròn phần việc của mình.'
+Newspapers/NO_MONEY/Title	DISGRACED COP SLEEPS IN TRASH	CẢNH SÁT THẤT THẾ NGỦ TRONG THÙNG RÁC
+Newspapers/SHOT_CUNOESSE/Description	Yesterday in the District of Martinaise, a deranged "law official" from the paramilitary outfit that calls itself the Revachol Citizens Militia shot and killed ten-year-old Cunoesse Vittulainen. Locals are in shock.\n\n "He was out of control," said Lawrence Garte, local hostel and cafeteria manager. "I hope they put him away for good."	Hôm qua tại Quận Martinaise, một "nhân viên công lực" mất trí thuộc Dân quân Công dân Revachol đã bắn chết bé gái mười tuổi Cunoesse Vittulainen. Người dân địa phương vô cùng phẫn nộ. Quản lý quán Whirling-in-Rags Lawrence Garte hy vọng hắn sẽ bị tống giam vĩnh viễn.
+Newspapers/SHOT_CUNOESSE/Title	DISTRICT IN MOURNING: BURNED-OUT COP SHOOTS CHILD	TOÀN QUẬN TANG THƯƠNG: CẢNH SÁT KẸT ĐẠN TÂM LÝ BẮN CHẾT TRẺ EM
+Newspapers/SPIRIT_BOMB_DRINK/Description	A detective lieutenant of the RCM went up in flames yesterday after setting a bottle of 197.4 proof alcohol on fire and taking a drink.\n\n "He moved so quickly and decisively, there was nothing I could do to stop him," said Lieutenant Kitsuragi, who was present at the scene. "I must admit, however, that I was not entirely surprised by this turn of events. He seemed to be going through a lot."\n\n"That's just like him, to take his leave in a fit of theatricality while the rest of us have to clean up the mess," Satellite-Officer Vicquemare commented, referring to the case that the deceased was working on at the time of his death. That case remains unsolved.	Một trung úy thám tử của RCM đã bốc cháy ngùn ngụt hôm qua sau khi châm lửa đốt một chai rượu 197.4 độ rồi uống cạn. Đồng đội Kim Kitsuragi cho biết mọi chuyện diễn ra quá nhanh khiến anh không thể ngăn kịp. Vụ án mà nạn nhân đang theo đuổi vẫn còn bỏ ngỏ.
+Newspapers/SPIRIT_BOMB_DRINK/Title	COP SELF-IMMOLATES IN THE STREETS OF MARTINAISE	CẢNH SÁT TỰ THIÊU TRÊN ĐƯỜNG PHỐ MARTINAISE
+Newspapers/SUICIDE_THOUGHT/Description	An officer of the RCM ended his own life yesterday with a single shot. His death came as something of a surprise to those who knew him, as he'd threatened to kill himself on many previous occasions.\n\n "The people who talk about killing themselves all the time aren't usually the ones that do it," said Officer Judit Minot, friend and colleague of the deceased.\n\n "The job gets to people in different ways," said Officer Mack Torson, another colleague. "Now they're going to start talking about improving counselling services for officers of the RCM again. But, to be honest, I don't think counselling would have helped him."	Một sĩ quan RCM tự sát hôm qua chỉ bằng một phát súng. Các đồng nghiệp Judit Minot và Mack Torson bày tỏ sự tiếc thương và đặt câu hỏi về công tác hỗ trợ tâm lý cho lực lượng cảnh sát.
+Newspapers/SUICIDE_THOUGHT/Title	COP FINALLY KILLS HIMSELF	VIÊN CẢNH SÁT CUỐI CÙNG ĐÃ TỰ KẾT LIỄU ĐỜI MÌNH
+Newspapers/TRIBUNAL/Description	Streets run red with blood in the Martinaise district of Revachol where several people belonging to the Débardeurs' Union of Martinaise and two members of the Revachol Citizens Militia are gunned down by three unidentified assailants. Witnesses report heavy machine gun fire and note that the incident was over very quickly. The heavily armoured attackers vanished immediately after the bloodbath.\n\n "Savage barbarians," Garte a manager of the cafeteria, *Whirling-in-Rags*, commented. "They had no respect for the architecture nor the well-being of bystanders. Bullets were flying in the mess-hall. It's a wonder that no one else was killed." 	Đường phố nhuộm đỏ máu tại quận Martinaise, Revachol khi nhiều thành viên Nghiệp đoàn Bốc vác Martinaise cùng hai sĩ quan Dân quân Công dân Revachol bị ba kẻ tấn công lạ mặt xả súng. Quản lý quán *Whirling-in-Rags* Lawrence Garte lên án sự tàn bạo của nhóm sát thủ mặc giáp nặng đã biến mất ngay sau vụ thảm sát.
+Newspapers/TRIBUNAL/Title	11 DEAD IN A BLOODY SHOOT-OUT IN MARTINAISE	11 NGƯỜI THIỆT MẠNG TRONG VỤ ĐẤU SÚNG ĐẪM MÁU TẠI MARTINAISE
+Newspapers/WATERLOCK/Description	Citizens left in shock as a police officer, reportedly from the 41st precinct, electrocuted himself with a high-grade industrial current at the Martinaise Canal water lock.\n\n"I don't know what the hell he was thinking," a technician sent to repair the water lock commented.	Người dân kinh hoàng khi một sĩ quan cảnh sát thuộc đồn 41 tự giật điện mình bằng dòng điện công nghiệp cao thế tại âu tàu Kênh Martinaise. Một kỹ thuật viên sửa chữa thốt lên: "Tôi chẳng hiểu nổi anh ta đang nghĩ cái quái gì nữa."
+Newspapers/WATERLOCK/Title	DERANGED COP ELECTROCUTES SELF	CẢNH SÁT MẤT TRÍ TỰ GIẬT ĐIỆN CHẾT TẠI ÂU TÀU
+Difficulties/DIFFICULTY_CHALLENGING	Challenging	Thử thách
+Difficulties/DIFFICULTY_EASY	Easy	Dễ
+Difficulties/DIFFICULTY_FORMIDABLE	Formidable	Gay go
+Difficulties/DIFFICULTY_GODLY	Godly	Thần thánh
+Difficulties/DIFFICULTY_HEROIC	Heroic	Anh hùng
+Difficulties/DIFFICULTY_IMPOSSIBRU	Impossible	Bất khả thi
+Difficulties/DIFFICULTY_LEGENDARY	Legendary	Huyền thoại
+Difficulties/DIFFICULTY_MEDIUM	Medium	Trung bình
+Difficulties/DIFFICULTY_NO_NAME	Target number	Số mục tiêu
+Difficulties/DIFFICULTY_TRIVIAL	Trivial	Tầm thường
+Area Names/Block-in Playground	Block-in Playground	Khu thử nghiệm
+Area Names/Capeside-apartments-int	Capeside apartments	Chung cư Capeside
+Area Names/Capeside-boytoy-int	Capeside apartments	Chung cư Capeside
+Area Names/Capeside-coalchamber-int	Capeside apartments	Chung cư Capeside
+Area Names/Capeside-smoker-int	Capeside apartments	Chung cư Capeside
+Area Names/Capeside-wcw-int	Capeside apartments	Chung cư Capeside
+Area Names/Character Select Screen	Character Select Screen	Màn hình Tạo Nhân vật
+Area Names/Church-int	Church	Nhà thờ
+Area Names/Crypto-garys-apt-int	Gary's apartment	Căn hộ của Gary
+Area Names/Cunos-shack-int	Cuno's shack	Chòi của Cuno
+Area Names/Doomed-commerce-int-f1	Bookstore	Hiệu sách
+Area Names/Doomed-commerce-int-f2	Doomed Commercial Area	Khu Thương Mại Bị Nguyền Rủa
+Area Names/Doomed-commerce-int-s1	Doomed Commercial Area	Khu Thương Mại Bị Nguyền Rủa
+Area Names/Dream-2	Dreamscape	Cõi Mộng
+Area Names/Dream-3-ext	Dreamscape	Cõi Mộng
+Area Names/Dream-3-int	Dreamscape	Cõi Mộng
+Area Names/FV-house-int	Fishing village	Làng chài
+Area Names/FV-shack-int	Fishing village	Làng chài
+Area Names/Feld-int	Feld building	Tòa nhà Feld
+Area Names/Init	Initialize	Khởi tạo
+Area Names/Instigators-lair-int	Feld building	Tòa nhà Feld
+Area Names/Kiosque-int	Frittte kiosk	Quầy Frittte
+Area Names/Martinaise-ext	Martinaise	Martinaise
+Area Names/Pawnshop-int	Pawnshop	Tiệm cầm đồ
+Area Names/Sea-fortress-int	Sea Fortress	Pháo đài Biển
+Area Names/Second-home-int	Second home	Ngôi nhà thứ hai
+Area Names/Secretary-int	Harbour	Bến cảng
+Area Names/Tent-int	Tent	Lều trại
+Area Names/Union-boss-int	Harbour	Bến cảng
+Area Names/Union-container-int	Harbour	Bến cảng
+Area Names/Whirling-int-f1	Whirling-in-Rags	Whirling-in-Rags
+Area Names/Whirling-int-f2	Whirling-in-Rags	Whirling-in-Rags
+Area Names/Whirling-int-f3	Whirling-in-Rags	Whirling-in-Rags
+Area Names/Whirling-int-f3-antechamber	Whirling-in-Rags	Whirling-in-Rags
+Area Names/Communstudent-int	Capeside apartments	Chung cư Capeside
+Area Names/Dream-4	Dreamscape	Cõi Mộng
+Archetypes/ARCHETYPE_CREATE_DESCRIPTION	Create your own character.	Tự tạo nhân vật theo ý bạn.
+Archetypes/ARCHETYPE_CREATE_TEXT	Create your own	Tự tạo nhân vật
+Archetypes/ARCHETYPE_DESC_DETECTIVE	Sharp mover and thinker, with keen senses. a well-balanced, all around character -- but not spectacular at anything.	Nhanh nhẹn, sâu sắc và giác quan nhạy bén. Một nhân vật cân bằng toàn diện -- nhưng không nổi trội hẳn ở mặt nào.
+Archetypes/ARCHETYPE_DESC_PHYSICAL	Extremely physical. Interacts with the world through his body. Gets things done, but dumb as a rock.	Thể chất cực mạnh. Tương tác với thế giới bằng cơ bắp. Giải quyết việc gọn lẹ, nhưng đầu óc đặc sệt như đá.
+Archetypes/ARCHETYPE_DESC_SENSITIVE	Very psychological. A magnetic personality, but unstable. (Might begin to lose his mind.)	Thiên về tâm lý. Sở hữu sức hút đầy ma lực, nhưng bất ổn. (Có nguy cơ mất trí.)
+Archetypes/ARCHETYPE_DESC_THINKER	Extremely intelligent. Very bad with people. Knows interesting facts, comes up with original ideas.	Trí tuệ siêu việt. Cực tệ trong giao tiếp. Biết đủ thứ sự thật thú vị và nảy ra những ý tưởng độc đáo.
+Archetypes/ARCHETYPE_NAME_DETECTIVE	Detective	Thám tử
+Archetypes/ARCHETYPE_NAME_PHYSICAL	Physical	Cơ bắp
+Archetypes/ARCHETYPE_NAME_SENSITIVE	Sensitive	Nhạy cảm
+Archetypes/ARCHETYPE_NAME_THINKER	Thinker	Tư duy
+Archetypes/ARCHETYPE_SELECT_TITLE	Select archetype	Chọn nguyên mẫu
+Actors/0x0100000400000767/LongDescription	COOL FOR: ANALYSTS. PURE RATIONALISTS. OBVIOUSLY LOGICIANS.\n\nLogic urges you to analyze the living daylights out of the case. It enables you to piece evidence together, detect inconsistencies in statements, and impress everyone with your astonishing conclusions. It's the bread and butter of many a detective.\n\nAt high levels, Logic will be able to solve even the most complicated puzzle. You will be very proud, and thus susceptible to intellectual flattery; for those blinded by their own brilliance often miss important clues. With low levels of Logic, you’re going to have a hard time solving even the simplest puzzle. Even if you find the pieces, good luck putting them together.	HỢP VỚI: NHÀ PHÂN TÍCH. NGƯỜI DUY LÝ THUẦN TÚY. NHÀ LOGIC HỌC.\n\nLogic thúc giục bạn phân tích từng kẽ hở của vụ án. Nó giúp bạn xâu chuỗi chứng cứ, phát hiện điểm mâu thuẫn trong lời khai và khiến mọi người nể phục với những kết luận sắc bén.\n\nỞ cấp độ cao, Logic giải mã được cả những câu đố hóc búa nhất, nhưng sự kiêu hãnh trí tuệ có thể khiến bạn bỏ sót manh mối quan trọng. Ở cấp độ thấp, ngay cả câu đố đơn giản nhất cũng thành cực hình.
+Actors/0x0100000400000767/Name	Logic	Logic
+Actors/0x0100000400000767/short_description	Wield raw intellectual power. Deduce the world.	Vận dụng sức mạnh trí tuệ thuần túy. Suy luận cả thế giới.
+Actors/0x010000040000076B/LongDescription	COOL FOR: THINKERS. HISTORIANS. TRIVIA FREAKS.\n\nEncyclopedia makes you a know-it-all, turning your mind into a database of facts. It enables you to draw on these facts innately, offering a wealth of background knowledge to all things related and unrelated to your case. Who knows when the history of cigarette brands will provide the breakthrough you need to arrest a murderer – or when knowledge of pre-Revolutionary guns might save a life?\n\nAt high levels, Encyclopedia shares this wealth of knowledge to an almost overwhelming degree – while it may give you crucial breakthroughs, it more often will clutter your mind with useless tidbits. With low levels of Encyclopedia, though, you’ll be forced to work with only the clues in front of you. Without any background knowledge, copping is going to be tough stuff.	HỢP VỚI: NHÀ TƯ TƯỞNG. SỬ GIA. NGƯỜI MÊ KIẾN THỨC VẶT.\n\nBách khoa biến tâm trí bạn thành kho dữ liệu sống khổng lồ, cung cấp tri thức nền về mọi thứ liên quan lẫn không liên quan tới vụ án.\n\nỞ cấp độ cao, nó mang tới nhiều đột phá đắt giá nhưng cũng dễ làm rối trí vì vô số thông tin thừa. Ở cấp độ thấp, bạn chỉ có thể xoay xở với những manh mối ngay trước mắt.
+Actors/0x010000040000076B/Name	Encyclopedia	Bách khoa
+Actors/0x010000040000076B/short_description	Call upon all your knowledge. Produce fascinating trivia.	Huy động mọi kiến thức bạn có. Tung ra hàng loạt tri thức thú vị.
+Actors/0x010000040000076F/LongDescription	COOL FOR: DREAMERS. PARA-NATURAL INVESTIGATORS. MENTAL CREATORS.\n\nInland Empire is the unfiltered wellspring of imagination, emotion, and foreboding. It enables you to grope your way through invisible dimensions of reality, gaining insight into that which sight can’t see. What’s really going? What do these enigmatic riddles mean for the world-fate?\n\nAt high levels, Inland Empire animates the inanimate. You’ll have conversations with your clothing, conversations that may change the course of the investigation if you’re not thrown in the loony bin first. With low Inland Empire, however, you’ll be void of imagination – and character. And then how will you shape the cosmos?	HỢP VỚI: KẺ MỘNG MƠ. THÁM TỬ SIÊU NHIÊN. NHÀ KIẾN TẠO TÂM LINH.\n\nNội tâm huyền bí là suối nguồn thuần khiết của trí tưởng tượng, cảm xúc và điềm báo. Nó giúp bạn lần mò qua những chiều không gian vô hình của thực tại.\n\nỞ cấp độ cao, bạn thậm chí trò chuyện được với cả quần áo đang mặc. Ở cấp độ thấp, tâm hồn sẽ khô cằn thiếu trí tưởng tượng và bản sắc.
+Actors/0x010000040000076F/Name	Inland Empire	Nội tâm huyền bí
+Actors/0x010000040000076F/short_description	Hunches and gut feelings. Dreams in waking life.	Linh cảm và trực giác sâu thẳm. Những giấc mơ giữa đời thực.
+Actors/0x0100000400000773/LongDescription	COOL FOR: JUDGES OF CHARACTER. INTERVIEWERS. INTERROGATORS.\n\nEmpathy breaks into the souls of others and forces you to feel what’s inside. It enables you to notice social cues others may miss: perhaps a hidden sadness you could coax out a little more, a strange joy from someone who should be bereaved, or a hidden resentment that could return to harm you later.\n\nAt high levels, Empathy really puts you in other people’s shoes. You’ll cry for their sorrows, punch walls to relieve their angers, and be an even more unstable cop. With low Empathy, however, you’ll be an ungainly beast unable to talk to anyone without upsetting them.	HỢP VỚI: NGƯỜI ĐỌC VỊ NHÂN TÂM. NGƯỜI PHỎNG VẤN. ĐIỀU TRA VIÊN.\n\nThấu cảm xâm nhập vào tâm hồn người đối diện và buộc bạn cảm nhận những gì bên trong họ, giúp nhận ra nỗi buồn giấu kín hay sự phẫn uất tiềm ẩn.\n\nỞ cấp độ cao, bạn đặt mình trọn vẹn vào vị trí người khác đến mức dễ mất kiểm soát. Ở cấp độ thấp, bạn vụng về và dễ làm phật lòng người đối thoại.
+Actors/0x0100000400000773/Name	Empathy	Thấu cảm
+Actors/0x0100000400000773/short_description	Understand others. Work your mirror neurons.	Thấu hiểu người khác. Đánh thức các nơ-ron phản chiếu.
+Actors/0x0100000400000918/LongDescription	COOL FOR: CREATIVES. PSYCHEDELIC FANCIERS. CRITICS.\n\nConceptualization has a special role it wants you to play in this world – not the role of cop, but of Art Cop. It enables you to make fresh associations, to delve into world-concepts from Jan Kaarp’s postmodernist karperie, to Revachol’s arabesque architectural style dideridada, and even the concept of HARDCORE – and then, importantly, to add your own contribution to these works.\n\nAt high levels, Conceptualization makes you go big – perhaps too big. It is ostentatious, demanding grand displays. Why live life when you can throw yourself into a live volcano? At low levels, however, you will be unable to see the world in a creative light. You’ll be unable to contribute to conversations in an art gallery. Only boring people will invite you to their dust parties.	HỢP VỚI: NGƯỜI SÁNG TẠO. DÂN MÊ ẢO GIÁC. NHÀ PHÊ BÌNH.\n\nÝ niệm hóa không muốn bạn chỉ làm cảnh sát bình thường mà phải trở thành Cảnh sát Nghệ thuật, tạo nên những liên tưởng tươi mới đầy chất thơ.\n\nỞ cấp độ cao, nó đòi hỏi những màn trình diễn vĩ cuồng. Ở cấp độ thấp, thế giới trở nên nhạt nhòa và vô vị.
+Actors/0x0100000400000918/Name	Conceptualization	Ý niệm hóa
+Actors/0x0100000400000918/short_description	Understand creativity. See Art in the world.	Thấu hiểu sáng tạo. Nhìn thấy Nghệ thuật trong thế giới.
+Actors/0x01000004000009A7/LongDescription	COOL FOR: FIGHTERS WHO CAN TAKE A HIT. LOOKOUTS WHO DON’T SLEEP. HUMAN BATTERIES.\n\nEndurance is your metabolism and circulatory system. It improves your Health – one of the two health pools in the game. It enables to survive being a cop. Who cares if you can’t aim a gun, if you can take a few bullets? Why be afraid of drugs that hurt your health if you’re a very, very healthy man?\n\nAt high levels, Endurance enables you to take a few knocks to the head, enjoy a greater quantity of drugs, and shake off a few cardiac arrests – it makes you a powerful man, who looks down on the weaklings who can’t keep up. However, cops with low Endurance are likely to struggle. The body is frail already, and the flesh of a cop will often be tested. And if it doesn’t pass, it dies.	HỢP VỚI: CHIẾN BINH LÌ ĐÒN. NGƯỜI GÁC ĐÊM KHÔNG NGỦ. CỖ MÁY BỀN BỈ.\n\nSức bền quyết định hệ tuần hoàn, khả năng trao đổi chất và trực tiếp tăng Sinh lực của bạn – một trong hai thanh máu sống còn của trò chơi.\n\nỞ cấp độ cao, bạn trụ vững trước chấn thương, rượu bia và cơn trụy tim. Ở cấp độ thấp, cơ thể mong manh sẽ liên tục đưa bạn tới bờ vực tử thần.
+Actors/0x01000004000009A7/Name	Endurance	Sức bền
+Actors/0x01000004000009A7/short_description	Take the blows. Don’t let the world kill you.	Chịu đựng đòn đánh. Đừng để thế giới hạ gục bạn.
+Actors/0x0100000400000B11/LongDescription	COOL FOR: MUSCLE MEN. BARE-KNUCKLE BRAWLERS. GYM TEACHERS.\n\nPhysical Instrument is not only your muscles and your skeleton – it is your ability to use them effectively. It enables you to do push-ups, sit-ups, knock-out punches and 360-degree spin-kicks. It's a one size fits all solution to thriving and surviving in a physical world.\n\nAt high levels, Physical Instrument breaks doors, chains, and bones, and it makes you laugh at the namby-pansies who can’t. You’ll be manned-up, encouraging others to curl iron until they’re manned-up too. At low levels, however, you’ll have a hard time arresting anyone who isn’t infirm or already dead. Indeed, engaging in physical confrontations could leave you in either state. 	HỢP VỚI: NGƯỜI CƠ BẮP. VÕ SĨ ĐƯỜNG PHỐ. HUẤN LUYỆN VIÊN.\n\nThể chất đại diện cho cơ bắp, khung xương và khả năng tung đòn uy lực nhằm phá cửa, bẻ khóa xích hay khuất phục đối phương.\n\nỞ cấp độ cao, bạn sẵn sàng húc đổ mọi rào cản vật lý. Ở cấp độ thấp, ngay cả việc bắt giữ nghi phạm yếu ớt cũng thành gian nan.
+Actors/0x0100000400000B11/Name	Physical Instrument	Thể chất
+Actors/0x0100000400000B11/short_description	Flex powerful muscles. Enjoy healthy organs.	Gồng cơ bắp cuồn cuộn. Tận hưởng thân thể cường tráng.
+Actors/0x0100000400000BC3/LongDescription	COOL FOR: FINE DETAIL DETECTIVES. SENSUALISTS. URBAN SCAVENGERS.\n\nPerception wants you to be open to the world – with eyes, ears, and nose working at full capacity. It enables you to take in what others don’t notice. The little wad of bills hid away in the sugar bowl; the odor of a perp, hiding beneath the floor boards; the gulp of a suspect, after claiming they’ve nothing to hide.\n\nAt high levels, Perception takes in every final detail of the physical world – enough to overwhelm all but the strongest mind. However, with low levels, you are going to miss out on everything. After all, you can’t arrest what you can’t see, hear, or smell.	HỢP VỚI: THÁM TỬ SOI CHI TIẾT. NGƯỜI NHẠY GIÁC QUAN. KẺ LỤC TÌM ĐÔ THỊ.\n\nTri giác mở rộng mắt, tai và mũi hết công suất để thu nhận xấp tiền giấu kín hay mùi kẻ trốn dưới sàn.\n\nỞ cấp độ cao, mọi chi tiết nhỏ nhặt đều hiện rõ mồn một. Ở cấp độ thấp, bạn sẽ bỏ lỡ vô số manh mối hiển hiện ngay trước mắt.
+Actors/0x0100000400000BC3/Name	Perception	Tri giác
+Actors/0x0100000400000BC3/short_description	See, hear, and smell everything. Let no detail go unnoticed.	Nhìn, nghe và ngửi mọi thứ. Không để sót một chi tiết nào.
+Actors/0x0100000400000BC7/LongDescription	COOL FOR: CITY LOVERS.  THE WISEST OF THE STREET WISE. THE GENUINELY SUPRA-NATURAL.\n\nShivers come when the temperature drops and you become more keenly aware of your surroundings. It enables you to hear the city itself, to truly belong to the streets. It is a supra-natural ability; old wrongs play out in present time, scenes across the city happen in front of you. But who is speaking to you?  \n\nAt high levels, Shivers may make you seem mad to the outside world – as you listen to the city, you don’t listen to others. Your superiors may begin to worry. With a low Shivers, though you will seldom hear the city speaking to you – and if you cannot hear it, how can you ever save it?	HỢP VỚI: NGƯỜI YÊU ĐÔ THỊ. BẬC THẦY ĐƯỜNG PHỐ. KẺ CẢM ỨNG SIÊU NHIÊN.\n\nRùng mình trỗi dậy khi cơn gió lạnh thổi qua, cho phép bạn nghe thấy tiếng nói của chính Revachol và những cảnh tượng đang diễn ra khắp thành phố.\n\nỞ cấp độ cao, người ngoài có thể tưởng bạn mất trí vì mải nghe thành phố thì thầm. Ở cấp độ thấp, sợi dây kết nối kỳ diệu ấy sẽ câm lặng.
+Actors/0x0100000400000BC7/Name	Shivers	Rùng mình
+Actors/0x0100000400000BC7/short_description	Raise the hair on your neck. Tune in to the city.	Nổi da gà gáy. Lắng nghe nhịp đập của thành phố.
+Actors/0x0100000800000BAC/Name	Perception (Smell)	Tri giác (Khứu giác)
+Actors/0x0100000800000BB0/Name	Perception (Hearing)	Tri giác (Thính giác)
+Actors/0x0100000800000BB8/Name	Perception (Taste)	Tri giác (Vị giác)
+Actors/0x0100000800000BBC/Name	Perception (Sight)	Tri giác (Thị giác)
+Actors/0x0100000A00000016/LongDescription	COOL FOR: IDEOLOGUES. CONVERSATIONALISTS. WOULD-BE-POLITICIANS.\n\nRhetoric urges you to debate, make intellectual discourse, nitpick – and win. It enables you to break down arguments and hear what people are really saying. You’ll spot fallacies as soon as they’re used -- what exactly did the waiter leave out of their testimony? What was the dancer trying to divert you from? Was that double entendre intended, or did you just get an accidental lead? \n\nAt high levels, Rhetoric will make you an impressive political beast – one whose beliefs are impenetrable. Which is to say, one whose mind will not change; one who will calcify. With low Rhetoric, though, you’ll have a hard time of shooting down any argument. Nailing people to their testimonies will be neigh impossible.	HỢP VỚI: NHÀ TƯ TƯỞNG CHÍNH TRỊ. NGƯỜI TRANH BIỆN. CHÍNH TRỊ GIA.\n\nHùng biện thôi thúc bạn mổ xẻ lập luận, vạch trần ngụy biện và ép đối phương bộc lộ điều họ đang giấu giếm.\n\nỞ cấp độ cao, bạn trở thành cỗ máy chính trị bảo thủ khó lay chuyển. Ở cấp độ thấp, bạn khó lòng bắt bẻ được ai trong lời khai.
+Actors/0x0100000A00000016/Name	Rhetoric	Hùng biện
+Actors/0x0100000A00000016/short_description	Practice the art of persuasion. Enjoy rigorous intellectual discourse.	Thực hành nghệ thuật thuyết phục. Đấu lý sắc bén.
+Actors/0x0100000A0000001A/LongDescription	COOL FOR: UNDERCOVER COPS. THESPIANS OF THE STAGE. PSYCHOPATHS.\n\nDrama urges you to treat the world as a stage – and on it, to perform. It enables you to lie, to concoct the most elaborate and wonderful stories; to take on ingenious personas and perform acts of stagecraft in an entertaining amalgam of fourberie and deceit! As well, it enables you to see through would-be actors and their false antics. If they lie, you’ll know. Immediately.\n\nAt high levels, Drama may render you an insufferable thespian – one prone to hysterics and bouts of paranoia; for to know the world is a stage is to know that Truth is a Vanity. However, with low Drama you cannot lie – or discern when others lie. And a cop who can't do either is a cop who's soon going to be lying six feet under.	HỢP VỚI: CẢNH SÁT CHÌM. DIỄN VIÊN SÂN KHẤU. BẬC THẦY ĐÓNG KỊCH.\n\nKịch nghệ biến cả thế giới thành sân khấu, giúp bạn dựng chuyện thuyết phục lẫn lật tẩy ngay lập tức khi kẻ khác diễn kịch trước mặt mình.\n\nỞ cấp độ cao, sự kịch tính dễ đẩy bạn tới hoang tưởng. Ở cấp độ thấp, bạn vừa không biết nói dối vừa dễ bị lừa gạt.
+Actors/0x0100000A0000001A/Name	Drama	Kịch nghệ
+Actors/0x0100000A0000001A/short_description	Play the actor. Lie – and detect lies.	Nhập vai diễn viên. Nói dối -- và phát hiện kẻ nói dối.
+Actors/0x0100000A0000001E/LongDescription	COOL FOR: FORENSIC SCIENTISTS. TACTICAL FIGHTERS. MATH-MINDED PEOPLE.\n\nVisual Calculus verses you not only in the laws of the state, but the laws of nature. It enables you to create virtual crime-scene models in your mind’s eye. You’ll see how a bullet shattered the glass, and from that trace its trajectory with mathematical precision. You’ll also count so many footprints – and at a glance discern shoe size and design; as well as the height, weight, and gender of the one who wore them.\n\nAt high levels, Visual Calculus makes the world reveal its secrets to you – but you may be so absorbed by your mind-diorama, you don’t notice as crooks steal your pants. However, at low levels, your mind’s eye will be blind. Reconstructing crime scenes will be difficult without outside help.	HỢP VỚI: CHUYÊN GIA PHÁP Y. CHIẾN THUẬT GIA. NGƯỜI GIỎI TOÁN HÌNH.\n\nPhép tính trực quan dựng lại mô hình hiện trường ảo trong tâm trí: đo quỹ đạo viên đạn vỡ kính hay cỡ giày, chiều cao từ dấu chân để lại.\n\nỞ cấp độ cao, mọi vết tích vật lý đều kể lại chân tướng. Ở cấp độ thấp, bạn khó tự mình tái hiện lại hiện trường.
+Actors/0x0100000A0000001E/Name	Visual Calculus	Phép tính trực quan
+Actors/0x0100000A0000001E/short_description	Reconstruct crime scenes. Make laws of physics work for the Law.	Tái dựng hiện trường vụ án. Bắt quy luật vật lý phục vụ công lý.
+Actors/0x0100000A00000022/LongDescription	COOL FOR: UNSTOPPABLE FIGHTERS. GUYS WHO WON’T DIE. MASOCHISTS.\n\nPain Threshold ignores damage so you can push on, bloodied and crawling, to the bitterest end. It enables you to negate damage you would otherwise take. Even mental pain – heartache and loneliness. In fact, these things can become a thrill you seek out and perversely revel in.\n\nAt high levels, Pain Threshold turns in on itself in seriously unhealthy way, with full-on self-destructive behaviour. With a low Pain Threshold, however, you will suffer too easily. Even a slap from a teenager will make you whine and complain.	HỢP VỚI: CHIẾN BINH BẤT KHUẤT. KẺ KHÔNG GỤC NGÃ. NGƯỜI CHỊU ĐÒN.\n\nNgưỡng đau giúp bạn gạt bỏ đau đớn thể xác lẫn tinh thần để lê bước tiếp tới phút cuối cùng, đôi khi biến thương tích thành khả năng chống chịu.\n\nỞ cấp độ cao, nó dễ dẫn tới xu hướng tự hủy hoại. Ở cấp độ thấp, chỉ một cái tát nhẹ cũng khiến bạn rên rỉ.
+Actors/0x0100000A00000022/Name	Pain Threshold	Ngưỡng đau
+Actors/0x0100000A00000022/short_description	Shrug off the pain. They’ll have to hurt you more.	Phớt lờ cơn đau. Chúng sẽ phải đánh mạnh hơn nữa.
+Actors/0x0100000A00000026/LongDescription	COOL FOR: HIGH-FLIERS. PARTY ENTHUSIASTS. COPS WHO NEED LIGHTNING.\n\nElectrochemistry is the animal within you, the beast longing to be unleashed to indulge and enjoy. It enables you to take drugs with fewer negative side-effects. It also enables you to better investigate lurid matters – if you need to understand a chemical breakdown, or talk to someone blasted out of their mind, or understand sexual dynamics, Electrochemistry is there to guide you.\n\nAt high levels, Electrochemistry makes you a man of unrestrained pleasure – an unrepentant lothario who leers at people with a bottle of speed and a plastic bendy straw in either hand. But with a low Electrochemistry, you’ll be too innocent to be effective. Without a working knowledge of drugs and sex, the city will be difficult to understand.	HỢP VỚI: DÂN BAY LẮC. NGƯỜI MÊ TIỆC TÙNG. CẢNH SÁT CẦN TỈNH TÁO BẰNG THUỐC.\n\nĐiện hóa sinh là con thú bản năng thèm khát khoái lạc bên trong bạn, giúp giảm tác dụng phụ của thuốc và đọc vị những kẻ nghiện ngập hay chuyện xác thịt.\n\nỞ cấp độ cao, cơn thèm khoái cảm dễ lấn át lý trí. Ở cấp độ thấp, bạn quá ngây thơ trước mặt tối đường phố.
+Actors/0x0100000A00000026/Name	Electrochemistry	Điện hóa sinh
+Actors/0x0100000A00000026/short_description	Go to party planet. Love and be loved by drugs.	Bước vào hành tinh tiệc tùng. Đắm chìm trong chất kích thích.
+Actors/0x0100000A0000002A/LongDescription	COOL FOR: TRICK-SHOOTERS. SNIPERS. JUGGLERS.\n\nHand / Eye Coordination loves the interactions between you and things that fly in the air. It enables you to catch coins from mob bosses, shoot straight, and understand firearms intimately. Want to know the precise make and mark of a pistol? H/E Coordination's got you. Want to shoot someone with it? Ditto.\n\nAt high levels, Hand / Eye Coordination makes you deadly – supposing you’ve a weapon in your hand. But once you do, H/E Coordination will compel you to take the shot – even if it’s not the best approach. At low levels, however, you’ll be even more of a disaster in waiting. Because when the guns go off – and they always do – you’ll probably hit the wrong target.	HỢP VỚI: XẠ THỦ. NGƯỜI BẮN TỈA. DIỄN VIÊN TUNG HỨNG.\n\nPhối hợp Tay/Mắt kiểm soát tương tác với súng đạn và vật thể bay: bắt đồng xu trên không hay bóp cò chuẩn xác.\n\nỞ cấp độ cao, cầm súng lên là bạn chỉ muốn nổ súng ngay lập tức. Ở cấp độ thấp, lúc tiếng súng vang lên bạn rất dễ bắn trượt mục tiêu.
+Actors/0x0100000A0000002A/Name	Hand/Eye Coordination	Phối hợp Tay/Mắt
+Actors/0x0100000A0000002A/short_description	Ready? Aim and fire.	Sẵn sàng chưa? Ngắm và bắn.
+Actors/0x0100000A0000002E/LongDescription	COOL FOR: SHOT-DODGERS. THINKERS ON THEIR FEET. PINBALL-HEADS.\n\nReaction Speed is the agility of your body and mind. It is instinct. It enables you to dodge punches, knives, bullets. Also sucker punches of the verbal kind. You'll be more streetwise, never lost for words or lacking a witty comeback. Your mental alacrity lets you connect little details on the fly, working in tandem with your Intellect skills.\n\nAt high levels, Reaction Speed makes your twitch-reflex freakishly good. However, when your body acts before your mind, innocent situations can turn bad fast. You're high strung, overly alert. At low levels, though, you won’t be the one shooting first – which probably means you won’t be shooting at all.	HỢP VỚI: NGƯỜI NÉ ĐẠN. KẺ NHẠY BÉN TỨC THÌ.\n\nPhản xạ nhanh là bản năng chớp nhoáng của cả cơ thể lẫn đầu óc, giúp né đòn đánh, dao găm và đáp trả miệng lưỡi kịp lúc.\n\nỞ cấp độ cao, bạn phản ứng nhanh đến mức dễ hành động trước khi kịp suy nghĩ. Ở cấp độ thấp, bạn luôn chậm một nhịp khi nguy hiểm ập tới.
+Actors/0x0100000A0000002E/Name	Reaction Speed	Phản xạ nhanh
+Actors/0x0100000A0000002E/short_description	The quickest to react. An untouchable man.	Phản ứng nhanh nhất. Kẻ bất khả xâm phạm.
+Actors/0x0100000A00000032/LongDescription	COOL FOR: ACROBATS. THIEVES. UNBEARABLE SHOW-OFFS.\n\nSavoir Faire urges you to be better than you are: it urges you to be disco. Slip by others in Samaran boxing style, then tumble out the back with unexpected acrobatics. It enables you to move with silent footsteps, to groove to a good beat, and to lift useful evidence off perps without them noticing. It also makes you a cooler cop, whose athletic flair will certainly impress the citizenry.\n\nAt high levels, Savoir Faire will make you the King of Cool – which is as much to say, the most stylish douchebag in Revachol. Nobody will see you until you’re ready to be seen; and then, they’ll get the full treatment, whether they want it or not. At low levels, however, you’ll be a bumbling, feckless cop unable to catch a pair of keys thrown by your partner without losing an eye.	HỢP VỚI: DIỄN VIÊN NHÀO LỘN. ĐẠO CHÍCH. KẺ KHOE MẼ PHONG CÁCH.\n\nKhéo léo thúc đẩy bạn bước đi nhẹ tênh, nhào lộn ngoạn mục, móc đồ kín đáo và tỏ ra cực kỳ ngầu theo phong cách Samaran.\n\nỞ cấp độ cao, bạn biến mình thành kẻ làm màu bậc nhất Revachol. Ở cấp độ thấp, bạn vụng về tới mức đánh rơi cả chùm chìa khóa.
+Actors/0x0100000A00000032/Name	Savoir Faire	Khéo léo
+Actors/0x0100000A00000032/short_description	Sneak under their noses. Stun with immense panache.	Lẻn ngay dưới mũi họ. Gây choáng váng bằng phong thái hào hoa.
+Actors/0x0100000A00000036/LongDescription	COOL FOR: MACHINISTS. TINKERERS. INSTRUMENT PLAYERS.\n\nInterfacing wants you to connect to machines: to use and improve them, because that makes you a better human organism. It enables you to understand interactions with machines – be that how to repair the motor of a Kineema motor carriage, how to analyze the way a suspect used a pen, or how to re-figure electrical circuits. It even lets you steal keys off a keyring without being noticed.\n\nAt high levels, Interfacing will isolate you from society – why bother with people when you can talk to machines? And why bother with things like money when you can just pocket that display sandwich? At low levels, however, you will have a crucial part of the world cut off from you. People use machines to commit crimes all the time – if you can’t understand how a crime was accomplished, how can you solve it?	HỢP VỚI: THỢ MÁY. NGƯỜI TÒ MÒ ĐỒ CƠ KHÍ. NHẠC CÔNG.\n\nThao tác kỹ thuật giúp bạn sửa động cơ xe Kineema, đọc hiểu mạch điện, cạy khóa và trộm đồ êm ru.\n\nỞ cấp độ cao, máy móc còn thân thiết hơn con người. Ở cấp độ thấp, bạn hoàn toàn mù tịt trước công cụ gây án công nghệ.
+Actors/0x0100000A00000036/Name	Interfacing	Thao tác kỹ thuật
+Actors/0x0100000A00000036/short_description	Master machines. Pick locks and pockets.	Làm chủ máy móc. Cạy khóa và móc túi.
+Actors/0x0100000A0000003A/LongDescription	COOL FOR: CARD PLAYERS. MILITARY FETISHISTS. COOL PEOPLE.\n\nComposure wants you to not crack: or, at least, it wants you to not crack in front of other people. It enables you to put up a strong front. It keeps your emotions hidden from the world and helps you to read the body language of others – to sense the cracks in their own composure. As well, it keeps you looking good while you do it. You’ll rock that disco outfit a lot more if you don’t slouch.\n\nAt high levels, Composure makes you tuck your gut in and maintain a stern expression. Even lying in bed, late night when no one else can see you, you’ll have to keep it up. You’ll never be able to stop. With low Composure, though, you’ll always be the first to crack. Every cop’s got a point when all that fear and rage comes spilling out – and the ones who unleash it don’t stay on the force much longer. Perhaps worse still, you won’t even make the ranks of Fashion Police.	HỢP VỚI: TAY CHƠI BÀI. NGƯỜI MÊ TÁC PHONG QUÂN ĐỘI. DÂN NGẦU.\n\nĐiềm tĩnh giúp bạn giấu kín cảm xúc, đọc vị sơ hở ngôn ngữ cơ thể của kẻ khác và giữ dáng vẻ chuẩn chỉnh trong bộ đồ sành điệu.\n\nỞ cấp độ cao, bạn hóp bụng giữ nét mặt nghiêm nghị ngay cả khi ngủ. Ở cấp độ thấp, bạn sẽ là người đầu tiên sụp đổ trước áp lực.
+Actors/0x0100000A0000003A/Name	Composure	Điềm tĩnh
+Actors/0x0100000A0000003A/short_description	Straighten your back. Keep your poker face.	Ưỡn thẳng lưng. Giữ khuôn mặt lạnh như tiền.
+Actors/0x0100000A0000003E/LongDescription	COOL FOR: SANE PEOPLE. WELL-ADJUSTED COPS. THE NON-SUICIDIAL.\n\nVolition urges you to be a good guy – to others and to yourself. It enables you to resist temptation: be it in a bottle, between a pair of legs, or at the end of an iron barrel which promises oblivion. Volition gives you the will to finish the investigation, improving your Morale – one of the two health pools in the game.\n\nAt high levels, Volition makes you hyper-sane. When you’re about to get funky, it keeps you normal. It’s a bit of a party-pooper. At low levels, however, you’ll have little Morale. Without it, you’ll be a profoundly unstable cop, falling apart at the seams as you make irreversible mistakes.	HỢP VỚI: NGƯỜI TỈNH TÁO. CẢNH SÁT CHỮNG CHẠC. NGƯỜI YÊU ĐỜI.\n\nÝ chí giữ bạn đứng vững trước cám dỗ rượu chè, dục vọng hay tuyệt vọng, đồng thời trực tiếp nâng thanh Tinh thần (Morale) của bạn.\n\nỞ cấp độ cao, nó là người giữ cửa cực kỳ lý trí. Ở cấp độ thấp, bạn dễ dàng gục ngã tinh thần trước những sai lầm không thể cứu vãn.
+Actors/0x0100000A0000003E/Name	Volition	Ý chí
+Actors/0x0100000A0000003E/short_description	Hold yourself together. Keep your Morale up.	Giữ vững bản thân. Duy trì thanh Tinh thần.
+Actors/0x0100000A00000042/LongDescription	COOL FOR: LEADERS. EXPERTS OF PSYCHOLOGICAL WARFARE. RESPECT-JUNKIES.\n\nAuthority urges you to assert and reassert your dominance over those around you. It enables you to understand the power dynamics of groups of thugs, know how far you can push a perpetrator, and how to establish control of situations.\n\nAt high levels, Authority demands respect; even a perceived slight could send you into knee-breaking mode. With low Authority, however, you’re forever in awkward situations – like when you suffer psychological breakdowns after you yell at teenagers and they laugh at you. 	HỢP VỚI: THỦ LĨNH. BẬC THẦY CHIẾN TRANH TÂM LÝ. KẺ KHÁT TÔN TRỌNG.\n\nUy quyền thúc giục bạn thiết lập trật tự, đọc vị cán cân quyền lực trong băng nhóm và ép kẻ phạm tội phải cúi đầu.\n\nỞ cấp độ cao, chỉ một cái nhìn thiếu tôn trọng cũng khiến bạn nổi đóa. Ở cấp độ thấp, ngay cả lũ thiếu niên cũng dám cười vào mặt bạn.
+Actors/0x0100000A00000042/Name	Authority	Uy quyền
+Actors/0x0100000A00000042/short_description	Intimidate the public. Assert yourself.	Áp đảo đám đông. Khẳng định vị thế bản thân.
+Actors/0x0100000A00000046/LongDescription	COOL FOR: DIPLOMATS. CHARMERS. SOCIOPATHS.\n\nSuggestion urges a soft-power approach. If people think they want what you want, you’ve already won. This skill enables you to implant ideas into the minds of others. You can make the citizens like you more. You can make gangsters turn on each other, too; many crime-rings have been broken by just a little doubt, after all.\n\nAt high levels, Suggestion makes you affable to everyone and more resistant to their charms in turn. But all that schmoozing and oozing charm will make you slimy. And you’ll know it, even if no one else does. With low levels of Suggestion, though, you’ll have difficulty getting any kind of rapport with others. You’ll be alone, both during the day and at night.	HỢP VỚI: NHÀ NGOẠI GIAO. NGƯỜI QUYẾN RŨ. KẺ THAO TÚNG.\n\nThuyết phục vận dụng quyền lực mềm: gieo rắc ý niệm vào tâm trí người khác để họ tưởng rằng đó chính là mong muốn của họ.\n\nỞ cấp độ cao, bạn dẻo miệng tới mức chính mình cũng thấy trơn trượt. Ở cấp độ thấp, thật khó để xây dựng thiện cảm với bất kỳ ai.
+Actors/0x0100000A00000046/Name	Suggestion	Thuyết phục
+Actors/0x0100000A00000046/short_description	Charm men and women. Play the puppet-master.	Lấy lòng nam nữ. Giật dây sau hậu trường.
+Actors/0x0100000A0000004A/LongDescription	COOL FOR: COPS. COP-AFICIONADOS. PRETEND-COPS.\n\nEsprit de Corps is the very spirit of policing: the cop-geist. It enables you to understand your blue-souled sisters and brothers – not only by picking up subtle signals from your partner, but by witnessing flash-sideways scenes as they play out in your precinct.\n\nAt high levels, you’ll be the very heart of the police force: not only willing and able but obliged to take a bullet for your partner. However, without Esprit de Corps you’ll be flying blind, unable to understand discreet remarks colleagues make in high-stakes situations; remarks that might just save your life.	HỢP VỚI: CẢNH SÁT CHÍNH HIỆU. NGƯỜI YÊU NGÀNH CÔNG AN.\n\nTinh thần đồng đội kết nối bạn với các anh chị em mặc sắc phục xanh, hiểu tín hiệu ngầm của cộng sự và thoáng thấy những chuyện đang diễn ra tại đồn.\n\nỞ cấp độ cao, bạn sẵn sàng đỡ đạn cho đồng đội. Ở cấp độ thấp, bạn lạc lõng trước những ẩn ý sống còn của đồng nghiệp.
+Actors/0x0100000A0000004A/Name	Esprit de Corps	Tinh thần đồng đội
+Actors/0x0100000A0000004A/short_description	Connect to Station 41. Understand cop culture.	Kết nối với Đồn 41. Thấu hiểu văn hóa ngành cảnh sát.
+Actors/0x01000011000010D8/LongDescription	COOL FOR: HIGH-STRUNG INVESTIGATORS. SHOOT-NOW-ASK-QUESTIONS-LATER COPS. SURPRISE HATERS.\n\nHalf Light is your fight-or-flight response. It enables you to sense the way situations are about to turn. It injects palpable fear into your heart – fear that urges you to act before it’s too late to act ever again; fear that makes you frighten others. It is the aggression that lets you squeeze every last drop of information out of a witness.\n\nAt high levels, Half Light makes you ultra-attuned to the world. It is perpetual fear – of your own shadow, of someone else’s name or scent. You’ll be ready, always, to pounce and physically interrogate passers-by. At low levels, however, you’ll find your survival instinct is lacking. And your methods limp-wristed. Those who respect violence will not respect you.	HỢP VỚI: ĐIỀU TRA VIÊN CĂNG THẲNG. CẢNH SÁT BẮN TRƯỚC HỎI SAU.\n\nBản năng sinh tồn bơm nỗi sợ hãi và cơn hung hãn vào huyết quản để đánh hơi nguy hiểm cận kề và uy hiếp nhân chứng khai thật.\n\nỞ cấp độ cao, bạn luôn căng như dây đàn, sẵn sàng vồ lấy người đi đường. Ở cấp độ thấp, bản năng tự vệ yếu ớt khiến kẻ thích bạo lực xem thường bạn.
+Actors/0x01000011000010D8/Name	Half Light	Bản năng sinh tồn
+Actors/0x01000011000010D8/short_description	Let the body take control. Threaten people.	Để cơ thể nắm quyền. Đe dọa đối phương.
+Area Names/Commustudent-int	Capeside apartments	Chung cư Capeside
+NET_WORTH	Net Worth	Tổng Tài sản
+Messages/ERROR_REPORT	You've encountered an error\n\nWill you send us a bug report so we can find a way to fix this issue?	Bạn vừa gặp một lỗi\n\nBạn có muốn gửi báo cáo lỗi để chúng tôi khắc phục sự cố này?
+ANNOTATION_MONEY_GAINED	Money gained	Nhận tiền
+SETTINGS_DETECTIVE_MODE	Detective mode	Chế độ Thám tử
+SETTINGS_STREAMER_MODE_DESCRIPTION	Streamer Mode replaces certain copyrighted pieces of music with alternative tracks safe for streaming.	Chế độ Streamer thay thế một số bản nhạc có bản quyền bằng nhạc an toàn để phát trực tiếp.
+SETTINGS_TWITCH_INTEGRATION_DESCRIPTION	With Twitch Integration, streamers can create polls so their viewers can influence gameplay. Viewers can vote for their favorite dialogue options and give temporary bonuses and penalties to the streamer's main attributes. They can also view the streamer's Character Sheet and Journal at any time.	Với Tích hợp Twitch, người phát trực tiếp có thể tạo bình chọn để người xem tương tác với lối chơi. Khán giả có thể bỏ phiếu cho câu thoại yêu thích, cộng/trừ chỉ số tạm thời và xem Hồ sơ nhân vật lẫn Nhật ký bất kỳ lúc nào.
+SETTINGS_DETECTIVE_MODE_DESCRIPTION	With Detective Mode active, interactable objects and characters in the game are automatically highlighted with a light border when the player character approaches them.	Khi bật Chế độ Thám tử, các vật thể và nhân vật có thể tương tác sẽ tự động phát viền sáng nhẹ khi nhân vật người chơi tiến lại gần.
+SETTINGS_TUTORIAL_AGENT_DESCRIPTION	The Tutorial Agent gives new players unsolicited advice. Untick this box to set some boundaries.	Hướng dẫn viên sẽ đưa ra lời khuyên tự động cho người chơi mới. Bỏ chọn mục này nếu bạn muốn tự do khám phá.
+Messages/MAX_SAVE_GAMES	Save game limit reached. Delete a previous save to continue saving progress.	Đã đạt giới hạn số bản lưu. Hãy xóa bớt bản lưu cũ để tiếp tục lưu tiến trình.
+SELECT	Select	Chọn
+EQUIP	Equip	Trang bị
+CLOSE	Close	Đóng
+SETTINGS_KEYBAORD_MAPPING	Keyboard mapping	Thiết lập Bàn phím
+VIBRATION_XBOX	Vibration	Rung
+VIBRATION_SWITCH	HD Rumble	Rung HD
+VIBRATION_PLAYSTATION	Vibration Function	Chế độ Rung
+THOUGHT_BONUSES	Bonuses	Hiệu ứng cộng
+SETTINGS_DIALOGUE_TEXT_SIZE_DESCRIPTION	Adjusts the size of in-game elements.	Điều chỉnh kích thước hiển thị các thành phần trong game.
+SETTINGS_DIALOGUE_TEXT_SIZE	Dialogue Text Size	Cỡ chữ Đối thoại
+SETTINGS_DIALOGUE_MENU_SIZE	Menu Size	Kích thước Menu
+SETTINGS_DIALOGUE_MENU_SIZE_DESCRIPTION	Adjusts the text size of menus	Điều chỉnh cỡ chữ của các menu
+SETTINGS_SIZE_DESCRIPTION_SWITCH_SPECIFIC	\nSetting for current play mode ({0})	\nThiết lập cho chế độ chơi hiện tại ({0})
+SWITCH_HANDHELD	Handheld	Cầm tay
+SWITCH_TV	TV mode	Chế độ TV
+SETTINGS_VIBRATION_DESCRIPTION	Feel things in your hands, as if you were there, as if this were real.	Cảm nhận từng rung động trên tay cầm, sống động như thật.
+SETTINGS_VOICEOVER_FULL	all voiced dialogue	toàn bộ hội thoại được lồng tiếng
+SETTINGS_VOICEOVER_PSYCHOLOGIC	everything except narration	tất cả trừ giọng dẫn chuyện
+SETTINGS_VOICEOVER_CLASSIC	only greetings	chỉ lời chào mở đầu
+SETTINGS_VOICEOVER_TOOLTIP	Full - all voiced dialogue\nPsychological - everything except narration\nClassic - only voice introductions	Đầy đủ - toàn bộ hội thoại được lồng tiếng\nTâm lý - tất cả trừ giọng dẫn chuyện\nCổ điển - chỉ lồng tiếng câu mở đầu
+KIM_REMOVING_PISSJACKET_BARK	"That's it, I'm done."	"Thế là quá đủ rồi."
+SETTINGS_DYSLEXIC_FONT	Dyslexic font	Phông chữ dễ đọc
+SETTINGS_DYSLEXIC_FONT_DESCRIPTION	Make reading easier for those with dyslexia.\nUnavailable in Chinese.	Hỗ trợ đọc dễ hơn cho người mắc chứng khó đọc.\nKhông khả dụng cho tiếng Trung.
+SonyErrorMessage/PS5_CorruptedSave	Error - Corrupt save will be deleted	Lỗi - Bản lưu bị hỏng sẽ bị xóa
+SonyErrorMessage/PS4_CorruptedSave	Corrupt Save will be deleted	Bản lưu bị hỏng sẽ bị xóa
+SonyErrorMessage/PS5_ControllerDisconnected	The wireless controller has been disconnected	Tay cầm không dây đã bị ngắt kết nối
+SonyErrorMessage/PS4_ControllerDisconnected	The DUALSHOCK®4 Wireless Controller has been disconnected	Tay cầm không dây DUALSHOCK®4 đã bị ngắt kết nối
+SonyErrorMessage/Playstation_SaveGame	Disco Elysium Save Data	Dữ liệu Lưu Game Disco Elysium
+SonyErrorMessage/Playstation_SaveOptions	Disco Elysium Configuration Data	Dữ liệu Cấu hình Disco Elysium
+MAIN_MENU_COLLAGEMODE	Collage	Chế độ Ảnh ghép

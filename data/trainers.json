@@ -4139,13 +4139,14 @@
       "Puzzle",
       "Adventure",
       "Unity",
+      "macOS",
       "Native C++",
       "ImGui Overlay",
       "In-Game Menu",
       "Has Translation"
     ],
-    "description": "Portable in-game trainer for Down in Bermuda (Yak & Co, Epic Games build 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, 64-bit, Direct3D 11): a small version.dll proxy next to DowninBermuda.exe with an in-game menu (F9 or Insert) and one F-key per feature. No game file is changed. It works through the game's own IL2CPP functions, found by name. Down in Bermuda is a puzzle game with no health, money or jump, so god mode, add money, unlimited money and unlimited jump do not exist here and are not faked. The trainer drives what the game has: islands, star map, star gates, keys, relics and time, plus item markers. START THE GAME FROM THE EPIC GAMES LAUNCHER (a direct start stays on the Epic login screen). Epic cloud saves sync trainer progress to your account, and the Progress keys can unlock Epic achievements. Back up your save first. Seen working in the real game: the menu in English and Vietnamese, the real key presses F1 to F9 and F11, time scale 2.00 and back, keys and map after F4 and F2, item markers, and read-backs of islands 10/10, keys 7/7, relics 30/30, maps 6/6 and star gate 0 (0 to 16). Works together with the Vietnamese pack.",
-    "description_vi": "Trainer chạy ngay trong game cho Down in Bermuda (Yak & Co, bản Epic Games 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, 64-bit, Direct3D 11): một tệp version.dll nhỏ đặt cạnh DowninBermuda.exe, có menu trong game (F9 hoặc Insert) và mỗi tính năng một phím F. Không sửa file game nào. Trainer dùng các hàm IL2CPP có sẵn của game, tìm theo tên. Down in Bermuda là game giải đố không có máu, tiền hay nhảy, nên bất tử, thêm tiền, tiền vô hạn và nhảy vô hạn không tồn tại ở đây và không được làm giả. Trainer điều khiển những gì game có: đảo, bản đồ sao, cổng sao, chìa khóa, di vật và thời gian, cùng đánh dấu vật phẩm. HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER (chạy thẳng file exe thì game dừng ở màn đăng nhập Epic). Lưu đám mây của Epic đồng bộ tiến trình do trainer tạo lên tài khoản của bạn, và các phím Progress có thể mở thành tựu Epic. Hãy sao lưu save trước. Đã thấy chạy trong game thật: menu tiếng Anh và tiếng Việt, các phím thật F1 đến F9 và F11, time scale 2.00 rồi về lại, chìa khóa và bản đồ sau F4 và F2, đánh dấu vật phẩm, và đọc lại đảo 10/10, chìa 7/7, di vật 30/30, bản đồ 6/6 và cổng sao 0 (0 lên 16). Dùng chung được với gói Việt hóa.",
+    "description": "Portable in-game trainer for Down in Bermuda (Yak & Co, Epic Games build 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, 64-bit, Direct3D 11): a small version.dll proxy next to DowninBermuda.exe with an in-game menu (F9 or Insert) and one F-key per feature. No game file is changed. It works through the game's own IL2CPP functions, found by name. Down in Bermuda is a puzzle game with no health, money or jump, so god mode, add money, unlimited money and unlimited jump do not exist here and are not faked. The trainer drives what the game has: islands, star map, star gates, keys, relics and time, plus item markers. START THE GAME FROM THE EPIC GAMES LAUNCHER (a direct start stays on the Epic login screen). Epic cloud saves sync trainer progress to your account, and the Progress keys can unlock Epic achievements. Back up your save first. Seen working in the real game: the menu in English and Vietnamese, the real key presses F1 to F9 and F11, time scale 2.00 and back, keys and map after F4 and F2, item markers, and read-backs of islands 10/10, keys 7/7, relics 30/30, maps 6/6 and star gate 0 (0 to 16). Works together with the Vietnamese pack. Also includes a native macOS Universal (arm64 + x86_64) port in macos/ (packages/DownInBermuda-Trainer-macOS-v1.zip) using GameAssembly.dylib LC_REEXPORT_DYLIB proxy + Dear ImGui Metal overlay.",
+    "description_vi": "Trainer chạy ngay trong game cho Down in Bermuda (Yak & Co, bản Epic Games 1.8.5 [635], Unity 6000.3.26f1 IL2CPP, 64-bit, Direct3D 11): một tệp version.dll nhỏ đặt cạnh DowninBermuda.exe, có menu trong game (F9 hoặc Insert) và mỗi tính năng một phím F. Không sửa file game nào. Trainer dùng các hàm IL2CPP có sẵn của game, tìm theo tên. Down in Bermuda là game giải đố không có máu, tiền hay nhảy, nên bất tử, thêm tiền, tiền vô hạn và nhảy vô hạn không tồn tại ở đây và không được làm giả. Trainer điều khiển những gì game có: đảo, bản đồ sao, cổng sao, chìa khóa, di vật và thời gian, cùng đánh dấu vật phẩm. HÃY MỞ GAME TỪ EPIC GAMES LAUNCHER (chạy thẳng file exe thì game dừng ở màn đăng nhập Epic). Lưu đám mây của Epic đồng bộ tiến trình do trainer tạo lên tài khoản của bạn, và các phím Progress có thể mở thành tựu Epic. Hãy sao lưu save trước. Đã thấy chạy trong game thật: menu tiếng Anh và tiếng Việt, các phím thật F1 đến F9 và F11, time scale 2.00 rồi về lại, chìa khóa và bản đồ sau F4 và F2, đánh dấu vật phẩm, và đọc lại đảo 10/10, chìa 7/7, di vật 30/30, bản đồ 6/6 và cổng sao 0 (0 lên 16). Dùng chung được với gói Việt hóa. Hỗ trợ thêm bản macOS Universal (arm64 + x86_64) tại thư mục macos/ (packages/DownInBermuda-Trainer-macOS-v1.zip) dùng proxy GameAssembly.dylib + Dear ImGui Metal.",
     "features": [
       "In-game menu (F9 / Insert)",
       "Unlock all islands (F1)",
@@ -4266,8 +4267,8 @@
     "pack": {
       "version": "v1.0.0",
       "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DownInBermuda-Vietnamese-v1.zip",
-      "summary": "Puts Tiếng Việt in the place of the game's Français (Canada) language. In the game open Options (the gear icon on the main menu) > Language and choose Tiếng Việt (the row after français (France)). All 400 texts of the game's own text database are translated (menus, options, controls, credits, achievements, island names, story dialogue, error messages); names such as Milton, Quack and Kraken stay English. While Vietnamese is on, the game's own NotoSansCJK font replaces Futura, which has no Vietnamese tone marks. No game file is changed: the pack is a winmm.dll proxy plus one data file, and Uninstall.bat brings back Français (Canada). Start the game from the Epic Games launcher. Seen in the real game: Options, Controls, Credits, Achievements, the title screen and the first dialogue lines with tone marks, and the choice kept after a restart. NOT seen: the pause menu, star map text, most story dialogue, Kraken, pirate and turtle lines, the save-slot screen, error and cloud-conflict dialogs, long-line fit in speech bubbles, gamepad, other resolutions, fullscreen and the Steam build. The translation is machine-assisted and has not been read by a native speaker. Epic cloud sync can carry the language setting to your account. Antivirus may flag any winmm.dll proxy. Works together with the trainer (it uses version.dll), in any install order.",
-      "summary_vi": "Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được."
+      "summary": "Puts Tiếng Việt in the place of the game's Français (Canada) language. In the game open Options (the gear icon on the main menu) > Language and choose Tiếng Việt (the row after français (France)). All 400 texts of the game's own text database are translated (menus, options, controls, credits, achievements, island names, story dialogue, error messages); names such as Milton, Quack and Kraken stay English. While Vietnamese is on, the game's own NotoSansCJK font replaces Futura, which has no Vietnamese tone marks. No game file is changed: the pack is a winmm.dll proxy plus one data file, and Uninstall.bat brings back Français (Canada). Start the game from the Epic Games launcher. Seen in the real game: Options, Controls, Credits, Achievements, the title screen and the first dialogue lines with tone marks, and the choice kept after a restart. NOT seen: the pause menu, star map text, most story dialogue, Kraken, pirate and turtle lines, the save-slot screen, error and cloud-conflict dialogs, long-line fit in speech bubbles, gamepad, other resolutions, fullscreen and the Steam build. The translation is machine-assisted and has not been read by a native speaker. Epic cloud sync can carry the language setting to your account. Antivirus may flag any winmm.dll proxy. Works together with the trainer (it uses version.dll), in any install order. macOS Universal port available via packages/DownInBermuda-Vietnamese-macOS-v1.zip (UnityPlayer.dylib proxy, coexists with macOS Trainer).",
+      "summary_vi": "Gói đặt Tiếng Việt vào chỗ của ngôn ngữ Français (Canada) trong game. Trong game vào Options (biểu tượng bánh răng ở menu chính) > Language rồi chọn Tiếng Việt (dòng sau français (France)). Cả 400 đoạn chữ trong cơ sở dữ liệu chữ của game được dịch (menu, tùy chọn, điều khiển, credits, thành tựu, tên đảo, hội thoại cốt truyện, thông báo lỗi); tên như Milton, Quack và Kraken giữ tiếng Anh. Khi bật tiếng Việt, font NotoSansCJK có sẵn của game thay cho Futura vì Futura không có dấu thanh tiếng Việt. Không sửa file game nào: gói là một proxy winmm.dll cộng một tệp dữ liệu, và Uninstall.bat trả lại Français (Canada). Hãy mở game từ Epic Games launcher. Đã thấy trong game thật: Options, Controls, Credits, Achievements, màn hình tiêu đề và những dòng hội thoại đầu tiên có dấu thanh, và lựa chọn được giữ sau khi khởi động lại. CHƯA thấy: menu tạm dừng, chữ trên bản đồ sao, phần lớn hội thoại cốt truyện, lời thoại của Kraken, hải tặc và rùa, màn chọn ô lưu, hộp thoại lỗi và xung đột lưu đám mây, độ vừa của dòng dài trong bong bóng thoại, tay cầm, độ phân giải khác, toàn màn hình và bản Steam. Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại. Đồng bộ đám mây của Epic có thể đưa thiết lập ngôn ngữ lên tài khoản của bạn. Phần mềm diệt virus có thể báo mọi proxy winmm.dll. Dùng chung được với trainer (trainer dùng version.dll), cài theo thứ tự nào cũng được. Có sẵn bản macOS Universal tại packages/DownInBermuda-Vietnamese-macOS-v1.zip (proxy UnityPlayer.dylib, dùng chung với Trainer macOS)."
     }
   },
   {
@@ -6029,6 +6030,146 @@
       "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Symphonia-Vietnamese-v1.zip",
       "summary": "BepInEx 5 Vietnamese language pack (SymphoniaVietnamese.dll + SymphoniaVI\\{vi.tsv, UI_ControlsVI_XBox.png}, zero original game files modified). Translates all 52 LocalizationData keys, 5 PlaceIndicationData zone banners, 5 CollectibleCounterScreen noble ranks, and On/Off toggles, adding Tiếng Việt as the 3rd language (slot 2) in Settings -> Language (auto-selected on first run; protected against WaitForLocalisationInit fallback). Swaps BASKVILL (missing 18 Vietnamese diacritics) at runtime for dynamic OS serif Palatino Linotype, scales top banners & widens highlight dots cleanly, and displays UI_ControlsVI_XBox.png (1920x1080 RGBA) without index errors. Uninstall.bat resets PlayerPrefs Language >= 2 back to English (0). Title logo artwork, scrolling UI_CreditNames sheet, and personal names stay original; machine-assisted translation.",
       "summary_vi": "Gói Việt hóa dùng plugin BepInEx 5 (SymphoniaVietnamese.dll + SymphoniaVI\\{vi.tsv, UI_ControlsVI_XBox.png}, không sửa file gốc nào của game). Dịch đủ 52 khóa LocalizationData, 5 tên khu vực PlaceIndicationData, 5 cấp danh hiệu CollectibleCounterScreen và nhãn Bật/Tắt, thêm Tiếng Việt làm ngôn ngữ thứ 3 (ô 2) trong Cài đặt -> Ngôn ngữ (tự bật lần đầu và chặn WaitForLocalisationInit tự chuyển ngược về tiếng Pháp). Thay font BASKVILL (thiếu 18 dấu tiếng Việt) khi chạy bằng font serif hệ thống Palatino Linotype, cân chỉnh chiều rộng khung chọn & thu gọn banner tránh cắt chữ, đồng thời gắn sơ đồ điều khiển UI_ControlsVI_XBox.png (1920x1080). Uninstall.bat tự đặt lại PlayerPrefs Language >= 2 về Tiếng Anh (0). Logo ảnh gốc, bảng tên UI_CreditNames vẽ sẵn và tên riêng thành viên giữ nguyên; bản dịch có hỗ trợ máy."
+    }
+  },
+  {
+    "id": "disco-elysium",
+    "title": "Disco Elysium: The Final Cut",
+    "thumbnail": "assets/thumbnails/disco-elysium.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity IL2CPP (Metal, macOS Universal)",
+    "injection": "Native Proxy Dylib (GameAssembly.dylib) + Dear ImGui Metal + IL2CPP C API",
+    "tags": [
+      "RPG",
+      "Detective",
+      "Unity",
+      "macOS",
+      "Native C++",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0 (macOS)",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DiscoElysium-Trainer-macOS-v1.zip",
+    "repoFolder": "trainers/51.Disco-Elysium",
+    "description": "Portable macOS Universal (arm64 + x86_64) in-game trainer for Disco Elysium: The Final Cut (ZA/UM, Epic Games StandaloneOSX build 1725997824, Unity 2020.3.12f1 IL2CPP, Metal). Replaces no original files permanently: installs a GameAssembly.dylib LC_REEXPORT_DYLIB proxy (preserving the original as GameAssembly.dylib.orig) with a bilingual Tiếng Việt / English Dear ImGui Metal menu (F9 / Insert / Cmd+Shift+M) and atomic mach_vm_remap / HDE64 detours. Disco Elysium has no jump mechanic, so unlimited jump does not exist and is not faked. Coexists cleanly with the macOS Vietnamese Language Pack (UnityPlayer.dylib proxy) in any install/uninstall order.",
+    "description_vi": "Trainer macOS Universal (arm64 + x86_64) di động chạy ngay trong game cho Disco Elysium: The Final Cut (ZA/UM, bản Epic Games StandaloneOSX 1725997824, Unity 2020.3.12f1 IL2CPP, Metal). Không sửa vĩnh viễn file gốc: chép proxy GameAssembly.dylib LC_REEXPORT_DYLIB (sao lưu bản gốc thành GameAssembly.dylib.orig) với menu Dear ImGui Metal song ngữ Tiếng Việt / English (F9 / Insert / Cmd+Shift+M) và bộ hook mach_vm_remap / HDE64. Game Disco Elysium không có cơ chế nhảy nên không làm giả cheat nhảy. Dùng chung hoàn toàn với Gói Việt hóa macOS (proxy UnityPlayer.dylib) theo bất kỳ thứ tự cài/gỡ nào.",
+    "features": [
+      "In-game Metal ImGui menu (F9 / Insert / Cmd+Shift+M, bilingual VI/EN via F11)",
+      "God Mode — no Health or Morale damage + auto-heal (F1)",
+      "Add +100.00 Réal (F2)",
+      "Unlimited Money (>= 9,999.00 Réal) & Healing Charges/Items (F3)",
+      "Add +5 Skill Points & +500 XP + Level Up (F4)",
+      "Character Move Speed x2 / adjustable 1.0x–4.0x (F5)",
+      "Always Pass Skill Checks — White, Red & Passive (F6)",
+      "Show All Items, Containers & Orbs on Map + Native Highlights (F7)",
+      "Full Heal Health/Morale & Instant Finish Researching Thoughts (F8)",
+      "Note: Disco Elysium has no jump mechanic; not faked"
+    ],
+    "features_vi": [
+      "Menu Metal ImGui ngay trong game (F9 / Insert / Cmd+Shift+M, đổi VI/EN bằng F11)",
+      "Bất tử Sinh lực & Tinh thần — chặn sát thương + tự hồi đầy (F1)",
+      "Thêm +100.00 Réal (F2)",
+      "Tiền vô hạn (>= 9,999.00 Réal) & Thuốc hồi Sinh lực/Tinh thần vô hạn (F3)",
+      "Thêm +5 Điểm kỹ năng & +500 XP + Lên cấp (F4)",
+      "Nhân đôi tốc độ di chuyển x2 / thanh trượt 1.0x–4.0x (F5)",
+      "Luôn thành công Kiểm tra kỹ năng — White, Red & Thụ động (F6)",
+      "Hiện mọi Vật phẩm, Hòm đồ & Quả cầu suy nghĩ + Bật viền sáng gốc (F7)",
+      "Hồi đầy Sinh lực/Tinh thần & Hoàn tất ngay Suy nghĩ đang nghiên cứu (F8)",
+      "Lưu ý: Disco Elysium không có cơ chế nhảy nên không làm giả"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode (toggle): blocks Health (Endurance) & Morale (Volition) damage via CharacterManipulations, CharacterLuaFunctions, and Modifiable hooks.",
+        "effect_vi": "Bất tử Sinh lực & Tinh thần (bật/tắt): chặn sát thương Endurance/Volition và tự động hồi đầy."
+      },
+      {
+        "key": "F2",
+        "effect": "Add +100.00 Réal (+10000 cents via PlayerCharacter.set_Money). Verified live: 0 -> 10000 cents.",
+        "effect_vi": "Thêm +100.00 Réal (+10000 xu qua PlayerCharacter.set_Money). Đã kiểm chứng trực tiếp: 0 -> 10000 xu."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Money & Healing Items (toggle): maintains >= 999900 cents, >= 9 HP/MP healing charges, and prevents consumable loss. Verified live: real_cents -> 999900, charges -> 9/9.",
+        "effect_vi": "Tiền & Thuốc vô hạn (bật/tắt): giữ >= 9,999.00 Réal, >= 9 lần hồi Sinh lực/Tinh thần và chặn hao vật phẩm tiêu hao. Đã kiểm chứng: real_cents -> 999900, charges -> 9/9."
+      },
+      {
+        "key": "F4",
+        "effect": "Add +5 Skill Points & +500 XP (calls HandleLevelUp). Verified live: SP 0 -> 11 (level 0 -> 6).",
+        "effect_vi": "Thêm +5 Điểm kỹ năng & +500 XP (gọi HandleLevelUp). Đã kiểm chứng: SP 0 -> 11 (cấp 0 -> 6)."
+      },
+      {
+        "key": "F5",
+        "effect": "Character Move Speed x2 (toggle + 1.0x–4.0x slider in menu). Verified live: walk 1.14 -> 2.86 -> 1.14, run 2.00 -> 5.00 -> 2.00.",
+        "effect_vi": "Tốc độ di chuyển x2 (bật/tắt + thanh trượt 1.0x–4.0x). Đã kiểm chứng: đi 1.14 -> 2.86 -> 1.14, chạy 2.00 -> 5.00 -> 2.00."
+      },
+      {
+        "key": "F6",
+        "effect": "Always Pass Skill Checks (toggle): forces SunshineRoller.Roll (CheckForced.SUCCESS, die1=6, die2=6) and PassiveCheck.",
+        "effect_vi": "Luôn thành công Kiểm tra kỹ năng (bật/tắt): ép SunshineRoller.Roll (6-6) và PassiveCheck luôn đạt."
+      },
+      {
+        "key": "F7",
+        "effect": "Show All Items & Interactables on Map (toggle): activates native MouseOverHighlight.UpdateHighlights(true) and draws world-to-screen tags on containers, interactables & orbs.",
+        "effect_vi": "Hiện mọi Vật phẩm & Điểm tương tác (bật/tắt): bật viền sáng gốc toàn khu vực và vẽ nhãn tọa độ trên hòm đồ, vật thể tương tác & quả cầu suy nghĩ."
+      },
+      {
+        "key": "F8",
+        "effect": "Full Heal & Instant Finish Researching Thoughts (calls HealAllEndurance/HealAllVolition + CharacterThoughts.FixThought).",
+        "effect_vi": "Hồi đầy Sinh lực/Tinh thần & Hoàn tất ngay Suy nghĩ đang nghiên cứu (HealAll + FixThought)."
+      },
+      {
+        "key": "F9 / Insert / Cmd+Shift+M",
+        "key_vi": "F9 / Insert / Cmd+Shift+M",
+        "effect": "Show / hide the in-game Trainer Metal ImGui menu (417+ Metal frames rendered cleanly at 3840x2160).",
+        "effect_vi": "Hiện / ẩn menu Trainer ImGui Metal ngay trong game (đã kiểm chứng dựng khung hình 3840x2160 mượt mà)."
+      },
+      {
+        "key": "F11",
+        "effect": "Switch Trainer menu language between Tiếng Việt and English (verified live 1 -> 0).",
+        "effect_vi": "Đổi ngôn ngữ menu Trainer giữa Tiếng Việt và English (đã kiểm chứng 1 -> 0)."
+      },
+      {
+        "key": "F12",
+        "effect": "Write hook & telemetry report to disco_trainer_selftest.json & disco_trainer.log.",
+        "effect_vi": "Ghi chẩn đoán trạng thái và hook ra disco_trainer_selftest.json & disco_trainer.log."
+      }
+    ],
+    "store": "Epic Games (macOS)",
+    "steamUrl": "https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/",
+    "gameBuild": "StandaloneOSX Epic build 1725997824 (Unity 2020.3.12f1 IL2CPP, Universal arm64 + x86_64; vanilla GameAssembly.dylib SHA-256 EE082078...A2C2)",
+    "gameBuild_vi": "Bản StandaloneOSX Epic build 1725997824 (Unity 2020.3.12f1 IL2CPP, Universal arm64 + x86_64; GameAssembly.dylib gốc SHA-256 EE082078...A2C2)",
+    "tested": "Tested live on Apple Silicon (macOS 27.3 arm64) running together with DiscoElysium-Vietnamese-macOS-v1. Verified: 13/13 IL2CPP hooks installed, 376–533 Metal ImGui frames with Arial.ttf Vietnamese font, live read-backs for F2 (+10000 cents), F3 (real_cents=999900, HP/MP charges=9/9), F4 (SP 0->11, level 0->6), F5 ON/OFF speed restore (walk 1.14<->2.86, run 2.00<->5.00), F8 heal, F11 EN/VI toggle, normal launch without selftest env vars (0 selftest files), and full uninstall SHA-256 restoration of both packs. Not exercised interactively in an advanced playable save: active Red/White dice roll modal UI (F6), taking lethal damage under God Mode (F1), finishing a live cooking thought in F8, world-to-screen item marker rendering in F7, desktop screenshot capture (blocked by headless TCC), and local x86_64 execution (no Rosetta 2; x86_64 slice compiled/linked Universal).",
+    "tested_vi": "Đã kiểm thử trực tiếp trên Apple Silicon (macOS 27.3 arm64) chạy song song với gói Việt hóa macOS. Đã xác nhận: cài đủ 13/13 hook IL2CPP, dựng khung hình Metal ImGui ổn định với font tiếng Việt Arial.ttf, đọc trực tiếp F2 (+10000 xu), F3 (real_cents=999900, lần hồi HP/MP=9/9), F4 (SP 0->11, cấp 0->6), F5 Bật/Tắt khôi phục nguyên tốc độ (đi 1.14<->2.86, chạy 2.00<->5.00), F8 hồi phục, F11 đổi EN/VI, mở game thường không sinh file selftest, và cài/gỡ khôi phục đúng tuyệt đối SHA-256 gốc của cả 2 gói. Chưa mở trực tiếp trong một file save sâu giữa game: tung xúc xắc White/Red thực tế (F6), nhận sát thương khi bật Bất tử (F1), suy nghĩ đang nghiên cứu (F8), vẽ nhãn F7 trên cảnh chơi sâu, chụp ảnh desktop (bị chặn quyền Screen Recording headless), và chạy lát x86_64 (máy không cài Rosetta 2; đã biên dịch Universal đủ 2 kiến trúc).",
+    "warnings": [
+      "macOS only (Windows release is not included in this entry). Back up ~/Library/Application Support/com.zaumstudio.discoelysium/SaveGames/ before testing.",
+      "Offline single-player only. If Epic OAuth login is uncompleted on your Mac, launch via Epic Games Launcher if needed for cloud saves.",
+      "No jump mechanic exists in Disco Elysium, so jump cheats are intentionally omitted."
+    ],
+    "warnings_vi": [
+      "Chỉ dành cho macOS. Hãy sao lưu thư mục save ~/Library/Application Support/com.zaumstudio.discoelysium/SaveGames/ trước khi dùng.",
+      "Chỉ dùng chơi đơn offline; hãy mở qua Epic Games Launcher nếu muốn đồng bộ save đám mây.",
+      "Disco Elysium không có cơ chế nhảy nên không làm giả cheat nhảy."
+    ],
+    "install": [
+      "Close Disco Elysium and unzip DiscoElysium-Trainer-macOS-v1.zip anywhere.",
+      "Double-click Install.command (or run ./install.sh '/path/to/DiscoElysium' in Terminal) — automatically detects disco.app and backs up GameAssembly.dylib -> GameAssembly.dylib.orig.",
+      "Launch Disco Elysium and press F9, Insert, or Cmd+Shift+M to open the menu (F11 switches Tiếng Việt / English)."
+    ],
+    "install_vi": [
+      "Đóng Disco Elysium và giải nén DiscoElysium-Trainer-macOS-v1.zip vào bất kỳ đâu.",
+      "Nhấp đúp Install.command (hoặc chạy ./install.sh '/duong/dan/DiscoElysium') — tự động tìm disco.app và sao lưu GameAssembly.dylib -> GameAssembly.dylib.orig.",
+      "Mở Disco Elysium và nhấn F9, Insert hoặc Cmd+Shift+M để mở menu (F11 đổi Tiếng Việt / English)."
+    ],
+    "uninstall": "Close Disco Elysium and double-click Uninstall.command (or ./uninstall.sh): restores exact original GameAssembly.dylib SHA-256 from GameAssembly.dylib.orig without touching saves or the Vietnamese pack.",
+    "uninstall_vi": "Đóng game và chạy Uninstall.command (hoặc ./uninstall.sh): khôi phục nguyên bản SHA-256 của GameAssembly.dylib từ GameAssembly.dylib.orig, không đụng tới save hay gói Việt hóa.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DiscoElysium-Vietnamese-macOS-v1.zip",
+      "summary": "macOS Universal UnityPlayer.dylib proxy translating all 854 UI, menu, options, character creation, archetype, 4 abilities, 24 skills, character sheet, HUD, journal/inventory/thought-cabinet chrome, save/load, notifications, tips, and newspaper entries into Vietnamese (ui_vi.tsv), with runtime Georgia + Arial Dynamic TextMeshPro SDF fallback fonts (verified 5/5 stacked Vietnamese diacritics via HasCharacter) and instant F10 / Cmd+Shift+V EN<->VI toggle. Also includes a fast UTF-16 GNU gettext .po & .tsv custom loader supporting 100k+ entries in Application Support/.../DiscoElysiumVI/custom/ so dropping in any community ~1M-word Vietnamese .po pack (e.g. VNT93 / DiscoTranslator) translates full story dialogue cleanly. Verified live together with the macOS Trainer: 4/4 hooks installed, 962 UI translation hits, and 4 custom .po override hits; original UnityPlayer.dylib SHA-256 restores cleanly on uninstall.",
+      "summary_vi": "Gói proxy UnityPlayer.dylib bản macOS Universal dịch sẵn toàn bộ 854 mục giao diện, menu, tùy chọn, tạo nhân vật, 4 thuộc tính, 24 kỹ năng nội tâm, bảng nhân vật, HUD, nhật ký/túi đồ/tủ suy nghĩ, lưu/tải game, thông báo, mẹo chơi và báo giấy sang Tiếng Việt có dấu (ui_vi.tsv), tự động dựng phông Georgia + Arial Dynamic TextMeshPro SDF lúc chạy (kiểm chứng đủ 5/5 dấu chồng phức tạp qua HasCharacter) và hỗ trợ phím F10 / Cmd+Shift+V chuyển tức thì VI ↔ EN. Tích hợp sẵn bộ nạp .po / .tsv tốc độ cao (>100.000 dòng) tại thư mục Application Support/.../DiscoElysiumVI/custom/ cho phép chép thêm file .po cộng đồng (~1 triệu từ như VNT93 / DiscoTranslator) để Việt hóa toàn bộ lời thoại cốt truyện. Đã kiểm thử trực tiếp song song Trainer: 4/4 hook hoạt động, 962 lượt dịch giao diện và 4 lượt ghi đè từ .po; gỡ cài đặt khôi phục nguyên bản SHA-256 của UnityPlayer.dylib."
     }
   }
 ]
