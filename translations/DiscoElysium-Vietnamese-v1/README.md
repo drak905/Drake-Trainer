@@ -6,4 +6,4 @@ Runtime Vietnamese localization (`UnityPlayer.dylib` Universal proxy + Dynamic G
 * **Portable macOS Package:** `packages/DiscoElysium-Vietnamese-macOS-v1.zip`
 * **Companion macOS Trainer:** [trainers/51.Disco-Elysium](../../trainers/51.Disco-Elysium/macos/README.md) (`packages/DiscoElysium-Trainer-macOS-v1.zip`)
 
-> **Tiếng Việt:** Xem hướng dẫn đầy đủ tại [macos/README.md](macos/README.md). Dịch sẵn toàn bộ 854 mục giao diện, menu, 24 kỹ năng nội tâm, tùy chọn, báo giấy, mẹo chơi & dựng font TMP Tiếng Việt đầy đủ dấu thanh (`F10` / `Cmd+Shift+V` đổi nhanh VI ↔ EN), đồng thời hỗ trợ chép thêm file `.po`/`.tsv` cộng đồng (~80.000 câu thoại) vào thư mục `custom/`.
+> **Tiếng Việt:** Xem hướng dẫn đầy đủ tại [macos/README.md](macos/README.md). Dịch sẵn toàn bộ 854 mục giao diện, menu, 24 kỹ năng nội tâm, tùy chọn, báo giấy, mẹo chơi, tích hợp tùy chọn **TIẾNG VIỆT** trực tiếp trong menu **Tùy chọn → Ngôn ngữ** (`F10` / `Cmd+Shift+V` đổi nhanh VI ↔ EN) & dựng 4 bộ font TMP Tiếng Việt (`HideAndDontSave`, 134/134 dấu thanh), đồng thời hỗ trợ chép thêm file `.po`/`.tsv` cộng đồng (~80.000 câu thoại) vào thư mục `custom/`.

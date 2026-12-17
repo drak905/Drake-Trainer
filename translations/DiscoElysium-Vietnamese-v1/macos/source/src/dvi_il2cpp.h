@@ -30,8 +30,11 @@ typedef struct Il2CppArray Il2CppArray;
     X(const char *, il2cpp_class_get_namespace, (Il2CppClass *k)) \
     X(Il2CppFieldInfo *, il2cpp_class_get_field_from_name, (Il2CppClass *k, const char *name)) \
     X(size_t, il2cpp_field_get_offset, (Il2CppFieldInfo *f)) \
+    X(const Il2CppType *, il2cpp_field_get_type, (Il2CppFieldInfo *f)) \
     X(void, il2cpp_field_static_get_value, (Il2CppFieldInfo *f, void *out)) \
+    X(void, il2cpp_field_static_set_value, (Il2CppFieldInfo *f, void *val)) \
     X(void, il2cpp_field_get_value, (Il2CppObject *o, Il2CppFieldInfo *f, void *out)) \
+    X(void, il2cpp_field_set_value, (Il2CppObject *o, Il2CppFieldInfo *f, void *val)) \
     X(Il2CppMethodInfo *, il2cpp_class_get_methods, (Il2CppClass *k, void **iter)) \
     X(Il2CppMethodInfo *, il2cpp_class_get_method_from_name, (Il2CppClass *k, const char *name, int argc)) \
     X(const char *, il2cpp_method_get_name, (Il2CppMethodInfo *m)) \
@@ -42,10 +45,12 @@ typedef struct Il2CppArray Il2CppArray;
     X(void, il2cpp_free, (void *p)) \
     X(Il2CppClass *, il2cpp_object_get_class, (Il2CppObject *o)) \
     X(Il2CppObject *, il2cpp_object_new, (Il2CppClass *k)) \
+    X(Il2CppClass *, il2cpp_class_from_type, (const Il2CppType *t)) \
     X(Il2CppString *, il2cpp_string_new, (const char *s)) \
     X(Il2CppString *, il2cpp_string_new_utf16, (const uint16_t *text, int32_t len)) \
     X(uint16_t *, il2cpp_string_chars, (Il2CppString *s)) \
     X(int32_t, il2cpp_string_length, (Il2CppString *s)) \
+    X(Il2CppArray *, il2cpp_array_new, (Il2CppClass *elem_type, uintptr_t len)) \
     X(uint32_t, il2cpp_array_length, (Il2CppArray *a)) \
     X(uint32_t, il2cpp_gchandle_new, (Il2CppObject *o, int32_t pinned)) \
     X(void *, il2cpp_thread_current, (void)) \

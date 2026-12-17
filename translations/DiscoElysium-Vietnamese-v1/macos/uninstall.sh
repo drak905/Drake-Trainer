@@ -101,6 +101,30 @@ fi
 
 rm -rf "$APP_DIR/Contents/Resources/Data/DiscoElysiumVI"
 SUP="$HOME/Library/Application Support/com.zaumstudio.discoelysium/DiscoElysiumVI"
+SETTINGS_JSON="$HOME/Library/Application Support/com.zaumstudio.discoelysium/Settings/Settings.json"
+if [ -f "$SETTINGS_JSON" ] && command -v python3 >/dev/null 2>&1; then
+    python3 - "$SETTINGS_JSON" <<'PYEOF' || true
+import json, sys
+p = sys.argv[1]
+try:
+    with open(p, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    lang = data.get("LANGUAGE")
+    if isinstance(lang, dict):
+        changed = False
+        for k in ("Language", "SwitchableLanguage"):
+            entry = lang.get(k)
+            if isinstance(entry, dict) and isinstance(entry.get("intValue"), int) and entry["intValue"] >= 13:
+                entry["intValue"] = 0
+                changed = True
+        if changed:
+            with open(p, "w", encoding="utf-8") as f:
+                json.dump(data, f, indent=4, ensure_ascii=False)
+            print("Reset Settings.json language index (>= 13) back to 0 (English).")
+except Exception:
+    pass
+PYEOF
+fi
 rm -f "$SUP/disco_vi.log" "$SUP/disco_vi.ini" "$SUP/disco_vi_selftest.json"
 rm -f "$APP_DIR/$MANIFEST_REL"
 

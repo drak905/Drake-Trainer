@@ -152,12 +152,24 @@ static bool load_fonts(ImGuiIO &io) {
         "/System/Library/Fonts/Supplemental/Georgia.ttf",
         "/System/Library/Fonts/SFNS.ttf",
     };
+    static ImVector<ImWchar> glyph_ranges;
+    if (glyph_ranges.empty()) {
+        static const ImWchar extra_ranges[] = {
+            0x2010, 0x2027, /* hyphens, en-dash, em-dash, quotes, ellipsis */
+            0x2190, 0x2199, /* arrows */
+            0,
+        };
+        ImFontGlyphRangesBuilder builder;
+        builder.AddRanges(io.Fonts->GetGlyphRangesVietnamese());
+        builder.AddRanges(extra_ranges);
+        builder.BuildRanges(&glyph_ranges);
+    }
     for (const char *path : paths) {
         if (!file_exists(path)) continue;
         ImFontConfig cfg;
         cfg.OversampleH = 2;
         cfg.OversampleV = 1;
-        ImFont *f = io.Fonts->AddFontFromFileTTF(path, 18.0f * g_font_div, &cfg, io.Fonts->GetGlyphRangesVietnamese());
+        ImFont *f = io.Fonts->AddFontFromFileTTF(path, 18.0f * g_font_div, &cfg, glyph_ranges.Data);
         if (f) {
             const char *base = strrchr(path, '/');
             de_log("overlay: font %s loaded (Vietnamese glyphs)", base ? base + 1 : path);

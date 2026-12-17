@@ -1,11 +1,11 @@
-# Disco Elysium: The Final Cut — macOS Vietnamese Language Pack v1.0.0 (Gói Tiếng Việt)
+# Disco Elysium: The Final Cut — macOS Vietnamese Language Pack v1.1.0 (Gói Tiếng Việt)
 
-Adds **Vietnamese (Tiếng Việt)** runtime translation and full Vietnamese TextMeshPro SDF glyph rendering to **Disco Elysium: The Final Cut** on **macOS Universal (`arm64` + `x86_64`)**.
+Adds **Vietnamese (Tiếng Việt)** runtime translation, a native **TIẾNG VIỆT** language option in **Options → Language** (and **Secondary Language**), and full Vietnamese TextMeshPro SDF glyph rendering to **Disco Elysium: The Final Cut** on **macOS Universal (`arm64` + `x86_64`)**.
 
 > **Tóm tắt Tiếng Việt:**
-> Giải nén -> **tắt game** -> nhấp đúp **`Install.command`** (hoặc `./install.sh`) -> mở game -> **Tiếng Việt bật sẵn ngay lập tức!**
-> * Nhấn **`F10`** hoặc **`Cmd+Shift+V`** bất kỳ lúc nào để chuyển đổi tức thì **Tiếng Việt ↔ English**.
-> * Việt hóa sẵn **854 mục giao diện, menu, tùy chọn, tạo nhân vật, 4 thuộc tính, 24 kỹ năng nội tâm, bảng nhân vật, HUD, nhật ký, túi đồ, tủ suy nghĩ, lưu/tải game, thông báo, mẹo chơi và báo giấy**, kèm dựng phông **Georgia + Arial Dynamic TMP SDF** hiển thị đủ toàn bộ dấu thanh tiếng Việt (0 lỗi ô vuông).
+> Giải nén -> **tắt game** -> nhấp đúp **`Install.command`** (hoặc `./install.sh`) -> mở game -> **Tiếng Việt tự động được chọn sẵn!**
+> * Chọn trực tiếp **`TIẾNG VIỆT`** trong **Tùy chọn → Ngôn ngữ** (cũng hỗ trợ **Ngôn ngữ chuyển đổi**), hoặc nhấn **`F10`** / **`Cmd+Shift+V`** bất kỳ lúc nào để chuyển đổi tức thì **Tiếng Việt ↔ English**.
+> * Việt hóa sẵn **854 mục giao diện, menu, tùy chọn, tạo nhân vật, 4 thuộc tính, 24 kỹ năng nội tâm, bảng nhân vật, HUD, nhật ký, túi đồ, tủ suy nghĩ, lưu/tải game, thông báo, mẹo chơi và báo giấy**, kèm 4 bộ phông động **Arial / Arial Bold / Georgia / Georgia Bold TMP SDF** (`HideFlags.HideAndDontSave`) hiển thị đủ toàn bộ 134 dấu thanh tiếng Việt (0 lỗi ô vuông `□`).
 > * **Hỗ trợ chép thêm gói dịch cốt truyện (.po / .tsv ~1,08 triệu từ)**: chỉ cần chép file `.po` cộng đồng (như VNT93 / DiscoTranslator) vào thư mục `custom/` để Việt hóa toàn bộ ~80.000 dòng hội thoại!
 > * Dùng chung hoàn toàn với **Trainer macOS** (cài hoặc gỡ theo bất kỳ thứ tự nào). Gỡ cài đặt bằng **`Uninstall.command`** (hoặc `./uninstall.sh`).
 
@@ -57,8 +57,8 @@ Close the game and double-click **`Uninstall.command`** (or run `./uninstall.sh`
 
 ## 4. Technical Details & Rebuild
 
-* **Text hook (`source/src/dvi_mac.c`)**: Hooks `I2.Loc.LanguageSourceData.TryGetTranslation`, `I2.Loc.LocalizationManager.TryGetTranslation`, `TMPro.TMP_FontAsset.Awake`, and `LocalizationUtils.GetLocalizedTMPFont` via atomic `mach_vm_remap` detours (`de_hook_mac.c`).
-* **Dynamic TMP SDF Fonts**: Resolves `UnityEngine.Font::Internal_CreateFontFromPath` on `/System/Library/Fonts/Supplemental/Georgia.ttf` and `/System/Library/Fonts/Supplemental/Arial.ttf`, creates dynamic `TMPro.TMP_FontAsset` instances via `TMP_FontAsset.CreateFontAsset(Font)`, and registers them into `TMP_Settings.fallbackFontAssets` and active asset-bundle fonts so all 134 Vietnamese diacritics render cleanly.
+* **Text & menu hooks (`source/src/dvi_mac.c`)**: Injects `"Vietnamese"` (`"Tiếng Việt"`, code `"vi"`) into `Lockits/LanguagesNamesLockit`, hooks `LanguageListProvider.Init`, `LocalizationSettingsOption.InitializeDropdownOptions`, `SwitchableLocalizationSettingsOption.InitializeDropdownOptions`, `SettingsPersister.GetLanguageName`, `I2.Loc.LocalizationAssetBundlesManager` (redirecting bundle loads to `"english"` and blocking `"Vietnamese"` bundle unloads), plus `I2.Loc.LanguageSourceData.TryGetTranslation`, `I2.Loc.LocalizationManager.TryGetTranslation` / `HasLanguage` / `GetLanguageCode` / `GetSupportedLanguage` / `SetLanguageAndCode`, `TMPro.TMP_FontAsset.Awake`, `LocalizationUtils.GetLocalizedTMPFont`, and `LocalizeTarget_TextMeshPro_{UGUI,Label}.DoLocalize`.
+* **Dynamic TMP SDF Fonts**: Builds 4 pre-warmed dynamic `TMPro.TMP_FontAsset` instances from `Arial.ttf`, `Arial Bold.ttf`, `Georgia.ttf`, and `Georgia Bold.ttf` (ASCII + all 134 Vietnamese diacritics), protects the source `Font`, `TMP_FontAsset`, `Material`, atlas `Texture2D`s, and `TMP_Settings` with `HideFlags.HideAndDontSave` (`61` / `DontUnloadUnusedAsset`) so `Resources.UnloadUnusedAssets()` never evicts them across scene transitions, and attaches matching serif/sans/bold fallbacks onto every `TMP_FontAsset`.
 * **Logs**: `~/Library/Application Support/com.zaumstudio.discoelysium/DiscoElysiumVI/disco_vi.log`.
 * **Rebuild**:
   ```bash

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Disco Elysium - macOS Vietnamese Language Pack v1.0.0 installer (UnityPlayer.dylib proxy).
+# Disco Elysium - macOS Vietnamese Language Pack v1.1.0 installer (UnityPlayer.dylib proxy).
 # Never touches GameAssembly.dylib / Trainer files, so Trainer and Vietnamese pack coexist cleanly.
 set -euo pipefail
 
@@ -184,10 +184,11 @@ fi
 printf 'Contents/Frameworks/UnityPlayer.dylib\nContents/Resources/Data/DiscoElysiumVI/ui_vi.tsv\n' > "$APP_DIR/$MANIFEST_REL"
 
 echo ""
-echo "Installed Disco Elysium macOS Vietnamese Pack v1.0.0 into:"
+echo "Installed Disco Elysium macOS Vietnamese Pack v1.1.0 into:"
 echo "  $APP_DIR"
 echo ""
 echo "Vietnamese UI & dynamic Vietnamese TextMeshPro SDF fonts are active automatically!"
+echo "  - Native 'TIẾNG VIỆT' option added inside Options -> Settings -> Language."
 echo "  - Press F10 or Cmd+Shift+V anytime in-game to toggle Tiếng Việt <-> English."
 echo "  - Optional full 1M-word dialogue support: copy any community .po/.tsv file (e.g. VNT93/DiscoTranslator) into:"
 echo "      $USER_CUSTOM"
