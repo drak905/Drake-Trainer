@@ -1,18 +1,20 @@
 /*
  *  Disco Elysium - macOS Vietnamese language pack (UnityPlayer.dylib proxy, Unity 2020.3.12f1 IL2CPP)
  *
- *  v1.1.0:
- *  - Coexists cleanly with GameAssembly.dylib Trainer proxy in any install/uninstall order.
+ *  v1.2.0:
+ *  - Replaces Arial/Georgia fallback glyph mixing (bold ơ/ớ/ả/ọ vs thin Dobra/SinaNova ASCII)
+ *    with 6 weight-matched bundled SIL OFL 1.1 2048x2048 dynamic TextMeshPro SDF fonts:
+ *      Barlow Semi Condensed (Light/Regular/Medium/Bold) + Spectral (Regular/Bold),
+ *    all pre-warmed with ASCII + Western Latin + all 134 Vietnamese diacritics (`134/134`),
+ *    protected with HideFlags.HideAndDontSave (61).
+ *  - Preserves stock TMP_FontAsset and custom material presets (Atlas Inverting, Stencil,
+ *    Dialogue Fader/New, AlphaHide) by inserting the matched VI font at index 0 of each
+ *    stock font's m_FallbackFontAssetTable and redirecting printable Latin/Vietnamese codepoints
+ *    via m_CharacterLookupDictionary when Vietnamese is active; restores stock lookup tables
+ *    cleanly via InitializeCharacterLookupDictionary() when switching back to English.
  *  - Injects "Tiếng Việt" ("Vietnamese", code "vi") natively into Lockits/LanguagesNamesLockit
- *    so it appears directly inside Options -> Settings -> Language (and Secondary Language)
- *    with persistent save index and English AssetBundle redirection (never unloading English bundles).
- *  - Hooks I2.Loc.LanguageSourceData.TryGetTranslation + I2.Loc.LocalizationManager.TryGetTranslation
- *    for full UI translation (ui_vi.tsv) + drop-in community .po and .tsv packs (custom folder).
- *  - Builds 4 dynamic Vietnamese TextMeshPro SDF fallback fonts (Arial, Arial Bold, Georgia,
- *    Georgia Bold), pre-warmed with all 134 Vietnamese diacritics, hardened with
- *    HideFlags.HideAndDontSave (61) on Font + TMP_FontAsset + Material + Atlas Textures,
- *    matched by font family (Serif/Sans/Bold) and attached to TMP_Settings + all loaded TMP_FontAssets.
- *  - Supports synchronized F10 / Cmd+Shift+V live toggle between Tiếng Việt and English.
+ *    so it appears directly inside Options -> Settings -> Language (and Secondary Language).
+ *  - Synchronizes F10 / Cmd+Shift+V toggle and coexists with the GameAssembly.dylib Trainer.
  */
 #include <dispatch/dispatch.h>
 #include <dlfcn.h>
@@ -33,7 +35,7 @@
 #include "dvi_il2cpp.h"
 #include "de_hook_mac.h"
 
-#define DVI_VERSION "1.1.0"
+#define DVI_VERSION "1.2.0"
 
 __attribute__((used, visibility("default")))
 const char DVI_MAC_MARKER[] = "DVI-MAC-DYLIB-MARKER/" DVI_VERSION;
@@ -254,25 +256,29 @@ static int is_vietnamese_name(Il2CppString *s) {
 }
 
 /* ------------------------------------------------------------------ Cached classes, fields, methods, strings */
-static Il2CppClass *c_Font, *c_TMPFontAsset, *c_TMPAsset, *c_TMPSettings, *c_TMPText;
-static Il2CppClass *c_Resources, *c_UnityObj, *c_Texture, *c_Material;
+static Il2CppClass *c_Font, *c_TMPFontAsset, *c_TMPAsset, *c_TMPSettings, *c_TMPText, *c_TMPTextElement;
+static Il2CppClass *c_Resources, *c_UnityObj, *c_Texture, *c_Material, *c_Component, *c_GameObject;
 static Il2CppClass *c_I2LM, *c_I2LSD, *c_I2LSA, *c_I2TD, *c_I2RM, *c_I2LD, *c_I2ABM;
 static Il2CppClass *c_LLP, *c_CustLM, *c_LocSettingsOpt, *c_SwitchLocOpt, *c_SettingsPersister;
 static Il2CppClass *c_String;
 
 static Il2CppFieldInfo *f_AssetMaterial, *f_FontFallbackTable, *f_SettingsFallback;
-static Il2CppFieldInfo *f_TMPText_fontAsset, *f_LocalizeTarget_UGUI, *f_LocalizeTarget_Label;
+static Il2CppFieldInfo *f_TMPText_fontAsset, *f_FontCharTable, *f_TextElem_Unicode;
+static Il2CppFieldInfo *f_LocalizeTarget_UGUI, *f_LocalizeTarget_Label;
 static Il2CppFieldInfo *f_I2LM_CurrentLang, *f_I2LM_Sources;
 static Il2CppFieldInfo *f_LSD_owner, *f_LSD_mTerms, *f_LSD_mLanguages, *f_LSD_langCache;
 static Il2CppFieldInfo *f_TD_Term, *f_TD_Languages, *f_LD_Flags, *f_LD_Name;
 static Il2CppFieldInfo *f_LLP_allLangs, *f_LLP_availLangs, *f_LLP_locOpts;
 
-static Il2CppMethodInfo *m_FontCtor, *m_FontInternalCreate, *m_CreateFontAsset;
+static Il2CppMethodInfo *m_FontCtor, *m_FontInternalCreate, *m_CreateFontAsset, *m_CreateFontAsset8;
 static Il2CppMethodInfo *m_TMPSettingsGetInstance, *m_SettingsGetFallback;
 static Il2CppMethodInfo *m_DontDestroyOnLoad, *m_ObjSetHideFlags, *m_ObjGetHideFlags, *m_ObjIsAlive, *m_ObjGetName;
-static Il2CppMethodInfo *m_ResFindAll, *m_ResLoad, *m_MatGetShader, *m_TexGetWidth, *m_TexGetHeight;
+static Il2CppMethodInfo *m_ResFindAll, *m_ResLoad, *m_MatGetShader;
+static Il2CppMethodInfo *m_TexGetWidth, *m_TexGetHeight, *m_CompGetGO, *m_GOActiveIH;
 static Il2CppMethodInfo *m_FontGetFallbackList, *m_FontSetFallbackList, *m_FontGetAtlasTextures;
 static Il2CppMethodInfo *m_FontHasChar, *m_FontTryAddChars;
+static Il2CppMethodInfo *m_FontGetCharLookup, *m_FontGetPopMode, *m_FontInitCharLookup, *m_FontAddSynthChars, *m_FontAddCharCache;
+static Il2CppMethodInfo *m_TMPText_ForceMesh;
 static Il2CppMethodInfo *m_LSD_AddLanguage, *m_LSD_UpdateDict;
 static Il2CppMethodInfo *m_LSA_GetSourceData;
 static Il2CppMethodInfo *m_LLP_SaveLang, *m_LLP_GetSavedLang;
@@ -283,10 +289,12 @@ static Il2CppMethodInfo *m_SP_GetLangIdx, *m_SP_ImmediateSave;
 static Il2CppString *g_str_Vietnamese, *g_str_English, *g_str_vi, *g_str_TiengViet, *g_str_Language;
 
 /* ------------------------------------------------------------------ Dynamic VI TMP Fonts */
-static Il2CppObject *g_tmp_sans       = NULL;
-static Il2CppObject *g_tmp_sans_bold  = NULL;
-static Il2CppObject *g_tmp_serif      = NULL;
-static Il2CppObject *g_tmp_serif_bold = NULL;
+static Il2CppObject *g_tmp_sans_light  = NULL;
+static Il2CppObject *g_tmp_sans_book   = NULL;
+static Il2CppObject *g_tmp_sans_medium = NULL;
+static Il2CppObject *g_tmp_sans_bold   = NULL;
+static Il2CppObject *g_tmp_serif_reg   = NULL;
+static Il2CppObject *g_tmp_serif_bold  = NULL;
 static int g_fonts_ready = 0;
 static int g_vi_glyph_ok = 0;
 static int g_fonts_logged = 0;
@@ -303,7 +311,7 @@ static const char kPrewarmChars[] =
     "ỌọỎỏỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợ"
     "ỤụỦủỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ";
 
-static const char kExtraPunctChars[] = "—–…“”‘’«»•·©™°×÷±≥≤→←↑↓";
+static const char kExtraPunctChars[] = "ÇçÑñÜüÄäÖöÅåÆæØøßŒœ—–…“”‘’«»•·©™°×÷±≥≤→←↑↓";
 
 static int is_unity_alive(Il2CppObject *o) {
     if (!o) return 0;
@@ -391,7 +399,7 @@ static Il2CppObject *alloc_list_for_field(Il2CppFieldInfo *list_field) {
 }
 
 static Il2CppObject *make_dynamic_tmp_font(const char *path, const char *fallback_family) {
-    if (!c_Font || !m_FontCtor || !m_CreateFontAsset) return NULL;
+    if (!c_Font || !m_FontCtor || (!m_CreateFontAsset8 && !m_CreateFontAsset)) return NULL;
     Il2CppObject *u_font = il2cpp_object_new(c_Font);
     if (!u_font) return NULL;
     il2cpp_gchandle_new(u_font, 1);
@@ -423,9 +431,24 @@ static Il2CppObject *make_dynamic_tmp_font(const char *path, const char *fallbac
         il2cpp_runtime_invoke(m_DontDestroyOnLoad, NULL, da, &exc);
     }
 
-    void *ca[1] = { u_font };
-    exc = NULL;
-    Il2CppObject *tmp = il2cpp_runtime_invoke(m_CreateFontAsset, NULL, ca, &exc);
+    Il2CppObject *tmp = NULL;
+    if (m_CreateFontAsset8) {
+        /* samplingPointSize=56, atlasPadding=6, renderMode=SDFAA(4165), 2048x2048 single dynamic atlas */
+        int32_t pt = 56, pad = 6, rmode = 4165, aw = 2048, ah = 2048, pop = 1;
+        uint8_t multi = 0;
+        void *ca8[8] = { u_font, &pt, &pad, &rmode, &aw, &ah, &pop, &multi };
+        exc = NULL;
+        tmp = il2cpp_runtime_invoke(m_CreateFontAsset8, NULL, ca8, &exc);
+        if (exc || !tmp) {
+            logf_("CreateFontAsset8(%s) failed exc=%p; trying 1-arg fallback", path ? path : fallback_family, (void *)exc);
+            tmp = NULL;
+        }
+    }
+    if (!tmp && m_CreateFontAsset) {
+        void *ca[1] = { u_font };
+        exc = NULL;
+        tmp = il2cpp_runtime_invoke(m_CreateFontAsset, NULL, ca, &exc);
+    }
     if (!tmp || exc) {
         logf_("CreateFontAsset(%s) failed exc=%p", path ? path : fallback_family, (void *)exc);
         return NULL;
@@ -510,17 +533,76 @@ static void list_add_unique(Il2CppObject *list, Il2CppObject *item) {
     il2cpp_runtime_invoke(m_add, list, args, &exc);
 }
 
-static void attach_fallbacks_to_font(Il2CppObject *font_asset) {
-    if (!is_unity_alive(font_asset) || !g_fonts_ready || !m_FontGetFallbackList) return;
-    if (font_asset == g_tmp_sans || font_asset == g_tmp_sans_bold ||
-        font_asset == g_tmp_serif || font_asset == g_tmp_serif_bold) {
-        return;
+static void list_insert_front_unique(Il2CppObject *list, Il2CppObject *item) {
+    if (!list || !is_unity_alive(item) || (void *)list == (void *)item) return;
+    Il2CppClass *lc = il2cpp_object_get_class(list);
+    Il2CppFieldInfo *fi = lc ? il2cpp_class_get_field_from_name(lc, "_items") : NULL;
+    Il2CppFieldInfo *fs = lc ? il2cpp_class_get_field_from_name(lc, "_size") : NULL;
+    if (!fi || !fs) return;
+
+    Il2CppArray *arr = NULL;
+    int32_t sz = 0;
+    il2cpp_field_get_value(list, fi, &arr);
+    il2cpp_field_get_value(list, fs, &sz);
+    void **elems = arr ? (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET) : NULL;
+    if (elems && sz > 0 && elems[0] == (void *)item) return;
+
+    list_add_unique(list, item);
+
+    arr = NULL;
+    sz = 0;
+    il2cpp_field_get_value(list, fi, &arr);
+    il2cpp_field_get_value(list, fs, &sz);
+    elems = arr ? (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET) : NULL;
+    if (!elems || sz <= 1) return;
+    for (int32_t k = 1; k < sz; k++) {
+        if (elems[k] == (void *)item) {
+            memmove(&elems[1], &elems[0], (size_t)k * sizeof(void *));
+            elems[0] = (void *)item;
+            break;
+        }
     }
+}
+
+static int is_our_vi_font(Il2CppObject *fa) {
+    return fa && (fa == g_tmp_sans_light || fa == g_tmp_sans_book ||
+                  fa == g_tmp_sans_medium || fa == g_tmp_sans_bold ||
+                  fa == g_tmp_serif_reg || fa == g_tmp_serif_bold);
+}
+
+static Il2CppObject *pick_vi_font_for_stock(Il2CppObject *stock_font) {
+    if (!is_unity_alive(stock_font) || is_our_vi_font(stock_font)) return NULL;
+    char fname[128];
+    get_obj_name_utf8(stock_font, fname, sizeof fname);
+    if (!fname[0]) return NULL;
+    if (strstr(fname, "Dyslexic") || strstr(fname, "Special") ||
+        strstr(fname, "NotoSans") || strstr(fname, "Shippori") ||
+        strstr(fname, "Gulim")    || strstr(fname, "Arabic") ||
+        strstr(fname, "Korean")   || strstr(fname, "Russian") ||
+        strstr(fname, "Chinese")) {
+        return NULL;
+    }
+    if (strstr(fname, "SinaNova") || strstr(fname, "Minion") ||
+        strstr(fname, "Serif")    || strstr(fname, "Collage Dialogue")) {
+        return (strstr(fname, "Bold") != NULL) ? g_tmp_serif_bold : g_tmp_serif_reg;
+    }
+    if (strstr(fname, "Dobra") || strstr(fname, "CoreSans") ||
+        strstr(fname, "Collage UI") || strstr(fname, "LiberationSans")) {
+        if (strstr(fname, "Bold"))   return g_tmp_sans_bold;
+        if (strstr(fname, "Medium")) return g_tmp_sans_medium;
+        if (strstr(fname, "Light"))  return g_tmp_sans_light;
+        return g_tmp_sans_book;
+    }
+    return NULL;
+}
+
+static Il2CppObject *ensure_fallback_list(Il2CppObject *font_asset) {
+    if (!is_unity_alive(font_asset) || !m_FontGetFallbackList) return NULL;
     Il2CppObject *exc = NULL;
     Il2CppObject *list = il2cpp_runtime_invoke(m_FontGetFallbackList, font_asset, NULL, &exc);
     if (!list || exc) {
         list = alloc_list_for_field(f_FontFallbackTable);
-        if (!list) return;
+        if (!list) return NULL;
         if (m_FontSetFallbackList) {
             void *args[1] = { list };
             exc = NULL;
@@ -529,56 +611,80 @@ static void attach_fallbacks_to_font(Il2CppObject *font_asset) {
             il2cpp_field_set_value(font_asset, f_FontFallbackTable, list);
         }
     }
-
-    char fname[128];
-    get_obj_name_utf8(font_asset, fname, sizeof fname);
-    int is_serif = (strstr(fname, "SinaNova") || strstr(fname, "Minion") || strstr(fname, "Serif"));
-    int is_bold  = (strstr(fname, "Bold") != NULL);
-
-    if (is_serif) {
-        if (is_bold && g_tmp_serif_bold) list_add_unique(list, g_tmp_serif_bold);
-        if (g_tmp_serif) list_add_unique(list, g_tmp_serif);
-        if (g_tmp_sans)  list_add_unique(list, g_tmp_sans);
-    } else {
-        if (is_bold && g_tmp_sans_bold) list_add_unique(list, g_tmp_sans_bold);
-        if (g_tmp_sans)  list_add_unique(list, g_tmp_sans);
-        if (g_tmp_serif) list_add_unique(list, g_tmp_serif);
-    }
+    return list;
 }
 
-static void ensure_tmp_fonts_ready(void) {
-    if (!font_is_fully_alive(g_tmp_sans))
-        g_tmp_sans = make_dynamic_tmp_font("/System/Library/Fonts/Supplemental/Arial.ttf", "Arial");
-    if (!font_is_fully_alive(g_tmp_sans_bold))
-        g_tmp_sans_bold = make_dynamic_tmp_font("/System/Library/Fonts/Supplemental/Arial Bold.ttf", "Arial");
-    if (!font_is_fully_alive(g_tmp_serif))
-        g_tmp_serif = make_dynamic_tmp_font("/System/Library/Fonts/Supplemental/Georgia.ttf", "Georgia");
-    if (!font_is_fully_alive(g_tmp_serif_bold))
-        g_tmp_serif_bold = make_dynamic_tmp_font("/System/Library/Fonts/Supplemental/Georgia Bold.ttf", "Georgia");
+static Il2CppObject *make_bundled_tmp_font(const char *rel_ttf, const char *fallback_ttf, const char *fallback_family) {
+    char p[PATH_MAX];
+    snprintf(p, sizeof p, "%s/fonts/%s", g_datadir, rel_ttf);
+    if (access(p, R_OK) == 0) {
+        return make_dynamic_tmp_font(p, fallback_family);
+    }
+    logf_("bundled font missing at %s; falling back to %s", p, fallback_ttf);
+    return make_dynamic_tmp_font(fallback_ttf, fallback_family);
+}
 
-    g_fonts_ready = (font_is_fully_alive(g_tmp_sans) || font_is_fully_alive(g_tmp_serif)) ? 1 : 0;
+static int probe_vi_glyphs(Il2CppObject *probe) {
+    if (!is_unity_alive(probe) || !m_FontHasChar) return 0;
+    const unsigned char *p = (const unsigned char *)kPrewarmChars;
+    int ok_cnt = 0;
+    while (*p) {
+        uint32_t cp = 0;
+        unsigned char c = *p;
+        if (c < 0x80) {
+            p++;
+            continue;
+        } else if ((c & 0xE0) == 0xC0 && p[1]) {
+            cp = ((uint32_t)(c & 0x1F) << 6) | (uint32_t)(p[1] & 0x3F);
+            p += 2;
+        } else if ((c & 0xF0) == 0xE0 && p[1] && p[2]) {
+            cp = ((uint32_t)(c & 0x0F) << 12) | ((uint32_t)(p[1] & 0x3F) << 6) | (uint32_t)(p[2] & 0x3F);
+            p += 3;
+        } else if ((c & 0xF8) == 0xF0 && p[1] && p[2] && p[3]) {
+            cp = ((uint32_t)(c & 0x07) << 18) | ((uint32_t)(p[1] & 0x3F) << 12) | ((uint32_t)(p[2] & 0x3F) << 6) | (uint32_t)(p[3] & 0x3F);
+            p += 4;
+        } else {
+            p++;
+            continue;
+        }
+        uint8_t sf = 0, tryadd = 1;
+        void *args[3] = { &cp, &sf, &tryadd };
+        Il2CppObject *exc = NULL;
+        Il2CppObject *r = il2cpp_runtime_invoke(m_FontHasChar, probe, args, &exc);
+        if (r && !exc && (*(uint8_t *)il2cpp_object_unbox(r))) ok_cnt++;
+    }
+    return ok_cnt;
+}
+
+static int is_current_lang_vietnamese(void);
+static void sync_all_stock_fonts(int vi_active, int refresh_meshes_if_changed);
+
+static void ensure_tmp_fonts_ready(void) {
+    if (!font_is_fully_alive(g_tmp_sans_light))
+        g_tmp_sans_light = make_bundled_tmp_font("BarlowSemiCondensed-Light.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf", "Arial");
+    if (!font_is_fully_alive(g_tmp_sans_book))
+        g_tmp_sans_book = make_bundled_tmp_font("BarlowSemiCondensed-Regular.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf", "Arial");
+    if (!font_is_fully_alive(g_tmp_sans_medium))
+        g_tmp_sans_medium = make_bundled_tmp_font("BarlowSemiCondensed-Medium.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf", "Arial");
+    if (!font_is_fully_alive(g_tmp_sans_bold))
+        g_tmp_sans_bold = make_bundled_tmp_font("BarlowSemiCondensed-Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf", "Arial");
+    if (!font_is_fully_alive(g_tmp_serif_reg))
+        g_tmp_serif_reg = make_bundled_tmp_font("Spectral-Regular.ttf", "/System/Library/Fonts/Supplemental/Georgia.ttf", "Georgia");
+    if (!font_is_fully_alive(g_tmp_serif_bold))
+        g_tmp_serif_bold = make_bundled_tmp_font("Spectral-Bold.ttf", "/System/Library/Fonts/Supplemental/Georgia Bold.ttf", "Georgia");
+
+    g_fonts_ready = (font_is_fully_alive(g_tmp_sans_book) || font_is_fully_alive(g_tmp_serif_reg)) ? 1 : 0;
 
     if (g_fonts_ready && !g_fonts_logged && m_FontHasChar) {
-        /* Test both uppercase & lowercase problem glyphs: Ơ Ớ Ả Ế Ộ Ọ ệ ộ ế Đ ư (11 chars) */
-        static const uint16_t kTestChars[] = {
-            0x01A0, 0x1EDA, 0x1EA2, 0x1EBE, 0x1ED8, 0x1ECC,
-            0x1EC7, 0x1ED9, 0x1EBF, 0x0110, 0x01B0
-        };
-        Il2CppObject *probe = is_unity_alive(g_tmp_sans) ? g_tmp_sans : g_tmp_serif;
-        int ok_cnt = 0;
-        for (int i = 0; i < 11; i++) {
-            uint32_t ch = kTestChars[i];
-            uint8_t sf = 0, tryadd = 1;
-            void *args[3] = { &ch, &sf, &tryadd };
-            Il2CppObject *exc = NULL;
-            Il2CppObject *r = il2cpp_runtime_invoke(m_FontHasChar, probe, args, &exc);
-            if (r && !exc && (*(uint8_t *)il2cpp_object_unbox(r))) ok_cnt++;
-        }
-        g_vi_glyph_ok = (ok_cnt == 11) ? 1 : 0;
+        int sans_ok  = font_is_fully_alive(g_tmp_sans_book)  ? probe_vi_glyphs(g_tmp_sans_book)  : 0;
+        int serif_ok = font_is_fully_alive(g_tmp_serif_reg) ? probe_vi_glyphs(g_tmp_serif_reg) : sans_ok;
+        int ok_cnt   = (sans_ok < serif_ok) ? sans_ok : serif_ok;
+        g_vi_glyph_ok = (ok_cnt == 134) ? 1 : 0;
         g_fonts_logged = 1;
-        logf_("dynamic VI TMP fonts: sans=%p sans_bold=%p serif=%p serif_bold=%p glyph_test=%d/11",
-              (void *)g_tmp_sans, (void *)g_tmp_sans_bold,
-              (void *)g_tmp_serif, (void *)g_tmp_serif_bold, ok_cnt);
+        logf_("dynamic VI TMP fonts: light=%p book=%p med=%p bold=%p serif=%p serif_bold=%p glyph_test=%d/134",
+              (void *)g_tmp_sans_light, (void *)g_tmp_sans_book,
+              (void *)g_tmp_sans_medium, (void *)g_tmp_sans_bold,
+              (void *)g_tmp_serif_reg, (void *)g_tmp_serif_bold, ok_cnt);
     }
 
     /* Protect TMP_Settings singleton so UnloadUnusedAssets does not reset m_fallbackFontAssets */
@@ -601,25 +707,15 @@ static void ensure_tmp_fonts_ready(void) {
                     if (fb) il2cpp_field_set_value(settings, f_SettingsFallback, fb);
                 }
                 if (fb) {
-                    if (g_tmp_sans)  list_add_unique(fb, g_tmp_sans);
-                    if (g_tmp_serif) list_add_unique(fb, g_tmp_serif);
+                    if (g_tmp_sans_book)  list_add_unique(fb, g_tmp_sans_book);
+                    if (g_tmp_serif_reg)  list_add_unique(fb, g_tmp_serif_reg);
                 }
             }
         }
     }
 
     if (g_fonts_ready && m_ResFindAll && c_TMPFontAsset) {
-        Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_TMPFontAsset));
-        if (to) {
-            void *args[1] = { to };
-            Il2CppObject *exc = NULL;
-            Il2CppObject *arr = il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc);
-            if (arr && !exc) {
-                uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
-                void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
-                for (uint32_t i = 0; i < n; i++) attach_fallbacks_to_font((Il2CppObject *)items[i]);
-            }
-        }
+        sync_all_stock_fonts(is_current_lang_vietnamese(), 0);
     }
 }
 
@@ -630,6 +726,208 @@ static int is_current_lang_vietnamese(void) {
     il2cpp_field_static_get_value(f_I2LM_CurrentLang, &cur);
     if (!cur) return 0;
     return is_vietnamese_name(cur);
+}
+
+/* ------------------------------------------------------------------ Native Fallback Redirect via m_CharacterLookupDictionary */
+static int is_active_go(Il2CppObject *comp) {
+    if (!is_unity_alive(comp) || !m_CompGetGO || !m_GOActiveIH) return 0;
+    Il2CppObject *exc = NULL;
+    Il2CppObject *go = il2cpp_runtime_invoke(m_CompGetGO, comp, NULL, &exc);
+    if (!is_unity_alive(go) || exc) return 0;
+    exc = NULL;
+    Il2CppObject *ar = il2cpp_runtime_invoke(m_GOActiveIH, go, NULL, &exc);
+    return (ar && !exc && (*(uint8_t *)il2cpp_object_unbox(ar))) ? 1 : 0;
+}
+
+static int font_has_char_direct(Il2CppObject *fa, uint32_t cp, uint8_t tryadd) {
+    if (!is_unity_alive(fa) || !m_FontHasChar) return 0;
+    uint8_t sf = 0;
+    void *args[3] = { &cp, &sf, &tryadd };
+    Il2CppObject *exc = NULL;
+    Il2CppObject *r = il2cpp_runtime_invoke(m_FontHasChar, fa, args, &exc);
+    return (r && !exc && (*(uint8_t *)il2cpp_object_unbox(r))) ? 1 : 0;
+}
+
+static int should_redirect_cp_to_vi(uint32_t cp, Il2CppObject *vi_font) {
+    int in_range = ((cp >= 0x0021u && cp <= 0x007Eu) ||
+                    (cp >= 0x00A1u && cp <= 0x024Fu && cp != 0x00ADu) ||
+                    (cp >= 0x1E00u && cp <= 0x1EFFu) ||
+                    cp == 0x2013u || cp == 0x2014u ||
+                    cp == 0x2018u || cp == 0x2019u ||
+                    cp == 0x201Cu || cp == 0x201Du || cp == 0x2026u);
+    if (!in_range) return 0;
+    return font_has_char_direct(vi_font, cp, 1);
+}
+
+static int sync_stock_font_for_vi(Il2CppObject *stock_font, int vi_active) {
+    if (!is_unity_alive(stock_font) || !g_fonts_ready || is_our_vi_font(stock_font)) return 0;
+
+    char sname[128];
+    get_obj_name_utf8(stock_font, sname, sizeof sname);
+    Il2CppObject *matched = pick_vi_font_for_stock(stock_font);
+    Il2CppObject *list = ensure_fallback_list(stock_font);
+    if (list) {
+        if (matched) {
+            list_insert_front_unique(list, matched);
+        } else {
+            int is_serif = (strstr(sname, "SinaNova") || strstr(sname, "Minion") || strstr(sname, "Serif"));
+            if (is_serif) {
+                if (g_tmp_serif_reg) list_add_unique(list, g_tmp_serif_reg);
+                if (g_tmp_sans_book) list_add_unique(list, g_tmp_sans_book);
+            } else {
+                if (g_tmp_sans_book) list_add_unique(list, g_tmp_sans_book);
+                if (g_tmp_serif_reg) list_add_unique(list, g_tmp_serif_reg);
+            }
+        }
+    }
+
+    if (!matched || !m_FontGetCharLookup || !f_FontCharTable || !f_TextElem_Unicode) return 0;
+
+    if (m_FontGetPopMode) {
+        Il2CppObject *exc = NULL;
+        Il2CppObject *pr = il2cpp_runtime_invoke(m_FontGetPopMode, stock_font, NULL, &exc);
+        if (!pr || exc) return 0;
+        int32_t pop_mode = *(int32_t *)il2cpp_object_unbox(pr);
+        if (pop_mode != 0) return 0; /* Only redirect Static baked stock fonts */
+    }
+
+    Il2CppObject *tlist = NULL;
+    il2cpp_field_get_value(stock_font, f_FontCharTable, &tlist);
+    if (!tlist) return 0;
+    Il2CppClass *tlc = il2cpp_object_get_class(tlist);
+    Il2CppFieldInfo *tfi = tlc ? il2cpp_class_get_field_from_name(tlc, "_items") : NULL;
+    Il2CppFieldInfo *tfs = tlc ? il2cpp_class_get_field_from_name(tlc, "_size") : NULL;
+    if (!tfi || !tfs) return 0;
+    Il2CppArray *tarr = NULL;
+    int32_t tsz = 0;
+    il2cpp_field_get_value(tlist, tfi, &tarr);
+    il2cpp_field_get_value(tlist, tfs, &tsz);
+    if (!tarr || tsz <= 0) return 0;
+    void **celems = (void **)((char *)tarr + DVI_ARRAY_DATA_OFFSET);
+
+    /* Ensure ReadFontAssetDefinition() has populated m_CharacterLookupDictionary */
+    Il2CppObject *exc = NULL;
+    Il2CppObject *dict = il2cpp_runtime_invoke(m_FontGetCharLookup, stock_font, NULL, &exc);
+    if (!dict || exc) return 0;
+
+    int has_latin = font_has_char_direct(stock_font, (uint32_t)'A', 0) ||
+                    font_has_char_direct(stock_font, (uint32_t)'a', 0);
+
+    if (vi_active) {
+        if (!has_latin) return 0;
+
+        Il2CppClass *dc = il2cpp_object_get_class(dict);
+        Il2CppMethodInfo *m_rem = dc ? find_method_exact(dc, "Remove", 1, NULL) : NULL;
+        int use_remove = (m_rem && *(void **)((char *)m_rem + DVI_METHOD_PTR_OFFSET) != NULL);
+
+        int removed = 0, kept = 0;
+        if (use_remove) {
+            for (int32_t i = 0; i < tsz; i++) {
+                Il2CppObject *ch = (Il2CppObject *)celems[i];
+                if (!ch) continue;
+                uint32_t cp = 0;
+                il2cpp_field_get_value(ch, f_TextElem_Unicode, &cp);
+                if (should_redirect_cp_to_vi(cp, matched)) {
+                    void *rargs[1] = { &cp };
+                    exc = NULL;
+                    Il2CppObject *rr = il2cpp_runtime_invoke(m_rem, dict, rargs, &exc);
+                    if (exc) {
+                        use_remove = 0;
+                        break;
+                    }
+                    if (rr && *(uint8_t *)il2cpp_object_unbox(rr)) removed++;
+                } else {
+                    kept++;
+                }
+            }
+        }
+        if (!use_remove) {
+            Il2CppMethodInfo *m_clr = dc ? find_method_exact(dc, "Clear", 0, NULL) : NULL;
+            if (!m_clr || !m_FontAddCharCache) return 0;
+            exc = NULL;
+            il2cpp_runtime_invoke(m_clr, dict, NULL, &exc);
+            if (exc) return 0;
+            removed = 0;
+            kept = 0;
+            for (int32_t i = 0; i < tsz; i++) {
+                Il2CppObject *ch = (Il2CppObject *)celems[i];
+                if (!ch) continue;
+                uint32_t cp = 0;
+                il2cpp_field_get_value(ch, f_TextElem_Unicode, &cp);
+                if (should_redirect_cp_to_vi(cp, matched)) {
+                    removed++;
+                } else {
+                    void *aargs[2] = { &cp, ch };
+                    exc = NULL;
+                    il2cpp_runtime_invoke(m_FontAddCharCache, stock_font, aargs, &exc);
+                    if (!exc) kept++;
+                }
+            }
+            if (m_FontAddSynthChars) {
+                exc = NULL;
+                il2cpp_runtime_invoke(m_FontAddSynthChars, stock_font, NULL, &exc);
+            }
+        }
+        char vname[128];
+        get_obj_name_utf8(matched, vname, sizeof vname);
+        logf_("VI font redirect ON: '%s' -> '%s' (removed=%d kept=%d path=%s)",
+              sname, vname, removed, kept, use_remove ? "Remove" : "ClearRebuild");
+        return 1;
+    } else {
+        if (has_latin) return 0;
+        if (!m_FontInitCharLookup) return 0;
+        exc = NULL;
+        il2cpp_runtime_invoke(m_FontInitCharLookup, stock_font, NULL, &exc);
+        if (exc) {
+            logf_("InitializeCharacterLookupDictionary('%s') failed exc=%p", sname, (void *)exc);
+            return 0;
+        }
+        if (m_FontAddSynthChars) {
+            exc = NULL;
+            il2cpp_runtime_invoke(m_FontAddSynthChars, stock_font, NULL, &exc);
+        }
+        logf_("VI font redirect OFF (restored stock): '%s'", sname);
+        return 1;
+    }
+}
+
+static void force_refresh_active_tmp_texts(void) {
+    if (!c_TMPText || !m_ResFindAll || !m_TMPText_ForceMesh) return;
+    Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_TMPText));
+    if (!to) return;
+    void *args[1] = { to };
+    Il2CppObject *exc = NULL;
+    Il2CppObject *arr = il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc);
+    if (!arr || exc) return;
+    uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
+    void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+    uint8_t ign = 0, reparse = 1;
+    void *uargs[2] = { &ign, &reparse };
+    for (uint32_t i = 0; i < n; i++) {
+        Il2CppObject *t = (Il2CppObject *)items[i];
+        if (!is_active_go(t)) continue;
+        exc = NULL;
+        il2cpp_runtime_invoke(m_TMPText_ForceMesh, t, uargs, &exc);
+    }
+}
+
+static void sync_all_stock_fonts(int vi_active, int refresh_meshes_if_changed) {
+    if (!g_fonts_ready || !c_TMPFontAsset || !m_ResFindAll) return;
+    Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_TMPFontAsset));
+    if (!to) return;
+    void *args[1] = { to };
+    Il2CppObject *exc = NULL;
+    Il2CppObject *arr = il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc);
+    if (!arr || exc) return;
+    uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
+    void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+    int changed = 0;
+    for (uint32_t i = 0; i < n; i++) {
+        changed += sync_stock_font_for_vi((Il2CppObject *)items[i], vi_active);
+    }
+    if (changed > 0 && refresh_meshes_if_changed) {
+        force_refresh_active_tmp_texts();
+    }
 }
 
 static Il2CppObject *find_names_language_source_data(void) {
@@ -1094,12 +1392,12 @@ static uint8_t hk_LM_TryGetTranslation(Il2CppString *term, Il2CppString **out_tr
 
 static void hk_FontAwake(void *self, const void *mi) {
     if (o_FontAwake) o_FontAwake(self, mi);
-    if (self) attach_fallbacks_to_font((Il2CppObject *)self);
+    if (self) sync_stock_font_for_vi((Il2CppObject *)self, is_current_lang_vietnamese());
 }
 
 static void *hk_GetLocalizedTMPFont(Il2CppString *term, const void *mi) {
     void *f = o_GetLocalizedTMPFont ? o_GetLocalizedTMPFont(term, mi) : NULL;
-    if (f) attach_fallbacks_to_font((Il2CppObject *)f);
+    if (f) sync_stock_font_for_vi((Il2CppObject *)f, is_current_lang_vietnamese());
     return f;
 }
 
@@ -1110,7 +1408,7 @@ static void attach_target_font(void *target_self, Il2CppFieldInfo *f_target) {
     if (!is_unity_alive(tmp_text)) return;
     Il2CppObject *fa = NULL;
     il2cpp_field_get_value(tmp_text, f_TMPText_fontAsset, &fa);
-    if (fa) attach_fallbacks_to_font(fa);
+    if (fa) sync_stock_font_for_vi(fa, is_current_lang_vietnamese());
 }
 
 static void hk_UGUI_DoLocalize(void *self, void *cmp, Il2CppString *mainTrans, Il2CppString *secTrans, const void *mi) {
@@ -1150,8 +1448,12 @@ static void hk_I2LM_SetLangAndCode(Il2CppString *langName, Il2CppString *langCod
         if (g_str_vi) langCode = g_str_vi;
     }
     __atomic_store_n(&g_vi_enabled, to_vi ? 1 : 0, __ATOMIC_RELEASE);
+    ensure_tmp_fonts_ready();
+    sync_all_stock_fonts(to_vi, 0);
     if (o_I2LM_SetLangAndCode) o_I2LM_SetLangAndCode(langName, langCode, remember, force, mi);
     ensure_tmp_fonts_ready();
+    sync_all_stock_fonts(to_vi, 0);
+    force_refresh_active_tmp_texts();
 }
 
 static Il2CppString *hk_ABM_GetFontBundleName(Il2CppString *lang, const void *mi) {
@@ -1173,6 +1475,7 @@ static void hk_ABM_LoadBundles(void *self, Il2CppString *lang, const void *mi) {
     if (is_vietnamese_name(lang) && g_str_English) lang = g_str_English;
     if (o_ABM_LoadBundles) o_ABM_LoadBundles(self, lang, mi);
     ensure_tmp_fonts_ready();
+    sync_all_stock_fonts(is_current_lang_vietnamese(), 1);
 }
 
 static void hk_ABM_UnloadBundle(void *self, Il2CppString *lang, uint8_t immediate, const void *mi) {
@@ -1233,6 +1536,7 @@ static void refresh_live_dropdowns(int reinit_options) {
 static void apply_language_selection(int to_vi, int reinit_dropdowns) {
     inject_vietnamese_into_names_source();
     ensure_tmp_fonts_ready();
+    sync_all_stock_fonts(to_vi, 0);
 
     int32_t vi_idx = __atomic_load_n(&g_vi_lang_index, __ATOMIC_ACQUIRE);
     int32_t target_idx = (to_vi && vi_idx >= 0) ? vi_idx : 0;
@@ -1259,6 +1563,8 @@ static void apply_language_selection(int to_vi, int reinit_dropdowns) {
         il2cpp_runtime_invoke(m_I2LM_LocalizeAll, NULL, aargs, &exc);
     }
     ensure_tmp_fonts_ready();
+    sync_all_stock_fonts(to_vi, 0);
+    force_refresh_active_tmp_texts();
     refresh_live_dropdowns(reinit_dropdowns);
 
     __atomic_store_n(&g_vi_enabled, to_vi ? 1 : 0, __ATOMIC_RELEASE);
@@ -1290,6 +1596,7 @@ static void write_selftest_json(void) {
         "  \"fonts_ready\": %d,\n"
         "  \"vi_glyph_test_5of5\": %d,\n"
         "  \"vi_glyph_test_11of11\": %d,\n"
+        "  \"vi_glyph_test_134of134\": %d,\n"
         "  \"dict\": { \"builtin_key\": %u, \"builtin_en\": %u, \"custom_key\": %u, \"custom_en\": %u, \"custom_files\": %u },\n"
         "  \"counters\": { \"hits\": %ld, \"misses\": %ld, \"custom_hits\": %ld },\n"
         "  \"dropdown\": { \"count\": %d, \"value\": %d, \"has_tieng_viet\": %d },\n"
@@ -1297,7 +1604,7 @@ static void write_selftest_json(void) {
         "}\n",
         DVI_VERSION, is_current_lang_vietnamese(),
         __atomic_load_n(&g_vi_lang_index, __ATOMIC_ACQUIRE),
-        g_hooks_ok, g_hooks_total, g_fonts_ready, g_vi_glyph_ok, g_vi_glyph_ok,
+        g_hooks_ok, g_hooks_total, g_fonts_ready, g_vi_glyph_ok, g_vi_glyph_ok, g_vi_glyph_ok,
         ds.builtin_key_count, ds.builtin_en_count, ds.custom_key_count, ds.custom_en_count, ds.custom_files_loaded,
         __atomic_load_n(&g_hits, __ATOMIC_RELAXED),
         __atomic_load_n(&g_misses, __ATOMIC_RELAXED),
@@ -1345,10 +1652,13 @@ static void resolve_types_and_members(void) {
     c_TMPAsset     = find_class_in("Unity.TextMeshPro.dll", "TMPro", "TMP_Asset");
     c_TMPSettings  = find_class_in("Unity.TextMeshPro.dll", "TMPro", "TMP_Settings");
     c_TMPText      = find_class_in("Unity.TextMeshPro.dll", "TMPro", "TMP_Text");
+    c_TMPTextElement = find_class_in("Unity.TextMeshPro.dll", "TMPro", "TMP_TextElement");
     c_Resources    = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Resources");
     c_UnityObj     = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Object");
     c_Texture      = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Texture");
     c_Material     = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Material");
+    c_Component    = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Component");
+    c_GameObject   = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "GameObject");
     c_String       = find_class_in("mscorlib.dll", "System", "String");
 
     c_LLP               = find_class_in("Assembly-CSharp.dll", "", "LanguageListProvider");
@@ -1361,6 +1671,8 @@ static void resolve_types_and_members(void) {
     f_FontFallbackTable = c_TMPFontAsset ? il2cpp_class_get_field_from_name(c_TMPFontAsset, "m_FallbackFontAssetTable") : NULL;
     f_SettingsFallback  = c_TMPSettings ? il2cpp_class_get_field_from_name(c_TMPSettings, "m_fallbackFontAssets") : NULL;
     f_TMPText_fontAsset = c_TMPText ? il2cpp_class_get_field_from_name(c_TMPText, "m_fontAsset") : NULL;
+    f_FontCharTable     = c_TMPFontAsset ? il2cpp_class_get_field_from_name(c_TMPFontAsset, "m_CharacterTable") : NULL;
+    f_TextElem_Unicode  = c_TMPTextElement ? il2cpp_class_get_field_from_name(c_TMPTextElement, "m_Unicode") : NULL;
 
     f_I2LM_CurrentLang  = c_I2LM ? il2cpp_class_get_field_from_name(c_I2LM, "mCurrentLanguage") : NULL;
     f_I2LM_Sources      = c_I2LM ? il2cpp_class_get_field_from_name(c_I2LM, "Sources") : NULL;
@@ -1380,6 +1692,7 @@ static void resolve_types_and_members(void) {
     m_FontCtor              = find_method_exact(c_Font, ".ctor", 0, NULL);
     m_FontInternalCreate    = find_method_exact(c_Font, "Internal_CreateFont", 2, NULL);
     m_CreateFontAsset       = find_method_exact(c_TMPFontAsset, "CreateFontAsset", 1, NULL);
+    m_CreateFontAsset8      = find_method_exact(c_TMPFontAsset, "CreateFontAsset", 8, NULL);
     m_TMPSettingsGetInstance = find_method_exact(c_TMPSettings, "get_instance", 0, NULL);
     m_SettingsGetFallback   = find_method_exact(c_TMPSettings, "get_fallbackFontAssets", 0, NULL);
     m_DontDestroyOnLoad     = find_method_exact(c_UnityObj, "DontDestroyOnLoad", 1, NULL);
@@ -1392,11 +1705,19 @@ static void resolve_types_and_members(void) {
     m_MatGetShader          = find_method_exact(c_Material, "get_shader", 0, NULL);
     m_TexGetWidth           = find_method_exact(c_Texture, "get_width", 0, NULL);
     m_TexGetHeight          = find_method_exact(c_Texture, "get_height", 0, NULL);
+    m_CompGetGO             = find_method_exact(c_Component, "get_gameObject", 0, NULL);
+    m_GOActiveIH            = find_method_exact(c_GameObject, "get_activeInHierarchy", 0, NULL);
     m_FontGetFallbackList   = find_method_exact(c_TMPFontAsset, "get_fallbackFontAssetTable", 0, NULL);
     m_FontSetFallbackList   = find_method_exact(c_TMPFontAsset, "set_fallbackFontAssetTable", 1, NULL);
     m_FontGetAtlasTextures  = find_method_exact(c_TMPFontAsset, "get_atlasTextures", 0, NULL);
     m_FontHasChar           = find_method_exact(c_TMPFontAsset, "HasCharacter", 3, NULL);
     m_FontTryAddChars       = find_method_exact(c_TMPFontAsset, "TryAddCharacters", 2, "System.String");
+    m_FontGetCharLookup     = find_method_exact(c_TMPFontAsset, "get_characterLookupTable", 0, NULL);
+    m_FontGetPopMode        = find_method_exact(c_TMPFontAsset, "get_atlasPopulationMode", 0, NULL);
+    m_FontInitCharLookup    = find_method_exact(c_TMPFontAsset, "InitializeCharacterLookupDictionary", 0, NULL);
+    m_FontAddSynthChars     = find_method_exact(c_TMPFontAsset, "AddSynthesizedCharactersAndFaceMetrics", 0, NULL);
+    m_FontAddCharCache      = find_method_exact(c_TMPFontAsset, "AddCharacterToLookupCache", 2, NULL);
+    m_TMPText_ForceMesh     = find_method_exact(c_TMPText, "ForceMeshUpdate", 2, NULL);
 
     m_LSD_AddLanguage       = find_method_exact(c_I2LSD, "AddLanguage", 2, NULL);
     m_LSD_UpdateDict        = find_method_exact(c_I2LSD, "UpdateDictionary", 1, NULL);
@@ -1503,24 +1824,11 @@ static Il2CppObject *find_active_component(Il2CppClass *klass) {
     Il2CppObject *exc = NULL;
     Il2CppObject *arr = il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc);
     if (!arr || exc) return NULL;
-    Il2CppClass *c_Comp = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Component");
-    Il2CppClass *c_GO   = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "GameObject");
-    Il2CppMethodInfo *m_getGO = c_Comp ? find_method_exact(c_Comp, "get_gameObject", 0, NULL) : NULL;
-    Il2CppMethodInfo *m_actIH = c_GO   ? find_method_exact(c_GO, "get_activeInHierarchy", 0, NULL) : NULL;
-
     uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
     void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
     for (uint32_t i = 0; i < n; i++) {
         Il2CppObject *obj = (Il2CppObject *)items[i];
-        if (!is_unity_alive(obj)) continue;
-        if (m_getGO && m_actIH) {
-            exc = NULL;
-            Il2CppObject *go = il2cpp_runtime_invoke(m_getGO, obj, NULL, &exc);
-            if (!is_unity_alive(go) || exc) continue;
-            exc = NULL;
-            Il2CppObject *ar = il2cpp_runtime_invoke(m_actIH, go, NULL, &exc);
-            if (!ar || exc || !(*(uint8_t *)il2cpp_object_unbox(ar))) continue;
-        }
+        if (!is_active_go(obj)) continue;
         return obj;
     }
     return NULL;
@@ -1807,11 +2115,14 @@ static void late_poll_main(void *ctx) {
                 apply_language_selection(1, 1);
                 logf_("restored saved Vietnamese language from Settings (index=%d)", saved);
             } else {
+                sync_all_stock_fonts(0, 1);
                 refresh_live_dropdowns(1);
                 __atomic_store_n(&g_vi_enabled, 0, __ATOMIC_RELEASE);
                 logf_("respecting saved game language index=%d (Vietnamese index=%d)", saved, vi_idx);
             }
         }
+    } else if (g_boot_synced) {
+        sync_all_stock_fonts(is_current_lang_vietnamese(), 1);
     }
 
     if (g_selftest_ui && g_boot_synced) {

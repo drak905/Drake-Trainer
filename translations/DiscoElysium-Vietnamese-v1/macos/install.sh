@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Disco Elysium - macOS Vietnamese Language Pack v1.1.0 installer (UnityPlayer.dylib proxy).
+# Disco Elysium - macOS Vietnamese Language Pack v1.2.0 installer (UnityPlayer.dylib proxy).
 # Never touches GameAssembly.dylib / Trainer files, so Trainer and Vietnamese pack coexist cleanly.
 set -euo pipefail
 
@@ -110,7 +110,8 @@ fi
 OURS="$SCRIPT_DIR/payload/UnityPlayer.dylib"
 TSV="$SCRIPT_DIR/payload/DiscoElysiumVI/ui_vi.tsv"
 CREAM="$SCRIPT_DIR/payload/DiscoElysiumVI/custom/README.txt"
-if [ ! -f "$OURS" ] || [ ! -f "$TSV" ]; then
+FONTS_SRC="$SCRIPT_DIR/payload/DiscoElysiumVI/fonts"
+if [ ! -f "$OURS" ] || [ ! -f "$TSV" ] || [ ! -d "$FONTS_SRC" ]; then
     echo "ERROR: payload files missing - unzip the whole pack first." >&2
     exit 1
 fi
@@ -129,6 +130,15 @@ if [ -f "$SUMS" ]; then
         echo "ERROR: payload/DiscoElysiumVI/ui_vi.tsv does not match SHA256SUMS.txt." >&2
         exit 1
     fi
+    for fp in "$FONTS_SRC"/*; do
+        [ -f "$fp" ] || continue
+        fn="$(basename "$fp")"
+        exp_f="$(awk -v tgt="payload/DiscoElysiumVI/fonts/$fn" '$2 == tgt {print toupper($1); exit}' "$SUMS" || true)"
+        if [ -n "$exp_f" ] && [ "$exp_f" != "$(sha256_upper "$fp")" ]; then
+            echo "ERROR: payload/DiscoElysiumVI/fonts/$fn does not match SHA256SUMS.txt." >&2
+            exit 1
+        fi
+    done
 fi
 
 GA_CHECK="$APP_DIR/Contents/Frameworks/GameAssembly.dylib.orig"
@@ -162,13 +172,23 @@ xattr -dr com.apple.quarantine "$DST_UP" 2>/dev/null || true
 codesign --force --sign - "$DST_UP" 2>/dev/null || true
 
 DST_VI_DIR="$APP_DIR/Contents/Resources/Data/DiscoElysiumVI"
-mkdir -p "$DST_VI_DIR/custom"
+mkdir -p "$DST_VI_DIR/custom" "$DST_VI_DIR/fonts"
 cp -f "$TSV" "$DST_VI_DIR/ui_vi.tsv"
 chmod 644 "$DST_VI_DIR/ui_vi.tsv"
 if [ -f "$CREAM" ]; then
     cp -f "$CREAM" "$DST_VI_DIR/custom/README.txt"
     chmod 644 "$DST_VI_DIR/custom/README.txt"
 fi
+for fp in "$FONTS_SRC"/*; do
+    [ -f "$fp" ] || continue
+    fn="$(basename "$fp")"
+    cp -f "$fp" "$DST_VI_DIR/fonts/$fn"
+    chmod 644 "$DST_VI_DIR/fonts/$fn"
+    if [ "$(sha256_upper "$DST_VI_DIR/fonts/$fn")" != "$(sha256_upper "$fp")" ]; then
+        echo "ERROR: Install verification failed for fonts/$fn (SHA-256 mismatch after copy)." >&2
+        exit 1
+    fi
+done
 
 USER_CUSTOM="$HOME/Library/Application Support/com.zaumstudio.discoelysium/DiscoElysiumVI/custom"
 mkdir -p "$USER_CUSTOM"
@@ -181,10 +201,17 @@ if [ "$(sha256_upper "$DST_UP")" != "$OURS_HASH" ] || [ "$(sha256_upper "$DST_VI
     exit 1
 fi
 
-printf 'Contents/Frameworks/UnityPlayer.dylib\nContents/Resources/Data/DiscoElysiumVI/ui_vi.tsv\n' > "$APP_DIR/$MANIFEST_REL"
+{
+    printf 'Contents/Frameworks/UnityPlayer.dylib\n'
+    printf 'Contents/Resources/Data/DiscoElysiumVI/ui_vi.tsv\n'
+    for fp in "$DST_VI_DIR/fonts"/*; do
+        [ -f "$fp" ] || continue
+        printf 'Contents/Resources/Data/DiscoElysiumVI/fonts/%s\n' "$(basename "$fp")"
+    done
+} > "$APP_DIR/$MANIFEST_REL"
 
 echo ""
-echo "Installed Disco Elysium macOS Vietnamese Pack v1.1.0 into:"
+echo "Installed Disco Elysium macOS Vietnamese Pack v1.2.0 into:"
 echo "  $APP_DIR"
 echo ""
 echo "Vietnamese UI & dynamic Vietnamese TextMeshPro SDF fonts are active automatically!"
