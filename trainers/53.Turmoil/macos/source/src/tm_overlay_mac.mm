@@ -505,7 +505,7 @@ static void draw_hud(const TmSnapshot &s, float sc) {
     char hint[220];
     hint[0] = '\0';
     uint64_t since = g_first_frame_ms ? (now_ms() - g_first_frame_ms) : 0;
-    if (since > 1000 && since < 16000) {
+    if (since > 500 && since < 25000) {
         snprintf(hint, sizeof hint, "%s v%s - %s",
                  T("Turmoil Trainer", "Trainer Turmoil"), TM_TRAINER_VERSION,
                  T("F9 / Cmd+Shift+M: Menu | F10: Game VI/EN | F11: Menu VI/EN",
@@ -592,21 +592,34 @@ static bool init_imgui_locked(id<MTLDevice> dev, NSUInteger w, NSUInteger h, MTL
 
 static char kTmDrawableKey;
 static char kTmProxyTexKey;
+static char kTmIsSwapTexKey;
+static char kTmSwapTexKey;
+static char kTmHasScheduledKey;
+static char kTmBlitCmdBufKey;
 static __thread bool t_in_overlay_render;
-static int32_t g_saw_real_present;
+static int32_t g_saw_swapchain_present;
 
 typedef void (*Present1Fn)(id, SEL, id<MTLDrawable>);
 typedef void (*Present2Fn)(id, SEL, id<MTLDrawable>, CFTimeInterval);
 typedef void (*CommitFn)(id, SEL);
 typedef id<MTLRenderCommandEncoder> (*RenderEncFn)(id, SEL, MTLRenderPassDescriptor *);
+typedef void (*AddSchedFn)(id, SEL, MTLCommandBufferHandler);
+typedef id<MTLBlitCommandEncoder> (*BlitEncFn)(id, SEL);
+typedef void (*BlitCopyFn)(id, SEL, id<MTLTexture>, NSUInteger, NSUInteger, MTLOrigin, MTLSize,
+                           id<MTLTexture>, NSUInteger, NSUInteger, MTLOrigin);
+typedef id<CAMetalDrawable> (*NextDrawableFn)(id, SEL);
 
 struct HookEntry { Class cls; Method m; IMP orig; };
 #define MAX_HOOKS 16
-static struct HookEntry g_p1_hooks[MAX_HOOKS];  static int g_p1_n;
-static struct HookEntry g_p2_hooks[MAX_HOOKS];  static int g_p2_n;
-static struct HookEntry g_p3_hooks[MAX_HOOKS];  static int g_p3_n;
-static struct HookEntry g_cm_hooks[MAX_HOOKS];  static int g_cm_n;
-static struct HookEntry g_enc_hooks[MAX_HOOKS]; static int g_enc_n;
+static struct HookEntry g_p1_hooks[MAX_HOOKS];    static int g_p1_n;
+static struct HookEntry g_p2_hooks[MAX_HOOKS];    static int g_p2_n;
+static struct HookEntry g_p3_hooks[MAX_HOOKS];    static int g_p3_n;
+static struct HookEntry g_cm_hooks[MAX_HOOKS];    static int g_cm_n;
+static struct HookEntry g_enc_hooks[MAX_HOOKS];   static int g_enc_n;
+static struct HookEntry g_sched_hooks[MAX_HOOKS]; static int g_sched_n;
+static struct HookEntry g_blit_hooks[MAX_HOOKS];  static int g_blit_n;
+static struct HookEntry g_bcopy_hooks[MAX_HOOKS]; static int g_bcopy_n;
+static struct HookEntry g_nextd_hooks[MAX_HOOKS]; static int g_nextd_n;
 
 static IMP find_orig(struct HookEntry *arr, int n, id self) {
     for (Class c = object_getClass(self); c; c = class_getSuperclass(c)) {
@@ -617,13 +630,34 @@ static IMP find_orig(struct HookEntry *arr, int n, id self) {
     return NULL;
 }
 
+static bool is_swapchain_texture(id<MTLTexture> tex) {
+    if (!tex) return false;
+    if (objc_getAssociatedObject(tex, &kTmIsSwapTexKey) != nil) return true;
+    NSString *lbl = [tex label];
+    return lbl && [lbl isEqualToString:@"CAMetalLayer Display Drawable"];
+}
+
+static id<CAMetalDrawable> hk_nextDrawable(id self, SEL _cmd) {
+    NextDrawableFn orig = (NextDrawableFn)find_orig(g_nextd_hooks, g_nextd_n, self);
+    id<CAMetalDrawable> d = orig ? orig(self, _cmd) : nil;
+    if (d) {
+        id<MTLTexture> t = [d texture];
+        if (t) objc_setAssociatedObject(t, &kTmIsSwapTexKey, (__bridge id)kCFBooleanTrue, OBJC_ASSOCIATION_ASSIGN);
+    }
+    return d;
+}
+
 static id<MTLRenderCommandEncoder> hk_renderEnc(id self, SEL _cmd, MTLRenderPassDescriptor *rpd) {
-    if (!t_in_overlay_render && !__atomic_load_n(&g_saw_real_present, __ATOMIC_RELAXED) && rpd) {
+    if (!t_in_overlay_render && rpd) {
         id<MTLTexture> tex = rpd.colorAttachments[0].texture;
         if (tex && [tex width] >= 64 && [tex height] >= 64) {
-            NSString *lbl = [tex label];
-            if (lbl && [lbl isEqualToString:@"DrawableProxy"]) {
-                objc_setAssociatedObject(self, &kTmProxyTexKey, tex, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+            if (is_swapchain_texture(tex)) {
+                objc_setAssociatedObject(self, &kTmSwapTexKey, tex, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+            } else if (!__atomic_load_n(&g_saw_swapchain_present, __ATOMIC_RELAXED)) {
+                NSString *lbl = [tex label];
+                if (lbl && [lbl isEqualToString:@"DrawableProxy"]) {
+                    objc_setAssociatedObject(self, &kTmProxyTexKey, tex, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+                }
             }
         }
     }
@@ -631,7 +665,37 @@ static id<MTLRenderCommandEncoder> hk_renderEnc(id self, SEL _cmd, MTLRenderPass
     return orig ? orig(self, _cmd, rpd) : nil;
 }
 
-static void render_overlay_texture(id<MTLCommandBuffer> cmdBuf, id<MTLTexture> tex) {
+static id<MTLBlitCommandEncoder> hk_blitEnc(id self, SEL _cmd) {
+    BlitEncFn orig = (BlitEncFn)find_orig(g_blit_hooks, g_blit_n, self);
+    id<MTLBlitCommandEncoder> blit = orig ? orig(self, _cmd) : nil;
+    if (blit)
+        objc_setAssociatedObject(blit, &kTmBlitCmdBufKey, self, OBJC_ASSOCIATION_ASSIGN);
+    return blit;
+}
+
+static void hk_blitCopy(id self, SEL _cmd,
+                        id<MTLTexture> srcTex, NSUInteger srcSlice, NSUInteger srcLevel,
+                        MTLOrigin srcOrigin, MTLSize srcSize,
+                        id<MTLTexture> dstTex, NSUInteger dstSlice, NSUInteger dstLevel,
+                        MTLOrigin dstOrigin) {
+    if (dstTex && [dstTex width] >= 64 && [dstTex height] >= 64 && is_swapchain_texture(dstTex)) {
+        id cmdBuf = objc_getAssociatedObject(self, &kTmBlitCmdBufKey);
+        if (cmdBuf)
+            objc_setAssociatedObject(cmdBuf, &kTmSwapTexKey, dstTex, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+    }
+    BlitCopyFn orig = (BlitCopyFn)find_orig(g_bcopy_hooks, g_bcopy_n, self);
+    if (orig) orig(self, _cmd, srcTex, srcSlice, srcLevel, srcOrigin, srcSize,
+                   dstTex, dstSlice, dstLevel, dstOrigin);
+}
+
+static void hk_addScheduled(id self, SEL _cmd, MTLCommandBufferHandler block) {
+    objc_setAssociatedObject(self, &kTmHasScheduledKey, (__bridge id)kCFBooleanTrue, OBJC_ASSOCIATION_ASSIGN);
+    AddSchedFn orig = (AddSchedFn)find_orig(g_sched_hooks, g_sched_n, self);
+    if (orig) orig(self, _cmd, block);
+}
+
+static void render_overlay_texture(id<MTLCommandBuffer> cmdBuf, id<MTLTexture> tex,
+                                   bool is_swapchain, const char *path) {
     if (__atomic_load_n(&g_failed, __ATOMIC_ACQUIRE)) return;
     MTLCommandBufferStatus st = [cmdBuf status];
     if (st != MTLCommandBufferStatusNotEnqueued && st != MTLCommandBufferStatusEnqueued) return;
@@ -688,6 +752,10 @@ static void render_overlay_texture(id<MTLCommandBuffer> cmdBuf, id<MTLTexture> t
         io.ClearInputKeys();
         io.ClearEventsQueue();
         if (!menu_open) ini_save_locked();
+        tm_log("overlay: menu -> %s (frames=%ld, path=%s)",
+               menu_open ? "OPEN" : "CLOSED",
+               (long)__atomic_load_n(&g_frames, __ATOMIC_RELAXED),
+               path ? path : "?");
         prev_open = menu_open;
     }
     io.MouseDrawCursor = (menu_open != 0);
@@ -725,8 +793,22 @@ static void render_overlay_texture(id<MTLCommandBuffer> cmdBuf, id<MTLTexture> t
 
     long nf = (long)__atomic_add_fetch(&g_frames, 1, __ATOMIC_ACQ_REL);
     if (nf == 1) {
-        tm_log("overlay: first Metal frame rendered (%lux%lu, cmdBuf=%s)",
-               (unsigned long)tw, (unsigned long)th, class_getName([cmdBuf class]));
+        tm_log("overlay: first Metal frame rendered (path=%s, %lux%lu, cmdBuf=%s)",
+               path ? path : "?", (unsigned long)tw, (unsigned long)th, class_getName([cmdBuf class]));
+    }
+    static bool g_logged_swapchain = false;
+    static bool g_logged_dl = false;
+    if (is_swapchain && !g_logged_swapchain) {
+        g_logged_swapchain = true;
+        g_first_frame_ms = now_ms();
+        tm_log("overlay: first swapchain frame rendered (path=%s, %lux%lu, pixelFormat=%lu, cmdBuf=%s)",
+               path ? path : "?", (unsigned long)tw, (unsigned long)th,
+               (unsigned long)[tex pixelFormat], class_getName([cmdBuf class]));
+    }
+    if (path && strcmp(path, "displaylink-swapchain") == 0 && !g_logged_dl) {
+        g_logged_dl = true;
+        tm_log("overlay: CVDisplayLink swapchain path active (%lux%lu, pixelFormat=%lu)",
+               (unsigned long)tw, (unsigned long)th, (unsigned long)[tex pixelFormat]);
     }
 }
 
@@ -742,27 +824,27 @@ static Class method_owner(Class cls, SEL sel, Method m) {
     return owner;
 }
 
-static bool install_method_hook(Class cls, SEL sel, IMP hookImp, struct HookEntry *arr, int *count) {
+static int install_method_hook(Class cls, SEL sel, IMP hookImp, struct HookEntry *arr, int *count) {
     Method m = class_getInstanceMethod(cls, sel);
-    if (!m) return false;
+    if (!m) return 0;
     for (int i = 0; i < *count; i++) {
-        if (arr[i].m == m) return true;
+        if (arr[i].m == m) return 1;
     }
-    if (*count >= MAX_HOOKS) return false;
+    if (*count >= MAX_HOOKS) return 0;
     Class owner = method_owner(cls, sel, m);
     IMP orig = method_setImplementation(m, hookImp);
     arr[*count].cls = owner;
     arr[*count].m = m;
     arr[*count].orig = orig;
     (*count)++;
-    return true;
+    return 2;
 }
 
 static void record_drawable(id cmdBuf, id<MTLDrawable> drawable) {
     if (drawable && [drawable conformsToProtocol:@protocol(CAMetalDrawable)]) {
         id<CAMetalDrawable> md = (id<CAMetalDrawable>)drawable;
         if ([md texture]) {
-            __atomic_store_n(&g_saw_real_present, 1, __ATOMIC_RELAXED);
+            __atomic_store_n(&g_saw_swapchain_present, 1, __ATOMIC_RELEASE);
             objc_setAssociatedObject(cmdBuf, &kTmDrawableKey, md, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
         }
     }
@@ -788,17 +870,40 @@ static void hk_present3(id self, SEL _cmd, id<MTLDrawable> drawable, CFTimeInter
 
 static void hk_commit(id self, SEL _cmd) {
     id<CAMetalDrawable> drawable = (id<CAMetalDrawable>)objc_getAssociatedObject(self, &kTmDrawableKey);
+    id<MTLTexture> swapTex = (id<MTLTexture>)objc_getAssociatedObject(self, &kTmSwapTexKey);
+    bool hasSched = (objc_getAssociatedObject(self, &kTmHasScheduledKey) != nil);
     id<MTLTexture> proxyTex = (id<MTLTexture>)objc_getAssociatedObject(self, &kTmProxyTexKey);
     if (drawable)
         objc_setAssociatedObject(self, &kTmDrawableKey, nil, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+    if (swapTex)
+        objc_setAssociatedObject(self, &kTmSwapTexKey, nil, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+    if (hasSched)
+        objc_setAssociatedObject(self, &kTmHasScheduledKey, nil, OBJC_ASSOCIATION_ASSIGN);
     if (proxyTex)
         objc_setAssociatedObject(self, &kTmProxyTexKey, nil, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
 
-    id<MTLTexture> targetTex = drawable ? [drawable texture]
-                                        : (!__atomic_load_n(&g_saw_real_present, __ATOMIC_RELAXED) ? proxyTex : nil);
+    id<MTLTexture> targetTex = nil;
+    bool is_swapchain = false;
+    const char *path = NULL;
+
+    if (drawable && [drawable texture]) {
+        targetTex = [drawable texture];
+        is_swapchain = true;
+        path = "presentDrawable";
+    } else if (swapTex && hasSched) {
+        targetTex = swapTex;
+        is_swapchain = true;
+        path = "displaylink-swapchain";
+        __atomic_store_n(&g_saw_swapchain_present, 1, __ATOMIC_RELEASE);
+    } else if (!__atomic_load_n(&g_saw_swapchain_present, __ATOMIC_ACQUIRE) && proxyTex) {
+        targetTex = proxyTex;
+        is_swapchain = false;
+        path = "proxy-boot";
+    }
+
     if (targetTex) {
         @autoreleasepool {
-            render_overlay_texture((id<MTLCommandBuffer>)self, targetTex);
+            render_overlay_texture((id<MTLCommandBuffer>)self, targetTex, is_swapchain, path);
         }
     }
     CommitFn orig = (CommitFn)find_orig(g_cm_hooks, g_cm_n, self);
@@ -806,6 +911,11 @@ static void hk_commit(id self, SEL _cmd) {
 }
 
 static void hook_metal(void) {
+    if (install_method_hook([CAMetalLayer class], @selector(nextDrawable),
+                            (IMP)hk_nextDrawable, g_nextd_hooks, &g_nextd_n) == 2) {
+        tm_log("overlay: Metal hooked CAMetalLayer nextDrawable");
+    }
+
     NSMutableArray<id<MTLDevice>> *devs = [NSMutableArray array];
     NSArray<id<MTLDevice>> *all = MTLCopyAllDevices();
     if (all && [all count] > 0) [devs addObjectsFromArray:all];
@@ -826,13 +936,29 @@ static void hook_metal(void) {
         for (int i = 0; i < 2; i++) {
             if (!cbs[i]) continue;
             Class cls = [cbs[i] class];
+
+            id<MTLBlitCommandEncoder> tmpBlit = [cbs[i] blitCommandEncoder];
+            if (tmpBlit) {
+                Class bcls = [(id)tmpBlit class];
+                if (install_method_hook(bcls,
+                                        @selector(copyFromTexture:sourceSlice:sourceLevel:sourceOrigin:sourceSize:toTexture:destinationSlice:destinationLevel:destinationOrigin:),
+                                        (IMP)hk_blitCopy, g_bcopy_hooks, &g_bcopy_n) == 2) {
+                    tm_log("overlay: Metal hooked %s blit copy", class_getName(bcls));
+                }
+                [tmpBlit endEncoding];
+            }
+
             install_method_hook(cls, @selector(presentDrawable:), (IMP)hk_present1, g_p1_hooks, &g_p1_n);
             install_method_hook(cls, @selector(presentDrawable:atTime:), (IMP)hk_present2, g_p2_hooks, &g_p2_n);
             install_method_hook(cls, @selector(presentDrawable:afterMinimumDuration:), (IMP)hk_present3, g_p3_hooks, &g_p3_n);
             install_method_hook(cls, @selector(renderCommandEncoderWithDescriptor:), (IMP)hk_renderEnc, g_enc_hooks, &g_enc_n);
-            if (install_method_hook(cls, @selector(commit), (IMP)hk_commit, g_cm_hooks, &g_cm_n)) {
+            install_method_hook(cls, @selector(blitCommandEncoder), (IMP)hk_blitEnc, g_blit_hooks, &g_blit_n);
+            install_method_hook(cls, @selector(addScheduledHandler:), (IMP)hk_addScheduled, g_sched_hooks, &g_sched_n);
+            int cm_rc = install_method_hook(cls, @selector(commit), (IMP)hk_commit, g_cm_hooks, &g_cm_n);
+            if (cm_rc > 0) {
                 hooked++;
-                tm_log("overlay: Metal hooked %s (device=%s)", class_getName(cls), [[dev name] UTF8String] ?: "?");
+                if (cm_rc == 2)
+                    tm_log("overlay: Metal hooked %s (device=%s)", class_getName(cls), [[dev name] UTF8String] ?: "?");
             }
         }
     }
@@ -922,6 +1048,7 @@ static void hk_sendEvent(id self, SEL _cmd, NSEvent *event) {
         unsigned short kc = [event keyCode];
 
         if (cmd && shift && !opt && !ctrl && kc == 0x2E) { /* Cmd+Shift+M */
+            tm_log("overlay: hotkey menu toggle (kc=0x%x)", kc);
             tm_overlay_toggle_menu();
             return;
         }
@@ -936,11 +1063,11 @@ static void hk_sendEvent(id self, SEL _cmd, NSEvent *event) {
             case 0x61: tm_feature_toggle(TM_F_ESP); break;          /* F6 */
             case 0x62: tm_feature_toggle(TM_F_HIGH_PRICES); break;  /* F7 */
             case 0x64: tm_action(TM_A_UNCOVER_MAX); break;          /* F8 */
-            case 0x65: tm_overlay_toggle_menu(); break;             /* F9 */
+            case 0x65: tm_log("overlay: hotkey menu toggle (kc=0x%x)", kc); tm_overlay_toggle_menu(); break; /* F9 */
             /* F10 (0x6D) intentionally left unconsumed for companion Vietnamese pack */
             case 0x67: tm_overlay_toggle_language(); break;         /* F11 */
             case 0x6F: tm_action(TM_A_DIAG); break;                 /* F12 */
-            case 0x72: tm_overlay_toggle_menu(); break;             /* Insert / Help */
+            case 0x72: tm_log("overlay: hotkey menu toggle (kc=0x%x)", kc); tm_overlay_toggle_menu(); break; /* Insert / Help */
             default:   handled = 0; break;
             }
             if (handled) return;
