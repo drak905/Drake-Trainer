@@ -2,7 +2,7 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Platform: Windows | macOS](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20%7C%20macOS-0078D6.svg)](https://microsoft.com/windows)
-[![Games Supported](https://img.shields.io/badge/Games%20Supported-51%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
+[![Games Supported](https://img.shields.io/badge/Games%20Supported-52%20Titles-brightgreen.svg)](#game-catalog--feature-matrix)
 [![Standalone](https://img.shields.io/badge/Injection-Zero%20External%20Tools-orange.svg)](#key-highlights)
 
 > The project web page ([drak905.github.io/Drake-Trainer](https://drak905.github.io/Drake-Trainer/)) opens in **Vietnamese** by default. Use the **VI | EN** switch in the header, or add `?lang=en` to the address, for English.
@@ -78,17 +78,19 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 | **49** | **[Snake Core](trainers/49.Snake-Core)** | Java 17 / libGDX 1.14 | Java bytecode overlay via GOG classpath | God mode, +500 Plasma, unlimited Plasma, persistent pickups and shield, squad speed x2, pickup map, heal squad, bilingual menu | [View](trainers/49.Snake-Core) |
 | **50** | **[Symphonia](trainers/50.Symphonia)** | Unity 2019.1.8 Mono x64 (GOG build `V1.0`) | BepInEx 5.4.23.3 + HarmonyX Plugin (`winhttp.dll`); zero vanilla binary or asset edits | In-Game Menu (`F11` / `Insert` top-right, `F12` EN/VI), God Mode / Anti-Hazard (`F1` A/B verified), +25 Music Fragments (`F2`), Unlimited Fragments >= 200 & Combo Freeze (`F3`), Unlimited Jump & Air Dash (`F4`), Move Speed `2x/3x/1.5x` (`F5`), Items & Secrets ESP + `FakeBloc` fade & room pill (`F6`), Collect Room Fragments (`F7`), 2D Free Fly / No-Clip (`F8`), Warp to Next Zone (`F9`), 0.5x Slow-Motion (`F10`); verified live alongside Vietnamese pack via `SYMPHONIA_SELFTEST_CMD` due to locked desktop; GOG `V1.0` offline single-player build only | [View](trainers/50.Symphonia) |
 | **51** | **[Disco Elysium: The Final Cut](trainers/51.Disco-Elysium)** | Unity 2020.3.12f1 IL2CPP (macOS Universal `arm64` + `x86_64`, Metal) | Native Proxy Dylib (`GameAssembly.dylib` `LC_REEXPORT_DYLIB`) + atomic `mach_vm_remap`/HDE64 + Dear ImGui Metal | In-Game Menu (`F9` / `Insert` / `Cmd+Shift+M`, `F11` EN/VI), God Mode (`F1`), +100.00 Réal (`F2`), Unlimited Money & Healing Charges (`F3`), +5 Skill Points & +500 XP (`F4`), Move Speed x2 (`F5`, `1.0x`–`4.0x`), Always Pass Skill Checks (`F6`), Show All Items & Interactables + Native Highlights (`F7`), Full Heal & Finish Thoughts (`F8`), Diagnostics (`F12`); no jump exists in game (not faked); verified live on Apple Silicon alongside `DiscoElysium-Vietnamese-macOS-v1` | [View](trainers/51.Disco-Elysium) |
+| **52** | **[Agent A: A Puzzle in Disguise](trainers/52.Agent-A)** | Unity 6000.3.26f1 IL2CPP (macOS Universal `arm64` + `x86_64`, Metal) | Native Proxy Dylib (`GameAssembly.dylib` `LC_REEXPORT_DYLIB`) + `AppDelegate.Update` MethodInfo dispatch + Dear ImGui Metal | In-Game Menu (`F9` / `Insert` / `Cmd+Shift+M`, `F11` VI/EN; `F10` reserved for VI Pack), Freeze Speedrun Timer (`F1`), Collect Room Items (`F2`), Give Room Keys & All 132 Items (`F3`), Solve Room Puzzles (`F4`), Game Speed `1.0x`–`3.0x` & Instant Transitions (`F5`), Show All Items/Puzzles/Portals/Hotspots ESP (`F6`), Open Doors & Skip Cutscene (`F7`), Unlock 31 Achievements/Missions & Chapter 1–5 Jump (`F8`), Diagnostics (`F12`); no HP, money, or jump in game (not faked); verified live on Apple Silicon alongside `AgentA-Vietnamese-macOS-v1` (CLI launch halts at `TitleLoginEpic`, so in-chapter mutations verified at IL2CPP metadata/method level) | [View](trainers/52.Agent-A) |
 
 ---
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 35 complete Vietnamese language packs developed alongside the reverse-engineering toolchain (+ macOS ports):
+In addition to trainers, this repository preserves 36 complete Vietnamese language packs developed alongside the reverse-engineering toolchain (+ macOS ports):
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
 | **20XX** | v1.0.0 | Italian Language Column Replaced in `data\*.bin` (1,894 cells) + 47 Font Atlases Extended with 100 Vietnamese Glyphs (hash-checked install and uninstall) | [translations/20XX-Vietnamese-v1](translations/20XX-Vietnamese-v1) |
 | **Afterimage** | v3.1.0 | UE4SS RichTextBlock Hook & Runtime Dict | [translations/Afterimage-Vietnamese-v3.1](translations/Afterimage-Vietnamese-v3.1) |
+| **Agent A: A Puzzle in Disguise** | v1.0.0 | macOS Universal (`arm64` + `x86_64`) `UnityPlayer.dylib` Proxy (`9/9` IL2CPP hooks, `Portuguese (Brazil)` slot replaced with `Tiếng Việt`, **100% Full-Game `1,932` unique / `2,462` slots** in `strings_vi.tsv`, ~`1ms` load; `Onyx`/`ONYX`/`AZESUT` preserved verbatim; `Roboto-Regular`/`Roboto-Bold` `134/134` glyph swap + `AmericanTypewriter` preserved; `F10` / `Cmd+Shift+V` EN↔VI toggle; coexists with trainer) | [translations/AgentA-Vietnamese-v1](translations/AgentA-Vietnamese-v1) |
 | **Astral Ascent** | v1.0.0 | Localisation Dictionary Replacement (13,808 entries, game 2.7.6) | [translations/AstralAscent-Vietnamese-v1](translations/AstralAscent-Vietnamese-v1) |
 | **Bō: Path of the Teal Lotus** | v1.0.0 | BepInEx Text Mesh Pro (TMP) Font Injection | [translations/Bo-Vietnamese-v1](translations/Bo-Vietnamese-v1) |
 | **Crashlands** | v1.0.0 | Chinese (zh-CN) Slot Replaced with Vietnamese in 5 Data `.json` Files (about 8,830 text units; hash-checked install and uninstall; machine-assisted text) | [translations/Crashlands-Vietnamese-v1](translations/Crashlands-Vietnamese-v1) |

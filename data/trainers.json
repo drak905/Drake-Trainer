@@ -6171,5 +6171,145 @@
       "summary": "macOS Universal UnityPlayer.dylib proxy injecting a native 'TIẾNG VIỆT' option ('Vietnamese', code 'vi', persistent Settings index 13) directly into Options -> Settings -> Language and Secondary Language (redirecting AssetBundles cleanly to English without unloading them), with 100% full-game Vietnamese translation built in (79,558 entries across ~1.13M words, <85ms startup hash load): ui_vi.tsv (5,718 UI, menus, options, character creation, archetypes, 4 abilities, 24 skills, items, thoughts, tasks/journal, actors/inner voices, area names, newspapers, credits, and Collage Mode terms) + dialogue_vi.tsv (73,840 story dialogues, Alternate1..4 lines, and skill-check tooltips across all 1,501 conversations). Builds 6 weight-matched bundled SIL OFL 1.1 2048x2048 56pt SDFAA dynamic TextMeshPro fonts (Barlow Semi Condensed Light/Regular/Medium/Bold + Spectral Regular/Bold, HideAndDontSave=61, 134/134 Vietnamese diacritics via m_CharacterLookupDictionary redirect). Hooks 23/23 methods including CollageLocalization.GetTranslation, Sunshine.ConversationLogger.OnConversationStart, and Coffee.UISoftMask (resyncing _SoftMaskTex on live resolution changes). Still supports custom .po/.tsv overrides in Application Support/.../DiscoElysiumVI/custom/ plus F10 / Cmd+Shift+V live EN<->VI toggle. Verified live on Apple Silicon arm64 in New Game opening story dialogue (NÃO BÒ SÁT CỔ ĐẠI), Archetype Selection, 14-language dropdown, EN<->VI toggle, live 2560x1440 <-> 3840x2160 <-> 1920x1080 switches, and clean normal boot.",
       "summary_vi": "Gói proxy UnityPlayer.dylib bản macOS Universal tích hợp trực tiếp tùy chọn 'TIẾNG VIỆT' ('Vietnamese', mã 'vi', chỉ số 13 lưu bền vững trong Settings.json) vào menu Tùy chọn -> Cài đặt -> Ngôn ngữ & Ngôn ngữ phụ, kèm bản dịch Tiếng Việt 100% toàn bộ trò chơi tích hợp sẵn (79.558 mục / ~1,13 triệu từ, nạp trong ~80ms): ui_vi.tsv (5.718 mục giao diện, menu, tùy chọn, tạo nhân vật, 4 thuộc tính, 24 kỹ năng nội tâm, vật phẩm, tủ suy nghĩ, nhiệm vụ/nhật ký, nhân vật/giọng nội tâm, tên địa điểm, báo giấy, credits và Collage Mode) + dialogue_vi.tsv (73.840 dòng hội thoại cốt truyện, câu thay thế Alternate1..4 và chú giải kỹ năng thuộc toàn bộ 1.501 cuộc đối thoại). Đóng gói 6 bộ phông động SIL OFL 1.1 2048x2048 56pt SDFAA đồng bộ từng độ đậm nhạt (Barlow Semi Condensed + Spectral, HideAndDontSave=61, 134/134 dấu thanh tiếng Việt qua m_CharacterLookupDictionary), hết hẳn lỗi đậm chữ ơ/ớ/ả/ọ và giữ nguyên shader đảo màu gốc. Hook 23/23 hàm gồm CollageLocalization.GetTranslation, ConversationLogger.OnConversationStart và Coffee.UISoftMask (tự đồng bộ _SoftMaskTex khi đổi độ phân giải trực tiếp). Hỗ trợ thêm file .po/.tsv ghi đè trong Application Support/.../custom/ và phím F10 / Cmd+Shift+V. Đã kiểm chứng trực tiếp trên Apple Silicon arm64 tại hội thoại mở màn New Game (NÃO BÒ SÁT CỔ ĐẠI), Chọn Nguyên Mẫu, 14 ngôn ngữ, đổi VI <-> EN và đổi độ phân giải."
     }
+  },
+  {
+    "id": "agent-a",
+    "title": "Agent A: A Puzzle in Disguise",
+    "thumbnail": "assets/thumbnails/agent-a.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity IL2CPP (Metal, macOS Universal)",
+    "injection": "Native Proxy Dylib (GameAssembly.dylib) + Dear ImGui Metal + IL2CPP C API",
+    "tags": [
+      "Puzzle",
+      "Point & Click",
+      "Spy",
+      "Unity",
+      "macOS",
+      "Native C++",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0 (macOS, 100% Full Game)",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/AgentA-Trainer-macOS-v1.zip",
+    "repoFolder": "trainers/52.Agent-A",
+    "description": "Portable macOS Universal (arm64 + x86_64) in-game trainer for Agent A: A Puzzle in Disguise (Yak & Co, Epic Games StandaloneOSX build 5.6.7.1443.mac, Unity 6000.3.26f1 IL2CPP, Metal). Replaces no original files permanently: installs a GameAssembly.dylib LC_REEXPORT_DYLIB proxy (preserving the original as GameAssembly.dylib.orig) with a bilingual Tiếng Việt / English Dear ImGui Metal menu (F9 / Insert / Cmd+Shift+M) running via AppDelegate.Update MethodInfo dispatch on Unity's main thread. Agent A is a static point-and-click puzzle game with no HP, currency/money, or jumping, so those are omitted rather than faked. Coexists cleanly with the macOS Vietnamese Language Pack (UnityPlayer.dylib proxy) in any install/uninstall order.",
+    "description_vi": "Trainer macOS Universal (arm64 + x86_64) di động chạy ngay trong game cho Agent A: A Puzzle in Disguise (Yak & Co, bản Epic Games StandaloneOSX 5.6.7.1443.mac, Unity 6000.3.26f1 IL2CPP, Metal). Không sửa vĩnh viễn file gốc: chép proxy GameAssembly.dylib LC_REEXPORT_DYLIB (sao lưu bản gốc thành GameAssembly.dylib.orig) với menu Dear ImGui Metal song ngữ Tiếng Việt / English (F9 / Insert / Cmd+Shift+M) chạy an toàn trên luồng chính Unity qua MethodInfo của AppDelegate.Update. Vì Agent A là game giải đố trỏ-và-nhấp góc nhìn tĩnh không có HP, tiền hay nhảy, các cheat đó không bị làm giả. Chạy song song hoàn toàn với Gói Việt hóa macOS (proxy UnityPlayer.dylib) theo mọi thứ tự cài/gỡ.",
+    "features": [
+      "In-game Metal ImGui menu (F9 / Insert / Cmd+Shift+M, bilingual VI/EN via F11; F10 reserved for VI Pack)",
+      "Freeze Speedrun Timer (F1)",
+      "Collect All Items in Room (F2)",
+      "Give Keys/Items Needed in Room & Give All 132 Items (F3)",
+      "Solve Puzzles in Room (F4)",
+      "Game Speed x2 / 1.0x–3.0x slider & Instant Transitions (F5)",
+      "Show All Items, Puzzles, Doors & Hotspots ESP on screen (F6)",
+      "Open Locked Doors & Skip Video/Cutscene (F7)",
+      "Unlock All 31 Achievements/Missions & Chapter 1–5 Jump (F8)",
+      "Note: Game has no HP, currency, or jump mechanic; not faked"
+    ],
+    "features_vi": [
+      "Menu Metal ImGui ngay trong game (F9 / Insert / Cmd+Shift+M, đổi VI/EN bằng F11; chừa F10 cho Việt hóa)",
+      "Đóng băng thời gian Speedrun (F1)",
+      "Nhặt mọi vật phẩm trong phòng hiện tại (F2)",
+      "Nhận chìa khóa cần trong phòng & Nhận toàn bộ 132 vật phẩm (F3)",
+      "Giải xong câu đố trong phòng (F4)",
+      "Tốc độ game x2 / thanh trượt 1.0x–3.0x & Chuyển cảnh tức thì (F5)",
+      "Hiện mọi Vật phẩm, Câu đố, Cửa & Điểm tương tác ESP trên màn hình (F6)",
+      "Mở khóa cửa & Bỏ qua video/cắt cảnh (F7)",
+      "Mở toàn bộ 31 Thành tựu/Nhiệm vụ & Chuyển nhanh Chương 1–5 (F8)",
+      "Lưu ý: Game không có máu, tiền tệ hay nhảy nên không làm giả"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "Freeze Speedrun Timer (toggle): locks GameDataContainer.SetTotalPlaySeconds(0) and AppDelegate.set_totalPlayDuration(0.0f).",
+        "effect_vi": "Đóng băng thời gian Speedrun (bật/tắt): giữ SetTotalPlaySeconds(0) và totalPlayDuration = 0."
+      },
+      {
+        "key": "F2",
+        "effect": "Collect All Items in Room: collects all active Collectables in CurrentScene (30 = Collected) and calls refreshInventoryCollectables(0).",
+        "effect_vi": "Nhặt mọi vật phẩm trong phòng: đánh dấu toàn bộ Collectable trong phòng hiện tại đã thu thập và cập nhật túi đồ."
+      },
+      {
+        "key": "F3",
+        "effect": "Give Keys/Items Needed in Room (plus Give All 132 Items button in menu using sparse CollectableType enum enumeration 1..268).",
+        "effect_vi": "Nhận chìa khóa cần trong phòng (kèm nút Nhận toàn bộ 132 vật phẩm trong menu theo enum CollectableType 1..268)."
+      },
+      {
+        "key": "F4",
+        "effect": "Solve Puzzles in Room: sets active Puzzles to Completed (40) and refreshes scene auto-state transitions.",
+        "effect_vi": "Giải xong câu đố trong phòng: chuyển các Puzzle sang Completed (40) và cập nhật trạng thái phòng."
+      },
+      {
+        "key": "F5",
+        "effect": "Game Speed x2 (toggle + 1.0x–3.0x slider, pause-safe Time.timeScale multiplier) & Instant Transitions toggle in menu.",
+        "effect_vi": "Tốc độ game x2 (bật/tắt + thanh trượt 1.0x–3.0x an toàn khi tạm dừng) & Chuyển cảnh tức thì trong menu."
+      },
+      {
+        "key": "F6",
+        "effect": "Show All Items, Puzzles, Portals & Hotspots ESP: projects SceneObjects via GameCamera.get_cam().WorldToScreenPoint with localized labels and required key hints.",
+        "effect_vi": "Hiện mọi Vật phẩm, Câu đố, Cửa & Điểm tương tác ESP qua WorldToScreenPoint kèm tên và gợi ý vật phẩm mở khóa."
+      },
+      {
+        "key": "F7",
+        "effect": "Open Locked Doors & Skip Cutscene: opens closed Portals (40 = Open) and skips active videos/cutscenes.",
+        "effect_vi": "Mở khóa cửa & Bỏ qua cắt cảnh: mở các Portal đang khóa và bỏ qua video/cắt cảnh đang phát."
+      },
+      {
+        "key": "F8",
+        "effect": "Unlock All 31 Achievements & Missions (MissionType 1..13 + AchievementCompleted 1..31), plus Chapter 1–5 jumps in menu.",
+        "effect_vi": "Mở toàn bộ 31 Thành tựu & 13 Nhiệm vụ, kèm nút chuyển nhanh Chương 1–5 trong menu."
+      },
+      {
+        "key": "F9 / Insert / Cmd+Shift+M",
+        "key_vi": "F9 / Insert / Cmd+Shift+M",
+        "effect": "Show / hide the in-game Trainer Metal ImGui menu (F10 left unconsumed for the Vietnamese Language Pack).",
+        "effect_vi": "Hiện / ẩn menu Trainer ImGui Metal ngay trong game (chừa F10 cho Gói Việt hóa)."
+      },
+      {
+        "key": "F11",
+        "effect": "Switch Trainer menu language between Tiếng Việt and English (saved in agenta_trainer.ini).",
+        "effect_vi": "Đổi ngôn ngữ menu Trainer giữa Tiếng Việt và English (lưu trong agenta_trainer.ini)."
+      },
+      {
+        "key": "F12",
+        "effect": "Write runtime diagnostics to agenta_trainer.log and agenta_trainer_selftest.json.",
+        "effect_vi": "Ghi chẩn đoán trạng thái ra agenta_trainer.log và agenta_trainer_selftest.json."
+      }
+    ],
+    "store": "Epic Games (macOS)",
+    "gameBuild": "StandaloneOSX Epic build 5.6.7.1443.mac (Unity 6000.3.26f1 IL2CPP, Universal arm64 + x86_64; vanilla GameAssembly.dylib SHA-256 58E19704...FCC5)",
+    "gameBuild_vi": "Bản StandaloneOSX Epic build 5.6.7.1443.mac (Unity 6000.3.26f1 IL2CPP, Universal arm64 + x86_64; GameAssembly.dylib gốc SHA-256 58E19704...FCC5)",
+    "tested": "Tested live on Apple Silicon (macOS arm64) running alongside AgentA-Vietnamese-macOS-v1 v1.0.0: Trainer Metal ImGui overlay (3840x2160, Tahoma.ttf Vietnamese glyphs, hooks_ok=1/1 on AppDelegate.Update, 207+ Metal frames, AppKit sendEvent: hook, MENU/F1/F5/SPEED=2.5/F6/INSTANT/F11/F12 command-file toggles, guarded title no-op execution of F2/F3/F4/F7/F8/ALL_ITEMS/CHAPTER=1); Vietnamese Pack (9/9 IL2CPP hooks installed cleanly, 1,932 unique TSV entries loaded in ~1ms, 1,113 GlobalText + GlobalTextAppMain strings patched live, Roboto-Regular/Roboto-Bold resolved with 17 swaps/17 restores across EN<->VI toggles, persistent Language.BrazilianPortuguese=8); clean normal boot without selftest env vars (0 new crashes in DiagnosticReports, 0 non-EOS errors in Player.log); and clean uninstall/reinstall restoring exact vanilla GameAssembly.dylib and UnityPlayer.dylib SHA-256 hashes. Not tested interactively live: direct CLI launch without Epic Games Launcher halts at TitleLoginEpic (app_state=1, paused=1, timescale=0.00), so Chapter 1-5 gameplay mutations, ESP markers, achievement unlocks, SceneText/SceneObjectText swaps, and OptionsScreen button UI were verified at asset/metadata/method level rather than inside an Epic-authenticated gameplay session; x86_64 slice compiled Universal without Rosetta 2.",
+    "tested_vi": "Đã kiểm thử trực tiếp trên Apple Silicon (macOS arm64) chạy song song với AgentA-Vietnamese-macOS-v1 v1.0.0: overlay Metal ImGui của Trainer (3840x2160, phông Tahoma.ttf đầy đủ dấu Tiếng Việt, hooks_ok=1/1 trên AppDelegate.Update, hơn 207 khung hình Metal, bật/tắt MENU/F1/F5/SPEED=2.5/F6/INSTANT/F11/F12, chạy an toàn F2/F3/F4/F7/F8/ALL_ITEMS/CHAPTER=1 ở màn hình Title); Gói Việt hóa (9/9 hook IL2CPP cài đặt sạch sẽ không bỏ qua hàm nào, nạp 1.932 mục TSV duy nhất trong ~1ms, vá trực tiếp 1.113 chuỗi GlobalText + GlobalTextAppMain, nhận diện Roboto-Regular/Roboto-Bold đổi và hoàn nguyên 17 mục phông giữa VI<->EN, lưu bền vững Language.BrazilianPortuguese=8); khởi động bình thường không lỗi ngoài EOS trong Player.log và 0 file crash; gỡ cài đặt/cài lại khôi phục nguyên bản SHA-256 của cả hai file gốc. Chưa thử tương tác trong màn chơi: mở trực tiếp qua CLI khi chưa qua Epic Games Launcher dừng tại TitleLoginEpic (app_state=1, paused=1), nên các tác vụ trong Chương 1-5, ESP, thành tựu, chuỗi SceneText/SceneObjectText và nút OptionsScreen được kiểm chứng ở mức dữ liệu/metadata/hàm thay vì chơi qua đăng nhập Epic; lát x86_64 đã biên dịch Universal chưa chạy thử Rosetta 2.",
+    "warnings": [
+      "macOS only (Windows release is not included). Back up ~/Library/Application Support/co.yakand.epic.agentaapuzzleindisguise/ before testing F3/F4/F7/F8 or chapter jumps.",
+      "Offline single-player only. Launch through Epic Games Launcher so Epic authentication proceeds past TitleLoginEpic.",
+      "Agent A has no player health/damage, currency, or jumping mechanics; those trainer cheats are intentionally omitted."
+    ],
+    "warnings_vi": [
+      "Chỉ dành cho macOS. Hãy sao lưu thư mục save ~/Library/Application Support/co.yakand.epic.agentaapuzzleindisguise/ trước khi thử F3/F4/F7/F8 hoặc chuyển chương.",
+      "Chỉ dùng chơi đơn offline. Cần mở game từ Epic Games Launcher để đăng nhập Epic vượt qua TitleLoginEpic.",
+      "Agent A không có sinh lực, tiền hay cơ chế nhảy nên không làm giả các cheat này."
+    ],
+    "install": [
+      "Close Agent A completely and unzip AgentA-Trainer-macOS-v1.zip anywhere.",
+      "Double-click Install.command (or run ./install.sh '/path/to/AgentA' in Terminal) — automatically detects the game bundle and backs up GameAssembly.dylib -> GameAssembly.dylib.orig.",
+      "Launch Agent A from Epic Games Launcher and press F9, Insert, or Cmd+Shift+M to toggle the menu (F11 switches Tiếng Việt / English)."
+    ],
+    "install_vi": [
+      "Đóng game hoàn toàn và giải nén AgentA-Trainer-macOS-v1.zip vào bất kỳ đâu.",
+      "Nhấp đúp Install.command (hoặc chạy ./install.sh '/duong/dan/AgentA') — tự động tìm thư mục game và sao lưu GameAssembly.dylib -> GameAssembly.dylib.orig.",
+      "Mở Agent A qua Epic Games Launcher và nhấn F9, Insert hoặc Cmd+Shift+M để mở menu (F11 đổi Tiếng Việt / English)."
+    ],
+    "uninstall": "Close Agent A and double-click Uninstall.command (or ./uninstall.sh): restores exact original GameAssembly.dylib SHA-256 from GameAssembly.dylib.orig without touching saves or the Vietnamese pack.",
+    "uninstall_vi": "Đóng game và chạy Uninstall.command (hoặc ./uninstall.sh): khôi phục nguyên bản SHA-256 của GameAssembly.dylib từ GameAssembly.dylib.orig, không đụng tới save hay gói Việt hóa.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/AgentA-Vietnamese-macOS-v1.zip",
+      "summary": "macOS Universal UnityPlayer.dylib proxy hijacking the Latin-script Portuguese (Brazil) slot (PlatformLanguage.PortugueseBrazilian=115 / Language.BrazilianPortuguese=8, relabeled to 'Tiếng Việt') with 100% full-game Vietnamese translation (1,932 unique strings covering all 2,462 non-empty UI, mission, achievement, inventory, credit, puzzle, cutscene subtitle, diary, and clue slots; ~1ms hash load; puzzle keywords Onyx/ONYX/AZESUT preserved verbatim). Swaps partial-diacritic UI fonts cleanly to embedded Roboto-Regular / Roboto-Bold (134/134 Vietnamese glyphs, keeping AmericanTypewriter) with instant F10 / Cmd+Shift+V EN<->VI switching and full coexistence with the Trainer proxy.",
+      "summary_vi": "Gói proxy UnityPlayer.dylib bản macOS Universal thay thế khe tiếng Bồ Đào Nha Brazil (PlatformLanguage.PortugueseBrazilian=115 / Language.BrazilianPortuguese=8, đổi nhãn nút thành 'Tiếng Việt') với bản dịch Tiếng Việt 100% toàn bộ trò chơi (1.932 chuỗi duy nhất phủ 2.462 mục giao diện, nhiệm vụ, thành tựu, vật phẩm, credits, câu đố, phụ đề cắt cảnh, nhật ký và manh mối; nạp ~1ms; giữ nguyên mật khẩu câu đố Onyx/ONYX/AZESUT). Tự chuyển phông thiếu dấu sang Roboto-Regular / Roboto-Bold đầy đủ 134/134 dấu Tiếng Việt (giữ nguyên AmericanTypewriter), hỗ trợ đổi nhanh F10 / Cmd+Shift+V và chạy song song với Trainer."
+    }
   }
 ]
