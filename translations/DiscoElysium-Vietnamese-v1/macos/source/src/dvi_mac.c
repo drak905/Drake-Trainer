@@ -1,6 +1,11 @@
 /*
  *  Disco Elysium - macOS Vietnamese language pack (UnityPlayer.dylib proxy, Unity 2020.3.12f1 IL2CPP)
  *
+ *  v1.2.1:
+ *  - Fixes UI/ScrollView text disappearing after live resolution changes: hooks Coffee.UISoftMask
+ *    SoftMask.get_softMaskBuffer() and SoftMaskable.IMaterialModifier.GetModifiedMaterial() so
+ *    cached SoftMaskable and CanvasRenderer/StencilMaterial instances always rebind _SoftMaskTex
+ *    when the SoftMask RenderTexture buffer is reallocated.
  *  v1.2.0:
  *  - Replaces Arial/Georgia fallback glyph mixing (bold ơ/ớ/ả/ọ vs thin Dobra/SinaNova ASCII)
  *    with 6 weight-matched bundled SIL OFL 1.1 2048x2048 dynamic TextMeshPro SDF fonts:
@@ -35,7 +40,7 @@
 #include "dvi_il2cpp.h"
 #include "de_hook_mac.h"
 
-#define DVI_VERSION "1.2.0"
+#define DVI_VERSION "1.2.1"
 
 __attribute__((used, visibility("default")))
 const char DVI_MAC_MARKER[] = "DVI-MAC-DYLIB-MARKER/" DVI_VERSION;
@@ -55,6 +60,7 @@ static int32_t g_inject_logged   = 0;
 static int32_t g_inject_err_logged = 0;
 static int     g_selftest_mode  = 0;
 static int     g_selftest_ui    = 0;
+static int     g_selftest_res   = 0;
 static char    g_dump_path[PATH_MAX];
 static int     g_dumped         = 0;
 static int     g_dd_count       = 0;
@@ -260,8 +266,11 @@ static Il2CppClass *c_Font, *c_TMPFontAsset, *c_TMPAsset, *c_TMPSettings, *c_TMP
 static Il2CppClass *c_Resources, *c_UnityObj, *c_Texture, *c_Material, *c_Component, *c_GameObject;
 static Il2CppClass *c_I2LM, *c_I2LSD, *c_I2LSA, *c_I2TD, *c_I2RM, *c_I2LD, *c_I2ABM;
 static Il2CppClass *c_LLP, *c_CustLM, *c_LocSettingsOpt, *c_SwitchLocOpt, *c_SettingsPersister;
+static Il2CppClass *c_SoftMask, *c_SoftMaskable, *c_Graphic, *c_CanvasRenderer, *c_Shader;
 static Il2CppClass *c_String;
 
+static Il2CppFieldInfo *f_SoftMask_Buf, *f_SoftMaskable_TexId, *f_SoftMaskable_ActiveList;
+static Il2CppFieldInfo *f_SoftMaskable_SM, *f_SoftMaskable_Graphic;
 static Il2CppFieldInfo *f_AssetMaterial, *f_FontFallbackTable, *f_SettingsFallback;
 static Il2CppFieldInfo *f_TMPText_fontAsset, *f_FontCharTable, *f_TextElem_Unicode;
 static Il2CppFieldInfo *f_LocalizeTarget_UGUI, *f_LocalizeTarget_Label;
@@ -285,6 +294,8 @@ static Il2CppMethodInfo *m_LLP_SaveLang, *m_LLP_GetSavedLang;
 static Il2CppMethodInfo *m_CustLM_SetLang, *m_I2LM_LocalizeAll;
 static Il2CppMethodInfo *m_LSO_InitDropdown, *m_LSO_UpdateSel;
 static Il2CppMethodInfo *m_SP_GetLangIdx, *m_SP_ImmediateSave;
+static Il2CppMethodInfo *m_SoftMask_GetBuf, *m_SoftMaskable_GetSM, *m_SoftMaskable_GetModMat, *m_SoftMaskable_GetGraphic;
+static Il2CppMethodInfo *m_Graphic_SetMatDirty, *m_Graphic_GetCR, *m_CR_GetMat, *m_Mat_SetTexId, *m_Shader_PropToID;
 
 static Il2CppString *g_str_Vietnamese, *g_str_English, *g_str_vi, *g_str_TiengViet, *g_str_Language;
 
@@ -1295,6 +1306,8 @@ static void  (*o_ABM_UnloadBundle)(void *self, Il2CppString *lang, uint8_t immed
 static Il2CppString *(*o_SP_GetLanguageName)(const void *mi);
 static void  (*o_LSO_InitDropdown)(void *self, const void *mi);
 static void  (*o_SLO_InitDropdown)(void *self, const void *mi);
+static Il2CppObject *(*o_SoftMaskable_GetModMat)(void *self, void *baseMat, const void *mi);
+static Il2CppObject *(*o_SoftMask_GetBuf)(void *self, const void *mi);
 
 static int want_vietnamese_for(Il2CppString *overrideLang) {
     if (overrideLang && il2cpp_string_length(overrideLang) > 0) {
@@ -1508,6 +1521,170 @@ static void hk_SLO_InitDropdown(void *self, const void *mi) {
     if (o_SLO_InitDropdown) o_SLO_InitDropdown(self, mi);
 }
 
+/* ------------------------------------------------------------------ SoftMask Buffer Resync (Resolution Change Fix) */
+static int32_t get_softmask_tex_id(void) {
+    static int32_t g_tex_id = 0;
+    if (g_tex_id != 0) return g_tex_id;
+    int32_t tid = 0;
+    if (f_SoftMaskable_TexId) il2cpp_field_static_get_value(f_SoftMaskable_TexId, &tid);
+    if (tid == 0 && m_Shader_PropToID) {
+        void *args[1] = { il2cpp_string_new("_SoftMaskTex") };
+        Il2CppObject *exc = NULL;
+        Il2CppObject *r = il2cpp_runtime_invoke(m_Shader_PropToID, NULL, args, &exc);
+        if (r && !exc) tid = *(int32_t *)il2cpp_object_unbox(r);
+    }
+    if (tid != 0) g_tex_id = tid;
+    return tid;
+}
+
+static int resync_one_softmaskable(Il2CppObject *smk, Il2CppObject *soft_mask, Il2CppObject *buf, int32_t tex_id) {
+    if (!is_active_go(smk)) return 0;
+    Il2CppObject *exc = NULL;
+    Il2CppObject *sm = NULL;
+    if (f_SoftMaskable_SM) il2cpp_field_get_value(smk, f_SoftMaskable_SM, &sm);
+    if (!is_unity_alive(sm) && m_SoftMaskable_GetSM) {
+        sm = il2cpp_runtime_invoke(m_SoftMaskable_GetSM, smk, NULL, &exc);
+        if (exc) sm = NULL;
+    }
+    if (sm != soft_mask) return 0;
+
+    int updated = 0;
+    Il2CppObject *mod = NULL;
+    if (m_SoftMaskable_GetModMat) {
+        exc = NULL;
+        mod = il2cpp_runtime_invoke(m_SoftMaskable_GetModMat, smk, NULL, &exc);
+        if (exc) mod = NULL;
+    }
+    if (is_unity_alive(mod) && m_Mat_SetTexId) {
+        void *sa[2] = { &tex_id, buf };
+        exc = NULL;
+        il2cpp_runtime_invoke(m_Mat_SetTexId, mod, sa, &exc);
+        if (!exc) updated = 1;
+    }
+
+    Il2CppObject *gfx = NULL;
+    if (f_SoftMaskable_Graphic) il2cpp_field_get_value(smk, f_SoftMaskable_Graphic, &gfx);
+    if (!is_unity_alive(gfx) && m_SoftMaskable_GetGraphic) {
+        exc = NULL;
+        gfx = il2cpp_runtime_invoke(m_SoftMaskable_GetGraphic, smk, NULL, &exc);
+        if (exc) gfx = NULL;
+    }
+    if (is_unity_alive(gfx)) {
+        if (m_Graphic_GetCR && m_CR_GetMat && m_Mat_SetTexId) {
+            exc = NULL;
+            Il2CppObject *cr = il2cpp_runtime_invoke(m_Graphic_GetCR, gfx, NULL, &exc);
+            if (is_unity_alive(cr) && !exc) {
+                int32_t z = 0;
+                void *ga[1] = { &z };
+                exc = NULL;
+                Il2CppObject *cm = il2cpp_runtime_invoke(m_CR_GetMat, cr, ga, &exc);
+                if (is_unity_alive(cm) && cm != mod && !exc) {
+                    void *sa[2] = { &tex_id, buf };
+                    exc = NULL;
+                    il2cpp_runtime_invoke(m_Mat_SetTexId, cm, sa, &exc);
+                }
+            }
+        }
+        if (m_Graphic_SetMatDirty) {
+            exc = NULL;
+            il2cpp_runtime_invoke(m_Graphic_SetMatDirty, gfx, NULL, &exc);
+        }
+    }
+    return updated;
+}
+
+static int resync_softmask_buffer(Il2CppObject *soft_mask, Il2CppObject *new_buf) {
+    if (!is_unity_alive(soft_mask) || !is_unity_alive(new_buf) || !m_Mat_SetTexId) return 0;
+    int32_t tex_id = get_softmask_tex_id();
+    if (tex_id == 0) return 0;
+
+    int synced = 0;
+    int used_list = 0;
+    if (f_SoftMaskable_ActiveList) {
+        Il2CppObject *alist = NULL;
+        il2cpp_field_static_get_value(f_SoftMaskable_ActiveList, &alist);
+        if (alist) {
+            Il2CppClass *lc = il2cpp_object_get_class(alist);
+            Il2CppFieldInfo *fi = lc ? il2cpp_class_get_field_from_name(lc, "_items") : NULL;
+            Il2CppFieldInfo *fs = lc ? il2cpp_class_get_field_from_name(lc, "_size") : NULL;
+            Il2CppArray *arr = NULL;
+            int32_t sz = 0;
+            if (fi && fs) {
+                il2cpp_field_get_value(alist, fi, &arr);
+                il2cpp_field_get_value(alist, fs, &sz);
+                if (arr && sz > 0) {
+                    used_list = 1;
+                    void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+                    for (int32_t i = 0; i < sz; i++) {
+                        synced += resync_one_softmaskable((Il2CppObject *)items[i], soft_mask, new_buf, tex_id);
+                    }
+                }
+            }
+        }
+    }
+    if (!used_list && c_SoftMaskable && m_ResFindAll) {
+        Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_SoftMaskable));
+        if (to) {
+            void *args[1] = { to };
+            Il2CppObject *exc = NULL;
+            Il2CppObject *arr = il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc);
+            if (arr && !exc) {
+                uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
+                void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+                for (uint32_t i = 0; i < n; i++) {
+                    synced += resync_one_softmaskable((Il2CppObject *)items[i], soft_mask, new_buf, tex_id);
+                }
+            }
+        }
+    }
+    return synced;
+}
+
+static Il2CppObject *hk_SoftMaskable_GetModMat(void *self, void *baseMat, const void *mi) {
+    Il2CppObject *res = o_SoftMaskable_GetModMat ? o_SoftMaskable_GetModMat(self, baseMat, mi) : (Il2CppObject *)baseMat;
+    if (self && is_unity_alive(res) && m_Mat_SetTexId && f_SoftMask_Buf) {
+        int32_t tex_id = get_softmask_tex_id();
+        if (tex_id != 0) {
+            Il2CppObject *sm = NULL;
+            if (f_SoftMaskable_SM) il2cpp_field_get_value((Il2CppObject *)self, f_SoftMaskable_SM, &sm);
+            if (!is_unity_alive(sm) && m_SoftMaskable_GetSM) {
+                Il2CppObject *exc = NULL;
+                sm = il2cpp_runtime_invoke(m_SoftMaskable_GetSM, (Il2CppObject *)self, NULL, &exc);
+                if (exc) sm = NULL;
+            }
+            if (is_unity_alive(sm)) {
+                Il2CppObject *buf = NULL;
+                il2cpp_field_get_value(sm, f_SoftMask_Buf, &buf);
+                if (is_unity_alive(buf)) {
+                    void *sa[2] = { &tex_id, buf };
+                    Il2CppObject *exc = NULL;
+                    il2cpp_runtime_invoke(m_Mat_SetTexId, res, sa, &exc);
+                }
+            }
+        }
+    }
+    return res;
+}
+
+static Il2CppObject *hk_SoftMask_GetBuf(void *self, const void *mi) {
+    static __thread int g_in_sm_resync = 0;
+    Il2CppObject *old_buf = NULL;
+    if (self && f_SoftMask_Buf) {
+        il2cpp_field_get_value((Il2CppObject *)self, f_SoftMask_Buf, &old_buf);
+    }
+    Il2CppObject *new_buf = o_SoftMask_GetBuf ? o_SoftMask_GetBuf(self, mi) : NULL;
+    if (self && !g_in_sm_resync && new_buf != old_buf && is_unity_alive(new_buf)) {
+        g_in_sm_resync = 1;
+        int synced = resync_softmask_buffer((Il2CppObject *)self, new_buf);
+        g_in_sm_resync = 0;
+        if (synced > 0) {
+            logf_("SoftMask buffer resized (%p -> %p): resynced %d SoftMaskable material(s)",
+                  (void *)old_buf, (void *)new_buf, synced);
+        }
+    }
+    return new_buf;
+}
+
 /* ------------------------------------------------------------------ Options Dropdown Sync & Hotkey */
 static void refresh_live_dropdowns(int reinit_options) {
     if (!c_LocSettingsOpt || !m_ResFindAll) return;
@@ -1666,6 +1843,11 @@ static void resolve_types_and_members(void) {
     c_LocSettingsOpt    = find_class_in("Assembly-CSharp.dll", "LocalizationCustomSystem", "LocalizationSettingsOption");
     c_SwitchLocOpt      = find_class_in("Assembly-CSharp.dll", "LocalizationCustomSystem", "SwitchableLocalizationSettingsOption");
     c_SettingsPersister = find_class_in("Assembly-CSharp.dll", "", "SettingsPersister");
+    c_SoftMask          = find_class_in("Coffee.SoftMaskForUGUI.dll", "Coffee.UISoftMask", "SoftMask");
+    c_SoftMaskable       = find_class_in("Coffee.SoftMaskForUGUI.dll", "Coffee.UISoftMask", "SoftMaskable");
+    c_Graphic           = find_class_in("UnityEngine.UI.dll", "UnityEngine.UI", "Graphic");
+    c_CanvasRenderer    = find_class_in(NULL, "UnityEngine", "CanvasRenderer");
+    c_Shader            = find_class_in("UnityEngine.CoreModule.dll", "UnityEngine", "Shader");
 
     f_AssetMaterial     = il2cpp_class_get_field_from_name(c_TMPAsset ? c_TMPAsset : c_TMPFontAsset, "material");
     f_FontFallbackTable = c_TMPFontAsset ? il2cpp_class_get_field_from_name(c_TMPFontAsset, "m_FallbackFontAssetTable") : NULL;
@@ -1688,6 +1870,11 @@ static void resolve_types_and_members(void) {
     f_LLP_allLangs      = c_LLP ? il2cpp_class_get_field_from_name(c_LLP, "allLanguages") : NULL;
     f_LLP_availLangs    = c_LLP ? il2cpp_class_get_field_from_name(c_LLP, "availableLanguages") : NULL;
     f_LLP_locOpts       = c_LLP ? il2cpp_class_get_field_from_name(c_LLP, "localizationOptions") : NULL;
+    f_SoftMask_Buf      = c_SoftMask ? il2cpp_class_get_field_from_name(c_SoftMask, "_softMaskBuffer") : NULL;
+    f_SoftMaskable_TexId      = c_SoftMaskable ? il2cpp_class_get_field_from_name(c_SoftMaskable, "s_SoftMaskTexId") : NULL;
+    f_SoftMaskable_ActiveList = c_SoftMaskable ? il2cpp_class_get_field_from_name(c_SoftMaskable, "s_ActiveSoftMaskables") : NULL;
+    f_SoftMaskable_SM         = c_SoftMaskable ? il2cpp_class_get_field_from_name(c_SoftMaskable, "_softMask") : NULL;
+    f_SoftMaskable_Graphic    = c_SoftMaskable ? il2cpp_class_get_field_from_name(c_SoftMaskable, "_graphic") : NULL;
 
     m_FontCtor              = find_method_exact(c_Font, ".ctor", 0, NULL);
     m_FontInternalCreate    = find_method_exact(c_Font, "Internal_CreateFont", 2, NULL);
@@ -1730,6 +1917,15 @@ static void resolve_types_and_members(void) {
     m_LSO_UpdateSel         = find_method_exact(c_LocSettingsOpt, "UpdateDropdownSelection", 0, NULL);
     m_SP_GetLangIdx         = find_method_exact(c_SettingsPersister, "GetLanguageIndex", 0, NULL);
     m_SP_ImmediateSave      = find_method_exact(c_SettingsPersister, "ImmediateSave", 0, NULL);
+    m_SoftMask_GetBuf        = find_method_exact(c_SoftMask, "get_softMaskBuffer", 0, NULL);
+    m_SoftMaskable_GetSM     = find_method_exact(c_SoftMaskable, "get_softMask", 0, NULL);
+    m_SoftMaskable_GetModMat = find_method_exact(c_SoftMaskable, "get_modifiedMaterial", 0, NULL);
+    m_SoftMaskable_GetGraphic= find_method_exact(c_SoftMaskable, "get_graphic", 0, NULL);
+    m_Graphic_SetMatDirty    = find_method_exact(c_Graphic, "SetMaterialDirty", 0, NULL);
+    m_Graphic_GetCR          = find_method_exact(c_Graphic, "get_canvasRenderer", 0, NULL);
+    m_CR_GetMat              = find_method_exact(c_CanvasRenderer, "GetMaterial", 1, NULL);
+    m_Mat_SetTexId           = find_method_exact(c_Material, "SetTexture", 2, "System.Int32");
+    m_Shader_PropToID        = find_method_exact(c_Shader, "PropertyToID", 1, "System.String");
 
     g_str_Vietnamese = make_pinned_str("Vietnamese");
     g_str_English    = make_pinned_str("English");
@@ -1801,6 +1997,10 @@ static void setup_on_main(void *ctx) {
                    "LocalizationSettingsOption.InitializeDropdownOptions", (void *)hk_LSO_InitDropdown, (void **)&o_LSO_InitDropdown);
     install_hook_m(find_method_exact(c_SwitchLocOpt, "InitializeDropdownOptions", 0, NULL),
                    "SwitchableLocalizationSettingsOption.InitializeDropdownOptions", (void *)hk_SLO_InitDropdown, (void **)&o_SLO_InitDropdown);
+    install_hook_m(find_method_exact(c_SoftMaskable, "UnityEngine.UI.IMaterialModifier.GetModifiedMaterial", 1, NULL),
+                   "Coffee.UISoftMask.SoftMaskable.GetModifiedMaterial", (void *)hk_SoftMaskable_GetModMat, (void **)&o_SoftMaskable_GetModMat);
+    install_hook_m(m_SoftMask_GetBuf,
+                   "Coffee.UISoftMask.SoftMask.get_softMaskBuffer", (void *)hk_SoftMask_GetBuf, (void **)&o_SoftMask_GetBuf);
 
     ensure_tmp_fonts_ready();
     inject_vietnamese_into_names_source();
@@ -1815,7 +2015,7 @@ static int g_poll_tries = 0;
 static int g_late_ticks = 0;
 static int g_boot_synced = 0;
 
-/* Strictly env-gated (DISCO_VI_SELFTEST_UI=1) automated Options/Dropdown verification */
+/* Strictly env-gated (DISCO_VI_SELFTEST_UI=1 / DISCO_VI_SELFTEST_RES=1) automated Options/Dropdown verification */
 static Il2CppObject *find_active_component(Il2CppClass *klass) {
     if (!klass || !m_ResFindAll) return NULL;
     Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(klass));
@@ -1885,6 +2085,149 @@ static void run_selftest_ui_step(void) {
     static int g_dd_en_idx = 0;
     static int g_dd_vi_idx = -1;
     static Il2CppObject *g_dd_obj = NULL;
+
+    static int g_diag_orig_idx = 0;
+    static Il2CppObject *g_res_sw = NULL;
+
+    if (!g_stage_tick) g_stage_tick = g_late_ticks;
+
+    if (g_selftest_res && g_ui_stage >= 2) {
+        static int g_res_idx_3840 = -1, g_res_idx_1920 = -1;
+        if (g_ui_stage == 2 && (g_late_ticks - g_stage_tick) >= 2) {
+            logf_("selftest_res: before_change");
+            g_ui_stage = 21;
+            g_stage_tick = g_late_ticks;
+        } else if (g_ui_stage == 21 && (g_late_ticks - g_stage_tick) >= 4) {
+            Il2CppClass *c_RS = find_class_in("Assembly-CSharp.dll", "", "ResolutionSwitcher");
+            Il2CppObject *rs = find_active_component(c_RS);
+            g_res_sw = rs;
+            if (is_unity_alive(rs)) il2cpp_gchandle_new(rs, 1);
+            Il2CppFieldInfo *f_dd_rs = c_RS ? il2cpp_class_get_field_from_name(c_RS, "_dd") : NULL;
+            Il2CppObject *rdd = NULL;
+            if (is_unity_alive(rs) && f_dd_rs) il2cpp_field_get_value(rs, f_dd_rs, &rdd);
+            if (!is_unity_alive(rdd)) {
+                g_ui_stage = 6;
+                logf_("selftest_res: ResolutionSwitcher dd missing -> done");
+                return;
+            }
+            g_dd_obj = rdd;
+            il2cpp_gchandle_new(rdd, 1);
+            Il2CppClass *c_DD = il2cpp_object_get_class(rdd);
+            Il2CppMethodInfo *m_get_val  = find_method_exact(c_DD, "get_value", 0, NULL);
+            Il2CppMethodInfo *m_get_opts = find_method_exact(c_DD, "get_options", 0, NULL);
+            Il2CppMethodInfo *m_set_val  = find_method_exact(c_DD, "set_value", 1, NULL);
+            Il2CppMethodInfo *m_apply_res = c_RS ? find_method_exact(c_RS, "ApplyRes", 0, NULL) : NULL;
+
+            int32_t cur_v = 0, cnt = 0;
+            Il2CppObject *exc = NULL;
+            if (m_get_val) {
+                Il2CppObject *r = il2cpp_runtime_invoke(m_get_val, rdd, NULL, &exc);
+                if (r && !exc) cur_v = *(int32_t *)il2cpp_object_unbox(r);
+            }
+            g_diag_orig_idx = cur_v;
+            g_res_idx_3840 = -1;
+            g_res_idx_1920 = -1;
+            if (m_get_opts) {
+                Il2CppObject *olist = il2cpp_runtime_invoke(m_get_opts, rdd, NULL, &exc);
+                if (olist && !exc) {
+                    Il2CppClass *olc = il2cpp_object_get_class(olist);
+                    Il2CppFieldInfo *fi = olc ? il2cpp_class_get_field_from_name(olc, "_items") : NULL;
+                    Il2CppFieldInfo *fs = olc ? il2cpp_class_get_field_from_name(olc, "_size") : NULL;
+                    Il2CppArray *oarr = NULL;
+                    if (fi && fs) {
+                        il2cpp_field_get_value(olist, fi, &oarr);
+                        il2cpp_field_get_value(olist, fs, &cnt);
+                    }
+                    Il2CppMethodInfo *m_gt = NULL;
+                    Il2CppFieldInfo *f_tx = NULL;
+                    void **items = oarr ? (void **)((char *)oarr + DVI_ARRAY_DATA_OFFSET) : NULL;
+                    for (int32_t i = 0; items && i < cnt; i++) {
+                        Il2CppObject *od = (Il2CppObject *)items[i];
+                        if (!od) continue;
+                        if (!m_gt && !f_tx) {
+                            Il2CppClass *odc = il2cpp_object_get_class(od);
+                            m_gt = odc ? find_method_exact(odc, "get_text", 0, NULL) : NULL;
+                            f_tx = odc ? il2cpp_class_get_field_from_name(odc, "m_Text") : NULL;
+                        }
+                        Il2CppString *ts = m_gt ? (Il2CppString *)il2cpp_runtime_invoke(m_gt, od, NULL, &exc) : NULL;
+                        if (!ts && f_tx) il2cpp_field_get_value(od, f_tx, &ts);
+                        char obuf[64] = {0};
+                        if (ts) dvi_utf16_to_utf8(il2cpp_string_chars(ts), il2cpp_string_length(ts), obuf, sizeof obuf);
+                        if (strstr(obuf, "3840")) g_res_idx_3840 = i;
+                        if (strstr(obuf, "1920 x 1080")) g_res_idx_1920 = i;
+                    }
+                }
+            }
+            if (g_res_idx_3840 < 0 && cnt > 1) g_res_idx_3840 = (cur_v == 0) ? 1 : 0;
+            if (g_res_idx_1920 < 0) g_res_idx_1920 = (cnt > 2) ? 0 : g_res_idx_3840;
+            if (m_set_val && g_res_idx_3840 >= 0) {
+                void *args[1] = { &g_res_idx_3840 };
+                exc = NULL;
+                il2cpp_runtime_invoke(m_set_val, rdd, args, &exc);
+            }
+            if (m_apply_res && is_unity_alive(rs)) {
+                exc = NULL;
+                il2cpp_runtime_invoke(m_apply_res, rs, NULL, &exc);
+            }
+            logf_("selftest_res: switched %d -> %d (1080=%d cnt=%d)", cur_v, g_res_idx_3840, g_res_idx_1920, cnt);
+            g_ui_stage = 3;
+            g_stage_tick = g_late_ticks;
+        } else if (g_ui_stage == 3 && (g_late_ticks - g_stage_tick) >= 4) {
+            logf_("selftest_res: at_3840");
+            g_ui_stage = 31;
+            g_stage_tick = g_late_ticks;
+        } else if (g_ui_stage == 31 && (g_late_ticks - g_stage_tick) >= 4) {
+            if (is_unity_alive(g_dd_obj) && g_res_idx_1920 >= 0) {
+                Il2CppClass *c_DD = il2cpp_object_get_class(g_dd_obj);
+                Il2CppMethodInfo *m_set_val = find_method_exact(c_DD, "set_value", 1, NULL);
+                Il2CppObject *exc = NULL;
+                if (m_set_val) {
+                    void *args[1] = { &g_res_idx_1920 };
+                    il2cpp_runtime_invoke(m_set_val, g_dd_obj, args, &exc);
+                }
+            }
+            if (is_unity_alive(g_res_sw)) {
+                Il2CppClass *c_RS = il2cpp_object_get_class(g_res_sw);
+                Il2CppMethodInfo *m_apply_res = c_RS ? find_method_exact(c_RS, "ApplyRes", 0, NULL) : NULL;
+                Il2CppObject *exc = NULL;
+                if (m_apply_res) il2cpp_runtime_invoke(m_apply_res, g_res_sw, NULL, &exc);
+            }
+            logf_("selftest_res: switched to 1920 idx=%d", g_res_idx_1920);
+            g_ui_stage = 4;
+            g_stage_tick = g_late_ticks;
+        } else if (g_ui_stage == 4 && (g_late_ticks - g_stage_tick) >= 4) {
+            logf_("selftest_res: at_1920");
+            g_ui_stage = 41;
+            g_stage_tick = g_late_ticks;
+        } else if (g_ui_stage == 41 && (g_late_ticks - g_stage_tick) >= 4) {
+            if (is_unity_alive(g_dd_obj)) {
+                Il2CppClass *c_DD = il2cpp_object_get_class(g_dd_obj);
+                Il2CppMethodInfo *m_set_val = find_method_exact(c_DD, "set_value", 1, NULL);
+                Il2CppObject *exc = NULL;
+                if (m_set_val) {
+                    void *args[1] = { &g_diag_orig_idx };
+                    il2cpp_runtime_invoke(m_set_val, g_dd_obj, args, &exc);
+                }
+            }
+            if (is_unity_alive(g_res_sw)) {
+                Il2CppClass *c_RS = il2cpp_object_get_class(g_res_sw);
+                Il2CppMethodInfo *m_apply_res = c_RS ? find_method_exact(c_RS, "ApplyRes", 0, NULL) : NULL;
+                Il2CppObject *exc = NULL;
+                if (m_apply_res) il2cpp_runtime_invoke(m_apply_res, g_res_sw, NULL, &exc);
+            }
+            if (m_SP_ImmediateSave) {
+                Il2CppObject *exc = NULL;
+                il2cpp_runtime_invoke(m_SP_ImmediateSave, NULL, NULL, &exc);
+            }
+            logf_("selftest_res: restored_orig idx=%d", g_diag_orig_idx);
+            g_ui_stage = 5;
+            g_stage_tick = g_late_ticks;
+        } else if (g_ui_stage == 5 && (g_late_ticks - g_stage_tick) >= 4) {
+            logf_("selftest_res: done");
+            g_ui_stage = 6;
+        }
+        return;
+    }
 
     if (!g_stage_tick) g_stage_tick = g_late_ticks;
 
@@ -2125,7 +2468,7 @@ static void late_poll_main(void *ctx) {
         sync_all_stock_fonts(is_current_lang_vietnamese(), 1);
     }
 
-    if (g_selftest_ui && g_boot_synced) {
+    if ((g_selftest_ui || g_selftest_res) && g_boot_synced) {
         run_selftest_ui_step();
     }
 
@@ -2136,7 +2479,7 @@ static void late_poll_main(void *ctx) {
         logf_("late_poll tick=%d fonts=%d vi_idx=%d lobby_opts=%d",
               g_late_ticks, g_fonts_ready, __atomic_load_n(&g_vi_lang_index, __ATOMIC_ACQUIRE), lobby_options_ready());
     }
-    int max_ticks = g_selftest_ui ? 110 : 45;
+    int max_ticks = (g_selftest_ui || g_selftest_res) ? 110 : 45;
     if (g_late_ticks < max_ticks) {
         dispatch_after_f(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(1000 * NSEC_PER_MSEC)),
                          dispatch_get_main_queue(), NULL, late_poll_main);
@@ -2180,6 +2523,8 @@ static void dvi_ctor(void) {
     g_selftest_mode = (st && (st[0] == '1' || st[0] == 't' || st[0] == 'T')) ? 1 : 0;
     const char *stu = getenv("DISCO_VI_SELFTEST_UI");
     g_selftest_ui = (stu && (stu[0] == '1' || stu[0] == 't' || stu[0] == 'T')) ? 1 : 0;
+    const char *str_res = getenv("DISCO_VI_SELFTEST_RES");
+    g_selftest_res = (str_res && (str_res[0] == '1' || str_res[0] == 't' || str_res[0] == 'T')) ? 1 : 0;
 
     dvi_dict_init();
     char builtin_tsv[PATH_MAX], app_custom[PATH_MAX], user_custom[PATH_MAX];
