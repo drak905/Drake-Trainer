@@ -6311,5 +6311,145 @@
       "summary": "macOS Universal UnityPlayer.dylib proxy hijacking the Latin-script Portuguese (Brazil) slot (PlatformLanguage.PortugueseBrazilian=115 / Language.BrazilianPortuguese=8, relabeled to 'Tiếng Việt') with 100% full-game Vietnamese translation (1,932 unique strings covering all 2,462 non-empty UI, mission, achievement, inventory, credit, puzzle, cutscene subtitle, diary, and clue slots; ~1ms hash load; puzzle keywords Onyx/ONYX/AZESUT preserved verbatim). Swaps partial-diacritic UI fonts cleanly to embedded Roboto-Regular / Roboto-Bold (134/134 Vietnamese glyphs, keeping AmericanTypewriter) with instant F10 / Cmd+Shift+V EN<->VI switching and full coexistence with the Trainer proxy.",
       "summary_vi": "Gói proxy UnityPlayer.dylib bản macOS Universal thay thế khe tiếng Bồ Đào Nha Brazil (PlatformLanguage.PortugueseBrazilian=115 / Language.BrazilianPortuguese=8, đổi nhãn nút thành 'Tiếng Việt') với bản dịch Tiếng Việt 100% toàn bộ trò chơi (1.932 chuỗi duy nhất phủ 2.462 mục giao diện, nhiệm vụ, thành tựu, vật phẩm, credits, câu đố, phụ đề cắt cảnh, nhật ký và manh mối; nạp ~1ms; giữ nguyên mật khẩu câu đố Onyx/ONYX/AZESUT). Tự chuyển phông thiếu dấu sang Roboto-Regular / Roboto-Bold đầy đủ 134/134 dấu Tiếng Việt (giữ nguyên AmericanTypewriter), hỗ trợ đổi nhanh F10 / Cmd+Shift+V và chạy song song với Trainer."
     }
+  },
+  {
+    "id": "turmoil",
+    "title": "Turmoil",
+    "thumbnail": "assets/thumbnails/turmoil.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity Mono (2020.3.47f1, Metal, macOS Universal)",
+    "injection": "Native Proxy Dylib (libmonobdwgc-2.0.dylib) + Dear ImGui Metal + Mono C API",
+    "tags": [
+      "Simulation",
+      "Strategy",
+      "Management",
+      "Unity",
+      "macOS",
+      "Native C++",
+      "ImGui Overlay",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0 (macOS, 100% Full Game)",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Turmoil-Trainer-macOS-v1.zip",
+    "repoFolder": "trainers/53.Turmoil",
+    "description": "Portable macOS Universal (arm64 + x86_64) in-game trainer for Turmoil (Gamious, Epic Games StandaloneOSX v3.2.15.1, Unity 2020.3.47f1 Mono, Metal). Replaces no original files permanently: installs a libmonobdwgc-2.0.dylib LC_REEXPORT_DYLIB proxy (preserving the original as libmonobdwgc-2.0.dylib.orig) exporting a mono_runtime_invoke main-thread dispatch wrapper with a bilingual Tiếng Việt / English Dear ImGui Metal menu (F9 / Insert / Cmd+Shift+M). Turmoil has no player HP or jump mechanic, so those are omitted cleanly rather than faked; instead, God Mode targets rig spills, spillage fines, level timer freeze (ExtraTime), refinery overheat/explosion, rock drilling cost, and magma heat resistance, plus Level & Town money, free purchases, town upgrades/artifacts/stocks, unit/drill & game speed, underground resource ESP, market prices, and fog uncover. Coexists cleanly with the macOS Vietnamese Language Pack (UnityPlayer.dylib proxy) in any install/uninstall order.",
+    "description_vi": "Trainer macOS Universal (arm64 + x86_64) di động chạy ngay trong game cho Turmoil (Gamious, bản Epic Games StandaloneOSX v3.2.15.1, Unity 2020.3.47f1 Mono, Metal). Không sửa vĩnh viễn file gốc: chép proxy libmonobdwgc-2.0.dylib LC_REEXPORT_DYLIB (sao lưu bản gốc thành libmonobdwgc-2.0.dylib.orig) kèm bộ bọc mono_runtime_invoke trên luồng chính và menu Dear ImGui Metal song ngữ Tiếng Việt / English (F9 / Insert / Cmd+Shift+M). Game Turmoil không có máu nhân vật hay nhảy nên không làm giả; thay vào đó Bất tử chống tràn dầu, miễn phạt tràn dầu, đóng băng thời gian màn chơi (ExtraTime), chống quá nhiệt/nổ nhà máy lọc dầu, miễn phí khoan đá và kháng nhiệt mắc-ma, kèm cộng tiền Màn/Thị trấn, mua sắm $0 & kho đơn vị vô hạn, mở nâng cấp/cổ vật/51% cổ phần, tốc độ xe & mũi khoan x2, ESP tài nguyên ngầm, tăng giá dầu/xăng và mở sương mù. Chạy song song hoàn toàn với Gói Việt hóa macOS (proxy UnityPlayer.dylib) theo mọi thứ tự cài/gỡ.",
+    "features": [
+      "In-game Metal ImGui menu (F9 / Insert / Cmd+Shift+M, bilingual VI/EN via F11; F10 reserved for VI Pack)",
+      "God Mode: No Oil Spills, Zero Fines, Freeze Level Timer, No Refinery Overheat & Heat Resistance (F1)",
+      "Add Money +$50,000 in Level & Town (F2)",
+      "Unlimited Money (>= $500,000), Free Purchases ($0), Zero Debt & Unlimited Units/Diamonds/Dynamite (F3)",
+      "Unlock All Town Upgrades, Artifacts & 51% Majority Stocks (F4)",
+      "Unit & Drill Speed x2 (1.0x–4.0x slider) + Pause-Safe Game Speed 1.0x–5.0x (F5)",
+      "Show All Underground Resources & Magma (Hide Fog + Live ESP markers) (F6)",
+      "High Oil & Petrol Market Prices $2.50+ (F7)",
+      "Uncover All Fog & Max Unit Tiers / Capacities (F8)",
+      "Note: Game has no player HP or jump mechanic; not faked"
+    ],
+    "features_vi": [
+      "Menu Metal ImGui ngay trong game (F9 / Insert / Cmd+Shift+M, đổi VI/EN bằng F11; chừa F10 cho Việt hóa)",
+      "Bất tử: Chống tràn dầu, Miễn phạt, Dừng hết giờ màn, Chống quá nhiệt lọc dầu & Kháng nhiệt (F1)",
+      "Thêm +$50,000 tiền trong Màn chơi & Thị trấn (F2)",
+      "Tiền vô hạn (>= $500,000), Mua $0, Xóa nợ & Vô hạn xe/kim cương/thuốc nổ (F3)",
+      "Mở toàn bộ Nâng cấp Thị trấn, Cổ vật & 51% Cổ phần (F4)",
+      "Tốc độ xe & mũi khoan x2 (1.0x–4.0x) + Tốc độ game 1.0x–5.0x (F5)",
+      "Hiện toàn bộ Mỏ dầu, Khí, Nước, Kim cương, Cổ vật & Mắc-ma ESP (F6)",
+      "Giá dầu & xăng thị trường cao $2.50+ (F7)",
+      "Mở toàn bộ sương mù & Tối đa cấp/sức chứa (F8)",
+      "Lưu ý: Game không có máu nhân vật hay nhảy nên không làm giả"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode (toggle): zeroes RigSpillageChance/fines, extends LevelData.ExtraTime, disables refinery overheat/leaks, enables full HeatResistance, and zeroes RockDrillingCost (restorable).",
+        "effect_vi": "Bất tử (bật/tắt): tắt tràn dầu và tiền phạt, giữ ExtraTime không hết giờ, tắt quá nhiệt nhà máy lọc dầu, kháng nhiệt mắc-ma và miễn phí khoan đá."
+      },
+      {
+        "key": "F2",
+        "effect": "Add Money +$50,000 in active Level (Level.CheatMoney) and/or Town ActivePlayer.Money (refreshes Town UI).",
+        "effect_vi": "Thêm +$50,000 vào Màn đang chơi và/hoặc Tiền Thị trấn (cập nhật giao diện Thị trấn)."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Money, Free Purchases & Unlimited Units (toggle): maintains >= $500,000, >= 99 Diamonds/Dynamite/Rigs, zero Debt/LoanUnits, WagonHerd = 99, and $0 unit/upgrade prices (restorable).",
+        "effect_vi": "Tiền & Vật phẩm vô hạn + Mua $0 (bật/tắt): giữ >= $500,000, >= 99 Kim cương/Thuốc nổ/Giàn khoan, xóa nợ, WagonHerd = 99 và giá $0."
+      },
+      {
+        "key": "F4",
+        "effect": "Unlock All Town Upgrades, Artifacts & 51% Majority Stocks (Campaign.Upgrades -> ActivePlayer.OwnedUpgrades, MainStreet.CheatArtifacts, ActivePlayer.Stocks >= 51).",
+        "effect_vi": "Mở toàn bộ Nâng cấp Thị trấn, Cổ vật DLC và nâng Cổ phần lên >= 51%."
+      },
+      {
+        "key": "F5",
+        "effect": "Unit & Drill Speed x2 (toggle + 1.0x–4.0x slider scaling Wagons, Dowsers, Moles, Pipe Drill/Transfer & Refinery Speed from cached Fix32 baseline) + Game Speed toggle/slider (1.0x–5.0x Time.timeScale).",
+        "effect_vi": "Tốc độ xe & mũi khoan x2 (bật/tắt + thanh trượt 1.0x–4.0x, tự hoàn về 1.0x khi tắt) + Tốc độ game 1.0x–5.0x."
+      },
+      {
+        "key": "F6",
+        "effect": "Show All Underground Oil, Gas, Water, Diamonds, Artifacts, Gems & Magma (toggle): hides GroundForegroundScript fog + CheatShowGround + draws live world-to-screen ESP tags.",
+        "effect_vi": "Hiện toàn bộ tài nguyên ngầm & Mắc-ma (bật/tắt): ẩn lớp sương mù + CheatShowGround + vẽ nhãn tọa độ ESP trực tiếp."
+      },
+      {
+        "key": "F7",
+        "effect": "High Oil & Petrol Market Prices ($2.50+, toggle): boosts Left/Right Inc. price increments >= $2.50 so normal sales earn massive persistent campaign money.",
+        "effect_vi": "Giá dầu & xăng cao >= $2.50 (bật/tắt): tăng hệ số giá ở Left Inc. và Right Inc. giúp bán dầu thu lãi lớn bền vững."
+      },
+      {
+        "key": "F8",
+        "effect": "Uncover All Fog & Max Unit Tiers/Capacities: calls Ground.UncoverRange across map and maxes WagonTier, Elbow drills, Pipe/Silo tiers and capacities.",
+        "effect_vi": "Mở sạch sương mù bản đồ & nâng cấp tối đa Xe ngựa, Mũi khoan ống, Đường ống và Sức chứa."
+      },
+      {
+        "key": "F9 / Insert / Cmd+Shift+M",
+        "key_vi": "F9 / Insert / Cmd+Shift+M",
+        "effect": "Show / hide the in-game Trainer Metal ImGui menu (F10 left unconsumed for the Vietnamese Language Pack).",
+        "effect_vi": "Hiện / ẩn menu Trainer ImGui Metal ngay trong game (chừa F10 cho Gói Việt hóa)."
+      },
+      {
+        "key": "F11",
+        "effect": "Switch Trainer menu language between Tiếng Việt and English (saved in turmoil_trainer.ini).",
+        "effect_vi": "Đổi ngôn ngữ menu Trainer giữa Tiếng Việt và English (lưu trong turmoil_trainer.ini)."
+      },
+      {
+        "key": "F12",
+        "effect": "Write runtime diagnostics to turmoil_trainer.log and turmoil_trainer_selftest.json.",
+        "effect_vi": "Ghi chẩn đoán trạng thái ra turmoil_trainer.log và turmoil_trainer_selftest.json."
+      }
+    ],
+    "store": "Epic Games (macOS)",
+    "gameBuild": "StandaloneOSX Epic v3.2.15.1 (Unity 2020.3.47f1 Mono, Universal arm64 + x86_64; vanilla libmonobdwgc-2.0.dylib SHA-256 54DE88C4...990)",
+    "gameBuild_vi": "Bản StandaloneOSX Epic v3.2.15.1 (Unity 2020.3.47f1 Mono, Universal arm64 + x86_64; libmonobdwgc-2.0.dylib gốc SHA-256 54DE88C4...990)",
+    "tested": "Tested live on Apple Silicon (macOS arm64) running alongside Turmoil-Vietnamese-macOS-v1 v1.0.0: Trainer (libmonobdwgc-2.0.dylib proxy, resolved_ok=1 missing=0 hooks=5/5 across StartupScreen/GameUpdateManager/MainStreet/LevelScript, AGXG13XFamilyCommandBuffer Metal ImGui 3840x2160 with Tahoma.ttf Vietnamese glyphs, AppKit sendEvent: hook, first Unity main-thread tick fired on StartupScene/MainMenuScene, command-file toggles F1/F3/F5/SPEED=2.5/F6/F7/F11/F12/MENU verified with clean ON->OFF restoration); Vietnamese Pack (UnityPlayer.dylib proxy coexisting via mono_runtime_invoke hook on libmonobdwgc-2.0.dylib.orig, 2,011 TSV entries loaded in 1ms, Spectral-Regular/Spectral-Bold 2048x2048 SDFAA dynamic TMP fonts built with 134/134 Vietnamese diacritics, native 16th 'Tiếng Việt' button cloned into LanguageSettingsMenu.AllLanguages [btns=16], 1,251 font swaps / 1,252 restores / 2 hardcoded UI fixes verified, default Tiếng Việt boot verified across StartupScene & MainMenuScene); clean normal boot without selftest env vars (0 new crashes, 0 non-EOS errors in Player.log); and clean uninstall/reinstall restoring exact vanilla libmonobdwgc-2.0.dylib & UnityPlayer.dylib SHA-256 hashes. Honest limitation: direct CLI launch exits at ~1.85s via EOSManager.Login() (missing Epic Launcher -AUTH_PASSWORD/-epicsandboxid) after loading MainMenuScene, so interactive in-Town and in-Level gameplay mutations require launching from Epic Games Launcher and were verified at IL/Mono metadata/method level; x86_64 slices compiled Universal without Rosetta 2.",
+    "tested_vi": "Đã kiểm thử trực tiếp trên Apple Silicon (macOS arm64) chạy song song với Turmoil-Vietnamese-macOS-v1 v1.0.0: Trainer (proxy libmonobdwgc-2.0.dylib, resolved_ok=1 missing=0 hooks=5/5 trên StartupScreen/GameUpdateManager/MainStreet/LevelScript, overlay Metal ImGui 3840x2160 với phông Tahoma.ttf Tiếng Việt, AppKit sendEvent:, bật/tắt hoàn nguyên F1/F3/F5/SPEED=2.5/F6/F7/F11/F12/MENU sạch sẽ); Gói Việt hóa (proxy UnityPlayer.dylib hook đồng thời vào libmonobdwgc-2.0.dylib.orig, nạp 2.011 mục TSV trong 1ms, dựng 2 bộ phông động Spectral SDFAA 2048x2048 đủ 134/134 dấu, nhân bản nút thứ 16 'Tiếng Việt' trong AllLanguages [btns=16], đổi/khôi phục 1.251/1.252 lần phông và 2 chuỗi cứng, tự kích hoạt Tiếng Việt khi mở game); khởi động thường 0 file crash, 0 lỗi ngoài EOS trong Player.log; gỡ cài đặt/cài lại khôi phục nguyên bản SHA-256 của cả hai dylib. Hạn chế trung thực: mở trực tiếp từ CLI khi chưa qua Epic Games Launcher thoát ở ~1.85s tại EOSManager.Login() sau khi nạp MainMenuScene, nên tác vụ trong Màn chơi/Thị trấn cần mở qua Epic Games Launcher và đã kiểm chứng ở mức IL/Mono metadata/hàm; lát x86_64 đã biên dịch Universal chưa chạy thử Rosetta 2.",
+    "warnings": [
+      "macOS only (Windows release is not included). Back up ~/Library/Application Support/com.Gamious.Turmoil/ before using F4 town unlocks on an important campaign save.",
+      "Offline single-player only. Launch through Epic Games Launcher so Epic authentication proceeds past EOSManager.Login().",
+      "Turmoil has no player HP/damage or jump mechanics; God Mode targets oil spills, fines, timer freeze, and refinery overheat instead."
+    ],
+    "warnings_vi": [
+      "Chỉ dành cho macOS. Hãy sao lưu ~/Library/Application Support/com.Gamious.Turmoil/ trước khi dùng F4 mở hết nâng cấp trên save chiến dịch chính.",
+      "Chỉ dùng chơi đơn offline; cần mở qua Epic Games Launcher để đăng nhập Epic vượt qua EOSManager.Login().",
+      "Turmoil không có máu nhân vật hay nhảy; Bất tử tập trung chống tràn dầu, miễn phạt, dừng hết giờ và chống quá nhiệt nhà máy lọc dầu."
+    ],
+    "install": [
+      "Close Turmoil completely and unzip Turmoil-Trainer-macOS-v1.zip anywhere.",
+      "Double-click Install.command (or run ./install.sh '/path/to/TurmoilJIZtC' in Terminal) — automatically detects Turmoil.app and backs up libmonobdwgc-2.0.dylib -> libmonobdwgc-2.0.dylib.orig.",
+      "Launch Turmoil from Epic Games Launcher and press F9, Insert, or Cmd+Shift+M to toggle the menu (F11 switches Tiếng Việt / English)."
+    ],
+    "install_vi": [
+      "Đóng game hoàn toàn và giải nén Turmoil-Trainer-macOS-v1.zip vào bất kỳ đâu.",
+      "Nhấp đúp Install.command (hoặc chạy ./install.sh '/duong/dan/TurmoilJIZtC') — tự động tìm Turmoil.app và sao lưu libmonobdwgc-2.0.dylib -> libmonobdwgc-2.0.dylib.orig.",
+      "Mở Turmoil qua Epic Games Launcher và nhấn F9, Insert hoặc Cmd+Shift+M để mở menu (F11 đổi Tiếng Việt / English)."
+    ],
+    "uninstall": "Close Turmoil and double-click Uninstall.command (or ./uninstall.sh): restores exact original libmonobdwgc-2.0.dylib SHA-256 from libmonobdwgc-2.0.dylib.orig without touching saves or the Vietnamese pack.",
+    "uninstall_vi": "Đóng game và chạy Uninstall.command (hoặc ./uninstall.sh): khôi phục nguyên bản SHA-256 của libmonobdwgc-2.0.dylib từ libmonobdwgc-2.0.dylib.orig, không đụng tới save hay gói Việt hóa.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/Turmoil-Vietnamese-macOS-v1.zip",
+      "summary": "macOS Universal UnityPlayer.dylib proxy injecting a native 16th 'Tiếng Việt' language option ('vietnamese') into LanguageSettings and LanguageSettingsMenu.AllLanguages (4x4 grid slot #16), with 100% full-game Vietnamese translation built in (2,011 entries / 17,614+ words covering base game, The Heat Is On DLC, Deeper Underground DLC, Multiplayer, Weekly Challenges, Saloon minigames, Mayor's tips, Credits, and 3 hardcoded UI strings; ~1ms hash load; all @{...}/{Confirm}/TMP tags preserved). Renders uniformly with bundled SIL OFL 1.1 Spectral-Regular & Spectral-Bold 2048x2048 SDFAA dynamic TMP fonts (134/134 Vietnamese diacritics, keeping CJK/Cyrillic language buttons intact), handles legacy UI.Text CursorTooltips, persists cleanly via PlayerPrefs('TurmoilVI.Enabled') so uninstalling never breaks startup, toggles live via F10 / Cmd+Shift+V, and coexists with the Mono Trainer proxy.",
+      "summary_vi": "Gói proxy UnityPlayer.dylib bản macOS Universal thêm trực tiếp tùy chọn ngôn ngữ thứ 16 'Tiếng Việt' ('vietnamese') vào LanguageSettings và lưới 4x4 của LanguageSettingsMenu.AllLanguages, kèm bản dịch Tiếng Việt 100% toàn bộ trò chơi (2.011 mục / >17.614 từ phủ game gốc, cả 2 DLC The Heat Is On & Deeper Underground, Multiplayer, thử thách hằng tuần, trò chơi nhỏ Quán rượu, mẹo Thị trưởng, credits và 3 chuỗi UI cứng; nạp ~1ms; giữ nguyên toàn bộ thẻ @{...}/{Confirm}/TMP). Dùng bộ phông động SDFAA Spectral Regular & Bold (SIL OFL 1.1, 2048x2048, 134/134 dấu Tiếng Việt đồng đều nét chữ), giữ nguyên nút CJK/Cyrillic, hỗ trợ đổi phông cho chú giải UI.Text cổ điển, lưu bằng PlayerPrefs('TurmoilVI.Enabled') an toàn khi gỡ cài đặt, chuyển nhanh F10 / Cmd+Shift+V và chạy song song với Trainer."
+    }
   }
 ]

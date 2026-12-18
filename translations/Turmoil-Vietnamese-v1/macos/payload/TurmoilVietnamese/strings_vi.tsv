@@ -1,0 +1,2011 @@
+language	Tiếng Việt
+self_name	Tiếng Việt
+changelog	Có gì mới trong phiên bản này
+changelog_title	Có gì mới trong phiên bản @{version}
+changelog_title_turmoil	Có gì mới trong Turmoil
+changelog_readmore	Xem danh sách thay đổi đầy đủ trên Steam.
+changelog_goto_steam	Đến Steam
+old_campaign_detected_message	Bản lưu của bạn thuộc phiên bản cũ nên không thể tải được. Bạn có thể bắt đầu chiến dịch mới ở một trong bốn khu vực.
+campaign_cannot_load	Bản lưu của bạn không tương thích với phiên bản trò chơi hiện tại nên không thể tải được.
+quote_open	‘
+quote_close	’
+buy_extra_time	Mua thêm thời gian
+take_extra_time	Dùng thêm thời gian
+cancel	Hủy
+socialmedia_followus	Theo dõi chúng tôi!
+play	Chơi
+start_game	Bắt đầu trò chơi
+help	Trợ giúp
+settings	Cài đặt
+resolution	Độ phân giải
+fullscreen	Toàn màn hình
+framerate	Tốc độ khung hình
+n_fps	@{framerate} fps
+sound	Âm thanh
+music	Nhạc
+ambient	Âm thanh môi trường
+resume_game	Tiếp tục trò chơi
+show_tutorials	Hiện hướng dẫn
+show_profits	Hiện bảng lợi nhuận
+use_antialias	Bật khử răng cưa
+silent	Im lặng
+loud	To
+shader_effects	Hiệu ứng đổ bóng
+on	Bật
+off	Tắt
+game_paused	Trò chơi tạm dừng
+last_month	Tháng cuối
+extra_time	Thêm thời gian
+exit	Thoát
+really_exit	Bạn có chắc không?
+bio	Tiểu sử
+normal_mode	Chế độ thường
+expert_mode	Chế độ chuyên gia
+normal	Thường
+expert	Chuyên gia
+start_anew	Chơi lại
+start_anew_confirm_question	Chơi lại sẽ xóa toàn bộ tiến trình trước đây. Bạn có chắc không?
+credits	Danh đề
+progress_saved	Đã lưu tiến trình
+progress_saved_cloud	Đã lưu tiến trình lên đám mây
+progress_saved_nocloud	Đã lưu tiến trình (không lưu được lên đám mây)
+cloud_no_connection	Phiên đăng nhập vẫn còn hiệu lực nhưng không thể kết nối, bản lưu đám mây sẽ không được đồng bộ.
+cloud_conflict_title	Xung đột đồng bộ đám mây
+cloud_conflict_body	Bản lưu trên máy không khớp với bản lưu đám mây gần nhất bạn đã xem. Hãy chọn bản lưu muốn giữ.\nMáy: @{time_local}\nĐám mây: @{time_cloud}
+cloud_conflict_error	Đã xảy ra lỗi khi xử lý xung đột đám mây. Vui lòng khởi động lại trò chơi.
+cloud_conflict_download	Dùng bản lưu trên máy (@{relative})
+cloud_conflict_upload	Dùng bản lưu đám mây (@{relative})
+cloud_conflict_older	Cũ hơn
+cloud_conflict_newer	Mới hơn
+view_report	Xem báo cáo
+catalog_title_visitors	Khách ghé thăm
+catalog_title_upgrades	Nâng cấp
+catalog_title_services	Dịch vụ
+ticket_townhall_stockexchange	Đấu giá cổ phần
+ticket_townhall_distribution	Bản đồ thế giới
+ticket_townhall_auction	Đấu giá đất
+ticket_townhall_plan	Bản đồ thế giới
+ticket_townhall_gift	Bản đồ thế giới
+ticket_townhall_mayorstips	Lời khuyên của Thị trưởng
+ticket_townhall_overview	Lịch sử
+ticket_bank_loan	Vay tiền
+ticket_bank_diamonds	Kim cương
+ticket_bank_excerpt	Báo cáo
+ticket_bank_totalexcerpt	Thống kê
+gas_only	Chỉ có khí đốt
+ok	OK
+pipe_disallowed_intersect	Đường ống không thể\ngiao nhau
+pipe_disallowed_branch	Đã đạt giới hạn\nnhánh ống
+pipe_disallowed_aboveground	Không thể xây đường ống\ntrên mặt đất
+pipe_disallowed_surface	Không thể nối hai\nkhớp ống trên mặt đất
+pipe_disallowed_connected	Đường ống này\nđã được xây
+pipe_disallowed_company	Các công ty\nkhông thể khoan
+you_hit_a_rock_refund	Bạn gặp phải đá!\nHoàn tiền: @{amount}
+you_hit_a_diamond_refund	Bạn gặp phải kim cương!\nHoàn tiền: @{amount}
+upgrade_rig_hardness	Khoan xuyên đá
+upgrade_rig_speed_1	Nâng tốc độ khoan
+upgrade_rig_speed_2	Tăng tối đa tốc độ khoan
+elbow_wrap_disable_rig	Mở giàn khoan
+elbow_wrap_enable_rig	Đóng giàn khoan
+elbow_wrap_disable	Mở
+elbow_wrap_enable	Đóng
+elbow_wrap_disable_rig_ctrl	Ctrl+Nhấp để mở giàn khoan
+elbow_wrap_enable_rig_ctrl	Ctrl+Nhấp để đóng giàn khoan
+elbow_wrap_disable_ctrl	Ctrl+Nhấp để mở
+elbow_wrap_enable_ctrl	Ctrl+Nhấp để đóng
+upgrade_silo	Nâng cấp bồn chứa
+make_supersilo	Tạo siêu bồn chứa
+spillage	Tràn dầu!
+auction_estate_already_played	Đã khai thác
+auction_estate_too_expensive	Quá đắt
+auction_estate_wrong_province	Đất chưa mở bán
+auction_estate_open_for_bids	Đang nhận đấu giá
+start_money	Tiền khởi đầu
+earnings	Thu nhập
+spendings	Chi tiêu
+cash	Tiền
+debt	Nợ
+interest	Lãi
+bank_debt	Nợ ngân hàng
+profit	Lợi nhuận
+loss	Lỗ
+profits	Lợi nhuận
+spillage_fine	Tiền phạt tràn dầu
+land_lease_payback	Tiền hoàn thuê đất
+bonus_for_all_oil_depleted	Thưởng khi khai thác hết dầu
+bonus_for_all_gas_depleted	Thưởng khi khai thác hết khí đốt
+bonus_for_all_oil_sold	Thưởng khi bán hết dầu
+bonus_for_early_widthdrawal	Thưởng khi rút lui sớm
+bank	Ngân hàng
+factory	Nhà máy
+saloon	Quán rượu
+stable	Chuồng ngựa
+townhall	Tòa thị chính
+workshop	Xưởng cơ khí
+dig	Đào nào!
+complete	hoàn thành
+bidders	Người đấu giá
+bid	Đặt giá
+share	Cổ phần
+ranking_stocks	Cổ phiếu: @{share}%
+stockexchange_start	Bắt đầu
+stockexchange_buy	Mua
+stockexchange_stocks	Với @{share}% cổ phần
+skip_tutorial	Bỏ qua hướng dẫn
+skip_tutorial_and_return_to_town	Bỏ qua hướng dẫn và về thị trấn
+return_to_town	Về thị trấn
+stop_level	Dừng màn chơi
+stop_level_and_return_to_town	Dừng màn chơi và về thị trấn
+borrow_n	Vay @{amount}
+debt_interest_n_month	Nợ (lãi: @{percentage}% mỗi tháng)
+debt_interest_n_year	Nợ (lãi: @{percentage}% mỗi năm)
+remaining_land_lease_value	Giá trị hợp đồng thuê đất còn lại
+withdraw_land_lease	Rút tiền thuê đất
+can_withdraw_from_july	Có thể rút tiền thuê đất từ ngày 1 tháng 7 trở đi.
+credits_concept	Ý tưởng
+credits_producer	Nhà sản xuất
+credits_programming	Lập trình
+credits_game_design	Thiết kế game
+credits_graphics	Đồ họa
+credits_sound_effects	Hiệu ứng âm thanh
+credits_music	Âm nhạc
+credits_development	Phát triển
+credits_community	Cộng đồng
+credits_pr	Quan hệ công chúng
+credits_qa	Kiểm thử chất lượng
+credits_special_thanks	Xin gửi lời cảm ơn đặc biệt đến
+credits_published_by	Phát triển và phát hành bởi
+credits_made_with	Được tạo bằng
+credits_interns	Turmoil sẽ không thể thành hiện thực nếu thiếu sự giúp đỡ của những thực tập sinh tài năng:
+choose_your_character	Chọn nhân vật
+please_select_a_character	Vui lòng chọn nhân vật
+choose_game_type	Chọn kiểu chơi
+continue_campaign	Tiếp tục chiến dịch
+start_new_campaign	Bắt đầu chiến dịch mới
+start_the_campaign	Bắt đầu chiến dịch
+single_game	Một màn chơi
+starting_province	Khu vực khởi đầu
+province	Khu vực
+province_name_fertile	Vùng đất màu mỡ
+province_name_plains	Đồng bằng
+province_name_desert	Sa mạc
+province_name_snow	Tuyết phủ
+province_name_island	Đảo thưởng
+newcampaign_tip_province	Người mới nên bắt đầu ở Vùng đất màu mỡ.
+newcampaign_tip_mode	Người mới nên bắt đầu ở chế độ Bình thường.
+set_a_seed	Đặt số khởi tạo
+help_seed	Mọi yếu tố ngẫu nhiên trong game đều được quyết định bởi con số này, bao gồm cả diễn biến giá dầu. \n\nNếu nhập cùng một số nhiều lần, bạn sẽ luôn nhận được đúng cùng một màn chơi. Bạn có thể dùng cách này để chơi lại một màn. \n\nNếu nhiều máy tính cùng nhập một số, tất cả sẽ nhận được cùng một màn chơi. Hãy dùng cách này để thi đấu với bạn bè.
+help_auction	Lần lượt, mỗi năm bạn sẽ chọn lô đất được khai thác tiếp theo. Đến lượt mình, hãy nhấp vào một lô để đấu giá. Bạn có thể trả giá cao hơn người khác bằng cách nhấp vào lô của họ.\n\nThấy những con số trên các lô đã khai thác chứ? Chúng cho biết lượng dầu có trong lô đó.\n\nSố càng cao thì các lô chưa khai thác bên cạnh càng có khả năng chứa nhiều dầu. Hãy dựa vào đó để chọn lô muốn đấu giá!
+help_stockexchange	Cổ phần của thị trấn được bán đấu giá theo kiểu “đấu giá Hà Lan”. Giá khởi điểm cao rồi giảm dần; ai nhấn “Mua” trước sẽ lập tức giành được số cổ phần đó. \n\nBạn cần cân nhắc rủi ro: mua quá sớm thì phải trả giá cao, nhưng đợi quá lâu thì người khác sẽ hốt mất.\n\nCuối cùng, người sở hữu từ 50% cổ phiếu trở lên sẽ thắng cuộc và trở thành thị trưởng mới.
+help_antialias	Khử răng cưa giúp hình ảnh sắc nét hơn, nhưng có thể gây giật lag trên máy yếu.
+date_1_short	Thg 1 @{daynumber}
+date_2_short	Thg 2 @{daynumber}
+date_3_short	Thg 3 @{daynumber}
+date_4_short	Thg 4 @{daynumber}
+date_5_short	Thg 5 @{daynumber}
+date_6_short	Thg 6 @{daynumber}
+date_7_short	Thg 7 @{daynumber}
+date_8_short	Thg 8 @{daynumber}
+date_9_short	Thg 9 @{daynumber}
+date_10_short	Thg 10 @{daynumber}
+date_11_short	Thg 11 @{daynumber}
+date_12_short	Thg 12 @{daynumber}
+guy_name_short_daisy	Daisy
+guy_name_short_ricardo	Ricardo
+guy_name_short_blanche	Blanche
+guy_name_short_joshua	Joshua
+guy_name_short_henry	Henry
+guy_name_short_jimbob	Jim Bob
+guy_name_short_larry	Larry
+guy_name_short_lisa	Lisa
+guy_name_short_mayor	Thị trưởng
+guy_name_short_william	William
+guy_name_short_edward	Edward
+guy_name_short_fred	Fred
+guy_name_short_raynor	Raynor
+guy_name_short_daphne	Daphne
+guy_name_short_jill	Jill
+guy_name_short_kyle	Kyle
+guy_name_short_onno	Onno
+guy_name_short_barney	Barney
+guy_name_short_anthony	Anthony
+hi_blanche_1	Chào các anh em!
+hi_blanche_2	Dầu làm thế giới quay vòng, ví tiền tôi cũng đầy ắp!
+hi_daisy_1	Chào nhé!
+hi_daisy_2	Vàng đen sẽ giúp tôi giàu nứt đố đổ vách!
+hi_joshua_1	Chúc mọi người một ngày tốt lành!
+hi_joshua_2	Ta đây là tay súng cừ khôi nhất!
+hi_ricardo_1	Mọi người sao rồi!
+hi_ricardo_2	Làm giàu, đừng gây chiến.
+hi_henry_1	Xin chào!
+hi_henry_2	Rất vui được có mặt ở đây!
+hi_jimbob_1	Chào cô cậu nhé.
+hi_jimbob_2	Dầu tốt cho mọi thứ, kể cả tóc tôi.
+hi_larry_1	Chào bạn nhé, cộng sự.
+hi_larry_2	Cậu thật sự nghĩ mình thắng nổi tôi à?
+hi_lisa_1	Có chuyện gì thế?
+hi_lisa_2	Bắt tay vào việc thôi!
+got_land_blanche_1	Mảnh đất này sẽ thuộc về tôi!
+got_land_blanche_2	Tóm được rồi nhé!
+got_land_daisy_1	Thử thắng tôi xem!
+got_land_daisy_2	Ồ phải rồi!
+got_land_joshua_1	Hẹn đến năm sau!
+got_land_joshua_2	Dầu nằm ở đây này.
+got_land_ricardo_1	Mảnh đất tuyệt vời...
+got_land_ricardo_2	Tôi cảm nhận được... nơi này có vàng.
+got_land_henry_1	Xin thứ lỗi.
+got_land_henry_2	Chúc mọi người may mắn!
+got_land_jimbob_1	Tránh ra nào!
+got_land_jimbob_2	Món hời quá!
+got_land_larry_1	Tôi lấy mảnh này.
+got_land_larry_2	Tiền chắc như bắp!
+got_land_lisa_1	Tôi thích mảnh này.
+got_land_lisa_2	Đến lúc khoan rồi!
+got_shares_blanche	Tất cả là của ta!
+got_shares_daisy	Chà chà!
+got_shares_joshua	Yippee ki-yay!
+got_shares_ricardo	Nhanh hơn anh rồi nhé!
+got_shares_henry	Tốt quá!
+got_shares_jimbob	Dễ như ăn kẹo.
+got_shares_larry	Ôi tuyệt quá cưng ơi!
+got_shares_lisa	Woohooo!
+got_no_shares_blanche	Đắt quá trời!
+got_no_shares_daisy	Thôi kệ vậy.
+got_no_shares_joshua	Lần sau tôi sẽ mua vài phần.
+got_no_shares_ricardo	Sao mình không nhấn sớm hơn nhỉ?
+got_no_shares_henry	Thật khó chịu làm sao.
+got_no_shares_jimbob	Khỉ thật!
+got_no_shares_larry	Đúng là trò hề!
+got_no_shares_lisa	Tôi vẫn sống khỏe.
+prelude_daisy	Rất vui được làm quen! Tôi kiếm sống khá tốt nhờ kinh doanh bất động sản, nhưng giờ là lúc đổi hướng làm ăn. Tôi sẽ xuống lòng đất! Tôi không thích chần chừ, bắt tay vào việc thôi!
+prelude_ricardo	Chào buổi sáng! Tôi đã làm thuyền trưởng rong ruổi khắp thế giới suốt nhiều năm, vậy mà đến bơi còn chẳng biết. Tôi không muốn lo chết đuối nữa, trừ phi chìm trong tiền!
+prelude_blanche	Chào cô! Nghề luật sư nghe có vẻ thú vị chứ? Thật ra cũng hơi chán, tôi chẳng kham nổi đâu. Tôi đang mắc chứng sốt dầu nghiêm trọng, chỉ có tìm ra dầu mới chữa được!
+prelude_joshua	Khỏe chứ, bạn hiền! Gã này chăn bò đã lâu, đủ hiểu những đêm trên thảo nguyên lạnh lẽo và cô quạnh thế nào. Mong kiếm tiền nhờ dầu cũng dễ như quăng dây thòng lọng.
+prelude_jimbob	Mọi người khỏe cả chứ? Trước đây tôi bán dầu rắn, nhưng chẳng mấy chốc nhận ra dầu thật lời hơn nhiều. Mà cũng đỡ bị người ta đấm sưng mắt.
+prelude_larry	Chào nhé! Tôi lăn lộn trong nghề dầu mỏ đã lâu và nhờ thế giàu nứt đố đổ vách. Tôi thích hút xì gà rồi nhai luôn cả điếu, châm thuốc bằng tờ 100 đô.
+prelude_lisa	Chào nhé! Trông tôi có vẻ trẻ, nhưng đâu phải tay mơ. Từ năm lên ba tôi đã theo cha đi khắp nơi, ông ấy dạy tôi mọi điều về dầu mỏ.
+prelude_henry	Rất vui được gặp cô! Trước đây tôi đào than ở Anh, nhưng đưa dầu lên mặt đất dễ hơn nhiều. Thời tiết ở đây cũng dễ chịu hơn hẳn.
+specialpower	Năng lực đặc biệt:
+specialpower_jimbob	Anh họ của Jim Bob luôn đi trước Jim Bob và chỉ ra một mạch dầu ngay từ đầu mỗi màn.
+specialpower_larry	Larry thích vung tiền nên bắt đầu mỗi màn với 2.500 đô thay vì 2.000.
+specialpower_lisa	Barney chẳng bao giờ có cơ hội với Lisa, nhưng cô giữ kín chuyện đó. Nhờ vậy, cô không bao giờ phải nộp phạt vì tràn dầu!
+specialpower_henry	Henry có mối gắn bó đặc biệt với chuột chũi. Bạn không cần tìm kim cương nữa. Nếu trong màn có kim cương, chuột chũi của Henry đã đào lộ nó rồi!
+specialpower_henry_dlc	Sao phải tìm cổ vật khi đã có người lo giúp? Henry quen một chú chuột chũi tháo vát, sẽ đào cổ vật lên cho bạn.
+narrative_iab_bank	Chào buổi chiều! Ngân hàng của tôi sắp xây xong rồi. Ghé thăm tôi sớm nhé, tôi lo được mọi nhu cầu tài chính của cô.
+narrative_iab_factory	Nhà máy xinh xắn này sắp mở cửa, mang công nghệ tiên tiến đến cho mọi cư dân trong thị trấn.
+narrative_iab_saloon	Làng nào mà chẳng cần quán rượu. Chẳng bao lâu nữa, đây sẽ là nơi mọi người tụ tập trò chuyện.
+narrative_iab_stable	Thị trưởng nhờ tôi chăm sóc đàn ngựa quanh đây. Vì thế, tôi sắp mở một chuồng ngựa hoàn toàn mới. Nhớ ghé lại sau nhé!
+narrative_iab_townhall	Tôi đang lập một thị trấn mới ở đây, và nơi này sẽ là tòa thị chính. Hy vọng mai sau thị trấn sẽ thu hút thêm nhiều nhà kinh doanh.
+narrative_iab_workshop	Gần đây tôi có trò chuyện với thị trưởng, ông ấy rất thích vài phát minh của tôi! Thế nên tôi sẽ sớm mang chúng đến cho cô tại xưởng cơ khí của mình.
+narrative_new_townhall	Chào nhà tài phiệt dầu mỏ tương lai!\nChào mừng đến với thị trấn xinh đẹp sắp thành hình của tôi.\nNgành dầu mỏ ở đây sẽ bùng nổ!
+narrative_new_townhall_repeat	Bắt tay vào việc thôi!\nNhấp vào xe ngựa, tôi sẽ chỉ cô những điều cơ bản về khoan dầu.
+narrative_new_townhall_onclick	Nhấp vào xe ngựa bên phải để bắt đầu.
+narrative_mayor_afterlevel1	Làm tốt lắm! Giờ mới đến lúc làm việc thật sự. Đến tòa thị chính gặp các đối thủ rồi chọn một mảnh đất cho chuyến làm ăn tiếp theo nhé.
+narrative_mayor_afterlevel1_expert	Ồ, lại là cô à! Cô nghĩ mình đủ sức đánh bại các cao thủ không? Đến tòa thị chính xem cô sẽ phải đối đầu với ai nào!
+narrative_endgame_round1_loser_human	Chưa có người thắng cuộc! Vậy nên cổ đông có ít cổ phần nhất (và ít tiền nhất nếu hòa) sẽ phải ra đi. Tiếc là người đó lại là cô, @{tenant}. Vậy là trò chơi của cô kết thúc. Tạm biệt nhé!
+narrative_endgame_round1_loser_rival	Chưa có người thắng cuộc! Vậy nên cổ đông có ít cổ phần nhất (và ít tiền nhất nếu hòa) sẽ phải ra đi. Thế là @{tenant} phải thu dọn đồ đạc rời khỏi đây, còn chúng ta sẽ đem đấu giá @{share}% cổ phần của họ.
+narrative_endgame_round2_loser_human	Vẫn chưa có người thắng cuộc! Vậy nên chúng ta phải chia tay cổ đông có ít cổ phần nhất (và ít tiền nhất nếu hòa). Tiếc là người đó lại là cô, @{tenant}. Vậy là trò chơi của cô kết thúc. Tạm biệt nhé!
+narrative_endgame_round2_loser_rival	Vẫn chưa có người thắng cuộc! Vậy nên chúng ta phải chia tay cổ đông có ít cổ phần nhất (và ít tiền nhất nếu hòa). Tạm biệt, @{tenant}! Chúng ta sẽ đấu giá @{share}% cổ phần của họ.
+narrative_endgame_winner_human	Tuyệt lắm, cô đã nắm được hơn một nửa cổ phần của thị trấn! Cô đã thắng chiến dịch và sẽ trở thành thị trưởng mới. Tôi có món quà đặc biệt để thưởng cho cô. Gặp tôi ở tòa thị chính nhé!
+narrative_endgame_winner_human_tie	Suýt soát thật! Số cổ phiếu ngang nhau, nhưng cô kiếm được nhiều tiền hơn nên người thắng cuộc đã rõ.
+narrative_endgame_winner_rival	@{tenant} nắm @{share}% cổ phần của thị trấn! Vậy là trò chơi của cô kết thúc.
+narrative_endgame_winner_rival_tie	Suýt soát thật! Số cổ phiếu ngang nhau, nhưng @{tenant} kiếm được nhiều tiền hơn nên người thắng cuộc đã rõ.
+narrative_endgame_goto_stockexchange	Gặp tôi tại buổi đấu giá cổ phần để quyết định ai sẽ sở hữu @{share}% cổ phần còn lại nhé!
+narrative_preendgame_won_player	Làm tốt lắm! Cô đã nắm đa số cổ phần và sẽ trở thành thị trưởng mới! Nhưng trước khi mang bánh ra ăn mừng, ta hãy khai thác nốt phần đất còn lại để kiếm thêm chút tiền!
+narrative_preendgame_won_rival	Tiếc thật! Một đối thủ đã nắm đa số cổ phần và sẽ trở thành thị trưởng mới. Nhưng trước khi bàn giao công việc, ta hãy khai thác nốt phần đất còn lại đã.
+introduce_area2start_mayor_area2	Cơn khát dầu đưa chúng ta đến sa mạc! Ở đây, cô có thể bắt gặp đá và kim cương dưới lòng đất. Bắt đầu đấu giá thôi!
+introduce_area3start_mayor_area3	Chúng ta lại chuyển đi! Lần này là đến đồng bằng, nơi có khí đốt sinh lời cao nhưng khó khai thác. Bắt đầu đấu giá nào!
+introduce_area3start_mayor_area3_gastut1	Từ giờ, cô có thể tìm thấy các túi khí đốt dưới lòng đất. Bán khí đốt cho các công ty sẽ tạm thời đẩy giá dầu của họ tăng vọt!
+introduce_area3start_mayor_area3_gastut2	Nhưng khí đốt chẳng đáng là bao nếu để nó thoát qua giàn khoan. Nhớ khóa van để điều hướng dòng khí nhé!
+introduce_area3start_mayor_area3_gastut3	Trước khi bán khí đốt cho công ty, hãy ghé chỗ Fred mua nâng cấp Đường dẫn Trái hoặc Đường dẫn Phải!
+introduce_area4start_mayor_area4	Mùa đông sắp đến! Chúng ta chuyển tới vùng tuyết. Ở đó túi khí đốt nhỏ hơn, nhưng có cách làm chúng lớn hơn đấy! Đấu giá thôi!
+introduce_area2start_edward_diamond	Nếu thấy kim cương, cô cần chuột chũi đưa nó lên mặt đất. Tôi có thể dạy chúng kỹ năng quý giá ấy.
+introduce_area2start_fred_rock	Ngại đi vòng qua đá à? Vậy thì khoan xuyên thẳng qua bằng chiếc máy khoan đặc biệt tôi đang bán ở Nhà máy!
+introduce_area3start_fred_gas	Mua máy móc mới của tôi để tận dụng khí đốt nhé!
+introduce_area3start_edward_gas	Cô muốn biết khí đốt ở đâu à? Tôi sẽ huấn luyện chuột chũi đánh hơi ra chúng!
+introduce_area4start_fred_thermal	Nhà máy của tôi có thiết bị mới giúp tăng kích thước các túi khí đốt.
+introduce_area5start_mayor_done	Vậy là xong rồi, mọi người! Hết đất cho tôi rồi. Giờ xem ai sẽ trở thành thị trưởng mới nào!
+introduce_area1half_mayor_mayorstips	Cô thấy hoạt động khai thác dầu của mình vẫn còn chỗ cải thiện chứ? Vào mục Mẹo của Thị trưởng, tôi sẽ giúp cô.
+introduce_area2half_mayor_stocks	Tôi có thông báo! Chẳng bao lâu nữa tôi sẽ nghỉ chức thị trưởng. Người kế nhiệm sẽ là người sở hữu nhiều cổ phần thị trấn nhất; tôi sẽ bán dần cổ phần tại sàn đấu giá mới!
+introduce_area3half_fred_supersilo	Tôi nghĩ cô đang cần thêm sức chứa để trữ dầu. Đoán xem nào, tôi vừa phát minh ra thứ này!
+introduce_area4half_mayor_wincondition	Cuộc đua giành đa số cổ phiếu đang ngày càng gay cấn! Nhớ nhé, người đầu tiên đạt 50% sẽ trở thành thị trưởng mới!
+introduce_endgame_william_totalstats_normal	Trước khi thử sức ở chế độ chuyên gia, hãy ghé ngân hàng của tôi lần cuối để xem thống kê tổng thể chiến dịch nhé!
+introduce_endgame_william_totalstats_expert	Tuyệt vời! Ghé thăm tôi lần cuối để xem thống kê chiến dịch ở chế độ chuyên gia nhé!
+introduce_endgame_mayor_earlywin	Làm tốt lắm! Cô đã nắm đa số cổ phần và sẽ trở thành thị trưởng mới! Nhưng trước khi mang bánh ra ăn mừng, ta hãy khai thác nốt phần đất còn lại để kiếm thêm chút tiền!
+introduce_endgame_mayor_expertunlock	Chúc mừng, cô đã thắng trò chơi! Giờ cô có thể chơi Turmoil ở chế độ chuyên gia, nơi các nhân vật có năng lực đặc biệt và cuộc cạnh tranh khốc liệt hơn.
+introduce_endgame_mayor_expertwin	Hoan hô, cô làm được rồi! Giờ cô đã là người chơi cấp chuyên gia. Xin chúc mừng và cảm ơn cô đã chơi Turmoil!
+narrative_new_bank	Chào cô! Nhân dịp khai trương ngân hàng mới toanh, tôi đã mở sẵn một tài khoản cho mỗi người.
+narrative_new_workshop	Rất vui được gặp cô! Tôi là Edward, một tay sửa chữa khá khéo. Tôi thích thử nghiệm những thứ giúp cô tìm dầu. Nhớ xem qua các phát minh của tôi nhé!
+narrative_new_factory	Chào cô! Tôi là Fred Metal. Muốn hoạt động khai thác dầu hiệu quả hơn chứ? Ghé Nhà máy để nâng cấp thiết bị nhé!
+narrative_new_stable	Xin chào! Tôi là Raynor, người huấn luyện ngựa. Tôi chăm sóc đàn ngựa để chúng khỏe mạnh và sẵn sàng làm việc. Ghé chuồng ngựa nhé, biết đâu ta giúp được nhau.
+narrative_new_saloon	Chào mừng đến quán rượu của tôi! Cứ tự nhiên thoải mái, làm quen với mọi người đi. Biết đâu họ có đề nghị thú vị cho cô.
+narritive_finances_cant_loan	Năm nay vay thế là đủ rồi. Thử kiếm lại một khoản trước đã nhé!
+narrative_finances	Đang cạn tiền à? Tôi nghĩ ta có thể giúp nhau với mức giá phải chăng! Thấy sao nào?
+narrative_extratime	Cô cần thêm thời gian để bán hết dầu à? Chỉ cần một viên kim cương là cô có thể kéo dài thêm chút nữa.
+narrative_welcome_townhall_distribution	Sẵn sàng nhận mảnh đất của riêng mình chưa? Cùng xem bản đồ nào!
+narrative_welcome_townhall_auction	Tập hợp tất cả người thuê đất tại buổi đấu giá nào.
+narrative_welcome_townhall_plan	Tất cả đất đai đã được khai thác! Đúng là một hành trình dài! Cùng nhìn bản đồ lần cuối và ôn lại chuyến phiêu lưu nhé.
+narrative_welcome_townhall_stockexchange	Tôi đang bán cổ phần của thị trấn. Đến buổi đấu giá xem ai sẽ tiến gần hơn tới chiếc ghế thị trưởng mới nào!
+narrative_welcome_townhall_gift	Tôi có món quà đặc biệt cho cô. Đến xem nhé!
+narrative_welcome_townhall_mayorstips	Xem Mẹo của Thị trưởng để nhận những lời khuyên hữu ích! Miễn phí!
+narrative_welcome_townhall_overview	Tôi đã tổng hợp những hoạt động nổi bật của mọi người. Xem tại đây nhé!
+narrative_welcome_bank	Chào mừng đến ngân hàng của tôi! Ta có thể bàn chuyện tiền nong ở đây.
+narrative_welcome_factory	Cô muốn tôi cải tiến công nghệ nào cho hoạt động khai thác dầu?
+narrative_welcome_saloon	Cô muốn trò chuyện với ai nào?
+narrative_welcome_stable	Muốn đàn ngựa làm việc tốt hơn à? Cô tìm đúng chỗ rồi đấy!
+narrative_welcome_townhall	Ồ, đúng rồi, tôi đang chờ cô. Tôi có thể giúp gì?
+narrative_welcome_workshop	Mua vài món của tôi đi, cô sẽ không hối hận đâu!
+narrative_welcome_playwagon_yes	Đi lấy dầu thôi! Chúng ta mang theo @{amount} để trang trải chi phí khởi đầu. Sẵn sàng chưa?
+narrative_welcome_playwagon_nomoney	Cô cần mang theo @{amount} để trang trải chi phí khởi đầu. Tôi chắc William sẵn lòng cho cô vay thêm ít tiền.
+narrative_welcome_playwagon_notaucted	Cô muốn đi đâu? Trước tiên, cô phải nhận một mảnh đất ở tòa thị chính.
+narrative_welcome_playwagon_free	Lên xe đi, tôi sẽ đưa cô đến khu khai thác dầu. Sẵn sàng chưa?
+narrative_welcome_playwagon_notexchanged	Thị trưởng vẫn còn cổ phần thị trấn muốn bán. Trước tiên cô nên gặp ông ấy ở buổi đấu giá cổ phần.
+narrative_welcome_bank_winner	Tôi xin ngả mũ chào cô với thành tích khai thác dầu 24 cara!
+narrative_welcome_factory_winner	Thành tích của cô còn ấn tượng hơn cả bắp tay tôi!
+narrative_welcome_playwagon_winner	Sẵn sàng cho thử thách cuối cùng chưa?
+narrative_welcome_saloon_winner	Hoan hô, đến giờ tiệc tùng rồi! Tôi tin cô sẽ đãi mỗi người một chầu!
+narrative_welcome_stable_winner	Làm tốt lắm, cô làm việc chăm như ngựa vậy! Cô xứng đáng được tặng móng ngựa đấy!
+narrative_welcome_townhall_winner	Làm tốt lắm! Tôi tin cô sẽ làm thị trưởng giỏi gần bằng tôi!
+narrative_welcome_workshop_winner	Tôi và mấy chú chuột chũi mừng cho cô lắm!
+narrative_welcome_bank_afterisland	Cứ đà này, tôi e két sắt của mình chẳng chứa xuể tiền của cô!
+narrative_welcome_factory_afterisland	Cô giàu quá làm tôi gãi đầu… à, gãi trán.
+narrative_welcome_playwagon_afterisland	Tôi sẽ nhớ những chuyến đi cùng cô!
+narrative_welcome_saloon_afterisland	Chà, với ngần ấy tiền, cô nên đãi mọi người năm chầu!
+narrative_welcome_stable_afterisland	Trời đất ơi, số tiền đó mua được cả đàn ngựa con đấy!
+narrative_welcome_townhall_afterisland	Thế, đó có phải là một bất ngờ thú vị không nào?
+narrative_welcome_workshop_afterisland	Mấy chú chuột chũi muốn cô biết rằng cô là sinh vật trên mặt đất chúng yêu quý nhất.
+narrative_welcome_bank_loser	Cách hay nhất để nguôi ngoai khi thua cuộc là đi nghỉ mát. Cô có muốn vay ít tiền không?
+narrative_welcome_factory_loser	Khác biệt giữa thắng và thua là không bỏ cuộc!
+narrative_welcome_playwagon_loser	Cô có thể thua trò chơi, nhưng đã có thêm một người bạn!
+narrative_welcome_saloon_loser	Đừng hậm hực, đây, tôi mời cô ly nước chanh.
+narrative_welcome_stable_loser	Tiếc là cô không thắng, nhưng ai bảo cứ mải rong chơi.
+narrative_welcome_townhall_loser	Đừng lo vì thua cuộc. Đâu phải ai cũng thành công được như tôi!
+narrative_welcome_workshop_loser	Mấy chú chuột chũi bảo cô nên đào sâu hơn. Ý chúng là nói theo nghĩa bóng đấy.
+narrative_bank_excerpt	Tôi đã chuẩn bị số liệu của năm ngoái để cô xem rồi.
+narrative_bank_totalexcerpt	Muốn biết mình làm ăn ra sao không? Thống kê của cả chiến dịch ở đây này.
+narrative_bank_loan	Đang thiếu tiền à? Tôi có thể cho cô vay với lãi suất @{percentage}% mỗi năm.
+narrative_bank_diamonds	Kim cương của cô đáng giá @{amount} mỗi viên. Bán cho tôi một viên nhé?
+narrative_distribution_mayor_tenants	Chào mừng mọi người! \nTrước tiên, hãy cùng giới thiệu bản thân nào.
+narrative_distribution_mayor_estates	Để tôi chia cho mỗi người một mảnh đất riêng. Mảnh đầu tiên miễn phí nhé!
+narrative_distribution_mayor_done	Bắt đầu khoan thôi, trước khi tôi đổi ý. Chúc may mắn!
+narrative_auction_intro	Chào mừng đến buổi đấu giá! Sẵn sàng bắt đầu ra giá chưa?
+narrative_auction_bidding	Chọn một lô đất! Con số trên những lô đã khai thác cho biết lượng dầu tìm thấy ở đó.
+narrative_auction_done	Xong rồi! Ra ngoài thôi.
+narrative_auction_nomoney	Giá khởi điểm là @{amount}. Hãy đến ngân hàng vay ít tiền mặt.
+narrative_plan_mayor	Đến đây là hết rồi, mọi người! Toàn bộ đất đai đã được khai thác.
+narrative_gift_mayor_intro	Thấy hòn đảo đằng kia không? Đảo đó là của anh để khai thác đấy!
+narrative_stockexchange_start	Nhấn nút bắt đầu để mở phiên đấu giá.
+narrative_stockexchange_buy	Ai nhấn nút mua trước sẽ sở hữu @{share}% cổ phần của thị trấn!
+narrative_stockexchange_end	@{tenant} giành được số cổ phần! Về thị trấn thôi.
+prospect_notice	Nghiên cứu của tôi cho thấy lô đất có cái đầu xinh đẹp của tôi trên bản đồ có kha khá dầu đấy.
+offer_saloon_left	Chán giá thấp rồi à? Đưa tôi ít tiền, năm sau giá ở Left Inc. sẽ không bao giờ xuống dưới $@{oilprice}.
+offer_saloon_right	Giá ở Right Inc. còn có thể phải chăng hơn nữa. Quyên góp chút ít cho riêng tôi, giá bên tôi sẽ luôn cao hơn $@{oilprice} trong năm tới.
+offer_saloon_interest	Lãi suất thấp hơn nghe có hấp dẫn không? Trả tôi ít tiền, tôi sẽ giảm lãi suất năm tới @{percentage}%.
+offer_saloon_spillage_discount	Tôi có thể giảm @{percentage}% tiền phạt tràn dầu nặng tay trong một năm. Đưa tôi ít tiền thôi, rồi đừng kể với ai nhé?
+offer_saloon_spillage_free	Đưa tôi ít tiền, năm tới nếu anh làm tràn dầu thì tôi sẽ nhắm mắt làm ngơ, bỏ qua tiền phạt. Được chứ?
+offer_saloon_prospect	Đang tìm mảnh đất nhiều dầu à? Đưa tôi một viên kim cương sáng bóng, tôi sẽ chỉ nó trên bản đồ.
+tut_level1start	Chào mừng đến với lần khai thác dầu đầu tiên của anh! Cứ làm theo hướng dẫn của tôi, dầu sẽ chảy ngay thôi!
+tut_hud_dowser	Trước khi khoan dầu, anh cần biết nên khoan ở đâu. Thuê một thợ dò mạch dầu để tìm giúp.
+tut_dowser	Đặt thợ dò mạch dầu ở đây để bắt đầu tìm kiếm.
+tut_dowser_time	Giỏi lắm! Giờ cho anh ta chút thời gian tìm dầu nhé. Tùng dinh dinh...
+tut_hud_rig	Tìm thấy dầu rồi! Đến lúc bắt đầu khoan. Chọn giàn khoan.
+tut_rig	Dầu luôn nằm đâu đó bên dưới vị trí thợ dò mạch dầu, vậy nên đặt giàn khoan ngay đây.
+tut_pipe	Kéo xuống từ điểm này rồi thả ở điểm kia để nối tới mạch dầu!
+tut_hud_wagon	Anh tìm thấy dầu rồi!\nNhưng nên đưa dầu đi đâu? Tất nhiên là tới Left Inc.! Chọn biểu tượng xe ngựa chở dầu.
+tut_wagon	Đặt xe ngựa ở đây. Nó sẽ tự động gom dầu rồi chở đến công ty tôi. Ting ting!
+tut_level1finish	Màn hướng dẫn này kết thúc khi anh kiếm lại được @{amount} tiền!
+tut_level1win	Làm tốt lắm! Về thị trấn thôi.
+tut_level2start	Được rồi, anh biết phải làm gì rồi. Thuê thợ dò mạch dầu để tìm dầu, rồi dựng giàn khoan khoan thẳng xuống đó.
+tut_hud_silo	Bán dầu với giá Left Inc. đang đưa ra lúc này chẳng khôn ngoan đâu. Tốt hơn hết hãy trữ dầu trước. Chọn biểu tượng bồn chứa.
+tut_silo	Xây bồn chứa ở đây. Xe ngựa nào chưa được giao bán dầu cho công ty sẽ tự động đổ đầy bồn.
+tut_oilprice	Giá dầu luôn biến động mạnh. Hãy theo dõi sát sao!
+tut_companybutton_more	Nếu thấy giá dầu vừa ý, dùng mũi tên này để điều xe ngựa tới chỗ tôi. Chúng sẽ gom dầu rồi đổi thành tiền ở Left Inc.!
+tut_companybutton_less	Nếu giá dầu xuống quá thấp, dùng mũi tên này để ngừng bán. Xe ngựa sẽ lại dỡ dầu vào bồn chứa.
+tut_timelimit	Mỗi màn đều có giới hạn thời gian. Màn này kết thúc vào ngày 31 tháng 3.
+tut_year_half	Từ giờ, các màn sẽ kéo dài từ ngày 1 tháng 1 đến ngày 30 tháng 6.
+tut_year_full	Từ giờ, các màn sẽ kéo dài từ ngày 1 tháng 1 đến ngày 31 tháng 12.
+tut_fastforward	Ước gì đôi lúc mọi thứ diễn ra nhanh hơn chút nhỉ? Nhấn giữ nút tua nhanh!
+tut_company_right	Đang tìm chỗ khác để bán dầu à? Đến chỗ tôi đi. Giá bên tôi lúc nào cũng phải chăng!
+tut_loan	Nếu thiếu tiền, anh có thể vay với lãi suất rất hợp lý. Nhấp vào số tiền mặt để mở cửa sổ tài chính.
+tut_withdraw	Nghĩ rằng dưới đất chẳng còn dầu nữa à? Nhấp vào lịch rồi chấm dứt hợp đồng thuê đất. Kết thúc màn trước ngày 1 tháng 12 sẽ được thưởng!
+tut_rock	Anh cần nâng cấp giàn khoan để khoan xuyên đá.
+tut_diamond	Anh vừa gặp một viên kim cương! Cần chuột chũi máy đã nâng cấp mới đào được nó.
+tut_extratime	Anh vừa nhặt được kim cương! Nếu cần thêm thời gian, dùng nút này để chơi lâu hơn một chút, đổi lại bằng một viên kim cương.
+tut_gas	Ngoài dầu, những vùng đất này còn có mỏ khí đốt. Nếu khoan trúng, khí sẽ phụt ra với áp suất cao và kéo theo cả dầu! Hãy hành động thận trọng.
+tut_rig_rocks_old	Giờ anh có thể nâng cấp giàn khoan để khoan xuyên đá.
+tut_branch_2	Giờ anh có thể nối ba đường ống vào mỗi khớp nối.
+tut_branch_3	Giờ anh có thể nối năm đường ống vào mỗi khớp nối.
+tut_rig_speed_2_old	Giờ anh có thể tăng tốc độ khoan!
+tut_rig_speed_3	Giờ anh có thể khoan nhanh như chớp!
+tut_rig_timer_2	Nhờ nâng cấp Bộ hẹn giờ, giàn khoan sẽ mất nhiều thời gian hơn mới tràn dầu.
+tut_rig_timer_3	Giàn khoan của anh giờ sẽ mất lâu hơn nữa mới tràn dầu.
+tut_elbow_wrap	Nhấp vào các khớp nối giữa đường ống để đóng, mở dòng dầu và khí.
+tut_elbow_left	Dùng đường ống dẫn khí tới Left Inc., Kyle sẽ tăng giá dầu để bù cho anh!
+tut_elbow_right	Dùng đường ống dẫn khí tới Right Inc., Onno sẽ khiến giá dầu còn phải chăng hơn bao giờ hết!
+tut_elbow_thermal	Nếu tìm thấy khí đốt, hãy quây kín nó bằng đường ống. Sau đó kích hoạt mọi khớp nối trong vòng kín để bắt đầu quá trình nhiệt địa tầng. Khí sẽ giãn nở.
+tut_elbow_thermal_2	Giờ khí đốt sẽ giãn nở nhanh hơn trong quá trình nhiệt địa tầng.
+tut_elbow_thermal_3	Giờ khí đốt sẽ giãn nở nhanh hơn nữa trong quá trình nhiệt địa tầng.
+tut_pipe_2	Chỉ cần nhấp vào đường ống để nâng cấp sức chứa!
+tut_pipe_3	Giờ anh có thể nâng cấp đường ống hai lần.
+tut_silo_2	Nhấp nút phía trên bồn chứa để nâng cấp sức chứa với một khoản phí nhỏ.
+tut_silo_3	Giờ anh có thể nâng cấp bồn chứa hai lần.
+tut_wagon_2_old	Dùng nút gần góc phải để nâng cấp tất cả xe ngựa.
+tut_wagon_3_old	Giờ anh có thể nâng cấp xe ngựa hai lần.
+tut_dowser_depth_2	Giờ thợ dò mạch dầu có thể tìm những mạch dầu sâu hơn.
+tut_dowser_depth_3	Giờ thợ dò mạch dầu có thể tìm mạch dầu ở mọi độ sâu.
+tut_dowser_speed_2	Giờ thợ dò mạch dầu sẽ di chuyển nhanh hơn.
+tut_dowser_speed_3	Giờ thợ dò mạch dầu sẽ nhanh như chớp.
+tut_scanner_size_2	Giờ anh có thể quét những vùng lớn hơn.
+tut_scanner_size_3	Giờ không còn giới hạn kích thước vùng quét nữa!
+tut_hud_mole	Thử chuột chũi máy mới nào! Nhấp vào biểu tượng chuột chũi.
+tut_mole	Nhấp vào một điểm bất kỳ dưới lòng đất. Chuột chũi sẽ đào lộ điểm đó, rồi đào quanh để tìm thêm năm điểm ngẫu nhiên. Một điều thú vị: chuột chũi không mù, chỉ là rất bướng bỉnh thôi!
+tut_hud_scanner	Thử máy quét mới nào! Nhấp vào biểu tượng máy quét.
+tut_scanner	Di chuột đến vị trí dưới lòng đất. Chờ đến khi vùng quét có kích thước vừa ý, rồi nhấp để khám phá khu vực đó.
+tut_mole_diamond	Giờ chuột chũi có thể đào kim cương! Nếu tìm thấy kim cương, hãy đặt chuột chũi ngay lên đó.
+tut_wagon_herd_2	Giờ anh có thể nuôi tối đa 25 xe ngựa.
+tut_wagon_herd_3	Giờ anh có thể nuôi tối đa 40 xe ngựa.
+tut_mole_gas	Khi ngửi thấy khí đốt ở gần, chuột chũi sẽ đào lộ nó cho anh.
+tut_mole_speed_2	Chuột chũi sẽ đào nhanh hơn.
+tut_mole_speed_3	Chuột chũi sẽ đào nhanh hơn và phát hiện các ô nhanh hơn.
+tut_mole_cells_2	Giờ chuột chũi sẽ phát hiện 9 ô thay vì 6.
+tut_mole_cells_3	Giờ chuột chũi sẽ phát hiện 12 ô thay vì 9.
+tut_supersilo	Nhấn nút ở giữa để gộp hai bồn chứa này thành siêu bồn chứa!
+tut_spillage	Dầu đang tràn kìa! Mau khắc phục bằng cách mua thêm xe ngựa hoặc đóng giàn khoan.
+invention_name_mole	Chuột chũi máy
+invention_name_mole_diamond	Kim cương
+invention_name_mole_path	Đường đào
+invention_name_scanner	Máy quét địa chất
+invention_name_scanner_size_2	Kích thước 2
+invention_name_scanner_size_3	Kích thước 3
+invention_name_dowser_depth_2	Độ sâu 2
+invention_name_dowser_depth_3	Độ sâu 3
+invention_name_dowser_speed_2	Tốc độ 2
+invention_name_dowser_speed_3	Tốc độ 3
+invention_name_rig_rocks	Khoan
+invention_name_branch_2	Phân nhánh 2
+invention_name_branch_3	Phân nhánh 3
+invention_name_rig_speed_2	Tốc độ 2
+invention_name_rig_speed_3	Tốc độ 3
+invention_name_elbow_wrap	Van khóa ống
+invention_name_elbow_thermal	Nhiệt địa tầng
+invention_name_elbow_thermal_2	Nhiệt địa tầng 2
+invention_name_elbow_thermal_3	Nhiệt địa tầng 3
+invention_name_elbow_left	Nối Left Inc.
+invention_name_elbow_right	Nối Right Inc.
+invention_name_rig_timer_2	Bộ hẹn giờ 2
+invention_name_rig_timer_3	Bộ hẹn giờ 3
+invention_name_wagon_2	Kích thước
+invention_name_wagon_3	Tốc độ
+invention_name_wagon_counter	Bộ đếm
+invention_name_pipe_2	Độ rộng 2
+invention_name_pipe_3	Độ rộng 3
+invention_name_silo_2	Kích thước 2
+invention_name_silo_3	Kích thước 3
+invention_name_wagon_herd_2	Cỡ đàn ngựa 2
+invention_name_wagon_herd_3	Cỡ đàn ngựa 3
+invention_name_mole_gas	Khí đốt
+invention_name_mole_speed_2	Tốc độ 2
+invention_name_mole_speed_3	Tốc độ 3
+invention_name_mole_cells_2	Số ô 2
+invention_name_mole_cells_3	Số ô 3
+invention_name_supersilo	Siêu bồn chứa
+invention_name_detailed_mole	Mở khóa chuột chũi
+invention_name_detailed_mole_diamond	Chuột chũi tìm kim cương
+invention_name_detailed_mole_path	Đường đào của chuột chũi
+invention_name_detailed_scanner	Mở khóa máy quét
+invention_name_detailed_scanner_size_2	Nâng cấp kích thước máy quét
+invention_name_detailed_scanner_size_3	Nâng cấp kích thước máy quét 2
+invention_name_detailed_dowser_depth_2	Độ sâu thợ dò mạch dầu 2
+invention_name_detailed_dowser_depth_3	Độ sâu thợ dò mạch dầu 3
+invention_name_detailed_dowser_speed_2	Tốc độ thợ dò mạch dầu 2
+invention_name_detailed_dowser_speed_3	Tốc độ thợ dò mạch dầu 3
+invention_name_detailed_rig_rocks	Nâng cấp mũi khoan giàn khoan
+invention_name_detailed_branch_2	Phân nhánh đường ống 2
+invention_name_detailed_branch_3	Phân nhánh đường ống 3
+invention_name_detailed_rig_speed_2	Tốc độ khoan 2
+invention_name_detailed_rig_speed_3	Tốc độ khoan 3
+invention_name_detailed_elbow_wrap	Van khóa ống
+invention_name_detailed_elbow_thermal	Mở khóa khả năng làm khí đốt giãn nở nhờ nhiệt
+invention_name_detailed_elbow_thermal_2	Tăng tốc độ giãn nở của khí đốt nhờ nhiệt 2
+invention_name_detailed_elbow_thermal_3	Tăng tốc độ giãn nở của khí đốt nhờ nhiệt 3
+invention_name_detailed_elbow_left	Đường dẫn khí đốt tới Left Inc.
+invention_name_detailed_elbow_right	Đường dẫn khí đốt tới Right Inc.
+invention_name_detailed_rig_timer_2	Tăng thời gian chịu áp của giàn khoan 2
+invention_name_detailed_rig_timer_3	Tăng thời gian chịu áp của giàn khoan 3
+invention_name_detailed_wagon_2	Nâng cấp sức chứa xe ngựa
+invention_name_detailed_wagon_3	Nâng cấp tốc độ xe ngựa
+invention_name_detailed_wagon_counter	Mở khóa bộ đếm xe ngựa
+invention_name_detailed_pipe_2	Tăng đường kính ống 2
+invention_name_detailed_pipe_3	Tăng đường kính ống 3
+invention_name_detailed_silo_2	Tăng sức chứa bồn chứa 2
+invention_name_detailed_silo_3	Tăng sức chứa bồn chứa 3
+invention_name_detailed_wagon_herd_2	Cỡ đàn ngựa 2
+invention_name_detailed_wagon_herd_3	Cỡ đàn ngựa 3
+invention_name_detailed_mole_gas	Chuột chũi máy tìm khí đốt
+invention_name_detailed_mole_speed_2	Nâng cấp tốc độ chuột chũi máy 2
+invention_name_detailed_mole_speed_3	Nâng cấp tốc độ chuột chũi máy 3
+invention_name_detailed_mole_cells_2	Số ô mỗi chuột chũi máy khai phá 2
+invention_name_detailed_mole_cells_3	Số ô mỗi chuột chũi máy khai phá 3
+invention_name_detailed_supersilo	Mở khóa siêu bồn chứa
+invention_text_mole	Bạn có muốn chú chuột chũi đáng yêu này không? Nó sẽ đào giúp bạn, nhưng hơi thất thường đấy.
+invention_text_scanner	Nếu muốn biết chính xác thứ gì nằm ở đâu dưới lòng đất, hãy dùng máy quét địa chất.
+invention_text_pipe_2	Tôi đã tìm ra cách tăng sức chứa của đường ống. Rất đáng để nâng cấp!
+invention_text_pipe_3	Muốn khai thác cả mỏ chỉ trong chốc lát? Hãy dùng công nghệ mở rộng đường ống của tôi.
+invention_text_silo_2	Hóa ra có thể xây thêm một tầng trên bồn chứa hiện có để tăng sức chứa.
+invention_text_silo_3	Tôi đã tính ra chiều cao tối đa của bồn chứa. Đây là kết quả.
+invention_text_rig_rocks	Tôi đã tìm ra phương pháp khoan mới, giúp bạn khoan xuyên qua đá.
+invention_text_branch_2	Tôi đã cải tiến các mối nối đường ống, giờ mỗi mối nối có thể kết nối ba ống.
+invention_text_branch_3	Tôi đã tối ưu các mối nối đường ống, giờ mỗi mối nối có thể kết nối năm ống.
+invention_text_rig_speed_2	Hóa ra chỉ cần thay đổi cách khoan là có thể khoan nhanh hơn.
+invention_text_rig_speed_3	Tôi đã tìm ra cách đạt tốc độ khoan tối đa. Bạn muốn thử chứ?
+invention_text_rig_timer_2	Giàn khoan giờ chịu áp suất cao tốt hơn, nên ít có nguy cơ tràn dầu hơn.
+invention_text_rig_timer_3	Khả năng chịu áp của giàn khoan đã được tối ưu hoàn toàn. Sẽ mất rất lâu mới xảy ra tràn dầu.
+invention_text_elbow_left	Dùng đường dẫn này để đưa khí đốt dưới lòng đất tới Left Inc., giúp tăng giá dầu.
+invention_text_elbow_right	Dùng đường dẫn này để đưa khí đốt dưới lòng đất tới Right Inc., giúp tăng giá dầu.
+invention_text_elbow_wrap	Với thứ này, bạn có thể đóng mở dòng dầu và khí đốt qua mối nối.
+invention_text_elbow_thermal	Kích hoạt tất cả các mối nối trong đường ống bao quanh khí đốt. Khí sẽ giãn nở!
+invention_text_elbow_thermal_2	Quá trình nhiệt sẽ giúp khí đốt giãn nở nhanh hơn.
+invention_text_elbow_thermal_3	Quá trình nhiệt sẽ giúp khí đốt giãn nở nhanh hơn nữa.
+invention_text_wagon_2	Phương pháp huấn luyện mới này giúp ngựa khỏe hơn, kéo được xe lớn hơn.
+invention_text_wagon_3	Tôi có thể huấn luyện ngựa chạy nhanh hơn nhiều mà không làm đổ dầu. Hiệu quả tối đa!
+invention_text_wagon_counter	Dùng bộ đếm tiện lợi này để theo dõi số ngựa bạn có.
+invention_text_scanner_size_2	Hóa ra có thể quét những khu vực rộng hơn nhiều.
+invention_text_scanner_size_3	Giờ đây có thể quét đáng tin cậy ở mọi kích cỡ!
+invention_text_mole_diamond	Tôi có thể huấn luyện chuột chũi máy đào kim cương.
+invention_text_mole_path	Đây là ý tưởng táo bạo tôi nảy ra, nhưng hiện vẫn chưa hiệu quả.
+invention_text_dowser_depth_2	Tôi đã cải tiến que dò mạch dầu để thợ dò có thể tìm sâu hơn.
+invention_text_dowser_depth_3	Tôi đã tìm ra cách khai thác độ sâu tối đa của que dò mạch dầu.
+invention_text_dowser_speed_2	Mệt vì thợ dò mạch dầu tìm mãi không ra? Nâng cấp này sẽ giúp họ tìm thấy dầu nhanh hơn.
+invention_text_dowser_speed_3	Thợ dò giỏi là thợ dò nhanh! Mua nâng cấp này để tăng tốc.
+invention_text_wagon_herd_2	Tôi sẽ mua thêm 10 con ngựa, giờ bạn có thể nuôi tới 25 con!
+invention_text_wagon_herd_3	Tôi sẽ mở rộng chuồng ngựa để chứa thêm 15 con. Giờ bạn có thể nuôi tới 40 con!
+invention_text_mole_gas	Chuột chũi máy sẽ tìm khí đốt quanh mỗi ô chúng khai phá.
+invention_text_mole_speed_2	Chuột chũi máy giờ đào nhanh hơn.
+invention_text_mole_speed_3	Chuột chũi máy sẽ đào và khai phá các ô nhanh hơn nữa.
+invention_text_mole_cells_2	Mỗi con chuột chũi máy giờ khai phá thêm ba ô.
+invention_text_mole_cells_3	Mỗi con chuột chũi máy giờ khai phá 12 ô thay vì 9.
+invention_text_supersilo	Gộp hai bồn chứa cạnh nhau thành một siêu bồn chứa!
+excerpt_graph_no_graphs	Không có biểu đồ...
+excerpt_spending_no_spendings	Không tiêu đồng nào...
+excerpt_earning_no_earnings	Chưa kiếm được đồng nào...
+excerpt_screenshot_no_screenshot	Không có ảnh chụp màn hình...
+excerpt_page_name_graphs	Biểu đồ
+excerpt_page_name_earnings	Thu nhập
+excerpt_page_name_spendings	Chi tiêu
+excerpt_page_name_screenshot	Ảnh chụp màn hình
+excerpt_page_name_summary	Tổng kết
+excerpt_graph_supply	Nguồn cung
+excerpt_graph_money	Tiền
+excerpt_graph_spilled	Dầu tràn
+excerpt_graph_earned	Thu nhập
+excerpt_graph_spent	Chi tiêu
+excerpt_graph_score	Lợi nhuận
+excerpt_graph_left	Giá dầu bên trái
+excerpt_graph_right	Giá dầu bên phải
+excerpt_earning_barrels	Đã bán @{amount} thùng dầu
+excerpt_earning_earned	Tổng thu @{amount}
+excerpt_earning_oilprice	@{amount} mỗi thùng
+excerpt_spending_rig	Giàn khoan
+excerpt_spending_rig_rocks	Nâng cấp mũi khoan giàn khoan
+excerpt_spending_rig_speed_2	Nâng cấp tốc độ giàn khoan (bậc 2)
+excerpt_spending_rig_speed_3	Nâng cấp tốc độ giàn khoan (bậc 3)
+excerpt_spending_silo	Bồn chứa
+excerpt_spending_silo_2	Nâng cấp bồn chứa (bậc 2)
+excerpt_spending_silo_3	Nâng cấp bồn chứa (bậc 3)
+excerpt_spending_supersilo	Siêu bồn chứa
+excerpt_spending_dowser	Thợ dò mạch dầu
+excerpt_spending_mole	Chuột chũi máy
+excerpt_spending_scanner	Máy quét địa chất
+excerpt_spending_pipe	Đường ống
+excerpt_spending_pipe_2	Nâng cấp đường ống (bậc 2)
+excerpt_spending_pipe_3	Nâng cấp đường ống (bậc 3)
+excerpt_spending_wagon	Xe ngựa chở dầu
+excerpt_spending_wagon_2	Nâng cấp xe ngựa (bậc 2)
+excerpt_spending_wagon_3	Nâng cấp xe ngựa (bậc 3)
+excerpt_spending_elbow_wrap	Sử dụng van khóa
+tooltip_hud_checkout	Tài chính
+tooltip_hud_dowser	Thuê thợ dò mạch dầu\nđể tìm dầu
+tooltip_hud_mole	Mua chuột chũi máy\nđể tìm dầu
+tooltip_hud_rig	Mua giàn khoan\nđể khai thác dầu
+tooltip_hud_scanner	Dùng máy quét địa chất\nđể quét một khu vực
+tooltip_hud_silo	Mua bồn chứa để\ntrữ dầu
+tooltip_hud_upgrade	Nâng cấp toàn bộ\nxe ngựa của bạn
+tooltip_hud_upgrade_upgrade_limit_reached	Đã đạt giới hạn nâng cấp
+tooltip_hud_wagon	Mua xe ngựa\nđể vận chuyển\nvà bán dầu
+tooltip_hud_wagon_herd_limit_reached	Đã đạt giới hạn\ncỡ đàn ngựa
+tooltip_hud_calendar	Hợp đồng thuê đất kết thúc vào @{date}
+tooltip_hud_pause	Tạm dừng trò chơi
+tooltip_hud_fastforward	Giữ để\ntua nhanh
+tooltip_pause_continue	Tiếp tục
+tooltip_research	Nghiên cứu
+tooltip_take_offer	Nhận lời đề nghị
+tooltip_excerpt_page_previous	Trang trước
+tooltip_excerpt_page_next	Trang sau
+tooltip_excerpt_goto_street	Trở về thị trấn
+tooltip_excerpt_goto_menu	Trở về menu
+tooltip_mayorstips_goto_street	Trở về thị trấn
+tooltip_street_goto_plan	Vào Tòa thị chính
+tooltip_street_goto_auction	Đến phiên đấu giá
+tooltip_street_goto_distribution	Vào Tòa thị chính
+tooltip_street_goto_stockexchange	Đến phiên đấu giá cổ phần
+tooltip_street_goto_gift	Vào Tòa thị chính
+tooltip_street_goto_excerpt	Xem báo cáo tài chính
+tooltip_street_goto_totalexcerpt	Xem thống kê
+tooltip_street_goto_main	Rời thị trấn
+tooltip_street_goto_mayorstips	Xem lời khuyên của Thị trưởng
+tooltip_stockexchange_dismiss_endgame	Không tham gia cuộc đấu giá này
+buy_this_tip	Mua lời khuyên này chỉ với @{cost} đồng!
+cannot_buy_this_tip	Bạn cần @{cost} đồng để mua lời khuyên này!
+buy	Mua
+decline	Từ chối
+close	Đóng
+mayorstip_n_of_n	Lời khuyên @{index} trên @{count}
+mayorstips_intro	Ngoài việc ngả mũ chào, tôi còn thích gửi lời khuyên nữa! Miễn phí!
+mayorstip_name_1	Tầm với của đường ống
+mayorstip_name_2	Ưu đãi của Daphne
+mayorstip_name_3	Nút thắt cổ chai
+mayorstip_name_4	Độ sâu thợ dò dầu
+mayorstip_name_5	Tiền thưởng
+mayorstip_name_6	Thợ dò dầu rời đi
+mayorstip_name_7	Xe ngựa trữ dầu
+mayorstip_name_8	Khoan vòng qua
+mayorstip_name_9	Chia sẻ nâng cấp giàn khoan
+mayorstip_name_10	Hủy quét
+mayorstip_name_11	Đẩy giá dầu lên
+mayorstip_name_12	Bố trí công trình
+mayorstip_name_13	Tăng lưu lượng dầu
+mayorstip_name_14	Thưởng khí đốt
+mayorstip_name_15	Dùng Anthony
+mayorstip_name_16	Nên làm với nhiệt địa tầng
+mayorstip_name_17	Không nên làm với nhiệt địa tầng
+mayorstip_name_18	Lợi nhuận tối đa
+mayorstip_name_19	Hồi kết đấu giá cổ phần
+mayorstip_name_20	Khoảng cách nhiệt địa tầng
+mayorstip_body_1	Đường ống không cần chạm tới đáy mỏ dầu. Chỉ cần nối vào là có thể hút cạn túi dầu.
+mayorstip_body_2	Nhớ ghé quán rượu của Daphne thường xuyên nhé. Ưu đãi ở đó thay đổi theo từng năm.
+mayorstip_body_3	Dầu chỉ được bơm nhanh bằng mức mà đoạn ống hẹp nhất trong đường dẫn cho phép. Hãy nâng cấp đủ mọi đoạn ống để dầu chảy hiệu quả nhất. Những khoảng ngắt trong dòng dầu cho thấy đường ống còn công suất chưa dùng.
+mayorstip_body_4	Nếu chưa thấy dầu ở phần đất đã đào bên dưới thợ dò dầu đang vẫy tay, hãy chờ thêm một lúc để mặt đất nâng lên.
+mayorstip_body_5	Nhận thưởng 1000 đô-la khi hút hết dầu, bán hết dầu và rút hợp đồng thuê đất sớm.
+mayorstip_body_6	Nếu thợ dò dầu đã được nâng cấp tối đa độ sâu mà vẫn đi khuất khỏi màn hình, nghĩa là dưới lòng đất không còn túi dầu mới nào chưa khai thác.
+mayorstip_body_7	Nếu sắp hết chỗ trong bồn chứa, đừng quên xe ngựa cũng có thể trữ dầu.
+mayorstip_body_8	Khoan vòng qua đá có thể rẻ hơn nâng cấp giàn khoan. Nhưng hãy nhớ, đường ống càng dài thì càng tốn tiền nâng cấp.
+mayorstip_body_9	Nối đường ống từ giàn khoan đã nâng cấp với đường ống từ giàn chưa nâng cấp sẽ sao chép mọi nâng cấp sang mạng lưới mới. Cách này có thể rẻ hơn trả tiền nâng cấp riêng.
+mayorstip_body_10	Để hủy lượt quét đang diễn ra, hãy nhấp vào bất cứ đâu trên mặt đất. Hoặc nhấn chuột phải.
+mayorstip_body_11	Dùng khí đốt để đẩy giá dầu lên hiệu quả nhất khi nối nhiều túi khí cùng lúc với Công ty Left Inc. hoặc Công ty Right Inc. Chỉ dùng từng túi khí một thì bạn chỉ có chút thời gian kiếm lời.
+mayorstip_body_12	Hãy bố trí công trình thật gọn, đừng chừa khoảng trống giữa bồn chứa, giàn khoan và nhà máy. Càng ít phí chỗ thì càng có thêm chỗ chứa dầu trong bồn.
+mayorstip_body_13	Khí đốt không chỉ giúp đẩy giá dầu lên mà còn có thể tăng mạnh tốc độ dòng dầu. Hãy nối túi khí với đường ống đang có dầu chảy qua và đảm bảo có đủ xe ngựa để tránh tràn dầu.
+mayorstip_body_14	Hút cạn mọi túi khí sẽ được thưởng 1000 đô-la. Vì vậy, dù không dùng hết khí, bạn vẫn có thể kiếm lời bằng cách hút cạn chúng.
+mayorstip_body_15	Anthony rất rành những khu đất có nhiều dầu nhất. Anh ấy hữu ích nhất khi bắt đầu khai phá vùng mới, nên hãy dành dụm một viên kim cương để anh ấy chỉ ra nơi giàu dầu giữa vùng hoang vu.
+mayorstip_body_16	Với nâng cấp nhiệt địa tầng, bạn có thể làm khí đốt tăng lên bằng cách quây kín nó bằng đường ống rồi khóa các khớp nối.
+mayorstip_body_17	Khí đốt sẽ không tăng lên nếu bạn quây nhiều hơn một túi khí trong cùng một vòng.
+mayorstip_body_18	Muốn kiếm lời tối đa nhờ đẩy giá dầu bằng khí đốt: hãy trữ càng nhiều dầu càng tốt, hút cạn nhiều túi khí cùng lúc và tận dụng tối đa mạng lưới đường ống sẵn có.
+mayorstip_body_19	Kết thúc chiến dịch, người chơi có ít cổ phần nhất trong thị trấn phải rời đi. Cổ phiếu của họ sẽ được đem đấu giá giữa những người chơi còn lại. Việc này lặp lại cho đến khi có người sở hữu ít nhất 50% cổ phần.
+mayorstip_body_20	Khi dùng nâng cấp nhiệt địa tầng, kích thước vòng quây rất quan trọng. Hãy chừa đủ chỗ cho túi khí lớn lên, nhưng vòng quây quá rộng sẽ khiến nó lớn chậm hơn.
+province_description_fertile	Chỉ có dầu bình thường thôi.
+province_description_desert	Dầu, đá và thỉnh thoảng có cả kim cương.
+province_description_plains	Dầu, đá, kim cương và khí đốt tự nhiên.
+province_description_snow	Dầu, đá, kim cương, khí đốt và nâng cấp nhiệt địa tầng.
+oil	Dầu
+rock	Đá
+gas	Khí đốt
+achievements	Thành tựu
+upgrade	Nâng cấp
+use_left_handed	Chế độ thuận tay trái
+gameover	Kết thúc trò chơi
+screenshot_prompt	Bạn có muốn gửi ảnh chụp màn hình cuối trò chơi lên Cộng đồng Steam không? Có thể bật hoặc tắt tùy chọn này trong phần cài đặt.
+screenshot_prompt_title	Cộng đồng Steam
+screenshot_setting	Gửi ảnh chụp màn hình lên Cộng đồng Steam
+weekly_title	Thử thách hằng tuần
+weekly_flavor1	Cơ hội chỉ có một lần!
+weekly_top	Bảng xếp hạng hiện tại
+weekly_noscores	Chưa có điểm nào!
+weekly_loading	Đang tải điểm...
+weekly_start	Bắt đầu đào nào!
+weekly_your	Điểm của bạn:
+weekly_flavor2	Phần thưởng: danh tiếng muôn đời
+weekly_timeleft	Thời gian còn lại:
+day	Ngày
+hour	Giờ
+minute	Phút
+second	Giây
+days	Ngày
+hours	Giờ
+minutes	Phút
+seconds	Giây
+ingame_weekly_desc	Chào mừng đến với Thử thách hằng ngày! Hãy kiếm thật nhiều tiền để trở thành ông trùm dầu mỏ lớn nhất hôm nay!
+ingame_weekly_desc_deepmode	Thử thách hôm nay đưa bạn xuống sâu lòng đất! Thay vì tìm dầu, hãy khoan sâu hết mức có thể. Tìm nước và dùng thuốc nổ phá đá cứng đáng ghét để đạt độ sâu tối đa!
+ingame_weekly_desc_fertile	Món ngon tuần này: Vùng đất màu mỡ, nơi Turmoil hiện lên với lối chơi đơn giản nhất. Không đá, không khí đốt, chỉ có dầu!
+ingame_weekly_desc_desert	Tuần này, thực đơn không có món tráng miệng mà là Sa mạc. Ngoài dầu, bạn còn có thể bắt gặp đá ở đây.
+ingame_weekly_desc_plains	Thử thách tuần này đưa ta đến Đồng bằng, nơi có dầu, đá và khí đốt.
+ingame_weekly_desc_snow	Thử thách hằng tuần này là thử thách khó nhất: dầu, đá và chỉ một ít khí đốt mà bạn phải dùng nâng cấp nhiệt địa tầng để làm nó tăng lên.
+ingame_weekly_desc_island	Thử thách tuần này là phiên bản mua sắm thả ga trong 1 phút của Turmoil: tha hồ khai thác cả đống dầu và khí đốt!
+ingame_weekly_desc_rock	Giới thiệu Vùng đất núi lửa
+weekly_rank	Hạng hiện tại trong Thử thách hằng tuần:
+bankrupt_warning	Tài khoản ngân hàng của bạn đang âm! Nếu tình trạng này kéo dài ba năm liên tiếp, tôi sẽ phải tuyên bố bạn phá sản!
+bankrupt_gameover	Bạn đã thua lỗ ba năm liên tiếp. Tôi rất tiếc, nhưng giờ bạn đã phá sản!
+street_confirm_leave	Trở về menu chính? Mọi tiến trình kể từ khi bạn về thị trấn sẽ bị xóa.
+sound_reset	Đặt lại tất cả âm thanh.
+shed	Nhà kho
+saloon2	Quán rượu
+underground	Chỗ của Anthony
+guy_name_short_mayortrain	Walter
+guy_name_short_mayor2	Thị trưởng
+guy_name_short_guy1	Blanche
+guy_name_short_guy2	Kai
+guy_name_short_guy3	Isabelle
+guy_name_short_guy4	Joshua
+guy_name_short_maeve	Maeve
+guy_name_short_jack	Jack
+guy_name_short_philip	Philip
+guy_name_short_tootsie	Tootsie
+hi_guy1	Khai thác dầu thôi nào!
+hi_guy2	Mọi chuyện bắt đầu từ đây.
+hi_guy3	Bắt đầu thôi.
+hi_guy4	Chào bà con!
+got_land_guy1_1	Đất của tôi. Dầu của tôi.
+got_land_guy1_2	Đúng ý tôi rồi.
+got_land_guy2_1	Tiến tới vàng đen nào!
+got_land_guy2_2	Quá đáng đồng tiền.
+got_land_guy3_1	Thế này mới đúng là dầu!
+got_land_guy3_2	Lên đường thôi!
+got_land_guy4_1	Tôi sẽ đến vùng đằng kia.
+got_land_guy4_2	Yí ha!
+prelude_guy1	Chào lần nữa! Thích chiếc mũ mới của tôi chứ? Nó đắt lắm đấy. Ngành dầu mỏ đối đãi với tôi rất hậu hĩnh, và tôi trở lại để cho đối thủ biết tay. Mà tôi cũng đang muốn sắm thêm vài chiếc mũ.
+prelude_guy2	Chào anh! Gia đình tôi đến Mỹ tìm vàng nhưng chẳng thấy gì. Nay vàng đen đã được phát hiện, lần này nhất định tôi sẽ thành công.
+prelude_guy3	Chào nhé! Tôi từng kiếm sống bằng nghề thiện xạ trong các buổi biểu diễn rodeo. Kiếm tiền từ dầu mỏ dễ hơn nhiều, nhưng có kỹ năng cũ trong tay lúc nào cũng có ích.
+prelude_guy4	Chào anh bạn! Gã này chẳng cần nghĩ ngợi gì khi nghe tin một vùng đất mới đầy dầu sắp mở cửa. Mong lại được moi thứ dầu nhớp nháp ấy lên khỏi lòng đất!
+narrative_iab_saloon2	Quên quán của Daphne đi, chỗ của Maeve mới là nơi đáng lui tới!
+narrative_iab_shed	Tôi sắp mở cửa hàng, chuyên phục vụ mọi nhu cầu về mắc-ma của bà con!
+narrative_iab_underground	Lòng đất tối tăm và đầy kho báu.
+narrative_mayor_afterlevel1_dlc	Chào mừng đến thị trấn của tôi, tôi là Thị trưởng ở đây! Thật vui khi thấy bạn vẫn còn mê dầu mỏ, vùng này có khối đấy!\nMời bạn đến Tòa thị chính nhận mảnh đất đầu tiên, miễn phí nhé!
+narrative_new_train	Xình xịch! Mừng quá lại được gặp bạn!\nTôi dẫn theo vài gương mặt quen thuộc, họ sẽ giúp bạn dựng nghiệp khoan dầu chỉ trong chớp mắt.
+narrative_new_train_bank	Mở tài khoản ngân hàng cho anh rồi đấy. Tiền là để tiêu, nhưng đừng dốc hết vào một chỗ nhé!
+narrative_new_train_stable	Lên yên ngựa lại nào, tận dụng sức ngựa của tôi đi!
+narrative_new_train_workshop	Nhà phát minh trong tôi vừa nảy ra một ý tưởng tuyệt vời! Mua hết đồ của tôi đi!
+narrative_new_train_factory	Cần gì cho việc khoan dầu, cứ đến chỗ tôi nhé!
+introduce_mayor_dlcarea2	Chúng ta sắp tiến vào vùng đất mới giàu dầu mỏ! Ở đây ít khí đốt hơn, nhưng chắc Jack sẽ nghĩ ra cách. Trước tiên, bắt đầu đấu giá đất nào!
+introduce_mayor_dlcarea3	Cần thêm đất, ta phải vượt qua núi! Liệu khí đốt có cạn không đây? Tiến tới phiên đấu giá nào!
+introduce_jack_heatgrowth	Muốn biến nhiệt mắc-ma thành khí đốt sinh sôi không? Cứ để Jack lo!
+introduce_jack_convert	Sáng chế mới nhất của tôi biến dầu thành khí đốt. Của anh cả đấy, chỉ vài đồng thôi!
+introduce_edward_mole_lava	Càng sớm khai thác mắc-ma càng tốt. Cứ để chuột chũi máy của tôi giúp anh!
+introduce_edward_mole_artefact	Cần giúp đào kho báu dưới lòng đất à? Chuột chũi máy của tôi lo được!
+narrative_new_saloon2	Chào mừng đến với Maeve! Muốn uống, mặc cả hay thử vận may, đây là đúng chỗ rồi!
+narrative_new_shed	Chào buổi sáng! Tôi là Jack. Cần dụng cụ để xử lý mắc-ma thì cứ tìm tôi!
+narrative_new_underground	Ghé Cửa hàng dưới lòng đất của Anthony để tìm đủ thứ đặc biệt ẩn dưới lòng đất nhé.
+narrative_welcome_saloon2	Muốn uống thì nói với tôi, còn muốn làm chuyện mờ ám thì hỏi khách của tôi.
+narrative_welcome_shed	Muốn nghịch mắc-ma à? Bắt đầu ở căn lán này nhé!
+narrative_welcome_shed_tease	\n\nTôi cũng đang nghiên cứu vài công nghệ thú vị khác.
+narrative_welcome_saloon2_winner	Mở chai gì đó ăn mừng nào, cạn ly!
+narrative_welcome_shed_winner	Thắng rồi, làm bữa gà thôi!
+narrative_welcome_saloon2_loser	Uống chút gì ngọt cho dịu cái mặt cau có đi nào!
+narrative_welcome_shed_loser	Thắng hay thua thì ăn gà cũng ngon cả!
+narrative_distribution_mayor_tenants_dlc	Chào mừng mọi người trở lại! Giới thiệu nhanh một chút nhé?
+narrative_distribution_mayor_estates_dlc	Đây là mảnh đất đầu tiên của anh, miễn phí! Khỏi cảm ơn!
+narrative_distribution_mayor_done_dlc	Mong là đất này nhiều dầu. Chúc may mắn!
+mayorstip_body_30	Giờ anh có thể dùng khí đốt ngay! Nối khí đốt với Left Inc. hoặc Right Inc. rồi xem giá dầu tăng vọt!
+mayorstip_body_31	Để tránh tràn dầu và khí đốt, giờ anh có thể đóng các khớp nối trước khi chúng hoàn tất.
+tut_heat_conversion_1	Biến dầu thành khí đốt! Nối mắc-ma với dầu, kích hoạt khớp nối rồi xem phép màu xảy ra!
+tut_heat_growth_1	Tạo thêm khí đốt thật dễ. Nối khí đốt với mắc-ma, rồi kích hoạt khớp nối trong túi khí để bắt đầu quá trình nở rộng!
+tut_heat_resistance_2	Nếu nối đường ống với mắc-ma, sức nóng sẽ làm dòng dầu chảy nhanh hơn.
+invention_name_heat_resistance_1	Chịu nhiệt
+invention_name_heat_resistance_2	Độ dẫn nhiệt
+invention_name_heat_conversion_1	Chuyển hóa dầu
+invention_name_heat_conversion_2	Tốc độ chuyển hóa
+invention_name_heat_growth_1	Tăng trưởng khí đốt
+invention_name_heat_growth_2	Tốc độ tăng trưởng khí đốt
+invention_name_mole_artefact	Kho báu
+invention_name_mole_lava	Mắc-ma
+invention_text_heat_resistance_1	Với khả năng chịu nhiệt, anh có thể khoan xuyên qua mắc-ma!
+invention_text_heat_resistance_2	Nối mạng lưới đường ống với mắc-ma, sức nóng sẽ làm dòng dầu chảy nhanh hơn!
+invention_text_heat_conversion_1	Không có khí đốt ư? Chẳng sao! Sáng chế này cho phép anh dùng nhiệt mắc-ma để biến dầu thành khí đốt!
+invention_text_heat_conversion_2	Tăng tốc độ chuyển hóa dầu thành khí đốt.
+invention_text_heat_growth_1	Nối mắc-ma với khí đốt rồi dùng nâng cấp này để làm túi khí nở rộng!
+invention_text_heat_growth_2	Dùng nhiệt mắc-ma để làm túi khí nở rộng nhanh hơn!
+invention_text_mole_artefact	Với nâng cấp này, chuột chũi máy có thể đào kho báu dưới lòng đất!
+invention_text_mole_lava	Với nâng cấp này, chuột chũi máy sẽ tìm ra mắc-ma nếu ở gần.
+artefact_name_dinodna	Muỗi trong hổ phách
+artefact_desc_dinodna	Đôi khi những con côn trùng xấu số mắc kẹt trong nhựa cây rồi hóa thạch. Có người bảo vẫn còn ít máu khủng long bị hút trong đó, mang theo cả ADN khủng long!
+artefact_name_dinoskull	Sọ khủng long
+artefact_desc_dinoskull	Trước khi một thiên thạch khổng lồ ghé thăm Trái Đất khoảng 66 triệu năm trước, khủng long từng lang thang khắp nơi. Xương của chúng hiếm lắm.
+artefact_name_goldnugget	Vàng cốm
+artefact_desc_goldnugget	Vàng nặng gấp khoảng 19 lần nước và có giá trị hơn hẳn. Nhưng nếu lạc giữa sa mạc, tôi biết mình sẽ chọn thứ gì!
+artefact_name_olmecshead	Đầu tượng Olmec
+artefact_desc_olmecshead	Những chiếc đầu tượng Olmec được nền văn minh Olmec ở Trung Bộ châu Mỹ cổ đại tạo tác từ hàng nghìn năm trước. Chúng nặng từ 6 đến 50 tấn, chẳng đời nào vừa tủ thường. Nhưng chiếc tủ này thì khác!
+artefact_name_quartz	Thạch anh
+artefact_desc_quartz	Thạch anh thật ra chẳng quý giá lắm, nhưng ngắm thì đẹp mê! Chuyện vui: người Hy Lạp cổ đại dùng nó để làm mát tay!
+artefact_name_sabertooth	Răng hổ răng kiếm
+artefact_desc_sabertooth	Răng hổ răng kiếm to đến nỗi nhô hẳn ra khỏi miệng con vật. Vì không có họ hàng gần với hổ, chúng còn được gọi là Smilodon.
+artefact_name_silverore	Quặng bạc
+artefact_desc_silverore	Bạc không hiếm lắm, nhưng tìm được một cục bạc tự nhiên thì đúng là đặc biệt.
+artefact_name_spearhead	Đầu mũi giáo
+artefact_desc_spearhead	Người bản địa châu Mỹ từng cải trang thành trâu rừng để dụ chúng vào khe núi. Ở đây, những thợ săn khác đã hạ chúng bằng giáo.
+artefact_name_tribalvase	Bình bộ lạc
+artefact_desc_tribalvase	Đồ gốm của người bản địa châu Mỹ là một loại hình nghệ thuật có lịch sử ít nhất 7.500 năm. Một số chiếc vẫn được dùng để hứng nước mắt mặn chát của những người chơi Turmoil xoàng xĩnh.
+tut_company_deal_dlc	Muốn có tiền ngay không? Chỉ bán cho Left Inc. hoặc Right Inc. để nhận số tiền ghi trên tòa nhà!
+stockexchange_dlc_title	Đấu giá\ncổ phần
+stockexchange_dlc_start	Bắt đầu!
+stockexchange_dlc_end	Về làng
+stockexchange_dlc_mayor_welcome	Chào mừng đến với phiên đấu giá cổ phần!
+stockexchange_dlc_intro	Đang bán: @{shares}% cổ phần!\nMọi người tha hồ ra giá.\nGiá hời cho thị trấn của tôi đây!
+stockexchange_dlc_startbid	Giá khởi điểm là @{startbid}.
+stockexchange_dlc_currentbid	Giá cao nhất hiện tại là @{currentbid}
+stockexchange_dlc_mayor_begin	@{winner} mở màn đấu giá với mức @{startbid}!
+stockexchange_dlc_mayor_onbid	@{winner} đã trả cao hơn @{loser}, ra giá @{bid}!
+stockexchange_dlc_mayor_end	@{winner} thắng đấu giá và mua được @{shares}% cổ phần với giá @{price}. Xin chúc mừng!
+stockexchange_dlc_timer_1	Lần thứ nhất
+stockexchange_dlc_timer_2	Lần thứ hai
+stockexchange_dlc_sold	Đã bán!
+stockexchange_dlc_guy1_loseauction	Đừng hòng.
+stockexchange_dlc_guy2_loseauction	Thật sao?
+stockexchange_dlc_guy3_loseauction	Ối giời ơi.
+stockexchange_dlc_guy4_loseauction	Chết tiệt!
+stockexchange_dlc_guy1_winauction	Đúng thế.
+stockexchange_dlc_guy2_winauction	Trúng rồi!
+stockexchange_dlc_guy3_winauction	Bùm chát!
+stockexchange_dlc_guy4_winauction	Quẩy lên!
+stockexchange_dlc_guy1_bid	Tôi ra giá @{amount}!
+stockexchange_dlc_guy2_bid	@{amount}\nTới luôn!
+stockexchange_dlc_guy3_bid	Thế @{amount} thì sao?
+stockexchange_dlc_guy4_bid	Ngay đây, @{amount}!
+stockexchange_dlc_larry_loseauction	Cút đi!
+stockexchange_dlc_henry_loseauction	Hừm.
+stockexchange_dlc_lisa_loseauction	Ôi trời!
+stockexchange_dlc_jimbob_loseauction	Sao lại thế?
+stockexchange_dlc_larry_winauction	Chuẩn luôn!
+stockexchange_dlc_henry_winauction	Được rồi đấy.
+stockexchange_dlc_lisa_winauction	Tiền leng keng!
+stockexchange_dlc_jimbob_winauction	Tôi muốn nhảy quá!
+stockexchange_dlc_larry_bid	@{amount}, sao lại không?
+stockexchange_dlc_henry_bid	@{amount} là được rồi.
+stockexchange_dlc_lisa_bid	Đây, @{amount}.
+stockexchange_dlc_jimbob_bid	@{amount}\nĐến mà lấy!
+hogerlager_title	Cao hơn hay thấp hơn
+hogerlager_welcome	Chào mừng đến với Cao hơn hay Thấp hơn! Phí chơi là @{cost}.
+hogerlager_afterstart	Lá bài tiếp theo là gì nhỉ? Đoán thử xem, đoán đúng là thắng!
+hogerlager_guess_higher	Cao hơn
+hogerlager_guess_lower	Thấp hơn
+hogerlager_turns_1	Vòng cuối! Chỉ còn một lá bài.
+hogerlager_turns_2	Còn đúng hai lá nữa thôi!
+hogerlager_house_guess_1	Lá tiếp theo sẽ là @{houseguess} chăng?
+hogerlager_house_guess_2	Biết đâu lá tiếp theo là @{houseguess}?
+hogerlager_house_guess_3	Tôi có linh cảm rồi, lá tiếp theo là @{houseguess}.
+hogerlager_win_1	Xin chúc mừng! Anh thắng @{prize}
+hogerlager_lose_1	Ha! Cảm ơn đã nộp tiền nhé!
+hogerlager_lose_2	Lần sau may mắn hơn nhé!
+offer_saloon_hogerlager	Muốn kiếm nhanh vài đồng không? Chơi Cao hơn hay Thấp hơn với tôi đi!
+tut_gas_spillage	Chú ý! Khí đốt đang thoát ra khỏi giàn khoan! Đóng giàn lại để ngăn rò rỉ, rồi cho khí đốt chảy về Left Inc. hoặc Right Inc. để đẩy giá dầu lên!
+tut_lava_hit	Anh vừa đụng phải mắc-ma nóng bỏng rồi! Đến chỗ Jack để làm đường ống chịu nhiệt. Anh ấy cũng sẽ chỉ cách tận dụng sức nóng!
+left_inc	Left Inc.
+right_inc	Right Inc.
+company_offer_deal	Anh có muốn ký hợp đồng độc quyền với @{company} với giá @{price} không?
+you_hit_artifact_refund	Anh đào trúng kho báu!\nHoàn tiền: @{amount}
+you_hit_lava_refund	Anh đào trúng mắc-ma!\nHoàn tiền: @{amount}
+collection_selection_none_title	Thông tin
+collection_selection_none_text	Chọn một món kho báu trong tủ để xem thêm chi tiết.
+introduce_anthony_area1bonus	Tham gia hội đào ngầm, giúp tôi tìm hết kho báu ẩn giấu. Làm ăn này lời lắm đấy!
+introduce_anthony_area2bonus	Nếu anh sưu tầm hết kho báu dưới lòng đất ở hai hàng đầu, tôi sẽ chỉ cho anh một mảnh đất ngon ở khu vực tiếp theo!
+introduce_anthony_islandbonus	Nếu anh hoàn thành bộ sưu tập kho báu cho tôi, tôi sẽ chỉ đường đến hòn đảo thưởng giàu dầu mỏ. Tìm tôi khi đủ bộ nhé!
+introduce_anthony_prospect_available	Anh đã đào được hết kho báu ở khu vực đầu tiên! Sang khu tiếp theo, tôi sẽ chỉ cho anh một mảnh đất ngon.
+introduce_anthony_prospect_available_2	Anh đã đào được hết kho báu ở khu vực một và hai! Đến khu vực cuối cùng, tôi sẽ chỉ cho anh một mảnh đất ngon.
+introduce_anthony_bonusisland_available	Anh đào được hết kho báu rồi! Muốn khai thác hòn đảo ngon lành ấy thì đến Cửa hàng dưới lòng đất gặp tôi.
+introduce_anthony_bonusisland_lastchance	Đất đai đã được khai thác hết, nhưng trước khi thị trưởng được chọn, tôi vẫn còn một bí mật dành cho anh!
+collection_speech_intro_default	Chào mừng đến với lòng đất! Đây là những cổ vật dưới lòng đất mà bạn đã tìm thấy đến giờ.
+collection_speech_intro_winner	Giỏi lắm! Giàu rồi thì mua vài món cổ vật của tôi đi!
+collection_speech_intro_loser	Vậy là bạn không thắng à? Lần sau đào sâu hơn nhé!
+collection_speech_intro_prospect	Nếu bạn sưu tập đủ cổ vật ở hàng đầu tiên, đầu khu vực tiếp theo tôi sẽ chỉ cho bạn một mảnh đất cực ngon!
+collection_speech_intro_prospect_2	Nếu bạn sưu tập đủ cổ vật ở hai hàng đầu tiên, tôi sẽ chỉ cho bạn một mảnh đất ngon lành ở khu vực tiếp theo!
+collection_speech_intro_bonusisland	Nhớ nhé, nếu sưu tập đủ cổ vật dưới lòng đất, tôi sẽ cho bạn khai thác một mảnh đất đặc biệt!
+collection_speech_lastartefact	Khoan đã! Mỗi loại cổ vật phải chừa lại ít nhất một món ở đây!
+collection_speech_intro_prospect_available	Bạn đã tìm đủ cổ vật ở khu vực đầu tiên! Sang khu vực tiếp theo, tôi sẽ cho bạn xem thứ hay ho.
+collection_speech_intro_prospect_available_2	Bạn đã tìm đủ cổ vật ở hai khu vực đầu tiên! Sang khu vực tiếp theo, tôi sẽ chỉ thêm cho bạn một mảnh đất ngon.
+collection_speech_intro_bonusisland_available	Bạn đã sưu tập đủ cổ vật dưới lòng đất! Bạn có muốn khai thác mảnh đất đặc biệt ngay bây giờ không?
+collection_speech_intro_bonusisland_blocked	Năm nay bạn đã lấy một mảnh đất rồi. Muốn khai thác khu vực đặc biệt thì hãy quay lại sau nhé.
+collection_trade_buying	Đang mua
+collection_trade_selling	Đang bán
+collection_trade_title	Chợ cổ vật
+collection_title	Bộ sưu tập
+collection_seller_name_1	Juan Ortiz
+collection_seller_name_2	Otto Bents
+collection_seller_name_3	John Dyke
+collection_seller_name_4	Sam Jackson
+collection_seller_name_5	Shane Desmond
+collection_seller_name_6	Marie Bouteleux
+collection_islandbutton	Đến Đảo Thưởng
+province_name_lava	Khu vực 1
+province_name_dlc	Khu vực 2
+province_name_rock	Khu vực 3
+province_name_volcano	Vùng đất núi lửa
+campaign_name_regular	Turmoil
+campaign_name_dlc	The Heat Is On
+summary_deal_left	Thỏa thuận với Left Inc.
+summary_deal_right	Thỏa thuận với Right Inc.
+setting_cursor	Dùng con trỏ chuột lớn
+tooltip_hud_artefact	Bạn đã tìm thấy một cổ vật!
+narrative_endgame_dlc_winner_human	Vậy là hết rồi nhé! Tôi hết cổ phần, cũng xin rút lui đây! Xin chúc mừng bạn đã trở thành thị trưởng mới. Nhưng trước khi ngồi nghỉ ngơi, sao không thử sức ở chế độ chuyên gia? Chúc may mắn, tạm biệt!
+narrative_endgame_dlcexpert_winner_human	Hoan hô! Bạn vừa gia nhập hàng ngũ những tay chơi Turmoil tinh nhuệ. Hãy tự vỗ vai mình đi, bạn xứng đáng mà!\n\nMong bạn sẽ vui vẻ tận hưởng quãng đời còn lại ở ngôi làng xinh đẹp này. Tôi xin phép đi đây!
+narrative_endgame_dlc_lost_human	Ôi! Bạn đã đi được một chặng đường dài nhưng vẫn chưa giành được phần lớn cổ phần của thị trấn. Lần sau may mắn hơn nhé, xình xịch!
+dlc_goodbye_raynor_win	Chơi hay lắm, tôi nể đấy!
+dlc_goodbye_edward_win	Trời đất ơi, bạn làm tốt lắm!
+dlc_goodbye_fred_win	Bạn làm được rồi! Thông minh thật đấy!
+dlc_goodbye_william_win	Ván hay lắm! Bạn muốn xem thống kê toàn chiến dịch không? Tôi để báo cáo ở Tòa thị chính rồi!
+dlc_goodbye_raynor_lose	Đừng bỏ cuộc, thử lại lần nữa đi!
+dlc_goodbye_edward_lose	Tôi có ý này hay lắm: chơi lại từ đầu đi!
+dlc_goodbye_fred_lose	Lần sau bạn sẽ làm tốt hơn!
+dlc_goodbye_william_lose	Xem thống kê tổng thể của bạn ở Tòa thị chính nhé.
+narrative_welcome_townhall_plan_dlc_endgame	Hãy ngắm bản đồ lần cuối. Từ ngày bắt đầu đến giờ, chúng ta đã đi được một chặng đường dài!
+narrative_bank_totalexcerpt_dlc_endgame	Xem thống kê tổng hợp của cả chiến dịch nhé.
+narrative_welcome_townhall_dlc_endgame	Nhìn tôi này, giờ tôi là thị trưởng rồi.
+lava	Mắc-ma
+narrative_bank_bankrupt_status	Bạn đã thâm hụt ngân sách @{bankruptyears} năm. Sau ba năm, tôi sẽ tuyên bố bạn phá sản!
+mayorstip_name_21	Dẫn nhiệt
+mayorstip_name_22	Mở rộng túi khí
+mayorstip_name_23	Chuyển hóa dầu
+mayorstip_name_24	Thỏa thuận với Left và Right
+mayorstip_name_25	Đóng van khóa
+mayorstip_name_26	Săn tìm cổ vật
+mayorstip_name_27	Chợ cổ vật
+mayorstip_name_28	Trở thành thị trưởng
+mayorstip_name_29	Mất nhiệt
+mayorstip_body_21	Nâng cấp Dẫn nhiệt (có sau khi mua Kháng nhiệt) giúp tăng tốc độ dòng dầu.
+mayorstip_body_22	Nâng cấp Mở rộng túi khí (có sau khi mua Dẫn nhiệt) cho phép bạn tăng kích thước túi khí chỉ bằng một cú nhấp chuột!
+mayorstip_body_23	Khi đời cho bạn dầu, đừng pha nước chanh. Hãy biến nó thành khí đốt! Nếu có nâng cấp Chuyển hóa dầu, một khớp nối đóng kín và nối với nguồn nhiệt sẽ biến dầu thành khí đốt.
+mayorstip_body_24	Nhận tiền ngay để đổi lấy thỏa thuận độc quyền với Left Inc. hoặc Right Inc.
+mayorstip_body_25	Bạn có thể điều khiển khớp nối trước khi đường ống xây xong.
+mayorstip_body_26	Huấn luyện đặc biệt cho chuột chũi máy ở Xưởng cơ khí của Edward, chúng sẽ đào cổ vật dưới lòng đất cho bạn!
+mayorstip_body_27	Nếu không tự tìm đủ cổ vật dưới lòng đất được, hãy đến Chợ cổ vật để mua. Nếu có cổ vật trùng, bạn cũng có thể bán bớt.
+mayorstip_body_28	Nếu làm theo lời khuyên của tôi, giờ hẳn bạn dư dả tiền lắm rồi. Hãy trả giá cao hơn đối thủ trong phiên đấu giá cổ phần để giành ít nhất 50% cổ phần và trở thành thị trưởng mới!
+mayorstip_body_29	Mạng lưới đường ống càng lớn và càng xa mắc-ma thì đường ống càng mất nhiều nhiệt. Điều này làm giảm tốc độ dẫn nhiệt, mở rộng túi khí và chuyển hóa dầu.
+mayorstips_intro_dlc	Ngoài chuyện nghiêng mũ chào hỏi, tôi còn thích chia sẻ lời khuyên! Mà thị trưởng này đâu có keo kiệt, lời khuyên hoàn toàn miễn phí!
+cat_speech_1	Cho tui miếng phô mai kẹp bánh mì được hông?
+cat_speech_2	Meo
+cat_speech_3	Rừ rừ...\n\nRừ rừ...
+cat_speech_4	Đến giờ ngủ trưa rồi!
+warning_dlc_campaign	Bạn chưa hoàn thành chiến dịch Turmoil. The Heat Is On bắt đầu với một số kỹ thuật khoan dầu tiên tiến. Bạn nên chơi chiến dịch thường trước. Bạn có chắc muốn tiếp tục không?
+warning_challengemode	Bạn chưa hoàn thành phần hướng dẫn chiến dịch. Chế độ thử thách sẽ tung mọi thứ vào bạn ngay từ đầu. Bạn có chắc muốn tiếp tục không?
+warning_multiplayer	Bạn chưa hoàn thành phần hướng dẫn chiến dịch. Các chế độ nhiều người chơi không giải thích những điều cơ bản của trò chơi. Bạn nên chơi chiến dịch ít nhất một lần. Bạn có chắc muốn tiếp tục không?
+single_island_locked	Hoàn thành chiến dịch Turmoil\nđể chơi khu vực này.
+single_rock_locked	Hoàn thành chiến dịch The Heat Is On\nđể chơi khu vực này.
+single_rock_nodlc	Khu vực này thuộc bản mở rộng\nThe Heat Is On.\nCó trên cửa hàng @{store}!
+poster_dlc	Mua DLC ngay!
+shop_soldout	ĐÃ BÁN HẾT
+narrative_shed_theresmore	Nhớ quay lại khi bạn đến khu vực thứ hai nhé, tôi sẽ có vài phát minh hay ho cho bạn!
+introduce_mayorstips_dlc	Mẹo đây! Mẹo miễn phí! Giờ đã có ở Tòa thị chính!
+settings_mouse_title	Cài đặt chuột
+settings_mouse_default	Con trỏ mặc định
+settings_mouse_large	Con trỏ lớn hơn
+settings_mouse_system	Con trỏ hệ thống
+pipe_disallowed_tooshort	Đường ống quá ngắn
+select_a_character	Chọn
+help_auction1	Các bạn lần lượt quyết định mảnh đất nào sẽ được khai thác vào năm sau. Đến lượt mình, hãy nhấp vào một lô đất để trả giá. Bạn có thể trả giá cao hơn người khác bằng cách nhấp vào lô đất của họ.
+help_auction2	Thấy các con số trên những lô đất đã khai thác không? Chúng cho biết lượng dầu có trong lô đó.\n\nSố càng cao thì các lô chưa khai thác bên cạnh càng có khả năng chứa nhiều dầu. Dựa vào đó để chọn lô đất bạn muốn đấu giá nhé!
+help_auction_diamond	Anthony có thể đang ở Quán rượu và sẵn lòng giúp bạn: đổi một viên kim cương, anh ta sẽ chỉ cho bạn lô đất giàu dầu.
+auction_confirmation_overbid	Trả giá cao hơn @{tenant} để lấy lô đất này?
+auction_confirmation	Trả @{offer} để đấu giá lô đất này?
+auction_confirmation_yes	Trả @{amount}?
+tut_wagon_cancel	Khi nhấp vào nút xe ngựa, nút sẽ giữ trạng thái bật cho đến khi bạn nhấp lần nữa. Hãy nhấp lại ngay để ngừng đặt thêm xe ngựa.
+tut_zoom_intro	Được rồi, giờ bạn đã nắm những điều cơ bản của trò chơi dầu mỏ. Nhưng trước khi bắt đầu đào, hãy phóng to một chút!
+tut_zoom_out	Chạm nhanh hai lần vào bất cứ đâu trên màn hình để thu nhỏ.
+tut_zoom_in	Chạm nhanh hai lần vào đây để phóng to.
+tut_panning	Bạn có thể kéo màn hình để di chuyển khung cảnh.
+tut_pinch_zoom	Nếu thích, bạn cũng có thể chụm hai ngón tay để thu phóng.
+tut_zoom_outro	Phóng to và kéo màn hình giúp bạn thao tác đường ống và khớp nối chi tiết hơn.
+tut_companywagon_assignment	Bán dầu cho tôi để kiếm tiền! Nhấn nút này để đưa xe ngựa đến công ty của tôi.
+tut_companywagon_unassign	Cuộn xuống trên nút phân công để giảm số lượng xe ngựa. Những xe chưa được phân công sẽ ngừng bán dầu cho công ty và chuyển sang bồn chứa.
+tut_companybutton_mobile	Nếu giá dầu đang xuống quá thấp, nhấn nút lên hoặc xuống phía trên công ty để phân công hoặc rút xe ngựa khỏi công ty đó.
+tut_wagonsize_1	Từ giờ, bạn có thể nâng cấp xe ngựa để chở được nhiều dầu hơn. Nhấp vào đây để mua!
+tut_wagonsize_2	Nhớ nhé, nâng cấp này chỉ có tác dụng trong màn chơi hiện tại. Chúc may mắn!
+tut_wagonspeed_1	Từ giờ, bạn có thể nâng cấp tốc độ xe ngựa.    Bạn phải nâng cấp sức chứa xe ngựa trước thì mới nâng cấp được tốc độ.
+tut_wagonspeed_2	Nhớ nhé, nâng cấp này chỉ có tác dụng trong màn chơi hiện tại. Chúc may mắn!
+tut_rig_drill_1	Từ giờ, bạn có thể nâng cấp giàn khoan để khoan xuyên đá. Nhấp vào đây để mua!
+tut_rig_drill_2	Nhớ nhé, nâng cấp này chỉ có tác dụng trong màn chơi hiện tại. Chúc may mắn!
+tut_rig_drillspeed_1	Từ giờ, bạn có thể nâng cấp giàn khoan để khoan nhanh hơn. Muốn kích hoạt thì nhấp vào đây!
+tut_rig_drillspeed_2	Nhớ nhé, nâng cấp này chỉ có tác dụng trong màn chơi hiện tại. Chúc may mắn!
+tut_close_valve_1	Bạn có biết có thể chặn dòng dầu bằng cách đóng van khóa không? Bạn sẽ tìm thấy van ở dưới giàn khoan và giữa các đường ống.
+tut_close_valve_2	Nhấp vào van để đóng.
+tut_close_valve_3	Bạn có thể mở van lại theo cách tương tự.
+tut_close_valve_4	Đóng mở van khóa đều tốn tiền! Lần tiếp theo không miễn phí đâu, chúc may mắn nhé!
+narrative_introduce_gas_1	Từ giờ, bạn có thể tìm thấy các túi khí dưới lòng đất. Nếu dẫn khí đến các công ty, giá dầu của họ sẽ tăng vọt tạm thời!
+narrative_introduce_gas_2	Trước khi bán khí cho một công ty, hãy đến gặp Fred và mua nâng cấp Kết nối Trái hoặc Kết nối Phải!
+narrative_welcome_townhall_auction_offered	Bạn đã trả giá trong phiên đấu giá đất rồi. Vui lòng đợi những người chơi khác trả giá xong.
+narrative_welcome_townhall_auction_ownedland	Phiên đấu giá đất đã kết thúc, nhưng bạn vẫn có thể xem bản đồ để biết ai sở hữu lô đất nào. Bạn cũng có thể xem lại ván chơi của người khác trên bản đồ.
+narrative_welcome_townhall_stockexchangedone	Phiên đấu giá cổ phần đã kết thúc.
+narrative_welcome_townhall_offeredstock	Bạn đã trả giá trong phiên đấu giá cổ phần này rồi.
+narrative_welcome_playwagon_nolandoffer	Bạn cần đấu giá một lô đất trước.
+narrative_welcome_playwagon_nostockoffer	Bạn cần đấu giá cổ phần trước.
+narrative_welcome_playwagon_waitland	Vui lòng đợi những người chơi khác hoàn tất phiên đấu giá đất.
+narrative_welcome_playwagon_waitexchange	Vui lòng đợi những người chơi khác hoàn tất phiên đấu giá cổ phần.
+multiplayer_leave_game	Rời trận
+multiplayer_leave_game_confirmation	Bạn có chắc muốn rời trận không?
+multiplayer_progress_title	Trong lúc bạn vắng mặt...
+welcome_to_expert	Chào mừng đến với Chế độ Chuyên gia!
+multiplayer	Nhiều người chơi
+diamond_exchange_notfound	Tìm kim cương để đổi lấy thêm 2 tuần!
+diamond_exchange_available	Đổi lấy +2 tuần
+diamond_exchange_alreadyused	Năm nay đã dùng kim cương rồi
+bank_loan_take	Vay tiền
+bank_loan_adjust	Điều chỉnh khoản vay
+bank_loan_increase	Tăng khoản vay
+bank_loan_decrease	Giảm khoản vay
+bank_loan_confirmation	Vay tiền?
+bank_loan_adjust_confirmation	Điều chỉnh khoản vay?
+button_confirm	Có
+button_decline	Không
+button_thanks	Cảm ơn
+startbutton_canpayloans	Bạn có đủ tiền mặt để trả William trước khi khoản vay hiện tại được chốt! Đến ngân hàng trước nhé?
+replayreel_start	bắt đầu cuộn phim trả nợ
+replayreel_last level	xem lại màn chơi trước
+total_debt	Tổng nợ $@{debt}
+show_cheats	Hiện mã gian lận
+cheat_give_money	Thêm tiền
+cheat_skip_auctions	Bỏ qua đấu giá
+show_area_skips	Hiện mục bỏ qua khu vực
+start_area_1	Bắt đầu khu vực 1
+start_area_2	Bắt đầu khu vực 2
+start_area_3	Bắt đầu khu vực 3
+start_area_4	Bắt đầu khu vực 4
+bought_upgrades	Các món đã mua
+purchased	Đã mua
+back_to_store	Quay lại cửa hàng
+upgrades_show_me	Cho tôi xem!
+land_lease_calendar	Lịch thuê đất
+upgrades_not_enough_money	Không đủ tiền
+extra_time_active	+2 tuần
+upgrade_preview_title	Nâng cấp: @{upgradename}
+stockauction_return	Quay lại
+auction_next_bid	Tôi nên trả giá mảnh đất đẹp nào đây?
+continue_level	Tiếp tục màn chơi hiện tại?
+continue_level_no	Thôi, cảm ơn
+continue_level_yes	Tiếp tục màn chơi
+continue_level_lost	Tiến độ màn chơi sẽ mất
+wait_load	Đang tải...
+click_to_continue	Nhấn vào bất kỳ đâu để tiếp tục!
+audio	Âm thanh
+game	Trò chơi
+privacy	Quyền riêng tư
+delete_data	Xóa
+delete_data_header	Xóa dữ liệu cá nhân
+allow_data_collection	Cho phép thu thập dữ liệu cá nhân
+narrative_welcome_townhall_nothing	Hiện giờ chẳng có gì để xem đâu! Sao không quay lại sau một lát?
+start	Bắt đầu!
+debug_skips_expert	Bỏ qua cấp chuyên gia
+debug_grant_progress	Cộng tiến độ
+debug_remove_progress	Xóa tiến độ
+single_game_instruction	Chọn một khu vực hoặc nhập mã hạt giống để bắt đầu ván chơi đơn!
+choose_area	Chọn khu vực
+calendar_find_diamond	Tìm kim cương trước đã!
+calendar_find_treasure	Tìm cổ vật trước đã!
+calendar_already_used	Đã sử dụng
+endgame_title	Hết giờ
+endgame_body	Cùng xem kết quả nào!
+start_heat_1	Bắt đầu Đợt nóng 1
+start_heat_2	Bắt đầu Đợt nóng 2
+start_heat_3	Bắt đầu Đợt nóng 3
+seed_nr	Số hạt giống
+share_text	Thử chơi màn của tôi ở khu vực @{area} với hạt giống @{seed} trong Turmoil!
+share_title	Chia sẻ mã hạt giống Turmoil của bạn
+debug_payment_menu	Trình đơn thanh toán
+debug_product_normal	Bình thường
+debug_product_expired	Hết hạn
+debug_product_paid_too_much	Trả quá nhiều
+debug_product_paid_too_little	Trả quá ít
+debug_product_owned	Đã sở hữu
+debug_product_expensive	Đắt
+leiting_playtest_qq_group_number	Số nhóm QQ: 865209659
+leiting_questionnaire_button	Bảng câu hỏi
+playtest_title	Thử nghiệm alpha Turmoil
+playtest_description	Bạn cần kết nối internet để tham gia thử nghiệm.    Thông báo này chỉ hiển thị một lần. Phiên bản này chỉ dành cho nhóm thử nghiệm kín. Số người chơi được phép tham gia có hạn. Vui lòng chỉ cài phiên bản trò chơi này trên một thiết bị. Mỗi bản trò chơi đều có khóa riêng có thể truy dấu. Không được phép phát tán.
+playtest_join	Tham gia thử nghiệm
+playtest_full	Đã đạt số người tham gia thử nghiệm tối đa. Phiên bản trò chơi này không nhận thêm người chơi mới.
+playtest_error	Lỗi khi yêu cầu quyền truy cập. Máy chủ xác thực đang ngoại tuyến hoặc bạn chưa kết nối internet.
+playtest_complete	Bạn đã hoàn thành phiên bản thử nghiệm hiện tại; hãy chờ nội dung mới trong tương lai nhé! Đừng quên thử cả chế độ Chơi đơn. Cảm ơn bạn đã điền bảng câu hỏi!
+playtest_end	Đợt thử nghiệm đã kết thúc và không thể đăng nhập vào phiên bản hiện tại.
+motd_title	Thông điệp trong ngày
+game_update_checking	Đang kiểm tra bản cập nhật trò chơi
+game_update_available	Phiên bản trò chơi của bạn đã cũ. Vui lòng cập nhật lên phiên bản mới nhất để đăng nhập vào trò chơi.
+game_update_required	Bạn cần dùng phiên bản trò chơi mới nhất để sử dụng tính năng này. Vui lòng cập nhật rồi thử lại.
+userlogin_notloggedin	Nhấn vào đây để đăng nhập
+userlogin_loggedin	Đã đăng nhập với tên @{name}
+userlogin_message	Vui lòng đăng nhập để bật các tính năng trực tuyến, như lưu đám mây.
+userlogin_welcome	Chào mừng, @{name}
+userlogin_required	Bạn cần đăng nhập để làm việc đó. Khi có kết nối internet, vui lòng đăng nhập qua trung tâm tài khoản.
+userlogin_required_simple	Vui lòng đăng nhập để tiếp tục.
+userlogin_required_cancelling	Bạn cần đăng nhập để làm việc đó. Đang hủy thao tác hiện tại.
+userlogin_required_failed	Đăng nhập thất bại. Đang hủy thao tác hiện tại.
+userlogin_loading	Đang đăng nhập, vui lòng chờ...
+register_popup_warning	Bạn sắp mở một trang web để nhập thông tin và đăng ký tài khoản mới.
+username	Tên người dùng
+password	Mật khẩu
+repeat_password	Nhập lại mật khẩu
+email	Địa chỉ email
+passwords_no_match	Hai mật khẩu bạn nhập không khớp. Vui lòng nhập lại mật khẩu.
+register	Đăng ký
+login	Đăng nhập
+logout	Đăng xuất
+logout_settings	Đăng xuất
+create_new_account	Tạo tài khoản mới
+upgrade_purchased_fred	Cảm ơn đã mua hàng ở chỗ Fred! Chúc bạn dùng vui!
+upgrade_purchased_edward	Cảm ơn quý khách! Chúc bạn dùng vui!
+upgrade_purchased_raynor	Rất cảm kích vì quý khách đã ủng hộ! Hẹn sớm gặp lại!
+upgrade_purchased_jack	Cảm ơn bạn đã mua hàng! Bạn sẽ không phải hối tiếc đâu.
+tut_bank_loand_report	Bạn cũng có thể ghé gặp tôi nếu cần vay thêm ít tiền mặt. Hoặc ghé xem báo cáo tài chính về chuyến làm ăn vừa rồi.
+narrative_welcome_factory_tut1	Chào mừng đến nhà máy của tôi! Muốn nâng cấp thiết bị dầu mỏ à? Fred Metal sẽ giúp được đấy!
+narrative_welcome_factory_tut2	Chọn nâng cấp Bề rộng này, tôi sẽ chỉ cho!
+narrative_welcome_factory_tut3	Thế đấy! Cứ thử xem nếu bạn muốn.\nBạn có thể tìm mọi nâng cấp đã mua ở cuối danh sách nâng cấp.
+weekly_you_have_no_score	Bạn chưa chơi thử thách này
+friends_list	Bạn bè
+friends	Bạn bè
+friend_steam_name	Tên Steam: @{name}
+friend_search_results	Kết quả tìm kiếm (@{amount})
+friend_search_results_partial	Kết quả tìm kiếm (@{amount}/@{total})
+friends_filter	Bạn bè (@{amount})
+friends_enter_to_search	Nhấn Enter để tìm kiếm trực tuyến
+incomming_friend_invites	Lời mời kết bạn đến
+outgoing_friend_invites	Lời mời kết bạn đã gửi
+user_not_found	Không tìm thấy người dùng có tên này
+no_friends	Bạn chưa có bạn bè nào
+new_multiplayer_campaign	Bắt đầu chiến dịch nhiều người chơi mới
+new_private_campaign	Bắt đầu chiến dịch riêng tư mới
+search	Tìm kiếm
+private_room_start	Bắt đầu
+game_invite	Lời mời chơi game
+loan_warning	Vay @{loan} thì bạn sẽ phải trả @{interest} tiền lãi vào cuối màn chơi kế tiếp. \nNếu không trả được và bị âm tiền suốt 3 năm liên tiếp, trò chơi sẽ kết thúc!
+landauction_mp_confirm	Xác nhận
+landauction_mp_startrecap	Xem kết quả
+landauction_mp_recaprunning	Đang chạy...
+ranking_1	1
+ranking_2	2
+ranking_3	3
+ranking_4	4
+landauction_mp_intro	Chào mừng đến với phiên đấu giá nhiều người chơi! Phiên này có cách thức hơi khác một chút. Hãy chọn 4 lô đất bạn quan tâm và nhập số tiền muốn trả cho từng lô. Lô bạn trả giá cao nhất sẽ được ưu tiên số 1, các lô sau lần lượt xếp theo mức giá. Khi đã gửi đủ 4 mức giá, bạn hoàn tất. Sau khi mọi người đấu giá đất xong theo cách này, tôi sẽ phân lô. Kết quả đấu giá sẽ được công bố sau tại thị trấn, nhớ đón xem nhé! Chúc đấu giá vui vẻ!
+landauction_mp_continue	Tiếp tục
+ticket_townhall_recap	Xem tóm tắt
+narrative_welcome_townhall_recap	Xem lại thành tích năm ngoái nào!
+narrative_welcome_townhall_recap_yes	Ngươi có muốn nghe tóm lược những bước tiến của mình và các bạn đồng hành chăng? Hãy chứng minh mong muốn ấy bằng cách nhấn nút xác nhận bên dưới.
+landauction_mp_intro1	Tôi đã đổi mới cách đấu giá đất rồi đây! Hãy chọn 4 lô đất bạn quan tâm và cho tôi biết bạn muốn trả bao nhiêu cho từng lô. Lô bạn trả nhiều tiền nhất sẽ là lựa chọn số 1, các lô sau lần lượt xếp theo mức giá. Khi đã gửi đủ 4 mức giá, bạn hoàn tất.
+landauction_mp_intro2	Sau khi mọi người đấu giá đất xong, tôi sẽ phân lô. Kết quả sẽ được công bố sau tại thị trấn, nhớ đón xem nhé! Chúc đấu giá vui vẻ!
+pipe_disallowed_out_of_bounds	Không thể xây\nngoài khu vực
+back	Quay lại
+use_magnifyingglass	Dùng kính lúp
+exit_campaign	Thoát chiến dịch
+close_profits	Đóng bảng lợi nhuận
+credits_developedby	Phát triển bởi
+credits_adaptedandpublished	Chuyển thể và phát hành bởi
+credits_testedswitch	Kiểm thử trên Nintendo Switch bởi
+credits_ceo	Giám đốc điều hành
+credits_cto	Giám đốc công nghệ
+credits_assistantproducer	Trợ lý sản xuất
+credits_leaddeveloper	Trưởng nhóm phát triển
+credits_additionalprog	Lập trình viên bổ sung
+credits_marketing	Tiếp thị
+invalidseed_message	Mã hạt giống không hợp lệ! Mã hạt giống phải có 11 chữ số.
+recap_intro_level_1	@{year}\nMọi người làm ăn ra sao?
+recap_intro_level_2	@{year}\nAi kiếm được nhiều nhất?
+recap_intro_level_3	@{year}\nLợi nhuận, lợi nhuận, lợi nhuận!
+recap_intro_land_1	@{year}\nBạn được lô đất nào?
+recap_intro_land_2	@{year}\nAi sẽ được lô đất béo bở nhất?
+recap_intro_stocks_1	@{year}\nAi thắng cổ phiếu?
+recap_intro_stocks_2	@{year}\nAi sẽ thắng phiên đấu giá cổ phiếu?
+recap_intro_stocks_3	@{year}\nNhanh chân nào, tới phiên đấu giá cổ phiếu!
+stmp_game_moles_used_label	Đội quân chuột chũi
+stmp_game_pipe_length_label	Đại tiệc đường ống
+stmp_game_spendings_total_label	Tay chơi lớn
+stmp_game_spillage_total_label	Suối dầu
+stmp_game_horses_total_label	Người huấn luyện ngựa
+stmp_game_oil_unsold_label	Tay tích trữ
+stmp_game_company_boosted_label	Món hời tuyệt vời
+stmp_game_landlease_first_label	Tằn tiện từng xu
+stmp_game_loans_total_label	Séc khống
+stmp_game_fog_clearance_label	Đào đất mở đường
+stmp_game_moles_used_tooltip	Dùng nhiều chuột chũi máy nhất
+stmp_game_pipe_length_tooltip	Mạng lưới đường ống dài nhất, tính bằng mét
+stmp_game_spendings_total_tooltip	Đầu tư nhiều tiền nhất vào cơ sở hạ tầng
+stmp_game_spillage_total_tooltip	Làm tràn nhiều dầu nhất
+stmp_game_horses_total_tooltip	Mua nhiều ngựa nhất
+stmp_game_oil_unsold_tooltip	Tích trữ nhiều dầu chưa bán nhất
+stmp_game_company_boosted_tooltip	Mức tăng giá công ty cao nhất
+stmp_game_landlease_first_tooltip	Rút hợp đồng thuê đất sớm nhất
+stmp_game_loans_total_tooltip	Mắc nợ nhiều nhất
+stmp_game_fog_clearance_tooltip	Khám phá được nhiều ô đất nhất
+welcome	Chào mừng
+multiplayer_game_entry_stocks	@{stocks}% cổ phần
+multiplayer_game_entry_turn_waiting	Lượt @{turn} - Đang chờ...
+multiplayer_game_entry_turn_ready	Lượt @{turn} - SẴN SÀNG!!
+multiplayer_game_entry_gameover	Đã hoàn thành
+multiplayer_game_entry_lost	Kết thúc ván
+accept	Chấp nhận
+mulitplayer_gameinvite_message	Bạn có muốn chấp nhận lời mời chơi không?
+multiplayer_gameinvite_title	Lời mời chơi mới
+multiplayer_gameinvite_subtile_declined	Nhấn để ẩn
+multiplayer_gameinvite_subtile_accept	Nhấn để chấp nhận hoặc từ chối
+multiplayer_gameinvite_subtile_waiting	Đang chờ những người chơi khác
+multiplayer_stockauction_placeholder	Nhập giá của bạn tại đây
+multiplayer_stockauction_max_offer	Mức giá cao nhất:
+multiplayer_stockauction_min_offer	Mức giá thấp nhất:
+multiplayer_stockauction_stock_amount	Giá bạn trả cho @{stocks}% cổ phần
+friend_request_incomming	Lời mời kết bạn
+friend_request_outgoing	Đang chờ phản hồi...
+block_friend_request	Chặn lời mời kết bạn
+find_friends	Tìm bạn bè
+friend_remove	Bạn có chắc muốn xóa @{friend} khỏi danh sách bạn bè không?
+narrative_preendgame_won_player_mp	Làm tốt lắm! Bạn đã giành được đa số cổ phần và sẽ trở thành Thị trưởng mới! Ván chơi kết thúc tại đây. Mời bạn đến dự buổi lễ nhỏ nhé!
+narrative_preendgame_won_rival_mp	Tiếc quá! Đối thủ đã giành được đa số cổ phần và sẽ trở thành Thị trưởng mới. Hãy coi chừng, đừng để đối thủ gom quá nhiều cổ phần từ sớm! Mời bạn đến dự buổi lễ nhỏ nhé!
+narrative_endgame_winner_human_mp	Làm tốt lắm! Bạn đã nắm giữ hơn một nửa cổ phần của thị trấn! Bạn đã thắng chiến dịch và sẽ trở thành Thị trưởng mới. Mời bạn đến dự buổi lễ nhỏ nhé!
+narrative_endgame_winner_rival_mp	@{tenant} nắm giữ @{share}% cổ phần của thị trấn và đã thắng ván chơi! Chúc bạn may mắn hơn lần sau. Mời bạn đến dự buổi lễ nhỏ nhé!
+narrative_endgame_round1_loser_human_mp	Vẫn chưa có người thắng! Vì vậy, cổ đông nắm ít cổ phần nhất (và ít tiền nhất nếu hòa) sẽ phải rời cuộc chơi. Tiếc là người đó lại là bạn, @{tenant}.
+narrative_endgame_round2_loser_human_mp	Vẫn chưa có người thắng! Vì vậy, chúng ta sẽ phải chia tay cổ đông nắm ít cổ phần nhất (và ít tiền nhất nếu hòa). Tiếc là người đó lại là bạn, @{tenant}.
+narrative_endgame_loser_continue	Vậy là cuộc chơi của bạn kết thúc, nhưng nhớ quay lại xem thống kê chung cuộc và ai sẽ thắng nhé! Cảm ơn bạn đã chơi, chúc may mắn hơn lần sau!
+narrative_campaignstart_mp	Xình xịch! Mạng lưới đường sắt ngày càng mở rộng của tôi đã đưa chúng ta đến những vùng đất mới giàu dầu mỏ! \nHãy dùng tiền mua thiết bị khoan rồi thử sức nào. Lô đất đầu tiên miễn phí!
+narrative_campaign_firstrecap1_mp	Chào mừng trở lại! Mỗi lần bạn trở về sau một chuyến khai thác, tôi sẽ cho bạn xem tóm tắt năm vừa qua, bao gồm kết quả các phiên đấu giá bạn đã tham gia.
+narrative_campaign_firstrecap2_mp	Vậy thì lấy bỏng ngô ra nào, cùng xem mọi người làm ăn ra sao nhé!
+mp_stockexchange_remaining	Còn @{rounds} lượt đấu giá cổ phiếu, tính cả lượt này
+mp_matchpoint_1opponent	Chú ý! Nếu @{player} thắng phiên đấu giá cổ phiếu này, họ sẽ thắng cả ván!
+mp_matchpoint_2opponents	Nếu @{player1} hoặc @{player2} thắng phiên đấu giá cổ phiếu này, họ sẽ thắng cả ván!\nSát nút rồi!
+mp_matchpoint_you	Chiến thắng đã ở ngay trước mắt! Nếu thắng phiên đấu giá cổ phiếu này, bạn sẽ thắng cả ván!
+mp_matchpoint_you_and_opponent	Coi chừng! Nếu thắng phiên đấu giá cổ phiếu này, bạn sẽ thắng cả ván...\nNhưng nếu @{player} thắng phiên này, họ sẽ thắng!\nVào cuộc thôi!
+mp_bankrupt_rival	Một đối thủ đã phá sản! @{player} không còn cơ hội tranh đua nữa.
+mp_bankrupt_you	Bạn đã thua lỗ suốt ba năm liên tiếp. Tôi rất tiếc, nhưng giờ bạn đã phá sản! Buồn thay, cuộc chơi của bạn cũng kết thúc tại đây.
+lobbymenu_tojoinmenu	Chiến dịch\nmặc định
+lobbymenu_tojoinmenu_subtitle	đối thủ ngẫu nhiên
+lobbymenu_custom	Ván chơi\ntùy chỉnh
+lobbymenu_custom_subtitle	chơi cùng bạn bè
+lobbymenu_playwithfriends	Chơi cùng bạn bè
+profilemenu_multiplayer_wins	Số trận thắng nhiều người chơi
+profilemenu_challenges	Thử thách hằng tuần
+profilemenu_top	Tốp
+profilemenu_3	3
+profilemenu_weekly	Hằng tuần
+profilemenu_area	Khu vực
+profilemenu_rank	Hạng
+profilemenu_weekly_date	Ngày thử thách tuần
+profilemenu_money	Điểm
+profilemenu_wins_times	@{amount} lần
+settings_scanner_scope	Phóng to hình ảnh máy quét
+settings_ctrl_to_toggle_elbow	Ctrl+nhấp chuột để khóa van
+big_dept_giveup_sp	Bạn đang ngập trong nợ nần! Bạn có chắc muốn cố gắng tiếp không? Bạn luôn có thể bắt đầu chiến dịch mới.\n\nHãy nhớ: thua lỗ 3 năm liên tiếp là bị loại khỏi cuộc chơi!\n\nBỏ cuộc?
+big_dept_giveup_mp	Bạn đang ngập trong nợ nần! Bạn có chắc muốn cố gắng tiếp không? Bạn luôn có thể bắt đầu chiến dịch mới.\n\nHãy nhớ: thua lỗ 3 năm liên tiếp là bị loại khỏi cuộc chơi!\n\nBỏ cuộc?
+activegame_time_remaining	Còn lại
+multiplayer_waiting_for_player	Đang chờ người chơi
+not_allowed_to_watch_challenge_replay	Bạn không thể xem lại thử thách hiện đang diễn ra cho đến khi gửi điểm số.
+endgamecinematic_mayormessage	Đến lúc nói lời tạm biệt...\n\nXin chúc mừng @{winner} đã thắng ván chơi và giành được chuyến tàu xịn của tôi!
+endgamecinematic_skip	Bỏ qua đến phần thống kê
+endgamecinematic_exit	Thoát
+credits_header_pipe_length	Số mét đường ống đã xây
+credits_entry_pipe_length	@{value} mét
+credits_header_sold_oil	Dầu đã bán
+credits_entry_sold_oil	@{value} thùng
+credits_header_unsold_oil	Dầu chưa bán
+credits_entry_unsold_oil	@{value} thùng
+credits_header_horses_bought	Số ngựa đã mua
+credits_entry_horses_bought	@{value} con ngựa
+credits_header_moles_bought	Số chuột chũi máy đã mua
+credits_entry_moles_bought	@{value} con chuột chũi máy
+credits_header_spendings	Tiền đã chi trong màn
+credits_entry_spendings	$@{value}
+credits_header_spillage	Dầu bị tràn
+credits_entry_spillage	@{value} thùng
+credits_header_in_level_loaned	Tiền đã vay trong màn
+credits_entry_in_level_loaned	$@{value}
+credits_header_stocks	Cổ phần sở hữu cuối cùng
+credits_entry_stocks	@{value}%
+credits_header_average_oil_price	Giá bán dầu trung bình
+credits_entry_average_oil_price	@{value}
+credits_header_total_town_loans	Tiền đã vay trong thị trấn
+credits_entry_total_town_loans	$@{value}
+credits_header_total_saloon_offer_spendings	Tiền chi cho thương lượng ở Quán rượu
+credits_entry_total_saloon_offer_spendings	$@{value}
+credits_header_total_stock_spendings	Tiền chi mua cổ phần
+credits_entry_total_stock_spendings	$@{value}
+credits_header_total_upgrade_unlock_spendings	Tiền chi mua nâng cấp trong thị trấn
+credits_entry_total_upgrade_unlock_spendings	$@{value}
+credits_header_best_stocks_before_endgame	Cổ phần trước các phiên đấu giá cuối game
+credits_entry_best_stocks_before_endgame	@{value}%
+credits_header_total_profit	Tổng tiền kiếm được trong màn
+credits_entry_total_profit	$@{value}
+mp_endgameloser_wait	Chúng tôi sắp quyết định ai sẽ trở thành thị trưởng mới rồi! Khi có người thắng cuộc, tôi sẽ báo cho anh biết. Sau đó, ta sẽ làm một buổi lễ nhỏ để mừng quãng thời gian đồng hành cùng nhau!
+already_has_username	Bạn đã có tên người dùng rồi!
+username_wrong_length	Tên người dùng phải dài từ 3 đến 12 ký tự
+already_in_use	Tên người dùng này đã có người sử dụng
+username_contains_banned_word	Tên người dùng chứa từ hoặc ký tự không được phép
+username_invalid_characters	Tên người dùng chứa ký tự không được phép.
+register_username_only_numbers	Tên người dùng không thể chỉ gồm các chữ số!
+select_username	Vui lòng nhập tên người dùng bạn muốn sử dụng.\n\nTên phải dài từ 3 đến 12 ký tự và không được chỉ gồm các chữ số.
+confirm	Xác nhận
+enter_username_placeholder	Nhập tên người dùng
+credits_publisher	Nhà phát hành
+owned_upgrade	Đã sở hữu
+upgrade_header_available	Có sẵn
+upsell_turmoil_page1	Khám phá ba khu vực mới và thỏa sức vui chơi hàng giờ với những cuộc khoan dầu đầy thú vị!
+upsell_turmoil_page2	Khoan xuyên đá, tìm kim cương, dùng khí đốt để đẩy giá dầu lên và mua cổ phần thị trấn để trở thành thị trưởng mới!
+upsell_thio_page1	The Heat Is On mở ra một khu vực hoàn toàn mới với cơ chế mắc-ma, cho bạn thỏa sức vui chơi hàng giờ với những cuộc khoan dầu đầy thú vị!
+upsell_thio_page2	Tìm mọi cổ vật ẩn dưới lòng đất, chơi bài ở Quán rượu và trả giá cao hơn đối thủ trong phiên đấu giá cổ phần mới!
+upsell_is_guest	Bạn hiện đang chơi với tư cách khách. Vui lòng đăng nhập hoặc đăng ký để liên kết giao dịch mua với tài khoản.
+dlc_area_title1	Plainview
+dlc_area_title2	Magma Meadows
+dlc_area_title3	Volcanic Lands
+startup_no_connection	Không thể kết nối với máy chủ. Hãy kiểm tra kết nối hoặc thử lại sau
+startup_newer_version	Đã có phiên bản trò chơi mới hơn. Vui lòng cập nhật trò chơi rồi thử lại.
+user_agreement	Thỏa thuận người dùng
+privacy_agreement	Thỏa thuận quyền riêng tư
+accept_agreements	Nhấn vào đây để xem <u><#003FFF><link>thỏa thuận người dùng</link></color></u> và <u><#003FFF><link>chính sách quyền riêng tư</link></color></u>
+menu_upsell_poster	<size=+15>Mở khóa</size>\nBản đầy đủ
+menu_upsell_ribbon	Mua ngay
+user_settings	Người dùng
+user_settings_title	Cài đặt người dùng
+notify_campaign_trial_end	Này anh bạn, chuyến phiêu lưu làm ăn hôm nay đến đây thôi! Mong rằng ta sẽ tiếp tục cuộc phiêu lưu này trong bản đầy đủ nhé!
+upsell_singlegame_text	<style="Title">Xem quảng cáo để chơi hoặc mua bản đầy đủ!</style>\n\n-Thỏa sức khoan dầu hàng giờ, không quảng cáo\n -Ba khu vực mới và một hòn đảo thưởng\n-Khoan xuyên đá, khai thác khí đốt và tìm kim cương\n -Mua cổ phần thị trấn để trở thành thị trưởng mới!\n
+upsell_singlegame_text_no_ad	<style="Title">Mua bản đầy đủ!</style>\n\n -Ba khu vực mới và một hòn đảo thưởng\n -Khoan xuyên đá, khai thác khí đốt và tìm kim cương\n -Mua cổ phần thị trấn để trở thành thị trưởng mới!\n
+upsell_singlegame_buy	Mua
+upsell_singlegame_watch_ad	Xem quảng cáo
+upsell_ad_load_error	Không phát được quảng cáo. Vui lòng thử lại sau hoặc liên hệ đội ngũ hỗ trợ khách hàng.
+challenge_newer_version_required	Bạn cần phiên bản trò chơi mới hơn để chơi thử thách này
+sale	Giảm giá
+playwagon_campaign_trial_end	Bạn có thể tiếp tục chiến dịch sau khi nâng cấp lên bản đầy đủ.
+product_purchase_disconnected	Không thể xác thực giao dịch mua. Vui lòng kiểm tra kết nối internet rồi khởi động lại trò chơi.
+product_purchase_error	Giao dịch mua đã bị hủy hoặc xảy ra lỗi.\nVui lòng liên hệ bộ phận hỗ trợ nếu bạn đã thanh toán nhưng chưa nhận được sản phẩm.
+product_purchase_success_turmoil	Cảm ơn bạn đã mua hàng. Giờ đây, bạn có thể chơi toàn bộ chiến dịch; các màn chơi đơn và thử thách hằng ngày cũng không có quảng cáo!
+product_purchase_success_thio	Cảm ơn bạn đã mua hàng. Giờ đây, bạn có thể chơi chiến dịch The Heat Is On!
+product_load_error	Lỗi: Không thể tải sản phẩm.\nVui lòng kiểm tra kết nối mạng hoặc thử lại sau
+product_name_turmoil	Chiến dịch Turmoil
+product_name_thio	The Heat Is On
+product_purchase_wait_for_confirmation	Vui lòng đợi một lát trong khi chúng tôi kiểm tra trạng thái giao dịch mua của bạn.
+product_purchase_finalize_restart	Mua hàng thành công. Vui lòng khởi động lại trò chơi để hoàn tất giao dịch.
+product_purchase_connection_lost	Đã xảy ra sự cố khi kết nối với máy chủ trò chơi. Vui lòng kiểm tra kết nối internet rồi khởi động lại trò chơi.
+product_purchase_could_not_validate	Sản phẩm của bạn đang được giao chậm. Vui lòng khởi động lại trò chơi sau năm phút. Nếu vẫn chưa nhận được sản phẩm, hãy liên hệ bộ phận hỗ trợ.
+product_purchase_please_wait	Nhấn OK để xác thực giao dịch mua. Quá trình này có thể mất đến một phút.
+product_purchase_did_not_purchase	Tôi không thực hiện giao dịch mua nào.
+startup_no_connection_overseas	Không thể kết nối với máy chủ trò chơi. Bạn có thể tiếp tục chơi với tư cách khách.
+no_connection	Không có kết nối mạng
+anti_addiction_rules	Quy định chống nghiện game
+highscore_my_score	Điểm của tôi
+highscore_top_score	Cao nhất
+singlegame_locked	Chơi chiến dịch để mở khóa khu vực này!
+settings_skip_loading_screens	Bỏ qua mẹo trên màn hình tải
+daily_title	Thử thách hằng ngày
+ingame_daily_desc	Chào mừng đến với Thử thách hằng ngày! Hãy kiếm thật nhiều tiền để trở thành ông trùm dầu mỏ số một hôm nay!
+ingame_daily_desc_fertile	Hôm nay, ta đến Vùng đất màu mỡ, nơi Turmoil ở dạng đơn giản nhất. Không đá, không khí đốt, chỉ có dầu!
+ingame_daily_desc_desert	Hôm nay, ta đến Sa mạc, chẳng phải món tráng miệng đâu nhé! Ngoài dầu, nơi đây còn có đá.
+ingame_daily_desc_plains	Thử thách hôm nay đưa ta đến Đồng bằng, nơi có dầu, đá và khí đốt.
+ingame_daily_desc_snow	Thử thách hằng tuần hôm nay là thử thách khó nhất: có dầu, đá và chỉ một ít khí đốt mà bạn cần làm cho nó lan rộng bằng nâng cấp nhiệt địa tầng.
+ingame_daily_desc_island	Hôm nay, Turmoil mở tiệc mua sắm miễn phí trong 1 phút: tha hồ gom hàng tấn dầu và khí đốt!
+daily_rank	Xếp hạng Thử thách hằng ngày hiện tại:
+profilemenu_challenges_daily	Thử thách hằng ngày
+profilemenu_daily	Hằng ngày
+profilemenu_date	Ngày
+not_allowed_to_watch_challenge_replay_daily	Bạn không thể xem bản phát lại của thử thách hằng ngày đang diễn ra cho đến khi gửi điểm số.
+graphics	Đồ họa
+save_and_quit	Lưu và thoát
+quit_confirmation	Bạn có thực sự muốn thoát trò chơi không?
+higher_lower_win	Thắng
+wegame_connectionlost	WeGame mất kết nối. Đang thoát trò chơi.
+wegame_timesup	Theo hệ thống chống nghiện game, vì bạn chưa đủ tuổi nên chỉ được chơi 1,5 giờ vào ngày thường. Hôm nay bạn đã chơi 1 giờ. Hãy nghỉ ngơi một chút. Trò chơi sẽ được lưu.
+rate_us	Thích Turmoil chứ?\nHãy đánh giá trò chơi
+rate_button	Đánh giá
+loan_amount	Khoản vay: @{amount}
+replay_by	Bản phát lại của:\n@{username}
+replay_info_multiplayer	Năm:\n@{year}
+replay_info_challenge_daily	Thử thách hằng ngày:\n@{date}
+replay_info_challenge_weekly	Thử thách hằng tuần:\n@{from} đến @{to}
+watch_challenge_replay_popup	Bạn có muốn xem bản phát lại của @{username} không?
+watch_challenge_replay_popup_title	Xem bản phát lại
+replay	Phát lại
+play_challenge_already_played	Bạn đã chơi thử thách này rồi nên không thể chơi lại.\nVui lòng chờ thử thách mới bắt đầu rồi hãy chơi tiếp.
+update_in_30_minutes	Trò chơi sẽ cập nhật sau @{hours}:@{minutes}:@{seconds}.\nTiến độ màn chơi của bạn có thể bị mất trong lúc cập nhật!\nHãy hoàn thành màn chơi trước thời điểm này.
+update_header	Trò chơi sắp cập nhật!
+update_quit	Máy chủ trò chơi sẽ tắt để cập nhật theo lịch. Bạn có thể kết nối lại sau khoảng 15 phút. Trò chơi sẽ thoát ngay bây giờ.
+login_blocked	Tài khoản của bạn đã bị khóa!\nBạn không thể đăng nhập nữa.
+webrequest_waiting	Đang chờ kết nối
+webrequest_waiting_retries	Thử lại @{retries} lần
+loading_screen_error	Đã xảy ra lỗi khi tải.
+third_party_licenses	Giấy phép bên thứ ba
+settings_show_land_auction_confirmation	Hiện xác nhận khi trả giá trong phiên đấu giá đất
+steam_server_error	Máy chủ gặp lỗi khi xác minh bạn sở hữu Turmoil
+steam_error_dont_own_game	Steam không thể xác minh bạn sở hữu Turmoil
+steam_error_not_connected	Không thể kết nối với Steam! Vui lòng đảm bảo Steam đang chạy.
+steam_old_progress_popup	Turmoil đã được cập nhật và không còn tương thích với các bản lưu chiến dịch cũ. Nếu thực sự muốn tiếp tục chiến dịch cũ, bạn cần chọn nhánh trò chơi "Old campaign compatible" trên Steam.\n\nĐể chuyển sang nhánh này, hãy vào Turmoil trên Steam, chọn Properties rồi chọn thẻ Betas. Trong danh sách thả xuống, chọn "Old campaign compatible". Phiên bản này sẽ được tải xuống.\n\nĐừng quên tắt bản beta sau khi hoàn thành chiến dịch để nhận các bản cập nhật mới nhất.
+shop	Cửa hàng
+shop_name_turmoil	Giấy phép khoan dầu
+shop_name_thio	Vé tàu
+shop_desc_turmoil	Giấy phép khoan dầu cho phép bạn tham gia chiến dịch, đồng thời gỡ bỏ quảng cáo!
+shop_desc_thio	Cần có Vé tàu để đến một khu vực khoan dầu hoàn toàn mới. Bạn có thể dùng vé để chơi chiến dịch mở rộng The Heat Is On.
+shop_purchase	Mua @{item}
+shop_use	Kích hoạt @{item}
+shop_activated	Đã kích hoạt @{item}!
+shop_owned	Đang sở hữu: x@{count}
+shop_title	Cửa hàng
+shop_dialog	Chào mừng đến cửa hàng của tôi! Bạn có muốn mua Giấy phép khoan dầu không?
+shop_purchase_success	Mua thành công! Đừng quên kích hoạt @{item}!
+shop_activated_turmoil	Bạn đã kích hoạt Giấy phép khoan dầu. Giờ bạn có thể chơi toàn bộ chiến dịch và tham gia thử thách hằng ngày mà không cần xem quảng cáo.
+shop_activated_thio	Bạn đã kích hoạt Vé tàu, cho phép bạn chơi chiến dịch The Heat Is On!
+playwagon_mp_endgame	Không còn khu đất nào để khoan nữa!
+cosmetics_frame_farm	Nông trại
+cosmetics_frame_fossil	Hóa thạch
+cosmetics_frame_golden	Mạ vàng
+cosmetics_frame_lab	Phòng thí nghiệm
+cosmetics_frame_money	Tiền
+cosmetics_frame_pipe	Đường ống
+cosmetics_frame_prison	Nhà tù
+cosmetics_frame_rock	Đá
+cosmetics_frame_stamp	Con tem
+cosmetics_frame_standard	Tiêu chuẩn
+cosmetics_frame_wanted	Truy nã
+cosmetics_save_changes_popup	Bạn có muốn lưu thay đổi hồ sơ trước khi đóng không?
+guy_name_short_ida	Ida
+guy_name_short_pedro	Pedro
+savefile_migration_header	Chuyển dữ liệu lưu ngoại tuyến
+savefile_migration_body	Bạn có muốn tiếp tục chơi bằng ô lưu ngoại tuyến hiện có không? Ô này bao gồm cả tiến trình chiến dịch của bạn.
+savefile_migration_conflict_header	Xung đột khi chuyển dữ liệu lưu ngoại tuyến
+savefile_migration_conflict_body	Các tệp lưu khi chơi ngoại tuyến bị xung đột với tệp trên đám mây. Bạn có muốn ghi đè các tệp lưu trên đám mây không?
+saveslot_menu_header	Phát hiện nhiều ô lưu
+saveslot_menu_body	Hãy chọn một ô lưu để tiếp tục chơi.
+saveslot_item_offline_save	Bản lưu ngoại tuyến
+saveslot_item_no_username	ID người dùng @{userid}
+progress_load_error_header	Lỗi tải màn chơi
+progress_load_error_body	Đã xảy ra lỗi khi bắt đầu hoặc tiếp tục màn chơi. Tiến trình màn chơi của bạn sẽ bị mất. Vui lòng thử lại.
+replay_load_error_header	Lỗi tải bản phát lại
+replay_load_error_body	Đã xảy ra lỗi khi khởi tạo bản phát lại. Bạn sẽ được đưa về menu chính.
+narrative_endgame_0_stocks	Một người trong hai người thậm chí còn chẳng sở hữu cổ phần. Vậy nên @{tenant} sẽ phải thu dọn đồ đạc mà đi.
+game_not_based_on_life	test
+name_change_error_header	Lỗi đổi tên người dùng
+not_allowed_to_change_yet	Bạn chưa được phép đổi tên.
+user_id_does_not_exist	Người dùng không tồn tại
+less_than_greater_than_not_allowed	Tên người dùng không được chứa "<" hoặc ">"
+mp_leave_game_header	Bạn đã rời khỏi trận đấu
+mp_leave_game_header_afk	Hết giờ lượt
+mp_leave_game_body	Bạn đã rời @{games} trận đấu. Nếu rời quá @{limit} trận, bạn sẽ bị đưa vào hàng chờ ưu tiên thấp cùng những người chơi thường xuyên bỏ trận.
+mp_leave_game_body_low_priority	Bạn đã rời @{games} trận đấu. Giờ bạn đang ở hàng chờ ưu tiên thấp. Nếu tổng số trận bạn rời vượt quá @{limit}, bạn sẽ bị cấm chơi nhiều người tạm thời. Bạn sẽ trở lại hàng chờ thường sau @{remainingDays} ngày.
+mp_status_landauction	Cần đấu giá đất
+mp_status_stockauction	Cần đấu giá cổ phiếu
+mp_status_level	Cần chơi một màn
+mp_status_finished	Đã hết lượt!
+mp_status_bot	Đây là đối thủ máy
+mp_status_auction	Cần đấu giá đất hoặc cổ phiếu
+mp_status_empty	Vị trí trống
+mp_status_rank1	Hạng 1
+mp_status_rank2	Hạng 2
+mp_status_rank3	Hạng 3
+mp_status_rank4	Hạng 4
+campaign_demo_introduction	Bản chơi thử chiến dịch miễn phí kết thúc sau sáu vòng, \nsau đó bạn vẫn có thể chơi các ván đơn và tham gia thử thách hằng ngày.\nĐể hoàn thành chiến dịch, hãy mua trọn bộ Turmoil.
+popup_error_gamepad_disconnected	Mất kết nối với tay cầm đang dùng! Nhấn {Confirm} để tiếp tục.
+popup_error_gamepad_disconnected_alt	Mất kết nối với tay cầm đang dùng! Nhấn {Confirm} để tiếp tục.
+popup_error_user_lost	Mất kết nối với người dùng đang hoạt động! Nhấn {Confirm} để tiếp tục hoặc {Cancel} để đăng nhập.
+popup_error_wrong_profile	Sai hồ sơ người dùng! Nhấn {Confirm} để tiếp tục hoặc {Cancel} để đăng nhập.
+popup_error_signout_warning	Bạn có chắc muốn đăng xuất không? Nhấn {Confirm} để tiếp tục hoặc {Cancel} để hủy.
+popup_error_header	LỖI
+gamepad_confirm_to_continue	Nhấn {Confirm} để tiếp tục!
+tut_gamepad_navigator1	Để di chuyển qua các món đồ có thể mua, nhấn {LeftHudBarAccess} để chọn món đầu tiên bên trái trong danh sách. Sau đó nhấn {Confirm} để xác nhận.
+tut_gamepad_navigator2	Bạn cũng có thể dùng {RightHudBarAccess} để chọn các món ở phía bên phải.
+tut_gamepad_navigator3	Bạn cũng có thể dùng {FastHudBarAccess} để chọn món vừa mua gần nhất. Nhấn {ExitHudBarAccess} để thoát chế độ chọn món!
+tut_gamepad_zoom_in	Nhấn {Zoom} khi ở dưới lòng đất để phóng to.
+tut_gamepad_panning	Bạn có thể di chuyển màn chơi bằng cách di chuyển con trỏ trên màn hình.
+tut_gamepad_zoom_out	Nhấn {Zoom} ở bất kỳ đâu trên màn hình để thu nhỏ.
+player_needs_to_play_existing	Hãy chơi lượt đầu tiên trong trận hiện có trước khi bắt đầu trận mới.
+player_reached_match_limit	Bạn đã đạt giới hạn số trận có thể chơi cùng lúc. Hãy thử lại sau khi một trận kết thúc.
+player_conceded_too_many	Trước đây bạn đã rời quá nhiều trận. Để duy trì hàng chờ lành mạnh, bạn không thể bắt đầu trận mới. Nếu cho rằng thông báo này xuất hiện nhầm, vui lòng liên hệ bộ phận hỗ trợ. Bạn có thể chơi lại sau @{reaminingTime} giờ.
+saloon_offer_bought	Chốt
+mp_stock_auction_all_in	Tất tay
+tut_silo_fail	Có vẻ bạn đã xây quá nhiều giàn khoan nên không còn chỗ đặt bồn chứa. Lần sau, hãy chừa lại một khoảng trống nhé!
+recap_offer_saloon_left	Giá sàn của Left Inc.\n\n$@{oilprice}
+recap_offer_saloon_right	Giá sàn của Right Inc.\n\n$@{oilprice}
+recap_offer_saloon_interest	Giảm lãi suất vay ngân hàng\n\n@{percentage}%
+recap_offer_saloon_spillage_discount	Giảm tiền phạt tràn dầu\n\n@{percentage}%
+recap_offer_saloon_spillage_free	Bỏ qua tiền phạt tràn dầu
+recap_offer_saloon_prospect	Mảnh đất tốt nhất do Anthony chỉ ra
+recap_townloans	Tiền lãi đã trả cho các khoản vay của thị trấn\n\n@{interest}
+watch_ad_header	Xem quảng cáo
+watch_ad_singlegame	Xem quảng cáo để chơi một ván đơn?
+watch_ad_challenge	Xem quảng cáo để tham gia thử thách hằng ngày?
+watch_ad_campaign	Xem quảng cáo để chơi màn tiếp theo trong chiến dịch?
+loading_ad	Đang tải quảng cáo, vui lòng chờ
+menu_x1_sign_out	Đăng xuất
+menu_x1_achievements	Thành tích
+introduce_area2start_mayor_area2_mp	Nhu cầu dầu mỏ đưa chúng ta đến sa mạc! Ở đây, dưới lòng đất có thể có đá, nên hãy cân nhắc nâng cấp mũi khoan.\nĐây cũng là nơi diễn ra phiên đấu giá cổ phần đầu tiên của tôi. Đấu giá cổ phần rất quan trọng nếu bạn muốn trở thành thị trưởng tiếp theo!
+mp_playtest_welcome	Chào mừng bạn đến với đợt thử nghiệm Turmoil nhiều người chơi. Để nhận thông báo khi đến lượt tiếp theo, vui lòng nhập email của bạn.\n\nChúng tôi chỉ gửi thông báo lượt chơi, không gửi nội dung nào khác.\n\nKhi nhập email, bạn đồng ý cho phép chúng tôi lưu email đến khi đợt thử nghiệm kết thúc.
+mp_playtest_agree	Tôi đồng ý
+mp_playtest_disagree	Tôi không đồng ý, thoát trò chơi
+mp_leave_message	Bạn có chắc muốn rời đi không? Bạn vẫn cần:
+mp_leave_message_land	Đấu giá đất
+mp_leave_message_stocks	Đấu giá cổ phiếu
+mp_leave_message_level	Chơi một màn
+mp_player_left	Có vẻ @{name} đã rời đi.\n\n@{tenant} sẽ tiếp quản vị trí của họ.
+mp_player_afk_kicked	@{name} đã bị loại khỏi trận đấu vì không hoạt động quá lâu.\n\n@{tenant} sẽ tiếp quản vị trí của họ.
+mp_player_afk_skipped	Lượt của @{name} đã bị bỏ qua vì họ mất quá nhiều thời gian.
+mp_player_afk_skipped_self	Lượt của bạn đã bị bỏ qua vì bạn mất quá nhiều thời gian.
+mp_campaign_desc_turmoil_mpmap	Số lượt: 12\n\nKiểu phát triển khí đốt: Giãn nở nhiệt (vẽ vòng tròn quanh các túi khí)
+mp_campaign_desc_turmoil	Số lượt: 40\n\nKiểu phát triển khí đốt: Giãn nở nhiệt (vẽ vòng tròn quanh các túi khí)
+mp_campaign_desc_thio	Số lượt: 30\n\nKiểu phát triển khí đốt: Mắc-ma (dùng giếng mắc-ma để chuyển dầu thành khí)
+mp_difficulty_desc_10	AI có trình độ tương đương chiến dịch chơi đơn
+mp_difficulty_desc_20	AI nhỉnh hơn chế độ Cổ điển một chút, nhưng chưa bằng chế độ Chuyên gia
+mp_difficulty_desc_30	AI có trình độ tương đương chiến dịch chế độ Chuyên gia
+mp_ai_desc_10	Đối thủ máy (cổ điển)
+mp_ai_desc_20	Đối thủ máy (trung cấp)
+mp_ai_desc_30	Đối thủ máy (chuyên gia)
+mp_difficulty_name_10	Cổ điển
+mp_difficulty_name_20	Trung cấp
+mp_difficulty_name_30	Chuyên gia
+mp_game_options	Tùy chọn trò chơi
+mp_stock_prev_winner	Giá thắng đấu giá năm trước:
+mp_stock_win_condition	Sở hữu 51% cổ phiếu để thắng trò chơi!
+mp_stock_finals_tooltip	Chung kết - Vòng @{round}
+delete_button_tooltip	Bật/tắt chế độ xóa
+mp_landauction_empty_offer	Đặt giá đấu trên bản đồ
+mp_stock_loan_explanation	Mức giá tối đa của bạn bị giới hạn bởi các khoản vay. Bạn không thể dùng tiền vay để đấu giá cổ phiếu.
+lobbymenu_time_almost_up	Lượt chơi sắp kết thúc
+temp_no_usernames_allowed	Hiện không thể đổi tên người dùng. Vui lòng thử lại vào ngày mai.
+active_game_filters_ready	Sẵn sàng!
+active_game_filters_waiting	Đang chờ...
+active_game_filters_finished	Đã xong
+campaign_info_header	Thông tin chiến dịch
+campaign_info_turn_timer	Thời gian mỗi lượt: @{hours} giờ
+campaign_info_starting_money	Tiền khởi điểm: @{money}
+campaign_info_ai_difficulty	Đối thủ máy: @{difficulty}
+offline	Ngoại tuyến
+online	Đang trực tuyến
+friend_requests	Lời mời kết bạn
+search_for_players	Tìm người chơi
+campaign_setting_header	Chiến dịch
+ai_setting_header	Đối thủ do máy điều khiển
+turn_time_setting_header	Thời gian lượt
+starting_money_setting_header	Tiền khởi đầu
+fill_with_ai_setting	Lấp chỗ trống bằng đối thủ do máy điều khiển
+portraits_toggle	Ảnh chân dung
+frames_toggle	Khung ảnh
+save_changes	Lưu thay đổi
+mp_invite_pending_subtitle	Được @{name} mời
+custom_game_start	Gửi lời mời
+change_username_warning_body	Bạn có chắc muốn đổi tên người dùng thành @{newUsername} không?\nMỗi tháng bạn chỉ có thể đổi tên người dùng một lần.
+change_username_warning_header	Cảnh báo đổi tên người dùng
+exit_replay	Thoát phát lại
+multiplayer_gameinvite_subtile_declined_pc	Đã từ chối lời mời
+setting_accessibility_submenu	Trợ năng
+setting_accessibility_textsize	Bật chữ lớn hơn cho các thành phần động trong màn chơi
+setting_accessibility_disable_company_mousewheel	Tắt dùng con lăn chuột để phân xe ngựa cho công ty
+setting_accessibility_dyslexic_friendly_font	Thay phông chữ bằng loại thân thiện với người mắc chứng khó đọc
+change_username_days_left	Còn @{daysLeft} ngày nữa.
+mp_disabled_leaving_penalty	Bạn có thể rời trận này mà không bị phạt.
+new	Mới!
+mp_leave_kick_message	Lưu ý! Nếu quay về menu chính trước khi hoàn thành màn đầu tiên, bạn sẽ rời trận này vĩnh viễn!
+single_game_ready	Trận đơn - Sẵn sàng!
+single_game_intro_subtitle	Đạt điểm cao nhất trong một màn để giành chiến thắng.
+single_game_intro_contents	Trong màn này
+mp_status_finished_single_game	đã hoàn thành màn chơi!
+mp_status_level_single_game	đang chờ chơi màn của mình!
+mp_help_1	Chào mừng đến với Turmoil nhiều người chơi! Hãy thách đấu bạn bè và những người chơi khác trong một ván Turmoil. Bạn có thể chọn chơi một trận đơn hoặc cả chiến dịch. (Chúng tôi khuyên bạn nên hoàn thành trò chơi gốc trước khi chơi nhiều người.)
+mp_help_2	Thắng chiến dịch bằng cách mua hơn 50% cổ phần. Xem mọi kết quả trận đơn, chiến dịch và thử thách hằng tuần trong mục thành tích.
+mp_help_3	Hoàn thành lượt chơi đúng giờ! Nếu bỏ lỡ hai lượt liên tiếp, bạn sẽ bị loại khỏi trận. Rời quá nhiều trận giữa chừng, bạn sẽ chỉ được ghép với những người cũng đã bỏ quá nhiều trận.
+achievements_single_games_played	Số trận đã chơi:
+single_game_info_header	Thông tin trận đơn
+resource_amount_0	tối thiểu
+resource_amount_1	thấp
+resource_amount_2	trung bình
+resource_amount_3	cao
+resource_amount_4	tối đa
+lobbymenu_single	Trận\nđơn
+guy_name_short_mabel	Mabel
+guy_name_short_thorpe	Thorpe
+guy_name_short_mayor3	Thị trưởng
+guy_name_short_mayorcar	Thị trưởng
+guy_name_short_waterperson	Yvonne
+guy_name_short_onnokylecar	Onno & Kyle
+guy_name_short_sanjay	Sanjay
+guy_name_short_yvonne	Yvonne
+guy_name_short_dale	Dale
+guy_name_short_boyd	Bà Boyd
+guy_name_short_daisy2	Daisy
+guy_name_short_ricardo2	Ricardo
+prelude_mabel	Rất vui được gặp bạn! Tôi đã nghiên cứu kinh tế nhiều năm, giờ là lúc đem kiến thức ra thực hành. Cứ chuẩn bị tinh thần, tôi sẽ cao tay hơn bạn!
+prelude_thorpe	Rất vui gặp bạn, chúc trước một trận thật hay! Tôi quen chơi thể thao và mê cạnh tranh. Phi vụ dầu mỏ này chắc chắn sẽ ghi điểm tuyệt đối!
+prelude_daisy2	Thật vui khi được trở lại! Biết Blanche giàu lên nhờ dầu mỏ đúng là bực mình. Nhưng tôi không giận cũng chẳng ghen đâu, tôi sẽ khiến cô ấy phải trả giá!
+prelude_ricardo2	Nhờ tiền dầu mỏ, tôi đã nghỉ hưu sớm và mua được một chiếc thuyền đẹp. Nhưng tôi cần chiếc lớn hơn, vậy nên kiếm tiền thôi!
+hi_mabel_1	Rất vui được có mặt ở đây!
+hi_mabel_2	Nóng lòng bắt đầu quá!
+hi_thorpe_1	Chơi thôi!
+hi_thorpe_2	Vào trận!
+hi_daisy2_1	Thật vui khi được trở lại! Biết Blanche giàu lên nhờ dầu mỏ đúng là bực mình. Nhưng tôi không giận cũng chẳng ghen đâu, tôi sẽ khiến cô ấy phải trả giá!
+hi_daisy2_2	Nhờ tiền dầu mỏ, tôi đã nghỉ hưu sớm và mua được một chiếc thuyền đẹp. Nhưng tôi cần chiếc lớn hơn, vậy nên kiếm tiền thôi!
+hi_ricardo2_1	Lên đường nào!
+hi_ricardo2_2	Chào mọi người, căng buồm thôi!
+hi_water	Hừm, ta nên tìm nước ở đâu đây?
+bye_water	Hừm, thú vị đấy!
+got_land_mabel_1	Tôi thích mảnh đất này.
+got_land_mabel_2	Tiền vào túi!
+got_land_thorpe_1	Đã vào vùng cấm địa!
+got_land_thorpe_2	Tất cả là của tôi!
+got_land_daisy2_1	Thử mà thắng tôi xem!
+got_land_daisy2_2	Ôi đúng rồi!
+got_land_ricardo2_1	Một mảnh đất tuyệt vời...
+got_land_ricardo2_2	Tôi cảm nhận được rồi... đây là vàng.
+got_shares_mabel	n/a
+got_shares_thorpe	n/a
+got_no_shares_mabel	n/a
+got_no_shares_thorpe	n/a
+specialpower_mabel	n/a
+specialpower_thorpe	n/a
+offer_saloon_left_oil_underground	Chán giá thấp rồi à? Đưa tôi chút tiền, năm sau giá dầu ở Left Inc. sẽ không bao giờ xuống dưới $@{oilprice}.
+offer_saloon_left_petrol_underground	Chán giá thấp rồi à? Đưa tôi chút tiền, năm sau giá xăng tinh luyện ở Left Inc. sẽ không bao giờ xuống dưới $@{petrolprice}.
+offer_saloon_right_oil_underground	Ở Right Inc., giá cả còn có thể đúng ý hơn nữa. Chỉ cần chút đóng góp riêng, giá dầu của chúng tôi sẽ luôn trên $@{oilprice} trong năm tới.
+offer_saloon_right_petrol_underground	Ở Right Inc., giá cả còn có thể đúng ý hơn nữa. Chỉ cần chút đóng góp riêng, giá xăng tinh luyện của chúng tôi sẽ luôn trên $@{petrolprice} trong năm tới.
+offer_saloon_dynamite	Muốn dẹp đám đá cứng phiền phức đó không? Dùng thuốc nổ của tôi thổi bay chúng! Chỉ @{price} cho @{amount} thỏi thôi!
+invention_name_refinery	Nhà máy lọc dầu
+invention_text_refinery	Nâng cấp bồn chứa thành nhà máy lọc dầu, dùng nước và dầu để tạo ra xăng tinh luyện!
+invention_name_refinery_efficiency_1	Hiệu suất nhà máy lọc dầu 1
+invention_text_refinery_efficiency_1	Nâng cấp hiệu suất này giúp bạn thu được nhiều xăng tinh luyện hơn từ dầu.
+invention_name_refinery_efficiency_2	Hiệu suất nhà máy lọc dầu 2
+invention_text_refinery_efficiency_2	Nâng cấp hiệu suất này giúp bạn thu được nhiều xăng tinh luyện hơn nữa từ dầu.
+invention_name_refinery_efficiency_3	Hiệu suất nhà máy lọc dầu 3
+invention_text_refinery_efficiency_3	Nâng cấp hiệu suất này giúp bạn thu được nhiều xăng tinh luyện hơn nữa từ dầu.
+invention_name_refinery_speed_1	Tốc độ nhà máy lọc dầu 1
+invention_text_refinery_speed_1	Nâng cấp này giúp lọc dầu thành xăng tinh luyện nhanh hơn nữa!
+invention_name_refinery_speed_2	Tốc độ nhà máy lọc dầu 2
+invention_text_refinery_speed_2	Nâng cấp này giúp lọc dầu thành xăng tinh luyện nhanh hơn nữa!
+invention_name_refinery_durability_1	Độ bền nhà máy lọc dầu 1
+invention_text_refinery_durability_1	Kéo dài thời gian trước khi nhà máy lọc dầu quá nhiệt
+invention_name_refinery_durability_2	Độ bền nhà máy lọc dầu 2
+invention_text_refinery_durability_2	Kéo dài thời gian trước khi nhà máy lọc dầu quá nhiệt
+invention_name_refinery_booster	Bộ tăng tốc nhà máy lọc dầu
+invention_text_refinery_booster	Giữ nút tăng tốc để đẩy nhanh hoạt động của nhà máy lọc dầu đó.
+invention_name_pipe_reveal_range_1	Tầm phát hiện của đường ống 1
+invention_text_pipe_reveal_range_1	Mở rộng khu vực được đường ống phát hiện!
+invention_name_pipe_reveal_range_2	Tầm phát hiện của đường ống 2
+invention_text_pipe_reveal_range_2	Mở rộng khu vực được đường ống phát hiện!
+invention_name_pipe_reveal_range_3	Tầm phát hiện của đường ống 3
+invention_text_pipe_reveal_range_3	Mở rộng khu vực được đường ống phát hiện!
+invention_name_elbow_toggle_discount_1	Giảm giá gạt van 1
+invention_text_elbow_toggle_discount_1	Ngán giá gạt van khóa quá cao rồi à? Tôi đã tìm ra cách giúp bạn làm việc đó rẻ hơn.
+invention_name_elbow_toggle_discount_2	Giảm giá gạt van 2
+invention_text_elbow_toggle_discount_2	Vẫn chưa đủ rẻ à? Đưa tôi ít tiền, tôi sẽ hạ giá thêm nữa!
+invention_name_elbow_toggle_discount_3	Giảm giá gạt van 3
+invention_text_elbow_toggle_discount_3	Vẫn chưa đủ rẻ à? Đưa tôi thêm ít tiền, tôi sẽ hạ giá thêm nữa!
+invention_name_mole_water	Chuột chũi máy tìm nước
+invention_text_mole_water	Chuột chũi máy sẽ tìm nước quanh mỗi ô chúng đào và khai quật được nước cho bạn.
+invention_name_mole_range_1	Tầm đào của chuột chũi máy 1
+invention_text_mole_range_1	Chuột chũi máy sẽ tìm tài nguyên trong phạm vi rộng hơn
+invention_name_mole_range_2	Tầm đào của chuột chũi máy 2
+invention_text_mole_range_2	Chuột chũi máy sẽ tìm tài nguyên trong phạm vi rộng hơn
+invention_name_mole_range_3	Tầm đào của chuột chũi máy 3
+invention_text_mole_range_3	Chuột chũi máy sẽ tìm tài nguyên trong phạm vi rộng hơn
+invention_name_company_switch_speed_1	Tốc độ đổi công ty 1
+invention_text_company_switch_speed_1	Phát chán vì các công ty đổi mặt hàng quá lâu à? Tôi có cách khiến họ nhanh tay hơn.
+invention_name_company_switch_speed_2	Tốc độ đổi công ty 2
+invention_text_company_switch_speed_2	Phát chán vì các công ty đổi mặt hàng quá lâu à? Tôi có cách khiến họ nhanh tay hơn.
+invention_name_company_switch_speed_3	Tốc độ đổi công ty 3
+invention_text_company_switch_speed_3	Phát chán vì các công ty đổi mặt hàng quá lâu à? Tôi có cách khiến họ nhanh tay hơn.
+invention_name_company_switch_water	Công tắc nước của Left Inc.
+invention_text_company_switch_water	Left Inc. có thể chuyển đổi sản phẩm và mua nước trực tiếp từ đường ống của bạn
+invention_name_company_switch_left	Công tắc xăng của Left Inc.
+invention_text_company_switch_left	Left Inc. có thể chuyển đổi sản phẩm và mua xăng
+invention_name_water_drill_1	Máy khoan chạy bằng nước 1
+invention_text_water_drill_1	Nâng cấp này giúp bạn khoan nhanh hơn, rẻ hơn khi kết nối với nguồn nước.
+invention_name_water_drill_2	Máy khoan chạy bằng nước 2
+invention_text_water_drill_2	Nâng cấp này giúp khoan bằng nước nhanh hơn và rẻ hơn nữa.
+invention_name_water_drill_3	Máy khoan chạy bằng nước 3
+invention_text_water_drill_3	Nâng cấp tối thượng để khoan bằng nước thật nhanh với chi phí thấp.
+invention_name_water_gauge	Đồng hồ đo nước
+invention_text_water_gauge	Hiển thị lượng nước còn lại để giúp khoan tiết kiệm hơn
+invention_name_mole_hard_rock	Chuột chũi máy đào đá cứng
+invention_text_mole_hard_rock	Chuột chũi máy sẽ tìm đá cứng quanh mỗi ô chúng khai phá.
+bonus_for_all_water_depleted	Thưởng khi dùng hết nước
+bonus_for_deep_mode_reached_end	Thưởng khi đến cuối màn chơi
+bonus_for_deep_mode_gems	Hồng ngọc (x@{gems})
+deepmode_goal_reached	Đã đạt mục tiêu (@{depth}m)
+deepmode_diamonds_found	Đã tìm thấy hồng ngọc
+deepmode_depth	Độ sâu (@{depth}m)
+deepmode_money_left	Tiền còn lại
+offer_saloon_water_map	Cùng xem bản đồ để tôi tìm xem dưới lòng đất có bao nhiêu nước nhé.
+water_map	Nghiên cứu nước
+balloon	Khinh khí cầu
+narrative_new_balloon	Chào mừng đến cơ sở nghiên cứu độ sâu. Hồ sơ độ sâu của bạn sẽ hiện ở đây sau khi khinh khí cầu đưa bạn đi nghiên cứu.
+narrative_welcome_balloon	Khoa học đang vẫy gọi! Bạn sẵn sàng đi cùng tôi đến khu nghiên cứu chưa? Bay lên nào!
+narrative_ready_balloon	Chào nhé, khinh khí cầu đã sẵn sàng đưa bạn đến khu nghiên cứu. Bạn đi chứ?
+narrative_notready_balloon	Tôi muốn nghiên cứu thêm lắm, nhưng ta phải đợi khinh khí cầu đến đã.
+narrative_welcome_balloon_loser	Giá mà bạn thắng, ta đã có thể đi vòng quanh thế giới trong 79 ngày rồi.
+narrative_welcome_balloon_winner	Bạn làm được rồi! Chúc mừng nhé! Để tôi mời bạn một chuyến đi đặc biệt bằng khinh khí cầu, ngắm nhìn từ trên cao thị trấn xinh đẹp giờ đã thuộc về bạn!
+narrative_iab_balloon	Cô bạn thân Lady Boyd của tôi sắp ghé qua đây. Cô ấy chẳng đi bộ, đi xe hay cưỡi ngựa đâu!
+narrative_new_train_underground	Xình xịch! Ông bạn già này cùng cả băng dầu mỏ đây! Bạn đâu nghĩ chúng tôi để bạn tự xoay xở một mình chứ?
+narrative_welcome_stable_loser_underground	Biết phải làm gì rồi đấy, lên yên trở lại nào!
+narrative_welcome_stable_winner_underground	Chúc mừng, bạn làm tốt lắm!
+narrative_new_train_underground_stable	Đừng để ý mấy chiếc xe đó, ngựa vẫn dễ thương hơn nhiều!
+narrative_welcome_workshop_loser_underground	Trời đất ơi, bạn phải làm thêm nhiều giờ nữa!
+narrative_welcome_workshop_winner_underground	Trời đất ơi, làm tuyệt lắm!
+narrative_new_train_underground_workshop	Tôi nóng lòng muốn sáng chế thêm lần nữa!
+narrative_welcome_factory_loser_underground	Tôi tin lần sau bạn sẽ thắng!
+narrative_welcome_factory_winner_underground	Dĩ nhiên là bạn thắng rồi!
+narrative_new_train_underground_factory	Thiết bị của tôi biến việc khoan thành trò vui! Nhớ ghé chỗ tôi tiêu tiền nhé!
+narrative_welcome_bank_loser_underground	Ối chà!
+narrative_welcome_bank_winner_underground	Keng keng!
+narrative_new_train_underground_bank	Muốn kiếm tiền thì phải có vốn! Lần này tài khoản của bạn có sẵn 100 nghìn đô.
+narrative_welcome_townhall_loser_underground	Bạn thua, nhưng tài năng của bạn vẫn lộ rõ!
+narrative_welcome_townhall_winner_underground	Đó là một chiến dịch tranh cử ngoạn mục!
+narrative_welcome_playwagon_loser_underground	Bạn thua á? Sao có thể chứ? Chúc may mắn lần sau nhé!
+narrative_welcome_playwagon_winner_underground	Tôi quen với cảnh bạn thắng rồi đấy!
+narrative_welcome_townhall_goodbye_underground	Cuộc phiêu lưu dưới lòng đất của chúng ta đến đây là kết thúc! Cảm ơn bạn đã cố gắng, mong bạn đã tận hưởng những phen náo loạn!
+narrative_welcome_train_loser_underground	Vị đắng của thất bại!
+narrative_welcome_train_winner_underground	Vị ngọt của chiến thắng!
+reached_depth_ticket	Độ sâu đã đạt:
+water	Nước
+narrative_new_water	Chào bạn! Chắc bạn đã thấy những mạch nước sâu dưới lòng đất. Vì thế tôi mở cửa hàng này để giúp bạn khai thác tiềm năng to lớn của nước.
+narrative_welcome_water	Bạn muốn biết cách sử dụng nước chứ? Tôi chỉ cho!
+narrative_welcome_water_loser	Ôi, buồn quá đi mất! Trông bạn rơm rớm nước mắt vì không thắng kìa.
+narrative_welcome_water_winner	Ôi, dễ thương quá! Trông bạn rơm rớm nước mắt vì thắng kìa.
+narrative_welcome_townhall_deepmode	Hiện giờ chẳng có gì để xem đâu! Nhưng Lady Boyle có thể cần bạn giúp nghiên cứu đấy.
+narrative_iab_water	Nước làm thế giới của tôi xoay vần! Sớm quay lại để biết thêm nhé.
+saloon3	Quán rượu
+narrative_new_saloon3	Quán rượu của Sanjay mở cửa rồi! Cứ vào làm một ly nhé. Giao lưu với mọi người cũng có thể giúp ích cho việc làm ăn đấy.
+narrative_welcome_saloon3	Muốn uống gì thì hỏi tôi, muốn tìm mấy món mờ ám khác thì hỏi khách của tôi.
+narrative_welcome_saloon3_loser	Lần sau bạn chỉ cần may mắn hơn một chút thôi.
+narrative_welcome_saloon3_winner	Do may mắn hay tài năng? Tôi nói là tài năng!
+narrative_iab_saloon3	Bạn từng nghe nói về thị trấn dầu mỏ nào không có quán rượu chưa? Chỗ này thì nhất định phải có!
+narrative_welcome_playwagon_deepmodeready	ResearchPerson sẵn sàng đưa bạn vào chế độ đào sâu. Trước tiên, bạn nên gặp anh ta ở khinh khí cầu.
+offer_saloon_klondike	Muốn kiếm ít tiền nhanh không? Chơi một ván Klondike với tôi!
+guy_name_short_miner	Dale
+klondike_welcome	Chào mừng đến với Klondike! Phí chơi là @{cost}.
+klondike_click_to_throw	Nhấn để gieo xúc xắc
+klondike_next_round	Nhấn để bắt đầu vòng tiếp theo
+klondike_result_nothing	Xúc xắc cao
+klondike_result_pair	Một đôi
+klondike_result_two_pair	Hai đôi
+klondike_result_three_of_a_kind	Bộ ba
+klondike_result_full_house	Cù lũ
+klondike_result_four_of_a_kind	Tứ quý
+klondike_result_five_of_a_kind	Ngũ quý
+klondike_round_win	Bạn thắng vòng này
+klondike_round_lose	Bạn thua vòng này
+klondike_game_win	Chúc mừng, bạn thắng cả ván!
+klondike_game_lose	Bạn thua cả ván
+klondike_game_win_2	Bạn thắng\nMuốn chơi tiếp để được ăn cả ngã về không không?
+klondike_game_lose_2	Bạn thua\nMuốn chơi tiếp để có cơ hội gỡ lại toàn bộ tiền đã mất, hay thua gấp đôi?
+klondike_game_win_double_or_nothing	Bạn lại thắng
+klondike_game_lose_double_or_nothing	Bạn mất hết tiền lãi
+klondike_game_win_nothing_or_double	Bạn thắng, gỡ lại toàn bộ số tiền đã mất
+klondike_game_lose_nothing_or_double	Bạn thua, giờ nợ nần gấp đôi rồi
+klondike_best	Kỷ lục
+klondike_current_round	Vòng hiện tại @{current}/@{max}
+klondike_times_won	Bạn đã thắng @{times} lần
+cant_afford_drill_rock_refund	Bạn không đủ tiền khoan xuyên đá!\nHoàn tiền: @{amount}
+refinery_convert_too_much_oil	Quá nhiều dầu
+refinery_disabled_tooltip	Bắt đầu lọc dầu
+refinery_enabled_tooltip	Dừng lọc dầu
+refinery_enabled_boost_tooltip	Dừng lọc dầu hoặc giữ để tăng tốc
+blind_auction_stock_amount	Đặt giá cho @{stocks}% cổ phần!
+deepmode_stock_rewards	Đã đạt mục tiêu độ sâu, sau đây là những người thắng cổ phần! \n\n@{rewards}
+deepmode_stock_reward_entry	@{name}: @{stocks}%
+offer_saloon_dicegame	Muốn kiếm ít tiền nhanh không? Chơi một ván Xúc xắc ba viên với tôi!
+dicegame_welcome	Chào mừng đến với Xúc xắc ba viên! Bạn có tối đa ba lượt gieo để đạt 21 và thắng @{prize}!
+dicegame_pay	Nhìn mấy viên xúc xắc này đi, chắc chắn bạn muốn chơi rồi!\nPhí chơi chỉ có @{cost}.
+dicegame_wait_on_dice	Chúc may mắn!
+dicegame_win	Làm tốt lắm! Hãy tiêu tiền khôn ngoan nhé!
+dicegame_lose	Chúc may mắn lần sau!
+dicegame_money_back	Suýt nữa thì được rồi! Tiền của bạn đây.
+dicegame_no_games_left	Cảm ơn đã chơi, tôi phải lên đường đây.
+dicegame_lock_dice_instruction	Chưa được 21 đâu! Để riêng những viên xúc xắc bạn muốn giữ rồi gieo lại nhé!
+dicegame_throw	Gieo xúc xắc
+dicegame_next_round	Gieo lại!
+dicegame_quit	Dừng chơi
+dicegame_restart	Chơi lại
+dicegame_shake	Nhấn để lắc!
+dicegame_info_header_1	5 viên xúc xắc\nra 21 là thắng?
+dicegame_info_header_2	20 hay 22?
+dicegame_info_1	Thắng @{prize}
+dicegame_info_2	Lấy lại\ntiền nhé!
+dicegame_pick_dice	Chọn ít nhất một viên xúc xắc
+dicegame_score	Tổng điểm
+dicegame_round	Vòng: @{current}/@{max}
+dicegame_shake_text0	Lắc đi nào, cưng!
+dicegame_shake_text1	Lắc, leng keng rồi lăn!
+dicegame_shake_text2	Lắc cho bay hết!
+dicegame_shake_text3	Lắc lên nào!
+dicegame_shake_text4	Lắc, lắc, lắc!
+dicegame_shake_text5	Lắc rồi tung!
+dicegame_shake_text6	Lắc tay nào!
+dicegame_shake_text7	Lắc đến phát run cả người!
+dicegame_shake_text8	Đừng lắc nữa!
+dicegame_shake_text9	Sẵn sàng gieo nào!
+dicegame_shake_text10	Lộn một vòng thùng!
+excerpt_graph_left_oil	Giá dầu bên Trái
+excerpt_graph_right_oil	Giá dầu bên Phải
+excerpt_graph_left_petrol	Giá xăng bên Trái
+excerpt_graph_right_petrol	Giá xăng bên Phải
+excerpt_graph_deep_moles	Chuột chũi máy
+excerpt_graph_deep_pipes	Đường ống
+excerpt_graph_deep_scanners	Máy quét địa chất
+excerpt_graph_deep_valve	Lần bật/tắt van
+excerpt_graph_deep_save_pipes	Nước tiết kiệm trên đường ống
+excerpt_graph_deep_save_rocks	Nước tiết kiệm khi gặp đá
+excerpt_graph_deep_dynamite	Thuốc nổ đã dùng
+excerpt_graph_deep_rock_drill	Khoan đá
+excerpt_depth_reached	Độ sâu đạt được
+stockauction_blind_tooltip	Nhập số tiền bạn muốn trả ở đây để xem liệu giá đó có đủ cao để thắng phiên đấu giá cổ phần này không!
+depth_target	Mục tiêu:
+show_depth	@{depth} m
+depth_display	@{depth}M
+depth_display_record	Kỷ lục cá nhân: @{depth}M
+deepmode_scroll_hint	Cuộn để xem\nsâu hơn dưới lòng đất\n[S]
+results	Kết quả
+narrative_mayor_underground_intro_car	Chào mừng đến với thị trấn dầu mỏ nhỏ bé sắp nhộn nhịp của tôi! Hẳn bạn cũng thấy tôi là một thị trưởng luôn đi trước thời đại! Tôi thích di chuyển bằng những thứ có bốn bánh hơn là bốn chân. Chúng được gọi là ô tô, và ô tô cần xăng. Mong rằng sau này bạn có thể cung cấp xăng cho tôi!
+narrative_mayor_underground_intro_land	Nhưng trước tiên, hãy quay lại những điều căn bản của nghề khoan dầu! Mời bạn cùng tôi và các doanh nhân khác đến Tòa thị chính nhận mảnh đất đầu tiên. Và vì có những truyền thống đáng giữ gìn, mảnh đất này miễn phí!
+narrative_mayor_underground_intro_balloon	Người bạn thân Lady Boyd của tôi sẽ sớm ghé qua đây. Bà ấy chẳng đi bộ, đi ô tô hay cưỡi ngựa đâu!
+narrative_mayor_underground_intro_stockauction	Đã đến lúc tôi lên kế hoạch nghỉ hưu! Tôi sẽ dần nhượng lại cổ phần trong thị trấn xinh đẹp này cho những người trả giá cao nhất và đào sâu nhất! Hãy gặp tôi ở phiên đấu giá cổ phần, bắt đầu trả giá nào!
+narrative_distribution_mayor_estates_underground	Đây là mảnh đất đầu tiên của bạn. Miễn phí như đã hứa.
+narrative_distribution_mayor_tenants_underground	Chào mừng mọi người! Sao ta không làm quen thật nhanh nhỉ?
+narrative_distribution_mayor_done_underground	Giờ thì đi tìm dầu thôi. Chúc may mắn!
+narrative_welcome_playwagon_deepmode_ready	Lady Boyd đã sẵn sàng xuống sâu hơn dưới lòng đất. Hãy cùng bà ấy lên khinh khí cầu!
+introduce_dynamite	Tôi là Dale, Dale Thuốc Nổ đây. Muốn phá đá cứng không? Đây, ba thỏi thuốc nổ sẽ giúp bạn. Cần thêm à? Tôi bán ở Quán rượu.
+introduce_edward_water_mole	Tôi chẳng bao giờ hết ngạc nhiên với lũ chuột chũi máy của mình! Sau khi nâng cấp, chúng có thể tìm thấy nước ngầm.
+introduce_fred_refinery_booster	Tôi vừa tạo ra một nâng cấp tăng tốc cực đỉnh cho nhà máy lọc dầu của bạn! Đến lấy ngay nào!
+introduce_fred_pipe_reveal_range	Tôi đã phát triển một nâng cấp mũi khoan mới giúp bạn nhìn thấy nhiều hơn dưới lòng đất!
+introduce_company_switch_car	Chúng tôi đến đây bằng xe để công bố một tin lịch sử: giờ chúng tôi cũng kinh doanh xăng! Chỉ cần gạt công tắc trên các tòa nhà là bạn sẽ thấy kiếm được nhiều tiền hơn thế nào khi bán xăng thay vì dầu!
+introduce_refinery_upgrade_1	Nâng cấp bồn chứa thành nhà máy lọc dầu để sản xuất xăng.
+introduce_refinery_upgrade_2	Đổ dầu vào nhà máy lọc dầu rồi bật máy để bắt đầu sản xuất xăng. Nối đường ống dẫn nước ngầm vào để làm mát trong quá trình sản xuất, nếu không nhà máy sẽ quá nhiệt.
+introduce_water_map	Sẽ thật tuyệt nếu biết mảnh đất nào có nhiều nước ngầm nhỉ? Nghiên cứu của tôi có thể giúp tìm ra điều đó!
+introduce_deep_mode	Xin chào! Tôi là Lady Boyd, và khoa học là sở trường của tôi!\nTôi muốn tìm hiểu xem ta có thể khoan sâu đến đâu, và cần những thợ khoan giỏi nhất giúp sức. Mau lên khinh khí cầu với tôi, cho tôi thấy bản lĩnh của bạn nào!
+introduce_mayor_undergroundarea2	Đã đến lúc chuyển sang khu vực mới! \n\nBạn sản xuất xăng ổn chứ? Xăng chắc chắn sẽ giúp bạn đánh bại đối thủ!
+tut_hit_water	Bạn vừa khoan trúng mạch nước ngầm! Đừng lo, làm tràn nước sẽ không bị phạt đâu. Hãy ghé thăm tôi trong thị trấn để xem các nâng cấp giúp tận dụng nước.
+tut_hit_hard_rock	Đá cứng này đến mũi khoan mạnh nhất cũng không xuyên qua được. Thuốc nổ là phương án cuối cùng!
+tut_hit_gem	Nếu tìm thấy hồng ngọc, hãy cử chuột chũi máy đào nó lên. Tôi sẽ trả tiền cho bạn!
+tut_hit_underground_rock	Giờ bạn có thể khoan xuyên qua đá mà không cần nâng cấp mũi khoan. Nhưng hãy cẩn thận, khoan qua đá rất tốn kém.
+tut_water_hit_upgrade	Giờ bạn có thể dùng nước để khoan nhanh hơn và rẻ hơn!
+tut_water_hit_upgrade_deep	Khoan sẽ nhanh hơn và rẻ hơn nếu mạng lưới đường ống của bạn được nối với mạch nước ngầm.
+tut_wagon_assign_resource_conflict	Xe ngựa phải chở hết hàng mới có thể vận chuyển loại tài nguyên khác.
+tut_silo_convert_too_much_oil	Bạn không thể đổi bồn chứa thành nhà máy lọc dầu nếu trong bồn còn quá nhiều dầu, vượt sức chứa của nhà máy. Hãy bán bớt dầu trong bồn trước!
+tut_company_switch_water	Tuyệt! Giờ bạn có thể nối đường ống vào công ty nước để bán nước với giá hời.
+tut_elbow_switch_free	Tin vui đây! Giờ bạn có thể mở và đóng các khớp nối hoàn toàn miễn phí!
+tut_elbow_switch_free2	Tin vui hơn nữa! Giờ bạn có thể khoan xuyên qua đá mà không cần nâng cấp mũi khoan. Nhưng hãy cẩn thận, khoan qua đá rất tốn kém.
+deep_mode_intro	Chào mừng đến khu khoan của tôi! Ngân sách khoan của bạn có hạn, nhưng tôi sẽ bổ sung sau mỗi 100 mét bạn đào sâu. Mục tiêu chính là chạm mốc sâu 200 mét, phần thưởng là $30'000. Bắt đầu đào sâu nào!
+deep_mode_intro_gem	Còn một điều nữa... nếu tìm thấy hồng ngọc, hãy cử chuột chũi máy đào nó lên. Tôi sẽ trả tiền cho bạn!
+deep_mode_intro_stocks	Để tiếp thêm động lực, thị trưởng đã hứa trao @{stocks}% cổ phần của thị trấn cho thợ khoan chạm tới độ sâu @{target} mét!
+deep_mode_intro_secondary_target	Mục tiêu mới của chúng ta là chạm tới độ sâu @{target} mét!
+deep_mode_outro_lose	Bạn chưa cải thiện được thành tích, nhưng đừng bỏ cuộc! Những thành tựu khoa học vĩ đại nhất cũng cần nhiều hơn một lần thử!
+deep_mode_outro_highscore	Một lượt chơi xuất sắc! Cứ tiếp tục thế này, chẳng mấy chốc bạn sẽ chạm mốc 1 km!
+deep_mode_outro_win	Chà chà! Bạn đã đạt mục tiêu! Tôi nóng lòng muốn kể chuyện này cho cả thế giới. Phần thưởng của bạn đây!
+tut_deepmode_valve	Khi khoan sâu, bạn không cần nhấp vào từng khớp nối để bật tắt nước nữa. Tất cả đều được điều khiển bằng chiếc van này.
+tut_deep_mode_end	Ối chà! Ngân sách khoan của bạn đã cạn. Chúc may mắn lần sau!
+tut_deep_mode_stocks	Khi chạm độ sâu @{depth} mét, bạn đã giành quyền nhận @{stocks}% cổ phần của thị trấn. Nếu có thợ khoan khác cũng đạt mốc này, số cổ phần sẽ được chia đều cho các bạn.
+tut_company_switch	Chỉ cần nhấp vào một trong các nút này để chuyển sang bán xăng. Bạn có thể sản xuất xăng tại nhà máy lọc dầu.
+tut_silo_convert	Giờ Left Inc. và Right Inc. cũng sẽ mua xăng. Bạn chỉ cần có nhà máy lọc dầu để sản xuất!
+tut_silo_convert_no_refinery	Giờ Left Inc. và Right Inc. cũng sẽ mua xăng. Bạn chỉ cần có nhà máy lọc dầu để sản xuất! Ghé cửa hàng của tôi, tôi sẽ lo liệu cho bạn!
+tut_company_switch_no_refinery	Trước khi mua xăng, chúng tôi cần bạn sản xuất ra xăng tại nhà máy lọc dầu. Hãy đến gặp Fred để lấy nâng cấp nhà máy lọc dầu!
+refinery_intro	Giờ bạn có thể nâng cấp bồn chứa thành nhà máy lọc dầu.
+refinery_after_build	Đổ dầu và nước vào nhà máy lọc dầu, rồi nhấn nút để bắt đầu sản xuất xăng. Nhớ duy trì dòng nước làm mát, nếu không nhà máy quá nhiệt sẽ hỏng!
+refinery_broken	Ôi không, nhà máy lọc dầu của bạn bị hỏng vì cạn nước! Bạn sẽ mất một khoản tiền để sửa chữa. Hãy đảm bảo nhà máy có đủ nước trước khi bật.
+refinery_booster_tut	Nhấn giữ nút này để tăng tốc nhà máy lọc dầu. Máy sẽ chạy nhanh khủng khiếp, nên hãy chú ý thao tác.
+refinery_overheating	Quá nhiệt!
+refinery_petrol_full	Đã đầy kho chứa xăng!
+refinery_booster_intro	Tôi vừa tạo ra một nâng cấp tăng tốc cực đỉnh cho nhà máy lọc dầu của bạn! Đến lấy ngay nào!
+dynamite_intro	Đến đây để dùng thuốc nổ, rồi đến chỗ đá cứng đang chắn đường. Chuột chũi máy sẽ lo phần còn lại, bùm chíu!
+out_of_dynamite	Hết thuốc nổ rồi! Ghé Quán rượu mua thêm nhé, Dale Thuốc Nổ sẽ lo cho bạn!
+tooltip_hud_mole_deepmode	Mua chuột chũi máy\nđể tìm nước
+specialpower_free_water_mole	Mỗi màn, chuột chũi máy sẽ phát hiện một mạch nước
+specialpower_free_water_map	Khoan tìm nước rẻ hơn 20%
+specialpower_free_dynamite	Nhận một thỏi thuốc nổ sau mỗi màn
+specialpower_free_refinery_repair	Sửa chữa nhà máy lọc dầu miễn phí
+research_report_dialog	Để tiếp tục nghiên cứu, tôi cần bạn đạt độ sâu @{depth}. Cứ mỗi 100m, các nhà đầu tư sẽ tài trợ @{checkpoint_reward} để bạn tiếp tục.
+research_report_dialog_conclusion	Cảm ơn những nỗ lực của bạn. Đây là báo cáo cuối cùng!
+research_report_conclude	Tổng kết nghiên cứu
+research_report_rewards	Phần thưởng:
+research_report_stock_reward	@{stock_amount}% cổ phần
+research_report_reward_explanation	(Nếu có nhiều thợ khoan cùng đạt độ sâu mục tiêu, phần thưởng sẽ được chia đều.)
+research_report_first_to_reach	Người đầu tiên đạt mốc:
+research_report_money_earned	Thưởng hồng ngọc:
+research_report_gems	Hồng ngọc: @{gem_amount} x @{money_amount}
+research_report_gems_explanation	Mỗi viên hồng ngọc bạn tìm được sẽ cộng @{money_amount} vào ngân sách nghiên cứu.
+watermap_intro_default	Chọn tối đa ba mảnh đất, tôi sẽ cho bạn biết tình hình nước ngầm ở đó.
+watermap_intro_partial_results	Đây là kết quả khoan tìm nước.
+watermap_intro_selected_1	Bạn có thể chọn nhiều địa điểm cùng lúc.
+watermap_intro_selected_2	Lúc nào chọn nhiều hơn một địa điểm cũng là nước đi khôn ngoan.
+watermap_intro_selected_3	Chà! Bạn có kế hoạch lớn đấy.\nTôi sẽ dùng hết số máy khoan của mình.
+watermap_intro_exhausted	Tôi hết vật tư rồi, năm sau quay lại nhé!
+confirm_button_default_text	Chọn mảnh đất để khoan tìm nước!
+confirm_button_ready_text	Khoan tìm nước!\n($@{cost})
+confirm_button_exhausted_text	Quay lại thị trấn
+pipe_disallowed_refinery	Nhà máy lọc dầu\nkhông thể khoan
+date_1_newline	Thg 1\n@{daynumber}
+date_2_newline	Thg 2\n@{daynumber}
+date_3_newline	Thg 3\n@{daynumber}
+date_4_newline	Thg 4\n@{daynumber}
+date_5_newline	Thg 5\n@{daynumber}
+date_6_newline	Thg 6\n@{daynumber}
+date_7_newline	Thg 7\n@{daynumber}
+date_8_newline	Thg 8\n@{daynumber}
+date_9_newline	Thg 9\n@{daynumber}
+date_10_newline	Thg 10\n@{daynumber}
+date_11_newline	Thg 11\n@{daynumber}
+date_12_newline	Thg 12\n@{daynumber}
+hard_rock	Đá cứng
+dynamite	Thuốc nổ
+province_name_cliffs	Vách đá
+province_name_deep_mode	Chế độ đào sâu
+narrative_endgame_underground_winner_human	Bạn làm quá tuyệt! Tôi tin mình đã trao chìa khóa thị trấn vào đúng tay người rồi!
+narrative_endgame_undergroundexpert_winner_human	Hoan hô! Bạn đã gia nhập hàng ngũ những người chơi Turmoil xuất sắc nhất. Hãy tự vỗ vai mình đi, bạn xứng đáng!\n\nMong bạn sẽ vui vẻ tận hưởng quãng đời còn lại ở ngôi làng xinh đẹp này. Còn tôi thì chuồn đây!
+campaign_name_underground	Deeper Underground
+warning_underground_campaign	Bạn chưa hoàn thành chiến dịch Turmoil. Deeper Underground bắt đầu với một số kỹ thuật khoan dầu tiên tiến. Bạn nên chơi chiến dịch thông thường trước. Bạn có chắc muốn tiếp tục không?
+help_menu_confirm	Hiểu rồi!
+valve_open_tooltip	Đóng van chính
+valve_closed_tooltip	Mở van chính
+company_switch_petrol_tooltip	Chuyển sang xăng
+company_switch_oil_tooltip	Chuyển sang dầu
+tooltip_hud_dynamite	Dùng thuốc nổ\nphá đá cứng
+mayorstip_body_overheating	Nhà máy lọc dầu quá nhiệt là do hết nước làm mát. Hãy tắt máy trước khi nó hỏng để khỏi tốn tiền sửa chữa.
+mayorstip_name_overheating	Nhà máy lọc dầu quá nhiệt
+mayorstip_body_evaporating	Khi khói từ nhà máy lọc dầu chuyển từ xám sang trắng, nghĩa là nước đang bốc hơi và không có xăng được tạo ra. Để tránh tình trạng này, hãy tắt nhà máy hoặc đảm bảo có đủ dầu và chỗ chứa lượng xăng mới sản xuất.
+mayorstip_name_evaporating	Nước bốc hơi
+mayorstip_body_boosting	Nâng tầm vận hành nhà máy lọc dầu với nút tăng tốc. Nút này đặc biệt hữu ích khi sắp hết giờ vì chỉ cần nhấn là quá trình lọc dầu tăng tốc đáng kể.
+mayorstip_name_boosting	Tăng tốc nhà máy lọc dầu
+mayorstip_body_drilling_discount	Nếu đã nâng cấp Mũi khoan chạy bằng nước và khoan từ một mạch dầu lộ thiên nối với nước, bạn sẽ được hoàn lại một khoản phí trong lúc khoan.
+mayorstip_name_drilling_discount	Giảm phí khoan
+mayorstip_body_horses_help	Khi bắt đầu bán xăng tinh luyện, mua thêm vài con ngựa sẽ rất tiện, giúp việc vận chuyển dầu không bị gián đoạn.
+mayorstip_name_horses_help	Ngựa tiếp sức
+mayorstip_body_seperate_oil	Muốn sản xuất xăng tinh luyện đều đặn, cách hay nhất là tách riêng đường dầu và đường nước dẫn đến nhà máy lọc dầu.
+mayorstip_name_seperate_oil	Tách đường dầu và nước
+mayorstip_body_silo_to_refinery	Lưu ý: nếu muốn chuyển bồn chứa thành nhà máy lọc dầu, bồn có thể đang chứa quá nhiều dầu. Nếu vậy, hãy rút bớt dầu trước để chừa chỗ cho ngăn chứa xăng.
+mayorstip_name_silo_to_refinery	Chuyển bồn chứa thành nhà máy lọc dầu
+mayorstip_body_supplying	Xe ngựa chưa được phân công có thể rất hữu ích khi bạn đang vận hành nhà máy lọc dầu. Chúng sẽ cố tiếp tế dầu bằng cách chở dầu thẳng từ giàn khoan hoặc bồn chứa đến đó.
+mayorstip_name_supplying	Tiếp tế nhà máy lọc dầu
+mayorstip_body_saving_water	Khoan bằng nước có thể giúp bạn tiết kiệm kha khá tiền, nhất là khi khoan xuyên đá. Vì vậy, hãy tích trữ nước và bật đồng hồ đo nước khi gặp đá.
+mayorstip_name_saving_water	Tích trữ nước
+mayorstip_body_ruby_mole	Nếu thấy viên hồng ngọc đỏ tuyệt đẹp dưới lòng đất, hãy cử một chuột chũi máy thường đến nhặt. Bạn sẽ nhận ngay 500 đô!
+mayorstip_name_ruby_mole	Dùng chuột chũi máy tìm hồng ngọc
+mayorstip_body_water_gauge	Để khỏi phải cuộn lên đến các mạch dầu mỗi lần bật hoặc tắt chế độ khoan bằng nước, bạn chỉ cần nhấp vào đồng hồ đo nước hoặc dùng phím tắt (E).
+mayorstip_name_water_gauge	Dùng đồng hồ đo nước
+mayorstip_body_fog_of_bore	Nâng cấp Tầm nhìn đường khoan sẽ giúp ích rất nhiều khi cố khoan sâu hết mức có thể. Nó giúp bạn tránh đá và nhìn rõ hơn các tuyến đường hiệu quả nhất dưới lòng đất.
+mayorstip_name_fog_of_bore	Tầm nhìn đường khoan
+mayorstip_body_dynamite	Thuốc nổ rất cần thiết để phá đá cứng. Nhưng hãy nhớ, thuốc nổ cũng phá được các vỉa đá thường, giúp bạn tiết kiệm tiền khoan xuyên qua chúng.
+mayorstip_name_dynamite	Lợi ích của thuốc nổ
+mayorstip_body_water_mole	Một cách để chuẩn bị cho chuyến khoan sâu là cử chuột chũi máy đi thám hiểm trước, tìm các túi nước bên dưới. Sau đó, bạn có thể lên kế hoạch đường đi thật hiệu quả, lấy các túi nước làm điểm dừng chân.
+mayorstip_name_water_mole	Chuột chũi máy dò đường tìm nước
+convert_silo	Chuyển bồn chứa
+friend_code_indicator	Mã bạn bè:
+add_ai_header_mobile	Thêm đối thủ máy
+ai_difficulty_header	Độ khó (đối thủ máy)
+profile_top_3_daily	Top 3 hằng ngày
+profile_campaign_wins	Chiến dịch
+profile_single_game_wins	Ván đơn
+profile_campaign_wins_subtitle	(Không tính ván tùy chỉnh)
+mp_tutorial_got_it	Đã hiểu!
+friendcode_find	Tìm người chơi bằng mã bạn bè
+friendcode_searching	Đang tìm người chơi...
+friendcode_not_found	Không tìm thấy người chơi
+friendode_copy_indicator	Sao chép mã bạn bè:
+friendode_copy	Sao chép mã bạn bè
+profilemenu_challenges_weekly	Top 3 hằng tuần
+profilemenu_games_played	Số ván đã chơi
+profilemenu_campaigns_title	Chiến dịch
+profilemenu_campaigns_subtitle	(không tính ván tùy chỉnh)
+profilemenu_singlegames_title	Ván đơn
+profilemenu_weekly_title	Top 3 hằng tuần
+campaign_info_turn_timer_hours	@{hours} giờ
+invite_popup_title	Mời chơi
+invite_popup_text	@{username} đã mời bạn vào chơi!
+ai_difficulty_setting	Độ khó (đối thủ máy)
+multiplayer_exit_confirmation	Bạn có chắc muốn thoát chế độ nhiều người chơi và quay về menu chính không?
+send_friend_request	Gửi lời mời kết bạn
+ai_difficulty_easy	Dễ
+ai_difficulty_intermediate	Trung bình
+ai_difficulty_expert	Chuyên gia
+cannot_add_friend_already_requested	Lời mời kết bạn đang chờ xử lý.
+multiplayer_delete_game_confirmation	Bạn có chắc muốn xóa ván chơi này không?
+data_collection_agree	Chia sẻ thông tin
+data_collection_disagree	Để sau
+challenge_data_collection	Để chơi Thử thách hằng ngày, bạn cần gửi thông tin chơi game đến máy chủ của chúng tôi. Nếu chọn “Để sau”, bạn sẽ không thể chơi Thử thách hằng ngày, nhưng vẫn dùng được các tính năng khác của game. Bạn có thể thay đổi lựa chọn này bất cứ lúc nào trong phần cài đặt quyền riêng tư.
+challenge_data_collection_settings	Cho phép thu thập dữ liệu để gửi điểm số thử thách.
+user_data_collection	Để dùng tính năng lưu đám mây và các tính năng trực tuyến khác, bạn cần gửi thông tin chơi game cùng mã định danh Game Center đến máy chủ của chúng tôi. Nếu chọn “Để sau”, bạn sẽ không thể dùng các tính năng này, nhưng vẫn chơi được game ngoại tuyến. Bạn có thể thay đổi lựa chọn này bất cứ lúc nào trong phần cài đặt quyền riêng tư.
+user_data_collection_settings	Cho phép thu thập dữ liệu cho các tính năng trực tuyến, chẳng hạn như lưu tiến trình chiến dịch lên đám mây
+challenge_data_delete	Bạn có chắc muốn thu hồi quyền cho phép Turmoil lưu dữ liệu chơi game phục vụ các thử thách không?\nToàn bộ điểm thử thách của bạn sẽ bị xóa vĩnh viễn. Không thể hoàn tác!
+user_data_collection_delete	Bạn có chắc muốn thu hồi quyền cho phép Turmoil lưu dữ liệu người dùng trên máy chủ không?\nBạn sẽ không thể dùng bất kỳ tính năng trực tuyến nào trong game nữa.\n\nNgoài ra, toàn bộ dữ liệu của bạn (bao gồm cả dữ liệu lưu trên đám mây) sẽ bị xóa khỏi máy chủ. Không thể hoàn tác!
+delete_data_error	Đã xảy ra lỗi khi xử lý yêu cầu.\nHãy kiểm tra kết nối Internet hoặc thử lại sau.
+about_us	Về chúng tôi
+contact_us	Liên hệ
+startup_no_connection_arcade	Không thể kết nối với máy chủ game. Dữ liệu lưu của bạn sẽ không được đồng bộ. Bạn có thể tiếp tục chơi mà không dùng tính năng trực tuyến hoặc thử lại sau.
+privacy_policy	Chính sách quyền riêng tư
+back_to_menu_cloudsave_reminder	Bạn có muốn bật tính năng lưu đám mây để tránh nguy cơ mất tiến trình không?\nTiến trình chiến dịch của bạn sẽ được lưu trên máy chủ của chúng tôi.
+consent_consequece_reminder	Cảm ơn bạn! Tiến trình của bạn sẽ KHÔNG được lưu lên đám mây.
+coming_soon	Sắp ra mắt
+wishlist_now	Thêm vào danh sách mong muốn ngay!
+water_map_first_drill	Lần khoan thứ nhất
+water_map_second_drill	Lần khoan thứ hai
+water_map_third_drill	Lần khoan thứ ba
+startup_no_connection_eos	Bạn cần có kết nối Internet để chơi Turmoil ở mọi chế độ (bao gồm cả chơi đơn và nhiều người chơi).\nVui lòng duy trì kết nối trong suốt phiên chơi.\nChúc bạn đào dầu vui vẻ!
+ingame_weekly_desc_rock DAILY	Thử thách hôm nay nóng hừng hực! Có dầu, đá, khí đốt và các túi mắc-ma khiến túi khí đốt (cùng lợi nhuận của bạn) ngày càng phình to!
+CLIFFS DAILY	Hôm nay, ta đến vùng Vách đá, nơi nước và dầu có thể được tinh luyện thành thứ xăng quý giá! Hãy xây nhà máy lọc dầu và công ty xăng dầu, rồi cho nổ tung đám đá cứng đáng ghét nếu cần!
+daily_get_dlc	Mua DLC để chơi!
+__HARDCODED_DEPTH_CHECKPOINT__	Cứ mỗi {0} m có một điểm kiểm tra <br> 
+__HARDCODED_DEPTH_GOAL__	Mục tiêu độ sâu: -{0} m
+__HARDCODED_CREDITS_QA__	Đảm bảo chất lượng & thiết kế trò chơi
