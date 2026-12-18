@@ -1,6 +1,14 @@
 /*
  *  Disco Elysium - macOS Vietnamese language pack (UnityPlayer.dylib proxy, Unity 2020.3.12f1 IL2CPP)
  *
+ *  v1.3.0:
+ *  - Expands built-in dictionary to 100% of game text (79,558 entries across ui_vi.tsv + dialogue_vi.tsv):
+ *    all UI/menus/HUD, actors/inner voices, 1,501 conversations & alternate/tooltip dialogue lines,
+ *    items, thoughts, tasks/journal, skills, area names, newspapers, credits, and Collage Mode.
+ *  - Pre-allocates hash table slots (`dvi_dict_reserve`) so all 79k+ entries load in <100ms.
+ *  - Hooks CollageMode.Scripts.Localization.CollageLocalization.GetTranslation and
+ *    Sunshine.ConversationLogger.OnConversationStart so Collage Mode and gameplay dialogue fonts
+ *    (`SinaNova` -> `Spectral`) stay synced across every scene transition.
  *  v1.2.1:
  *  - Fixes UI/ScrollView text disappearing after live resolution changes: hooks Coffee.UISoftMask
  *    SoftMask.get_softMaskBuffer() and SoftMaskable.IMaterialModifier.GetModifiedMaterial() so
@@ -40,7 +48,7 @@
 #include "dvi_il2cpp.h"
 #include "de_hook_mac.h"
 
-#define DVI_VERSION "1.2.1"
+#define DVI_VERSION "1.3.0"
 
 __attribute__((used, visibility("default")))
 const char DVI_MAC_MARKER[] = "DVI-MAC-DYLIB-MARKER/" DVI_VERSION;
@@ -58,20 +66,22 @@ static int32_t g_first_init_done = 0; /* 1 once first-install default to Vietnam
 static int32_t g_vi_lang_index   = -1;
 static int32_t g_inject_logged   = 0;
 static int32_t g_inject_err_logged = 0;
-static int     g_selftest_mode  = 0;
-static int     g_selftest_ui    = 0;
-static int     g_selftest_res   = 0;
+static int     g_selftest_mode    = 0;
+static int     g_selftest_ui      = 0;
+static int     g_selftest_res     = 0;
+static int     g_selftest_newgame = 0;
 static char    g_dump_path[PATH_MAX];
 static int     g_dumped         = 0;
 static int     g_dd_count       = 0;
 static int     g_dd_value       = -1;
 static int     g_dd_has_vi      = 0;
 
-static long g_hits        = 0;
-static long g_misses      = 0;
-static long g_custom_hits = 0;
-static int  g_hooks_ok    = 0;
-static int  g_hooks_total = 0;
+static long          g_hits          = 0;
+static long          g_misses        = 0;
+static long          g_custom_hits   = 0;
+static unsigned long g_dialogue_hits = 0;
+static int           g_hooks_ok      = 0;
+static int           g_hooks_total   = 0;
 
 static void init_paths(void);
 __attribute__((constructor)) static void dvi_ctor(void);
@@ -322,7 +332,7 @@ static const char kPrewarmChars[] =
     "ỌọỎỏỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợ"
     "ỤụỦủỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ";
 
-static const char kExtraPunctChars[] = "ÇçÑñÜüÄäÖöÅåÆæØøßŒœ—–…“”‘’«»•·©™°×÷±≥≤→←↑↓";
+static const char kExtraPunctChars[] = "ÇçÑñÜüÄäÖöÅåÆæØøßŒœëîïûąłĄš®—–…“”‘’«»•·©™°×÷±≥≤→←↑↓";
 
 static int is_unity_alive(Il2CppObject *o) {
     if (!o) return 0;
@@ -1308,6 +1318,24 @@ static void  (*o_LSO_InitDropdown)(void *self, const void *mi);
 static void  (*o_SLO_InitDropdown)(void *self, const void *mi);
 static Il2CppObject *(*o_SoftMaskable_GetModMat)(void *self, void *baseMat, const void *mi);
 static Il2CppObject *(*o_SoftMask_GetBuf)(void *self, const void *mi);
+static Il2CppString *(*o_Collage_GetTranslation)(Il2CppString *term, const void *mi);
+static void          (*o_ConvLogger_OnStart)(void *self, void *actor, const void *mi);
+
+static int u16_starts_with_ascii(const uint16_t *s, uint32_t len, const char *pfx) {
+    if (!s || !pfx) return 0;
+    size_t pl = strlen(pfx);
+    if ((size_t)len < pl) return 0;
+    for (size_t i = 0; i < pl; i++) {
+        if (s[i] != (uint16_t)(unsigned char)pfx[i]) return 0;
+    }
+    return 1;
+}
+
+static int is_dialogue_term_u16(const uint16_t *tc, uint32_t tl) {
+    return u16_starts_with_ascii(tc, tl, "Dialogue Text/") ||
+           u16_starts_with_ascii(tc, tl, "Alternate") ||
+           u16_starts_with_ascii(tc, tl, "tooltip");
+}
 
 static int want_vietnamese_for(Il2CppString *overrideLang) {
     if (overrideLang && il2cpp_string_length(overrideLang) > 0) {
@@ -1352,6 +1380,7 @@ static uint8_t hk_LSD_TryGetTranslation(void *self, Il2CppString *term, Il2CppSt
                 *out_trans = ns;
                 g_lsd_replaced = 1;
                 __atomic_add_fetch(&g_hits, 1, __ATOMIC_RELAXED);
+                if (is_dialogue_term_u16(tc, tl)) __atomic_add_fetch(&g_dialogue_hits, 1, __ATOMIC_RELAXED);
                 if (from_custom) __atomic_add_fetch(&g_custom_hits, 1, __ATOMIC_RELAXED);
             }
         } else {
@@ -1396,11 +1425,37 @@ static uint8_t hk_LM_TryGetTranslation(Il2CppString *term, Il2CppString **out_tr
                 *out_trans = ns;
                 ok = 1;
                 __atomic_add_fetch(&g_hits, 1, __ATOMIC_RELAXED);
+                if (is_dialogue_term_u16(tc, tl)) __atomic_add_fetch(&g_dialogue_hits, 1, __ATOMIC_RELAXED);
                 if (from_custom) __atomic_add_fetch(&g_custom_hits, 1, __ATOMIC_RELAXED);
             }
         }
     }
     return ok;
+}
+
+static Il2CppString *hk_Collage_GetTranslation(Il2CppString *term, const void *mi) {
+    if (term && is_current_lang_vietnamese()) {
+        const uint16_t *tc = il2cpp_string_chars(term);
+        uint32_t tl = (uint32_t)il2cpp_string_length(term);
+        uint32_t vlen = 0;
+        int from_custom = 0;
+        const uint16_t *vi = dvi_dict_lookup(tc, tl, NULL, 0, &vlen, &from_custom);
+        if (vi && vlen > 0) {
+            Il2CppString *ns = il2cpp_string_new_utf16(vi, (int32_t)vlen);
+            if (ns) {
+                __atomic_add_fetch(&g_hits, 1, __ATOMIC_RELAXED);
+                if (from_custom) __atomic_add_fetch(&g_custom_hits, 1, __ATOMIC_RELAXED);
+                return ns;
+            }
+        }
+    }
+    return o_Collage_GetTranslation ? o_Collage_GetTranslation(term, mi) : NULL;
+}
+
+static void hk_ConvLogger_OnStart(void *self, void *actor, const void *mi) {
+    ensure_tmp_fonts_ready();
+    sync_all_stock_fonts(is_current_lang_vietnamese(), 0);
+    if (o_ConvLogger_OnStart) o_ConvLogger_OnStart(self, actor, mi);
 }
 
 static void hk_FontAwake(void *self, const void *mi) {
@@ -1775,7 +1830,7 @@ static void write_selftest_json(void) {
         "  \"vi_glyph_test_11of11\": %d,\n"
         "  \"vi_glyph_test_134of134\": %d,\n"
         "  \"dict\": { \"builtin_key\": %u, \"builtin_en\": %u, \"custom_key\": %u, \"custom_en\": %u, \"custom_files\": %u },\n"
-        "  \"counters\": { \"hits\": %ld, \"misses\": %ld, \"custom_hits\": %ld },\n"
+        "  \"counters\": { \"hits\": %ld, \"misses\": %ld, \"custom_hits\": %ld, \"dialogue_hits\": %lu },\n"
         "  \"dropdown\": { \"count\": %d, \"value\": %d, \"has_tieng_viet\": %d },\n"
         "  \"dumped_lockits\": %d\n"
         "}\n",
@@ -1786,10 +1841,12 @@ static void write_selftest_json(void) {
         __atomic_load_n(&g_hits, __ATOMIC_RELAXED),
         __atomic_load_n(&g_misses, __ATOMIC_RELAXED),
         __atomic_load_n(&g_custom_hits, __ATOMIC_RELAXED),
+        __atomic_load_n(&g_dialogue_hits, __ATOMIC_RELAXED),
         g_dd_count, g_dd_value, g_dd_has_vi,
         g_dumped);
     fclose(f);
-    logf_("wrote %s (fonts=%d glyph=%d hits=%ld)", p, g_fonts_ready, g_vi_glyph_ok, __atomic_load_n(&g_hits, __ATOMIC_RELAXED));
+    logf_("wrote %s (fonts=%d glyph=%d hits=%ld dlg_hits=%lu)", p, g_fonts_ready, g_vi_glyph_ok,
+          __atomic_load_n(&g_hits, __ATOMIC_RELAXED), __atomic_load_n(&g_dialogue_hits, __ATOMIC_RELAXED));
 }
 
 /* ------------------------------------------------------------------ Setup */
@@ -2001,6 +2058,13 @@ static void setup_on_main(void *ctx) {
                    "Coffee.UISoftMask.SoftMaskable.GetModifiedMaterial", (void *)hk_SoftMaskable_GetModMat, (void **)&o_SoftMaskable_GetModMat);
     install_hook_m(m_SoftMask_GetBuf,
                    "Coffee.UISoftMask.SoftMask.get_softMaskBuffer", (void *)hk_SoftMask_GetBuf, (void **)&o_SoftMask_GetBuf);
+
+    Il2CppClass *c_CollageLoc = find_class_in("Assembly-CSharp.dll", "CollageMode.Scripts.Localization", "CollageLocalization");
+    install_hook_m(find_method_exact(c_CollageLoc, "GetTranslation", 1, NULL),
+                   "CollageLocalization.GetTranslation", (void *)hk_Collage_GetTranslation, (void **)&o_Collage_GetTranslation);
+    Il2CppClass *c_ConvLogger = find_class_in("Assembly-CSharp.dll", "Sunshine", "ConversationLogger");
+    install_hook_m(find_method_exact(c_ConvLogger, "OnConversationStart", 1, NULL),
+                   "Sunshine.ConversationLogger.OnConversationStart", (void *)hk_ConvLogger_OnStart, (void **)&o_ConvLogger_OnStart);
 
     ensure_tmp_fonts_ready();
     inject_vietnamese_into_names_source();
@@ -2428,6 +2492,375 @@ static void run_selftest_ui_step(void) {
     }
 }
 
+static void log_il2cpp_exc(const char *ctx, Il2CppObject *exc) {
+    if (!exc) return;
+    Il2CppClass *ec = il2cpp_object_get_class(exc);
+    Il2CppMethodInfo *m_ts = ec ? find_method_exact(ec, "ToString", 0, NULL) : NULL;
+    char buf[512] = "?";
+    if (m_ts) {
+        Il2CppObject *e2 = NULL;
+        Il2CppString *s = (Il2CppString *)il2cpp_runtime_invoke(m_ts, exc, NULL, &e2);
+        if (s && !e2) dvi_utf16_to_utf8(il2cpp_string_chars(s), il2cpp_string_length(s), buf, sizeof buf);
+    }
+    for (char *p = buf; *p; p++) if (*p == '\n' || *p == '\r') *p = ' ';
+    logf_("EXC [%s]: %.420s", ctx, buf);
+}
+
+static void invoke_unity_event(Il2CppObject *ev, const char *ctx) {
+    if (!ev) return;
+    Il2CppClass *evc = il2cpp_object_get_class(ev);
+    Il2CppMethodInfo *m_inv = evc ? find_method_exact(evc, "Invoke", 0, NULL) : NULL;
+    if (!m_inv) {
+        logf_("invoke_unity_event(%s): no Invoke(0)", ctx);
+        return;
+    }
+    Il2CppObject *exc = NULL;
+    il2cpp_runtime_invoke(m_inv, ev, NULL, &exc);
+    if (exc) log_il2cpp_exc(ctx, exc);
+}
+
+static void get_tmp_utf8(Il2CppObject *tmp, char *buf, size_t cap) {
+    buf[0] = '\0';
+    if (!is_unity_alive(tmp) || !c_TMPText) return;
+    static Il2CppMethodInfo *m_gt = NULL;
+    if (!m_gt) m_gt = find_method_exact(c_TMPText, "get_text", 0, NULL);
+    if (!m_gt) return;
+    Il2CppObject *exc = NULL;
+    Il2CppString *s = (Il2CppString *)il2cpp_runtime_invoke(m_gt, tmp, NULL, &exc);
+    if (s && !exc) dvi_utf16_to_utf8(il2cpp_string_chars(s), il2cpp_string_length(s), buf, cap);
+    for (char *p = buf; *p; p++) if (*p == '\n' || *p == '\r') *p = ' ';
+}
+
+static void get_go_child_tmp_utf8(Il2CppObject *comp, char *buf, size_t cap) {
+    buf[0] = '\0';
+    if (!is_unity_alive(comp) || !m_CompGetGO || !c_TMPText) return;
+    Il2CppObject *exc = NULL;
+    Il2CppObject *go = il2cpp_runtime_invoke(m_CompGetGO, comp, NULL, &exc);
+    if (!is_unity_alive(go) || exc) return;
+    Il2CppClass *c_GO = il2cpp_object_get_class(go);
+    Il2CppMethodInfo *m_gic = c_GO ? find_method_exact(c_GO, "GetComponentsInChildren", 1, "System.Type") : NULL;
+    if (!m_gic) m_gic = c_GO ? find_method_exact(c_GO, "GetComponentInChildren", 1, "System.Type") : NULL;
+    Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_TMPText));
+    if (!m_gic || !to) return;
+    void *args[1] = { to };
+    exc = NULL;
+    Il2CppObject *res = il2cpp_runtime_invoke(m_gic, go, args, &exc);
+    if (!res || exc) return;
+    Il2CppClass *rc = il2cpp_object_get_class(res);
+    if (rc == c_TMPText || strcmp(il2cpp_class_get_name(rc), "TextMeshProUGUI") == 0) {
+        get_tmp_utf8(res, buf, cap);
+    } else {
+        uint32_t n = *(uint32_t *)((char *)res + DVI_ARRAY_LEN_OFFSET);
+        void **items = (void **)((char *)res + DVI_ARRAY_DATA_OFFSET);
+        for (uint32_t i = 0; i < n; i++) {
+            get_tmp_utf8((Il2CppObject *)items[i], buf, cap);
+            if (buf[0]) break;
+        }
+    }
+}
+
+static void log_visible_tmp_texts(const char *tag, int max_items) {
+    if (!c_TMPText || !m_ResFindAll) return;
+    Il2CppMethodInfo *m_gt = find_method_exact(c_TMPText, "get_text", 0, NULL);
+    Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_TMPText));
+    if (!m_gt || !to) return;
+    void *args[1] = { to };
+    Il2CppObject *exc = NULL;
+    Il2CppObject *arr = il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc);
+    if (!arr || exc) return;
+    uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
+    void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+    int printed = 0;
+    for (uint32_t i = 0; i < n && printed < max_items; i++) {
+        Il2CppObject *t = (Il2CppObject *)items[i];
+        if (!is_active_go(t)) continue;
+        char buf[300];
+        get_tmp_utf8(t, buf, sizeof buf);
+        if (strlen(buf) < 4 || strcmp(buf, "<Sound Effect>") == 0 ||
+            strcmp(buf, "0 / 0") == 0 || strcmp(buf, "GĂNG TAY") == 0 ||
+            strcmp(buf, "KÍNH") == 0 || strcmp(buf, "CHÌA KHÓA") == 0 ||
+            strcmp(buf, "CỘNG TỪ VẬT PHẨM:") == 0) continue;
+        char gn[96] = {0};
+        Il2CppObject *go = NULL;
+        if (m_CompGetGO) { exc = NULL; go = il2cpp_runtime_invoke(m_CompGetGO, t, NULL, &exc); }
+        if (is_unity_alive(go)) get_obj_name_utf8(go, gn, sizeof gn);
+        logf_("%s tmp[%d] (%s): \"%s\"", tag, printed, gn, buf);
+        printed++;
+    }
+}
+
+/* Strictly env-gated (DISCO_VI_SELFTEST_NEWGAME=1) live story-dialogue verification */
+static void run_selftest_newgame_step(void) {
+    static int g_ng_stage = 0;
+    static int g_ng_tick = 0;
+    static int g_ng_ready_tick = 0;
+    static int g_ng_dlg_tick = 0;
+    static int g_ng_fb_step = 0;
+    static int g_ng_scene_captured = 0;
+
+    if (g_ng_stage == 0) {
+        Il2CppClass *c_MML = find_class_in("Assembly-CSharp.dll", "", "MainMenuList");
+        Il2CppObject *mml = find_active_component(c_MML);
+        int vc_cur = -1, vc_trans = 0;
+        Il2CppObject *vc = query_view_controller_state(&vc_cur, &vc_trans);
+        if (!mml || !vc || vc_trans || (vc_cur != 16 && vc_cur != 0) || g_late_ticks < 24) return;
+        if (!g_ng_ready_tick) { g_ng_ready_tick = g_late_ticks; return; }
+        if ((g_late_ticks - g_ng_ready_tick) < 2) return;
+
+        int clicked = 0;
+        Il2CppClass *c_MMB = find_class_in("Assembly-CSharp.dll", "", "MainMenuButton");
+        if (c_MMB && m_ResFindAll) {
+            Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_MMB));
+            Il2CppMethodInfo *m_onclick = find_method_exact(c_MMB, "get_OnClick", 0, NULL);
+            Il2CppFieldInfo *f_rv = il2cpp_class_get_field_from_name(c_MMB, "relatedViewType");
+            Il2CppFieldInfo *f_tx = il2cpp_class_get_field_from_name(c_MMB, "text");
+            Il2CppFieldInfo *f_oc = il2cpp_class_get_field_from_name(c_MMB, "<OnClick>k__BackingField");
+            void *args[1] = { to };
+            Il2CppObject *exc = NULL;
+            Il2CppObject *arr = to ? il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc) : NULL;
+            if (arr && !exc) {
+                uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
+                void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+                Il2CppObject *best_btn = NULL;
+                for (uint32_t i = 0; i < n; i++) {
+                    Il2CppObject *btn = (Il2CppObject *)items[i];
+                    if (!is_active_go(btn)) continue;
+                    int32_t rv = -1;
+                    if (f_rv) il2cpp_field_get_value(btn, f_rv, &rv);
+                    Il2CppObject *tx_obj = NULL;
+                    if (f_tx) il2cpp_field_get_value(btn, f_tx, &tx_obj);
+                    char lbl[128] = {0};
+                    if (tx_obj) get_tmp_utf8(tx_obj, lbl, sizeof lbl);
+                    if (!lbl[0]) get_go_child_tmp_utf8(btn, lbl, sizeof lbl);
+                    logf_("selftest_ng: mmbtn[%u] rv=%d label=\"%s\"", i, rv, lbl);
+                    if (!best_btn && (rv == 9 || strstr(lbl, "CHƠI MỚI") || strstr(lbl, "NEW GAME") || strstr(lbl, "Chơi mới"))) {
+                        best_btn = btn;
+                    }
+                }
+                if (best_btn) {
+                    Il2CppObject *ev = NULL;
+                    if (m_onclick) {
+                        exc = NULL;
+                        ev = il2cpp_runtime_invoke(m_onclick, best_btn, NULL, &exc);
+                        if (exc) log_il2cpp_exc("mmbtn get_OnClick", exc);
+                    }
+                    if (!ev && f_oc) il2cpp_field_get_value(best_btn, f_oc, &ev);
+                    invoke_unity_event(ev, "NewGame OnClick");
+                    clicked = 1;
+                }
+            }
+        }
+        if (!clicked && vc) {
+            Il2CppClass *c_VC = il2cpp_object_get_class(vc);
+            Il2CppMethodInfo *m_tog = c_VC ? find_method_exact(c_VC, "ToggleView", 2, NULL) : NULL;
+            if (m_tog) {
+                int32_t nv = 9; uint8_t force = 1;
+                void *ta[2] = { &nv, &force };
+                Il2CppObject *exc = NULL;
+                il2cpp_runtime_invoke(m_tog, vc, ta, &exc);
+                if (exc) log_il2cpp_exc("ToggleView(9)", exc);
+            }
+        }
+        g_ng_stage = 1;
+        g_ng_tick = g_late_ticks;
+    } else if (g_ng_stage == 1 && (g_late_ticks - g_ng_tick) >= 3) {
+        Il2CppClass *c_FAS = find_class_in("Assembly-CSharp.dll", "", "FourArchetypeSelector");
+        Il2CppObject *fas = find_active_component(c_FAS);
+        if (!fas) {
+            if ((g_late_ticks - g_ng_tick) > 15) {
+                int vc_cur = -1, vc_trans = 0;
+                query_view_controller_state(&vc_cur, &vc_trans);
+                logf_("selftest_ng: waiting archetype selector vc_cur=%d", vc_cur);
+                log_visible_tmp_texts("selftest_ng_s1", 8);
+                g_ng_tick = g_late_ticks;
+            }
+            return;
+        }
+        if ((g_late_ticks - g_ng_tick) < 6) return;
+        sync_all_stock_fonts(is_current_lang_vietnamese(), 1);
+        logf_("selftest_ng: archetype_ready");
+        g_ng_stage = 2;
+        g_ng_tick = g_late_ticks;
+    } else if (g_ng_stage == 2 && (g_late_ticks - g_ng_tick) >= 4) {
+        Il2CppClass *c_FAS = find_class_in("Assembly-CSharp.dll", "", "FourArchetypeSelector");
+        Il2CppClass *c_ASB = find_class_in("Assembly-CSharp.dll", "", "ArchetypeSelectButton");
+        Il2CppClass *c_Btn = find_class_in("UnityEngine.UI.dll", "UnityEngine.UI", "Button");
+        Il2CppObject *fas = find_active_component(c_FAS);
+        Il2CppObject *sel_btn = NULL;
+        if (is_unity_alive(fas)) {
+            Il2CppFieldInfo *f_sel = il2cpp_class_get_field_from_name(c_FAS, "selectedArchetypeButton");
+            if (f_sel) il2cpp_field_get_value(fas, f_sel, &sel_btn);
+            if (!is_unity_alive(sel_btn)) {
+                Il2CppFieldInfo *f_list = il2cpp_class_get_field_from_name(c_FAS, "archetypeButtons");
+                Il2CppMethodInfo *m_sel1 = find_method_exact(c_FAS, "SelectArchetype", 1, NULL);
+                Il2CppObject *blist = NULL;
+                if (f_list) il2cpp_field_get_value(fas, f_list, &blist);
+                if (blist && m_sel1) {
+                    Il2CppClass *lc = il2cpp_object_get_class(blist);
+                    Il2CppFieldInfo *fi = lc ? il2cpp_class_get_field_from_name(lc, "_items") : NULL;
+                    Il2CppFieldInfo *fs = lc ? il2cpp_class_get_field_from_name(lc, "_size") : NULL;
+                    Il2CppArray *arr = NULL;
+                    int32_t sz = 0;
+                    if (fi && fs) {
+                        il2cpp_field_get_value(blist, fi, &arr);
+                        il2cpp_field_get_value(blist, fs, &sz);
+                    }
+                    if (arr && sz > 0) {
+                        Il2CppObject *first = ((Il2CppObject **)((char *)arr + DVI_ARRAY_DATA_OFFSET))[0];
+                        if (is_unity_alive(first)) {
+                            void *sa[1] = { first };
+                            Il2CppObject *exc = NULL;
+                            il2cpp_runtime_invoke(m_sel1, fas, sa, &exc);
+                            if (exc) log_il2cpp_exc("FAS.SelectArchetype(first)", exc);
+                            if (f_sel) il2cpp_field_get_value(fas, f_sel, &sel_btn);
+                        }
+                    }
+                }
+            }
+        }
+        Il2CppObject *go_btn = NULL;
+        if (is_unity_alive(sel_btn) && c_ASB) {
+            Il2CppFieldInfo *f_gob = il2cpp_class_get_field_from_name(c_ASB, "goButton");
+            if (f_gob) il2cpp_field_get_value(sel_btn, f_gob, &go_btn);
+        }
+        if (is_unity_alive(go_btn) && c_Btn) {
+            Il2CppFieldInfo *f_oc = il2cpp_class_get_field_from_name(c_Btn, "m_OnClick");
+            Il2CppObject *ev = NULL;
+            if (f_oc) il2cpp_field_get_value(go_btn, f_oc, &ev);
+            invoke_unity_event(ev, "selectedArchetypeButton.goButton");
+        }
+        logf_("selftest_ng: clicked selectedArchetypeButton=%p goButton=%p", (void *)sel_btn, (void *)go_btn);
+        g_ng_fb_step = 0;
+        g_ng_stage = 3;
+        g_ng_tick = g_late_ticks;
+    } else if (g_ng_stage == 3) {
+        unsigned long dh = __atomic_load_n(&g_dialogue_hits, __ATOMIC_RELAXED);
+        int in_conv = 0;
+        Il2CppClass *c_CL = find_class_in("Assembly-CSharp.dll", "Sunshine", "ConversationLogger");
+        Il2CppObject *cl = find_active_component(c_CL);
+        if (cl) {
+            Il2CppMethodInfo *m_ic = find_method_exact(c_CL, "get_InConversation", 0, NULL);
+            Il2CppObject *exc = NULL;
+            Il2CppObject *r = m_ic ? il2cpp_runtime_invoke(m_ic, cl, NULL, &exc) : NULL;
+            if (r && !exc) in_conv = (*(uint8_t *)il2cpp_object_unbox(r)) ? 1 : 0;
+        }
+
+        if (dh == 0 && !in_conv && (g_late_ticks - g_ng_tick) >= 4 && g_ng_fb_step < 3) {
+            int vc_cur = -1, vc_trans = 0;
+            query_view_controller_state(&vc_cur, &vc_trans);
+            Il2CppClass *c_FAS = find_class_in("Assembly-CSharp.dll", "", "FourArchetypeSelector");
+            Il2CppObject *fas = find_active_component(c_FAS);
+            uint8_t gs = 0;
+            Il2CppFieldInfo *f_gs = c_FAS ? il2cpp_class_get_field_from_name(c_FAS, "gameStarted") : NULL;
+            if (is_unity_alive(fas) && f_gs) il2cpp_field_get_value(fas, f_gs, &gs);
+            if (vc_cur == 9 && gs == 0 && is_unity_alive(fas)) {
+                Il2CppObject *exc = NULL;
+                if (g_ng_fb_step == 0) {
+                    Il2CppMethodInfo *m_ocb = find_method_exact(c_FAS, "OnArchetypeContinueButtonPressed", 0, NULL);
+                    if (m_ocb) il2cpp_runtime_invoke(m_ocb, fas, NULL, &exc);
+                    if (exc) log_il2cpp_exc("FAS.OnArchetypeContinueButtonPressed", exc);
+                    else logf_("selftest_ng: fallback OnArchetypeContinueButtonPressed OK");
+                } else if (g_ng_fb_step == 1) {
+                    Il2CppMethodInfo *m_cont = find_method_exact(c_FAS, "Continue", 0, NULL);
+                    if (m_cont) il2cpp_runtime_invoke(m_cont, fas, NULL, &exc);
+                    if (exc) log_il2cpp_exc("FAS.Continue", exc);
+                    else logf_("selftest_ng: fallback FAS.Continue OK");
+                } else if (g_ng_fb_step == 2) {
+                    Il2CppMethodInfo *m_go = find_method_exact(c_FAS, "GoStart", 0, NULL);
+                    if (m_go) il2cpp_runtime_invoke(m_go, fas, NULL, &exc);
+                    if (exc) log_il2cpp_exc("FAS.GoStart", exc);
+                    else logf_("selftest_ng: fallback FAS.GoStart OK");
+                }
+                g_ng_fb_step++;
+                g_ng_tick = g_late_ticks;
+                return;
+            }
+        }
+
+        if (dh > 0 || in_conv) {
+            if (!g_ng_dlg_tick) {
+                g_ng_dlg_tick = g_late_ticks;
+                sync_all_stock_fonts(is_current_lang_vietnamese(), 1);
+                logf_("selftest_ng: dialogue_started tick=%d in_conv=%d dialogue_hits=%lu", g_late_ticks, in_conv, dh);
+            }
+            if ((g_late_ticks - g_ng_dlg_tick) >= 6) {
+                ensure_tmp_fonts_ready();
+                sync_all_stock_fonts(is_current_lang_vietnamese(), 1);
+                write_selftest_json();
+                logf_("selftest_ng: dialogue_ready dialogue_hits=%lu hits=%ld",
+                      __atomic_load_n(&g_dialogue_hits, __ATOMIC_RELAXED),
+                      __atomic_load_n(&g_hits, __ATOMIC_RELAXED));
+                log_visible_tmp_texts("selftest_ng", 8);
+                g_ng_stage = 4;
+                g_ng_tick = g_late_ticks;
+            }
+        } else if ((g_late_ticks - g_ng_tick) >= 12) {
+            int vc_cur = -1, vc_trans = 0;
+            query_view_controller_state(&vc_cur, &vc_trans);
+            if (!g_ng_scene_captured) {
+                g_ng_scene_captured = 1;
+                Il2CppClass *c_WNG = find_class_in("Assembly-CSharp.dll", "", "WhirlingNewGameManager");
+                Il2CppObject *wng = find_active_component(c_WNG);
+                Il2CppClass *c_IM = find_class_in("Assembly-CSharp.dll", "IntroSystem", "IntroManager");
+                Il2CppObject *im = find_active_component(c_IM);
+                logf_("selftest_ng: scene_probe vc_cur=%d wng=%p im=%p hits=%ld dlg_hits=%lu",
+                      vc_cur, (void *)wng, (void *)im, __atomic_load_n(&g_hits, __ATOMIC_RELAXED), dh);
+                log_visible_tmp_texts("selftest_ng_scene", 24);
+                /* Also list active UnityEngine.UI.Button objects so we see any Begin/Continue button */
+                Il2CppClass *c_Btn = find_class_in("UnityEngine.UI.dll", "UnityEngine.UI", "Button");
+                if (c_Btn && m_ResFindAll) {
+                    Il2CppObject *to = il2cpp_type_get_object(il2cpp_class_get_type(c_Btn));
+                    Il2CppFieldInfo *f_oc = il2cpp_class_get_field_from_name(c_Btn, "m_OnClick");
+                    void *args[1] = { to };
+                    Il2CppObject *exc = NULL;
+                    Il2CppObject *arr = to ? il2cpp_runtime_invoke(m_ResFindAll, NULL, args, &exc) : NULL;
+                    if (arr && !exc) {
+                        uint32_t n = *(uint32_t *)((char *)arr + DVI_ARRAY_LEN_OFFSET);
+                        void **items = (void **)((char *)arr + DVI_ARRAY_DATA_OFFSET);
+                        for (uint32_t i = 0; i < n; i++) {
+                            Il2CppObject *b = (Il2CppObject *)items[i];
+                            if (!is_active_go(b)) continue;
+                            char gn[96] = {0}, lbl[96] = {0};
+                            Il2CppObject *go = NULL;
+                            if (m_CompGetGO) { exc = NULL; go = il2cpp_runtime_invoke(m_CompGetGO, b, NULL, &exc); }
+                            if (is_unity_alive(go)) get_obj_name_utf8(go, gn, sizeof gn);
+                            get_go_child_tmp_utf8(b, lbl, sizeof lbl);
+                            if (strstr(gn, "Begin") || strstr(gn, "Continue") || strstr(gn, "Skip") || strstr(gn, "Close") ||
+                                strstr(gn, "Accept") || strstr(lbl, "Bắt đầu") || strstr(lbl, "Tiếp") || strstr(lbl, "Begin")) {
+                                logf_("selftest_ng: active_btn[%u] go=\"%s\" lbl=\"%s\"", i, gn, lbl);
+                                if (f_oc) {
+                                    Il2CppObject *ev = NULL;
+                                    il2cpp_field_get_value(b, f_oc, &ev);
+                                    invoke_unity_event(ev, gn);
+                                }
+                            }
+                        }
+                    }
+                }
+                if (is_unity_alive(wng)) {
+                    Il2CppMethodInfo *m_skip = find_method_exact(c_WNG, "SkipIntro", 1, NULL);
+                    if (m_skip) {
+                        uint8_t b = 1;
+                        void *sa[1] = { &b };
+                        Il2CppObject *exc = NULL;
+                        il2cpp_runtime_invoke(m_skip, wng, sa, &exc);
+                        if (exc) log_il2cpp_exc("WNG.SkipIntro", exc);
+                        else logf_("selftest_ng: invoked WNG.SkipIntro(1)");
+                    }
+                }
+                logf_("selftest_ng: scene_wait");
+            } else if ((g_late_ticks - g_ng_tick) % 15 == 10) {
+                logf_("selftest_ng: waiting dialogue tick=%d vc_cur=%d hits=%ld dlg_hits=%lu cl=%p",
+                      g_late_ticks, vc_cur, __atomic_load_n(&g_hits, __ATOMIC_RELAXED), dh, (void *)cl);
+                log_visible_tmp_texts("selftest_ng_wait", 16);
+            }
+        }
+    } else if (g_ng_stage == 4 && (g_late_ticks - g_ng_tick) >= 5) {
+        logf_("selftest_ng: done dialogue_hits=%lu", __atomic_load_n(&g_dialogue_hits, __ATOMIC_RELAXED));
+        g_ng_stage = 5;
+    }
+}
+
 static void late_poll_main(void *ctx) {
     (void)ctx;
     g_late_ticks++;
@@ -2470,6 +2903,8 @@ static void late_poll_main(void *ctx) {
 
     if ((g_selftest_ui || g_selftest_res) && g_boot_synced) {
         run_selftest_ui_step();
+    } else if (g_selftest_newgame && g_boot_synced) {
+        run_selftest_newgame_step();
     }
 
     if (g_selftest_mode && (g_late_ticks == 5 || g_late_ticks == 10 || g_late_ticks == 15 || g_late_ticks == 24)) {
@@ -2479,7 +2914,7 @@ static void late_poll_main(void *ctx) {
         logf_("late_poll tick=%d fonts=%d vi_idx=%d lobby_opts=%d",
               g_late_ticks, g_fonts_ready, __atomic_load_n(&g_vi_lang_index, __ATOMIC_ACQUIRE), lobby_options_ready());
     }
-    int max_ticks = (g_selftest_ui || g_selftest_res) ? 110 : 45;
+    int max_ticks = (g_selftest_ui || g_selftest_res || g_selftest_newgame) ? 140 : 45;
     if (g_late_ticks < max_ticks) {
         dispatch_after_f(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(1000 * NSEC_PER_MSEC)),
                          dispatch_get_main_queue(), NULL, late_poll_main);
@@ -2525,22 +2960,31 @@ static void dvi_ctor(void) {
     g_selftest_ui = (stu && (stu[0] == '1' || stu[0] == 't' || stu[0] == 'T')) ? 1 : 0;
     const char *str_res = getenv("DISCO_VI_SELFTEST_RES");
     g_selftest_res = (str_res && (str_res[0] == '1' || str_res[0] == 't' || str_res[0] == 'T')) ? 1 : 0;
+    const char *st_ng = getenv("DISCO_VI_SELFTEST_NEWGAME");
+    g_selftest_newgame = (st_ng && (st_ng[0] == '1' || st_ng[0] == 't' || st_ng[0] == 'T')) ? 1 : 0;
 
+    struct timespec ts0, ts1;
+    clock_gettime(CLOCK_MONOTONIC, &ts0);
     dvi_dict_init();
-    char builtin_tsv[PATH_MAX], app_custom[PATH_MAX], user_custom[PATH_MAX];
-    snprintf(builtin_tsv, sizeof builtin_tsv, "%s/ui_vi.tsv", g_datadir);
-    snprintf(app_custom, sizeof app_custom, "%s/custom", g_datadir);
-    snprintf(user_custom, sizeof user_custom, "%s/custom", g_logdir);
+    dvi_dict_reserve(131072);
+    char builtin_ui[PATH_MAX], builtin_dlg[PATH_MAX], app_custom[PATH_MAX], user_custom[PATH_MAX];
+    snprintf(builtin_ui,  sizeof builtin_ui,  "%s/ui_vi.tsv",       g_datadir);
+    snprintf(builtin_dlg, sizeof builtin_dlg, "%s/dialogue_vi.tsv", g_datadir);
+    snprintf(app_custom,  sizeof app_custom,  "%s/custom",          g_datadir);
+    snprintf(user_custom, sizeof user_custom, "%s/custom",          g_logdir);
     mkdir_p(user_custom);
 
-    dvi_dict_load_tsv_file(builtin_tsv, 0);
+    dvi_dict_load_tsv_file(builtin_ui, 0);
+    dvi_dict_load_tsv_file(builtin_dlg, 0);
     dvi_dict_load_custom_dir(app_custom);
     dvi_dict_load_custom_dir(user_custom);
+    clock_gettime(CLOCK_MONOTONIC, &ts1);
+    long load_ms = (ts1.tv_sec - ts0.tv_sec) * 1000L + (ts1.tv_nsec - ts0.tv_nsec) / 1000000L;
 
     DviDictStats ds;
     dvi_dict_stats(&ds);
-    logf_("Disco Elysium macOS Vietnamese Pack v%s loaded (first_init=%d, builtin=%u/%u, custom=%u/%u from %u files)",
-          DVI_VERSION, g_first_init_done, ds.builtin_key_count, ds.builtin_en_count,
+    logf_("Disco Elysium macOS Vietnamese Pack v%s loaded in %ldms (first_init=%d, builtin=%u/%u, custom=%u/%u from %u files)",
+          DVI_VERSION, load_ms, g_first_init_done, ds.builtin_key_count, ds.builtin_en_count,
           ds.custom_key_count, ds.custom_en_count, ds.custom_files_loaded);
 
     dispatch_after_f(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(200 * NSEC_PER_MSEC)),

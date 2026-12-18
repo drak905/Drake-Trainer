@@ -297,6 +297,21 @@ void dvi_dict_init(void) {
     g_custom_files = 0;
 }
 
+void dvi_dict_reserve(uint32_t builtin_key_hint) {
+    if (builtin_key_hint == 0) return;
+    uint32_t slots_cap = 4096;
+    uint32_t target_slots = (builtin_key_hint > (UINT32_MAX / 2)) ? (1u << 30) : (builtin_key_hint * 2);
+    while (slots_cap < target_slots && slots_cap < (1u << 30)) slots_cap *= 2;
+    if (g_builtin_key.cap < slots_cap) map_rehash(&g_builtin_key, slots_cap);
+    if (g_builtin_key.entry_cap < builtin_key_hint) {
+        MapEntry *ne = (MapEntry *)realloc(g_builtin_key.entries, (size_t)builtin_key_hint * sizeof(MapEntry));
+        if (ne) {
+            g_builtin_key.entries = ne;
+            g_builtin_key.entry_cap = builtin_key_hint;
+        }
+    }
+}
+
 int dvi_dict_load_tsv_file(const char *path, int is_custom) {
     size_t sz = 0;
     char *raw = read_entire_file(path, &sz);

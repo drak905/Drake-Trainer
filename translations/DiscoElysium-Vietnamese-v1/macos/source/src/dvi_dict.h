@@ -14,6 +14,7 @@ typedef struct DviDictStats {
 } DviDictStats;
 
 void dvi_dict_init(void);
+void dvi_dict_reserve(uint32_t builtin_key_hint);
 int  dvi_dict_load_tsv_file(const char *path, int is_custom);
 int  dvi_dict_load_po_file(const char *path, int is_custom);
 void dvi_dict_load_custom_dir(const char *dir_path);

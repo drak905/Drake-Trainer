@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Disco Elysium - macOS Vietnamese Language Pack v1.2.0 installer (UnityPlayer.dylib proxy).
+# Disco Elysium - macOS Vietnamese Language Pack v1.3.0 installer (UnityPlayer.dylib proxy).
 # Never touches GameAssembly.dylib / Trainer files, so Trainer and Vietnamese pack coexist cleanly.
 set -euo pipefail
 
@@ -109,25 +109,32 @@ fi
 
 OURS="$SCRIPT_DIR/payload/UnityPlayer.dylib"
 TSV="$SCRIPT_DIR/payload/DiscoElysiumVI/ui_vi.tsv"
+DLG_TSV="$SCRIPT_DIR/payload/DiscoElysiumVI/dialogue_vi.tsv"
 CREAM="$SCRIPT_DIR/payload/DiscoElysiumVI/custom/README.txt"
 FONTS_SRC="$SCRIPT_DIR/payload/DiscoElysiumVI/fonts"
-if [ ! -f "$OURS" ] || [ ! -f "$TSV" ] || [ ! -d "$FONTS_SRC" ]; then
+if [ ! -f "$OURS" ] || [ ! -f "$TSV" ] || [ ! -f "$DLG_TSV" ] || [ ! -d "$FONTS_SRC" ]; then
     echo "ERROR: payload files missing - unzip the whole pack first." >&2
     exit 1
 fi
 
 OURS_HASH="$(sha256_upper "$OURS")"
 TSV_HASH="$(sha256_upper "$TSV")"
+DLG_HASH="$(sha256_upper "$DLG_TSV")"
 SUMS="$SCRIPT_DIR/SHA256SUMS.txt"
 if [ -f "$SUMS" ]; then
     EXP_UP="$(grep -E 'payload/UnityPlayer\.dylib$' "$SUMS" | awk '{print toupper($1)}' | head -n 1 || true)"
     EXP_TSV="$(grep -E 'payload/DiscoElysiumVI/ui_vi\.tsv$' "$SUMS" | awk '{print toupper($1)}' | head -n 1 || true)"
+    EXP_DLG="$(grep -E 'payload/DiscoElysiumVI/dialogue_vi\.tsv$' "$SUMS" | awk '{print toupper($1)}' | head -n 1 || true)"
     if [ -n "$EXP_UP" ] && [ "$EXP_UP" != "$OURS_HASH" ]; then
         echo "ERROR: payload/UnityPlayer.dylib does not match SHA256SUMS.txt." >&2
         exit 1
     fi
     if [ -n "$EXP_TSV" ] && [ "$EXP_TSV" != "$TSV_HASH" ]; then
         echo "ERROR: payload/DiscoElysiumVI/ui_vi.tsv does not match SHA256SUMS.txt." >&2
+        exit 1
+    fi
+    if [ -n "$EXP_DLG" ] && [ "$EXP_DLG" != "$DLG_HASH" ]; then
+        echo "ERROR: payload/DiscoElysiumVI/dialogue_vi.tsv does not match SHA256SUMS.txt." >&2
         exit 1
     fi
     for fp in "$FONTS_SRC"/*; do
@@ -175,6 +182,8 @@ DST_VI_DIR="$APP_DIR/Contents/Resources/Data/DiscoElysiumVI"
 mkdir -p "$DST_VI_DIR/custom" "$DST_VI_DIR/fonts"
 cp -f "$TSV" "$DST_VI_DIR/ui_vi.tsv"
 chmod 644 "$DST_VI_DIR/ui_vi.tsv"
+cp -f "$DLG_TSV" "$DST_VI_DIR/dialogue_vi.tsv"
+chmod 644 "$DST_VI_DIR/dialogue_vi.tsv"
 if [ -f "$CREAM" ]; then
     cp -f "$CREAM" "$DST_VI_DIR/custom/README.txt"
     chmod 644 "$DST_VI_DIR/custom/README.txt"
@@ -196,7 +205,9 @@ if [ -f "$CREAM" ] && [ ! -f "$USER_CUSTOM/README.txt" ]; then
     cp -f "$CREAM" "$USER_CUSTOM/README.txt"
 fi
 
-if [ "$(sha256_upper "$DST_UP")" != "$OURS_HASH" ] || [ "$(sha256_upper "$DST_VI_DIR/ui_vi.tsv")" != "$TSV_HASH" ]; then
+if [ "$(sha256_upper "$DST_UP")" != "$OURS_HASH" ] || \
+   [ "$(sha256_upper "$DST_VI_DIR/ui_vi.tsv")" != "$TSV_HASH" ] || \
+   [ "$(sha256_upper "$DST_VI_DIR/dialogue_vi.tsv")" != "$DLG_HASH" ]; then
     echo "ERROR: Install verification failed (SHA-256 mismatch after copy)." >&2
     exit 1
 fi
@@ -204,6 +215,7 @@ fi
 {
     printf 'Contents/Frameworks/UnityPlayer.dylib\n'
     printf 'Contents/Resources/Data/DiscoElysiumVI/ui_vi.tsv\n'
+    printf 'Contents/Resources/Data/DiscoElysiumVI/dialogue_vi.tsv\n'
     for fp in "$DST_VI_DIR/fonts"/*; do
         [ -f "$fp" ] || continue
         printf 'Contents/Resources/Data/DiscoElysiumVI/fonts/%s\n' "$(basename "$fp")"
@@ -211,11 +223,11 @@ fi
 } > "$APP_DIR/$MANIFEST_REL"
 
 echo ""
-echo "Installed Disco Elysium macOS Vietnamese Pack v1.2.0 into:"
+echo "Installed Disco Elysium macOS Vietnamese Pack v1.3.0 into:"
 echo "  $APP_DIR"
 echo ""
-echo "Vietnamese UI & dynamic Vietnamese TextMeshPro SDF fonts are active automatically!"
+echo "Full 100% Vietnamese translation (79,558 UI, items, thoughts, tasks & story dialogues) is active!"
 echo "  - Native 'TIẾNG VIỆT' option added inside Options -> Settings -> Language."
 echo "  - Press F10 or Cmd+Shift+V anytime in-game to toggle Tiếng Việt <-> English."
-echo "  - Optional full 1M-word dialogue support: copy any community .po/.tsv file (e.g. VNT93/DiscoTranslator) into:"
+echo "  - Optional user overrides: drop any custom .po/.tsv file into:"
 echo "      $USER_CUSTOM"
