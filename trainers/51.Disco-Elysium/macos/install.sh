@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Disco Elysium - macOS Trainer v1.0.0 installer (GameAssembly.dylib Universal proxy).
+# Disco Elysium - macOS Trainer v1.0.1 installer (GameAssembly.dylib Universal proxy).
 # Safe to re-run and coexists with the Vietnamese pack (UnityPlayer.dylib proxy) in any order.
 # Usage: ./install.sh ["/Users/you/Games/DiscoElysium"]  (or path to disco.app)
 set -euo pipefail
@@ -154,7 +154,7 @@ fi
 printf 'Contents/Frameworks/GameAssembly.dylib\n' > "$APP_DIR/$MANIFEST_REL"
 
 echo ""
-echo "Installed Disco Elysium macOS Trainer v1.0.0 into:"
+echo "Installed Disco Elysium macOS Trainer v1.0.1 into:"
 echo "  $APP_DIR"
 echo ""
 echo "Controls:"

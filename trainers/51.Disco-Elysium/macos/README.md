@@ -1,4 +1,4 @@
-# Disco Elysium: The Final Cut — macOS Trainer v1.0.0
+# Disco Elysium: The Final Cut — macOS Trainer v1.0.1
 
 Native **macOS Universal (`arm64` + `x86_64`)** in-game trainer for **Disco Elysium: The Final Cut** (ZA/UM, StandaloneOSX Epic Games Store build `1725997824`, Unity `2020.3.12f1`, IL2CPP, Metal). The interactive menu renders directly inside the game window via Dear ImGui (`v1.91.9`) on Metal, with hotkeys for every feature and full **Tiếng Việt / English** support.
 
@@ -49,7 +49,7 @@ Hotkeys trigger only when the **Disco Elysium** window is active. While the trai
 | **F3** | Unlimited Money & Healing Items / *Tiền & Thuốc vô hạn* | Toggle: keeps Réal >= `9,999.00`, keeps Health/Morale healing charges >= `9`, and prevents consuming healing charges or stackables. |
 | **F4** | Add +5 Skill Points & +500 XP / *+5 Điểm KN & +500 XP* | Press: adds `+5` Skill Points and `+500` XP and invokes `PlayerCharacter.HandleLevelUp`. |
 | **F5** | Character Move Speed x2 / *Tốc độ di chuyển x2* | Toggle + Slider (`1.0x`–`4.0x`): scales `CharacterNavigator.walkSpeed`, `runSpeed`, and `NavMeshAgent.speed`; restores exact baseline when turned OFF. |
-| **F6** | Always Pass Skill Checks / *Luôn thành công Kiểm tra kỹ năng* | Toggle: forces `SunshineRoller.Roll` (`CheckForced.SUCCESS`, `die1=6`, `die2=6`) and `PassiveCheck` to succeed. |
+| **F6** | Always Pass Skill Checks / *Luôn thành công Kiểm tra kỹ năng* | Toggle: forces `SunshineRoller.Roll` (`CheckForced.SUCCESS`, `die1=6`, `die2=6`) so active White/Red skill checks succeed. |
 | **F7** | Show All Items & Interactables / *Hiện Vật phẩm & Điểm tương tác* | Toggle: activates `MouseOverHighlight.UpdateHighlights(true)` across the area and draws world-to-screen tags on containers, interactables, and orbs. |
 | **F8** | Full Heal & Instant Finish Thoughts / *Hồi đầy & Xong Suy nghĩ* | Press: restores all Health/Morale (`HealAllEndurance`/`HealAllVolition`) and finishes any researching thoughts in `CharacterThoughts.cookingEffects`. |
 | **F9 / Cmd+Shift+M / Insert** | Menu Toggle | Show / hide the in-game Trainer overlay menu. |
@@ -64,6 +64,7 @@ Hotkeys trigger only when the **Disco Elysium** window is active. While the trai
 * **Save location:** `~/Library/Application Support/com.zaumstudio.discoelysium/SaveGames/`
 * **Trainer logs & config:** `~/Library/Application Support/com.zaumstudio.discoelysium/DiscoTrainer/` (`disco_trainer.log`, `disco_trainer.ini`, `disco_trainer_selftest.json`).
 * **Build target tested:** StandaloneOSX Epic build `1725997824`, `GameAssembly.dylib` SHA-256 `EE082078D378859548ABA607B00788E7ADAA1467362478DA45D6E6384C71A2C2` (`arm64` native verified live on Apple Silicon; `x86_64` slice compiled/linked Universal without local Rosetta 2 execution).
+* **Changelog (`v1.0.1`):** Fixed `EXC_BAD_INSTRUCTION (SIGILL)` crash in `SunshineRoller.WhiteCheck` caused by inline-hooking the dead 8-byte `SunshineRoller.PassiveCheck(1)` stub adjacent to `WhiteCheck`, added Mach-O `LC_FUNCTION_STARTS` + instruction-boundary guard to `de_hook_mac.c` (`arm64` & `x86_64`), and fixed `CharacterManipulations.DamageEndurance` (`System.String*` newspaper arg) and `Inventory.OnLoseStackable` / `OnLoseSpecialStackable` (`System.Boolean` return) signatures.
 
 ## 4. Rebuild from Source / Biên dịch lại từ mã nguồn
 

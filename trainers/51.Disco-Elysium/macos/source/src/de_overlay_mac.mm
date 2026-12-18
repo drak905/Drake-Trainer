@@ -303,8 +303,8 @@ static void draw_menu(const DeSnapshot &s, float sc) {
                    "Adds +5 Skill Points and +500 XP and invokes HandleLevelUp.",
                    "Thêm +5 Điểm kỹ năng và +500 XP.");
         feature_cb(DE_F_ALWAYS_PASS, "Always Pass Skill Checks", "Luôn thành công Kiểm tra kỹ năng", "F6",
-                   "Forces White, Red, and Passive skill check rolls to succeed.",
-                   "Ép mọi lần tung xúc xắc (White/Red/Passive Check) thành công.");
+                   "Forces White and Red skill check rolls to succeed.",
+                   "Ép mọi lần tung xúc xắc (White/Red Check) thành công.");
     }
 
     if (ImGui::CollapsingHeader(T("Exploration & Map", "Di chuyển & Bản đồ"), ImGuiTreeNodeFlags_DefaultOpen)) {

@@ -10,7 +10,7 @@
 
 #include "de_il2cpp.h"
 
-#define DE_TRAINER_VERSION "1.0.0"
+#define DE_TRAINER_VERSION "1.0.1"
 
 #ifdef __cplusplus
 extern "C" {
@@ -21,7 +21,7 @@ enum {
     DE_F_GOD = 0,               /* F1: God Mode (no Health/Morale damage + auto-heal) */
     DE_F_UNLIM_MONEY_ITEMS,     /* F3: Unlimited Money (>= 9999.00 Real) & Healing Charges/Consumables */
     DE_F_SPEED2X,               /* F5: Move Speed multiplier (default 2.0x) */
-    DE_F_ALWAYS_PASS,           /* F6: Always Pass White/Red/Passive Skill Checks */
+    DE_F_ALWAYS_PASS,           /* F6: Always Pass Active Skill Checks (White / Red) */
     DE_F_SHOW_ITEMS,            /* F7: Show All Items, Containers & Orbs on Map */
     DE_F_COUNT
 };

@@ -50,6 +50,7 @@ static long    g_charges_saved;
 
 static int     g_selftest_mode;
 static int     g_selftest_stage;
+static int     g_whitecheck_tested;
 static uint64_t g_start_ms;
 static uint64_t g_last_stat_ms;
 static uint64_t g_last_hl_ms;
@@ -252,8 +253,8 @@ static void refresh_singletons(void) {
 static void (*o_UpdateManager_Update)(void *self, const void *mi);
 static void (*o_InputManager_Update)(void *self, const void *mi);
 
-static void (*o_CM_DamageEndurance)(int32_t amount, uint8_t newspaper, const void *mi);
-static void (*o_CM_DamageEndurance_f)(float amount, uint8_t newspaper, const void *mi);
+static void (*o_CM_DamageEndurance)(int32_t amount, void *newspaper, const void *mi);
+static void (*o_CM_DamageEndurance_f)(float amount, void *newspaper, const void *mi);
 static void (*o_CM_DamageVolition)(int32_t amount, const void *mi);
 static void (*o_CM_DamageVolition_f)(float amount, const void *mi);
 static void (*o_Lua_DamageEndurance)(double amount, const void *mi);
@@ -262,12 +263,11 @@ static void (*o_Lua_DamageVolition)(double amount, const void *mi);
 static void (*o_Mod_DamageValue)(void *self, int32_t amount, const void *mi);
 static void (*o_Mod_DamageValue_f)(void *self, float amount, const void *mi);
 static void (*o_UseHealingCharge)(void *self, int32_t skillType, const void *mi);
-static void (*o_OnLoseStackable)(void *item, const void *mi);
-static void (*o_OnLoseSpecial)(void *item, const void *mi);
+static uint8_t (*o_OnLoseStackable)(void *item, const void *mi);
+static uint8_t (*o_OnLoseSpecial)(void *item, const void *mi);
 static void *(*o_Roll)(void *result, const void *mi);
-static uint8_t (*o_PassiveCheck)(int32_t minSkill, const void *mi);
 
-static void hk_CM_DamageEndurance(int32_t amount, uint8_t newspaper, const void *mi) {
+static void hk_CM_DamageEndurance(int32_t amount, void *newspaper, const void *mi) {
     if (__atomic_load_n(&g_toggles[DE_F_GOD], __ATOMIC_ACQUIRE)) {
         __atomic_add_fetch(&g_dmg_blocked, 1, __ATOMIC_RELAXED);
         return;
@@ -275,7 +275,7 @@ static void hk_CM_DamageEndurance(int32_t amount, uint8_t newspaper, const void 
     if (o_CM_DamageEndurance) o_CM_DamageEndurance(amount, newspaper, mi);
 }
 
-static void hk_CM_DamageEndurance_f(float amount, uint8_t newspaper, const void *mi) {
+static void hk_CM_DamageEndurance_f(float amount, void *newspaper, const void *mi) {
     if (__atomic_load_n(&g_toggles[DE_F_GOD], __ATOMIC_ACQUIRE)) {
         __atomic_add_fetch(&g_dmg_blocked, 1, __ATOMIC_RELAXED);
         return;
@@ -365,20 +365,20 @@ static void hk_UseHealingCharge(void *self, int32_t skillType, const void *mi) {
     }
 }
 
-static void hk_OnLoseStackable(void *item, const void *mi) {
+static uint8_t hk_OnLoseStackable(void *item, const void *mi) {
     if (__atomic_load_n(&g_toggles[DE_F_UNLIM_MONEY_ITEMS], __ATOMIC_ACQUIRE)) {
         __atomic_add_fetch(&g_charges_saved, 1, __ATOMIC_RELAXED);
-        return;
+        return 1;
     }
-    if (o_OnLoseStackable) o_OnLoseStackable(item, mi);
+    return o_OnLoseStackable ? o_OnLoseStackable(item, mi) : 0;
 }
 
-static void hk_OnLoseSpecial(void *item, const void *mi) {
+static uint8_t hk_OnLoseSpecial(void *item, const void *mi) {
     if (__atomic_load_n(&g_toggles[DE_F_UNLIM_MONEY_ITEMS], __ATOMIC_ACQUIRE)) {
         __atomic_add_fetch(&g_charges_saved, 1, __ATOMIC_RELAXED);
-        return;
+        return 1;
     }
-    if (o_OnLoseSpecial) o_OnLoseSpecial(item, mi);
+    return o_OnLoseSpecial ? o_OnLoseSpecial(item, mi) : 0;
 }
 
 static void *hk_Roll(void *result, const void *mi) {
@@ -394,14 +394,6 @@ static void *hk_Roll(void *result, const void *mi) {
         __atomic_add_fetch(&g_checks_forced, 1, __ATOMIC_RELAXED);
     }
     return ret;
-}
-
-static uint8_t hk_PassiveCheck(int32_t minSkill, const void *mi) {
-    if (__atomic_load_n(&g_toggles[DE_F_ALWAYS_PASS], __ATOMIC_ACQUIRE)) {
-        __atomic_add_fetch(&g_checks_forced, 1, __ATOMIC_RELAXED);
-        return 1;
-    }
-    return o_PassiveCheck ? o_PassiveCheck(minSkill, mi) : 0;
 }
 
 /* ------------------------------------------------------------------ one-shot actions & tick */
@@ -744,6 +736,72 @@ static void process_cmd_file(void) {
     remove(p);
 }
 
+static void run_whitecheck_selftest(void) {
+    int guard_rejected = 0;
+    const char *guard_err = "missing";
+    Il2CppMethodInfo *pc_mi = c_Roller ? il2cpp_class_get_method_from_name(c_Roller, "PassiveCheck", 1) : NULL;
+    void *pc_ptr = pc_mi ? *(void **)((char *)pc_mi + DE_METHOD_PTR_OFFSET) : NULL;
+    if (pc_ptr) {
+        void *dummy_orig = NULL;
+        int ok = de_hook_install(pc_ptr, (void *)hk_Roll, &dummy_orig, &guard_err);
+        guard_rejected = (ok == 0) ? 1 : 0;
+    }
+
+    Il2CppMethodInfo *wc_mi = c_Roller ? il2cpp_class_get_method_from_name(c_Roller, "WhiteCheck", 1) : NULL;
+    void *wc_ptr = wc_mi ? *(void **)((char *)wc_mi + DE_METHOD_PTR_OFFSET) : NULL;
+    uint32_t wc_word0 = 0;
+    if (wc_ptr) memcpy(&wc_word0, wc_ptr, sizeof wc_word0);
+
+    int32_t off_d1 = -1, off_d2 = -1, on_d1 = -1, on_d2 = -1;
+    int on_ok = 0;
+    int off_exc = 1, on_exc = 1;
+    long forced_before = __atomic_load_n(&g_checks_forced, __ATOMIC_RELAXED);
+    long forced_after = forced_before;
+    int32_t saved_pass = __atomic_load_n(&g_toggles[DE_F_ALWAYS_PASS], __ATOMIC_ACQUIRE);
+
+    if (wc_mi && c_CheckResult) {
+        Il2CppObject *cr_off = il2cpp_object_new(c_CheckResult);
+        if (cr_off) {
+            __atomic_store_n(&g_toggles[DE_F_ALWAYS_PASS], 0, __ATOMIC_RELEASE);
+            void *args[1] = { cr_off };
+            Il2CppObject *exc = NULL;
+            il2cpp_runtime_invoke(wc_mi, NULL, args, &exc);
+            off_exc = (exc != NULL) ? 1 : 0;
+            if (!off_exc) {
+                if (off_cr_die1 != (size_t)-1) off_d1 = *(int32_t *)((char *)cr_off + off_cr_die1);
+                if (off_cr_die2 != (size_t)-1) off_d2 = *(int32_t *)((char *)cr_off + off_cr_die2);
+            }
+        }
+
+        Il2CppObject *cr_on = il2cpp_object_new(c_CheckResult);
+        if (cr_on) {
+            __atomic_store_n(&g_toggles[DE_F_ALWAYS_PASS], 1, __ATOMIC_RELEASE);
+            void *args[1] = { cr_on };
+            Il2CppObject *exc = NULL;
+            il2cpp_runtime_invoke(wc_mi, NULL, args, &exc);
+            on_exc = (exc != NULL) ? 1 : 0;
+            if (!on_exc) {
+                if (off_cr_die1 != (size_t)-1)      on_d1 = *(int32_t *)((char *)cr_on + off_cr_die1);
+                if (off_cr_die2 != (size_t)-1)      on_d2 = *(int32_t *)((char *)cr_on + off_cr_die2);
+                if (off_cr_isSuccess != (size_t)-1) on_ok = (*(uint8_t *)((char *)cr_on + off_cr_isSuccess)) ? 1 : 0;
+            }
+            forced_after = __atomic_load_n(&g_checks_forced, __ATOMIC_RELAXED);
+        }
+    }
+    __atomic_store_n(&g_toggles[DE_F_ALWAYS_PASS], saved_pass, __ATOMIC_RELEASE);
+
+    long forced_delta = forced_after - forced_before;
+    int passed = guard_rejected && wc_ptr != NULL &&
+                 !off_exc && off_d1 >= 1 && off_d1 <= 6 && off_d2 >= 1 && off_d2 <= 6 &&
+                 !on_exc && on_ok == 1 && on_d1 == 6 && on_d2 == 6 && forced_delta >= 1;
+#if defined(__aarch64__)
+    if (wc_word0 != 0xa9bd57f6u) passed = 0;
+#endif
+    de_log("WHITECHECK_SELFTEST %s (guard_rejected=%d err=%s wc_word0=0x%08x off_dice=%d,%d on_dice=%d,%d on_ok=%d forced=%ld)",
+           passed ? "PASS" : "FAIL", guard_rejected, guard_err ? guard_err : "?",
+           wc_word0, off_d1, off_d2, on_d1, on_d2, on_ok, forced_delta);
+}
+
 /* ------------------------------------------------------------------ main-thread tick */
 static uint64_t g_last_frame_tick_ms;
 
@@ -751,6 +809,12 @@ static void main_tick(void) {
     uint64_t now = now_ms();
     long tk = __atomic_add_fetch(&g_ticks, 1, __ATOMIC_ACQ_REL);
     if (tk == 1) de_log("first Unity main-thread tick fired");
+
+    if (!g_whitecheck_tested && tk >= 5) {
+        const char *wt = getenv("DISCO_TRAINER_TEST_WHITECHECK");
+        g_whitecheck_tested = 1;
+        if (wt && wt[0] == '1') run_whitecheck_selftest();
+    }
 
     refresh_singletons();
 
@@ -1085,17 +1149,11 @@ void de_game_start(void) {
 
     install_one(c_Roller, "Roll", 1, (void *)hk_Roll, (void **)&o_Roll);
 
-    /* Only hook PassiveCheck if its return type is System.Boolean */
-    Il2CppMethodInfo *pc_mi = c_Roller ? il2cpp_class_get_method_from_name(c_Roller, "PassiveCheck", 1) : NULL;
-    if (pc_mi) {
-        char *rt = il2cpp_type_get_name(il2cpp_method_get_return_type(pc_mi));
-        if (rt && strcmp(rt, "System.Boolean") == 0) {
-            install_one(c_Roller, "PassiveCheck", 1, (void *)hk_PassiveCheck, (void **)&o_PassiveCheck);
-        } else {
-            de_log("PassiveCheck return type is %s (handled via Roll/CheckResult instead)", rt ? rt : "?");
-        }
-        if (rt && il2cpp_free) il2cpp_free(rt);
-    }
+    /*
+     * SunshineRoller.PassiveCheck(1) is a dead, uncalled 8-byte stub (`return false;`)
+     * directly preceding SunshineRoller.WhiteCheck(1), so it must not be inline-hooked.
+     * Active White/Red skill checks route through SunshineRoller.Roll(CheckResult).
+     */
 
     de_log("hooks ready: %d/%d", g_hooks_ok, g_hooks_total);
     if (g_selftest_mode) {

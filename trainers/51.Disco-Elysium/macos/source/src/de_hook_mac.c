@@ -8,7 +8,9 @@
  */
 #include "de_hook_mac.h"
 
+#include <dlfcn.h>
 #include <libkern/OSCacheControl.h>
+#include <mach-o/loader.h>
 #include <mach/mach.h>
 #include <mach/mach_vm.h>
 #include <stdint.h>
@@ -19,6 +21,76 @@
 #if defined(__x86_64__)
 #include "hde/hde64.h"
 #endif
+
+static size_t macho_func_room(const void *target) {
+    Dl_info info;
+    if (!target || !dladdr(target, &info) || !info.dli_fbase) return 0;
+    const struct mach_header_64 *mh = (const struct mach_header_64 *)info.dli_fbase;
+    if (mh->magic != MH_MAGIC_64) return 0;
+
+    uint64_t text_vmaddr = 0, text_vmsize = 0;
+    uint64_t linkedit_vmaddr = 0, linkedit_fileoff = 0, linkedit_vmsize = 0;
+    uint32_t fs_dataoff = 0, fs_datasize = 0;
+    int has_text = 0, has_linkedit = 0, has_fs = 0;
+
+    const uint8_t *lc = (const uint8_t *)(mh + 1);
+    const uint8_t *lc_end = lc + mh->sizeofcmds;
+    for (uint32_t i = 0; i < mh->ncmds && lc + sizeof(struct load_command) <= lc_end; i++) {
+        const struct load_command *cmd = (const struct load_command *)lc;
+        if (cmd->cmdsize < sizeof(struct load_command) || lc + cmd->cmdsize > lc_end) break;
+        if (cmd->cmd == LC_SEGMENT_64 && cmd->cmdsize >= sizeof(struct segment_command_64)) {
+            const struct segment_command_64 *seg = (const struct segment_command_64 *)lc;
+            if (strncmp(seg->segname, SEG_TEXT, 16) == 0) {
+                text_vmaddr = seg->vmaddr;
+                text_vmsize = seg->vmsize;
+                has_text = 1;
+            } else if (strncmp(seg->segname, SEG_LINKEDIT, 16) == 0) {
+                linkedit_vmaddr = seg->vmaddr;
+                linkedit_fileoff = seg->fileoff;
+                linkedit_vmsize = seg->vmsize;
+                has_linkedit = 1;
+            }
+        } else if (cmd->cmd == LC_FUNCTION_STARTS && cmd->cmdsize >= sizeof(struct linkedit_data_command)) {
+            const struct linkedit_data_command *ld = (const struct linkedit_data_command *)lc;
+            fs_dataoff = ld->dataoff;
+            fs_datasize = ld->datasize;
+            has_fs = 1;
+        }
+        lc += cmd->cmdsize;
+    }
+
+    if (!has_text || !has_linkedit || !has_fs || fs_datasize == 0) return 0;
+    if (fs_dataoff < linkedit_fileoff) return 0;
+    uint64_t fs_rel = (uint64_t)fs_dataoff - linkedit_fileoff;
+    if (fs_rel + (uint64_t)fs_datasize > linkedit_vmsize) return 0;
+    if ((uintptr_t)target < (uintptr_t)mh || (uintptr_t)target >= (uintptr_t)mh + (uintptr_t)text_vmsize) return 0;
+
+    const uint8_t *p = (const uint8_t *)((uintptr_t)mh + (uintptr_t)(linkedit_vmaddr - text_vmaddr) + (uintptr_t)fs_rel);
+    const uint8_t *end = p + fs_datasize;
+    uint64_t target_rel = (uint64_t)((uintptr_t)target - (uintptr_t)mh);
+    uint64_t cur = 0;
+
+    while (p < end) {
+        uint64_t delta = 0;
+        unsigned shift = 0;
+        int ok = 0;
+        while (p < end) {
+            uint8_t b = *p++;
+            if (shift < 64) delta |= (uint64_t)(b & 0x7Fu) << shift;
+            if ((b & 0x80u) == 0) {
+                ok = 1;
+                break;
+            }
+            shift += 7;
+            if (shift >= 64) break;
+        }
+        if (!ok || delta == 0) break;
+        cur += delta;
+        if (cur > target_rel) return (size_t)(cur - target_rel);
+    }
+
+    return (size_t)(text_vmsize - target_rel);
+}
 
 static int patch_code_bytes(void *target, const void *bytes, size_t len, const char **err_out) {
     size_t ps = (size_t)getpagesize();
@@ -87,6 +159,31 @@ int de_hook_install(void *target, void *detour, void **orig_out, const char **er
     uint32_t orig[4];
     memcpy(orig, target, sizeof orig);
     uintptr_t orig_base = (uintptr_t)target;
+
+    size_t fsz = macho_func_room(target);
+    if (fsz > 0 && fsz < 16u) {
+        if (err_out) *err_out = "target function shorter than 16-byte arm64 patch";
+        return 0;
+    }
+    for (int i = 0; i < 3; i++) {
+        uint32_t w = orig[i];
+        uint64_t pc = (uint64_t)(orig_base + (size_t)i * 4u);
+        int is_term = 0;
+        if ((w & 0xFFFFFC1Fu) == 0xD65F0000u ||     /* RET */
+            w == 0xD65F0BFFu || w == 0xD65F0FFFu || /* RETAA / RETAB */
+            (w & 0xFFFFFC1Fu) == 0xD61F0000u ||     /* BR Xn */
+            (w & 0xFFE0001Fu) == 0xD4200000u ||     /* BRK */
+            (w & 0xFFFF0000u) == 0x00000000u) {     /* UDF */
+            is_term = 1;
+        } else if ((w & 0xFC000000u) == 0x14000000u) { /* B imm26 */
+            uint64_t dst = pc + (uint64_t)(sign_ext(w & 0x03FFFFFFu, 26) * 4);
+            if (dst < orig_base || dst >= orig_base + 16u) is_term = 1;
+        }
+        if (is_term) {
+            if (err_out) *err_out = "target function ends within 16-byte arm64 patch";
+            return 0;
+        }
+    }
 
     /* Two-pass emission: max ~24 code words + 10 64-bit literals fits in 1 page easily. */
     uint32_t code[32];
@@ -321,6 +418,7 @@ int de_hook_install(void *target, void *detour, void **orig_out, const char **er
     }
 
     uint8_t *src = (uint8_t *)target;
+    size_t fsz = macho_func_room(target);
     size_t copied = 0;
     int has_rip_rel = 0;
     hde64s insns[16];
@@ -336,6 +434,18 @@ int de_hook_install(void *target, void *detour, void **orig_out, const char **er
         unsigned int ilen = hde64_disasm(src + copied, hs);
         if (ilen == 0 || (hs->flags & F_ERROR)) {
             if (err_out) *err_out = "x86_64 decode error in prologue";
+            return 0;
+        }
+        if (fsz > 0 && copied + ilen > fsz) {
+            if (err_out) *err_out = "target function shorter than x86_64 patch";
+            return 0;
+        }
+        if (copied + ilen < 14 &&
+            (hs->opcode == 0xC3 || hs->opcode == 0xC2 || hs->opcode == 0xCC ||
+             (hs->opcode == 0x0F && hs->opcode2 == 0x0B) ||
+             hs->opcode == 0xE9 || hs->opcode == 0xEB ||
+             (hs->opcode == 0xFF && (hs->flags & F_MODRM) && hs->modrm_reg == 4))) {
+            if (err_out) *err_out = "x86_64 function ends within 14-byte patch";
             return 0;
         }
         if ((hs->flags & F_MODRM) && hs->modrm_mod == 0 && hs->modrm_rm == 5) {

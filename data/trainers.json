@@ -6036,7 +6036,7 @@
     "id": "disco-elysium",
     "title": "Disco Elysium: The Final Cut",
     "thumbnail": "assets/thumbnails/disco-elysium.jpg",
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "engine": "Unity IL2CPP (Metal, macOS Universal)",
     "injection": "Native Proxy Dylib (GameAssembly.dylib) + Dear ImGui Metal + IL2CPP C API",
     "tags": [
@@ -6062,7 +6062,7 @@
       "Unlimited Money (>= 9,999.00 Réal) & Healing Charges/Items (F3)",
       "Add +5 Skill Points & +500 XP + Level Up (F4)",
       "Character Move Speed x2 / adjustable 1.0x–4.0x (F5)",
-      "Always Pass Skill Checks — White, Red & Passive (F6)",
+      "Always Pass Skill Checks — White & Red (F6)",
       "Show All Items, Containers & Orbs on Map + Native Highlights (F7)",
       "Full Heal Health/Morale & Instant Finish Researching Thoughts (F8)",
       "Note: Disco Elysium has no jump mechanic; not faked"
@@ -6074,7 +6074,7 @@
       "Tiền vô hạn (>= 9,999.00 Réal) & Thuốc hồi Sinh lực/Tinh thần vô hạn (F3)",
       "Thêm +5 Điểm kỹ năng & +500 XP + Lên cấp (F4)",
       "Nhân đôi tốc độ di chuyển x2 / thanh trượt 1.0x–4.0x (F5)",
-      "Luôn thành công Kiểm tra kỹ năng — White, Red & Thụ động (F6)",
+      "Luôn thành công Kiểm tra kỹ năng — White & Red (F6)",
       "Hiện mọi Vật phẩm, Hòm đồ & Quả cầu suy nghĩ + Bật viền sáng gốc (F7)",
       "Hồi đầy Sinh lực/Tinh thần & Hoàn tất ngay Suy nghĩ đang nghiên cứu (F8)",
       "Lưu ý: Disco Elysium không có cơ chế nhảy nên không làm giả"
@@ -6107,8 +6107,8 @@
       },
       {
         "key": "F6",
-        "effect": "Always Pass Skill Checks (toggle): forces SunshineRoller.Roll (CheckForced.SUCCESS, die1=6, die2=6) and PassiveCheck.",
-        "effect_vi": "Luôn thành công Kiểm tra kỹ năng (bật/tắt): ép SunshineRoller.Roll (6-6) và PassiveCheck luôn đạt."
+        "effect": "Always Pass Skill Checks (toggle): forces SunshineRoller.Roll (CheckForced.SUCCESS, die1=6, die2=6) so active White/Red checks succeed.",
+        "effect_vi": "Luôn thành công Kiểm tra kỹ năng (bật/tắt): ép SunshineRoller.Roll (6-6) giúp các lần kiểm tra White/Red luôn đạt."
       },
       {
         "key": "F7",
@@ -6141,8 +6141,8 @@
     "steamUrl": "https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/",
     "gameBuild": "StandaloneOSX Epic build 1725997824 (Unity 2020.3.12f1 IL2CPP, Universal arm64 + x86_64; vanilla GameAssembly.dylib SHA-256 EE082078...A2C2)",
     "gameBuild_vi": "Bản StandaloneOSX Epic build 1725997824 (Unity 2020.3.12f1 IL2CPP, Universal arm64 + x86_64; GameAssembly.dylib gốc SHA-256 EE082078...A2C2)",
-    "tested": "Tested live on Apple Silicon (macOS arm64) running together with DiscoElysium-Vietnamese-macOS-v1 v1.3.0. Verified with live screenshots: uniform-weight Vietnamese Main Menu (CHƠI MỚI / TẢI GAME / ẢNH GHÉP / TÙY CHỌN / THOÁT GAME across Barlow Semi Condensed + Spectral TMP SDF fonts with 0 bold diacritic mismatch and 0 missing glyph boxes), Archetype Selection screen (CHỌN NGUYÊN MẪU / TƯ DUY / NHẠY CẢM / CƠ BẮP / TỰ TẠO NHÂN VẬT + skill bonuses), actual New Game opening dialogue inside Whirling (NÃO BÒ SÁT CỔ ĐẠI / Ancient Reptilian Brain opening lines in crisp uniform Spectral serif Vietnamese + live HUD labels TÚI ĐỒ / TỦ SUY NGHĨ / TINH THẦN / SINH LỰC, 0 non-EOS errors in Player.log), Trainer Metal ImGui Vietnamese overlay (13/13 IL2CPP hooks), Options -> Settings with intact inverting/selected highlights, Language dropdown visibly listing all 14 languages including '✓ TIẾNG VIỆT' (persistent index 13 in Settings.json), clean native dropdown switching (TIẾNG VIỆT <-> ENGLISH), live resolution switches (2560x1440 -> 3840x2160 -> 1920x1080 -> 2560x1440 via SoftMask/SoftMaskable buffer-resync hooks with 100% Settings ScrollView text intact), persistent restart restore, live Trainer F2/F3/F4/F5/F8/F11 checks, clean normal launch without selftest env vars (0 non-EOS errors in Player.log, ~80ms dict load of 79,558 entries, 23/23 pack hooks), and clean uninstall SHA-256 restoration. Not exercised live: Collage Mode screen, mid/late-game dice check modal (F6), lethal damage under God Mode (F1), finished cooking thought (F8), world ESP labels (F7), and local x86_64 execution (no Rosetta 2; x86_64 slice compiled Universal).",
-    "tested_vi": "Đã kiểm thử trực tiếp trên Apple Silicon (macOS arm64) chạy song song với gói Việt hóa macOS v1.3.0. Đã xác nhận qua ảnh chụp màn hình thực tế: Menu chính Tiếng Việt nét mảnh đồng đều (CHƠI MỚI / TẢI GAME / ẢNH GHÉP / TÙY CHỌN / THOÁT GAME qua 6 phông Barlow Semi Condensed + Spectral, không bị đậm chữ ơ/ớ/ả/ọ, 0 lỗi ô vuông □), màn hình Chọn Nguyên Mẫu (CHỌN NGUYÊN MẪU / TƯ DUY / NHẠY CẢM / CƠ BẮP / TỰ TẠO NHÂN VẬT), hộp thoại mở màn New Game thực tế (NÃO BÒ SÁT CỔ ĐẠI hiển thị phông Spectral đều nét sắc sảo + HUD TÚI ĐỒ / TỦ SUY NGHĨ / TINH THẦN / SINH LỰC, 0 lỗi ngoài EOS trong Player.log), menu Trainer Metal ImGui Tiếng Việt (13/13 hook IL2CPP), màn hình Tùy chọn -> Cài đặt giữ nguyên nút đảo màu, danh sách Ngôn ngữ 14 thứ tiếng có sẵn '✓ TIẾNG VIỆT' (chỉ số 13 trong Settings.json), chuyển qua lại TIẾNG VIỆT <-> ENGLISH khôi phục đúng phông gốc, đổi độ phân giải trực tiếp (2560x1440 -> 3840x2160 -> 1920x1080 -> 2560x1440), tự giữ ngôn ngữ khi khởi động lại, đọc trực tiếp F2/F3/F4/F5/F8/F11, mở game thường nạp 79.558 mục trong ~80ms với 23/23 hook sạch lỗi. Chưa mở trực tiếp trong game: giao diện Collage Mode, tung xúc xắc White/Red (F6), nhận sát thương khi bật Bất tử (F1), suy nghĩ đang nghiên cứu (F8), nhãn F7 giữa game, và chạy lát x86_64 (máy không cài Rosetta 2; đã biên dịch Universal đủ 2 kiến trúc).",
+    "tested": "Tested live on Apple Silicon (macOS arm64) running together with DiscoElysium-Vietnamese-macOS-v1 v1.3.0. Verified with live screenshots: uniform-weight Vietnamese Main Menu (CHƠI MỚI / TẢI GAME / ẢNH GHÉP / TÙY CHỌN / THOÁT GAME across Barlow Semi Condensed + Spectral TMP SDF fonts with 0 bold diacritic mismatch and 0 missing glyph boxes), Archetype Selection screen (CHỌN NGUYÊN MẪU / TƯ DUY / NHẠY CẢM / CƠ BẮP / TỰ TẠO NHÂN VẬT + skill bonuses), actual New Game opening dialogue inside Whirling (NÃO BÒ SÁT CỔ ĐẠI / Ancient Reptilian Brain opening lines in crisp uniform Spectral serif Vietnamese + live HUD labels TÚI ĐỒ / TỦ SUY NGHĨ / TINH THẦN / SINH LỰC, 0 non-EOS errors in Player.log), Trainer Metal ImGui Vietnamese overlay (v1.0.1, 12/12 IL2CPP hooks), live SunshineRoller.WhiteCheck(CheckResult) F6 OFF/ON regression verification + de_hook_mac short-function guard check (cleanly rejects 8-byte PassiveCheck stub without corrupting WhiteCheck), Options -> Settings with intact inverting/selected highlights, Language dropdown visibly listing all 14 languages including '✓ TIẾNG VIỆT' (persistent index 13 in Settings.json), clean native dropdown switching (TIẾNG VIỆT <-> ENGLISH), live resolution switches (2560x1440 -> 3840x2160 -> 1920x1080 -> 2560x1440 via SoftMask/SoftMaskable buffer-resync hooks with 100% Settings ScrollView text intact), persistent restart restore, live Trainer F2/F3/F4/F5/F8/F11 checks, clean normal launch without selftest env vars (0 non-EOS errors in Player.log, ~80ms dict load of 79,558 entries, 23/23 pack hooks, 12/12 trainer hooks), and clean uninstall SHA-256 restoration. Not exercised live: Collage Mode screen, lethal damage under God Mode (F1), finished cooking thought (F8), world ESP labels (F7), and local x86_64 execution (no Rosetta 2; x86_64 slice compiled Universal).",
+    "tested_vi": "Đã kiểm thử trực tiếp trên Apple Silicon (macOS arm64) chạy song song với gói Việt hóa macOS v1.3.0. Đã xác nhận qua ảnh chụp màn hình thực tế: Menu chính Tiếng Việt nét mảnh đồng đều (CHƠI MỚI / TẢI GAME / ẢNH GHÉP / TÙY CHỌN / THOÁT GAME qua 6 phông Barlow Semi Condensed + Spectral, không bị đậm chữ ơ/ớ/ả/ọ, 0 lỗi ô vuông □), màn hình Chọn Nguyên Mẫu (CHỌN NGUYÊN MẪU / TƯ DUY / NHẠY CẢM / CƠ BẮP / TỰ TẠO NHÂN VẬT), hộp thoại mở màn New Game thực tế (NÃO BÒ SÁT CỔ ĐẠI hiển thị phông Spectral đều nét sắc sảo + HUD TÚI ĐỒ / TỦ SUY NGHĨ / TINH THẦN / SINH LỰC, 0 lỗi ngoài EOS trong Player.log), menu Trainer Metal ImGui Tiếng Việt (v1.0.1, 12/12 hook IL2CPP), kiểm thử trực tiếp SunshineRoller.WhiteCheck(CheckResult) với F6 TẮT/BẬT và cơ chế chặn hook hàm quá ngắn trên PassiveCheck 8 byte, màn hình Tùy chọn -> Cài đặt giữ nguyên nút đảo màu, danh sách Ngôn ngữ 14 thứ tiếng có sẵn '✓ TIẾNG VIỆT' (chỉ số 13 trong Settings.json), chuyển qua lại TIẾNG VIỆT <-> ENGLISH khôi phục đúng phông gốc, đổi độ phân giải trực tiếp (2560x1440 -> 3840x2160 -> 1920x1080 -> 2560x1440), tự giữ ngôn ngữ khi khởi động lại, đọc trực tiếp F2/F3/F4/F5/F8/F11, mở game thường nạp 79.558 mục trong ~80ms với 23/23 hook gói Việt hóa và 12/12 hook trainer sạch lỗi. Chưa mở trực tiếp trong game: giao diện Collage Mode, nhận sát thương khi bật Bất tử (F1), suy nghĩ đang nghiên cứu (F8), nhãn F7 giữa game, và chạy lát x86_64 (máy không cài Rosetta 2; đã biên dịch Universal đủ 2 kiến trúc).",
     "warnings": [
       "macOS only (Windows release is not included in this entry). Back up ~/Library/Application Support/com.zaumstudio.discoelysium/SaveGames/ before testing.",
       "Offline single-player only. If Epic OAuth login is uncompleted on your Mac, launch via Epic Games Launcher if needed for cloud saves.",
