@@ -27,8 +27,28 @@ namespace BeaconPinesVietnamese
         internal static readonly Dictionary<string, string> Charms = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         internal static readonly Dictionary<string, string> UiStrings = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
-        private static bool _fallbacksApplied = false;
         private static readonly List<TMP_FontAsset> _createdFallbacks = new List<TMP_FontAsset>();
+        private static bool _fallbacksApplied = false;
+        private static readonly Dictionary<string, TMP_FontAsset> _matchedFonts = new Dictionary<string, TMP_FontAsset>(StringComparer.OrdinalIgnoreCase);
+        private static readonly Dictionary<string, string> _staticToSourceName = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            { "PaytoneOne-Regular SDF", "PaytoneOne-Regular" },
+            { "main SDF", "main" },
+            { "OpenSans-Regular SDF", "OpenSans-Regular" },
+            { "OpenSans-Bold SDF", "OpenSans-Bold" },
+            { "OpenSans-Semibold SDF", "OpenSans-Semibold" },
+            { "OpenSans-Light SDF", "OpenSans-Light" },
+            { "OpenSans-Italic SDF", "OpenSans-Italic" },
+            { "OpenSans-BoldItalic SDF", "OpenSans-BoldItalic" },
+            { "Merriweather-Regular SDF", "Merriweather-Regular" },
+            { "PlayfairDisplay SDF", "PlayfairDisplay" },
+            { "LiberationSans SDF", "OpenSans-Regular" }
+        };
+        private static readonly string PrewarmChars =
+            " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~" +
+            "àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ" +
+            "ÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸĐ" +
+            "–—‘’“”…•·×÷";
         private static readonly HashSet<int> _patchedFontIds = new HashSet<int>();
         private float _nextSweep = 0f;
         private int _translatedCount = 0;
@@ -167,6 +187,7 @@ namespace BeaconPinesVietnamese
                 { "Reset Progress", "Xóa tiến trình" },
                 { "Are you sure?", "Bạn có chắc không?" },
                 { "Master Volume", "Âm lượng tổng" },
+                { "Social", "Cộng đồng" },
                 { "Main Volume", "Âm lượng chính" },
                 { "Music", "Nhạc nền" },
                 { "Music Volume", "Âm lượng nhạc" },
@@ -259,6 +280,10 @@ namespace BeaconPinesVietnamese
             if (string.IsNullOrEmpty(src)) return src;
             string t = src.Trim();
             if (t.Length == 0 || t.Length > 140) return src;
+            if (t.StartsWith("Saved:", StringComparison.OrdinalIgnoreCase))
+            {
+                return "Đã lưu:" + t.Substring(6);
+            }
             string tr;
             if (UiStrings.TryGetValue(t, out tr)) return tr;
             if (Charms.TryGetValue(t, out tr)) return tr;
@@ -271,68 +296,170 @@ namespace BeaconPinesVietnamese
             if (!_fallbacksApplied || _createdFallbacks.Count == 0) EnsureFontFallbacks();
         }
 
+        private static TMP_FontAsset BuildDynamicFont(Font srcFont, string assetName)
+        {
+            var fa = TMP_FontAsset.CreateFontAsset(srcFont, 64, 9, GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic, true);
+            if (fa == null) return null;
+            fa.name = assetName;
+            DontDestroyOnLoad(fa);
+            // Force crisp zero-erosion material defaults (avoids PaytoneOne's _OutlineWidth=0.4 eroding glyphs!)
+            var mat = fa.material;
+            if (mat != null)
+            {
+                if (mat.HasProperty("_FaceColor")) mat.SetColor("_FaceColor", Color.white);
+                if (mat.HasProperty("_FaceDilate")) mat.SetFloat("_FaceDilate", 0.0f);
+                if (mat.HasProperty("_OutlineWidth")) mat.SetFloat("_OutlineWidth", 0.0f);
+                if (mat.HasProperty("_OutlineColor")) mat.SetColor("_OutlineColor", Color.clear);
+                if (mat.HasProperty("_GradientScale")) mat.SetFloat("_GradientScale", 10.0f);
+            }
+            try { fa.TryAddCharacters(PrewarmChars, true); } catch { }
+            return fa;
+        }
+
         private void EnsureFontFallbacks()
         {
             try
             {
+                // Build 1-to-1 matched dynamic SDFAA fonts directly from Beacon Pines's own built-in TTFs (all 0/74 missing VI!)
+                var fonts = Resources.FindObjectsOfTypeAll<Font>();
+                foreach (var kv in _staticToSourceName)
+                {
+                    if (_matchedFonts.ContainsKey(kv.Key)) continue;
+                    foreach (var f in fonts)
+                    {
+                        if (f != null && string.Equals(f.name, kv.Value, StringComparison.OrdinalIgnoreCase))
+                        {
+                            var fa = BuildDynamicFont(f, kv.Value + "_VI_Dyn");
+                            if (fa != null)
+                            {
+                                _matchedFonts[kv.Key] = fa;
+                                Log.LogInfo("Built matched dynamic VI font: " + kv.Key + " -> " + fa.name);
+                            }
+                            break;
+                        }
+                    }
+                }
+
+                // Populate fallback list for the few fonts that genuinely lack VI glyphs (Caveat, Slabo27px, Limelight)
                 if (_createdFallbacks.Count == 0)
                 {
-                    string[] preferred = { "OpenSans-Regular", "OpenSans-Bold", "Merriweather-Regular" };
-                    var fonts = Resources.FindObjectsOfTypeAll<Font>();
-                    foreach (var pName in preferred)
+                    string[] fbOrder = { "OpenSans-Semibold_VI_Dyn", "OpenSans-Regular_VI_Dyn", "Merriweather-Regular_VI_Dyn" };
+                    foreach (var fbKey in fbOrder)
                     {
-                        foreach (var f in fonts)
+                        foreach (var mf in _matchedFonts.Values)
                         {
-                            if (f != null && f.name == pName)
+                            if (mf != null && mf.name == fbKey && !_createdFallbacks.Contains(mf))
                             {
-                                var fa = TMP_FontAsset.CreateFontAsset(f, 48, 5, GlyphRenderMode.SDFAA, 1024, 1024, AtlasPopulationMode.Dynamic, true);
-                                if (fa != null)
-                                {
-                                    fa.name = pName + "_VI_Fallback";
-                                    DontDestroyOnLoad(fa);
-                                    _createdFallbacks.Add(fa);
-                                    Log.LogInfo("Created Vietnamese dynamic SDF fallback: " + fa.name);
-                                }
+                                _createdFallbacks.Add(mf);
+                                break;
+                            }
+                        }
+                    }
+                    // Also handle case where only OpenSans-Regular loaded so far
+                    if (_createdFallbacks.Count == 0)
+                    {
+                        foreach (var mf in _matchedFonts.Values)
+                        {
+                            if (mf != null && mf.name.StartsWith("OpenSans"))
+                            {
+                                _createdFallbacks.Add(mf);
                                 break;
                             }
                         }
                     }
                 }
 
-                if (_createdFallbacks.Count == 0) return;
-
-                // Register globally in TMP_Settings.fallbackFontAssets
-                var globalList = TMP_Settings.fallbackFontAssets;
-                if (globalList != null)
+                if (_createdFallbacks.Count > 0)
                 {
-                    foreach (var fb in _createdFallbacks)
+                    var globalList = TMP_Settings.fallbackFontAssets;
+                    if (globalList != null)
                     {
-                        if (!globalList.Contains(fb)) globalList.Add(fb);
+                        foreach (var fb in _createdFallbacks)
+                        {
+                            if (!globalList.Contains(fb)) globalList.Add(fb);
+                        }
+                    }
+
+                    // Attach fallbacks to non-matched static fonts (Caveat, Slabo27px, Limelight, etc.)
+                    var allTmp = Resources.FindObjectsOfTypeAll<TMP_FontAsset>();
+                    foreach (var fa in allTmp)
+                    {
+                        if (fa == null) continue;
+                        int id = fa.GetInstanceID();
+                        if (_patchedFontIds.Contains(id) || fa.name.EndsWith("_VI_Dyn", StringComparison.Ordinal)) continue;
+                        if (fa.fallbackFontAssetTable == null)
+                            fa.fallbackFontAssetTable = new List<TMP_FontAsset>();
+                        foreach (var fb in _createdFallbacks)
+                        {
+                            if (!fa.fallbackFontAssetTable.Contains(fb))
+                                fa.fallbackFontAssetTable.Add(fb);
+                        }
+                        _patchedFontIds.Add(id);
                     }
                 }
 
-                // Attach to every loaded TMP_FontAsset (Caveat, Slabo27px, Limelight, etc.)
-                var allTmp = Resources.FindObjectsOfTypeAll<TMP_FontAsset>();
-                foreach (var fa in allTmp)
-                {
-                    if (fa == null) continue;
-                    int id = fa.GetInstanceID();
-                    if (_patchedFontIds.Contains(id) || _createdFallbacks.Contains(fa)) continue;
-                    if (fa.fallbackFontAssetTable == null)
-                        fa.fallbackFontAssetTable = new List<TMP_FontAsset>();
-                    foreach (var fb in _createdFallbacks)
-                    {
-                        if (!fa.fallbackFontAssetTable.Contains(fb))
-                            fa.fallbackFontAssetTable.Add(fb);
-                    }
-                    _patchedFontIds.Add(id);
-                }
-
-                _fallbacksApplied = true;
+                _fallbacksApplied = _matchedFonts.Count >= 4;
             }
             catch (Exception ex)
             {
                 if (!_fallbacksApplied) Log.LogWarning("Font fallback warning: " + ex.Message);
+            }
+        }
+
+        internal static void ApplyMatchedFont(TMP_Text t)
+        {
+            if (t == null || t.font == null) return;
+            if (t.transform.root != null && t.transform.root.name == "BeaconPinesTrainerCanvas") return;
+            string fn = t.font.name;
+            if (fn.EndsWith("_VI_Dyn", StringComparison.Ordinal)) return;
+
+            TMP_FontAsset replacement;
+            if (_matchedFonts.TryGetValue(fn, out replacement) && replacement != null)
+            {
+                // Preserve exact per-object font color & style while eliminating broken fallback sub-meshes!
+                Color c = t.color;
+                t.font = replacement;
+                t.color = c;
+            }
+            else if (fn.StartsWith("PaytoneOne", StringComparison.OrdinalIgnoreCase) && _matchedFonts.TryGetValue("PaytoneOne-Regular SDF", out replacement))
+            {
+                Color c = t.color;
+                t.font = replacement;
+                t.color = c;
+            }
+        }
+
+        private static readonly HashSet<int> _fixedLayoutIds = new HashSet<int>();
+
+        internal static void FixKnownUiOverflow(TMP_Text t)
+        {
+            if (t == null || string.IsNullOrEmpty(t.text)) return;
+            if (t.text.Equals("Toàn màn hình", StringComparison.OrdinalIgnoreCase))
+            {
+                int id = t.GetInstanceID();
+                if (_fixedLayoutIds.Contains(id)) return;
+                _fixedLayoutIds.Add(id);
+                // Slightly tighten text & push sibling checkbox right so nothing overlaps "Ì"
+                t.enableWordWrapping = false;
+                if (t.fontSize > 22f) t.fontSize = Mathf.Round(t.fontSize * 0.86f);
+                var parent = t.transform.parent;
+                if (parent != null)
+                {
+                    foreach (Transform ch in parent)
+                    {
+                        if (ch == t.transform) continue;
+                        var img = ch.GetComponent<UnityEngine.UI.Image>();
+                        if (img != null)
+                        {
+                            var rt = ch.GetComponent<RectTransform>();
+                            if (rt != null)
+                            {
+                                var ap = rt.anchoredPosition;
+                                rt.anchoredPosition = new Vector2(ap.x + 56f, ap.y);
+                            }
+                        }
+                    }
+                }
             }
         }
 
@@ -343,9 +470,10 @@ namespace BeaconPinesVietnamese
                 var tmps = UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>();
                 foreach (var t in tmps)
                 {
-                    if (t == null || string.IsNullOrEmpty(t.text)) continue;
-                    // Skip trainer canvas so trainer manages its own VI/EN labels
+                    if (t == null) continue;
                     if (t.transform.root != null && t.transform.root.name == "BeaconPinesTrainerCanvas") continue;
+                    ApplyMatchedFont(t);
+                    if (string.IsNullOrEmpty(t.text)) continue;
                     string orig = t.text;
                     string tr = TranslateUi(orig);
                     if (tr != orig)
@@ -353,6 +481,7 @@ namespace BeaconPinesVietnamese
                         t.text = tr;
                         _translatedCount++;
                     }
+                    FixKnownUiOverflow(t);
                 }
             }
             catch { }
@@ -452,11 +581,19 @@ namespace BeaconPinesVietnamese
     {
         static void Prefix(TMP_Text __instance, ref string value)
         {
-            if (string.IsNullOrEmpty(value) || __instance == null) return;
+            if (__instance == null) return;
             if (__instance.transform.root != null && __instance.transform.root.name == "BeaconPinesTrainerCanvas") return;
             if (VietnamesePlugin.Instance != null) VietnamesePlugin.Instance.EnsureFontFallbacksIfNeeded();
+            VietnamesePlugin.ApplyMatchedFont(__instance);
+            if (string.IsNullOrEmpty(value)) return;
             string tr = VietnamesePlugin.TranslateUi(value);
             if (tr != value) value = tr;
+        }
+        static void Postfix(TMP_Text __instance)
+        {
+            if (__instance == null) return;
+            if (__instance.transform.root != null && __instance.transform.root.name == "BeaconPinesTrainerCanvas") return;
+            VietnamesePlugin.FixKnownUiOverflow(__instance);
         }
     }
 }
