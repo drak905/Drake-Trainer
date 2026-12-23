@@ -235,6 +235,11 @@ namespace BeaconPinesTrainer
 
             // Ensure UI font gets upgraded once scene fonts load
             if (_canvasGo == null) EnsureOverlay();
+            if (_canvas != null && _canvas.renderMode != RenderMode.ScreenSpaceOverlay)
+            {
+                // Recreate once a ScreenSpaceOverlay template Canvas exists
+                TryRecreateOverlayCanvas();
+            }
             if (_uiFont == null || _uiFont.name.Contains("LiberationSans")) TryResolveVietnameseFont(true);
 
             // Hotkeys via new Unity Input System
@@ -799,19 +804,94 @@ namespace BeaconPinesTrainer
             }
         }
 
+        private Canvas FindOverlayTemplateCanvas()
+        {
+            var all = UnityEngine.Object.FindObjectsOfType<Canvas>();
+            foreach (var c in all)
+            {
+                if (c == null || c == _canvas) continue;
+                if (c.gameObject.name == "BeaconPinesTrainerCanvas") continue;
+                if (c.isRootCanvas && c.renderMode == RenderMode.ScreenSpaceOverlay)
+                    return c;
+            }
+            foreach (var c in all)
+            {
+                if (c == null || c == _canvas) continue;
+                if (c.gameObject.name == "BeaconPinesTrainerCanvas") continue;
+                if (c.renderMode == RenderMode.ScreenSpaceOverlay)
+                    return c;
+            }
+            return null;
+        }
+
+        private float _nextCanvasRetry = 0f;
+        private void TryRecreateOverlayCanvas()
+        {
+            if (Time.unscaledTime < _nextCanvasRetry) return;
+            _nextCanvasRetry = Time.unscaledTime + 0.5f;
+            var tpl = FindOverlayTemplateCanvas();
+            if (tpl == null) return;
+            if (_canvasGo != null)
+            {
+                Destroy(_canvasGo);
+                _canvasGo = null;
+                _canvas = null;
+                _panelGo = null;
+                _panelRt = null;
+                _headerRt = null;
+                _buttons.Clear();
+                _espPool.Clear();
+                _espSummaryGo = null;
+                _espSummaryTxt = null;
+                _espContainer = null;
+            }
+            EnsureOverlay();
+        }
+
         private void EnsureOverlay()
         {
             if (_canvasGo != null) return;
+            var tpl = FindOverlayTemplateCanvas();
+            if (tpl == null)
+            {
+                // Defer creation until a ScreenSpaceOverlay canvas exists in scene (never create WorldSpace canvas!)
+                return;
+            }
+
             TryResolveVietnameseFont(false);
 
-            _canvasGo = new GameObject("BeaconPinesTrainerCanvas");
+            // Clone existing ScreenSpaceOverlay Canvas so renderMode=ScreenSpaceOverlay is preserved (set_renderMode is stripped in Unity 2021.3.6)
+            _canvasGo = UnityEngine.Object.Instantiate(tpl.gameObject);
+            _canvasGo.name = "BeaconPinesTrainerCanvas";
+            _canvasGo.SetActive(true);
             DontDestroyOnLoad(_canvasGo);
-            _canvas = _canvasGo.AddComponent<Canvas>();
-            _canvas.sortingOrder = 32700;
 
-            var scaler = _canvasGo.AddComponent<CanvasScaler>();
+            // Strip all cloned children so no game UI leaks into trainer canvas
+            for (int i = _canvasGo.transform.childCount - 1; i >= 0; i--)
+            {
+                DestroyImmediate(_canvasGo.transform.GetChild(i).gameObject);
+            }
+            // Strip all non-essential components (like Letterbox, Pause, Animator, CanvasGroup, etc.)
+            var comps = _canvasGo.GetComponents<Component>();
+            foreach (var comp in comps)
+            {
+                if (comp == null) continue;
+                if (comp is Transform || comp is Canvas || comp is CanvasScaler || comp is GraphicRaycaster)
+                    continue;
+                DestroyImmediate(comp);
+            }
+
+            _canvas = _canvasGo.GetComponent<Canvas>();
+            _canvas.enabled = true;
+            _canvas.sortingOrder = 32700;
+            _canvas.overrideSorting = true;
+
+            var scaler = _canvasGo.GetComponent<CanvasScaler>();
+            if (scaler == null) scaler = _canvasGo.AddComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ConstantPixelSize;
-            _canvasGo.AddComponent<GraphicRaycaster>();
+            scaler.scaleFactor = 1f;
+            if (_canvasGo.GetComponent<GraphicRaycaster>() == null)
+                _canvasGo.AddComponent<GraphicRaycaster>();
 
             // ESP layer behind menu
             var espGo = new GameObject("EspLayer", typeof(RectTransform));
@@ -906,6 +986,7 @@ namespace BeaconPinesTrainer
 
             // Resize panel height neatly to fit content
             _panelRt.sizeDelta = new Vector2(336, Mathf.Abs(y - 60f));
+            Log.LogInfo("EnsureOverlay ready: renderMode=" + _canvas.renderMode + " scale=" + _canvas.scaleFactor + " pixelRect=" + _canvas.pixelRect + " panelSize=" + _panelRt.sizeDelta);
             RefreshUiLabels();
         }
 
