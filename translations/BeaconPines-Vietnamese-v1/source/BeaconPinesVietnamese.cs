@@ -41,7 +41,12 @@ namespace BeaconPinesVietnamese
             { "OpenSans-Italic SDF", "OpenSans-Italic" },
             { "OpenSans-BoldItalic SDF", "OpenSans-BoldItalic" },
             { "Merriweather-Regular SDF", "Merriweather-Regular" },
+            { "Slabo27px-Regular SDF", "Merriweather-Regular" },
             { "PlayfairDisplay SDF", "PlayfairDisplay" },
+            { "Limelight-Regular SDF", "PlayfairDisplay" },
+            { "Caveat SDF", "OpenSans-Italic" },
+            { "Caveat SDF outlined", "OpenSans-Semibold" },
+            { "Neucha SDF", "OpenSans-Regular" },
             { "LiberationSans SDF", "OpenSans-Regular" }
         };
         private static readonly string PrewarmChars =
@@ -340,10 +345,10 @@ namespace BeaconPinesVietnamese
                     }
                 }
 
-                // Populate fallback list for the few fonts that genuinely lack VI glyphs (Caveat, Slabo27px, Limelight)
+                // Populate fallback list for any unexpected font (use Regular weight, NEVER Semibold!)
                 if (_createdFallbacks.Count == 0)
                 {
-                    string[] fbOrder = { "OpenSans-Semibold_VI_Dyn", "OpenSans-Regular_VI_Dyn", "Merriweather-Regular_VI_Dyn" };
+                    string[] fbOrder = { "OpenSans-Regular_VI_Dyn", "Merriweather-Regular_VI_Dyn" };
                     foreach (var fbKey in fbOrder)
                     {
                         foreach (var mf in _matchedFonts.Values)
@@ -414,18 +419,32 @@ namespace BeaconPinesVietnamese
             if (fn.EndsWith("_VI_Dyn", StringComparison.Ordinal)) return;
 
             TMP_FontAsset replacement;
+            // Also match by prefix for any asset instance/clone names (e.g., "Slabo27px-Regular SDF (Instance)")
             if (_matchedFonts.TryGetValue(fn, out replacement) && replacement != null)
             {
-                // Preserve exact per-object font color & style while eliminating broken fallback sub-meshes!
                 Color c = t.color;
                 t.font = replacement;
                 t.color = c;
             }
+            else if (fn.StartsWith("Slabo27px", StringComparison.OrdinalIgnoreCase) && _matchedFonts.TryGetValue("Slabo27px-Regular SDF", out replacement))
+            {
+                Color c = t.color; t.font = replacement; t.color = c;
+            }
             else if (fn.StartsWith("PaytoneOne", StringComparison.OrdinalIgnoreCase) && _matchedFonts.TryGetValue("PaytoneOne-Regular SDF", out replacement))
             {
-                Color c = t.color;
-                t.font = replacement;
-                t.color = c;
+                Color c = t.color; t.font = replacement; t.color = c;
+            }
+            else if (fn.StartsWith("Caveat", StringComparison.OrdinalIgnoreCase) && _matchedFonts.TryGetValue("Caveat SDF", out replacement))
+            {
+                Color c = t.color; t.font = replacement; t.color = c;
+            }
+            else if (fn.StartsWith("Neucha", StringComparison.OrdinalIgnoreCase) && _matchedFonts.TryGetValue("Neucha SDF", out replacement))
+            {
+                Color c = t.color; t.font = replacement; t.color = c;
+            }
+            else if (fn.StartsWith("Limelight", StringComparison.OrdinalIgnoreCase) && _matchedFonts.TryGetValue("Limelight-Regular SDF", out replacement))
+            {
+                Color c = t.color; t.font = replacement; t.color = c;
             }
         }
 
