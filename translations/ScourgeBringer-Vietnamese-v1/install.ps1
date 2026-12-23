@@ -169,6 +169,11 @@ if ($settingsPath) {
     if (-not (Test-Path -LiteralPath $settingsBackup)) {
         Copy-Item -LiteralPath $settingsPath -Destination $settingsBackup
         Write-Host ('Settings backup: ' + $settingsBackup)
+    } else {
+        # On reinstall/upgrade, preserve the true original values from the .VANILLA backup.
+        $origText = [IO.File]::ReadAllText($settingsBackup)
+        $settingsOriginalLanguage = Get-IniValue $origText 'Language'
+        $settingsOriginalHdFont = Get-IniValue $origText 'HDFont'
     }
     $newSettings = Set-IniValue (Set-IniValue $settingsText 'Language' $meta.slot) 'HDFont' 'True'
     if ($newSettings -ne $settingsText) {

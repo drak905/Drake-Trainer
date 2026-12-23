@@ -3,15 +3,15 @@
     [108, 238, 16, 40],
     [0, 145, 35, 60]
   ],
-  "keycap": { "box": [144, 153, 17, 23], "x": 144, "y": 19 },
+  "keycap": { "box": [144, 153, 17, 23], "x": 148, "y": 19 },
   "items": [
     { "name": "btn-back", "kind": "cutout", "box": [14, 97, 0, 10], "vi": "QUAY LẠI GAME", "size": 6.5, "bold": false, "baselineY": 7 },
     { "name": "btn-write", "kind": "cutout", "box": [14, 112, 12, 22], "vi": "VIẾT GÓP Ý MỚI", "size": 6.5, "bold": false, "baselineY": 21 },
     { "name": "btn-previous", "kind": "cutout", "box": [14, 110, 24, 34], "vi": "GÓP Ý TRƯỚC ĐÓ", "size": 6.5, "bold": false, "baselineY": 33 },
     { "name": "send-1", "kind": "send", "box": [116, 141, 5, 15], "vi": "GỬI", "size": 6.5, "bold": false, "baselineY": 14 },
     { "name": "send-2", "kind": "send", "box": [159, 184, 5, 15], "vi": "GỬI", "size": 6.5, "bold": false, "baselineY": 14 },
-    { "name": "press-left", "kind": "text", "vi": "NHẤN", "size": 7, "bold": false, "placeX": 112, "baselineY": 26 },
-    { "name": "press-right", "kind": "text", "vi": "ĐỂ GỬI GÓP Ý", "size": 7, "bold": false, "placeX": 159, "baselineY": 26 },
+    { "name": "press-left", "kind": "text", "vi": "NHẤN", "size": 7, "bold": false, "placeX": 116, "baselineY": 26 },
+    { "name": "press-right", "kind": "text", "vi": "ĐỂ GỬI GÓP Ý", "size": 7, "bold": false, "placeX": 162, "baselineY": 26 },
     { "name": "info-anon", "kind": "text", "vi": "GÓP Ý ĐƯỢC ẨN DANH", "size": 7, "bold": false, "placeX": 116, "baselineY": 38 },
     { "name": "info-discord", "kind": "text", "vi": "VÀ CHIA SẺ TRÊN DISCORD", "size": 7, "bold": false, "placeX": 116, "baselineY": 51 },
     { "name": "big-new", "kind": "title", "vi": "GÓP Ý MỚI", "size": 9, "bold": true, "placeX": 0, "baselineY": 47 },

@@ -100,7 +100,7 @@ for (const [from, to] of sourceFiles) {
 const sourceTools = [
   'bmfont-render.js', 'build-package.js', 'check-font.js', 'loc-tool.js',
   'patch-menu-atlas.js', 'patch-controls-atlas.js', 'patch-feedback-atlas.js',
-  'render-gdi-words.ps1', 'validate-translation.js', 'xnb.js',
+  'pixel-font.js', 'render-gdi-words.ps1', 'validate-translation.js', 'xnb.js',
 ];
 const sourceToolsDir = path.join(sourceDir, 'tools');
 fs.mkdirSync(sourceToolsDir, { recursive: true });

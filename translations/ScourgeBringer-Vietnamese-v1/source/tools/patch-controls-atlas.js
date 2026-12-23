@@ -7,6 +7,7 @@
 const fs = require('fs');
 const { PNG } = require('D:/Developer/ScourgeBringer-Vietnamese/work/npmtest/node_modules/pngjs');
 const xnb = require('./xnb');
+const { renderPixelText } = require('./pixel-font');
 
 const root = 'D:/Developer/ScourgeBringer-Vietnamese';
 const game = 'D:/EpicGames/Scourgebringer';
@@ -41,6 +42,11 @@ function clearRect(x0, x1, y0, y1) {
 }
 
 function renderEntry(item) {
+  if (item.renderer === 'pixel') {
+    const color = item.color || [255, 255, 255];
+    const r = renderPixelText(item.vi, { variant: '6x-tight', color, gap: 1, spaceWidth: 2 });
+    return { width: r.width, height: r.height, pixels: r.pixels, baseline: 9, text: item.vi };
+  }
   const entry = manifest.entries.find(e => e.name === item.name);
   if (!entry) throw new Error('No controls GDI entry for ' + item.name);
   const color = item.color || [255, 255, 255];

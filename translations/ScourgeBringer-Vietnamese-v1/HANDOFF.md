@@ -74,12 +74,12 @@ build, and where the evidence lives.
 
 | Item | SHA-256 |
 | --- | --- |
-| ZIP `packages/ScourgeBringer-Vietnamese-v1.zip` (909,765 bytes) | `5218382382ECF088516EF6250A1EA44B9D67ADDA1A10EF74BA57C3A058631617` |
+| ZIP `packages/ScourgeBringer-Vietnamese-v1.zip` (904,869 bytes) | `DB2DD3B8926FB8F2501936894349BCBD971C62BA7B4BE9F7C6A2FB59D4F8BD76` |
 | `payload/IT` (23,456 bytes, gzip) | `7A9943C0D983622AC8AB463B96686A8383E5B406101DE3458FBD21C3552DA740` |
 | Decoded Vietnamese catalog (raw 65,046 bytes) | `C83DA48AD3E32F39C4DCCB8A79C5BA26A07F7B26E1ABC6828A56C447B797E335` |
-| `payload/common_2.xnb` | `D457841C89D6801C2410A0EE85B7E1894A39BE7011F0E5E54849E1135A444719` |
-| `payload/common_3.xnb` | `85E60AFE7A9CAB94F3D9314F9C7E1E24AEA675229BD458B38AA3A1C8933DD9A6` |
-| `payload/feedback.xnb` | `CD7C59C229E5C42297EBB404FA1A9EE14144821ED8E19538161CE8AF0C3E80B2` |
+| `payload/common_2.xnb` | `154953A0D2E3DDD2DB04028BA395ED0338DE3F55160078CA3F631C0D15A2247F` |
+| `payload/common_3.xnb` | `C5F2E75B098D729827214551D52A97D34A6AA9A0CF224D315013A586001D99E0` |
+| `payload/feedback.xnb` | `A7BFC30764F7A10ED13C42AED6B533A4A3AC77219E6FA0EA48C2BA44F7C7EF24` |
 | Original `Content\Localizations\IT` | `7CBF807CFB9719E42EF25B6252CF79C347A4DD24E5C3F22B523E89D8CA085F43` |
 | Original `Content\common_2.xnb` | `932B28BF03A72CE79D5987EC1143168A6FDB33AABAEFF3E30088DE64814E77C5` |
 | Original `Content\common_3.xnb` | `A46E709EBEFDE8A87B9251535850289AE64D264068113568196716794BC34E42` |
@@ -144,28 +144,23 @@ they contain unrelated desktop windows).
 
 ---
 
-## 3. Open issue: relaunch hung on a pink spinner
+- **Fixed (post-audit TDD pass):**
+  - Replaced GDI Tahoma in `common_2.xnb` with a custom crisp Vietnamese pixel font (`source/tools/pixel-font.js`) so all 23/23 labels fit strictly inside their exact vanilla sprite rectangles (`overflowPixels = 0`; fixed `THOÁT` clipping, `TIẾP TỤC`/`CÀI ĐẶT` diacritic clipping, `save-and-exit` `y1: 1803 -> 1802`, `press-any-button` `y1: 142 -> 139`, `realm-unknown`, `realm-living-walls`, `map`).
+  - Rendered both `BẮN` labels in `common_3.xnb` with the pixel font so breve + acute stay clearly separated.
+  - Adjusted `feedback.xnb` layout (`press-left` `placeX: 112 -> 116`, `keycap` `x: 144 -> 148`, `press-right` `placeX: 159 -> 162`) so `btn-write` keeps a solid white >= 1 px right border.
+  - Fixed `SCORGEBRINGER_DIR` typo -> `SCOURGEBRINGER_DIR` in `common.ps1` and made `install.ps1` preserve `settings_original_language` / `settings_original_hdfont` from `settings.ini.ScourgeBringerVI.VANILLA` on reinstall/upgrade.
+  - Removed `evidence/vanilla-originals/` from the public repo (avoid redistributing original game files).
+  - Automated TDD suites added under `evidence/dev-tools/`: `verify-pack.js` (**51/51 pass**) and `verify-installer.ps1` (**11/11 pass**).
+  - Identified the "pink spinner hang": launching `ScourgeBringer.exe` directly opens `epicgames.com / Request for permission` (EOS OAuth) in a browser tab behind the game window and waits until approved.
 
-After the first live test session (menu, settings, pause, Continue, hub), later
-attempts to relaunch the game hung on a blank purple loading screen with the
-small pink spinning icon at lower right. The state was captured as
-`evidence/live/screenshots/06-relaunch-pink-spinner-hang.png` (clean crop of
-`work\live2-click.png`). Because of this, the controls diagram and F1 overlay
-could not be opened live, and no further screens were live-checked.
+## 3. Open issue: fresh live capture awaits Epic OAuth approval
 
-What is known / not known:
+Earlier live captures (kept in `evidence/live/screenshots/`) were taken with the legacy GDI build and remain useful for catalog verification (`03-settings-language.png`), while the pink spinner (`06-relaunch-pink-spinner-hang.png`) was reproduced and traced to the browser tab `epicgames.com / Request for permission` opened when launching `ScourgeBringer.exe` directly.
 
-- The game launched and ran normally several times earlier with the patched
-  files; the final installed files match the payload hashes.
-- It has **not** been determined whether the hang is caused by the patch, by
-  the upgraded profile, by the window/overlay environment, or by something else.
-- Do not claim the controls diagram or F1 overlay were seen live.
-- If you investigate: prefer a scratch game copy and a backed-up profile first.
-  Do not play on the real save/profile. Try closing every `ScourgeBringer`
-  process, checking logs/crash state, and testing a relaunch on a clean vanilla
-  copy vs patched copy to isolate the cause. If the game does relaunch, capture
-  the controls diagram and F1 overlay (and the remaining tabs/realms) and add
-  them to the evidence, updating `README.md` accordingly.
+To capture the fixed pixel-font build live:
+
+- Approve the Epic OAuth tab (or launch via Epic Games Launcher), then capture the main menu (`THOÁT`, `TIẾP TỤC`, `CÀI ĐẶT`, `TÁC GIẢ`), pause menu (`LƯU VÀ THOÁT`), controls diagram (`common_3.xnb`) and F1 feedback overlay (`feedback.xnb`).
+- Do not play on the real save/profile if `0.sav` must stay untouched.
 
 ---
 

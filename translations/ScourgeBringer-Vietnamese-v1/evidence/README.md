@@ -48,11 +48,14 @@ All previews are generated from the patched assets, not live captures.
 
 | File | What it shows |
 | --- | --- |
-| `previews/common_2-vi-menu-row-8x.png` | 8x zoom of the patched baked menu/pause/in-game word row in `common_2.xnb`. |
-| `previews/common_3-vi-controls.png` | Patched controls diagram crop from `common_3.xnb` (1x, 9 labels). |
+| `previews/common_2-vi-menu-row-8x.png` | 4x zoom of the fixed pixel-font menu/pause row in `common_2.xnb` (strictly inside vanilla `y=1088..1098`). |
+| `previews/common_2-vi-quit-save-8x.png` | 6x zoom of the fixed pixel-font `LƯU VÀ THOÁT` label (`y=1792..1802`). |
+| `previews/common_2-vi-realms-4x.png` | 3x zoom of all 8 fixed pixel-font realm names (`y=1440..1451`). |
+| `previews/common_2-vi-pab-6x.png` | 6x zoom of the fixed pixel-font `NHẤN BẤT KỲ NÚT NÀO` (`y=132..139`). |
+| `previews/common_3-vi-controls.png` | Patched controls diagram crop from `common_3.xnb` (1x, 9 labels; `BẮN` uses crisp pixel glyphs). |
 | `previews/common_3-vi-controls-5x.png` | Same controls diagram at 5x zoom for diacritic checks. |
 | `previews/feedback-vi.png` | Patched `feedback.xnb` raw 256x64 mask (white on transparent, so it looks faint on a light background). |
-| `previews/feedback-vi-full-6x.png` | 6x composite of the F1 feedback overlay labels on a dark background, showing all 11 replaced labels. |
+| `previews/feedback-vi-full-6x.png` | 6x composite of the F1 feedback overlay labels on a dark background, showing all 11 replaced labels with fixed spacing. |
 
 A stale draft preview (`menu-vi-preview.png`, which still had older wording such
 as `GHI NHẬN`) was intentionally excluded.
@@ -84,22 +87,16 @@ Final decoded catalogs (`EN.json`, `VI.json`) and the layout configs
 (`baked-menu-vi.json`, `controls-vi.json`, `feedback-vi.json`) are already in
 `../source/` with the pack.
 
-## vanilla-originals/
+## vanilla-originals/ (removed from public repo)
 
-Byte-exact originals used for patching, upgrade/backup checks and rebuilds:
+Original game files (`IT`, `common_2.xnb`, `common_3.xnb`, `feedback.xnb`) were removed from this public repository to avoid redistributing copyrighted game assets. Expected SHA-256 hashes remain recorded below and in `../patch.json`:
 
 | File | Game path | Size | SHA-256 |
 | --- | --- | ---: | --- |
-| `vanilla-originals/IT` | `Content\Localizations\IT` | 22,581 | `7CBF807CFB9719E42EF25B6252CF79C347A4DD24E5C3F22B523E89D8CA085F43` |
-| `vanilla-originals/common_2.xnb` | `Content\common_2.xnb` | 283,752 | `932B28BF03A72CE79D5987EC1143168A6FDB33AABAEFF3E30088DE64814E77C5` |
-| `vanilla-originals/common_3.xnb` | `Content\common_3.xnb` | 369,170 | `A46E709EBEFDE8A87B9251535850289AE64D264068113568196716794BC34E42` |
-| `vanilla-originals/feedback.xnb` | `Content\feedback.xnb` | 2,488 | `A9A75DCCFC7D3F9C7EE6F70168788725BE25921ACAF6FFC34A01820C2B670240` |
-
-`IT` is the original catalog from the scratch copy (`work/scratch-IT.original`);
-its hash matches the real game's `IT.VANILLA` backup and `patch.json`
-`vanilla_sha256`. The three XNB files are the real game's originals
-(`work/real-common_2.original.xnb`, `work/real-common_3.original.xnb`,
-`work/real-feedback.original.xnb`).
+| `IT` | `Content\Localizations\IT` | 22,581 | `7CBF807CFB9719E42EF25B6252CF79C347A4DD24E5C3F22B523E89D8CA085F43` |
+| `common_2.xnb` | `Content\common_2.xnb` | 283,752 | `932B28BF03A72CE79D5987EC1143168A6FDB33AABAEFF3E30088DE64814E77C5` |
+| `common_3.xnb` | `Content\common_3.xnb` | 369,170 | `A46E709EBEFDE8A87B9251535850289AE64D264068113568196716794BC34E42` |
+| `feedback.xnb` | `Content\feedback.xnb` | 2,488 | `A9A75DCCFC7D3F9C7EE6F70168788725BE25921ACAF6FFC34A01820C2B670240` |
 
 ## rebuild-inputs/
 
@@ -133,6 +130,8 @@ Tools used alongside the build that were not shipped inside the pack's
 | `dev-tools/extract-xnb-textures.js` | Decodes `Content\common_*.xnb` and `Content\feedback.xnb` to PNGs under `work/textures` (hard-coded paths; needs `pngjs`). It does not decode `Content\Fonts\highdef_00.xnb`; when the non-`--gdi` menu path is used, extract that with `xnb.js` or pass `--gdi`. |
 | `dev-tools/ocr-image.ps1` | Windows.Media.Ocr wrapper (`-Path <png> [-Boxes]`). Requires a Windows OCR language pack; used for the `ocr/` audits. |
 | `dev-tools/scan-process-memory.ps1` | Scans readable memory of a PID for UTF-8/UTF-16 needles (`-ProcessId <pid> -Needles "Tiếng Việt","KEBAB SÊN"`). Used to confirm the Vietnamese strings loaded by the running game. |
+| `dev-tools/verify-pack.js` | Automated TDD verification suite (51 checks covering exact vanilla bounds, XNB metadata, `common_3` pixel `BẮN`, `feedback` cutout borders/spacing, catalog hash, `common.ps1` typo). |
+| `dev-tools/verify-installer.ps1` | Automated installer/upgrade/uninstall TDD suite (11 checks on a scratch copy). |
 | `dev-tools/package.json` | Dependency record for the development workspace (`pngjs 7.0.0`, `lz4js 0.2.0`, `@napi-rs/canvas ^1.2.1`). Only `pngjs` and `lz4js` are needed by the final tools; `@napi-rs/canvas` was an earlier experiment and is not referenced. |
 
 Install dependencies in a scratch directory with `npm install` (or copy the

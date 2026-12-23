@@ -10,9 +10,9 @@ Gói tiếng Việt cho **ScourgeBringer** trên Windows. Gói thay 4 tệp nộ
 
 - Thay nội dung ô ngôn ngữ **Italiano** bằng bản dịch tiếng Việt. Trong game, danh sách ngôn ngữ hiện **Tiếng Việt** thay cho Italiano.
 - Dịch toàn bộ **1.268 dòng chữ** của game: giao diện, vật phẩm, vũ khí, kỹ năng, phước lành, kẻ địch, hội thoại và cốt truyện.
-- Thay **23 nhãn vẽ sẵn** trong `Content\common_2.xnb`: menu chính (CHƠI MỚI, TIẾP TỤC, CÀI ĐẶT, TÁC GIẢ, THOÁT), menu tạm dừng (TIẾP TỤC, CHƠI LẠI, VỀ MÀN HÌNH CHÍNH, LƯU VÀ THOÁT...), nhãn trong game (BẢN ĐỒ, CÂY KỸ NĂNG, BÀN THỜ MÁU, THỬ LUYỆN SẼ TIẾP DIỄN..., RỄ HỖN MANG), tên các cõi (CÂY NGÂN VANG, CÕI CHƯA BIẾT, CỬA NGÕ CHẰNG CHỊT, PHÁO ĐÀI TĨNH LẶNG, HỐ HOANG TÀN, NHỮNG BỨC TƯỜNG SỐNG, THẾ GIỚI CŨ, MIỀN BÊN KIA) và NHẤN BẤT KỲ NÚT NÀO.
-- Thay **9 nhãn vẽ sẵn** trong `Content\common_3.xnb` (sơ đồ điều khiển): ĐIỀU KHIỂN, LƯỚT, CHÉM, ĐẬP, BẮN (2 chỗ), CHẠY, NHẢY, TIẾP TỤC.
-- Thay **11 nhãn** trong `Content\feedback.xnb` (lớp phủ góp ý mở bằng F1): QUAY LẠI GAME, VIẾT GÓP Ý MỚI, GÓP Ý TRƯỚC ĐÓ, GỬI (2 chỗ), NHẤN, ĐỂ GỬI GÓP Ý, GÓP Ý ĐƯỢC ẨN DANH, VÀ CHIA SẺ TRÊN DISCORD, GÓP Ý MỚI, GÓP Ý TRƯỚC ĐÓ (tiêu đề lớn).
+- Thay **23 nhãn vẽ sẵn** trong `Content\common_2.xnb` bằng font pixel tiếng Việt sắc nét nằm gọn trong đúng ô sprite gốc (không cắt chữ, không tràn khung, giữ nguyên logo/nền/huy hiệu quảng bá).
+- Thay **9 nhãn vẽ sẵn** trong `Content\common_3.xnb` (sơ đồ điều khiển); 2 nhãn `BẮN` dùng font pixel để tách rõ dấu `˘` và `´`.
+- Thay **11 nhãn** trong `Content\feedback.xnb` (lớp phủ góp ý mở bằng F1); căn lại vị trí `NHẤN [F1] ĐỂ GỬI GÓP Ý` để không chạm viền trắng nút `VIẾT GÓP Ý MỚI`.
 - Mỗi tệp gốc được sao lưu thành `*.VANILLA` ngay cạnh tệp gốc. Khi gỡ, cả 4 tệp được khôi phục **đúng từng byte**.
 - `settings.ini` được sao lưu thành `settings.ini.ScourgeBringerVI.VANILLA` và đặt `Language=IT`, `HDFont=True` để nạp tiếng Việt bằng phông High definition (đủ dấu). Khi gỡ, `settings.ini` được khôi phục.
 - Không đụng đến tệp lưu (`0.sav`) hay thành tựu.
@@ -85,7 +85,7 @@ Chép nguyên thư mục gói sang máy khác rồi chạy `Install.bat`. Không
   - `common2_*`, `common3_*`, `feedback_*` (mỗi nhóm gồm `_target`, `_backup`, `_original_sha256`, `_installed_sha256`)
   - `settings_path`, `settings_backup`, `settings_original_language`, `settings_original_hdfont`
 - `common_2.xnb` và `common_3.xnb` là texture 2048x2048; `feedback.xnb` là texture 256x64. Cả ba được giải nén (LZ4), sửa đúng vùng chữ, nén lại và ghi XNB; giải mã lại khớp từng byte với ảnh xem trước.
-- Chữ tiếng Việt trong atlas được dựng bằng GDI (Tahoma có hinting) ở kích thước nhỏ để dấu rõ, sau đó ghép vào texture gốc. Logo, tranh nền và huy hiệu quảng bá dùng chung trong atlas được giữ nguyên.
+- Chữ tiếng Việt trong `common_2.xnb` (và 2 nhãn `BẮN` trong `common_3.xnb`) được dựng bằng font pixel riêng (`source/tools/pixel-font.js`) khớp đúng từng ô sprite gốc (`y0..y1`, `x0..x1`), không bị cắt dấu hay tràn ngang. Các nhãn còn lại trong `common_3.xnb` và `feedback.xnb` dựng bằng GDI (Tahoma có hinting). Logo, tranh nền và huy hiệu quảng bá dùng chung trong atlas được giữ nguyên.
 - Định dạng catalog `IT`: GZip chứa `int32` phiên bản (9), rồi từng phần `int32` mã phần + `int32` số mục, mỗi mục `int32` id + độ dài ULEB128 + chuỗi UTF-8.
 - Toàn bộ bản dịch, layout atlas và công cụ dựng lại nằm trong thư mục `source\`; không cần cho việc cài đặt.
 
@@ -94,9 +94,9 @@ Chép nguyên thư mục gói sang máy khác rồi chạy `Install.bat`. Không
 | Tệp | Bản gốc (VANILLA) | Bản vá |
 |---|---|---|
 | `Content\Localizations\IT` / `payload\IT` | `7CBF807CFB9719E42EF25B6252CF79C347A4DD24E5C3F22B523E89D8CA085F43` | `7A9943C0D983622AC8AB463B96686A8383E5B406101DE3458FBD21C3552DA740` |
-| `Content\common_2.xnb` / `payload\common_2.xnb` | `932B28BF03A72CE79D5987EC1143168A6FDB33AABAEFF3E30088DE64814E77C5` | `D457841C89D6801C2410A0EE85B7E1894A39BE7011F0E5E54849E1135A444719` |
-| `Content\common_3.xnb` / `payload\common_3.xnb` | `A46E709EBEFDE8A87B9251535850289AE64D264068113568196716794BC34E42` | `85E60AFE7A9CAB94F3D9314F9C7E1E24AEA675229BD458B38AA3A1C8933DD9A6` |
-| `Content\feedback.xnb` / `payload\feedback.xnb` | `A9A75DCCFC7D3F9C7EE6F70168788725BE25921ACAF6FFC34A01820C2B670240` | `CD7C59C229E5C42297EBB404FA1A9EE14144821ED8E19538161CE8AF0C3E80B2` |
+| `Content\common_2.xnb` / `payload\common_2.xnb` | `932B28BF03A72CE79D5987EC1143168A6FDB33AABAEFF3E30088DE64814E77C5` | `154953A0D2E3DDD2DB04028BA395ED0338DE3F55160078CA3F631C0D15A2247F` |
+| `Content\common_3.xnb` / `payload\common_3.xnb` | `A46E709EBEFDE8A87B9251535850289AE64D264068113568196716794BC34E42` | `C5F2E75B098D729827214551D52A97D34A6AA9A0CF224D315013A586001D99E0` |
+| `Content\feedback.xnb` / `payload\feedback.xnb` | `A9A75DCCFC7D3F9C7EE6F70168788725BE25921ACAF6FFC34A01820C2B670240` | `A7BFC30764F7A10ED13C42AED6B533A4A3AC77219E6FA0EA48C2BA44F7C7EF24` |
 
 - `payload\IT` dài 23.456 byte; catalog sau khi giải nén GZip (chưa nén) có SHA-256 `C83DA48AD3E32F39C4DCCB8A79C5BA26A07F7B26E1ABC6828A56C447B797E335`; catalog `Content\Localizations\EN` gốc có SHA-256 `AE13850C98B66C20797AB2D15639059A1157988B42A4501E9390C4CFCB103F9E`.
 - Danh sách đầy đủ mọi tệp trong gói: `SHA256SUMS.txt`; hash từng payload và bản gốc: `patch.json`.
@@ -106,12 +106,13 @@ Chép nguyên thư mục gói sang máy khác rồi chạy `Install.bat`. Không
 Đã kiểm tra:
 - Dịch đủ 1.268/1.268 mục, đúng số mục từng phần (104, 89, 62, 263, 90, 104, 298, 129, 129); các mục giữ nguyên số liệu, ký hiệu và xuống dòng. Đã rà lại các mục trùng tiếng Anh và các chuỗi dài.
 - Mã hóa rồi giải mã catalog cho ra đúng từng byte; 98 ký tự tiếng Việt khác nhau đều có metric và điểm ảnh thật trong `highdef.fnt` / `highdef_00.xnb`.
-- 4 tệp trong `payload\` đều mở/giải mã được; 23 + 9 + 11 nhãn trong 3 atlas đã được kiểm tra bằng ảnh xem trước phóng to, không thấy cắt chữ hay mất dấu; các hình ảnh và biểu tượng khác của atlas được giữ nguyên. Rà soát OCR các texture còn lại không thấy chữ vẽ sẵn nào khác.
-- Cài, cài lại, gỡ trên bản sao game: cả 4 tệp và `settings.ini` trở về đúng hash gốc. Nâng cấp thực tế từ bản 9 nhãn cũ lên bản này thành công, giữ nguyên bản gốc `*.VANILLA`.
-- Chạy game thật với bản vá và chụp màn hình trực tiếp: menu chính (TIẾP TỤC, CÀI ĐẶT, TÁC GIẢ, THOÁT), menu tạm dừng tại Cây Ngân Vang (TIẾP TỤC, CÀI ĐẶT, LƯU VÀ THOÁT), màn hình Cài đặt (CÀI ĐẶT; các thẻ Trò chơi, Đồ họa, Âm thanh, Điều khiển, Trợ năng; Ngôn ngữ = Tiếng Việt; ESC Quay lại), màn hình Continue/tải và khu Cây Ngân Vang đều hiện tiếng Việt. Các chuỗi từ catalog như `KEBAB SÊN`, `Cửa Ngõ Chằng Chịt`, `Tiếng Việt` được nạp trong tiến trình.
+- Bộ kiểm thử tự động `verify-pack.js` (51/51 pass): cả 23/23 nhãn `common_2.xnb` nằm gọn tuyệt đối trong đúng khung sprite gốc (`overflowPixels = 0`), `save-and-exit` đúng `y=1792..1802`, `press-any-button` đúng `y=132..139`, 2 nhãn `BẮN` trong `common_3.xnb` dùng font pixel tách dấu, cả 5 nút cắt trắng trong `feedback.xnb` giữ nguyên viền trắng >= 1px và `NHẤN` cách nút `VIẾT GÓP Ý MỚI` đủ khoảng hở.
+- Bộ kiểm thử trình cài `verify-installer.ps1` (11/11 pass): nhận diện chính xác biến môi trường `SCOURGEBRINGER_DIR`, giữ nguyên `settings_original_language=EN` / `settings_original_hdfont=False` từ `.VANILLA` khi cài lại/nâng cấp, gỡ khôi phục đúng byte-exact cả 4 tệp và `settings.ini`.
+- Cài nâng cấp thực tế lên `D:\EpicGames\Scourgebringer` thành công; giữ nguyên các bản sao lưu `*.VANILLA` gốc.
 
-Chưa kiểm tra trực tiếp trong game:
-- Màn hình **sơ đồ điều khiển** (`common_3.xnb`) và **lớp phủ góp ý F1** (`feedback.xnb`) chưa chụp được trong game đang chạy: sau phiên kiểm tra đầu, game treo ở màn hình tải khi khởi động lại. Hai atlas này mới được kiểm tra ở mức tệp XNB, pixel và ảnh xem trước phóng to. Nếu thấy sai, hãy báo kèm ảnh.
+Chưa kiểm tra trực tiếp sau bản sửa atlas pixel:
+- Ảnh chụp trực tiếp trước đây (bản GDI cũ) xác nhận phần chữ catalog (Settings: `Ngôn ngữ = Tiếng Việt`, các thẻ và tùy chọn) hiển thị tốt, nhưng bản GDI cũ từng bị cắt chữ/dấu ở `common_2.xnb` (`THOÁT`, `TIẾP TỤC`, `LƯU VÀ THOÁT`). Bản sửa font pixel đã pass 51/51 test tự động và kiểm tra bằng ảnh xem trước phóng to, **cần chụp lại trực tiếp trong game** sau khi cấp quyền Epic Online Services (khi mở trực tiếp `ScourgeBringer.exe`, game mở tab `epicgames.com / Request for permission` và đợi ở màn hình tải có vòng xoay hồng).
+- Màn hình **sơ đồ điều khiển** (`common_3.xnb`) và **lớp phủ góp ý F1** (`feedback.xnb`) chưa được chụp trực tiếp trong game.
 - Chưa chạy trọn một màn chiến đấu thực tế (mới vào tới khu Cây Ngân Vang) và chưa rà soát bằng mắt mọi màn chơi.
 - Các bản game khác phiên bản có thể có hash gốc khác; trình cài sẽ dừng nếu không dùng `-Force`.
 - Một vài nhãn giao diện rất hẹp có thể bị tràn chữ vì tiếng Việt dài hơn; hãy báo kèm ảnh.
@@ -169,12 +170,12 @@ Copy the whole folder to another Windows PC and run `Install.bat`. No Python, No
 Verified:
 - All 1,268/1,268 entries are translated with the original section counts; numbers, symbols and line breaks are preserved. Identical-to-English entries and long strings were audited.
 - Catalog encode/decode round-trips byte-for-byte; all 98 distinct Vietnamese characters have metrics and real pixels in `highdef.fnt` / `highdef_00.xnb`.
-- All four payload files decode; the 23 + 9 + 11 atlas labels were inspected in enlarged previews with no clipping or lost diacritics, and the untouched atlas art and icons are preserved. An OCR audit of the other textures found no further baked labels.
-- Install, reinstall and uninstall on a scratch copy; all four files and `settings.ini` returned to their original hashes. A real upgrade from the previous 9-label pack succeeded and kept the original `*.VANILLA` backups.
-- Live game capture with the patch: main menu (TIẾP TỤC, CÀI ĐẶT, TÁC GIẢ, THOÁT), pause menu in Cây Ngân Vang (TIẾP TỤC, CÀI ĐẶT, LƯU VÀ THOÁT), the Settings screen (CÀI ĐẶT; tabs Trò chơi, Đồ họa, Âm thanh, Điều khiển, Trợ năng; Ngôn ngữ = Tiếng Việt; ESC Quay lại), the Continue/loading screen and the Cây Ngân Vang hub are all Vietnamese. Catalog strings such as `KEBAB SÊN`, `Cửa Ngõ Chằng Chịt` and `Tiếng Việt` were present in the running process.
+- Automated checks pass: `verify-pack.js` (51/51: all 23 `common_2.xnb` pixel-font labels fit strictly inside their exact vanilla sprite boxes with `overflowPixels = 0`; `save-and-exit` fixed to `y=1792..1802`; `press-any-button` fixed to `y=132..139`; both `BẮN` labels in `common_3.xnb` use crisp pixel glyphs with separated breve+acute; all 5 `feedback.xnb` cutouts keep a solid white >= 1 px border and `NHẤN` clears `btn-write`) and `verify-installer.ps1` (11/11: `SCOURGEBRINGER_DIR` typo fixed, `.VANILLA` settings originals preserved on reinstall/upgrade, byte-exact restore on uninstall).
+- Upgraded the real install (`D:\EpicGames\Scourgebringer`) cleanly with the original `*.VANILLA` backups preserved.
 
-Not verified live:
-- The **controls diagram** screen (`common_3.xnb`) and the **F1 feedback overlay** (`feedback.xnb`) were not captured in the running game: after the first live session, relaunching hung on the loading screen. Both atlases are verified at XNB/pixel/preview level only. If something looks wrong, please report it with a screenshot.
+Not yet live-captured after the pixel-font fix:
+- Earlier live captures (with the legacy GDI atlas build) confirmed the catalog text in Settings (`Ngôn ngữ = Tiếng Việt`, tabs, options) rendered cleanly, while exposing clipping in the old GDI `common_2.xnb` labels (`THOÁT`, `TIẾP TỤC`, `LƯU VÀ THOÁT`). The pixel-font fix is verified offline (51/51 automated tests + zoomed previews) and awaits fresh live screenshots once Epic Online Services permission is approved (launching `ScourgeBringer.exe` directly opens `epicgames.com / Request for permission` behind the game window and waits on the pink spinner).
+- The **controls diagram** (`common_3.xnb`) and **F1 feedback overlay** (`feedback.xnb`) have not been live-captured yet.
 - A full combat run was not played (the live test reached the Cây Ngân Vang hub only), and not every screen was checked by eye.
 - Other game builds may have different original hashes; the installer stops unless `-Force` is used.
 - Very narrow UI labels may overflow with longer Vietnamese text; report it with a screenshot.

@@ -26,7 +26,7 @@ function Add-Candidate([System.Collections.Generic.List[string]]$List, [string]$
 function Find-ScourgeBringerDir([string]$Explicit) {
     $candidates = [System.Collections.Generic.List[string]]::new()
     Add-Candidate $candidates $Explicit
-    Add-Candidate $candidates $env:SCORGEBRINGER_DIR
+    Add-Candidate $candidates $env:SCOURGEBRINGER_DIR
 
     # Epic Games Launcher manifests
     $manifestDir = Join-Path $env:ProgramData 'Epic\EpicGamesLauncher\Data\Manifests'
