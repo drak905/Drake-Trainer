@@ -1,0 +1,5122 @@
+{
+  "version": 9,
+  "sections": [
+    {
+      "id": 0,
+      "entries": [
+        {
+          "id": 0,
+          "text": "SLUG KEBAB"
+        },
+        {
+          "id": 1,
+          "text": "Gives back 1 HP"
+        },
+        {
+          "id": 2,
+          "text": "STRANGE EGG"
+        },
+        {
+          "id": 3,
+          "text": "Gives back 2 HP"
+        },
+        {
+          "id": 4,
+          "text": "DEMON HORN"
+        },
+        {
+          "id": 5,
+          "text": "Gives back 3 HP"
+        },
+        {
+          "id": 6,
+          "text": "HEART <3"
+        },
+        {
+          "id": 7,
+          "text": "Increases max HP by 1"
+        },
+        {
+          "id": 8,
+          "text": "CRYSTAL HEART <3"
+        },
+        {
+          "id": 9,
+          "text": "Increases max HP by 2"
+        },
+        {
+          "id": 10,
+          "text": "SHIELD"
+        },
+        {
+          "id": 11,
+          "text": "Prevents losing 1 HP upon getting hit"
+        },
+        {
+          "id": 12,
+          "text": "STRONG SHIELD"
+        },
+        {
+          "id": 13,
+          "text": "Prevents losing 1 HP upon getting hit, twice"
+        },
+        {
+          "id": 14,
+          "text": "CHARGED PACK"
+        },
+        {
+          "id": 15,
+          "text": "Gives back 1 HP and fully reloads BLAST.32"
+        },
+        {
+          "id": 16,
+          "text": "INFECTED ROUNDS"
+        },
+        {
+          "id": 17,
+          "text": "Increases max ammo by 10%"
+        },
+        {
+          "id": 18,
+          "text": "HEAVY BULLETS"
+        },
+        {
+          "id": 19,
+          "text": "Increases max ammo by 20%"
+        },
+        {
+          "id": 20,
+          "text": "POWER PACK"
+        },
+        {
+          "id": 21,
+          "text": "Increases max ammo by 10% and max HP by 1"
+        },
+        {
+          "id": 22,
+          "text": "FORCE PACK"
+        },
+        {
+          "id": 23,
+          "text": "Increases max ammo by 20% and max HP by 2"
+        },
+        {
+          "id": 24,
+          "text": "SUSPICIOUS SHROOM"
+        },
+        {
+          "id": 25,
+          "text": "Adds 1 more slash to the Fury"
+        },
+        {
+          "id": 26,
+          "text": "BLUE PILL"
+        },
+        {
+          "id": 27,
+          "text": "Adds 2 more slashes to the Fury"
+        },
+        {
+          "id": 28,
+          "text": "CAPACITOR"
+        },
+        {
+          "id": 29,
+          "text": "Increases BLAST.32 reload speed by 5%"
+        },
+        {
+          "id": 30,
+          "text": "RESISTOR"
+        },
+        {
+          "id": 31,
+          "text": "Increases BLAST.32 reload speed by 10%"
+        },
+        {
+          "id": 32,
+          "text": "ENERGY BAR"
+        },
+        {
+          "id": 33,
+          "text": "Increases Fury recharge speed by 7%"
+        },
+        {
+          "id": 34,
+          "text": "ENERGY DRINK"
+        },
+        {
+          "id": 35,
+          "text": "Increases Fury recharge speed by 14%"
+        },
+        {
+          "id": 36,
+          "text": "AMMO CRATE"
+        },
+        {
+          "id": 37,
+          "text": "Fully reloads BLAST.32"
+        },
+        {
+          "id": 38,
+          "text": "BUBBLEGUM"
+        },
+        {
+          "id": 39,
+          "text": "Increases the combo by x0.5"
+        },
+        {
+          "id": 40,
+          "text": "KUNAI"
+        },
+        {
+          "id": 41,
+          "text": "Increases sword damage by 5%"
+        },
+        {
+          "id": 42,
+          "text": "SHURIKEN"
+        },
+        {
+          "id": 43,
+          "text": "Increases sword damage by 10%"
+        },
+        {
+          "id": 44,
+          "text": "EXTRA ROUNDS"
+        },
+        {
+          "id": 45,
+          "text": "Increases BLAST.32 damage by 5%"
+        },
+        {
+          "id": 46,
+          "text": "DOUBLE EXTRA ROUNDS"
+        },
+        {
+          "id": 47,
+          "text": "Increases BLAST.32 damage by 10%"
+        },
+        {
+          "id": 48,
+          "text": "PAN"
+        },
+        {
+          "id": 49,
+          "text": "Increases damage to stunned enemies by 5%"
+        },
+        {
+          "id": 50,
+          "text": "SHOVEL"
+        },
+        {
+          "id": 51,
+          "text": "Increases damage to stunned enemies by 10%"
+        },
+        {
+          "id": 52,
+          "text": "FULL MAP"
+        },
+        {
+          "id": 53,
+          "text": "Reveals the entire map"
+        },
+        {
+          "id": 54,
+          "text": "JUDGE EYE"
+        },
+        {
+          "id": 55,
+          "text": "Reveals the Guardians' and Judge's positions on the map"
+        },
+        {
+          "id": 56,
+          "text": "MAP FRAGMENT"
+        },
+        {
+          "id": 57,
+          "text": "Reveals a few rooms on the map"
+        },
+        {
+          "id": 58,
+          "text": "INSTANT FURY"
+        },
+        {
+          "id": 59,
+          "text": "Fully recharges the Fury"
+        },
+        {
+          "id": 60,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 61,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 62,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 63,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 64,
+          "text": "CUCUMBER"
+        },
+        {
+          "id": 65,
+          "text": "Disgusting, please make it disappear"
+        },
+        {
+          "id": 66,
+          "text": "KEY"
+        },
+        {
+          "id": 67,
+          "text": "Opens things, maybe?"
+        },
+        {
+          "id": 68,
+          "text": "EXPEDITION LOG"
+        },
+        {
+          "id": 69,
+          "text": "A testimony of the past... Can be archived with a Nexus computer"
+        },
+        {
+          "id": 70,
+          "text": "NEXUS COMPUTER"
+        },
+        {
+          "id": 71,
+          "text": "A computer that may come in useful, Garo might know about it"
+        },
+        {
+          "id": 72,
+          "text": "OVERLOAD"
+        },
+        {
+          "id": 73,
+          "text": "Increases max ammo by 20% and BLAST.32 reload speed by 10%"
+        },
+        {
+          "id": 74,
+          "text": "DRONEZERKING"
+        },
+        {
+          "id": 75,
+          "text": "Increases BLAST.32 damage by 10% and reload speed by 10%"
+        },
+        {
+          "id": 76,
+          "text": "GUN KATA"
+        },
+        {
+          "id": 77,
+          "text": "Increases BLAST.32 damage by 10% and sword damage by 10%"
+        },
+        {
+          "id": 78,
+          "text": "HEAVY BLOW"
+        },
+        {
+          "id": 79,
+          "text": "Increases damage to stunned enemies by 10% and sword damage by 10%"
+        },
+        {
+          "id": 80,
+          "text": "HYPER RECHARGE"
+        },
+        {
+          "id": 81,
+          "text": "Increases Fury recharge speed by 14% and BLAST.32 reload speed by 10%"
+        },
+        {
+          "id": 82,
+          "text": "HEAVY FURY"
+        },
+        {
+          "id": 83,
+          "text": "Increases Fury recharge speed by 14% and damage to stunned enemies by 10%"
+        },
+        {
+          "id": 84,
+          "text": "SUPER SHIELD"
+        },
+        {
+          "id": 85,
+          "text": "Increases max HP by 2 and prevents losing 1 HP upon getting hit"
+        },
+        {
+          "id": 86,
+          "text": "BLEEDING MOD"
+        },
+        {
+          "id": 87,
+          "text": "Creatures take 200% sword damage for 2.5s (halved on bosses)"
+        },
+        {
+          "id": 88,
+          "text": "PHASING MOD"
+        },
+        {
+          "id": 89,
+          "text": "Constructs take 200% sword damage for 2.5s (halved on bosses)"
+        },
+        {
+          "id": 90,
+          "text": "BANISHING MOD"
+        },
+        {
+          "id": 91,
+          "text": "Devils take 200% more sword damage for 2.5s (halved on bosses)"
+        },
+        {
+          "id": 92,
+          "text": "STUNNING MOD"
+        },
+        {
+          "id": 93,
+          "text": "Bullets have a chance to stun enemies when they are vulnerable"
+        },
+        {
+          "id": 94,
+          "text": "PIERCING MOD"
+        },
+        {
+          "id": 95,
+          "text": "Bullets have a chance to ignore enemies armor"
+        },
+        {
+          "id": 96,
+          "text": "BOUNCING MOD"
+        },
+        {
+          "id": 97,
+          "text": "Bullets bounce on walls (or stop bouncing if they already were)"
+        },
+        {
+          "id": 98,
+          "text": "TRANQUILIZING MOD"
+        },
+        {
+          "id": 99,
+          "text": "Targets have their projectiles slowed down for 2.0s (halved on bosses)"
+        },
+        {
+          "id": 100,
+          "text": "UNSETTLING MOD"
+        },
+        {
+          "id": 101,
+          "text": "Some bullets will do 300% damage, but most will do 50%"
+        },
+        {
+          "id": 102,
+          "text": "MOD EXPANDER"
+        },
+        {
+          "id": 103,
+          "text": "Adds a modification slot to the equipped weapon (up to a maximum of 3 slots)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Language"
+        },
+        {
+          "id": 1,
+          "text": "English"
+        },
+        {
+          "id": 2,
+          "text": "Gamepad style"
+        },
+        {
+          "id": 3,
+          "text": "Screenshake"
+        },
+        {
+          "id": 4,
+          "text": "Vibration"
+        },
+        {
+          "id": 5,
+          "text": "Display stats upon gameover"
+        },
+        {
+          "id": 6,
+          "text": "In-game timer"
+        },
+        {
+          "id": 7,
+          "text": "Data analytics (anonymous)"
+        },
+        {
+          "id": 8,
+          "text": "Resolution"
+        },
+        {
+          "id": 9,
+          "text": "Fullscreen"
+        },
+        {
+          "id": 10,
+          "text": "Borderless"
+        },
+        {
+          "id": 11,
+          "text": "ON"
+        },
+        {
+          "id": 12,
+          "text": "OFF"
+        },
+        {
+          "id": 13,
+          "text": "Framerate"
+        },
+        {
+          "id": 14,
+          "text": "V-sync (recommended)"
+        },
+        {
+          "id": 15,
+          "text": "60 FPS"
+        },
+        {
+          "id": 16,
+          "text": "75 FPS"
+        },
+        {
+          "id": 17,
+          "text": "144 FPS"
+        },
+        {
+          "id": 18,
+          "text": "165 FPS"
+        },
+        {
+          "id": 19,
+          "text": "240 FPS"
+        },
+        {
+          "id": 20,
+          "text": "Uncapped"
+        },
+        {
+          "id": 21,
+          "text": "Pixel perfect"
+        },
+        {
+          "id": 22,
+          "text": "Music volume"
+        },
+        {
+          "id": 23,
+          "text": "Sfx volume"
+        },
+        {
+          "id": 24,
+          "text": "Map display style"
+        },
+        {
+          "id": 25,
+          "text": "Hold to display"
+        },
+        {
+          "id": 26,
+          "text": "Press to toggle"
+        },
+        {
+          "id": 27,
+          "text": "Mouse aim"
+        },
+        {
+          "id": 28,
+          "text": "Shoot only"
+        },
+        {
+          "id": 29,
+          "text": "Shoot and slash"
+        },
+        {
+          "id": 30,
+          "text": "Up"
+        },
+        {
+          "id": 31,
+          "text": "Down"
+        },
+        {
+          "id": 32,
+          "text": "Left"
+        },
+        {
+          "id": 33,
+          "text": "Right"
+        },
+        {
+          "id": 34,
+          "text": "Jump"
+        },
+        {
+          "id": 35,
+          "text": "Slash"
+        },
+        {
+          "id": 36,
+          "text": "Smash"
+        },
+        {
+          "id": 37,
+          "text": "Dash attack"
+        },
+        {
+          "id": 38,
+          "text": "Shoot"
+        },
+        {
+          "id": 39,
+          "text": "Block movement"
+        },
+        {
+          "id": 40,
+          "text": "Fury attack"
+        },
+        {
+          "id": 41,
+          "text": "Map"
+        },
+        {
+          "id": 42,
+          "text": "Reset to default"
+        },
+        {
+          "id": 43,
+          "text": "Hold to auto-slash"
+        },
+        {
+          "id": 44,
+          "text": "Game speed"
+        },
+        {
+          "id": 45,
+          "text": "Low HP blinking background"
+        },
+        {
+          "id": 46,
+          "text": "Text rendering"
+        },
+        {
+          "id": 47,
+          "text": "Pixelated"
+        },
+        {
+          "id": 48,
+          "text": "High definition"
+        },
+        {
+          "id": 49,
+          "text": "ON"
+        },
+        {
+          "id": 50,
+          "text": "OFF"
+        },
+        {
+          "id": 51,
+          "text": "Game"
+        },
+        {
+          "id": 52,
+          "text": "Video and Audio"
+        },
+        {
+          "id": 53,
+          "text": "Audio"
+        },
+        {
+          "id": 54,
+          "text": "Controls"
+        },
+        {
+          "id": 55,
+          "text": "Accessibility"
+        },
+        {
+          "id": 56,
+          "text": "Back"
+        },
+        {
+          "id": 57,
+          "text": "Apply changes"
+        },
+        {
+          "id": 58,
+          "text": "Select"
+        },
+        {
+          "id": 59,
+          "text": "Replay introduction"
+        },
+        {
+          "id": 60,
+          "text": "Always"
+        },
+        {
+          "id": 61,
+          "text": "Once"
+        },
+        {
+          "id": 62,
+          "text": "Never"
+        },
+        {
+          "id": 63,
+          "text": "Enemy bullets speed"
+        },
+        {
+          "id": 64,
+          "text": "HP regen assist"
+        },
+        {
+          "id": 65,
+          "text": "None"
+        },
+        {
+          "id": 66,
+          "text": "More HP drops"
+        },
+        {
+          "id": 67,
+          "text": "Invulnerability"
+        },
+        {
+          "id": 68,
+          "text": "Some achievements will be disabled"
+        },
+        {
+          "id": 69,
+          "text": "Some trophies will be disabled"
+        },
+        {
+          "id": 70,
+          "text": "Some challenges will be disabled"
+        },
+        {
+          "id": 71,
+          "text": "Right stick"
+        },
+        {
+          "id": 72,
+          "text": "Right stick"
+        },
+        {
+          "id": 73,
+          "text": "Right stick"
+        },
+        {
+          "id": 74,
+          "text": "Disabled (recommended)"
+        },
+        {
+          "id": 75,
+          "text": "Manual aim only"
+        },
+        {
+          "id": 76,
+          "text": "Aim + shoot"
+        },
+        {
+          "id": 77,
+          "text": "The controls are designed to feel better without manual aiming"
+        },
+        {
+          "id": 78,
+          "text": "Graphics"
+        },
+        {
+          "id": 79,
+          "text": "Music style"
+        },
+        {
+          "id": 80,
+          "text": "Dynamic (default)"
+        },
+        {
+          "id": 81,
+          "text": "Exploration only"
+        },
+        {
+          "id": 82,
+          "text": "Battle only"
+        },
+        {
+          "id": 83,
+          "text": "Replaying the introduction will trigger a game over"
+        },
+        {
+          "id": 84,
+          "text": "Adaptive difficulty"
+        },
+        {
+          "id": 85,
+          "text": "This option will always be turned off when playing from the Chaos Roots"
+        },
+        {
+          "id": 86,
+          "text": "Challenge notifications"
+        },
+        {
+          "id": 87,
+          "text": "Reduce flashy effects"
+        },
+        {
+          "id": 88,
+          "text": "Some transitions might look off"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "entries": [
+        {
+          "id": 0,
+          "text": "SHOTGUN"
+        },
+        {
+          "id": 1,
+          "text": "Standard shotgun with a short range"
+        },
+        {
+          "id": 2,
+          "text": "REVOLVER"
+        },
+        {
+          "id": 3,
+          "text": "Basic manual gun"
+        },
+        {
+          "id": 4,
+          "text": "MACHINE GUN"
+        },
+        {
+          "id": 5,
+          "text": "Automatic and fast, with notable spread"
+        },
+        {
+          "id": 6,
+          "text": "TRIPLE MACHINE GUN"
+        },
+        {
+          "id": 7,
+          "text": "Thrice the fun"
+        },
+        {
+          "id": 8,
+          "text": "SMG"
+        },
+        {
+          "id": 9,
+          "text": "Fast automatic weapon with important spread"
+        },
+        {
+          "id": 10,
+          "text": "MINIGUN"
+        },
+        {
+          "id": 11,
+          "text": "Do you need raw fire power?"
+        },
+        {
+          "id": 12,
+          "text": "ASSAULT RIFLE"
+        },
+        {
+          "id": 13,
+          "text": "Efficient burst weapon"
+        },
+        {
+          "id": 14,
+          "text": "DOUBLE SHOTGUN"
+        },
+        {
+          "id": 15,
+          "text": "Short range shotgun that packs a lot"
+        },
+        {
+          "id": 16,
+          "text": "SAWED-OFF SHOTGUN"
+        },
+        {
+          "id": 17,
+          "text": "Shotgun with very large spread"
+        },
+        {
+          "id": 18,
+          "text": "AUTO SHOTGUN"
+        },
+        {
+          "id": 19,
+          "text": "Devastating at short range"
+        },
+        {
+          "id": 20,
+          "text": "MASTER REVOLVER"
+        },
+        {
+          "id": 21,
+          "text": "For powerful precision shot"
+        },
+        {
+          "id": 22,
+          "text": "SURGE SHOTGUN"
+        },
+        {
+          "id": 23,
+          "text": "Large spread with the ability to push back"
+        },
+        {
+          "id": 24,
+          "text": "STRAIGHT SHOTGUN"
+        },
+        {
+          "id": 25,
+          "text": "Precise shotgun with very limited spread"
+        },
+        {
+          "id": 26,
+          "text": "DOUBLE MINIGUN"
+        },
+        {
+          "id": 27,
+          "text": "Contaaaccctttt!!"
+        },
+        {
+          "id": 28,
+          "text": "STUN GUN"
+        },
+        {
+          "id": 29,
+          "text": "Can stun if the target is vulnerable"
+        },
+        {
+          "id": 30,
+          "text": "SHOCK WAVE"
+        },
+        {
+          "id": 31,
+          "text": "Protective weapon that repels enemies and bullets"
+        },
+        {
+          "id": 32,
+          "text": "STUN WAVE"
+        },
+        {
+          "id": 33,
+          "text": "Enhanced Shock Wave that also stuns enemies"
+        },
+        {
+          "id": 34,
+          "text": "PULSE LASER"
+        },
+        {
+          "id": 35,
+          "text": "Heavy railgun to instantly fry things up"
+        },
+        {
+          "id": 36,
+          "text": "RAPID LASER"
+        },
+        {
+          "id": 37,
+          "text": "Semi-automatic railgun"
+        },
+        {
+          "id": 38,
+          "text": "ROCKET LAUNCHER"
+        },
+        {
+          "id": 39,
+          "text": "Standard rocket launcher, boom"
+        },
+        {
+          "id": 40,
+          "text": "GRENADE LAUNCHER"
+        },
+        {
+          "id": 41,
+          "text": "High throughput grenade launcher"
+        },
+        {
+          "id": 42,
+          "text": "MINI NUKE"
+        },
+        {
+          "id": 43,
+          "text": "Devastating rocket launcher, very slow to reload"
+        },
+        {
+          "id": 44,
+          "text": "DIFFRACT LASER"
+        },
+        {
+          "id": 45,
+          "text": "Diffract on impact"
+        },
+        {
+          "id": 46,
+          "text": "CROSS GRENADE"
+        },
+        {
+          "id": 47,
+          "text": "The big kind of boom"
+        },
+        {
+          "id": 48,
+          "text": "DOUBLE REVOLVER"
+        },
+        {
+          "id": 49,
+          "text": "Double the fun"
+        },
+        {
+          "id": 50,
+          "text": "HEAVY LASER"
+        },
+        {
+          "id": 51,
+          "text": "PEEWWWWW"
+        },
+        {
+          "id": 52,
+          "text": "Not customizable"
+        },
+        {
+          "id": 53,
+          "text": "Empty slot"
+        },
+        {
+          "id": 54,
+          "text": "Bleeding"
+        },
+        {
+          "id": 55,
+          "text": "Phasing"
+        },
+        {
+          "id": 56,
+          "text": "Banishing"
+        },
+        {
+          "id": 57,
+          "text": "Stunning"
+        },
+        {
+          "id": 58,
+          "text": "Piercing"
+        },
+        {
+          "id": 59,
+          "text": "Bouncing"
+        },
+        {
+          "id": 60,
+          "text": "Tranquilizing"
+        },
+        {
+          "id": 61,
+          "text": "Unsettling"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Spawn"
+        },
+        {
+          "id": 1,
+          "text": "Shop - Greed"
+        },
+        {
+          "id": 2,
+          "text": "Shop - Xip'os"
+        },
+        {
+          "id": 3,
+          "text": "Shop - Lefanu"
+        },
+        {
+          "id": 4,
+          "text": "Mini-boss"
+        },
+        {
+          "id": 5,
+          "text": "Boss"
+        },
+        {
+          "id": 6,
+          "text": "Empty"
+        },
+        {
+          "id": 7,
+          "text": "Fast travel"
+        },
+        {
+          "id": 8,
+          "text": "Altar of Blood"
+        },
+        {
+          "id": 9,
+          "text": "Trial"
+        },
+        {
+          "id": 10,
+          "text": "Secret"
+        },
+        {
+          "id": 11,
+          "text": "Choose one Blood Blessing"
+        },
+        {
+          "id": 12,
+          "text": "Choose"
+        },
+        {
+          "id": 13,
+          "text": "Reroll -2HP"
+        },
+        {
+          "id": 14,
+          "text": "Resilience shall be rewarded."
+        },
+        {
+          "id": 15,
+          "text": "Unlock"
+        },
+        {
+          "id": 16,
+          "text": "Defeat Judge I to unlock this branch."
+        },
+        {
+          "id": 17,
+          "text": "Defeat Judge II to unlock this branch."
+        },
+        {
+          "id": 18,
+          "text": "Defeat Judge III to unlock this branch."
+        },
+        {
+          "id": 19,
+          "text": "Defeat Judge IV to unlock this branch."
+        },
+        {
+          "id": 20,
+          "text": "Defeat the fifth Judge to unlock this branch."
+        },
+        {
+          "id": 21,
+          "text": "This branch will unlock in a future game update."
+        },
+        {
+          "id": 22,
+          "text": "This branch is not available in the demo."
+        },
+        {
+          "id": 23,
+          "text": "Enable"
+        },
+        {
+          "id": 24,
+          "text": "Disable"
+        },
+        {
+          "id": 25,
+          "text": "Switch"
+        },
+        {
+          "id": 26,
+          "text": "Best Chaos"
+        },
+        {
+          "id": 27,
+          "text": "Start the Ordeal"
+        },
+        {
+          "id": 28,
+          "text": "- Progress will be lost -\nOnly Judge Blood and discoveries will carry over."
+        },
+        {
+          "id": 29,
+          "text": "Reloading energy"
+        },
+        {
+          "id": 30,
+          "text": "ARCHIVES"
+        },
+        {
+          "id": 31,
+          "text": "Expedition Logs"
+        },
+        {
+          "id": 32,
+          "text": "EXPEDITION LOGS"
+        },
+        {
+          "id": 33,
+          "text": "Bestiary"
+        },
+        {
+          "id": 34,
+          "text": "BESTIARY - XENOS"
+        },
+        {
+          "id": 35,
+          "text": "BESTIARY - ALPHA XENOS"
+        },
+        {
+          "id": 36,
+          "text": "BESTIARY - GUARDIANS"
+        },
+        {
+          "id": 37,
+          "text": "BESTIARY - JUDGES"
+        },
+        {
+          "id": 38,
+          "text": "Information incomplete. More research needed."
+        },
+        {
+          "id": 39,
+          "text": "Page"
+        },
+        {
+          "id": 40,
+          "text": "Next page"
+        },
+        {
+          "id": 41,
+          "text": "File missing"
+        },
+        {
+          "id": 42,
+          "text": "Disk retrieval required."
+        },
+        {
+          "id": 43,
+          "text": "Challenges"
+        },
+        {
+          "id": 44,
+          "text": "CHALLENGES"
+        },
+        {
+          "id": 45,
+          "text": "Stats"
+        },
+        {
+          "id": 46,
+          "text": "STATS"
+        },
+        {
+          "id": 47,
+          "text": "ENEMIES"
+        },
+        {
+          "id": 48,
+          "text": "ATTEMPTS"
+        },
+        {
+          "id": 49,
+          "text": "Challenge completed!"
+        },
+        {
+          "id": 50,
+          "text": "Hidden challenge"
+        },
+        {
+          "id": 51,
+          "text": "Yes"
+        },
+        {
+          "id": 52,
+          "text": "No"
+        },
+        {
+          "id": 53,
+          "text": "Are you sure?"
+        },
+        {
+          "id": 54,
+          "text": "-1HP"
+        },
+        {
+          "id": 55,
+          "text": "Judge Blood"
+        },
+        {
+          "id": 56,
+          "text": "BodyBoulder"
+        },
+        {
+          "id": 57,
+          "text": "BodyBoulder"
+        },
+        {
+          "id": 58,
+          "text": "Judge BodyBoulder"
+        },
+        {
+          "id": 59,
+          "text": "Tough as rock. Mind its claps, and stay calm when bullets are raining."
+        },
+        {
+          "id": 60,
+          "text": "CandleMask"
+        },
+        {
+          "id": 61,
+          "text": "CandleMask"
+        },
+        {
+          "id": 62,
+          "text": "Judge CandleMask"
+        },
+        {
+          "id": 63,
+          "text": "The one who lays candles. Always be in its blind spot."
+        },
+        {
+          "id": 64,
+          "text": "Bileranha"
+        },
+        {
+          "id": 65,
+          "text": "Bileranha"
+        },
+        {
+          "id": 66,
+          "text": "Judge Bileranha"
+        },
+        {
+          "id": 67,
+          "text": "The stinkiest of all. Be aware of its mouth, nothing good will come out of it."
+        },
+        {
+          "id": 68,
+          "text": "NightWeaver"
+        },
+        {
+          "id": 69,
+          "text": "NightWeaver"
+        },
+        {
+          "id": 70,
+          "text": "Judge NightWeaver"
+        },
+        {
+          "id": 71,
+          "text": "The terror from above. You can't hide from it, but you can use its attack against it."
+        },
+        {
+          "id": 72,
+          "text": "Kriterion"
+        },
+        {
+          "id": 73,
+          "text": "Kriterion"
+        },
+        {
+          "id": 74,
+          "text": "Kriterion, Herald of Judgment"
+        },
+        {
+          "id": 75,
+          "text": "The embodiment of Judgment. Kriterion is the judge and executioner of humanity. It personifies avarice and holds the final Judgment."
+        },
+        {
+          "id": 76,
+          "text": "EndMonger"
+        },
+        {
+          "id": 77,
+          "text": "EndMonger"
+        },
+        {
+          "id": 78,
+          "text": "EndMonger, the preyer of worlds"
+        },
+        {
+          "id": 79,
+          "text": "The end of everything. Harvester of Chaos."
+        },
+        {
+          "id": 80,
+          "text": "Greed"
+        },
+        {
+          "id": 81,
+          "text": "Greed"
+        },
+        {
+          "id": 82,
+          "text": "Greed, the seeker of power"
+        },
+        {
+          "id": 83,
+          "text": "Consumed by Chaos, Greed is now a shadow of his former self."
+        },
+        {
+          "id": 84,
+          "text": "Kriterion, Avatar of Power"
+        },
+        {
+          "id": 85,
+          "text": "ATTEMPT"
+        },
+        {
+          "id": 86,
+          "text": "TIME"
+        },
+        {
+          "id": 87,
+          "text": "JUDGES"
+        },
+        {
+          "id": 88,
+          "text": "BLOOD"
+        },
+        {
+          "id": 89,
+          "text": "ROOMS"
+        },
+        {
+          "id": 90,
+          "text": "SWORD DAMAGE"
+        },
+        {
+          "id": 91,
+          "text": "BLAST.32 DAMAGE"
+        },
+        {
+          "id": 92,
+          "text": "SMASH DAMAGE"
+        },
+        {
+          "id": 93,
+          "text": "MAX AMMO"
+        },
+        {
+          "id": 94,
+          "text": "RELOAD ENERGY"
+        },
+        {
+          "id": 95,
+          "text": "FURY SLASHES"
+        },
+        {
+          "id": 96,
+          "text": "FURY COOLDOWN"
+        },
+        {
+          "id": 97,
+          "text": "JUDGED By"
+        },
+        {
+          "id": 98,
+          "text": "BLESSINGS"
+        },
+        {
+          "id": 99,
+          "text": "Continue"
+        },
+        {
+          "id": 100,
+          "text": "Devil"
+        },
+        {
+          "id": 101,
+          "text": "Common predator from an ancient world."
+        },
+        {
+          "id": 102,
+          "text": "Munching-slug"
+        },
+        {
+          "id": 103,
+          "text": "Can bite through the hardest of shoes."
+        },
+        {
+          "id": 104,
+          "text": "Crab-bot"
+        },
+        {
+          "id": 105,
+          "text": "Old security bot that used to be dangerous."
+        },
+        {
+          "id": 106,
+          "text": "Electro-fly"
+        },
+        {
+          "id": 107,
+          "text": "Can produce strong static electricity with its wings."
+        },
+        {
+          "id": 108,
+          "text": "Ignis"
+        },
+        {
+          "id": 109,
+          "text": "Wispy-like creature emitting eerie flames which can consume everything."
+        },
+        {
+          "id": 110,
+          "text": "Splat-fly"
+        },
+        {
+          "id": 111,
+          "text": "Mostly harmless, but explodes when stressed."
+        },
+        {
+          "id": 112,
+          "text": "Lock-prism"
+        },
+        {
+          "id": 113,
+          "text": "Locks and shoots. Be aware of its laser."
+        },
+        {
+          "id": 114,
+          "text": "Fall-bot"
+        },
+        {
+          "id": 115,
+          "text": "Death from above. It will try to pierce through you. Can be Smashed while, and before falling."
+        },
+        {
+          "id": 116,
+          "text": "Hardened-devil"
+        },
+        {
+          "id": 117,
+          "text": "A predator that learned to survive in hostile environments."
+        },
+        {
+          "id": 118,
+          "text": "Bouncy-Jello"
+        },
+        {
+          "id": 119,
+          "text": "Shoots barrage of bullets to avoid getting hit."
+        },
+        {
+          "id": 120,
+          "text": "Sentinel-bot"
+        },
+        {
+          "id": 121,
+          "text": "It will find you, and it will chase you."
+        },
+        {
+          "id": 122,
+          "text": "Adult splat-fly"
+        },
+        {
+          "id": 123,
+          "text": "Bigger, and stinkier than its former self."
+        },
+        {
+          "id": 124,
+          "text": "Dash-bat"
+        },
+        {
+          "id": 125,
+          "text": "Don't disturb it, or it will dash."
+        },
+        {
+          "id": 126,
+          "text": "Puff-bat"
+        },
+        {
+          "id": 127,
+          "text": "Don't underestimate its muscles, it is said that it can munch an entire Devil."
+        },
+        {
+          "id": 128,
+          "text": "Scout-bot"
+        },
+        {
+          "id": 129,
+          "text": "An inoffensive bot scouting for intrusions in the ScourgeBringer. Their sole purpose is to act as a transmission array for Alarm-bots."
+        },
+        {
+          "id": 130,
+          "text": "Alarm-bot"
+        },
+        {
+          "id": 131,
+          "text": "A bot that automatically alarms its surrounding and the ScourgeBringer defense system upon an intrusion."
+        },
+        {
+          "id": 132,
+          "text": "Defense-bot"
+        },
+        {
+          "id": 133,
+          "text": "A ancient bot that carries the task to defend the ScourgeBringer against intruders."
+        },
+        {
+          "id": 134,
+          "text": "Horned-devil"
+        },
+        {
+          "id": 135,
+          "text": "A demon from the depth of our world. Unpredictable and aggressive."
+        },
+        {
+          "id": 136,
+          "text": "Search-prism"
+        },
+        {
+          "id": 137,
+          "text": "A more evolved prism version. Follows its target while firing."
+        },
+        {
+          "id": 138,
+          "text": "Deformed-devil"
+        },
+        {
+          "id": 139,
+          "text": "A predator that traveled dimensions and came out deformed."
+        },
+        {
+          "id": 140,
+          "text": "Spore"
+        },
+        {
+          "id": 141,
+          "text": "A moving intelligent parasite that grew out of its environment."
+        },
+        {
+          "id": 142,
+          "text": "Weaver"
+        },
+        {
+          "id": 143,
+          "text": "A small toxic spewing spiderling. Where's its mother?"
+        },
+        {
+          "id": 144,
+          "text": "Waste-devil"
+        },
+        {
+          "id": 145,
+          "text": "A devil nourished by wastes. Highly toxic."
+        },
+        {
+          "id": 146,
+          "text": "Quantum bomb"
+        },
+        {
+          "id": 147,
+          "text": "A self-aware explosive organism. It will explode whenever it is approached."
+        },
+        {
+          "id": 148,
+          "text": "Chaos-devil"
+        },
+        {
+          "id": 149,
+          "text": "An otherwordly form of devil born from Chaos."
+        },
+        {
+          "id": 150,
+          "text": "Blood sentinel"
+        },
+        {
+          "id": 151,
+          "text": "A creature that feeds on Blood."
+        },
+        {
+          "id": 152,
+          "text": "Blood prism"
+        },
+        {
+          "id": 153,
+          "text": "A prism which is fueled by the Blood itself."
+        },
+        {
+          "id": 154,
+          "text": "Blood fly"
+        },
+        {
+          "id": 155,
+          "text": "A fly corrupted by the Blood."
+        },
+        {
+          "id": 156,
+          "text": "Toxic wasp"
+        },
+        {
+          "id": 157,
+          "text": "Watch out for its stinky sting."
+        },
+        {
+          "id": 158,
+          "text": "Saw-bot"
+        },
+        {
+          "id": 159,
+          "text": "Razor-sharp rotating security bot."
+        },
+        {
+          "id": 160,
+          "text": "Red crab-bot"
+        },
+        {
+          "id": 161,
+          "text": "An excited version of the standard crab-bot."
+        },
+        {
+          "id": 162,
+          "text": "Red jello"
+        },
+        {
+          "id": 163,
+          "text": "A tougher jello, though as bouncy."
+        },
+        {
+          "id": 164,
+          "text": "Blue slug"
+        },
+        {
+          "id": 165,
+          "text": "Watch out for the ceiling, it might fall on you and leave a stain."
+        },
+        {
+          "id": 166,
+          "text": "Rad-prism"
+        },
+        {
+          "id": 167,
+          "text": "A radioactive prism which fires a laser that leaves trails of toxicity."
+        },
+        {
+          "id": 168,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 169,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 170,
+          "text": "Alpha devil"
+        },
+        {
+          "id": 171,
+          "text": "The top predator. Can spew a continuous stream of bullets."
+        },
+        {
+          "id": 172,
+          "text": "Alpha hardened-devil"
+        },
+        {
+          "id": 173,
+          "text": "Packs a punch. It’s safer to flank it."
+        },
+        {
+          "id": 174,
+          "text": "Alpha lock-prism"
+        },
+        {
+          "id": 175,
+          "text": "If it locks onto you, better run away!"
+        },
+        {
+          "id": 176,
+          "text": "Alpha jello"
+        },
+        {
+          "id": 177,
+          "text": "Harmless, but can pretty quickly clutter things with bullets if it spawns too many jellos."
+        },
+        {
+          "id": 178,
+          "text": "Splat-fly nest"
+        },
+        {
+          "id": 179,
+          "text": "Splat-flies, splat-flies everywhere."
+        },
+        {
+          "id": 180,
+          "text": "Alpha sentinel-bot"
+        },
+        {
+          "id": 181,
+          "text": "A clunky piece of metal that is best to not let get angry. Its shot has a large blast area."
+        },
+        {
+          "id": 182,
+          "text": "Alpha splat-fly"
+        },
+        {
+          "id": 183,
+          "text": "Splat-flies might stick together in order to stink forever. Their common agitation produces toxic fumes."
+        },
+        {
+          "id": 184,
+          "text": "Alpha crab-bot"
+        },
+        {
+          "id": 185,
+          "text": "An actually dangerous greater version of the crab-bot. Get cover whenever it charges."
+        },
+        {
+          "id": 186,
+          "text": "Attack-bot"
+        },
+        {
+          "id": 187,
+          "text": "A heavier version of ancient bots that actively seeks to eliminate any unknown elements to the ScourgeBringer."
+        },
+        {
+          "id": 188,
+          "text": "Alpha search-prism"
+        },
+        {
+          "id": 189,
+          "text": "A dangerous upgrade of prism that fires extra wide lasers."
+        },
+        {
+          "id": 190,
+          "text": "Alpha deformed-devil"
+        },
+        {
+          "id": 191,
+          "text": "A deformity that packs a lot of spewing capacity."
+        },
+        {
+          "id": 192,
+          "text": "Alpha spore"
+        },
+        {
+          "id": 193,
+          "text": "An adult spore that ejects a vast ring of contaminants."
+        },
+        {
+          "id": 194,
+          "text": "Alpha waste-devil"
+        },
+        {
+          "id": 195,
+          "text": "A predator that harnessed the full toxicity of the wastes it grew in."
+        },
+        {
+          "id": 196,
+          "text": "Alpha Ignis"
+        },
+        {
+          "id": 197,
+          "text": "An evolved and wider wisp capable of maintaining its all-consuming fire for longer."
+        },
+        {
+          "id": 198,
+          "text": "Alpha Ignis protector"
+        },
+        {
+          "id": 199,
+          "text": "A protective entity tasked to guard its fellow Ignis."
+        },
+        {
+          "id": 200,
+          "text": "Alpha Quantum bomb"
+        },
+        {
+          "id": 201,
+          "text": "Run away, or be trapped in its quantum field."
+        },
+        {
+          "id": 202,
+          "text": "Alpha Horned-devil"
+        },
+        {
+          "id": 203,
+          "text": "A brutal and savage demon. It fires unpredictable streams of bullets."
+        },
+        {
+          "id": 204,
+          "text": "Alpha Chaos-devil"
+        },
+        {
+          "id": 205,
+          "text": "A devil which absorbed the Chaos from the ScourgeBringer."
+        },
+        {
+          "id": 206,
+          "text": "Alpha Blood sentinel"
+        },
+        {
+          "id": 207,
+          "text": "A Blood sentinel spewing in every direction."
+        },
+        {
+          "id": 208,
+          "text": "Alpha Blood watcher"
+        },
+        {
+          "id": 209,
+          "text": "A teleporting form of Blood sentinel."
+        },
+        {
+          "id": 210,
+          "text": "Chaos block"
+        },
+        {
+          "id": 211,
+          "text": "A rock which became self-aware from its proximity with Chaos."
+        },
+        {
+          "id": 212,
+          "text": "Alpha saw-bot"
+        },
+        {
+          "id": 213,
+          "text": "An high impulse razor-sharp bot."
+        },
+        {
+          "id": 214,
+          "text": "Alpha rad-prism"
+        },
+        {
+          "id": 215,
+          "text": "Some say that toxic-trails are a conspiracy to grow cucumbers."
+        },
+        {
+          "id": 216,
+          "text": "Alpha Blood prism"
+        },
+        {
+          "id": 217,
+          "text": "The best player in the lasers league."
+        },
+        {
+          "id": 218,
+          "text": "Eye construct"
+        },
+        {
+          "id": 219,
+          "text": "An all seeing bot, prompt to evade. Extremely vulnerable to Smash attacks."
+        },
+        {
+          "id": 220,
+          "text": "Omega prism-bot"
+        },
+        {
+          "id": 221,
+          "text": "A High-end machine. Be careful whenever it goes to a central position."
+        },
+        {
+          "id": 222,
+          "text": "Splat-fly queen"
+        },
+        {
+          "id": 223,
+          "text": "The mother of flies, biggest and stinkiest of all."
+        },
+        {
+          "id": 224,
+          "text": "Omega search-prism"
+        },
+        {
+          "id": 225,
+          "text": "An advanced prism, knows how to take advantage of its environment."
+        },
+        {
+          "id": 226,
+          "text": "Horned-devil King"
+        },
+        {
+          "id": 227,
+          "text": "Who knew there was a monarchy among devils?"
+        },
+        {
+          "id": 228,
+          "text": "Ancient devil"
+        },
+        {
+          "id": 229,
+          "text": "The oldest of the devils. It mastered bullet barrages."
+        },
+        {
+          "id": 230,
+          "text": "Primitive hardened-devil"
+        },
+        {
+          "id": 231,
+          "text": "The most ancient hardened-devil, tough as nail."
+        },
+        {
+          "id": 232,
+          "text": "Plasma saw-bot"
+        },
+        {
+          "id": 233,
+          "text": "A saw-bot equipped with a plasma cutter, which can also fire excess plasma."
+        },
+        {
+          "id": 234,
+          "text": "Decadent waste-devil"
+        },
+        {
+          "id": 235,
+          "text": "A devil who made itself one with the wastes."
+        },
+        {
+          "id": 236,
+          "text": "Prehistoric deformed-devil"
+        },
+        {
+          "id": 237,
+          "text": "A devil from another age, as ancient as it is dangerous."
+        },
+        {
+          "id": 238,
+          "text": "Initial bomb"
+        },
+        {
+          "id": 239,
+          "text": "Tic tac... Kaboom! Watch out for its final explosion."
+        },
+        {
+          "id": 240,
+          "text": "First spore"
+        },
+        {
+          "id": 241,
+          "text": "A spore from the original strain, the strongest and rarest."
+        },
+        {
+          "id": 242,
+          "text": "Primordial Ignis"
+        },
+        {
+          "id": 243,
+          "text": "A raw and old wisp being. As dangerous as it is ancient."
+        },
+        {
+          "id": 244,
+          "text": "Twilight Chaos-devil"
+        },
+        {
+          "id": 245,
+          "text": "The essence of Chaos itself."
+        },
+        {
+          "id": 246,
+          "text": "Original crab-bot"
+        },
+        {
+          "id": 247,
+          "text": "The very first version, and best version of the crab-bot."
+        },
+        {
+          "id": 248,
+          "text": "All-seeing eye"
+        },
+        {
+          "id": 249,
+          "text": "An eye of the EndMonger which grew its own life."
+        },
+        {
+          "id": 250,
+          "text": "Earliest jello"
+        },
+        {
+          "id": 251,
+          "text": "The mother of all jellos, which likes to throw jello parties."
+        },
+        {
+          "id": 252,
+          "text": "Spikes"
+        },
+        {
+          "id": 253,
+          "text": "If you hear it click, better be quick."
+        },
+        {
+          "id": 254,
+          "text": "Toxic jet"
+        },
+        {
+          "id": 255,
+          "text": "Does anyone know a good plumber?"
+        },
+        {
+          "id": 256,
+          "text": "Stagnant fumes"
+        },
+        {
+          "id": 257,
+          "text": "That's what you get from leaving splat-flies be."
+        },
+        {
+          "id": 258,
+          "text": "Chaos"
+        },
+        {
+          "id": 259,
+          "text": "A substance of many forms. Can be appeased with a Smash attack."
+        },
+        {
+          "id": 260,
+          "text": "Type: construct"
+        },
+        {
+          "id": 261,
+          "text": "Type: creature"
+        },
+        {
+          "id": 262,
+          "text": "Type: devil"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "entries": [
+        {
+          "id": 0,
+          "text": "DODGE ROLL"
+        },
+        {
+          "id": 1,
+          "text": "Kyhra is invulnerable during a Dash, but it is no long an attack and has a longer cooldown"
+        },
+        {
+          "id": 2,
+          "text": "FUSION CORE"
+        },
+        {
+          "id": 3,
+          "text": "BLAST.32 reloading energy slowly recharges automatically while there are enemies around"
+        },
+        {
+          "id": 4,
+          "text": "TURBO LOOT"
+        },
+        {
+          "id": 5,
+          "text": "Judges drop more items, with at least one health item"
+        },
+        {
+          "id": 6,
+          "text": "INSTANT GIFT"
+        },
+        {
+          "id": 7,
+          "text": "Instantly get some Judge Blood based on your current progression (10% of the total spent)"
+        },
+        {
+          "id": 8,
+          "text": "STUN-LOCKER"
+        },
+        {
+          "id": 9,
+          "text": "Enemies are stunned for 50% more time (or 25% on bosses) and take 10% more damage while stunned"
+        },
+        {
+          "id": 10,
+          "text": "KEEN EYE"
+        },
+        {
+          "id": 11,
+          "text": "Reveals every shops' position on the map throughout every Realm"
+        },
+        {
+          "id": 12,
+          "text": "ULTRA COMBO"
+        },
+        {
+          "id": 13,
+          "text": "The maximum combo multiplier goes up to x3.0 and it can't go below x1.5 when hit"
+        },
+        {
+          "id": 14,
+          "text": "THREAT DAMPENER"
+        },
+        {
+          "id": 15,
+          "text": "Enemies have 25% less life (10% less on bosses)"
+        },
+        {
+          "id": 16,
+          "text": "MERCIFUL SHOP"
+        },
+        {
+          "id": 17,
+          "text": "5% shop discount per missing HP (capped to 50%)"
+        },
+        {
+          "id": 18,
+          "text": "HOT STUFF"
+        },
+        {
+          "id": 19,
+          "text": "Slows down enemy projectiles to 60% of their speed while standing still on ground"
+        },
+        {
+          "id": 20,
+          "text": "LAY DOWN ARMS"
+        },
+        {
+          "id": 21,
+          "text": "Weapons drop randomly upon finishing a room"
+        },
+        {
+          "id": 22,
+          "text": "FREE HIT"
+        },
+        {
+          "id": 23,
+          "text": "Instantly grants an armor point, and another one each time you arrive in a new Realm"
+        },
+        {
+          "id": 24,
+          "text": "LUCKY CHARM"
+        },
+        {
+          "id": 25,
+          "text": "More likely to drop any kind of items when finishing a room"
+        },
+        {
+          "id": 26,
+          "text": "HARD SKIN"
+        },
+        {
+          "id": 27,
+          "text": "Increases the maximum HP by 33%"
+        },
+        {
+          "id": 28,
+          "text": "DETERMINATION"
+        },
+        {
+          "id": 29,
+          "text": "Gives back all HP, all ammunitions, and recharges the Fury (if unlocked)"
+        },
+        {
+          "id": 30,
+          "text": "NUMBING FIELD"
+        },
+        {
+          "id": 31,
+          "text": "Increases the invulnerability time between two hits"
+        },
+        {
+          "id": 32,
+          "text": "DOUBLE BLEEDING"
+        },
+        {
+          "id": 33,
+          "text": "Doubles your current Blood stock (or gives 500 droplets if your current Blood is below 250)"
+        },
+        {
+          "id": 34,
+          "text": "BEAR SPIRIT"
+        },
+        {
+          "id": 35,
+          "text": "5% more damage per missing HP"
+        },
+        {
+          "id": 36,
+          "text": "FLOOR IS LAVA"
+        },
+        {
+          "id": 37,
+          "text": "For each enemy killed while not touching the ground, Kyhra gets +10% sword damage (wall run is allowed)"
+        },
+        {
+          "id": 38,
+          "text": "TWICE THE RAGE"
+        },
+        {
+          "id": 39,
+          "text": "You can stack an additionnal Fury"
+        },
+        {
+          "id": 40,
+          "text": "QUALITY LOOTER"
+        },
+        {
+          "id": 41,
+          "text": "Random drops have a 33% chance to be of an higher grade, with 16% chance to turn into a perfect grade"
+        },
+        {
+          "id": 42,
+          "text": "EMPOWERMENT"
+        },
+        {
+          "id": 43,
+          "text": "The Fury recharges automatically even when there are no enemies around"
+        },
+        {
+          "id": 44,
+          "text": "BULLET BENDING"
+        },
+        {
+          "id": 45,
+          "text": "Grants 0.5 second of invulnerability after successfully deflecting bullets with the Smash"
+        },
+        {
+          "id": 46,
+          "text": "GENEROUS ALTAR"
+        },
+        {
+          "id": 47,
+          "text": "All subsequent Altars of Blood will yield 4 Blessings"
+        },
+        {
+          "id": 48,
+          "text": "BITING HARDER"
+        },
+        {
+          "id": 49,
+          "text": "When you get hit, all enemies are marked for 2.0 seconds and will take 50% more damage while the mark lasts"
+        },
+        {
+          "id": 50,
+          "text": "HEAVY HITTER"
+        },
+        {
+          "id": 51,
+          "text": "Smashed bullets deal 50% more damage"
+        },
+        {
+          "id": 52,
+          "text": "HIGH CONFIDENCE"
+        },
+        {
+          "id": 53,
+          "text": "BLAST.32 deals 5% more damage per room cleared without getting hit. Resets if hit, and capped to 50%"
+        },
+        {
+          "id": 54,
+          "text": "INSTANT MOD"
+        },
+        {
+          "id": 55,
+          "text": "Adds a random mod to your current weapon (or replaces one if the weapon is maxed out)"
+        },
+        {
+          "id": 56,
+          "text": "BLOOD FAVOR"
+        },
+        {
+          "id": 57,
+          "text": "Deal 5% more damage for every 1000 Blood you hold on to (capped to 50%)"
+        },
+        {
+          "id": 58,
+          "text": "TOP PREDATOR"
+        },
+        {
+          "id": 59,
+          "text": "When on max HP, all damages are increased by 50%"
+        },
+        {
+          "id": 60,
+          "text": "LAST STAND"
+        },
+        {
+          "id": 61,
+          "text": "When you have 1 HP left, all damages are increased by 50%"
+        },
+        {
+          "id": 62,
+          "text": "KEEP ROLLING"
+        },
+        {
+          "id": 63,
+          "text": "Smashing shop items doesn't increase their cost"
+        },
+        {
+          "id": 64,
+          "text": "FASTER DRAGON"
+        },
+        {
+          "id": 65,
+          "text": "Reduces the cooldown of Dragon Punch by 50%"
+        },
+        {
+          "id": 66,
+          "text": "LARGER SMASH"
+        },
+        {
+          "id": 67,
+          "text": "Increases the reach of the Smash"
+        },
+        {
+          "id": 68,
+          "text": "CURSED DRAGON PUNCH"
+        },
+        {
+          "id": 69,
+          "text": "Bullets deflected by Dragon Punch will target enemies, but its cooldown is increased by 50%"
+        },
+        {
+          "id": 70,
+          "text": "CURSED SECOND WIND"
+        },
+        {
+          "id": 71,
+          "text": "Upon reaching 0 HP, you are saved and get back 34% of your max HP, but lose all of your Blessings"
+        },
+        {
+          "id": 72,
+          "text": "CURSED GLASS CANNON"
+        },
+        {
+          "id": 73,
+          "text": "Lose 50% of your max HP, but deal 50% more sword damage"
+        },
+        {
+          "id": 74,
+          "text": "CURSED SMASH"
+        },
+        {
+          "id": 75,
+          "text": "Instead of reflecting bullets, the Smash will refill BLAST.32 reload energy upon hitting bullets"
+        },
+        {
+          "id": 76,
+          "text": "CURSED HIT"
+        },
+        {
+          "id": 77,
+          "text": "Depending on your current luck, you may not lose any HP upon getting hit, but you'll lose 2 HP otherwise"
+        },
+        {
+          "id": 78,
+          "text": "CURSED TRANSMUTATION"
+        },
+        {
+          "id": 79,
+          "text": "Convert all the Judge Blood aquired during this run into normal Blood (1 to 1000)"
+        },
+        {
+          "id": 80,
+          "text": "CURSED VITALITY"
+        },
+        {
+          "id": 81,
+          "text": "Lose 67% of your max HP and health items have no effect anymore, but you gain 1 HP every 1000 Blood collected"
+        },
+        {
+          "id": 82,
+          "text": "CURSED DEAL"
+        },
+        {
+          "id": 83,
+          "text": "Get back 50% of your HP, but your weapon will be replaced with the default revolver with no mods"
+        },
+        {
+          "id": 84,
+          "text": "CURSED WEAPON"
+        },
+        {
+          "id": 85,
+          "text": "Upgrades your weapon into a maxed out weapon of the same type, but you'll lose 50% max HP"
+        },
+        {
+          "id": 86,
+          "text": "CURSED MOD"
+        },
+        {
+          "id": 87,
+          "text": "Weapon mod effects are 50% stronger, but weapon damage are 50% weaker"
+        },
+        {
+          "id": 88,
+          "text": "CURSED AMMO"
+        },
+        {
+          "id": 89,
+          "text": "Each fired bullet also consume 200 Blood, but is 100% more powerful"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "entries": [
+        {
+          "id": 0,
+          "text": "GROUND POUND"
+        },
+        {
+          "id": 1,
+          "text": "Creates a wave attack upon landing on the ground from a Dash."
+        },
+        {
+          "id": 2,
+          "text": "LIGHTNING TRAVEL"
+        },
+        {
+          "id": 3,
+          "text": "Allows you to fast travel to any visited room from the map."
+        },
+        {
+          "id": 4,
+          "text": "COMBO"
+        },
+        {
+          "id": 5,
+          "text": "Builds a combo meter based on your speed and attack variety. The bigger the meter, the more the droplets! Combo gets halved if hit."
+        },
+        {
+          "id": 6,
+          "text": "GYROSCOPIC COMPASS"
+        },
+        {
+          "id": 7,
+          "text": "When standing still, BLAST.32 will point toward the next Guardian, or toward the Judge if the Guardians have been taken down."
+        },
+        {
+          "id": 8,
+          "text": "STARTING PACKAGE"
+        },
+        {
+          "id": 9,
+          "text": "Allows you to start a run with 500 Blood droplets and a combo of x2.0"
+        },
+        {
+          "id": 10,
+          "text": "DEEP BREATH"
+        },
+        {
+          "id": 11,
+          "text": "Combos break 25% slower when there's no enemy around and completely stop close to shops or altars."
+        },
+        {
+          "id": 12,
+          "text": "DEADLY COMBO"
+        },
+        {
+          "id": 13,
+          "text": "Taking down enemies counts twice as much for the ongoing combo."
+        },
+        {
+          "id": 14,
+          "text": "FURY"
+        },
+        {
+          "id": 15,
+          "text": "Allows you to perform a Fury that recharges over time, and that also destroys all enemy projectiles."
+        },
+        {
+          "id": 16,
+          "text": "LIVING DANGEROUSLY"
+        },
+        {
+          "id": 17,
+          "text": "Smashing a looted item has a 40% chance to transmute it into a superior version of the same item (otherwise the item is converted into 25% of its Blood value)."
+        },
+        {
+          "id": 18,
+          "text": "LETHAL CLUB"
+        },
+        {
+          "id": 19,
+          "text": "Allows you to throw bullets back at enemies with the Smash, inflicting a lot of damage on impact, and also using the force to slighty recharge BLAST.32."
+        },
+        {
+          "id": 20,
+          "text": "STRIKING SMASH"
+        },
+        {
+          "id": 21,
+          "text": "Smashed enemies are projected toward other enemies, inflicting more damage upon contact (and stunning them if vulnerable)."
+        },
+        {
+          "id": 22,
+          "text": "DRAGON PUNCH"
+        },
+        {
+          "id": 23,
+          "text": "Allows you to combine the Smash and Dash attacks together to perform the most savage counter attack. Has a 4.0 seconds cooldown."
+        },
+        {
+          "id": 24,
+          "text": "EXTREME TORQUE"
+        },
+        {
+          "id": 25,
+          "text": "The more an enemy has been rapidly hit by slashes, the more a Smash will be powerful on it."
+        },
+        {
+          "id": 26,
+          "text": "MANUAL OVERRIDE"
+        },
+        {
+          "id": 27,
+          "text": "Allows you to prioritize an attack zone during the Fury by aiming."
+        },
+        {
+          "id": 28,
+          "text": "BITING BACK"
+        },
+        {
+          "id": 29,
+          "text": "When an enemy hits you, it will get marked for 2.0 seconds and will receive 50% more damage while the mark lasts."
+        },
+        {
+          "id": 30,
+          "text": "CHARGING FURY"
+        },
+        {
+          "id": 31,
+          "text": "Projectiles destroyed by the Fury are converted into ammunition for BLAST.32, and maybe HP."
+        },
+        {
+          "id": 32,
+          "text": "OAK SKIN"
+        },
+        {
+          "id": 33,
+          "text": "Gives 1 more permanent max HP."
+        },
+        {
+          "id": 34,
+          "text": "RESILIENT"
+        },
+        {
+          "id": 35,
+          "text": "Gives 2 more permanent max HP."
+        },
+        {
+          "id": 36,
+          "text": "DIRTY BARRY"
+        },
+        {
+          "id": 37,
+          "text": "Bullets fired by BLAST.32 deal 50% more damage to stunned enemies."
+        },
+        {
+          "id": 38,
+          "text": "DASH LINKING"
+        },
+        {
+          "id": 39,
+          "text": "You can perform a very long Dash attack right after eliminating an enemy with a Dash attack."
+        },
+        {
+          "id": 40,
+          "text": "CRYSTALLIZATION"
+        },
+        {
+          "id": 41,
+          "text": "The accumulated Blood converts into Judge Blood when going back to the Tree from being knocked out (1 for 1300)."
+        },
+        {
+          "id": 42,
+          "text": "BET"
+        },
+        {
+          "id": 43,
+          "text": "Smashing an item from Greed will transmute it into a more rare item of the same type, adding 50% to its expected price (up to a maximum of 200%, and a rotation of 3 items)."
+        },
+        {
+          "id": 44,
+          "text": "CONCUSSION"
+        },
+        {
+          "id": 45,
+          "text": "Smashed enemies are stunned for 50% longer (or 25% on Judges) if they hit a wall or another enemy while being stunned."
+        },
+        {
+          "id": 46,
+          "text": "PERSISTENT BLESSING"
+        },
+        {
+          "id": 47,
+          "text": "Allows you to start a run with a random Blood Blessing from the previous run, providing that you found at least 3 Blessings during your previous run."
+        },
+        {
+          "id": 48,
+          "text": "ROUND-TRIP SLAP"
+        },
+        {
+          "id": 49,
+          "text": "Dashing on a stunned enemy will extend the stun duration by 50%."
+        },
+        {
+          "id": 50,
+          "text": "LET'S ROLL"
+        },
+        {
+          "id": 51,
+          "text": "Allows you to sacrifice HP to an Altar of Blood so that it yields a set of new Blessings."
+        },
+        {
+          "id": 52,
+          "text": "ACCURSED"
+        },
+        {
+          "id": 53,
+          "text": "Unlocks the Cursed Altars. You will have to pick at least one per run."
+        },
+        {
+          "id": 54,
+          "text": "TRUTH SEEKER"
+        },
+        {
+          "id": 55,
+          "text": "You denied Kriterion's Judgment. Allows access to the Roots of Chaos by diving into the pool by the Tree. What can possibly lie beyond?"
+        },
+        {
+          "id": 56,
+          "text": "DEEP UNDERSTANDING"
+        },
+        {
+          "id": 57,
+          "text": "Allows you to understand the language written on the stones."
+        },
+        {
+          "id": 58,
+          "text": "RAINING BLOOD"
+        },
+        {
+          "id": 59,
+          "text": "Judges drop 200% more Judge Blood."
+        },
+        {
+          "id": 60,
+          "text": "THE TRUTH"
+        },
+        {
+          "id": 61,
+          "text": "Kriterion will decide humanity's fate. You will not reach what's beyond its Judgment."
+        },
+        {
+          "id": 62,
+          "text": "You will challenge Kriterion's Judgment and reach what lies beyond."
+        },
+        {
+          "id": 63,
+          "text": "You will challenge Kriterion's Judgment and reach what lies beyond."
+        },
+        {
+          "id": 64,
+          "text": "DIFFICULTY"
+        },
+        {
+          "id": 65,
+          "text": "Difficulty remains normal."
+        },
+        {
+          "id": 66,
+          "text": "50% of the rooms will be more difficult."
+        },
+        {
+          "id": 67,
+          "text": "All of the rooms will be more difficult."
+        },
+        {
+          "id": 68,
+          "text": "BLOOD"
+        },
+        {
+          "id": 69,
+          "text": "Blood droplets gain remains normal."
+        },
+        {
+          "id": 70,
+          "text": "You will gain 50% less Blood droplets."
+        },
+        {
+          "id": 71,
+          "text": "You will not gain any Blood droplets."
+        },
+        {
+          "id": 72,
+          "text": "ENEMIES"
+        },
+        {
+          "id": 73,
+          "text": "Enemies remains normal."
+        },
+        {
+          "id": 74,
+          "text": "Enemies and bosses will have 50% more HP."
+        },
+        {
+          "id": 75,
+          "text": "Enemies and bosses will have 100% more HP, will be more aggressive, and will have faster movements."
+        },
+        {
+          "id": 76,
+          "text": "REALMS"
+        },
+        {
+          "id": 77,
+          "text": "Realms' size remains normal."
+        },
+        {
+          "id": 78,
+          "text": "All Realms will have a minimum of 20 rooms."
+        },
+        {
+          "id": 79,
+          "text": "All Realms will have a minimum of 25 rooms."
+        },
+        {
+          "id": 80,
+          "text": "MAX HP"
+        },
+        {
+          "id": 81,
+          "text": "Your maximum HP remains normal."
+        },
+        {
+          "id": 82,
+          "text": "You will start the Ordeal with 3 maximum HP."
+        },
+        {
+          "id": 83,
+          "text": "You will start the Ordeal with 1 maximum HP."
+        },
+        {
+          "id": 84,
+          "text": "HP"
+        },
+        {
+          "id": 85,
+          "text": "Health items drop rate remains normal."
+        },
+        {
+          "id": 86,
+          "text": "50% of health items will be replaced by cucumbers."
+        },
+        {
+          "id": 87,
+          "text": "All of health items will be replaced by cucumbers."
+        },
+        {
+          "id": 88,
+          "text": "ESCALATION CHALLENGE"
+        },
+        {
+          "id": 89,
+          "text": "The number of HP lost per hit remains normal."
+        },
+        {
+          "id": 90,
+          "text": "After each completed Realm, you will lose one more HP per hit."
+        },
+        {
+          "id": 91,
+          "text": "After each completed Realm, you will lose one more HP per hit."
+        },
+        {
+          "id": 92,
+          "text": "OPPRESSION CHALLENGE"
+        },
+        {
+          "id": 93,
+          "text": "Enemy waves remain normal."
+        },
+        {
+          "id": 94,
+          "text": "The next enemy wave will be triggered as soon as there are 3 enemies left."
+        },
+        {
+          "id": 95,
+          "text": "The next enemy wave will be triggered as soon as there are 3 enemies left."
+        },
+        {
+          "id": 96,
+          "text": "DANGEROUS CHALLENGE"
+        },
+        {
+          "id": 97,
+          "text": "Traps remain normal."
+        },
+        {
+          "id": 98,
+          "text": "Traps will inflict 4 points of damage."
+        },
+        {
+          "id": 99,
+          "text": "Traps will inflict 4 points of damage."
+        },
+        {
+          "id": 100,
+          "text": "JUMPING CHALLENGE"
+        },
+        {
+          "id": 101,
+          "text": "You can stay on the ground."
+        },
+        {
+          "id": 102,
+          "text": "When there are enemies around, you lose one HP every time you stay more than 1.0 second(s) on ground."
+        },
+        {
+          "id": 103,
+          "text": "When there are enemies around, you lose one HP every time you stay more than 1.0 second(s) on ground."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "entries": [
+        {
+          "id": 0,
+          "text": "GARO"
+        },
+        {
+          "id": 1,
+          "text": "GREED"
+        },
+        {
+          "id": 2,
+          "text": "BLAST.32"
+        },
+        {
+          "id": 3,
+          "text": "PEPPY"
+        },
+        {
+          "id": 4,
+          "text": "XIP'OS"
+        },
+        {
+          "id": 5,
+          "text": "LEFANU"
+        },
+        {
+          "id": 6,
+          "text": "Welcome, dear.\nWhat is a young girl like you doing in a place like this?"
+        },
+        {
+          "id": 7,
+          "text": "The Ordeal, right, right. \nHow noble of you, hehe...\nWell, I may be of help!"
+        },
+        {
+          "id": 8,
+          "text": "I'm Greed, to serve you.\nWandering merchant and serious Blood amateur."
+        },
+        {
+          "id": 9,
+          "text": "What could make you happy?\nHave a look, \ndon’t be shy..."
+        },
+        {
+          "id": 10,
+          "text": "Oh and, I don't take money.\nI want those shiny droplets of yours...\nThey have their use around here..."
+        },
+        {
+          "id": 11,
+          "text": "Please drop by anytime—that is to say, with droplets."
+        },
+        {
+          "id": 12,
+          "text": "Help yourself, hehehe..."
+        },
+        {
+          "id": 13,
+          "text": "Hmmm, I can smell Blood..."
+        },
+        {
+          "id": 14,
+          "text": "Hmmm, I smell snitches. \nIs there someone? Peppy, is that you?\nWhere is that little prick..."
+        },
+        {
+          "id": 15,
+          "text": "*Counting his Blood* \nOne hundred forty-seven, \none hundred forty-eight... \nOne hundred... Ah!"
+        },
+        {
+          "id": 16,
+          "text": "Kyhra! What do you want, dear?\nIt is not stealing, it is growing."
+        },
+        {
+          "id": 17,
+          "text": "I’m so hungry... Why am I still hungry?"
+        },
+        {
+          "id": 18,
+          "text": "Welcome back, dear.\nLet’s see how powerful you are..."
+        },
+        {
+          "id": 19,
+          "text": "Your droplets are the best..."
+        },
+        {
+          "id": 20,
+          "text": "What a pleasure to see you again..."
+        },
+        {
+          "id": 21,
+          "text": "Hmmm... Thinking, thinking... *cough* *cough*"
+        },
+        {
+          "id": 22,
+          "text": "Hmm, damn head... *cough*"
+        },
+        {
+          "id": 23,
+          "text": "Why can’t I remember? Oh, well."
+        },
+        {
+          "id": 24,
+          "text": "We must search for the truth...\nOr not?"
+        },
+        {
+          "id": 25,
+          "text": "Please come again, I'll have answers. *cough*"
+        },
+        {
+          "id": 26,
+          "text": "Ah!! *cough*\nWelcome to the Chiming Tree.\nIt’s the Tree who keeps us alive."
+        },
+        {
+          "id": 27,
+          "text": "Who am I? \n... Ga-... Garo, I guess? I'm from Expedition 6. Or was that 16?"
+        },
+        {
+          "id": 28,
+          "text": "You’re not a seeker...\nLet’s see... A warrior...\nOh, well. *cough*"
+        },
+        {
+          "id": 29,
+          "text": "I've been waiting here for an eternity. To help the ones who need me. That I remember."
+        },
+        {
+          "id": 30,
+          "text": "Now, go! Blood... Blood is power... Hmmm, I need to think."
+        },
+        {
+          "id": 31,
+          "text": "The Gift... *cough*\nThat small glowing Altar by the Tree...\nThinking, thinking..."
+        },
+        {
+          "id": 32,
+          "text": "So you met Greed..."
+        },
+        {
+          "id": 33,
+          "text": "He has been around for a long, long time. \nNo longer than me, though.\n *cough*"
+        },
+        {
+          "id": 34,
+          "text": "You shouldn’t trade with him.\nThe Blood... Too precious... Too dangerous."
+        },
+        {
+          "id": 35,
+          "text": "ZzzZzzzz..."
+        },
+        {
+          "id": 36,
+          "text": "Zzz... No... More... Cucumber"
+        },
+        {
+          "id": 37,
+          "text": "ZzzZZz... Zzz..."
+        },
+        {
+          "id": 38,
+          "text": "ZzzZZZzzzz... pi... oh... pi—za..."
+        },
+        {
+          "id": 39,
+          "text": "Zzz... The truth... Find..."
+        },
+        {
+          "id": 40,
+          "text": "We don't know where it came from.\n\nWe lost the dates and places, the scriptures of those dark times."
+        },
+        {
+          "id": 41,
+          "text": "It destroyed the cities, we still roam their remains.\n\nIt killed countless, now we are so few. \n\nIt moves and travels, as we move and flee."
+        },
+        {
+          "id": 42,
+          "text": "We call it the ScourgeBringer. \n\nSome ventured in it, hoping to find answers.\n\nBut no one has ever returned from its depths."
+        },
+        {
+          "id": 43,
+          "text": "Kyhra.\n\nGo forth, child.\nYou are the strongest of us all."
+        },
+        {
+          "id": 44,
+          "text": "Discover what unspeakable sin that we have committed. \n\nFace the Ordeal, change the Judgment."
+        },
+        {
+          "id": 45,
+          "text": "The ScourgeBringer awaits..."
+        },
+        {
+          "id": 46,
+          "text": "Continue"
+        },
+        {
+          "id": 47,
+          "text": "Hostile environment detected. Enabling anti-threat protocols. Proceed with caution."
+        },
+        {
+          "id": 48,
+          "text": "Lockdown in progress. Unknown threat spotted. Suggesting dispatch using force to lift the lockdown."
+        },
+        {
+          "id": 49,
+          "text": "Out of range enemies. Suggesting Dash attacks to reach distant threats."
+        },
+        {
+          "id": 50,
+          "text": "Caution. You can be harmed during Dash attacks."
+        },
+        {
+          "id": 51,
+          "text": "Long reach required to exit. Suggesting combining a double jump with a Dash attack."
+        },
+        {
+          "id": 52,
+          "text": "Weakness analyzed. A heavy Smash attack will be very effective if timed properly."
+        },
+        {
+          "id": 53,
+          "text": "Enabling long range armement. BLAST.32 units can fire bullets with energy. Energy refills with the strength of user impacts."
+        },
+        {
+          "id": 54,
+          "text": "Suggesting using close combat force to refill BLAST.32 unit energy."
+        },
+        {
+          "id": 55,
+          "text": "Weaponry refilled. Long range bullets available. Blast for rapid disposal of threats."
+        },
+        {
+          "id": 56,
+          "text": "Quantum distortions detected. Analyzing..."
+        },
+        {
+          "id": 57,
+          "text": "Identification of a portal to an unknown place. Possible exit. Enabling mapping sensors."
+        },
+        {
+          "id": 58,
+          "text": "If you wish to survive, \ntake the Blood.\n\nIf you want the Ordeal,\ntake the Blood. \n\nIf you seek Judgment,\ntake the Blood.\n\nThe Blood grants power.\nThe power to create Chaos.\nSeek power."
+        },
+        {
+          "id": 59,
+          "text": "Arriving at unknown location. High density of threats detected. Extreme caution applies."
+        },
+        {
+          "id": 60,
+          "text": "Vault sealed. Quantum distortions detected beyond."
+        },
+        {
+          "id": 61,
+          "text": "Seismic activity detected. Disposing of this threat might have unblocked an exit."
+        },
+        {
+          "id": 62,
+          "text": "Exploration complete. Loot has been maximised."
+        },
+        {
+          "id": 63,
+          "text": "Psst, you!\nYou’re new, right?"
+        },
+        {
+          "id": 64,
+          "text": "Have you talked to Garo? \nYou work with him? Good!"
+        },
+        {
+          "id": 65,
+          "text": "I'm Peppy!"
+        },
+        {
+          "id": 66,
+          "text": "I can see you need help.\nHere, take this!"
+        },
+        {
+          "id": 67,
+          "text": "No, I don’t want your Blood.\nYou shouldn’t give it away.\nBlood is more than power..."
+        },
+        {
+          "id": 68,
+          "text": "Take care!"
+        },
+        {
+          "id": 69,
+          "text": "I can see you're doing well.\nMay I spice things up?"
+        },
+        {
+          "id": 70,
+          "text": "Here's the deal:\nreach a Realm fast enough,\nand I'll be there to surprise you!"
+        },
+        {
+          "id": 71,
+          "text": "What do I win?\nGreed's contempt.\nWhich is fine to me."
+        },
+        {
+          "id": 72,
+          "text": "Here's your first congratulation gift!\nKeep going!"
+        },
+        {
+          "id": 73,
+          "text": "Need a hand? Take this!"
+        },
+        {
+          "id": 74,
+          "text": "Oh, I found this for you..."
+        },
+        {
+          "id": 75,
+          "text": "Psst, that’s for you."
+        },
+        {
+          "id": 76,
+          "text": "Take this, my friend!"
+        },
+        {
+          "id": 77,
+          "text": "This will help you..."
+        },
+        {
+          "id": 78,
+          "text": "Woo! Way to go!\nYou're beating the clock!"
+        },
+        {
+          "id": 79,
+          "text": "Faster than a hedgehog.\nHere's for you!"
+        },
+        {
+          "id": 80,
+          "text": "Right on time, I was about to go.\nLucky for you, I still have a gift."
+        },
+        {
+          "id": 81,
+          "text": "A deal is a deal.\nHere's a gift for you!"
+        },
+        {
+          "id": 82,
+          "text": "Say hi to Garo for me."
+        },
+        {
+          "id": 83,
+          "text": "Take care, out there."
+        },
+        {
+          "id": 84,
+          "text": "Remember, Blood is power..."
+        },
+        {
+          "id": 85,
+          "text": "I shouldn’t stay here..."
+        },
+        {
+          "id": 86,
+          "text": "Have you seen Greed, lately?"
+        },
+        {
+          "id": 87,
+          "text": "How is the good Peppy doing?\nYes, yes, we talk sometimes..."
+        },
+        {
+          "id": 88,
+          "text": "Unlike me, he can travel,\nkeep an eye on someone, for me...\n*cough*"
+        },
+        {
+          "id": 89,
+          "text": "So, you talked to Peppy. How lucky of you. \nNext time you see him, let him know that I want to talk to him, too.\nHehehe..."
+        },
+        {
+          "id": 90,
+          "text": "Detecting presence of Earth-based technology. Suggesting investigation to retrieve information."
+        },
+        {
+          "id": 91,
+          "text": "Not found"
+        },
+        {
+          "id": 92,
+          "text": "Log #01"
+        },
+        {
+          "id": 93,
+          "text": "Log #02"
+        },
+        {
+          "id": 94,
+          "text": "Log #03"
+        },
+        {
+          "id": 95,
+          "text": "Log #04"
+        },
+        {
+          "id": 96,
+          "text": "Log #05"
+        },
+        {
+          "id": 97,
+          "text": "Log #06"
+        },
+        {
+          "id": 98,
+          "text": "Log #07"
+        },
+        {
+          "id": 99,
+          "text": "Log #08"
+        },
+        {
+          "id": 100,
+          "text": "Log #09"
+        },
+        {
+          "id": 101,
+          "text": "Log #10"
+        },
+        {
+          "id": 102,
+          "text": "Log #11"
+        },
+        {
+          "id": 103,
+          "text": "Log #12"
+        },
+        {
+          "id": 104,
+          "text": "Log #13"
+        },
+        {
+          "id": 105,
+          "text": "Log #14"
+        },
+        {
+          "id": 106,
+          "text": "Log #15"
+        },
+        {
+          "id": 107,
+          "text": "Strange Disk 1"
+        },
+        {
+          "id": 108,
+          "text": "Strange Disk 2"
+        },
+        {
+          "id": 109,
+          "text": "Strange Disk 3"
+        },
+        {
+          "id": 110,
+          "text": "Strange Disk 4"
+        },
+        {
+          "id": 111,
+          "text": "Strange Disk 5"
+        },
+        {
+          "id": 112,
+          "text": "Mission Report 1"
+        },
+        {
+          "id": 113,
+          "text": "Mission Report 2"
+        },
+        {
+          "id": 114,
+          "text": "Mission Report 3"
+        },
+        {
+          "id": 115,
+          "text": "Mission Report 4"
+        },
+        {
+          "id": 116,
+          "text": "Mission Report 5"
+        },
+        {
+          "id": 117,
+          "text": "Corrupted disk"
+        },
+        {
+          "id": 118,
+          "text": "Ancient disk"
+        },
+        {
+          "id": 119,
+          "text": "Old disk"
+        },
+        {
+          "id": 120,
+          "text": "Scholar’s disk"
+        },
+        {
+          "id": 121,
+          "text": "Enlightened disk"
+        },
+        {
+          "id": 122,
+          "text": "Log acquired. Strange Disk 1. Replaying now..."
+        },
+        {
+          "id": 123,
+          "text": "Log acquired. Strange Disk 2. Replaying now..."
+        },
+        {
+          "id": 124,
+          "text": "Log acquired. Strange Disk 3. Replaying now..."
+        },
+        {
+          "id": 125,
+          "text": "Log acquired. Strange Disk 4. Replaying now..."
+        },
+        {
+          "id": 126,
+          "text": "Log acquired. Strange Disk 5. Replaying now..."
+        },
+        {
+          "id": 127,
+          "text": "Log acquired. Mission Report 1. Replaying now..."
+        },
+        {
+          "id": 128,
+          "text": "Log acquired. Mission Report 2. Replaying now..."
+        },
+        {
+          "id": 129,
+          "text": "Log acquired. Mission Report 3. Replaying now..."
+        },
+        {
+          "id": 130,
+          "text": "Log acquired. Mission Report 4. Replaying now..."
+        },
+        {
+          "id": 131,
+          "text": "Log acquired. Mission Report 5. Replaying now..."
+        },
+        {
+          "id": 132,
+          "text": "Log acquired. Corrupted disk. Replaying now..."
+        },
+        {
+          "id": 133,
+          "text": "Log acquired. Ancient disk. Replaying now..."
+        },
+        {
+          "id": 134,
+          "text": "Log acquired. Old disk. Replaying now..."
+        },
+        {
+          "id": 135,
+          "text": "Log acquired. Scholar’s disk. Replaying now..."
+        },
+        {
+          "id": 136,
+          "text": "Log acquired. Enlightened disk. Replaying now..."
+        },
+        {
+          "id": 137,
+          "text": "End of log. Archiving file into NEXUS."
+        },
+        {
+          "id": 138,
+          "text": "We entered the Tower to uncover its secrets and bring back the knowledge to our people."
+        },
+        {
+          "id": 139,
+          "text": "The time has passed. We found nothing."
+        },
+        {
+          "id": 140,
+          "text": "How can we ever go back to our families, with these empty books and no secret to share?"
+        },
+        {
+          "id": 141,
+          "text": "We collectively decided to continue."
+        },
+        {
+          "id": 142,
+          "text": "We found something!\nWe can’t explain it yet..."
+        },
+        {
+          "id": 143,
+          "text": "The more we look for secrets, the more we search,\nthe more we must search, and think and search, and think..."
+        },
+        {
+          "id": 144,
+          "text": "And now we know.\nThat’s what we do."
+        },
+        {
+          "id": 145,
+          "text": "That’s how we do it.\nBy doing what we do."
+        },
+        {
+          "id": 146,
+          "text": "Garo left us. \nHe will stay by the strange tree to help the other ones."
+        },
+        {
+          "id": 147,
+          "text": "We gave him the only food we had left. Cucumbers. A crate full of cucumbers."
+        },
+        {
+          "id": 148,
+          "text": "There is nothing here.\nNo truth to find.\nNo mercy to implore."
+        },
+        {
+          "id": 149,
+          "text": "How can we warn them\nto not send any more teams?"
+        },
+        {
+          "id": 150,
+          "text": "We met other people."
+        },
+        {
+          "id": 151,
+          "text": "They are trapped here. \nAs we are."
+        },
+        {
+          "id": 152,
+          "text": "We should stop searching."
+        },
+        {
+          "id": 153,
+          "text": "As we continue to think,\nwe can feel it growing stronger."
+        },
+        {
+          "id": 154,
+          "text": "The more we seek, \nthe more powerful it gets."
+        },
+        {
+          "id": 155,
+          "text": "We must secure a way out. \nThe Colonel was wrong:\nthe mirror is one-way only."
+        },
+        {
+          "id": 156,
+          "text": "To hell with him.\nHe can’t even read our reports."
+        },
+        {
+          "id": 157,
+          "text": "We’ve been in here for so long,\nnews from the outer world sound like tales to us."
+        },
+        {
+          "id": 158,
+          "text": "No more cities, no more states.\nChildren with white hair, trained to fight the Monolith.\nWhat the heck happened out there?"
+        },
+        {
+          "id": 159,
+          "text": "We are forced into that Ordeal shit, again and again.\nWe are not even allowed to die.\nThe others are freaking out."
+        },
+        {
+          "id": 160,
+          "text": "We met newcomers.\nThey call this place the ScourgeBringer."
+        },
+        {
+          "id": 161,
+          "text": "They believe it is here to judge us.\nWhat happened to the history books?"
+        },
+        {
+          "id": 162,
+          "text": "Is this thing still working? I’ve never seen one this old.\nOne, two, one, two."
+        },
+        {
+          "id": 163,
+          "text": "We are team bravo-2547\non a mission to reach the heart of the Monolith."
+        },
+        {
+          "id": 164,
+          "text": "We have been compromised.\nI repeat we have been... Haaaaa! Shit!"
+        },
+        {
+          "id": 165,
+          "text": "... Hear us... Found... Here... We’re inside... We think we reached... Is a cycle... Sacrifice..."
+        },
+        {
+          "id": 166,
+          "text": "I am so tired. \nI’ve never been so powerful,\nyet my soul wants to die."
+        },
+        {
+          "id": 167,
+          "text": "I like the Chiming Tree so much.\nIts beautiful music...\nIt soothes my soul."
+        },
+        {
+          "id": 168,
+          "text": "That’s the problem with this place: the resurrection tree heals all the injuries caused by the Monolith, but not the ones you had when you entered the place."
+        },
+        {
+          "id": 169,
+          "text": "I guess I’ll drag this weak knee for eternity."
+        },
+        {
+          "id": 170,
+          "text": "Today, I found a strange symbol.\nIs it a language?\nI’m pretty sure it means nothing."
+        },
+        {
+          "id": 171,
+          "text": "Imminent death is a troubling experience... *cough*"
+        },
+        {
+          "id": 172,
+          "text": "I never figured it out, *cough* how the Chiming Tree brings us back."
+        },
+        {
+          "id": 173,
+          "text": "Well, it serves the Monolith.\nIt keeps us alive so we can endure this, forever."
+        },
+        {
+          "id": 174,
+          "text": "Ah! *cough* \nThat's a NEXUS computer! An ancient machine... \nI once owned one."
+        },
+        {
+          "id": 175,
+          "text": "*mumbling* I must seek... The knowledge? Well."
+        },
+        {
+          "id": 176,
+          "text": "Hand me the computer, so I can install it here.\nWe’ll be able to gather more information about this place. *cough*"
+        },
+        {
+          "id": 177,
+          "text": "Please come back, I'll have the computer prepared."
+        },
+        {
+          "id": 178,
+          "text": "You're back! *cough*"
+        },
+        {
+          "id": 179,
+          "text": "See, the computer is working!\nReady to read logs!\nGo ahead! Give it a try! *cough*"
+        },
+        {
+          "id": 180,
+          "text": "Go ahead, give the computer a try! *cough*"
+        },
+        {
+          "id": 181,
+          "text": "The BodyBoulder... *cough* \nIt is terrifying, but stay calm..."
+        },
+        {
+          "id": 182,
+          "text": "You want to avoid its bullet shower. \nYou can also Smash through it! \n*cough*"
+        },
+        {
+          "id": 183,
+          "text": "So, you encountered CandleMask. \nIt has a blind spot, yes!"
+        },
+        {
+          "id": 184,
+          "text": "Hmm... I can’t remember where. \nYou’ll have to find it... Or jump over its lasers!\n*cough*"
+        },
+        {
+          "id": 185,
+          "text": "That stench! *cough* \nYou smell like Bileranha."
+        },
+        {
+          "id": 186,
+          "text": "Don't let Splat-flies proliferate. \nAnd above all things, don't get close to its mouth. Erk..."
+        },
+        {
+          "id": 187,
+          "text": "Spider webs? \nLet me guess... *cough*\nYou stumbled upon the NightWeaver! *cough*"
+        },
+        {
+          "id": 188,
+          "text": "She is no match to a good swing at her bullets."
+        },
+        {
+          "id": 189,
+          "text": "It's incredible! *cough*\nYou went farther into the Ordeal than all of us..."
+        },
+        {
+          "id": 190,
+          "text": "I can't fathom what you may have seen.\nI'm sorry... I... Can't help you anymore.\nYou are on your own, now."
+        },
+        {
+          "id": 191,
+          "text": "Good luck, Kyhra."
+        },
+        {
+          "id": 192,
+          "text": "The Ordeal wants you to fight.\nEarn what you seek. \nStruggle.\nKill."
+        },
+        {
+          "id": 193,
+          "text": "Claim it"
+        },
+        {
+          "id": 194,
+          "text": "Walk away"
+        },
+        {
+          "id": 195,
+          "text": "You conquered the Ordeal. \nYou will now face the Judgment.\n\nHumankind creates chaos.\nChaos attracts the Judgment.\nThe Judgment eats chaos.\n\nHumankind will disappear.\n\nWill you accept the Judgment?"
+        },
+        {
+          "id": 196,
+          "text": "I accept it..."
+        },
+        {
+          "id": 197,
+          "text": "Never!"
+        },
+        {
+          "id": 198,
+          "text": "So, Greed is gone.\n*cough*"
+        },
+        {
+          "id": 199,
+          "text": "So long, faithful enemy..."
+        },
+        {
+          "id": 200,
+          "text": "Is it true?\nIs Greed... dead?"
+        },
+        {
+          "id": 201,
+          "text": "After all this time...\nWhat a relief.\nThank you."
+        },
+        {
+          "id": 202,
+          "text": "What have you done?\nXip’os is lost!\nSad and lost!"
+        },
+        {
+          "id": 203,
+          "text": "You destroyed its dreams..."
+        },
+        {
+          "id": 204,
+          "text": "You must buy weapons.\nTo soothe the soul.\nXip’os will not hate you."
+        },
+        {
+          "id": 205,
+          "text": "Will we?"
+        },
+        {
+          "id": 206,
+          "text": "That was messy. \nExtremely messy."
+        },
+        {
+          "id": 207,
+          "text": "But I’ve nothing against you killing the competition.\nWhat? A... Discount?\nAhahah!"
+        },
+        {
+          "id": 208,
+          "text": "Kyhra!\nWha- what have you done?\n*cough*"
+        },
+        {
+          "id": 209,
+          "text": "*cough* *cough*\nYou are... Different...\nSo close to the Monolith!"
+        },
+        {
+          "id": 210,
+          "text": "Oh! What have you done!\nSorry... I... The Tree!\nSeek the truth, child."
+        },
+        {
+          "id": 211,
+          "text": "Go... Go!"
+        },
+        {
+          "id": 212,
+          "text": "There you are, little rebel!\nYou never give up."
+        },
+        {
+          "id": 213,
+          "text": "Can you feel it, Kyhra?\nHow this place changed you."
+        },
+        {
+          "id": 214,
+          "text": "If you would let me guide you...\nI said too much... Hehehe!"
+        },
+        {
+          "id": 215,
+          "text": "Good luck, dear."
+        },
+        {
+          "id": 216,
+          "text": "Are you cold?\n*cough*"
+        },
+        {
+          "id": 217,
+          "text": "That must be...\nYes! The quiet place!\nToo composed to live..."
+        },
+        {
+          "id": 218,
+          "text": "Even if we are different...\nBrains... Chemicals...\nWe’re all the same *cough*"
+        },
+        {
+          "id": 219,
+          "text": "Normal does not exist!"
+        },
+        {
+          "id": 220,
+          "text": "I can feel your hunger...\nWell, *cough*, not as hungry as Greed!"
+        },
+        {
+          "id": 221,
+          "text": "This place fed on itself.\nI swear!"
+        },
+        {
+          "id": 222,
+          "text": "You know this place...right?\nI see... I see..."
+        },
+        {
+          "id": 223,
+          "text": "I have never been that far.\n*cough* *cough*"
+        },
+        {
+          "id": 224,
+          "text": "*cough*\nBeware, Kyhra!"
+        },
+        {
+          "id": 225,
+          "text": "This place... Is special...\nEven I can feel it..."
+        },
+        {
+          "id": 226,
+          "text": "Have you seen Greed?\nDoes he know, about me?"
+        },
+        {
+          "id": 227,
+          "text": "Oh, dear..."
+        },
+        {
+          "id": 228,
+          "text": "Hello there!\nNeed a new weapon?\nThis is Xip’os."
+        },
+        {
+          "id": 229,
+          "text": "It follows Master Greed’s teachings.\nTwice as clever as you are..."
+        },
+        {
+          "id": 230,
+          "text": "It cracked the code!\nMore firepower,\nMore BOOM!"
+        },
+        {
+          "id": 231,
+          "text": "Get a weapon, survive longer!"
+        },
+        {
+          "id": 232,
+          "text": "And say \"hi\" to master Greed!"
+        },
+        {
+          "id": 233,
+          "text": "Xip’os welcomes you."
+        },
+        {
+          "id": 234,
+          "text": "Have a look!"
+        },
+        {
+          "id": 235,
+          "text": "The best weapons of... er... here."
+        },
+        {
+          "id": 236,
+          "text": "What can Xip’os do for you?"
+        },
+        {
+          "id": 237,
+          "text": "Look at these novelties!"
+        },
+        {
+          "id": 238,
+          "text": "Weapons, ammo, snacks!"
+        },
+        {
+          "id": 239,
+          "text": "You. Are. Doomed.\nCheap equipment... \nPoor quality weapons..."
+        },
+        {
+          "id": 240,
+          "text": "*sigh*\nGreed and Xip’os...\nThey are OK-ish."
+        },
+        {
+          "id": 241,
+          "text": "But to survive here,\nyou need the finest items."
+        },
+        {
+          "id": 242,
+          "text": "And I don’t take your scrappy droplets, no, no."
+        },
+        {
+          "id": 243,
+          "text": "I need your lifespan. \nNot everyone here can kill things to survive."
+        },
+        {
+          "id": 244,
+          "text": "Oh, and I am Lefanu."
+        },
+        {
+          "id": 245,
+          "text": "I know I’m expensive, but everything here is worth it."
+        },
+        {
+          "id": 246,
+          "text": "I sell only the best quality goods."
+        },
+        {
+          "id": 247,
+          "text": "Take it, or leave it. I don’t have all day."
+        },
+        {
+          "id": 248,
+          "text": "This is long-term thinking, you know..."
+        },
+        {
+          "id": 249,
+          "text": "Yes, some people can’t afford my merchandise."
+        },
+        {
+          "id": 250,
+          "text": "If you touch, you pay!"
+        },
+        {
+          "id": 251,
+          "text": "Master Greed is gone.\nBut his store will survive him!\nHave a look..."
+        },
+        {
+          "id": 252,
+          "text": "Continue"
+        },
+        {
+          "id": 253,
+          "text": "I don't understand"
+        },
+        {
+          "id": 254,
+          "text": "Here lies our secret.\n\nWe searched for the truth across the universe.\n\nWhen we found it, it was too big for us."
+        },
+        {
+          "id": 255,
+          "text": "Here lies our city.\n\nSilent and still.\n\nThe power of our minds attracted its fall."
+        },
+        {
+          "id": 256,
+          "text": "Normal is not real.\n\nWe enhanced the spirit.\n\nWe thought so hard.\n\nLike a light in the cosmos."
+        },
+        {
+          "id": 257,
+          "text": "We craved...\n\n... We fed...\n\n... We devoured.\n\nUntil it came.\n\nA hunger without an end."
+        },
+        {
+          "id": 258,
+          "text": "There is no Judgment. \n\nIt’s a name, a trick, a lie. \n\nCommunication. \n\nSomething invented.\n\nTo make the idea of our destruction more tolerable."
+        },
+        {
+          "id": 259,
+          "text": "Hmmm... So you’ve found it...\nA stele is a sacred object.\nIt holds the... *cough*"
+        },
+        {
+          "id": 260,
+          "text": "... Truth!"
+        },
+        {
+          "id": 261,
+          "text": "Another stele... *cough*\nThis must be important.\nSearch for them! *cough*"
+        },
+        {
+          "id": 262,
+          "text": "You are unveiling the truth...\n*cough*\nKeep looking for the steles."
+        },
+        {
+          "id": 263,
+          "text": "Yes! *cough*\n*cough* *cough*"
+        },
+        {
+          "id": 264,
+          "text": "I got over-excited.\nThat’s the effect of a... mystery... on me..."
+        },
+        {
+          "id": 265,
+          "text": "So, Kyhra...\nWhat have you discovered?"
+        },
+        {
+          "id": 266,
+          "text": "Does it... Does it...\n*cough*\nMakes... Sense?"
+        },
+        {
+          "id": 267,
+          "text": "Don’t tell me... Please!"
+        },
+        {
+          "id": 268,
+          "text": "There you are, Kyhra."
+        },
+        {
+          "id": 269,
+          "text": "All grown up and strong!\nThanks to my help, I dare say."
+        },
+        {
+          "id": 270,
+          "text": "However, child, I fear you’ve reached your limit."
+        },
+        {
+          "id": 271,
+          "text": "I fed on Blood for eons, following the Monolith’s will. \nAfter all, we are both predators."
+        },
+        {
+          "id": 272,
+          "text": "But I beat it. And it changed me. Now even the Monolith can’t stop me."
+        },
+        {
+          "id": 273,
+          "text": "Will you fight me, warrior girl?"
+        },
+        {
+          "id": 274,
+          "text": "Back for more?\nFight me, warrior girl!"
+        },
+        {
+          "id": 275,
+          "text": "The will... of the Monolith...\n... brought me... back!"
+        },
+        {
+          "id": 276,
+          "text": "The Wheel of Chaos... shall spin!"
+        },
+        {
+          "id": 277,
+          "text": "Gwwaarrggg!"
+        },
+        {
+          "id": 278,
+          "text": "The Judgement has been accepted..."
+        },
+        {
+          "id": 279,
+          "text": "Earth will disappear, eaten by the Monolith. Other worlds will attract its Judgement and will be destroyed."
+        },
+        {
+          "id": 280,
+          "text": "Kyhra disappeared. A new entity called \"The Pilot\" is born."
+        },
+        {
+          "id": 281,
+          "text": "The Pilot led the starving Monolith to new worlds, sparing Earth."
+        },
+        {
+          "id": 282,
+          "text": "In a final rampage, the Monolith consumed what was left of Earth."
+        },
+        {
+          "id": 283,
+          "text": "Then, it died, ending the cycle.\n\nThe universe went quiet again."
+        },
+        {
+          "id": 284,
+          "text": "You accepted the Judgment.\nThe Chaos will disappear."
+        },
+        {
+          "id": 285,
+          "text": "You refused the Judgment.\nYou will start again. \n\nUntil you understand."
+        },
+        {
+          "id": 286,
+          "text": "The Judgment has been conquered.\nThe Pilot is defeated. \nI am dying.\n\nIf I shall die, I will eat your world first.\n\nWill you save it?"
+        },
+        {
+          "id": 287,
+          "text": "Become my new Pilot.\nYou will keep your power.\nYou will guide me to a new world to feed on.\nYour world will be saved.\n\nGive up your power. \nI will eat you and your chaos.\nI will eat your world.\nWhen everything is eaten, I will disappear. \n\nWhat is your choice?"
+        },
+        {
+          "id": 288,
+          "text": "Become the Pilot"
+        },
+        {
+          "id": 289,
+          "text": "Give up the power"
+        },
+        {
+          "id": 290,
+          "text": "Come, new Pilot.\nMake one with me.\nExperience power.\nExperience hunger."
+        },
+        {
+          "id": 291,
+          "text": "The Judgement comes to an end.\nThe cycle is broken.\nBut first, I will eat the Chaos of your people."
+        },
+        {
+          "id": 292,
+          "text": "The Source demands your power.\n\nWill you abandon all of it to the Wheel of Chaos?"
+        },
+        {
+          "id": 293,
+          "text": "Throw all your Judge Blood in"
+        },
+        {
+          "id": 294,
+          "text": "Keep your Judge Blood"
+        },
+        {
+          "id": 295,
+          "text": "The Source is pleased.\n\nBut more power is required"
+        },
+        {
+          "id": 296,
+          "text": "Something sinister will come back..."
+        },
+        {
+          "id": 297,
+          "text": "If you're having difficulties, know that a good Smash on incoming projectiles will break them out!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Welcome"
+        },
+        {
+          "id": 1,
+          "text": "Switch profile"
+        },
+        {
+          "id": 2,
+          "text": "An Xbox Live account is required for saving progress."
+        },
+        {
+          "id": 3,
+          "text": "Sign in"
+        },
+        {
+          "id": 4,
+          "text": "Continue without saving"
+        },
+        {
+          "id": 5,
+          "text": "You've been signed-out from Xbox Live."
+        },
+        {
+          "id": 6,
+          "text": "Return to title"
+        },
+        {
+          "id": 7,
+          "text": "You did it!\n\nYou finished the demo.\nIf you liked the game, please consider purchasing it! <3\n\nFeel free to keep playing!"
+        },
+        {
+          "id": 8,
+          "text": "You did it!\n\nYou finished the current Early Access content.\nThe next update will bring the endings + post-game secret content + hard mode!\n\nYou can check our roadmap on the forums or on Discord."
+        },
+        {
+          "id": 9,
+          "text": "Press any button"
+        },
+        {
+          "id": 10,
+          "text": "- Game Preview -\n\nScourgeBringer is not yet complete and still in active development.\n\nExpect bugs and missing levels...\n\n...and of course regular content updates!"
+        },
+        {
+          "id": 11,
+          "text": "- Early Access -\n\nScourgeBringer is not yet complete and still in active development.\n\nExpect bugs and missing levels...\n\n...and of course regular content updates!"
+        },
+        {
+          "id": 12,
+          "text": "Please wait..."
+        },
+        {
+          "id": 13,
+          "text": "Your profile has been signed-out or your controller has been disconnected.\nPlease sign-in again."
+        },
+        {
+          "id": 14,
+          "text": "Progress will be lost if you return to the title screen."
+        },
+        {
+          "id": 15,
+          "text": "ScourgeBringer has changed a lot since you last played.\n\nWe would like to suggest that you start a new save to fully appreciate the changes.\n\nYour old save will be backuped."
+        },
+        {
+          "id": 16,
+          "text": "Start a new save"
+        },
+        {
+          "id": 17,
+          "text": "Keep my save"
+        },
+        {
+          "id": 18,
+          "text": "- ScourgeBringer is a challenging game -\n\nBut fear not, the game uses an adaptive difficulty system which scales with your skill to smooth out your experience.\n\nIf you're looking for the raw deal, you can disable the adaptive difficulty in the accessibility settings at any given time."
+        },
+        {
+          "id": 19,
+          "text": "- New adaptive difficulty system -\n\nScourgeBringer now uses an adaptive difficulty system which scales with your skill to smooth out your experience. It is enabled by default.\n\nIf you're looking for the raw deal, you can disable the adaptive difficulty in the accessibility settings at any given time."
+        },
+        {
+          "id": 20,
+          "text": "Let's do this"
+        },
+        {
+          "id": 21,
+          "text": "First blood"
+        },
+        {
+          "id": 22,
+          "text": "Clear your first fight"
+        },
+        {
+          "id": 23,
+          "text": "The Gift of Blood"
+        },
+        {
+          "id": 24,
+          "text": "Pick your first Gift of Blood"
+        },
+        {
+          "id": 25,
+          "text": "Explorer"
+        },
+        {
+          "id": 26,
+          "text": "Fully explore a Realm"
+        },
+        {
+          "id": 27,
+          "text": "Acorn"
+        },
+        {
+          "id": 28,
+          "text": "Fully unlock a branch of the skill tree"
+        },
+        {
+          "id": 29,
+          "text": "Oakling"
+        },
+        {
+          "id": 30,
+          "text": "Fully unlock two branches of the skill tree"
+        },
+        {
+          "id": 31,
+          "text": "Young oak"
+        },
+        {
+          "id": 32,
+          "text": "Fully unlock three branches of the skill tree"
+        },
+        {
+          "id": 33,
+          "text": "Strong oak"
+        },
+        {
+          "id": 34,
+          "text": "Fully unlock four branches of the skill tree"
+        },
+        {
+          "id": 35,
+          "text": "Cucumber-free"
+        },
+        {
+          "id": 36,
+          "text": "Make the world cucumber-free"
+        },
+        {
+          "id": 37,
+          "text": "Sold-out"
+        },
+        {
+          "id": 38,
+          "text": "Get all items from Greed"
+        },
+        {
+          "id": 39,
+          "text": "The Entangled Ingress"
+        },
+        {
+          "id": 40,
+          "text": "Beat a Judge of The Entangled Ingress"
+        },
+        {
+          "id": 41,
+          "text": "The Still Bastion"
+        },
+        {
+          "id": 42,
+          "text": "Beat a Judge of The Still Bastion"
+        },
+        {
+          "id": 43,
+          "text": "The Wasted Pit"
+        },
+        {
+          "id": 44,
+          "text": "Beat a Judge of The Wasted Pit"
+        },
+        {
+          "id": 45,
+          "text": "Capped"
+        },
+        {
+          "id": 46,
+          "text": "Max out your HP to 20"
+        },
+        {
+          "id": 47,
+          "text": "Bullseye"
+        },
+        {
+          "id": 48,
+          "text": "Beat an enemy by throwing back a bullet at it with the Smash"
+        },
+        {
+          "id": 49,
+          "text": "Strike!"
+        },
+        {
+          "id": 50,
+          "text": "Stun an enemy by throwing another enemy on it with the Smash"
+        },
+        {
+          "id": 51,
+          "text": "Floor is lava"
+        },
+        {
+          "id": 52,
+          "text": "Clear a room with at least 3 enemies in it without touching the ground"
+        },
+        {
+          "id": 53,
+          "text": "Showtime!"
+        },
+        {
+          "id": 54,
+          "text": "Build a x2 combo"
+        },
+        {
+          "id": 55,
+          "text": "Ultra combo"
+        },
+        {
+          "id": 56,
+          "text": "Build a x3 combo with the Ultra Combo Altar"
+        },
+        {
+          "id": 57,
+          "text": "The way of the warrior"
+        },
+        {
+          "id": 58,
+          "text": "Complete a Realm without getting hit"
+        },
+        {
+          "id": 59,
+          "text": "The way of the kunoichi"
+        },
+        {
+          "id": 60,
+          "text": "Beat a Judge without getting hit"
+        },
+        {
+          "id": 61,
+          "text": "The Living Walls"
+        },
+        {
+          "id": 62,
+          "text": "Beat the Judge of The Living Walls"
+        },
+        {
+          "id": 63,
+          "text": "Majestic oak"
+        },
+        {
+          "id": 64,
+          "text": "Fully unlock five branches of the skill tree"
+        },
+        {
+          "id": 65,
+          "text": "Bootloader"
+        },
+        {
+          "id": 66,
+          "text": "Find the NEXUS computer"
+        },
+        {
+          "id": 67,
+          "text": "A quest for knowledge"
+        },
+        {
+          "id": 68,
+          "text": "Find all logs of Garo's expedition"
+        },
+        {
+          "id": 69,
+          "text": "The colonel was wrong"
+        },
+        {
+          "id": 70,
+          "text": "Find all logs of military missions"
+        },
+        {
+          "id": 71,
+          "text": "Path of the enlightenment"
+        },
+        {
+          "id": 72,
+          "text": "Find all logs of the lost ones"
+        },
+        {
+          "id": 73,
+          "text": "The Old World"
+        },
+        {
+          "id": 74,
+          "text": "Beat the Judge of The Old World"
+        },
+        {
+          "id": 75,
+          "text": "New challenger"
+        },
+        {
+          "id": 76,
+          "text": "Successfully finish your first challenge room"
+        },
+        {
+          "id": 77,
+          "text": "Centenary Oak"
+        },
+        {
+          "id": 78,
+          "text": "Fully unlock six branches of the skill tree"
+        },
+        {
+          "id": 79,
+          "text": "Treasure hunter"
+        },
+        {
+          "id": 80,
+          "text": "Find a secret room"
+        },
+        {
+          "id": 81,
+          "text": "Master explorer"
+        },
+        {
+          "id": 82,
+          "text": "Beat the Ordeal with all rooms of every Realm explored"
+        },
+        {
+          "id": 83,
+          "text": "The Chiming Tree"
+        },
+        {
+          "id": 84,
+          "text": "Fully unlock all branches of the skill tree"
+        },
+        {
+          "id": 85,
+          "text": "The Beyond"
+        },
+        {
+          "id": 86,
+          "text": "Beat the Judge of The Beyond"
+        },
+        {
+          "id": 87,
+          "text": "The Seeker of Power"
+        },
+        {
+          "id": 88,
+          "text": "Beat the one who is consumed by Chaos"
+        },
+        {
+          "id": 89,
+          "text": "The strength of the oak"
+        },
+        {
+          "id": 90,
+          "text": "Beat the Ordeal without any health bonus (nor item, nor blessing)"
+        },
+        {
+          "id": 91,
+          "text": "Refusing the gift"
+        },
+        {
+          "id": 92,
+          "text": "Beat the Ordeal without picking any Blessing"
+        },
+        {
+          "id": 93,
+          "text": "The Judgment"
+        },
+        {
+          "id": 94,
+          "text": "Accept Kriterion's Judgment"
+        },
+        {
+          "id": 95,
+          "text": "The new Vessel"
+        },
+        {
+          "id": 96,
+          "text": "Become the new Pilot"
+        },
+        {
+          "id": 97,
+          "text": "The end of the cycle"
+        },
+        {
+          "id": 98,
+          "text": "Break the cycle of Chaos"
+        },
+        {
+          "id": 99,
+          "text": "The Truth"
+        },
+        {
+          "id": 100,
+          "text": "Read all the steles"
+        },
+        {
+          "id": 101,
+          "text": "Embracing Chaos"
+        },
+        {
+          "id": 102,
+          "text": "Beat the Ordeal with a score of at least 3 Chaos"
+        },
+        {
+          "id": 103,
+          "text": "Being Chaos"
+        },
+        {
+          "id": 104,
+          "text": "Beat the Ordeal with a score of at least 5 Chaos"
+        },
+        {
+          "id": 105,
+          "text": "In main menu"
+        },
+        {
+          "id": 106,
+          "text": "Resting by The Chiming Tree"
+        },
+        {
+          "id": 107,
+          "text": "Exploring The Entangled Ingress"
+        },
+        {
+          "id": 108,
+          "text": "Exploring The Still Bastion"
+        },
+        {
+          "id": 109,
+          "text": "Exploring The Wasted Pit"
+        },
+        {
+          "id": 110,
+          "text": "Exploring The Living Walls"
+        },
+        {
+          "id": 111,
+          "text": "Exploring The Old World"
+        },
+        {
+          "id": 112,
+          "text": "Exploring The Beyond"
+        },
+        {
+          "id": 113,
+          "text": "Starting The Ordeal"
+        },
+        {
+          "id": 114,
+          "text": "All trophies obtained"
+        },
+        {
+          "id": 115,
+          "text": "You obtained all trophies"
+        },
+        {
+          "id": 116,
+          "text": "ScourgeBringer"
+        },
+        {
+          "id": 117,
+          "text": "Trophies"
+        },
+        {
+          "id": 118,
+          "text": "An error occurred while saving or loading your save data"
+        },
+        {
+          "id": 119,
+          "text": "There is not enough free space on your storage to save data"
+        },
+        {
+          "id": 120,
+          "text": "The game requires you to free:"
+        },
+        {
+          "id": 121,
+          "text": "No progress will be saved otherwise"
+        },
+        {
+          "id": 122,
+          "text": "Your save data is corrupt and can't be loaded"
+        },
+        {
+          "id": 123,
+          "text": "Your save data is corrupt and can't be saved"
+        },
+        {
+          "id": 124,
+          "text": "Retry failed"
+        },
+        {
+          "id": 125,
+          "text": "Try to restore a backup"
+        },
+        {
+          "id": 126,
+          "text": "No backup is available"
+        },
+        {
+          "id": 127,
+          "text": "Proceed with new save data and delete corrupt data"
+        },
+        {
+          "id": 128,
+          "text": "Retry to save"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Join our Discord"
+        },
+        {
+          "id": 1,
+          "text": "Subscribe to our newsletter"
+        },
+        {
+          "id": 2,
+          "text": "Join our QQ group: 1044781882"
+        },
+        {
+          "id": 3,
+          "text": "DEMO"
+        },
+        {
+          "id": 4,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 5,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 6,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 7,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 8,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 9,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 10,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 11,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 12,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 13,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 14,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 15,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 16,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 17,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 18,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 19,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 20,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 21,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 22,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 23,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 24,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 25,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 26,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 27,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 28,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 29,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 30,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 31,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 32,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 33,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 34,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 35,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 36,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 37,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 38,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 39,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 40,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 41,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 42,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 43,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 44,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 45,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 46,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 47,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 48,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 49,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 50,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 51,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 52,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 53,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 54,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 55,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 56,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 57,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 58,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 59,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 60,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 61,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 62,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 63,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 64,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 65,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 66,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 67,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 68,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 69,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 70,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 71,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 72,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 73,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 74,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 75,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 76,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 77,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 78,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 79,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 80,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 81,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 82,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 83,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 84,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 85,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 86,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 87,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 88,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 89,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 90,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 91,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 92,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 93,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 94,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 95,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 96,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 97,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 98,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 99,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 100,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 101,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 102,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 103,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 104,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 105,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 106,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 107,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 108,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 109,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 110,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 111,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 112,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 113,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 114,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 115,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 116,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 117,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 118,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 119,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 120,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 121,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 122,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 123,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 124,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 125,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 126,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 127,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 128,
+          "text": "MISSING_STRING"
+        }
+      ]
+    }
+  ]
+}

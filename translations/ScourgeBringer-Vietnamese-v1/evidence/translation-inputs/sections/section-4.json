@@ -1,0 +1,367 @@
+{
+  "section": 4,
+  "source": "EN",
+  "count": 90,
+  "entries": [
+    {
+      "id": 0,
+      "text": "DODGE ROLL"
+    },
+    {
+      "id": 1,
+      "text": "Kyhra is invulnerable during a Dash, but it is no long an attack and has a longer cooldown"
+    },
+    {
+      "id": 2,
+      "text": "FUSION CORE"
+    },
+    {
+      "id": 3,
+      "text": "BLAST.32 reloading energy slowly recharges automatically while there are enemies around"
+    },
+    {
+      "id": 4,
+      "text": "TURBO LOOT"
+    },
+    {
+      "id": 5,
+      "text": "Judges drop more items, with at least one health item"
+    },
+    {
+      "id": 6,
+      "text": "INSTANT GIFT"
+    },
+    {
+      "id": 7,
+      "text": "Instantly get some Judge Blood based on your current progression (10% of the total spent)"
+    },
+    {
+      "id": 8,
+      "text": "STUN-LOCKER"
+    },
+    {
+      "id": 9,
+      "text": "Enemies are stunned for 50% more time (or 25% on bosses) and take 10% more damage while stunned"
+    },
+    {
+      "id": 10,
+      "text": "KEEN EYE"
+    },
+    {
+      "id": 11,
+      "text": "Reveals every shops' position on the map throughout every Realm"
+    },
+    {
+      "id": 12,
+      "text": "ULTRA COMBO"
+    },
+    {
+      "id": 13,
+      "text": "The maximum combo multiplier goes up to x3.0 and it can't go below x1.5 when hit"
+    },
+    {
+      "id": 14,
+      "text": "THREAT DAMPENER"
+    },
+    {
+      "id": 15,
+      "text": "Enemies have 25% less life (10% less on bosses)"
+    },
+    {
+      "id": 16,
+      "text": "MERCIFUL SHOP"
+    },
+    {
+      "id": 17,
+      "text": "5% shop discount per missing HP (capped to 50%)"
+    },
+    {
+      "id": 18,
+      "text": "HOT STUFF"
+    },
+    {
+      "id": 19,
+      "text": "Slows down enemy projectiles to 60% of their speed while standing still on ground"
+    },
+    {
+      "id": 20,
+      "text": "LAY DOWN ARMS"
+    },
+    {
+      "id": 21,
+      "text": "Weapons drop randomly upon finishing a room"
+    },
+    {
+      "id": 22,
+      "text": "FREE HIT"
+    },
+    {
+      "id": 23,
+      "text": "Instantly grants an armor point, and another one each time you arrive in a new Realm"
+    },
+    {
+      "id": 24,
+      "text": "LUCKY CHARM"
+    },
+    {
+      "id": 25,
+      "text": "More likely to drop any kind of items when finishing a room"
+    },
+    {
+      "id": 26,
+      "text": "HARD SKIN"
+    },
+    {
+      "id": 27,
+      "text": "Increases the maximum HP by 33%"
+    },
+    {
+      "id": 28,
+      "text": "DETERMINATION"
+    },
+    {
+      "id": 29,
+      "text": "Gives back all HP, all ammunitions, and recharges the Fury (if unlocked)"
+    },
+    {
+      "id": 30,
+      "text": "NUMBING FIELD"
+    },
+    {
+      "id": 31,
+      "text": "Increases the invulnerability time between two hits"
+    },
+    {
+      "id": 32,
+      "text": "DOUBLE BLEEDING"
+    },
+    {
+      "id": 33,
+      "text": "Doubles your current Blood stock (or gives 500 droplets if your current Blood is below 250)"
+    },
+    {
+      "id": 34,
+      "text": "BEAR SPIRIT"
+    },
+    {
+      "id": 35,
+      "text": "5% more damage per missing HP"
+    },
+    {
+      "id": 36,
+      "text": "FLOOR IS LAVA"
+    },
+    {
+      "id": 37,
+      "text": "For each enemy killed while not touching the ground, Kyhra gets +10% sword damage (wall run is allowed)"
+    },
+    {
+      "id": 38,
+      "text": "TWICE THE RAGE"
+    },
+    {
+      "id": 39,
+      "text": "You can stack an additionnal Fury"
+    },
+    {
+      "id": 40,
+      "text": "QUALITY LOOTER"
+    },
+    {
+      "id": 41,
+      "text": "Random drops have a 33% chance to be of an higher grade, with 16% chance to turn into a perfect grade"
+    },
+    {
+      "id": 42,
+      "text": "EMPOWERMENT"
+    },
+    {
+      "id": 43,
+      "text": "The Fury recharges automatically even when there are no enemies around"
+    },
+    {
+      "id": 44,
+      "text": "BULLET BENDING"
+    },
+    {
+      "id": 45,
+      "text": "Grants 0.5 second of invulnerability after successfully deflecting bullets with the Smash"
+    },
+    {
+      "id": 46,
+      "text": "GENEROUS ALTAR"
+    },
+    {
+      "id": 47,
+      "text": "All subsequent Altars of Blood will yield 4 Blessings"
+    },
+    {
+      "id": 48,
+      "text": "BITING HARDER"
+    },
+    {
+      "id": 49,
+      "text": "When you get hit, all enemies are marked for 2.0 seconds and will take 50% more damage while the mark lasts"
+    },
+    {
+      "id": 50,
+      "text": "HEAVY HITTER"
+    },
+    {
+      "id": 51,
+      "text": "Smashed bullets deal 50% more damage"
+    },
+    {
+      "id": 52,
+      "text": "HIGH CONFIDENCE"
+    },
+    {
+      "id": 53,
+      "text": "BLAST.32 deals 5% more damage per room cleared without getting hit. Resets if hit, and capped to 50%"
+    },
+    {
+      "id": 54,
+      "text": "INSTANT MOD"
+    },
+    {
+      "id": 55,
+      "text": "Adds a random mod to your current weapon (or replaces one if the weapon is maxed out)"
+    },
+    {
+      "id": 56,
+      "text": "BLOOD FAVOR"
+    },
+    {
+      "id": 57,
+      "text": "Deal 5% more damage for every 1000 Blood you hold on to (capped to 50%)"
+    },
+    {
+      "id": 58,
+      "text": "TOP PREDATOR"
+    },
+    {
+      "id": 59,
+      "text": "When on max HP, all damages are increased by 50%"
+    },
+    {
+      "id": 60,
+      "text": "LAST STAND"
+    },
+    {
+      "id": 61,
+      "text": "When you have 1 HP left, all damages are increased by 50%"
+    },
+    {
+      "id": 62,
+      "text": "KEEP ROLLING"
+    },
+    {
+      "id": 63,
+      "text": "Smashing shop items doesn't increase their cost"
+    },
+    {
+      "id": 64,
+      "text": "FASTER DRAGON"
+    },
+    {
+      "id": 65,
+      "text": "Reduces the cooldown of Dragon Punch by 50%"
+    },
+    {
+      "id": 66,
+      "text": "LARGER SMASH"
+    },
+    {
+      "id": 67,
+      "text": "Increases the reach of the Smash"
+    },
+    {
+      "id": 68,
+      "text": "CURSED DRAGON PUNCH"
+    },
+    {
+      "id": 69,
+      "text": "Bullets deflected by Dragon Punch will target enemies, but its cooldown is increased by 50%"
+    },
+    {
+      "id": 70,
+      "text": "CURSED SECOND WIND"
+    },
+    {
+      "id": 71,
+      "text": "Upon reaching 0 HP, you are saved and get back 34% of your max HP, but lose all of your Blessings"
+    },
+    {
+      "id": 72,
+      "text": "CURSED GLASS CANNON"
+    },
+    {
+      "id": 73,
+      "text": "Lose 50% of your max HP, but deal 50% more sword damage"
+    },
+    {
+      "id": 74,
+      "text": "CURSED SMASH"
+    },
+    {
+      "id": 75,
+      "text": "Instead of reflecting bullets, the Smash will refill BLAST.32 reload energy upon hitting bullets"
+    },
+    {
+      "id": 76,
+      "text": "CURSED HIT"
+    },
+    {
+      "id": 77,
+      "text": "Depending on your current luck, you may not lose any HP upon getting hit, but you'll lose 2 HP otherwise"
+    },
+    {
+      "id": 78,
+      "text": "CURSED TRANSMUTATION"
+    },
+    {
+      "id": 79,
+      "text": "Convert all the Judge Blood aquired during this run into normal Blood (1 to 1000)"
+    },
+    {
+      "id": 80,
+      "text": "CURSED VITALITY"
+    },
+    {
+      "id": 81,
+      "text": "Lose 67% of your max HP and health items have no effect anymore, but you gain 1 HP every 1000 Blood collected"
+    },
+    {
+      "id": 82,
+      "text": "CURSED DEAL"
+    },
+    {
+      "id": 83,
+      "text": "Get back 50% of your HP, but your weapon will be replaced with the default revolver with no mods"
+    },
+    {
+      "id": 84,
+      "text": "CURSED WEAPON"
+    },
+    {
+      "id": 85,
+      "text": "Upgrades your weapon into a maxed out weapon of the same type, but you'll lose 50% max HP"
+    },
+    {
+      "id": 86,
+      "text": "CURSED MOD"
+    },
+    {
+      "id": 87,
+      "text": "Weapon mod effects are 50% stronger, but weapon damage are 50% weaker"
+    },
+    {
+      "id": 88,
+      "text": "CURSED AMMO"
+    },
+    {
+      "id": 89,
+      "text": "Each fired bullet also consume 200 Blood, but is 100% more powerful"
+    }
+  ]
+}

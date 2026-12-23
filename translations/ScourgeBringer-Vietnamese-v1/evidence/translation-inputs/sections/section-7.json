@@ -1,0 +1,523 @@
+{
+  "section": 7,
+  "source": "EN",
+  "count": 129,
+  "entries": [
+    {
+      "id": 0,
+      "text": "Welcome"
+    },
+    {
+      "id": 1,
+      "text": "Switch profile"
+    },
+    {
+      "id": 2,
+      "text": "An Xbox Live account is required for saving progress."
+    },
+    {
+      "id": 3,
+      "text": "Sign in"
+    },
+    {
+      "id": 4,
+      "text": "Continue without saving"
+    },
+    {
+      "id": 5,
+      "text": "You've been signed-out from Xbox Live."
+    },
+    {
+      "id": 6,
+      "text": "Return to title"
+    },
+    {
+      "id": 7,
+      "text": "You did it!\n\nYou finished the demo.\nIf you liked the game, please consider purchasing it! <3\n\nFeel free to keep playing!"
+    },
+    {
+      "id": 8,
+      "text": "You did it!\n\nYou finished the current Early Access content.\nThe next update will bring the endings + post-game secret content + hard mode!\n\nYou can check our roadmap on the forums or on Discord."
+    },
+    {
+      "id": 9,
+      "text": "Press any button"
+    },
+    {
+      "id": 10,
+      "text": "- Game Preview -\n\nScourgeBringer is not yet complete and still in active development.\n\nExpect bugs and missing levels...\n\n...and of course regular content updates!"
+    },
+    {
+      "id": 11,
+      "text": "- Early Access -\n\nScourgeBringer is not yet complete and still in active development.\n\nExpect bugs and missing levels...\n\n...and of course regular content updates!"
+    },
+    {
+      "id": 12,
+      "text": "Please wait..."
+    },
+    {
+      "id": 13,
+      "text": "Your profile has been signed-out or your controller has been disconnected.\nPlease sign-in again."
+    },
+    {
+      "id": 14,
+      "text": "Progress will be lost if you return to the title screen."
+    },
+    {
+      "id": 15,
+      "text": "ScourgeBringer has changed a lot since you last played.\n\nWe would like to suggest that you start a new save to fully appreciate the changes.\n\nYour old save will be backuped."
+    },
+    {
+      "id": 16,
+      "text": "Start a new save"
+    },
+    {
+      "id": 17,
+      "text": "Keep my save"
+    },
+    {
+      "id": 18,
+      "text": "- ScourgeBringer is a challenging game -\n\nBut fear not, the game uses an adaptive difficulty system which scales with your skill to smooth out your experience.\n\nIf you're looking for the raw deal, you can disable the adaptive difficulty in the accessibility settings at any given time."
+    },
+    {
+      "id": 19,
+      "text": "- New adaptive difficulty system -\n\nScourgeBringer now uses an adaptive difficulty system which scales with your skill to smooth out your experience. It is enabled by default.\n\nIf you're looking for the raw deal, you can disable the adaptive difficulty in the accessibility settings at any given time."
+    },
+    {
+      "id": 20,
+      "text": "Let's do this"
+    },
+    {
+      "id": 21,
+      "text": "First blood"
+    },
+    {
+      "id": 22,
+      "text": "Clear your first fight"
+    },
+    {
+      "id": 23,
+      "text": "The Gift of Blood"
+    },
+    {
+      "id": 24,
+      "text": "Pick your first Gift of Blood"
+    },
+    {
+      "id": 25,
+      "text": "Explorer"
+    },
+    {
+      "id": 26,
+      "text": "Fully explore a Realm"
+    },
+    {
+      "id": 27,
+      "text": "Acorn"
+    },
+    {
+      "id": 28,
+      "text": "Fully unlock a branch of the skill tree"
+    },
+    {
+      "id": 29,
+      "text": "Oakling"
+    },
+    {
+      "id": 30,
+      "text": "Fully unlock two branches of the skill tree"
+    },
+    {
+      "id": 31,
+      "text": "Young oak"
+    },
+    {
+      "id": 32,
+      "text": "Fully unlock three branches of the skill tree"
+    },
+    {
+      "id": 33,
+      "text": "Strong oak"
+    },
+    {
+      "id": 34,
+      "text": "Fully unlock four branches of the skill tree"
+    },
+    {
+      "id": 35,
+      "text": "Cucumber-free"
+    },
+    {
+      "id": 36,
+      "text": "Make the world cucumber-free"
+    },
+    {
+      "id": 37,
+      "text": "Sold-out"
+    },
+    {
+      "id": 38,
+      "text": "Get all items from Greed"
+    },
+    {
+      "id": 39,
+      "text": "The Entangled Ingress"
+    },
+    {
+      "id": 40,
+      "text": "Beat a Judge of The Entangled Ingress"
+    },
+    {
+      "id": 41,
+      "text": "The Still Bastion"
+    },
+    {
+      "id": 42,
+      "text": "Beat a Judge of The Still Bastion"
+    },
+    {
+      "id": 43,
+      "text": "The Wasted Pit"
+    },
+    {
+      "id": 44,
+      "text": "Beat a Judge of The Wasted Pit"
+    },
+    {
+      "id": 45,
+      "text": "Capped"
+    },
+    {
+      "id": 46,
+      "text": "Max out your HP to 20"
+    },
+    {
+      "id": 47,
+      "text": "Bullseye"
+    },
+    {
+      "id": 48,
+      "text": "Beat an enemy by throwing back a bullet at it with the Smash"
+    },
+    {
+      "id": 49,
+      "text": "Strike!"
+    },
+    {
+      "id": 50,
+      "text": "Stun an enemy by throwing another enemy on it with the Smash"
+    },
+    {
+      "id": 51,
+      "text": "Floor is lava"
+    },
+    {
+      "id": 52,
+      "text": "Clear a room with at least 3 enemies in it without touching the ground"
+    },
+    {
+      "id": 53,
+      "text": "Showtime!"
+    },
+    {
+      "id": 54,
+      "text": "Build a x2 combo"
+    },
+    {
+      "id": 55,
+      "text": "Ultra combo"
+    },
+    {
+      "id": 56,
+      "text": "Build a x3 combo with the Ultra Combo Altar"
+    },
+    {
+      "id": 57,
+      "text": "The way of the warrior"
+    },
+    {
+      "id": 58,
+      "text": "Complete a Realm without getting hit"
+    },
+    {
+      "id": 59,
+      "text": "The way of the kunoichi"
+    },
+    {
+      "id": 60,
+      "text": "Beat a Judge without getting hit"
+    },
+    {
+      "id": 61,
+      "text": "The Living Walls"
+    },
+    {
+      "id": 62,
+      "text": "Beat the Judge of The Living Walls"
+    },
+    {
+      "id": 63,
+      "text": "Majestic oak"
+    },
+    {
+      "id": 64,
+      "text": "Fully unlock five branches of the skill tree"
+    },
+    {
+      "id": 65,
+      "text": "Bootloader"
+    },
+    {
+      "id": 66,
+      "text": "Find the NEXUS computer"
+    },
+    {
+      "id": 67,
+      "text": "A quest for knowledge"
+    },
+    {
+      "id": 68,
+      "text": "Find all logs of Garo's expedition"
+    },
+    {
+      "id": 69,
+      "text": "The colonel was wrong"
+    },
+    {
+      "id": 70,
+      "text": "Find all logs of military missions"
+    },
+    {
+      "id": 71,
+      "text": "Path of the enlightenment"
+    },
+    {
+      "id": 72,
+      "text": "Find all logs of the lost ones"
+    },
+    {
+      "id": 73,
+      "text": "The Old World"
+    },
+    {
+      "id": 74,
+      "text": "Beat the Judge of The Old World"
+    },
+    {
+      "id": 75,
+      "text": "New challenger"
+    },
+    {
+      "id": 76,
+      "text": "Successfully finish your first challenge room"
+    },
+    {
+      "id": 77,
+      "text": "Centenary Oak"
+    },
+    {
+      "id": 78,
+      "text": "Fully unlock six branches of the skill tree"
+    },
+    {
+      "id": 79,
+      "text": "Treasure hunter"
+    },
+    {
+      "id": 80,
+      "text": "Find a secret room"
+    },
+    {
+      "id": 81,
+      "text": "Master explorer"
+    },
+    {
+      "id": 82,
+      "text": "Beat the Ordeal with all rooms of every Realm explored"
+    },
+    {
+      "id": 83,
+      "text": "The Chiming Tree"
+    },
+    {
+      "id": 84,
+      "text": "Fully unlock all branches of the skill tree"
+    },
+    {
+      "id": 85,
+      "text": "The Beyond"
+    },
+    {
+      "id": 86,
+      "text": "Beat the Judge of The Beyond"
+    },
+    {
+      "id": 87,
+      "text": "The Seeker of Power"
+    },
+    {
+      "id": 88,
+      "text": "Beat the one who is consumed by Chaos"
+    },
+    {
+      "id": 89,
+      "text": "The strength of the oak"
+    },
+    {
+      "id": 90,
+      "text": "Beat the Ordeal without any health bonus (nor item, nor blessing)"
+    },
+    {
+      "id": 91,
+      "text": "Refusing the gift"
+    },
+    {
+      "id": 92,
+      "text": "Beat the Ordeal without picking any Blessing"
+    },
+    {
+      "id": 93,
+      "text": "The Judgment"
+    },
+    {
+      "id": 94,
+      "text": "Accept Kriterion's Judgment"
+    },
+    {
+      "id": 95,
+      "text": "The new Vessel"
+    },
+    {
+      "id": 96,
+      "text": "Become the new Pilot"
+    },
+    {
+      "id": 97,
+      "text": "The end of the cycle"
+    },
+    {
+      "id": 98,
+      "text": "Break the cycle of Chaos"
+    },
+    {
+      "id": 99,
+      "text": "The Truth"
+    },
+    {
+      "id": 100,
+      "text": "Read all the steles"
+    },
+    {
+      "id": 101,
+      "text": "Embracing Chaos"
+    },
+    {
+      "id": 102,
+      "text": "Beat the Ordeal with a score of at least 3 Chaos"
+    },
+    {
+      "id": 103,
+      "text": "Being Chaos"
+    },
+    {
+      "id": 104,
+      "text": "Beat the Ordeal with a score of at least 5 Chaos"
+    },
+    {
+      "id": 105,
+      "text": "In main menu"
+    },
+    {
+      "id": 106,
+      "text": "Resting by The Chiming Tree"
+    },
+    {
+      "id": 107,
+      "text": "Exploring The Entangled Ingress"
+    },
+    {
+      "id": 108,
+      "text": "Exploring The Still Bastion"
+    },
+    {
+      "id": 109,
+      "text": "Exploring The Wasted Pit"
+    },
+    {
+      "id": 110,
+      "text": "Exploring The Living Walls"
+    },
+    {
+      "id": 111,
+      "text": "Exploring The Old World"
+    },
+    {
+      "id": 112,
+      "text": "Exploring The Beyond"
+    },
+    {
+      "id": 113,
+      "text": "Starting The Ordeal"
+    },
+    {
+      "id": 114,
+      "text": "All trophies obtained"
+    },
+    {
+      "id": 115,
+      "text": "You obtained all trophies"
+    },
+    {
+      "id": 116,
+      "text": "ScourgeBringer"
+    },
+    {
+      "id": 117,
+      "text": "Trophies"
+    },
+    {
+      "id": 118,
+      "text": "An error occurred while saving or loading your save data"
+    },
+    {
+      "id": 119,
+      "text": "There is not enough free space on your storage to save data"
+    },
+    {
+      "id": 120,
+      "text": "The game requires you to free:"
+    },
+    {
+      "id": 121,
+      "text": "No progress will be saved otherwise"
+    },
+    {
+      "id": 122,
+      "text": "Your save data is corrupt and can't be loaded"
+    },
+    {
+      "id": 123,
+      "text": "Your save data is corrupt and can't be saved"
+    },
+    {
+      "id": 124,
+      "text": "Retry failed"
+    },
+    {
+      "id": 125,
+      "text": "Try to restore a backup"
+    },
+    {
+      "id": 126,
+      "text": "No backup is available"
+    },
+    {
+      "id": 127,
+      "text": "Proceed with new save data and delete corrupt data"
+    },
+    {
+      "id": 128,
+      "text": "Retry to save"
+    }
+  ]
+}

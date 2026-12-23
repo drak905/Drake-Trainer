@@ -1,0 +1,117 @@
+{
+    "font":  "Tahoma",
+    "size_pt":  9,
+    "line_height":  19,
+    "baseline":  15,
+    "sheet":  "D:\\Developer\\ScourgeBringer-Vietnamese\\work\\gdi-controls-words.png",
+    "entries":  [
+                    {
+                        "name":  "controls-heading",
+                        "text":  "ĐIỀU KHIỂN",
+                        "x":  0,
+                        "y":  0,
+                        "w":  99,
+                        "h":  19,
+                        "baseline":  15,
+                        "font":  "Tahoma",
+                        "size":  10,
+                        "bold":  true
+                    },
+                    {
+                        "name":  "controls-dash",
+                        "text":  "LƯỚT",
+                        "x":  99,
+                        "y":  0,
+                        "w":  36,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-slash",
+                        "text":  "CHÉM",
+                        "x":  135,
+                        "y":  0,
+                        "w":  37,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-smash",
+                        "text":  "ĐẬP",
+                        "x":  172,
+                        "y":  0,
+                        "w":  30,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-blast-top",
+                        "text":  "BẮN",
+                        "x":  202,
+                        "y":  0,
+                        "w":  29,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-move",
+                        "text":  "CHẠY",
+                        "x":  231,
+                        "y":  0,
+                        "w":  36,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-jump",
+                        "text":  "NHẢY",
+                        "x":  267,
+                        "y":  0,
+                        "w":  36,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-blast-bottom",
+                        "text":  "BẮN",
+                        "x":  303,
+                        "y":  0,
+                        "w":  29,
+                        "h":  15,
+                        "baseline":  12,
+                        "font":  "Tahoma",
+                        "size":  8,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "controls-continue",
+                        "text":  "TIẾP TỤC",
+                        "x":  332,
+                        "y":  0,
+                        "w":  52,
+                        "h":  14,
+                        "baseline":  11,
+                        "font":  "Tahoma",
+                        "size":  7,
+                        "bold":  false
+                    }
+                ]
+}

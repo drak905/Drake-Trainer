@@ -64,7 +64,7 @@
       nomatch_pcgw: '📖 Tìm trên PCGamingWiki',
       nomatch_req: '💡 Yêu cầu trainer này trên GitHub',
       trans_title: 'Các bản Việt hóa được lưu giữ',
-      trans_desc: '<span id="trans-count-desc">35</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
+      trans_desc: '<span id="trans-count-desc">36</span> bản vá Việt hóa hoàn chỉnh được xây dựng song song với bộ công cụ dịch ngược',
       badge_custom_cpp: 'C++ tùy chỉnh',
       dl_vi: 'Tải bản Việt hóa (.zip) →',
       tr_afterimage: 'Mod Lua UE4SS dịch chữ của game trực tiếp trong bộ nhớ (khoảng 10.400 mục) và vẽ bằng một font serif mảnh có dấu tiếng Việt. Không sửa file game nào. Hãy để Options > Game > Language là English: gói dịch từ tiếng Anh và không thêm mục nào vào menu ngôn ngữ. Đã xem trong game: menu chính, chọn hồ sơ, tùy chọn, menu tạm dừng (vật phẩm, trang bị, thiên phú, nhiệm vụ, thành tựu). Chưa xem: hộp thoại cốt truyện. Nhật ký nhiệm vụ mới dịch một phần. Bản Steam.',
@@ -102,6 +102,7 @@
       tr_duckparadox: 'Thêm TIẾNG VIỆT làm ngôn ngữ thứ 11 (chỉ mục 10) trong TÙY CHỌN > NGÔN NGỮ cho Duck Paradox (bản GOG 1.0.0.2, gameId 1816031813, Unity 2021.1.12f1 Mono). Không sửa bất kỳ file gốc nào của game: plugin BepInEx 5 (DuckParadoxVietnamese.dll) nạp toàn bộ 315 khóa dịch từ LanguageDictionary (sharedassets0.assets) và dựng font TextMeshPro SDF Be Vietnam Pro Bold (SIL OFL 1.1, 527 glyph) lúc chạy, tự động chuyển sang Tiếng Việt trong lần đầu mở game và đặt lại PlayerPrefs Lang >= 10 về Tiếng Anh (0) khi gỡ. Đã kiểm chứng chụp màn hình trực tiếp cùng Trainer trên Menu chính, Tùy chọn (khắc phục gọn nhãn Âm Thanh FX), Hub, màn World 1 & thẻ nâng cấp, chế độ Survival và màn Boss (EL REY PATOTECA / Sẵn sàng!). Hình ảnh logo gốc và các tên riêng/chơi chữ giữ nguyên; dùng chung ổn định với Trainer theo bất kỳ thứ tự cài đặt nào.',
       tr_framed: 'Việt hóa giao diện cho FRAMED Collection (bản GOG buildId 59864470185306663, gameId 1974250642) qua cơ chế nạp mod gốc của engine (../assets/mod/ được hàm Win32File::ResolveFilePath ưu tiên nạp trước ../assets/<ngôn ngữ>/): gồm 36 ảnh PNG vẽ bằng font Be Vietnam Pro Bold (giấy phép SIL OFL 1.1) cho Màn hình chính Bộ sưu tập, Cài đặt, Hộp thoại xác nhận thoát, Tiêu đề chọn màn và Sơ đồ điều khiển PC. Không sửa bất kỳ file EXE, DLL hay gói dữ liệu gốc nào và hoàn toàn độc lập với Trainer (version.dll), cài/gỡ theo mọi thứ tự. Đã kiểm chứng ảnh chụp 1920x1080 trực tiếp cùng Trainer trên Màn hình chính Bộ sưu tập (BỘ SƯU TẬP FRAMED), Cài đặt (CỬA SỔ, ÂM THANH, ĐIỀU KHIỂN, ĐẶT LẠI TIẾN TRÌNH), Chọn màn FRAMED 1 và màn chơi FRAMED 1 & 2; ảnh settings\\controls_pc.png (2880x1620) đã kiểm tra qua bản dựng controls_preview.png và nằm sẵn trong payload\\assets\\mod\\ui\\settings\\ (lần bấm tự động vào Cài đặt khi test chưa chuyển sang màn Điều khiển).',
       tr_symphonia: 'Plugin BepInEx 5 thêm Tiếng Việt (vị trí thứ 3, chỉ mục 2) vào Cài đặt > Ngôn ngữ cho Symphonia (bản GOG V1.0, gameId 2069516170, buildId 54533854502806685, Unity 2019.1.8 Mono) mà không sửa bất kỳ file gốc nào của game. Dịch đủ 52 khóa LocalizationData, 5 biển khu vực PlaceIndicationData, 5 cấp danh hiệu Mảnh Nhạc và nhãn Bật/Tắt; tự thay font BASKVILL (thiếu 18 dấu tiếng Việt) bằng font serif hệ thống Palatino Linotype lúc chạy, nới khung chữ/chấm chọn và nạp sơ đồ điều khiển UI_ControlsVI_XBox.png (1920x1080) an toàn. Dùng chung lõi BepInEx với Trainer theo bất kỳ thứ tự cài/gỡ nào; Uninstall.bat đặt lại PlayerPrefs Language >= 2 về Tiếng Anh (0). Đã kiểm chứng chụp ảnh trực tiếp trên Menu Chính, Cài Đặt, Điều Khiển, Ghi Công, Tạm Dừng và Màn Mảnh Nhạc (153 / 200); PlaceIndication & cảnh roll credit cuối game kiểm qua hook; logo game và UI_CreditNames vẽ sẵn giữ nguyên; bản dịch có máy hỗ trợ.',
+      tr_scourgebringer: 'Gói Việt hóa thay ô ngôn ngữ Ý bằng Tiếng Việt: toàn bộ 1.268 mục chữ, cùng 23 nhãn giao diện vẽ sẵn trong common_2.xnb, 9 nhãn sơ đồ điều khiển trong common_3.xnb và 11 nhãn lớp phản hồi F1 trong feedback.xnb, vẽ bằng Tahoma; settings.ini được chuyển sang font nét cao. Không sửa exe, DLL hay tệp lưu; Uninstall.bat khôi phục bản gốc từ bản sao lưu .VANILLA. Đã thấy trực tiếp: menu chính, menu tạm dừng, Cài đặt (Ngôn ngữ = Tiếng Việt), màn Tiếp tục/tải và khu Cây Ngân Vang. Sơ đồ điều khiển và lớp F1 mới kiểm tra ngoài game; một lần mở lại sau đó bị treo ở vòng xoay màn hình tải (chưa rõ nguyên nhân). Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại.',
       tech_title: 'Kiến trúc dịch ngược',
       tech_desc: 'Vì sao trainer của Drake an toàn, không phá hủy dữ liệu và 100% di động',
       tech1: 'Chèn qua <code>winhttp.dll</code> của Windows trước khi Mono khởi tạo. Áp dụng các hook IL trong bộ nhớ khi chạy, không sửa đổi vĩnh viễn file gốc của game.',
@@ -3088,13 +3089,15 @@
           "Platformer",
           "Native AOT",
           "Pointer Path",
-          "Cheat Engine"
+          "Cheat Engine",
+          "Has Translation"
         ],
         "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/ScourgeBringer-Trainer-v1.zip",
         "description": "Direct module pointer path [[ScourgeBringer.exe+1F57F98]+8] anchored to player object; zero scripts needed.",
         "description_vi": "Đường dẫn con trỏ module trực tiếp [[ScourgeBringer.exe+1F57F98]+8] neo vào đối tượng người chơi, không cần script.",
         "version": "v1.0.0",
-        "hasTranslation": false,
+        "hasTranslation": true,
+        "translationName": "Vietnamese v1.0.0",
         "engine": "Native AOT (64-bit)",
         "features": [
           "Infinite HP / Max HP Lock",
@@ -3164,7 +3167,13 @@
           "Chọn File > Load và mở ScourgeBringer.CT. Mọi giá trị được tìm ngay: không cần quét, không cần script."
         ],
         "uninstall": "Nothing is installed: close Cheat Engine. Nothing is copied into the game folder.",
-        "uninstall_vi": "Không có gì được cài: chỉ cần đóng Cheat Engine. Không có gì được chép vào thư mục game."
+        "uninstall_vi": "Không có gì được cài: chỉ cần đóng Cheat Engine. Không có gì được chép vào thư mục game.",
+        "pack": {
+          "version": "v1.0.0",
+          "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/ScourgeBringer-Vietnamese-v1.zip",
+          "summary": "Replaces the game's Italian language slot with Tiếng Việt: all 1,268 text entries plus 23 baked UI labels in common_2.xnb, 9 controls-diagram labels in common_3.xnb and 11 F1 feedback-overlay labels in feedback.xnb, drawn with Tahoma; settings.ini is switched to the HD font. No exe, DLL or save is edited; Uninstall.bat restores the originals from .VANILLA backups. Seen live: main menu, pause menu, Settings (Ngôn ngữ = Tiếng Việt), Continue/loading and the Cây Ngân Vang hub. The controls diagram and F1 overlay were verified offline only, and a relaunch later hung on the loading spinner (cause unresolved). The translation is machine-assisted and has not been read by a native speaker.",
+          "summary_vi": "Gói Việt hóa thay ô ngôn ngữ Ý bằng Tiếng Việt: toàn bộ 1.268 mục chữ, cùng 23 nhãn giao diện vẽ sẵn trong common_2.xnb, 9 nhãn sơ đồ điều khiển trong common_3.xnb và 11 nhãn lớp phản hồi F1 trong feedback.xnb, vẽ bằng Tahoma; settings.ini được chuyển sang font nét cao. Không sửa exe, DLL hay tệp lưu; Uninstall.bat khôi phục bản gốc từ bản sao lưu .VANILLA. Đã thấy trực tiếp: menu chính, menu tạm dừng, Cài đặt (Ngôn ngữ = Tiếng Việt), màn Tiếp tục/tải và khu Cây Ngân Vang. Sơ đồ điều khiển và lớp F1 mới kiểm tra ngoài game; một lần mở lại sau đó bị treo ở vòng xoay màn hình tải (chưa rõ nguyên nhân). Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+        }
       },
       {
         "injection": "Chrome DevTools Protocol (CDP) WebSocket Injector",

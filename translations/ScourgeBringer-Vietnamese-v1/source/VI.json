@@ -1,0 +1,5122 @@
+{
+  "version": 9,
+  "sections": [
+    {
+      "id": 0,
+      "entries": [
+        {
+          "id": 0,
+          "text": "KEBAB SÊN"
+        },
+        {
+          "id": 1,
+          "text": "Hồi 1 HP"
+        },
+        {
+          "id": 2,
+          "text": "TRỨNG LẠ"
+        },
+        {
+          "id": 3,
+          "text": "Hồi 2 HP"
+        },
+        {
+          "id": 4,
+          "text": "SỪNG ÁC QUỶ"
+        },
+        {
+          "id": 5,
+          "text": "Hồi 3 HP"
+        },
+        {
+          "id": 6,
+          "text": "TIM <3"
+        },
+        {
+          "id": 7,
+          "text": "Tăng HP tối đa thêm 1"
+        },
+        {
+          "id": 8,
+          "text": "TIM PHA LÊ <3"
+        },
+        {
+          "id": 9,
+          "text": "Tăng HP tối đa thêm 2"
+        },
+        {
+          "id": 10,
+          "text": "KHIÊN"
+        },
+        {
+          "id": 11,
+          "text": "Ngăn mất 1 HP khi bị trúng đòn"
+        },
+        {
+          "id": 12,
+          "text": "KHIÊN MẠNH"
+        },
+        {
+          "id": 13,
+          "text": "Ngăn mất 1 HP khi bị trúng đòn, hai lần"
+        },
+        {
+          "id": 14,
+          "text": "BỘ TÍCH ĐIỆN"
+        },
+        {
+          "id": 15,
+          "text": "Hồi 1 HP và nạp đầy BLAST.32"
+        },
+        {
+          "id": 16,
+          "text": "ĐẠN NHIỄM TRÙNG"
+        },
+        {
+          "id": 17,
+          "text": "Tăng đạn tối đa thêm 10%"
+        },
+        {
+          "id": 18,
+          "text": "ĐẠN NẶNG"
+        },
+        {
+          "id": 19,
+          "text": "Tăng đạn tối đa thêm 20%"
+        },
+        {
+          "id": 20,
+          "text": "BỘ NĂNG LƯỢNG"
+        },
+        {
+          "id": 21,
+          "text": "Tăng đạn tối đa thêm 10% và HP tối đa thêm 1"
+        },
+        {
+          "id": 22,
+          "text": "BỘ CƯỜNG LỰC"
+        },
+        {
+          "id": 23,
+          "text": "Tăng đạn tối đa thêm 20% và HP tối đa thêm 2"
+        },
+        {
+          "id": 24,
+          "text": "NẤM KHẢ NGHI"
+        },
+        {
+          "id": 25,
+          "text": "Thêm 1 nhát chém cho Cuồng nộ"
+        },
+        {
+          "id": 26,
+          "text": "VIÊN THUỐC XANH"
+        },
+        {
+          "id": 27,
+          "text": "Thêm 2 nhát chém cho Cuồng nộ"
+        },
+        {
+          "id": 28,
+          "text": "TỤ ĐIỆN"
+        },
+        {
+          "id": 29,
+          "text": "Tăng tốc độ nạp đạn của BLAST.32 thêm 5%"
+        },
+        {
+          "id": 30,
+          "text": "ĐIỆN TRỞ"
+        },
+        {
+          "id": 31,
+          "text": "Tăng tốc độ nạp đạn của BLAST.32 thêm 10%"
+        },
+        {
+          "id": 32,
+          "text": "THANH NĂNG LƯỢNG"
+        },
+        {
+          "id": 33,
+          "text": "Tăng tốc độ hồi Cuồng nộ thêm 7%"
+        },
+        {
+          "id": 34,
+          "text": "NƯỚC TĂNG LỰC"
+        },
+        {
+          "id": 35,
+          "text": "Tăng tốc độ hồi Cuồng nộ thêm 14%"
+        },
+        {
+          "id": 36,
+          "text": "THÙNG ĐẠN"
+        },
+        {
+          "id": 37,
+          "text": "Nạp đầy BLAST.32"
+        },
+        {
+          "id": 38,
+          "text": "KẸO CAO SU"
+        },
+        {
+          "id": 39,
+          "text": "Tăng combo thêm x0.5"
+        },
+        {
+          "id": 40,
+          "text": "KUNAI"
+        },
+        {
+          "id": 41,
+          "text": "Tăng sát thương kiếm thêm 5%"
+        },
+        {
+          "id": 42,
+          "text": "SHURIKEN"
+        },
+        {
+          "id": 43,
+          "text": "Tăng sát thương kiếm thêm 10%"
+        },
+        {
+          "id": 44,
+          "text": "ĐẠN DƯ"
+        },
+        {
+          "id": 45,
+          "text": "Tăng sát thương BLAST.32 thêm 5%"
+        },
+        {
+          "id": 46,
+          "text": "ĐẠN DƯ KÉP"
+        },
+        {
+          "id": 47,
+          "text": "Tăng sát thương BLAST.32 thêm 10%"
+        },
+        {
+          "id": 48,
+          "text": "CHẢO"
+        },
+        {
+          "id": 49,
+          "text": "Tăng sát thương lên kẻ địch bị choáng thêm 5%"
+        },
+        {
+          "id": 50,
+          "text": "XẺNG"
+        },
+        {
+          "id": 51,
+          "text": "Tăng sát thương lên kẻ địch bị choáng thêm 10%"
+        },
+        {
+          "id": 52,
+          "text": "BẢN ĐỒ ĐẦY ĐỦ"
+        },
+        {
+          "id": 53,
+          "text": "Hiện toàn bộ bản đồ"
+        },
+        {
+          "id": 54,
+          "text": "MẮT THẨM PHÁN"
+        },
+        {
+          "id": 55,
+          "text": "Hiện vị trí của các Hộ vệ và Thẩm phán trên bản đồ"
+        },
+        {
+          "id": 56,
+          "text": "MẢNH BẢN ĐỒ"
+        },
+        {
+          "id": 57,
+          "text": "Hiện một vài phòng trên bản đồ"
+        },
+        {
+          "id": 58,
+          "text": "CUỒNG NỘ TỨC THÌ"
+        },
+        {
+          "id": 59,
+          "text": "Hồi đầy Cuồng nộ"
+        },
+        {
+          "id": 60,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 61,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 62,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 63,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 64,
+          "text": "DƯA LEO"
+        },
+        {
+          "id": 65,
+          "text": "Kinh quá, làm ơn làm nó biến mất đi"
+        },
+        {
+          "id": 66,
+          "text": "CHÌA KHÓA"
+        },
+        {
+          "id": 67,
+          "text": "Mở được vài thứ, chắc vậy?"
+        },
+        {
+          "id": 68,
+          "text": "NHẬT KÝ THÁM HIỂM"
+        },
+        {
+          "id": 69,
+          "text": "Một chứng tích của quá khứ... Có thể lưu trữ bằng máy tính Nexus"
+        },
+        {
+          "id": 70,
+          "text": "MÁY TÍNH NEXUS"
+        },
+        {
+          "id": 71,
+          "text": "Một chiếc máy tính có thể sẽ hữu ích, Garo có thể biết về nó"
+        },
+        {
+          "id": 72,
+          "text": "QUÁ TẢI"
+        },
+        {
+          "id": 73,
+          "text": "Tăng đạn tối đa thêm 20% và tốc độ nạp đạn của BLAST.32 thêm 10%"
+        },
+        {
+          "id": 74,
+          "text": "MÁY BAY ĐIÊN CUỒNG"
+        },
+        {
+          "id": 75,
+          "text": "Tăng sát thương BLAST.32 thêm 10% và tốc độ nạp đạn thêm 10%"
+        },
+        {
+          "id": 76,
+          "text": "SÚNG KATA"
+        },
+        {
+          "id": 77,
+          "text": "Tăng sát thương BLAST.32 thêm 10% và sát thương kiếm thêm 10%"
+        },
+        {
+          "id": 78,
+          "text": "ĐÒN NẶNG"
+        },
+        {
+          "id": 79,
+          "text": "Tăng sát thương lên kẻ địch bị choáng thêm 10% và sát thương kiếm thêm 10%"
+        },
+        {
+          "id": 80,
+          "text": "SIÊU NẠP"
+        },
+        {
+          "id": 81,
+          "text": "Tăng tốc độ hồi Cuồng nộ thêm 14% và tốc độ nạp đạn của BLAST.32 thêm 10%"
+        },
+        {
+          "id": 82,
+          "text": "CUỒNG NỘ NẶNG"
+        },
+        {
+          "id": 83,
+          "text": "Tăng tốc độ hồi Cuồng nộ thêm 14% và sát thương lên kẻ địch bị choáng thêm 10%"
+        },
+        {
+          "id": 84,
+          "text": "SIÊU KHIÊN"
+        },
+        {
+          "id": 85,
+          "text": "Tăng HP tối đa thêm 2 và ngăn mất 1 HP khi bị trúng đòn"
+        },
+        {
+          "id": 86,
+          "text": "MOD CHẢY MÁU"
+        },
+        {
+          "id": 87,
+          "text": "Sinh vật nhận 200% sát thương kiếm trong 2.5 giây (giảm một nửa với trùm)"
+        },
+        {
+          "id": 88,
+          "text": "MOD PHA"
+        },
+        {
+          "id": 89,
+          "text": "Cỗ máy nhận 200% sát thương kiếm trong 2.5 giây (giảm một nửa với trùm)"
+        },
+        {
+          "id": 90,
+          "text": "MOD TRỤC XUẤT"
+        },
+        {
+          "id": 91,
+          "text": "Ác quỷ nhận thêm 200% sát thương kiếm trong 2.5 giây (giảm một nửa với trùm)"
+        },
+        {
+          "id": 92,
+          "text": "MOD CHOÁNG"
+        },
+        {
+          "id": 93,
+          "text": "Đạn có cơ hội gây choáng kẻ địch khi chúng đang lộ điểm yếu"
+        },
+        {
+          "id": 94,
+          "text": "MOD XUYÊN THẤU"
+        },
+        {
+          "id": 95,
+          "text": "Đạn có cơ hội bỏ qua giáp của kẻ địch"
+        },
+        {
+          "id": 96,
+          "text": "MOD NẢY"
+        },
+        {
+          "id": 97,
+          "text": "Đạn nảy trên tường (hoặc ngừng nảy nếu vốn đã nảy)"
+        },
+        {
+          "id": 98,
+          "text": "MOD AN THẦN"
+        },
+        {
+          "id": 99,
+          "text": "Đạn của mục tiêu bị làm chậm trong 2.0 giây (giảm một nửa với trùm)"
+        },
+        {
+          "id": 100,
+          "text": "MOD BẤT AN"
+        },
+        {
+          "id": 101,
+          "text": "Một số viên đạn gây 300% sát thương, nhưng phần lớn chỉ gây 50%"
+        },
+        {
+          "id": 102,
+          "text": "MỞ RỘNG MOD"
+        },
+        {
+          "id": 103,
+          "text": "Thêm một ô mod cho vũ khí đang trang bị (tối đa 3 ô)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Ngôn ngữ"
+        },
+        {
+          "id": 1,
+          "text": "Tiếng Việt"
+        },
+        {
+          "id": 2,
+          "text": "Kiểu tay cầm"
+        },
+        {
+          "id": 3,
+          "text": "Rung màn hình"
+        },
+        {
+          "id": 4,
+          "text": "Rung"
+        },
+        {
+          "id": 5,
+          "text": "Hiện thống kê khi thua cuộc"
+        },
+        {
+          "id": 6,
+          "text": "Đồng hồ trong game"
+        },
+        {
+          "id": 7,
+          "text": "Phân tích dữ liệu (ẩn danh)"
+        },
+        {
+          "id": 8,
+          "text": "Độ phân giải"
+        },
+        {
+          "id": 9,
+          "text": "Toàn màn hình"
+        },
+        {
+          "id": 10,
+          "text": "Không viền"
+        },
+        {
+          "id": 11,
+          "text": "BẬT"
+        },
+        {
+          "id": 12,
+          "text": "TẮT"
+        },
+        {
+          "id": 13,
+          "text": "Tốc độ khung hình"
+        },
+        {
+          "id": 14,
+          "text": "Đồng bộ dọc (khuyến nghị)"
+        },
+        {
+          "id": 15,
+          "text": "60 FPS"
+        },
+        {
+          "id": 16,
+          "text": "75 FPS"
+        },
+        {
+          "id": 17,
+          "text": "144 FPS"
+        },
+        {
+          "id": 18,
+          "text": "165 FPS"
+        },
+        {
+          "id": 19,
+          "text": "240 FPS"
+        },
+        {
+          "id": 20,
+          "text": "Không giới hạn"
+        },
+        {
+          "id": 21,
+          "text": "Chuẩn pixel"
+        },
+        {
+          "id": 22,
+          "text": "Âm lượng nhạc"
+        },
+        {
+          "id": 23,
+          "text": "Âm lượng hiệu ứng"
+        },
+        {
+          "id": 24,
+          "text": "Kiểu hiển thị bản đồ"
+        },
+        {
+          "id": 25,
+          "text": "Giữ để hiện"
+        },
+        {
+          "id": 26,
+          "text": "Nhấn để bật/tắt"
+        },
+        {
+          "id": 27,
+          "text": "Ngắm bằng chuột"
+        },
+        {
+          "id": 28,
+          "text": "Chỉ bắn"
+        },
+        {
+          "id": 29,
+          "text": "Bắn và chém"
+        },
+        {
+          "id": 30,
+          "text": "Lên"
+        },
+        {
+          "id": 31,
+          "text": "Xuống"
+        },
+        {
+          "id": 32,
+          "text": "Trái"
+        },
+        {
+          "id": 33,
+          "text": "Phải"
+        },
+        {
+          "id": 34,
+          "text": "Nhảy"
+        },
+        {
+          "id": 35,
+          "text": "Chém"
+        },
+        {
+          "id": 36,
+          "text": "Đập"
+        },
+        {
+          "id": 37,
+          "text": "Tấn công lướt"
+        },
+        {
+          "id": 38,
+          "text": "Bắn"
+        },
+        {
+          "id": 39,
+          "text": "Chặn di chuyển"
+        },
+        {
+          "id": 40,
+          "text": "Tấn công Cuồng nộ"
+        },
+        {
+          "id": 41,
+          "text": "Bản đồ"
+        },
+        {
+          "id": 42,
+          "text": "Đặt lại mặc định"
+        },
+        {
+          "id": 43,
+          "text": "Giữ để tự chém"
+        },
+        {
+          "id": 44,
+          "text": "Tốc độ game"
+        },
+        {
+          "id": 45,
+          "text": "Nền nhấp nháy khi HP thấp"
+        },
+        {
+          "id": 46,
+          "text": "Hiển thị chữ"
+        },
+        {
+          "id": 47,
+          "text": "Dạng pixel"
+        },
+        {
+          "id": 48,
+          "text": "Độ nét cao"
+        },
+        {
+          "id": 49,
+          "text": "BẬT"
+        },
+        {
+          "id": 50,
+          "text": "TẮT"
+        },
+        {
+          "id": 51,
+          "text": "Trò chơi"
+        },
+        {
+          "id": 52,
+          "text": "Hình ảnh và Âm thanh"
+        },
+        {
+          "id": 53,
+          "text": "Âm thanh"
+        },
+        {
+          "id": 54,
+          "text": "Điều khiển"
+        },
+        {
+          "id": 55,
+          "text": "Trợ năng"
+        },
+        {
+          "id": 56,
+          "text": "Quay lại"
+        },
+        {
+          "id": 57,
+          "text": "Áp dụng thay đổi"
+        },
+        {
+          "id": 58,
+          "text": "Chọn"
+        },
+        {
+          "id": 59,
+          "text": "Xem lại đoạn mở đầu"
+        },
+        {
+          "id": 60,
+          "text": "Luôn luôn"
+        },
+        {
+          "id": 61,
+          "text": "Một lần"
+        },
+        {
+          "id": 62,
+          "text": "Không bao giờ"
+        },
+        {
+          "id": 63,
+          "text": "Tốc độ đạn kẻ địch"
+        },
+        {
+          "id": 64,
+          "text": "Hỗ trợ hồi HP"
+        },
+        {
+          "id": 65,
+          "text": "Không"
+        },
+        {
+          "id": 66,
+          "text": "Nhiều vật phẩm hồi HP hơn"
+        },
+        {
+          "id": 67,
+          "text": "Bất tử"
+        },
+        {
+          "id": 68,
+          "text": "Một số thành tựu sẽ bị vô hiệu hóa"
+        },
+        {
+          "id": 69,
+          "text": "Một số cúp sẽ bị vô hiệu hóa"
+        },
+        {
+          "id": 70,
+          "text": "Một số thử thách sẽ bị vô hiệu hóa"
+        },
+        {
+          "id": 71,
+          "text": "Cần analog phải"
+        },
+        {
+          "id": 72,
+          "text": "Cần analog phải"
+        },
+        {
+          "id": 73,
+          "text": "Cần analog phải"
+        },
+        {
+          "id": 74,
+          "text": "Tắt (khuyến nghị)"
+        },
+        {
+          "id": 75,
+          "text": "Chỉ ngắm thủ công"
+        },
+        {
+          "id": 76,
+          "text": "Ngắm + bắn"
+        },
+        {
+          "id": 77,
+          "text": "Bộ điều khiển được thiết kế để chơi mượt hơn khi không ngắm thủ công"
+        },
+        {
+          "id": 78,
+          "text": "Đồ họa"
+        },
+        {
+          "id": 79,
+          "text": "Kiểu nhạc"
+        },
+        {
+          "id": 80,
+          "text": "Động (mặc định)"
+        },
+        {
+          "id": 81,
+          "text": "Chỉ khám phá"
+        },
+        {
+          "id": 82,
+          "text": "Chỉ chiến đấu"
+        },
+        {
+          "id": 83,
+          "text": "Xem lại đoạn mở đầu sẽ khiến ván chơi kết thúc"
+        },
+        {
+          "id": 84,
+          "text": "Độ khó thích ứng"
+        },
+        {
+          "id": 85,
+          "text": "Tùy chọn này sẽ luôn bị tắt khi chơi từ Rễ Hỗn mang"
+        },
+        {
+          "id": 86,
+          "text": "Thông báo thử thách"
+        },
+        {
+          "id": 87,
+          "text": "Giảm hiệu ứng chói lóa"
+        },
+        {
+          "id": 88,
+          "text": "Một số hiệu ứng chuyển cảnh có thể trông lạ"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "entries": [
+        {
+          "id": 0,
+          "text": "SÚNG SĂN"
+        },
+        {
+          "id": 1,
+          "text": "Súng săn tiêu chuẩn với tầm bắn ngắn"
+        },
+        {
+          "id": 2,
+          "text": "SÚNG LỤC"
+        },
+        {
+          "id": 3,
+          "text": "Súng cơ bản bắn thủ công"
+        },
+        {
+          "id": 4,
+          "text": "SÚNG MÁY"
+        },
+        {
+          "id": 5,
+          "text": "Tự động và nhanh, độ tản đạn đáng kể"
+        },
+        {
+          "id": 6,
+          "text": "SÚNG MÁY BA NÒNG"
+        },
+        {
+          "id": 7,
+          "text": "Niềm vui nhân ba"
+        },
+        {
+          "id": 8,
+          "text": "SMG"
+        },
+        {
+          "id": 9,
+          "text": "Vũ khí tự động nhanh với độ tản đạn lớn"
+        },
+        {
+          "id": 10,
+          "text": "MINIGUN"
+        },
+        {
+          "id": 11,
+          "text": "Cần hỏa lực mạnh mẽ ư?"
+        },
+        {
+          "id": 12,
+          "text": "SÚNG TRƯỜNG TẤN CÔNG"
+        },
+        {
+          "id": 13,
+          "text": "Vũ khí bắn loạt hiệu quả"
+        },
+        {
+          "id": 14,
+          "text": "SÚNG SĂN KÉP"
+        },
+        {
+          "id": 15,
+          "text": "Súng săn tầm ngắn nhưng uy lực mạnh"
+        },
+        {
+          "id": 16,
+          "text": "SÚNG SĂN CẮT NÒNG"
+        },
+        {
+          "id": 17,
+          "text": "Súng săn với độ tản đạn rất lớn"
+        },
+        {
+          "id": 18,
+          "text": "SÚNG SĂN TỰ ĐỘNG"
+        },
+        {
+          "id": 19,
+          "text": "Tàn phá khủng khiếp ở cự ly gần"
+        },
+        {
+          "id": 20,
+          "text": "SÚNG LỤC BẬC THẦY"
+        },
+        {
+          "id": 21,
+          "text": "Dành cho những phát bắn chính xác mạnh mẽ"
+        },
+        {
+          "id": 22,
+          "text": "SÚNG SĂN XUNG KÍCH"
+        },
+        {
+          "id": 23,
+          "text": "Độ tản đạn lớn kèm khả năng đẩy lùi"
+        },
+        {
+          "id": 24,
+          "text": "SÚNG SĂN BẮN THẲNG"
+        },
+        {
+          "id": 25,
+          "text": "Súng săn chính xác với độ tản đạn rất hạn chế"
+        },
+        {
+          "id": 26,
+          "text": "MINIGUN ĐÔI"
+        },
+        {
+          "id": 27,
+          "text": "Tiếp xúúúúc!!"
+        },
+        {
+          "id": 28,
+          "text": "SÚNG CHOÁNG"
+        },
+        {
+          "id": 29,
+          "text": "Có thể gây choáng nếu mục tiêu đang lộ điểm yếu"
+        },
+        {
+          "id": 30,
+          "text": "SÓNG XUNG KÍCH"
+        },
+        {
+          "id": 31,
+          "text": "Vũ khí phòng thủ đẩy lùi kẻ địch và đạn"
+        },
+        {
+          "id": 32,
+          "text": "SÓNG CHOÁNG"
+        },
+        {
+          "id": 33,
+          "text": "Sóng Xung Kích cải tiến, còn gây choáng kẻ địch"
+        },
+        {
+          "id": 34,
+          "text": "LASER XUNG"
+        },
+        {
+          "id": 35,
+          "text": "Súng ray hạng nặng, thiêu cháy mọi thứ tức thì"
+        },
+        {
+          "id": 36,
+          "text": "LASER NHANH"
+        },
+        {
+          "id": 37,
+          "text": "Súng ray bán tự động"
+        },
+        {
+          "id": 38,
+          "text": "SÚNG PHÓNG TÊN LỬA"
+        },
+        {
+          "id": 39,
+          "text": "Súng phóng tên lửa tiêu chuẩn, bùm"
+        },
+        {
+          "id": 40,
+          "text": "SÚNG PHÓNG LỰU ĐẠN"
+        },
+        {
+          "id": 41,
+          "text": "Súng phóng lựu đạn bắn liên tục"
+        },
+        {
+          "id": 42,
+          "text": "BOM HẠT NHÂN MINI"
+        },
+        {
+          "id": 43,
+          "text": "Súng phóng tên lửa tàn phá, nạp đạn rất chậm"
+        },
+        {
+          "id": 44,
+          "text": "LASER NHIỄU XẠ"
+        },
+        {
+          "id": 45,
+          "text": "Nhiễu xạ khi va chạm"
+        },
+        {
+          "id": 46,
+          "text": "LỰU ĐẠN CHỮ THẬP"
+        },
+        {
+          "id": 47,
+          "text": "Vụ nổ cỡ bự"
+        },
+        {
+          "id": 48,
+          "text": "SÚNG LỤC ĐÔI"
+        },
+        {
+          "id": 49,
+          "text": "Niềm vui nhân đôi"
+        },
+        {
+          "id": 50,
+          "text": "LASER HẠNG NẶNG"
+        },
+        {
+          "id": 51,
+          "text": "PÍUUUUU"
+        },
+        {
+          "id": 52,
+          "text": "Không thể tùy chỉnh"
+        },
+        {
+          "id": 53,
+          "text": "Ô trống"
+        },
+        {
+          "id": 54,
+          "text": "Chảy máu"
+        },
+        {
+          "id": 55,
+          "text": "Pha"
+        },
+        {
+          "id": 56,
+          "text": "Trục xuất"
+        },
+        {
+          "id": 57,
+          "text": "Choáng"
+        },
+        {
+          "id": 58,
+          "text": "Xuyên thấu"
+        },
+        {
+          "id": 59,
+          "text": "Nảy"
+        },
+        {
+          "id": 60,
+          "text": "An thần"
+        },
+        {
+          "id": 61,
+          "text": "Bất an"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Điểm xuất phát"
+        },
+        {
+          "id": 1,
+          "text": "Cửa hàng - Greed"
+        },
+        {
+          "id": 2,
+          "text": "Cửa hàng - Xip'os"
+        },
+        {
+          "id": 3,
+          "text": "Cửa hàng - Lefanu"
+        },
+        {
+          "id": 4,
+          "text": "Tiểu trùm"
+        },
+        {
+          "id": 5,
+          "text": "Trùm"
+        },
+        {
+          "id": 6,
+          "text": "Trống"
+        },
+        {
+          "id": 7,
+          "text": "Dịch chuyển nhanh"
+        },
+        {
+          "id": 8,
+          "text": "Bàn thờ Máu"
+        },
+        {
+          "id": 9,
+          "text": "Thử thách"
+        },
+        {
+          "id": 10,
+          "text": "Bí mật"
+        },
+        {
+          "id": 11,
+          "text": "Chọn một Phước lành Máu"
+        },
+        {
+          "id": 12,
+          "text": "Chọn"
+        },
+        {
+          "id": 13,
+          "text": "Đổi lại -2HP"
+        },
+        {
+          "id": 14,
+          "text": "Sự kiên cường sẽ được đền đáp."
+        },
+        {
+          "id": 15,
+          "text": "Mở khóa"
+        },
+        {
+          "id": 16,
+          "text": "Đánh bại Thẩm phán I để mở khóa nhánh này."
+        },
+        {
+          "id": 17,
+          "text": "Đánh bại Thẩm phán II để mở khóa nhánh này."
+        },
+        {
+          "id": 18,
+          "text": "Đánh bại Thẩm phán III để mở khóa nhánh này."
+        },
+        {
+          "id": 19,
+          "text": "Đánh bại Thẩm phán IV để mở khóa nhánh này."
+        },
+        {
+          "id": 20,
+          "text": "Đánh bại Thẩm phán thứ năm để mở khóa nhánh này."
+        },
+        {
+          "id": 21,
+          "text": "Nhánh này sẽ được mở khóa trong một bản cập nhật sau."
+        },
+        {
+          "id": 22,
+          "text": "Nhánh này không có trong bản dùng thử."
+        },
+        {
+          "id": 23,
+          "text": "Bật"
+        },
+        {
+          "id": 24,
+          "text": "Tắt"
+        },
+        {
+          "id": 25,
+          "text": "Chuyển"
+        },
+        {
+          "id": 26,
+          "text": "Hỗn mang cao nhất"
+        },
+        {
+          "id": 27,
+          "text": "Bắt đầu Thử luyện"
+        },
+        {
+          "id": 28,
+          "text": "- Tiến trình sẽ bị mất -\nChỉ Máu Thẩm phán và những khám phá sẽ được giữ lại."
+        },
+        {
+          "id": 29,
+          "text": "Đang nạp lại năng lượng"
+        },
+        {
+          "id": 30,
+          "text": "LƯU TRỮ"
+        },
+        {
+          "id": 31,
+          "text": "Nhật ký thám hiểm"
+        },
+        {
+          "id": 32,
+          "text": "NHẬT KÝ THÁM HIỂM"
+        },
+        {
+          "id": 33,
+          "text": "Sổ sinh vật"
+        },
+        {
+          "id": 34,
+          "text": "SỔ SINH VẬT - XENOS"
+        },
+        {
+          "id": 35,
+          "text": "SỔ SINH VẬT - XENOS ALPHA"
+        },
+        {
+          "id": 36,
+          "text": "SỔ SINH VẬT - HỘ VỆ"
+        },
+        {
+          "id": 37,
+          "text": "SỔ SINH VẬT - THẨM PHÁN"
+        },
+        {
+          "id": 38,
+          "text": "Thông tin chưa đầy đủ. Cần nghiên cứu thêm."
+        },
+        {
+          "id": 39,
+          "text": "Trang"
+        },
+        {
+          "id": 40,
+          "text": "Trang sau"
+        },
+        {
+          "id": 41,
+          "text": "Thiếu tệp"
+        },
+        {
+          "id": 42,
+          "text": "Cần truy xuất đĩa."
+        },
+        {
+          "id": 43,
+          "text": "Thử thách"
+        },
+        {
+          "id": 44,
+          "text": "THỬ THÁCH"
+        },
+        {
+          "id": 45,
+          "text": "Chỉ số"
+        },
+        {
+          "id": 46,
+          "text": "CHỈ SỐ"
+        },
+        {
+          "id": 47,
+          "text": "KẺ ĐỊCH"
+        },
+        {
+          "id": 48,
+          "text": "LƯỢT THỬ"
+        },
+        {
+          "id": 49,
+          "text": "Hoàn thành thử thách!"
+        },
+        {
+          "id": 50,
+          "text": "Thử thách ẩn"
+        },
+        {
+          "id": 51,
+          "text": "Có"
+        },
+        {
+          "id": 52,
+          "text": "Không"
+        },
+        {
+          "id": 53,
+          "text": "Bạn có chắc không?"
+        },
+        {
+          "id": 54,
+          "text": "-1HP"
+        },
+        {
+          "id": 55,
+          "text": "Máu Thẩm phán"
+        },
+        {
+          "id": 56,
+          "text": "BodyBoulder"
+        },
+        {
+          "id": 57,
+          "text": "BodyBoulder"
+        },
+        {
+          "id": 58,
+          "text": "Thẩm phán BodyBoulder"
+        },
+        {
+          "id": 59,
+          "text": "Cứng như đá. Coi chừng những cú vỗ của nó, và giữ bình tĩnh khi đạn tuôn như mưa."
+        },
+        {
+          "id": 60,
+          "text": "CandleMask"
+        },
+        {
+          "id": 61,
+          "text": "CandleMask"
+        },
+        {
+          "id": 62,
+          "text": "Thẩm phán CandleMask"
+        },
+        {
+          "id": 63,
+          "text": "Kẻ thắp nến. Hãy luôn núp trong điểm mù của nó."
+        },
+        {
+          "id": 64,
+          "text": "Bileranha"
+        },
+        {
+          "id": 65,
+          "text": "Bileranha"
+        },
+        {
+          "id": 66,
+          "text": "Thẩm phán Bileranha"
+        },
+        {
+          "id": 67,
+          "text": "Kẻ hôi hám nhất trong tất cả. Hãy coi chừng cái miệng của nó, chẳng có gì tốt lành phun ra từ đó đâu."
+        },
+        {
+          "id": 68,
+          "text": "NightWeaver"
+        },
+        {
+          "id": 69,
+          "text": "NightWeaver"
+        },
+        {
+          "id": 70,
+          "text": "Thẩm phán NightWeaver"
+        },
+        {
+          "id": 71,
+          "text": "Nỗi kinh hoàng từ trên cao. Ngươi không thể trốn khỏi nó, nhưng có thể dùng chính đòn tấn công của nó để chống lại nó."
+        },
+        {
+          "id": 72,
+          "text": "Kriterion"
+        },
+        {
+          "id": 73,
+          "text": "Kriterion"
+        },
+        {
+          "id": 74,
+          "text": "Kriterion, Sứ giả của Phán xét"
+        },
+        {
+          "id": 75,
+          "text": "Hiện thân của Phán xét. Kriterion là thẩm phán và đao phủ của nhân loại. Nó tượng trưng cho lòng tham lam và nắm giữ Phán xét cuối cùng."
+        },
+        {
+          "id": 76,
+          "text": "EndMonger"
+        },
+        {
+          "id": 77,
+          "text": "EndMonger"
+        },
+        {
+          "id": 78,
+          "text": "EndMonger, kẻ săn mồi của các thế giới"
+        },
+        {
+          "id": 79,
+          "text": "Ngày tàn của vạn vật. Kẻ gặt hái Hỗn mang."
+        },
+        {
+          "id": 80,
+          "text": "Greed"
+        },
+        {
+          "id": 81,
+          "text": "Greed"
+        },
+        {
+          "id": 82,
+          "text": "Greed, kẻ tìm kiếm quyền năng"
+        },
+        {
+          "id": 83,
+          "text": "Bị Hỗn mang nuốt chửng, Greed giờ chỉ còn là cái bóng của chính mình ngày trước."
+        },
+        {
+          "id": 84,
+          "text": "Kriterion, Hóa thân của Quyền năng"
+        },
+        {
+          "id": 85,
+          "text": "LƯỢT THỬ"
+        },
+        {
+          "id": 86,
+          "text": "THỜI GIAN"
+        },
+        {
+          "id": 87,
+          "text": "THẨM PHÁN"
+        },
+        {
+          "id": 88,
+          "text": "MÁU"
+        },
+        {
+          "id": 89,
+          "text": "PHÒNG"
+        },
+        {
+          "id": 90,
+          "text": "SÁT THƯƠNG KIẾM"
+        },
+        {
+          "id": 91,
+          "text": "SÁT THƯƠNG BLAST.32"
+        },
+        {
+          "id": 92,
+          "text": "SÁT THƯƠNG ĐẬP"
+        },
+        {
+          "id": 93,
+          "text": "ĐẠN TỐI ĐA"
+        },
+        {
+          "id": 94,
+          "text": "NĂNG LƯỢNG NẠP ĐẠN"
+        },
+        {
+          "id": 95,
+          "text": "LÁT CHÉM CUỒNG NỘ"
+        },
+        {
+          "id": 96,
+          "text": "THỜI GIAN HỒI CUỒNG NỘ"
+        },
+        {
+          "id": 97,
+          "text": "BỊ PHÁN XÉT BỞI"
+        },
+        {
+          "id": 98,
+          "text": "PHƯỚC LÀNH"
+        },
+        {
+          "id": 99,
+          "text": "Tiếp tục"
+        },
+        {
+          "id": 100,
+          "text": "Ác quỷ"
+        },
+        {
+          "id": 101,
+          "text": "Loài săn mồi phổ biến đến từ một thế giới cổ xưa."
+        },
+        {
+          "id": 102,
+          "text": "Sên nhai"
+        },
+        {
+          "id": 103,
+          "text": "Có thể cắn xuyên qua cả đôi giày cứng nhất."
+        },
+        {
+          "id": 104,
+          "text": "Robot cua"
+        },
+        {
+          "id": 105,
+          "text": "Robot an ninh già cỗi, từng có thời rất nguy hiểm."
+        },
+        {
+          "id": 106,
+          "text": "Ruồi điện"
+        },
+        {
+          "id": 107,
+          "text": "Có thể tạo ra tĩnh điện mạnh bằng đôi cánh của mình."
+        },
+        {
+          "id": 108,
+          "text": "Ignis"
+        },
+        {
+          "id": 109,
+          "text": "Sinh vật tựa đốm lửa ma quái, phát ra những ngọn lửa kỳ dị có thể nuốt chửng mọi thứ."
+        },
+        {
+          "id": 110,
+          "text": "Ruồi nổ"
+        },
+        {
+          "id": 111,
+          "text": "Phần lớn là vô hại, nhưng sẽ phát nổ khi bị kích động."
+        },
+        {
+          "id": 112,
+          "text": "Lăng kính khóa"
+        },
+        {
+          "id": 113,
+          "text": "Khóa mục tiêu rồi bắn. Hãy coi chừng tia laser của nó."
+        },
+        {
+          "id": 114,
+          "text": "Robot rơi"
+        },
+        {
+          "id": 115,
+          "text": "Tử thần từ trên cao. Nó sẽ cố xuyên qua ngươi. Có thể bị Đập cả khi đang rơi lẫn trước khi rơi."
+        },
+        {
+          "id": 116,
+          "text": "Ác quỷ rắn chắc"
+        },
+        {
+          "id": 117,
+          "text": "Một loài săn mồi đã học được cách sống sót trong những môi trường khắc nghiệt."
+        },
+        {
+          "id": 118,
+          "text": "Thạch nảy"
+        },
+        {
+          "id": 119,
+          "text": "Bắn ra hàng loạt đạn để tránh bị trúng đòn."
+        },
+        {
+          "id": 120,
+          "text": "Robot vệ binh"
+        },
+        {
+          "id": 121,
+          "text": "Nó sẽ tìm ra ngươi, và nó sẽ đuổi theo ngươi."
+        },
+        {
+          "id": 122,
+          "text": "Ruồi nổ trưởng thành"
+        },
+        {
+          "id": 123,
+          "text": "To hơn và hôi hơn chính nó thuở trước."
+        },
+        {
+          "id": 124,
+          "text": "Dơi lướt"
+        },
+        {
+          "id": 125,
+          "text": "Đừng quấy rầy nó, không thì nó sẽ lướt tới."
+        },
+        {
+          "id": 126,
+          "text": "Dơi phồng"
+        },
+        {
+          "id": 127,
+          "text": "Đừng xem thường cơ bắp của nó, người ta nói nó có thể nhai ngấu nghiến cả một con Ác quỷ."
+        },
+        {
+          "id": 128,
+          "text": "Robot trinh sát"
+        },
+        {
+          "id": 129,
+          "text": "Một robot vô hại chuyên trinh sát những kẻ xâm nhập trong ScourgeBringer. Mục đích duy nhất của chúng là làm mảng truyền tín hiệu cho các Robot báo động."
+        },
+        {
+          "id": 130,
+          "text": "Robot báo động"
+        },
+        {
+          "id": 131,
+          "text": "Một robot tự động báo động cho khu vực xung quanh và hệ thống phòng thủ của ScourgeBringer khi phát hiện xâm nhập."
+        },
+        {
+          "id": 132,
+          "text": "Robot phòng thủ"
+        },
+        {
+          "id": 133,
+          "text": "Một robot cổ xưa mang nhiệm vụ bảo vệ ScourgeBringer chống lại những kẻ xâm nhập."
+        },
+        {
+          "id": 134,
+          "text": "Ác quỷ sừng"
+        },
+        {
+          "id": 135,
+          "text": "Một ác quỷ đến từ vực sâu của thế giới chúng ta. Khó lường và hung hãn."
+        },
+        {
+          "id": 136,
+          "text": "Lăng kính truy tìm"
+        },
+        {
+          "id": 137,
+          "text": "Một phiên bản lăng kính tiến hóa hơn. Vừa bám theo mục tiêu vừa khai hỏa."
+        },
+        {
+          "id": 138,
+          "text": "Ác quỷ dị dạng"
+        },
+        {
+          "id": 139,
+          "text": "Một loài săn mồi đã chu du qua các chiều không gian và trở nên dị dạng."
+        },
+        {
+          "id": 140,
+          "text": "Bào tử"
+        },
+        {
+          "id": 141,
+          "text": "Một ký sinh trùng thông minh biết di chuyển, sinh sôi từ chính môi trường của nó."
+        },
+        {
+          "id": 142,
+          "text": "Thợ dệt"
+        },
+        {
+          "id": 143,
+          "text": "Một con nhện con bé nhỏ phun độc. Mẹ nó đâu rồi?"
+        },
+        {
+          "id": 144,
+          "text": "Ác quỷ rác thải"
+        },
+        {
+          "id": 145,
+          "text": "Một ác quỷ được nuôi dưỡng bằng rác thải. Cực kỳ độc hại."
+        },
+        {
+          "id": 146,
+          "text": "Bom lượng tử"
+        },
+        {
+          "id": 147,
+          "text": "Một sinh vật nổ có khả năng tự nhận thức. Nó sẽ phát nổ mỗi khi có thứ gì lại gần."
+        },
+        {
+          "id": 148,
+          "text": "Ác quỷ hỗn mang"
+        },
+        {
+          "id": 149,
+          "text": "Một dạng ác quỷ đến từ thế giới khác, sinh ra từ Hỗn mang."
+        },
+        {
+          "id": 150,
+          "text": "Vệ binh Máu"
+        },
+        {
+          "id": 151,
+          "text": "Một sinh vật sống nhờ Máu."
+        },
+        {
+          "id": 152,
+          "text": "Lăng kính Máu"
+        },
+        {
+          "id": 153,
+          "text": "Một lăng kính được tiếp năng lượng bởi chính Máu."
+        },
+        {
+          "id": 154,
+          "text": "Ruồi máu"
+        },
+        {
+          "id": 155,
+          "text": "Một con ruồi bị Máu làm tha hóa."
+        },
+        {
+          "id": 156,
+          "text": "Ong bắp cày độc"
+        },
+        {
+          "id": 157,
+          "text": "Coi chừng cái ngòi đốt hôi hám của nó."
+        },
+        {
+          "id": 158,
+          "text": "Robot cưa"
+        },
+        {
+          "id": 159,
+          "text": "Robot an ninh xoay tròn với lưỡi cưa sắc như dao cạo."
+        },
+        {
+          "id": 160,
+          "text": "Robot cua đỏ"
+        },
+        {
+          "id": 161,
+          "text": "Một phiên bản kích động của Robot cua thường."
+        },
+        {
+          "id": 162,
+          "text": "Thạch đỏ"
+        },
+        {
+          "id": 163,
+          "text": "Một con thạch dai hơn, nhưng vẫn nảy như cũ."
+        },
+        {
+          "id": 164,
+          "text": "Sên xanh"
+        },
+        {
+          "id": 165,
+          "text": "Coi chừng trần nhà, nó có thể rơi trúng ngươi và để lại một vết bẩn."
+        },
+        {
+          "id": 166,
+          "text": "Lăng kính phóng xạ"
+        },
+        {
+          "id": 167,
+          "text": "Một lăng kính phóng xạ bắn ra tia laser để lại những vệt độc hại."
+        },
+        {
+          "id": 168,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 169,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 170,
+          "text": "Ác quỷ Alpha"
+        },
+        {
+          "id": 171,
+          "text": "Kẻ săn mồi đứng đầu. Có thể phun ra một dòng đạn liên tục."
+        },
+        {
+          "id": 172,
+          "text": "Ác quỷ rắn chắc Alpha"
+        },
+        {
+          "id": 173,
+          "text": "Đòn đánh rất mạnh. An toàn hơn là tấn công từ bên sườn."
+        },
+        {
+          "id": 174,
+          "text": "Lăng kính khóa Alpha"
+        },
+        {
+          "id": 175,
+          "text": "Nếu nó khóa mục tiêu vào ngươi, tốt nhất là chạy đi!"
+        },
+        {
+          "id": 176,
+          "text": "Thạch Alpha"
+        },
+        {
+          "id": 177,
+          "text": "Vô hại, nhưng có thể nhanh chóng làm rối tung mọi thứ bằng đạn nếu nó sinh ra quá nhiều thạch."
+        },
+        {
+          "id": 178,
+          "text": "Tổ ruồi nổ"
+        },
+        {
+          "id": 179,
+          "text": "Ruồi nổ, ruồi nổ ở khắp nơi."
+        },
+        {
+          "id": 180,
+          "text": "Robot vệ binh Alpha"
+        },
+        {
+          "id": 181,
+          "text": "Một khối kim loại nặng nề, tốt nhất đừng để nó nổi giận. Phát bắn của nó có vùng nổ rất lớn."
+        },
+        {
+          "id": 182,
+          "text": "Ruồi nổ Alpha"
+        },
+        {
+          "id": 183,
+          "text": "Những con ruồi nổ có thể dính chặt vào nhau để hôi mãi mãi. Sự kích động chung của chúng sinh ra khí độc."
+        },
+        {
+          "id": 184,
+          "text": "Robot cua Alpha"
+        },
+        {
+          "id": 185,
+          "text": "Một phiên bản lớn hơn và thực sự nguy hiểm của Robot cua. Hãy núp khi nó lao tới."
+        },
+        {
+          "id": 186,
+          "text": "Robot tấn công"
+        },
+        {
+          "id": 187,
+          "text": "Một phiên bản nặng hơn của các robot cổ xưa, chủ động truy lùng và loại bỏ mọi thành tố lạ xâm nhập ScourgeBringer."
+        },
+        {
+          "id": 188,
+          "text": "Lăng kính truy tìm Alpha"
+        },
+        {
+          "id": 189,
+          "text": "Một bản nâng cấp nguy hiểm của lăng kính, bắn ra những tia laser cực rộng."
+        },
+        {
+          "id": 190,
+          "text": "Ác quỷ dị dạng Alpha"
+        },
+        {
+          "id": 191,
+          "text": "Một dị dạng sở hữu khả năng phun trào dồi dào."
+        },
+        {
+          "id": 192,
+          "text": "Bào tử Alpha"
+        },
+        {
+          "id": 193,
+          "text": "Một bào tử trưởng thành phóng ra cả một vòng tròn lớn chất ô nhiễm."
+        },
+        {
+          "id": 194,
+          "text": "Ác quỷ rác thải Alpha"
+        },
+        {
+          "id": 195,
+          "text": "Một loài săn mồi đã tận dụng trọn vẹn độc tính của đống rác thải mà nó sinh trưởng trong đó."
+        },
+        {
+          "id": 196,
+          "text": "Ignis Alpha"
+        },
+        {
+          "id": 197,
+          "text": "Một đốm lửa ma quái đã tiến hóa, to hơn và có thể duy trì ngọn lửa nuốt chửng vạn vật lâu hơn."
+        },
+        {
+          "id": 198,
+          "text": "Hộ vệ Ignis Alpha"
+        },
+        {
+          "id": 199,
+          "text": "Một thực thể bảo vệ được giao nhiệm vụ canh giữ những Ignis đồng loại."
+        },
+        {
+          "id": 200,
+          "text": "Bom lượng tử Alpha"
+        },
+        {
+          "id": 201,
+          "text": "Hãy chạy đi, nếu không sẽ bị mắc kẹt trong trường lượng tử của nó."
+        },
+        {
+          "id": 202,
+          "text": "Ác quỷ sừng Alpha"
+        },
+        {
+          "id": 203,
+          "text": "Một ác quỷ tàn bạo và dữ tợn. Nó bắn ra những luồng đạn khó lường."
+        },
+        {
+          "id": 204,
+          "text": "Ác quỷ hỗn mang Alpha"
+        },
+        {
+          "id": 205,
+          "text": "Một ác quỷ đã hấp thụ Hỗn mang từ ScourgeBringer."
+        },
+        {
+          "id": 206,
+          "text": "Vệ binh Máu Alpha"
+        },
+        {
+          "id": 207,
+          "text": "Một Vệ binh Máu phun trào ra mọi hướng."
+        },
+        {
+          "id": 208,
+          "text": "Kẻ canh gác Máu Alpha"
+        },
+        {
+          "id": 209,
+          "text": "Một dạng Vệ binh Máu có khả năng dịch chuyển tức thời."
+        },
+        {
+          "id": 210,
+          "text": "Khối Hỗn mang"
+        },
+        {
+          "id": 211,
+          "text": "Một tảng đá tự nhận thức được bản thân nhờ ở gần Hỗn mang."
+        },
+        {
+          "id": 212,
+          "text": "Robot cưa Alpha"
+        },
+        {
+          "id": 213,
+          "text": "Một robot sắc như dao cạo với xung lực mạnh."
+        },
+        {
+          "id": 214,
+          "text": "Lăng kính phóng xạ Alpha"
+        },
+        {
+          "id": 215,
+          "text": "Có người nói rằng những vệt độc hại là một âm mưu để trồng dưa chuột."
+        },
+        {
+          "id": 216,
+          "text": "Lăng kính Máu Alpha"
+        },
+        {
+          "id": 217,
+          "text": "Người chơi giỏi nhất trong giải đấu laser."
+        },
+        {
+          "id": 218,
+          "text": "Cỗ máy mắt"
+        },
+        {
+          "id": 219,
+          "text": "Một robot nhìn thấu mọi thứ, né tránh rất nhanh. Cực kỳ yếu trước các đòn Đập."
+        },
+        {
+          "id": 220,
+          "text": "Robot lăng kính Omega"
+        },
+        {
+          "id": 221,
+          "text": "Một cỗ máy cao cấp. Hãy cẩn thận mỗi khi nó di chuyển vào vị trí trung tâm."
+        },
+        {
+          "id": 222,
+          "text": "Nữ hoàng ruồi nổ"
+        },
+        {
+          "id": 223,
+          "text": "Mẹ của các loài ruồi, to lớn nhất và hôi hám nhất trong tất cả."
+        },
+        {
+          "id": 224,
+          "text": "Lăng kính truy tìm Omega"
+        },
+        {
+          "id": 225,
+          "text": "Một lăng kính tiên tiến, biết cách tận dụng môi trường xung quanh."
+        },
+        {
+          "id": 226,
+          "text": "Vua Ác quỷ sừng"
+        },
+        {
+          "id": 227,
+          "text": "Ai mà biết giữa loài ác quỷ lại có cả chế độ quân chủ chứ?"
+        },
+        {
+          "id": 228,
+          "text": "Ác quỷ cổ đại"
+        },
+        {
+          "id": 229,
+          "text": "Kẻ cổ xưa nhất trong các ác quỷ. Nó đã tinh thông những đợt đạn dày đặc."
+        },
+        {
+          "id": 230,
+          "text": "Ác quỷ rắn chắc nguyên thủy"
+        },
+        {
+          "id": 231,
+          "text": "Ác quỷ rắn chắc cổ xưa nhất, cứng như đinh."
+        },
+        {
+          "id": 232,
+          "text": "Robot cưa plasma"
+        },
+        {
+          "id": 233,
+          "text": "Một Robot cưa được trang bị máy cắt plasma, có thể bắn cả plasma dư thừa."
+        },
+        {
+          "id": 234,
+          "text": "Ác quỷ rác thải suy đồi"
+        },
+        {
+          "id": 235,
+          "text": "Một ác quỷ đã hòa mình làm một với đống rác thải."
+        },
+        {
+          "id": 236,
+          "text": "Ác quỷ dị dạng tiền sử"
+        },
+        {
+          "id": 237,
+          "text": "Một ác quỷ đến từ thời đại khác, cổ xưa bao nhiêu thì nguy hiểm bấy nhiêu."
+        },
+        {
+          "id": 238,
+          "text": "Bom sơ khai"
+        },
+        {
+          "id": 239,
+          "text": "Tích tắc... Đùng! Coi chừng vụ nổ cuối cùng của nó."
+        },
+        {
+          "id": 240,
+          "text": "Bào tử đầu tiên"
+        },
+        {
+          "id": 241,
+          "text": "Một bào tử thuộc chủng nguyên gốc, mạnh nhất và hiếm nhất."
+        },
+        {
+          "id": 242,
+          "text": "Ignis nguyên thủy"
+        },
+        {
+          "id": 243,
+          "text": "Một thực thể đốm lửa ma quái thô sơ và cổ xưa. Cổ xưa bao nhiêu thì nguy hiểm bấy nhiêu."
+        },
+        {
+          "id": 244,
+          "text": "Ác quỷ hỗn mang hoàng hôn"
+        },
+        {
+          "id": 245,
+          "text": "Chính là tinh chất của Hỗn mang."
+        },
+        {
+          "id": 246,
+          "text": "Robot cua nguyên bản"
+        },
+        {
+          "id": 247,
+          "text": "Phiên bản đầu tiên, và cũng là phiên bản tốt nhất của Robot cua."
+        },
+        {
+          "id": 248,
+          "text": "Mắt toàn tri"
+        },
+        {
+          "id": 249,
+          "text": "Một con mắt của EndMonger đã tự mọc ra sự sống của riêng mình."
+        },
+        {
+          "id": 250,
+          "text": "Thạch nguyên khởi"
+        },
+        {
+          "id": 251,
+          "text": "Mẹ của mọi loài thạch, thích tổ chức những bữa tiệc thạch."
+        },
+        {
+          "id": 252,
+          "text": "Gai nhọn"
+        },
+        {
+          "id": 253,
+          "text": "Nếu nghe thấy tiếng tách, tốt nhất hãy nhanh chân."
+        },
+        {
+          "id": 254,
+          "text": "Vòi phun độc"
+        },
+        {
+          "id": 255,
+          "text": "Ai biết thợ sửa ống nước giỏi không?"
+        },
+        {
+          "id": 256,
+          "text": "Khí độc tù đọng"
+        },
+        {
+          "id": 257,
+          "text": "Đó là hậu quả của việc để mặc lũ ruồi nổ."
+        },
+        {
+          "id": 258,
+          "text": "Hỗn mang"
+        },
+        {
+          "id": 259,
+          "text": "Một chất có thể biến đổi thành nhiều hình dạng. Có thể trấn an nó bằng một đòn Đập."
+        },
+        {
+          "id": 260,
+          "text": "Loại: cỗ máy"
+        },
+        {
+          "id": 261,
+          "text": "Loại: sinh vật"
+        },
+        {
+          "id": 262,
+          "text": "Loại: ác quỷ"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "entries": [
+        {
+          "id": 0,
+          "text": "LỘN NÉ"
+        },
+        {
+          "id": 1,
+          "text": "Kyhra bất tử trong lúc Lướt, nhưng đòn này không còn là đòn tấn công nữa và có thời gian hồi lâu hơn"
+        },
+        {
+          "id": 2,
+          "text": "LÕI DUNG HỢP"
+        },
+        {
+          "id": 3,
+          "text": "Năng lượng nạp đạn của BLAST.32 từ từ hồi tự động khi có kẻ địch xung quanh"
+        },
+        {
+          "id": 4,
+          "text": "LƯỢM ĐỒ TURBO"
+        },
+        {
+          "id": 5,
+          "text": "Thẩm phán rơi nhiều vật phẩm hơn, trong đó có ít nhất một vật phẩm hồi máu"
+        },
+        {
+          "id": 6,
+          "text": "QUÀ TẶNG TỨC THÌ"
+        },
+        {
+          "id": 7,
+          "text": "Nhận ngay một lượng Máu Thẩm phán dựa trên tiến trình hiện tại (10% tổng lượng đã tiêu)"
+        },
+        {
+          "id": 8,
+          "text": "KHÓA CHOÁNG"
+        },
+        {
+          "id": 9,
+          "text": "Kẻ địch bị choáng lâu hơn 50% (hoặc 25% với trùm) và chịu thêm 10% sát thương khi bị choáng"
+        },
+        {
+          "id": 10,
+          "text": "MẮT TINH"
+        },
+        {
+          "id": 11,
+          "text": "Hiển thị vị trí của mọi cửa hàng trên bản đồ ở mọi Cõi"
+        },
+        {
+          "id": 12,
+          "text": "COMBO SIÊU CẤP"
+        },
+        {
+          "id": 13,
+          "text": "Hệ số nhân combo tối đa tăng lên x3.0 và không thể giảm dưới x1.5 khi bị trúng đòn"
+        },
+        {
+          "id": 14,
+          "text": "BỘ GIẢM ĐE DỌA"
+        },
+        {
+          "id": 15,
+          "text": "Kẻ địch có ít hơn 25% sinh lực (10% với trùm)"
+        },
+        {
+          "id": 16,
+          "text": "CỬA HÀNG NHÂN TỪ"
+        },
+        {
+          "id": 17,
+          "text": "Giảm giá cửa hàng 5% cho mỗi HP đã mất (tối đa 50%)"
+        },
+        {
+          "id": 18,
+          "text": "ĐỒ NÓNG HỔI"
+        },
+        {
+          "id": 19,
+          "text": "Làm chậm đạn của kẻ địch xuống còn 60% tốc độ khi bạn đứng yên trên mặt đất"
+        },
+        {
+          "id": 20,
+          "text": "HẠ VŨ KHÍ"
+        },
+        {
+          "id": 21,
+          "text": "Vũ khí rơi ngẫu nhiên khi hoàn thành phòng"
+        },
+        {
+          "id": 22,
+          "text": "ĐÒN MIỄN PHÍ"
+        },
+        {
+          "id": 23,
+          "text": "Nhận ngay một điểm giáp, và thêm một điểm mỗi khi đến một Cõi mới"
+        },
+        {
+          "id": 24,
+          "text": "BÙA MAY MẮN"
+        },
+        {
+          "id": 25,
+          "text": "Tăng tỉ lệ rơi mọi loại vật phẩm khi hoàn thành phòng"
+        },
+        {
+          "id": 26,
+          "text": "DA DÀY"
+        },
+        {
+          "id": 27,
+          "text": "Tăng HP tối đa thêm 33%"
+        },
+        {
+          "id": 28,
+          "text": "QUYẾT TÂM"
+        },
+        {
+          "id": 29,
+          "text": "Hồi đầy HP, toàn bộ đạn và nạp đầy Cuồng nộ (nếu đã mở khóa)"
+        },
+        {
+          "id": 30,
+          "text": "TRƯỜNG TÊ LIỆT"
+        },
+        {
+          "id": 31,
+          "text": "Tăng thời gian bất tử giữa hai lần trúng đòn"
+        },
+        {
+          "id": 32,
+          "text": "CHẢY MÁU GẤP ĐÔI"
+        },
+        {
+          "id": 33,
+          "text": "Nhân đôi lượng Máu hiện có (hoặc cho 500 giọt máu nếu Máu hiện tại dưới 250)"
+        },
+        {
+          "id": 34,
+          "text": "LINH HỒN GẤU"
+        },
+        {
+          "id": 35,
+          "text": "Thêm 5% sát thương cho mỗi HP đã mất"
+        },
+        {
+          "id": 36,
+          "text": "SÀN NHÀ LÀ DUNG NHAM"
+        },
+        {
+          "id": 37,
+          "text": "Mỗi kẻ địch bị hạ khi không chạm đất, Kyhra nhận +10% sát thương kiếm (được phép chạy trên tường)"
+        },
+        {
+          "id": 38,
+          "text": "CUỒNG NỘ GẤP ĐÔI"
+        },
+        {
+          "id": 39,
+          "text": "Bạn có thể tích thêm một lượt Cuồng nộ"
+        },
+        {
+          "id": 40,
+          "text": "THỢ LƯỢM XỊN"
+        },
+        {
+          "id": 41,
+          "text": "Vật phẩm rơi ngẫu nhiên có 33% cơ hội có phẩm chất cao hơn, với 16% cơ hội biến thành phẩm chất hoàn hảo"
+        },
+        {
+          "id": 42,
+          "text": "CƯỜNG HÓA"
+        },
+        {
+          "id": 43,
+          "text": "Cuồng nộ tự hồi ngay cả khi không có kẻ địch xung quanh"
+        },
+        {
+          "id": 44,
+          "text": "BẺ ĐẠN"
+        },
+        {
+          "id": 45,
+          "text": "Cho 0.5 giây bất tử sau khi phản đạn thành công bằng Cú đập"
+        },
+        {
+          "id": 46,
+          "text": "BÀN THỜ HÀO PHÓNG"
+        },
+        {
+          "id": 47,
+          "text": "Mọi Bàn thờ Máu sau đó sẽ cho 4 Phước lành"
+        },
+        {
+          "id": 48,
+          "text": "CẮN ĐAU HƠN"
+        },
+        {
+          "id": 49,
+          "text": "Khi bạn bị đánh trúng, mọi kẻ địch bị đánh dấu trong 2.0 giây và chịu thêm 50% sát thương khi còn dấu"
+        },
+        {
+          "id": 50,
+          "text": "ĐÒN NẶNG"
+        },
+        {
+          "id": 51,
+          "text": "Đạn bị đập trúng gây thêm 50% sát thương"
+        },
+        {
+          "id": 52,
+          "text": "TỰ TIN TUYỆT ĐỐI"
+        },
+        {
+          "id": 53,
+          "text": "BLAST.32 gây thêm 5% sát thương cho mỗi phòng hoàn thành mà không bị đánh trúng. Đặt lại nếu bị trúng đòn, tối đa 50%"
+        },
+        {
+          "id": 54,
+          "text": "MOD TỨC THÌ"
+        },
+        {
+          "id": 55,
+          "text": "Thêm một mod ngẫu nhiên vào vũ khí hiện tại (hoặc thay thế một mod nếu vũ khí đã tối đa)"
+        },
+        {
+          "id": 56,
+          "text": "ÂN HUỆ MÁU"
+        },
+        {
+          "id": 57,
+          "text": "Gây thêm 5% sát thương cho mỗi 1000 Máu bạn đang giữ (tối đa 50%)"
+        },
+        {
+          "id": 58,
+          "text": "KẺ SĂN MỒI ĐỈNH CAO"
+        },
+        {
+          "id": 59,
+          "text": "Khi đầy HP, mọi sát thương tăng thêm 50%"
+        },
+        {
+          "id": 60,
+          "text": "CHỐNG CỰ CUỐI CÙNG"
+        },
+        {
+          "id": 61,
+          "text": "Khi chỉ còn 1 HP, mọi sát thương tăng thêm 50%"
+        },
+        {
+          "id": 62,
+          "text": "CỨ LĂN TIẾP"
+        },
+        {
+          "id": 63,
+          "text": "Đập vật phẩm trong cửa hàng không làm tăng giá của chúng"
+        },
+        {
+          "id": 64,
+          "text": "RỒNG NHANH HƠN"
+        },
+        {
+          "id": 65,
+          "text": "Giảm 50% thời gian hồi của Đấm Rồng"
+        },
+        {
+          "id": 66,
+          "text": "CÚ ĐẬP RỘNG HƠN"
+        },
+        {
+          "id": 67,
+          "text": "Tăng tầm với của Cú đập"
+        },
+        {
+          "id": 68,
+          "text": "ĐẤM RỒNG BỊ NGUYỀN"
+        },
+        {
+          "id": 69,
+          "text": "Đạn bị Đấm Rồng phản lại sẽ nhắm vào kẻ địch, nhưng thời gian hồi tăng 50%"
+        },
+        {
+          "id": 70,
+          "text": "HƠI THỞ THỨ HAI BỊ NGUYỀN"
+        },
+        {
+          "id": 71,
+          "text": "Khi HP về 0, bạn được cứu và hồi lại 34% HP tối đa, nhưng mất toàn bộ Phước lành"
+        },
+        {
+          "id": 72,
+          "text": "PHÁO KÍNH BỊ NGUYỀN"
+        },
+        {
+          "id": 73,
+          "text": "Mất 50% HP tối đa, nhưng gây thêm 50% sát thương kiếm"
+        },
+        {
+          "id": 74,
+          "text": "CÚ ĐẬP BỊ NGUYỀN"
+        },
+        {
+          "id": 75,
+          "text": "Thay vì phản đạn, Cú đập sẽ nạp năng lượng nạp đạn cho BLAST.32 khi đánh trúng đạn"
+        },
+        {
+          "id": 76,
+          "text": "ĐÒN ĐÁNH BỊ NGUYỀN"
+        },
+        {
+          "id": 77,
+          "text": "Tùy vào may mắn hiện tại, bạn có thể không mất HP khi bị trúng đòn, nhưng nếu không sẽ mất 2 HP"
+        },
+        {
+          "id": 78,
+          "text": "CHUYỂN HÓA BỊ NGUYỀN"
+        },
+        {
+          "id": 79,
+          "text": "Chuyển toàn bộ Máu Thẩm phán kiếm được trong lượt chơi này thành Máu thường (1 đổi 1000)"
+        },
+        {
+          "id": 80,
+          "text": "SINH LỰC BỊ NGUYỀN"
+        },
+        {
+          "id": 81,
+          "text": "Mất 67% HP tối đa và vật phẩm hồi máu không còn tác dụng, nhưng bạn nhận 1 HP mỗi 1000 Máu thu thập"
+        },
+        {
+          "id": 82,
+          "text": "GIAO KÈO BỊ NGUYỀN"
+        },
+        {
+          "id": 83,
+          "text": "Hồi lại 50% HP, nhưng vũ khí của bạn sẽ bị thay bằng súng lục mặc định không có mod"
+        },
+        {
+          "id": 84,
+          "text": "VŨ KHÍ BỊ NGUYỀN"
+        },
+        {
+          "id": 85,
+          "text": "Nâng cấp vũ khí của bạn thành vũ khí tối đa cùng loại, nhưng bạn mất 50% HP tối đa"
+        },
+        {
+          "id": 86,
+          "text": "MOD BỊ NGUYỀN"
+        },
+        {
+          "id": 87,
+          "text": "Hiệu ứng mod vũ khí mạnh hơn 50%, nhưng sát thương vũ khí yếu hơn 50%"
+        },
+        {
+          "id": 88,
+          "text": "ĐẠN BỊ NGUYỀN"
+        },
+        {
+          "id": 89,
+          "text": "Mỗi viên đạn bắn ra cũng tiêu hao 200 Máu, nhưng mạnh hơn 100%"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "entries": [
+        {
+          "id": 0,
+          "text": "ĐẬP ĐẤT"
+        },
+        {
+          "id": 1,
+          "text": "Tạo ra đòn sóng xung kích khi tiếp đất sau một cú Lướt."
+        },
+        {
+          "id": 2,
+          "text": "DỊCH CHUYỂN NHANH"
+        },
+        {
+          "id": 3,
+          "text": "Cho phép dịch chuyển nhanh đến mọi phòng đã ghé qua từ bản đồ."
+        },
+        {
+          "id": 4,
+          "text": "COMBO"
+        },
+        {
+          "id": 5,
+          "text": "Xây dựng thanh combo dựa trên tốc độ và sự đa dạng đòn đánh của bạn. Thanh càng lớn, càng nhiều giọt máu! Combo bị giảm một nửa nếu bị đánh trúng."
+        },
+        {
+          "id": 6,
+          "text": "LA BÀN CON QUAY"
+        },
+        {
+          "id": 7,
+          "text": "Khi đứng yên, BLAST.32 sẽ chỉ về Hộ vệ tiếp theo, hoặc về Thẩm phán nếu các Hộ vệ đã bị hạ."
+        },
+        {
+          "id": 8,
+          "text": "GÓI KHỞI ĐẦU"
+        },
+        {
+          "id": 9,
+          "text": "Cho phép bắt đầu lượt chơi với 500 giọt máu và combo x2.0"
+        },
+        {
+          "id": 10,
+          "text": "HÍT THỞ SÂU"
+        },
+        {
+          "id": 11,
+          "text": "Combo tan chậm hơn 25% khi không có kẻ địch xung quanh và ngừng hoàn toàn ở gần cửa hàng hoặc bàn thờ."
+        },
+        {
+          "id": 12,
+          "text": "COMBO CHÍ MẠNG"
+        },
+        {
+          "id": 13,
+          "text": "Hạ gục kẻ địch được tính gấp đôi cho combo đang diễn ra."
+        },
+        {
+          "id": 14,
+          "text": "CUỒNG NỘ"
+        },
+        {
+          "id": 15,
+          "text": "Cho phép thực hiện Cuồng nộ, hồi theo thời gian và phá hủy mọi đạn của kẻ địch."
+        },
+        {
+          "id": 16,
+          "text": "SỐNG NGUY HIỂM"
+        },
+        {
+          "id": 17,
+          "text": "Đập một vật phẩm nhặt được có 40% cơ hội biến nó thành phiên bản cao cấp hơn của cùng vật phẩm đó (nếu không, vật phẩm chuyển thành 25% giá trị Máu của nó)."
+        },
+        {
+          "id": 18,
+          "text": "GẬY CHÍ TỬ"
+        },
+        {
+          "id": 19,
+          "text": "Cho phép ném đạn trả lại kẻ địch bằng Cú đập, gây nhiều sát thương khi va chạm, đồng thời dùng lực đó để nạp lại một phần BLAST.32."
+        },
+        {
+          "id": 20,
+          "text": "CÚ ĐẬP CÔNG PHÁ"
+        },
+        {
+          "id": 21,
+          "text": "Kẻ địch bị đập sẽ bị bắn về phía kẻ địch khác, gây thêm sát thương khi va chạm (và làm choáng chúng nếu chúng dễ bị choáng)."
+        },
+        {
+          "id": 22,
+          "text": "ĐẤM RỒNG"
+        },
+        {
+          "id": 23,
+          "text": "Cho phép kết hợp đòn Đập và Lướt để thực hiện đòn phản công tàn bạo nhất. Có thời gian hồi 4.0 giây."
+        },
+        {
+          "id": 24,
+          "text": "LỰC XOẮN CỰC ĐẠI"
+        },
+        {
+          "id": 25,
+          "text": "Kẻ địch càng bị chém liên tục nhiều lần, Cú đập giáng lên nó càng mạnh."
+        },
+        {
+          "id": 26,
+          "text": "GHI ĐÈ THỦ CÔNG"
+        },
+        {
+          "id": 27,
+          "text": "Cho phép ưu tiên một vùng tấn công trong lúc Cuồng nộ bằng cách nhắm."
+        },
+        {
+          "id": 28,
+          "text": "CẮN TRẢ"
+        },
+        {
+          "id": 29,
+          "text": "Khi kẻ địch đánh trúng bạn, nó sẽ bị đánh dấu trong 2.0 giây và chịu thêm 50% sát thương khi còn dấu."
+        },
+        {
+          "id": 30,
+          "text": "CUỒNG NỘ TÍCH TỤ"
+        },
+        {
+          "id": 31,
+          "text": "Đạn bị Cuồng nộ phá hủy sẽ chuyển thành đạn cho BLAST.32, và có thể cả HP."
+        },
+        {
+          "id": 32,
+          "text": "DA GỖ SỒI"
+        },
+        {
+          "id": 33,
+          "text": "Tăng vĩnh viễn 1 HP tối đa."
+        },
+        {
+          "id": 34,
+          "text": "DẺO DAI"
+        },
+        {
+          "id": 35,
+          "text": "Tăng vĩnh viễn 2 HP tối đa."
+        },
+        {
+          "id": 36,
+          "text": "BARRY BẨN"
+        },
+        {
+          "id": 37,
+          "text": "Đạn bắn từ BLAST.32 gây thêm 50% sát thương lên kẻ địch bị choáng."
+        },
+        {
+          "id": 38,
+          "text": "LIÊN KẾT LƯỚT"
+        },
+        {
+          "id": 39,
+          "text": "Bạn có thể thực hiện một đòn Lướt tấn công rất dài ngay sau khi hạ gục kẻ địch bằng đòn Lướt."
+        },
+        {
+          "id": 40,
+          "text": "KẾT TINH"
+        },
+        {
+          "id": 41,
+          "text": "Máu tích lũy được chuyển thành Máu Thẩm phán khi quay về Cây sau khi bị hạ gục (1 đổi 1300)."
+        },
+        {
+          "id": 42,
+          "text": "ĐẶT CƯỢC"
+        },
+        {
+          "id": 43,
+          "text": "Đập một vật phẩm của Greed sẽ biến nó thành một vật phẩm hiếm hơn cùng loại, cộng thêm 50% vào giá dự kiến (tối đa 200%, và xoay vòng 3 vật phẩm)."
+        },
+        {
+          "id": 44,
+          "text": "CHẤN ĐỘNG"
+        },
+        {
+          "id": 45,
+          "text": "Kẻ địch bị đập sẽ bị choáng lâu hơn 50% (hoặc 25% với Thẩm phán) nếu chúng va vào tường hoặc kẻ địch khác trong lúc bị choáng."
+        },
+        {
+          "id": 46,
+          "text": "PHƯỚC LÀNH BỀN BỈ"
+        },
+        {
+          "id": 47,
+          "text": "Cho phép bắt đầu lượt chơi với một Phước lành Máu ngẫu nhiên từ lượt trước, với điều kiện bạn đã tìm thấy ít nhất 3 Phước lành trong lượt chơi trước."
+        },
+        {
+          "id": 48,
+          "text": "TÁT KHỨ HỒI"
+        },
+        {
+          "id": 49,
+          "text": "Lướt vào kẻ địch đang choáng sẽ kéo dài thời gian choáng thêm 50%."
+        },
+        {
+          "id": 50,
+          "text": "CHIẾN NÀO"
+        },
+        {
+          "id": 51,
+          "text": "Cho phép hiến tế HP tại Bàn thờ Máu để nhận một bộ Phước lành mới."
+        },
+        {
+          "id": 52,
+          "text": "BỊ NGUYỀN RỦA"
+        },
+        {
+          "id": 53,
+          "text": "Mở khóa các Bàn thờ Bị nguyền. Bạn sẽ phải chọn ít nhất một cái mỗi lượt chơi."
+        },
+        {
+          "id": 54,
+          "text": "KẺ TÌM CHÂN LÝ"
+        },
+        {
+          "id": 55,
+          "text": "Bạn đã chối bỏ Phán quyết của Kriterion. Cho phép tiếp cận Rễ Hỗn mang bằng cách lặn xuống hồ nước cạnh Cây. Biết đâu có gì ở phía bên kia?"
+        },
+        {
+          "id": 56,
+          "text": "THẤU HIỂU SÂU SẮC"
+        },
+        {
+          "id": 57,
+          "text": "Cho phép bạn hiểu ngôn ngữ viết trên các phiến đá."
+        },
+        {
+          "id": 58,
+          "text": "MƯA MÁU"
+        },
+        {
+          "id": 59,
+          "text": "Thẩm phán rơi thêm 200% Máu Thẩm phán."
+        },
+        {
+          "id": 60,
+          "text": "CHÂN LÝ"
+        },
+        {
+          "id": 61,
+          "text": "Kriterion sẽ định đoạt số phận của nhân loại. Bạn sẽ không thể đến được nơi phía bên kia Phán quyết của nó."
+        },
+        {
+          "id": 62,
+          "text": "Bạn sẽ thách thức Phán quyết của Kriterion và đến được nơi phía bên kia."
+        },
+        {
+          "id": 63,
+          "text": "Bạn sẽ thách thức Phán quyết của Kriterion và đến được nơi phía bên kia."
+        },
+        {
+          "id": 64,
+          "text": "ĐỘ KHÓ"
+        },
+        {
+          "id": 65,
+          "text": "Độ khó giữ nguyên mức thường."
+        },
+        {
+          "id": 66,
+          "text": "50% số phòng sẽ khó hơn."
+        },
+        {
+          "id": 67,
+          "text": "Tất cả các phòng sẽ khó hơn."
+        },
+        {
+          "id": 68,
+          "text": "MÁU"
+        },
+        {
+          "id": 69,
+          "text": "Lượng giọt máu nhận được giữ nguyên mức thường."
+        },
+        {
+          "id": 70,
+          "text": "Bạn sẽ nhận ít hơn 50% giọt máu."
+        },
+        {
+          "id": 71,
+          "text": "Bạn sẽ không nhận được giọt máu nào."
+        },
+        {
+          "id": 72,
+          "text": "KẺ ĐỊCH"
+        },
+        {
+          "id": 73,
+          "text": "Kẻ địch giữ nguyên mức thường."
+        },
+        {
+          "id": 74,
+          "text": "Kẻ địch và trùm sẽ có thêm 50% HP."
+        },
+        {
+          "id": 75,
+          "text": "Kẻ địch và trùm sẽ có thêm 100% HP, hung dữ hơn và di chuyển nhanh hơn."
+        },
+        {
+          "id": 76,
+          "text": "CÕI"
+        },
+        {
+          "id": 77,
+          "text": "Kích thước các Cõi giữ nguyên mức thường."
+        },
+        {
+          "id": 78,
+          "text": "Mọi Cõi sẽ có tối thiểu 20 phòng."
+        },
+        {
+          "id": 79,
+          "text": "Mọi Cõi sẽ có tối thiểu 25 phòng."
+        },
+        {
+          "id": 80,
+          "text": "HP TỐI ĐA"
+        },
+        {
+          "id": 81,
+          "text": "HP tối đa của bạn giữ nguyên mức thường."
+        },
+        {
+          "id": 82,
+          "text": "Bạn sẽ bắt đầu Thử thách với 3 HP tối đa."
+        },
+        {
+          "id": 83,
+          "text": "Bạn sẽ bắt đầu Thử thách với 1 HP tối đa."
+        },
+        {
+          "id": 84,
+          "text": "HP"
+        },
+        {
+          "id": 85,
+          "text": "Tỉ lệ rơi vật phẩm hồi máu giữ nguyên mức thường."
+        },
+        {
+          "id": 86,
+          "text": "50% vật phẩm hồi máu sẽ bị thay bằng dưa leo."
+        },
+        {
+          "id": 87,
+          "text": "Tất cả vật phẩm hồi máu sẽ bị thay bằng dưa leo."
+        },
+        {
+          "id": 88,
+          "text": "THỬ THÁCH LEO THANG"
+        },
+        {
+          "id": 89,
+          "text": "Số HP mất mỗi lần trúng đòn giữ nguyên mức thường."
+        },
+        {
+          "id": 90,
+          "text": "Sau mỗi Cõi hoàn thành, bạn sẽ mất thêm một HP mỗi lần trúng đòn."
+        },
+        {
+          "id": 91,
+          "text": "Sau mỗi Cõi hoàn thành, bạn sẽ mất thêm một HP mỗi lần trúng đòn."
+        },
+        {
+          "id": 92,
+          "text": "THỬ THÁCH ÁP BỨC"
+        },
+        {
+          "id": 93,
+          "text": "Các đợt kẻ địch giữ nguyên mức thường."
+        },
+        {
+          "id": 94,
+          "text": "Đợt kẻ địch tiếp theo sẽ được kích hoạt ngay khi chỉ còn 3 kẻ địch."
+        },
+        {
+          "id": 95,
+          "text": "Đợt kẻ địch tiếp theo sẽ được kích hoạt ngay khi chỉ còn 3 kẻ địch."
+        },
+        {
+          "id": 96,
+          "text": "THỬ THÁCH NGUY HIỂM"
+        },
+        {
+          "id": 97,
+          "text": "Bẫy giữ nguyên mức thường."
+        },
+        {
+          "id": 98,
+          "text": "Bẫy sẽ gây 4 điểm sát thương."
+        },
+        {
+          "id": 99,
+          "text": "Bẫy sẽ gây 4 điểm sát thương."
+        },
+        {
+          "id": 100,
+          "text": "THỬ THÁCH NHẢY"
+        },
+        {
+          "id": 101,
+          "text": "Bạn có thể đứng trên mặt đất."
+        },
+        {
+          "id": 102,
+          "text": "Khi có kẻ địch xung quanh, bạn mất một HP mỗi khi đứng trên mặt đất quá 1.0 giây."
+        },
+        {
+          "id": 103,
+          "text": "Khi có kẻ địch xung quanh, bạn mất một HP mỗi khi đứng trên mặt đất quá 1.0 giây."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "entries": [
+        {
+          "id": 0,
+          "text": "GARO"
+        },
+        {
+          "id": 1,
+          "text": "GREED"
+        },
+        {
+          "id": 2,
+          "text": "BLAST.32"
+        },
+        {
+          "id": 3,
+          "text": "PEPPY"
+        },
+        {
+          "id": 4,
+          "text": "XIP'OS"
+        },
+        {
+          "id": 5,
+          "text": "LEFANU"
+        },
+        {
+          "id": 6,
+          "text": "Chào mừng, cưng.\nMột cô gái trẻ như cưng làm gì ở một nơi như thế này?"
+        },
+        {
+          "id": 7,
+          "text": "Thử Luyện, phải rồi, phải rồi. \nCao thượng thay, hehe...\nChà, ta có thể giúp được đấy!"
+        },
+        {
+          "id": 8,
+          "text": "Ta là Greed, đến để phục vụ cưng.\nThương nhân lang thang và kẻ mê Máu chính hiệu."
+        },
+        {
+          "id": 9,
+          "text": "Điều gì có thể làm cưng vui đây?\nCứ xem đi, \nđừng ngại..."
+        },
+        {
+          "id": 10,
+          "text": "À và, ta không lấy tiền.\nTa muốn những giọt máu sáng bóng của cưng...\nQuanh đây chúng có ích lắm..."
+        },
+        {
+          "id": 11,
+          "text": "Lúc nào rảnh ghé chơi nhé—ý ta là, mang theo giọt máu ấy."
+        },
+        {
+          "id": 12,
+          "text": "Cứ tự nhiên, hehehe..."
+        },
+        {
+          "id": 13,
+          "text": "Hừmmm, ta ngửi thấy Máu..."
+        },
+        {
+          "id": 14,
+          "text": "Hừmmm, ta ngửi thấy hơi mách lẻo. \nCó ai đó không? Peppy, là cậu đấy à?\nCái thằng nhóc chết tiệt đó đâu rồi..."
+        },
+        {
+          "id": 15,
+          "text": "*Đếm máu của mình* \nMột trăm bốn mươi bảy, \nmột trăm bốn mươi tám... \nMột trăm... Ah!"
+        },
+        {
+          "id": 16,
+          "text": "Kyhra! Cưng muốn gì nào?\nĐây không phải ăn trộm, đây là để nó sinh sôi thêm."
+        },
+        {
+          "id": 17,
+          "text": "Ta đói quá... Sao ta vẫn thấy đói?"
+        },
+        {
+          "id": 18,
+          "text": "Chào mừng trở lại, cưng.\nĐể xem cưng mạnh đến đâu nào..."
+        },
+        {
+          "id": 19,
+          "text": "Giọt máu của cưng là ngon nhất..."
+        },
+        {
+          "id": 20,
+          "text": "Thật vui khi gặp lại cưng..."
+        },
+        {
+          "id": 21,
+          "text": "Hừm... Suy nghĩ, suy nghĩ... *ho* *ho*"
+        },
+        {
+          "id": 22,
+          "text": "Hừm, cái đầu chết tiệt... *ho*"
+        },
+        {
+          "id": 23,
+          "text": "Sao ta không nhớ ra nhỉ? Thôi kệ."
+        },
+        {
+          "id": 24,
+          "text": "Ta phải tìm kiếm sự thật...\nHay là thôi?"
+        },
+        {
+          "id": 25,
+          "text": "Hãy quay lại nhé, ta sẽ có câu trả lời. *ho*"
+        },
+        {
+          "id": 26,
+          "text": "Ah!! *ho*\nChào mừng đến với Cây Ngân Vang.\nChính Cây ấy giữ cho chúng ta sống."
+        },
+        {
+          "id": 27,
+          "text": "Ta là ai nhỉ? \n... Ga-... Garo, chắc vậy? Ta đến từ Đoàn Thám Hiểm 6. Hay là 16 nhỉ?"
+        },
+        {
+          "id": 28,
+          "text": "Cháu không phải kẻ tìm kiếm...\nĐể xem nào... Một chiến binh...\nThôi kệ. *ho*"
+        },
+        {
+          "id": 29,
+          "text": "Ta đã chờ ở đây từ vĩnh cửu. Để giúp những ai cần ta. Điều đó ta nhớ."
+        },
+        {
+          "id": 30,
+          "text": "Giờ thì đi đi! Máu... Máu là sức mạnh... Hừm, ta cần suy nghĩ."
+        },
+        {
+          "id": 31,
+          "text": "Món Quà... *ho*\nCái Bàn thờ nhỏ phát sáng cạnh Cây...\nSuy nghĩ, suy nghĩ..."
+        },
+        {
+          "id": 32,
+          "text": "Vậy là cháu đã gặp Greed..."
+        },
+        {
+          "id": 33,
+          "text": "Hắn đã ở đây rất, rất lâu rồi. \nNhưng không lâu hơn ta đâu.\n *ho*"
+        },
+        {
+          "id": 34,
+          "text": "Cháu không nên giao dịch với hắn.\nMáu... Quá quý giá... Quá nguy hiểm."
+        },
+        {
+          "id": 35,
+          "text": "ZzzZzzzz..."
+        },
+        {
+          "id": 36,
+          "text": "Zzz... Không... Nữa... Dưa chuột"
+        },
+        {
+          "id": 37,
+          "text": "ZzzZZz... Zzz..."
+        },
+        {
+          "id": 38,
+          "text": "ZzzZZZzzzz... pi... ơ... pi—za..."
+        },
+        {
+          "id": 39,
+          "text": "Zzz... Sự thật... Tìm..."
+        },
+        {
+          "id": 40,
+          "text": "Chúng ta không biết nó từ đâu đến.\n\nChúng ta đã đánh mất mốc thời gian và địa điểm, cả những kinh văn của thời tăm tối ấy."
+        },
+        {
+          "id": 41,
+          "text": "Nó đã phá hủy các thành phố, chúng ta vẫn lang thang trên những di tích.\n\nNó đã giết không biết bao nhiêu, giờ chúng ta còn quá ít. \n\nNó di chuyển và du hành, như chúng ta di chuyển và chạy trốn."
+        },
+        {
+          "id": 42,
+          "text": "Chúng ta gọi nó là ScourgeBringer. \n\nVài người đã mạo hiểm bước vào, hy vọng tìm được câu trả lời.\n\nNhưng chưa ai từng trở ra từ đáy sâu của nó."
+        },
+        {
+          "id": 43,
+          "text": "Kyhra.\n\nHãy tiến bước, cháu.\nCháu là người mạnh nhất trong tất cả chúng ta."
+        },
+        {
+          "id": 44,
+          "text": "Hãy khám phá tội lỗi không thể gọi thành lời mà chúng ta đã gây ra. \n\nĐối mặt Thử Luyện, thay đổi Phán Xét."
+        },
+        {
+          "id": 45,
+          "text": "ScourgeBringer đang chờ đợi..."
+        },
+        {
+          "id": 46,
+          "text": "Tiếp tục"
+        },
+        {
+          "id": 47,
+          "text": "Phát hiện môi trường đối địch. Kích hoạt giao thức chống đe dọa. Hãy tiến hành thận trọng."
+        },
+        {
+          "id": 48,
+          "text": "Đang phong tỏa. Phát hiện mối đe dọa không xác định. Đề xuất dùng vũ lực để gỡ phong tỏa."
+        },
+        {
+          "id": 49,
+          "text": "Kẻ địch ngoài tầm với. Đề xuất dùng đòn Lướt để tiếp cận mối đe dọa ở xa."
+        },
+        {
+          "id": 50,
+          "text": "Cảnh báo. Bạn có thể bị thương khi dùng đòn Lướt."
+        },
+        {
+          "id": 51,
+          "text": "Cần tầm với xa để thoát ra. Đề xuất kết hợp nhảy đôi với đòn Lướt."
+        },
+        {
+          "id": 52,
+          "text": "Đã phân tích điểm yếu. Một cú Đập mạnh sẽ rất hiệu quả nếu canh đúng thời điểm."
+        },
+        {
+          "id": 53,
+          "text": "Kích hoạt vũ khí tầm xa. Các đơn vị BLAST.32 có thể bắn đạn bằng năng lượng. Năng lượng được nạp lại nhờ lực va chạm của người dùng."
+        },
+        {
+          "id": 54,
+          "text": "Đề xuất dùng lực cận chiến để nạp lại năng lượng cho đơn vị BLAST.32."
+        },
+        {
+          "id": 55,
+          "text": "Đã nạp lại vũ khí. Đạn tầm xa sẵn sàng. Bắn để nhanh chóng dẹp bỏ mối đe dọa."
+        },
+        {
+          "id": 56,
+          "text": "Phát hiện biến dạng lượng tử. Đang phân tích..."
+        },
+        {
+          "id": 57,
+          "text": "Xác định được cổng dẫn đến nơi không xác định. Có thể là lối thoát. Kích hoạt cảm biến bản đồ."
+        },
+        {
+          "id": 58,
+          "text": "Nếu muốn sống sót, \nhãy nhận Máu.\n\nNếu muốn Thử Luyện,\nhãy nhận Máu. \n\nNếu tìm kiếm Phán Xét,\nhãy nhận Máu.\n\nMáu ban sức mạnh.\nSức mạnh để tạo ra Hỗn mang.\nHãy tìm sức mạnh."
+        },
+        {
+          "id": 59,
+          "text": "Đang đến địa điểm không xác định. Phát hiện mật độ mối đe dọa cao. Cần cực kỳ thận trọng."
+        },
+        {
+          "id": 60,
+          "text": "Hầm đã bị niêm phong. Phát hiện biến dạng lượng tử phía bên kia."
+        },
+        {
+          "id": 61,
+          "text": "Phát hiện hoạt động địa chấn. Việc dẹp bỏ mối đe dọa này có thể đã mở thông lối thoát."
+        },
+        {
+          "id": 62,
+          "text": "Khám phá hoàn tất. Chiến lợi phẩm đã được tối đa hóa."
+        },
+        {
+          "id": 63,
+          "text": "Suỵt, cậu kia!\nCậu mới đến, đúng không?"
+        },
+        {
+          "id": 64,
+          "text": "Cậu đã nói chuyện với Garo chưa? \nCậu làm việc với ông ấy à? Tốt!"
+        },
+        {
+          "id": 65,
+          "text": "Tớ là Peppy!"
+        },
+        {
+          "id": 66,
+          "text": "Tớ thấy cậu cần giúp đỡ.\nĐây, cầm lấy này!"
+        },
+        {
+          "id": 67,
+          "text": "Không, tớ không muốn Máu của cậu.\nCậu không nên cho đi như thế.\nMáu còn hơn cả sức mạnh..."
+        },
+        {
+          "id": 68,
+          "text": "Bảo trọng nhé!"
+        },
+        {
+          "id": 69,
+          "text": "Tớ thấy cậu đang làm tốt lắm.\nCho tớ thêm chút gia vị nhé?"
+        },
+        {
+          "id": 70,
+          "text": "Thỏa thuận thế này:\nđến một Cõi đủ nhanh,\nvà tớ sẽ ở đó để làm cậu bất ngờ!"
+        },
+        {
+          "id": 71,
+          "text": "Tớ được gì nào?\nSự khinh bỉ của Greed.\nMà với tớ thế là ổn."
+        },
+        {
+          "id": 72,
+          "text": "Đây là món quà chúc mừng đầu tiên của cậu!\nCố lên nhé!"
+        },
+        {
+          "id": 73,
+          "text": "Cần giúp một tay không? Cầm lấy này!"
+        },
+        {
+          "id": 74,
+          "text": "Ồ, tớ tìm được cái này cho cậu..."
+        },
+        {
+          "id": 75,
+          "text": "Suỵt, cái này cho cậu."
+        },
+        {
+          "id": 76,
+          "text": "Cầm lấy này, bạn của tớ!"
+        },
+        {
+          "id": 77,
+          "text": "Cái này sẽ giúp cậu..."
+        },
+        {
+          "id": 78,
+          "text": "Hú! Giỏi lắm!\nCậu đang nhanh hơn đồng hồ đấy!"
+        },
+        {
+          "id": 79,
+          "text": "Nhanh hơn cả nhím.\nCái này cho cậu!"
+        },
+        {
+          "id": 80,
+          "text": "Đúng giờ đấy, tớ sắp đi rồi.\nMay cho cậu, tớ vẫn còn một món quà."
+        },
+        {
+          "id": 81,
+          "text": "Đã hứa là làm.\nĐây là quà cho cậu!"
+        },
+        {
+          "id": 82,
+          "text": "Gửi lời chào tới Garo giúp tớ nhé."
+        },
+        {
+          "id": 83,
+          "text": "Bảo trọng ngoài kia nhé."
+        },
+        {
+          "id": 84,
+          "text": "Nhớ nhé, Máu là sức mạnh..."
+        },
+        {
+          "id": 85,
+          "text": "Tớ không nên ở lại đây..."
+        },
+        {
+          "id": 86,
+          "text": "Dạo này cậu có gặp Greed không?"
+        },
+        {
+          "id": 87,
+          "text": "Peppy tốt bụng dạo này thế nào?\nỪ, ừ, đôi khi bọn ta có nói chuyện..."
+        },
+        {
+          "id": 88,
+          "text": "Khác với ta, nó có thể đi lại,\ntrông chừng ai đó giúp ta...\n*ho*"
+        },
+        {
+          "id": 89,
+          "text": "Vậy là cưng đã nói chuyện với Peppy. May mắn thật đấy. \nLần sau gặp nó, nhắn giúp là ta cũng muốn nói chuyện với nó nhé.\nHehehe..."
+        },
+        {
+          "id": 90,
+          "text": "Phát hiện công nghệ có nguồn gốc Trái Đất. Đề xuất điều tra để thu thập thông tin."
+        },
+        {
+          "id": 91,
+          "text": "Không tìm thấy"
+        },
+        {
+          "id": 92,
+          "text": "Nhật ký #01"
+        },
+        {
+          "id": 93,
+          "text": "Nhật ký #02"
+        },
+        {
+          "id": 94,
+          "text": "Nhật ký #03"
+        },
+        {
+          "id": 95,
+          "text": "Nhật ký #04"
+        },
+        {
+          "id": 96,
+          "text": "Nhật ký #05"
+        },
+        {
+          "id": 97,
+          "text": "Nhật ký #06"
+        },
+        {
+          "id": 98,
+          "text": "Nhật ký #07"
+        },
+        {
+          "id": 99,
+          "text": "Nhật ký #08"
+        },
+        {
+          "id": 100,
+          "text": "Nhật ký #09"
+        },
+        {
+          "id": 101,
+          "text": "Nhật ký #10"
+        },
+        {
+          "id": 102,
+          "text": "Nhật ký #11"
+        },
+        {
+          "id": 103,
+          "text": "Nhật ký #12"
+        },
+        {
+          "id": 104,
+          "text": "Nhật ký #13"
+        },
+        {
+          "id": 105,
+          "text": "Nhật ký #14"
+        },
+        {
+          "id": 106,
+          "text": "Nhật ký #15"
+        },
+        {
+          "id": 107,
+          "text": "Đĩa Lạ 1"
+        },
+        {
+          "id": 108,
+          "text": "Đĩa Lạ 2"
+        },
+        {
+          "id": 109,
+          "text": "Đĩa Lạ 3"
+        },
+        {
+          "id": 110,
+          "text": "Đĩa Lạ 4"
+        },
+        {
+          "id": 111,
+          "text": "Đĩa Lạ 5"
+        },
+        {
+          "id": 112,
+          "text": "Báo cáo Nhiệm vụ 1"
+        },
+        {
+          "id": 113,
+          "text": "Báo cáo Nhiệm vụ 2"
+        },
+        {
+          "id": 114,
+          "text": "Báo cáo Nhiệm vụ 3"
+        },
+        {
+          "id": 115,
+          "text": "Báo cáo Nhiệm vụ 4"
+        },
+        {
+          "id": 116,
+          "text": "Báo cáo Nhiệm vụ 5"
+        },
+        {
+          "id": 117,
+          "text": "Đĩa bị hỏng"
+        },
+        {
+          "id": 118,
+          "text": "Đĩa cổ xưa"
+        },
+        {
+          "id": 119,
+          "text": "Đĩa cũ"
+        },
+        {
+          "id": 120,
+          "text": "Đĩa của học giả"
+        },
+        {
+          "id": 121,
+          "text": "Đĩa khai sáng"
+        },
+        {
+          "id": 122,
+          "text": "Đã nhận nhật ký. Đĩa Lạ 1. Đang phát lại..."
+        },
+        {
+          "id": 123,
+          "text": "Đã nhận nhật ký. Đĩa Lạ 2. Đang phát lại..."
+        },
+        {
+          "id": 124,
+          "text": "Đã nhận nhật ký. Đĩa Lạ 3. Đang phát lại..."
+        },
+        {
+          "id": 125,
+          "text": "Đã nhận nhật ký. Đĩa Lạ 4. Đang phát lại..."
+        },
+        {
+          "id": 126,
+          "text": "Đã nhận nhật ký. Đĩa Lạ 5. Đang phát lại..."
+        },
+        {
+          "id": 127,
+          "text": "Đã nhận nhật ký. Báo cáo Nhiệm vụ 1. Đang phát lại..."
+        },
+        {
+          "id": 128,
+          "text": "Đã nhận nhật ký. Báo cáo Nhiệm vụ 2. Đang phát lại..."
+        },
+        {
+          "id": 129,
+          "text": "Đã nhận nhật ký. Báo cáo Nhiệm vụ 3. Đang phát lại..."
+        },
+        {
+          "id": 130,
+          "text": "Đã nhận nhật ký. Báo cáo Nhiệm vụ 4. Đang phát lại..."
+        },
+        {
+          "id": 131,
+          "text": "Đã nhận nhật ký. Báo cáo Nhiệm vụ 5. Đang phát lại..."
+        },
+        {
+          "id": 132,
+          "text": "Đã nhận nhật ký. Đĩa bị hỏng. Đang phát lại..."
+        },
+        {
+          "id": 133,
+          "text": "Đã nhận nhật ký. Đĩa cổ xưa. Đang phát lại..."
+        },
+        {
+          "id": 134,
+          "text": "Đã nhận nhật ký. Đĩa cũ. Đang phát lại..."
+        },
+        {
+          "id": 135,
+          "text": "Đã nhận nhật ký. Đĩa của học giả. Đang phát lại..."
+        },
+        {
+          "id": 136,
+          "text": "Đã nhận nhật ký. Đĩa khai sáng. Đang phát lại..."
+        },
+        {
+          "id": 137,
+          "text": "Hết nhật ký. Đang lưu trữ tệp vào NEXUS."
+        },
+        {
+          "id": 138,
+          "text": "Chúng tôi bước vào Tòa Tháp để khám phá bí mật của nó và mang tri thức về cho dân tộc mình."
+        },
+        {
+          "id": 139,
+          "text": "Thời gian trôi qua. Chúng tôi chẳng tìm được gì."
+        },
+        {
+          "id": 140,
+          "text": "Làm sao chúng tôi có thể trở về với gia đình, với những cuốn sách trống rỗng và chẳng có bí mật nào để chia sẻ?"
+        },
+        {
+          "id": 141,
+          "text": "Tất cả chúng tôi cùng quyết định tiếp tục."
+        },
+        {
+          "id": 142,
+          "text": "Chúng tôi đã tìm thấy điều gì đó!\nChúng tôi chưa thể giải thích được..."
+        },
+        {
+          "id": 143,
+          "text": "Càng tìm bí mật, càng tìm kiếm,\ncàng phải tìm kiếm, suy nghĩ và tìm kiếm, và suy nghĩ..."
+        },
+        {
+          "id": 144,
+          "text": "Và giờ chúng tôi biết.\nĐó là điều chúng tôi làm."
+        },
+        {
+          "id": 145,
+          "text": "Đó là cách chúng tôi làm.\nBằng cách làm điều chúng tôi làm."
+        },
+        {
+          "id": 146,
+          "text": "Garo đã rời bỏ chúng tôi. \nÔng ấy sẽ ở lại bên cái cây kỳ lạ để giúp những người khác."
+        },
+        {
+          "id": 147,
+          "text": "Chúng tôi đưa cho ông ấy thức ăn duy nhất còn lại. Dưa chuột. Cả một thùng đầy dưa chuột."
+        },
+        {
+          "id": 148,
+          "text": "Ở đây chẳng có gì cả.\nKhông có sự thật để tìm.\nKhông có lòng thương xót để cầu xin."
+        },
+        {
+          "id": 149,
+          "text": "Làm sao để cảnh báo họ\nđừng cử thêm đội nào nữa?"
+        },
+        {
+          "id": 150,
+          "text": "Chúng tôi đã gặp những người khác."
+        },
+        {
+          "id": 151,
+          "text": "Họ bị mắc kẹt ở đây. \nNhư chúng tôi."
+        },
+        {
+          "id": 152,
+          "text": "Chúng ta nên ngừng tìm kiếm."
+        },
+        {
+          "id": 153,
+          "text": "Khi chúng tôi tiếp tục suy nghĩ,\nchúng tôi cảm thấy nó mạnh lên."
+        },
+        {
+          "id": 154,
+          "text": "Chúng ta càng tìm kiếm, \nnó càng trở nên mạnh mẽ."
+        },
+        {
+          "id": 155,
+          "text": "Chúng ta phải tìm lối thoát. \nĐại tá đã sai:\ntấm gương chỉ đi được một chiều."
+        },
+        {
+          "id": 156,
+          "text": "Kệ xác ông ta.\nÔng ta còn chẳng đọc báo cáo của chúng ta."
+        },
+        {
+          "id": 157,
+          "text": "Chúng ta ở trong này lâu quá rồi,\ntin tức từ thế giới bên ngoài nghe như chuyện cổ tích."
+        },
+        {
+          "id": 158,
+          "text": "Không còn thành phố, không còn quốc gia.\nNhững đứa trẻ tóc trắng, được huấn luyện để chiến đấu với Monolith.\nChuyện quái gì đã xảy ra ngoài kia vậy?"
+        },
+        {
+          "id": 159,
+          "text": "Chúng ta bị ép vào cái Thử Luyện chết tiệt đó, lặp đi lặp lại.\nĐến chết cũng không được phép.\nNhững người khác đang phát điên."
+        },
+        {
+          "id": 160,
+          "text": "Chúng tôi đã gặp những người mới đến.\nHọ gọi nơi này là ScourgeBringer."
+        },
+        {
+          "id": 161,
+          "text": "Họ tin nó ở đây để phán xét chúng ta.\nSách sử đã đi đâu rồi?"
+        },
+        {
+          "id": 162,
+          "text": "Cái này còn chạy không nhỉ? Chưa từng thấy cái nào cũ thế này.\nMột, hai, một, hai."
+        },
+        {
+          "id": 163,
+          "text": "Chúng tôi là đội bravo-2547\ntrong nhiệm vụ tiến đến trái tim của Monolith."
+        },
+        {
+          "id": 164,
+          "text": "Chúng tôi đã bị bại lộ.\nTôi nhắc lại, chúng tôi đã bị... Haaaaa! Chết tiệt!"
+        },
+        {
+          "id": 165,
+          "text": "... Hãy nghe chúng tôi... Tìm thấy... Ở đây... Chúng tôi đang ở bên trong... Chúng tôi nghĩ đã đến... Là một chu kỳ... Hiến tế..."
+        },
+        {
+          "id": 166,
+          "text": "Tôi mệt quá. \nChưa bao giờ tôi mạnh đến thế,\nvậy mà linh hồn tôi lại muốn chết."
+        },
+        {
+          "id": 167,
+          "text": "Tôi rất thích Cây Ngân Vang.\nÂm nhạc tuyệt đẹp của nó...\nNó xoa dịu linh hồn tôi."
+        },
+        {
+          "id": 168,
+          "text": "Đó là vấn đề ở nơi này: cái cây hồi sinh chữa lành mọi vết thương do Monolith gây ra, nhưng không chữa những vết thương bạn có khi bước vào đây."
+        },
+        {
+          "id": 169,
+          "text": "Chắc tôi sẽ phải lê cái đầu gối yếu ớt này đến vĩnh cửu."
+        },
+        {
+          "id": 170,
+          "text": "Hôm nay, tôi tìm thấy một ký hiệu lạ.\nĐó là một ngôn ngữ chăng?\nTôi khá chắc nó chẳng có nghĩa gì."
+        },
+        {
+          "id": 171,
+          "text": "Cái chết cận kề là một trải nghiệm đáng lo âu... *ho*"
+        },
+        {
+          "id": 172,
+          "text": "Ta chưa bao giờ hiểu ra, *ho* cách Cây Ngân Vang đưa chúng ta trở lại."
+        },
+        {
+          "id": 173,
+          "text": "Chà, nó phục vụ Monolith.\nNó giữ chúng ta sống để có thể chịu đựng chuyện này, mãi mãi."
+        },
+        {
+          "id": 174,
+          "text": "Ah! *ho* \nĐó là máy tính NEXUS! Một cỗ máy cổ xưa... \nTa từng có một cái."
+        },
+        {
+          "id": 175,
+          "text": "*lẩm bẩm* Ta phải tìm... Tri thức ư? Chà."
+        },
+        {
+          "id": 176,
+          "text": "Đưa ta cái máy tính, để ta lắp nó ở đây.\nChúng ta sẽ thu thập được thêm thông tin về nơi này. *ho*"
+        },
+        {
+          "id": 177,
+          "text": "Hãy quay lại nhé, ta sẽ chuẩn bị xong máy tính."
+        },
+        {
+          "id": 178,
+          "text": "Cháu quay lại rồi! *ho*"
+        },
+        {
+          "id": 179,
+          "text": "Thấy chưa, máy tính chạy được rồi!\nSẵn sàng đọc nhật ký!\nNào! Thử đi! *ho*"
+        },
+        {
+          "id": 180,
+          "text": "Nào, thử cái máy tính đi! *ho*"
+        },
+        {
+          "id": 181,
+          "text": "BodyBoulder... *ho* \nNó đáng sợ lắm, nhưng hãy bình tĩnh..."
+        },
+        {
+          "id": 182,
+          "text": "Cháu muốn tránh cơn mưa đạn của nó. \nCháu cũng có thể Đập xuyên qua nó! \n*ho*"
+        },
+        {
+          "id": 183,
+          "text": "Vậy là cháu đã gặp CandleMask. \nNó có một điểm mù, đúng vậy!"
+        },
+        {
+          "id": 184,
+          "text": "Hừm... Ta không nhớ là ở đâu. \nCháu sẽ phải tự tìm ra... Hoặc nhảy qua tia laser của nó!\n*ho*"
+        },
+        {
+          "id": 185,
+          "text": "Cái mùi đó! *ho* \nCháu có mùi Bileranha."
+        },
+        {
+          "id": 186,
+          "text": "Đừng để lũ Splat-flies sinh sôi. \nVà trên hết, đừng đến gần cái miệng của nó. Ọe..."
+        },
+        {
+          "id": 187,
+          "text": "Mạng nhện à? \nĐể ta đoán... *ho*\nCháu đã chạm trán NightWeaver! *ho*"
+        },
+        {
+          "id": 188,
+          "text": "Cô ta không chịu nổi một cú chém chuẩn vào đạn của mình đâu."
+        },
+        {
+          "id": 189,
+          "text": "Thật khó tin! *ho*\nCháu đã đi xa hơn tất cả chúng ta vào Thử Luyện..."
+        },
+        {
+          "id": 190,
+          "text": "Ta không thể hình dung nổi cháu đã thấy gì.\nTa xin lỗi... Ta... Không thể giúp cháu nữa.\nTừ giờ cháu phải tự lo rồi."
+        },
+        {
+          "id": 191,
+          "text": "Chúc may mắn, Kyhra."
+        },
+        {
+          "id": 192,
+          "text": "Thử Luyện muốn ngươi chiến đấu.\nGiành lấy thứ ngươi tìm. \nVùng vẫy.\nGiết."
+        },
+        {
+          "id": 193,
+          "text": "Nhận lấy"
+        },
+        {
+          "id": 194,
+          "text": "Bỏ đi"
+        },
+        {
+          "id": 195,
+          "text": "Ngươi đã chinh phục Thử Luyện. \nGiờ ngươi sẽ đối mặt với Phán Xét.\n\nLoài người tạo ra Hỗn mang.\nHỗn mang thu hút Phán Xét.\nPhán Xét nuốt chửng Hỗn mang.\n\nLoài người sẽ biến mất.\n\nNgươi có chấp nhận Phán Xét?"
+        },
+        {
+          "id": 196,
+          "text": "Ta chấp nhận..."
+        },
+        {
+          "id": 197,
+          "text": "Không bao giờ!"
+        },
+        {
+          "id": 198,
+          "text": "Vậy là Greed đã ra đi.\n*ho*"
+        },
+        {
+          "id": 199,
+          "text": "Vĩnh biệt, kẻ thù trung thành..."
+        },
+        {
+          "id": 200,
+          "text": "Có thật không?\nGreed... chết rồi sao?"
+        },
+        {
+          "id": 201,
+          "text": "Sau ngần ấy thời gian...\nNhẹ cả người.\nCảm ơn cậu."
+        },
+        {
+          "id": 202,
+          "text": "Bạn đã làm gì vậy?\nXip'os lạc lối rồi!\nBuồn bã và lạc lối!"
+        },
+        {
+          "id": 203,
+          "text": "Bạn đã phá hủy giấc mơ của nó..."
+        },
+        {
+          "id": 204,
+          "text": "Bạn phải mua vũ khí.\nĐể xoa dịu tâm hồn.\nXip'os sẽ không ghét bạn đâu."
+        },
+        {
+          "id": 205,
+          "text": "Sẽ thế chứ?"
+        },
+        {
+          "id": 206,
+          "text": "Chuyện đó thật lộn xộn. \nCực kỳ lộn xộn."
+        },
+        {
+          "id": 207,
+          "text": "Nhưng ta không phản đối việc ngươi giết đối thủ đâu.\nGì cơ? Một... Ưu đãi à?\nAhahah!"
+        },
+        {
+          "id": 208,
+          "text": "Kyhra!\nCái- cháu đã làm gì vậy?\n*ho*"
+        },
+        {
+          "id": 209,
+          "text": "*ho* *ho*\nCháu... Khác rồi...\nGần Monolith đến thế!"
+        },
+        {
+          "id": 210,
+          "text": "Ôi! Cháu đã làm gì vậy!\nXin lỗi... Ta... Cái Cây!\nHãy tìm sự thật, cháu à."
+        },
+        {
+          "id": 211,
+          "text": "Đi... Đi đi!"
+        },
+        {
+          "id": 212,
+          "text": "Cưng đây rồi, kẻ nổi loạn nhỏ!\nCưng chẳng bao giờ bỏ cuộc."
+        },
+        {
+          "id": 213,
+          "text": "Cưng có cảm thấy không, Kyhra?\nNơi này đã thay đổi cưng thế nào."
+        },
+        {
+          "id": 214,
+          "text": "Nếu cưng để ta dẫn lối...\nTa nói quá nhiều rồi... Hehehe!"
+        },
+        {
+          "id": 215,
+          "text": "Chúc may mắn, cưng."
+        },
+        {
+          "id": 216,
+          "text": "Cháu thấy lạnh à?\n*ho*"
+        },
+        {
+          "id": 217,
+          "text": "Đó hẳn là...\nĐúng rồi! Nơi yên tĩnh!\nQuá điềm tĩnh để sống..."
+        },
+        {
+          "id": 218,
+          "text": "Dù chúng ta khác nhau...\nBộ não... Hóa chất...\nTất cả đều giống nhau *ho*"
+        },
+        {
+          "id": 219,
+          "text": "Bình thường không tồn tại!"
+        },
+        {
+          "id": 220,
+          "text": "Ta cảm thấy cơn đói của cháu...\nChà, *ho*, chưa đói bằng Greed đâu!"
+        },
+        {
+          "id": 221,
+          "text": "Nơi này tự ăn chính mình.\nTa thề đấy!"
+        },
+        {
+          "id": 222,
+          "text": "Cháu biết nơi này... đúng không?\nTa thấy... Ta thấy rồi..."
+        },
+        {
+          "id": 223,
+          "text": "Ta chưa bao giờ đi xa đến thế.\n*ho* *ho*"
+        },
+        {
+          "id": 224,
+          "text": "*ho*\nCẩn thận, Kyhra!"
+        },
+        {
+          "id": 225,
+          "text": "Nơi này... Đặc biệt...\nNgay cả ta cũng cảm thấy được..."
+        },
+        {
+          "id": 226,
+          "text": "Cháu có gặp Greed không?\nHắn có biết về ta không?"
+        },
+        {
+          "id": 227,
+          "text": "Ôi, cháu ơi..."
+        },
+        {
+          "id": 228,
+          "text": "Xin chào!\nCần vũ khí mới chứ?\nXip'os đây."
+        },
+        {
+          "id": 229,
+          "text": "Nó theo lời dạy của Chủ nhân Greed.\nThông minh gấp đôi bạn đấy..."
+        },
+        {
+          "id": 230,
+          "text": "Nó đã giải mã được!\nThêm hỏa lực,\nThêm BOOM!"
+        },
+        {
+          "id": 231,
+          "text": "Mua vũ khí, sống lâu hơn!"
+        },
+        {
+          "id": 232,
+          "text": "Và gửi lời \"chào\" tới Chủ nhân Greed nhé!"
+        },
+        {
+          "id": 233,
+          "text": "Xip'os chào mừng bạn."
+        },
+        {
+          "id": 234,
+          "text": "Xem thử đi!"
+        },
+        {
+          "id": 235,
+          "text": "Những vũ khí tốt nhất của... ờ... nơi này."
+        },
+        {
+          "id": 236,
+          "text": "Xip'os có thể làm gì cho bạn?"
+        },
+        {
+          "id": 237,
+          "text": "Ngắm mấy món mới này đi!"
+        },
+        {
+          "id": 238,
+          "text": "Vũ khí, đạn, đồ ăn vặt!"
+        },
+        {
+          "id": 239,
+          "text": "Ngươi. Đã. Tiêu rồi.\nTrang bị rẻ tiền... \nVũ khí chất lượng kém..."
+        },
+        {
+          "id": 240,
+          "text": "*thở dài*\nGreed và Xip'os...\nCũng tàm tạm."
+        },
+        {
+          "id": 241,
+          "text": "Nhưng để sống sót ở đây,\nngươi cần những món đồ xịn nhất."
+        },
+        {
+          "id": 242,
+          "text": "Và ta không nhận đám giọt máu vụn vặt của ngươi đâu, không, không."
+        },
+        {
+          "id": 243,
+          "text": "Ta cần tuổi thọ của ngươi. \nKhông phải ai ở đây cũng giết chóc để sống."
+        },
+        {
+          "id": 244,
+          "text": "À, và ta là Lefanu."
+        },
+        {
+          "id": 245,
+          "text": "Ta biết mình đắt, nhưng mọi thứ ở đây đều đáng giá."
+        },
+        {
+          "id": 246,
+          "text": "Ta chỉ bán hàng chất lượng tốt nhất."
+        },
+        {
+          "id": 247,
+          "text": "Lấy thì lấy, không thì thôi. Ta không có cả ngày đâu."
+        },
+        {
+          "id": 248,
+          "text": "Đây là suy nghĩ dài hạn đấy, biết không..."
+        },
+        {
+          "id": 249,
+          "text": "Ừ, vài người không đủ tiền mua hàng của ta."
+        },
+        {
+          "id": 250,
+          "text": "Đụng vào là phải trả tiền đấy!"
+        },
+        {
+          "id": 251,
+          "text": "Chủ nhân Greed đã ra đi.\nNhưng cửa hàng của ngài ấy sẽ sống lâu hơn ngài ấy!\nXem thử đi..."
+        },
+        {
+          "id": 252,
+          "text": "Tiếp tục"
+        },
+        {
+          "id": 253,
+          "text": "Ta không hiểu"
+        },
+        {
+          "id": 254,
+          "text": "Đây là nơi yên nghỉ của bí mật chúng ta.\n\nChúng ta đã tìm kiếm sự thật khắp vũ trụ.\n\nKhi tìm thấy, nó quá lớn lao với chúng ta."
+        },
+        {
+          "id": 255,
+          "text": "Đây là nơi yên nghỉ của thành phố chúng ta.\n\nIm lìm và tĩnh mịch.\n\nSức mạnh tâm trí chúng ta đã thu hút sự sụp đổ của nó."
+        },
+        {
+          "id": 256,
+          "text": "Bình thường không có thật.\n\nChúng ta đã nâng cao tinh thần.\n\nChúng ta đã suy nghĩ rất nhiều.\n\nNhư một ánh sáng trong vũ trụ."
+        },
+        {
+          "id": 257,
+          "text": "Chúng ta khao khát...\n\n... Chúng ta đã ăn...\n\n... Chúng ta đã ngấu nghiến.\n\nCho đến khi nó đến.\n\nMột cơn đói không có điểm dừng."
+        },
+        {
+          "id": 258,
+          "text": "Không có Phán Xét. \n\nĐó chỉ là một cái tên, một mánh khóe, một lời dối trá. \n\nGiao tiếp. \n\nMột thứ được bịa ra.\n\nĐể ý niệm về sự hủy diệt của chúng ta dễ chịu đựng hơn."
+        },
+        {
+          "id": 259,
+          "text": "Hừm... Vậy là cháu đã tìm thấy nó...\nBia đá là vật thiêng liêng.\nNó chứa đựng... *ho*"
+        },
+        {
+          "id": 260,
+          "text": "... Sự thật!"
+        },
+        {
+          "id": 261,
+          "text": "Thêm một bia đá nữa... *ho*\nChắc chắn đây là điều quan trọng.\nHãy tìm chúng! *ho*"
+        },
+        {
+          "id": 262,
+          "text": "Cháu đang hé lộ sự thật...\n*ho*\nTiếp tục tìm các bia đá đi."
+        },
+        {
+          "id": 263,
+          "text": "Đúng rồi! *ho*\n*ho* *ho*"
+        },
+        {
+          "id": 264,
+          "text": "Ta phấn khích quá mức.\nĐó là tác dụng của một... điều bí ẩn... đối với ta..."
+        },
+        {
+          "id": 265,
+          "text": "Vậy, Kyhra...\nCháu đã khám phá ra gì?"
+        },
+        {
+          "id": 266,
+          "text": "Nó... Nó có...\n*ho*\nHợp... Lý không?"
+        },
+        {
+          "id": 267,
+          "text": "Đừng nói với ta... Làm ơn!"
+        },
+        {
+          "id": 268,
+          "text": "Cưng đây rồi, Kyhra."
+        },
+        {
+          "id": 269,
+          "text": "Lớn rồi và mạnh mẽ nữa!\nPhải nói là nhờ sự giúp đỡ của ta đấy."
+        },
+        {
+          "id": 270,
+          "text": "Tuy nhiên, đứa trẻ à, ta e cưng đã chạm giới hạn rồi."
+        },
+        {
+          "id": 271,
+          "text": "Ta đã hút Máu suốt bao niên đại, theo ý chí của Monolith. \nRốt cuộc, cả hai ta đều là kẻ săn mồi."
+        },
+        {
+          "id": 272,
+          "text": "Nhưng ta đã thắng nó. Và nó đã thay đổi ta. Giờ đến Monolith cũng không ngăn được ta."
+        },
+        {
+          "id": 273,
+          "text": "Cưng sẽ chiến đấu với ta chứ, cô chiến binh?"
+        },
+        {
+          "id": 274,
+          "text": "Quay lại để đánh tiếp à?\nChiến nào, cô chiến binh!"
+        },
+        {
+          "id": 275,
+          "text": "Ý chí... của Monolith...\n... đã đưa ta... trở lại!"
+        },
+        {
+          "id": 276,
+          "text": "Bánh Xe Hỗn mang... sẽ quay!"
+        },
+        {
+          "id": 277,
+          "text": "Gwwaarrggg!"
+        },
+        {
+          "id": 278,
+          "text": "Phán Xét đã được chấp nhận..."
+        },
+        {
+          "id": 279,
+          "text": "Trái Đất sẽ biến mất, bị Monolith nuốt chửng. Những thế giới khác sẽ thu hút Phán Xét của nó và sẽ bị hủy diệt."
+        },
+        {
+          "id": 280,
+          "text": "Kyhra biến mất. Một thực thể mới mang tên \"Phi Công\" ra đời."
+        },
+        {
+          "id": 281,
+          "text": "Phi Công đã dẫn Monolith đang đói khát đến những thế giới mới, tha cho Trái Đất."
+        },
+        {
+          "id": 282,
+          "text": "Trong một cơn cuồng nộ cuối cùng, Monolith đã nuốt chửng những gì còn lại của Trái Đất."
+        },
+        {
+          "id": 283,
+          "text": "Rồi nó chết, kết thúc chu kỳ.\n\nVũ trụ lại chìm vào tĩnh lặng."
+        },
+        {
+          "id": 284,
+          "text": "Ngươi đã chấp nhận Phán Xét.\nHỗn mang sẽ biến mất."
+        },
+        {
+          "id": 285,
+          "text": "Ngươi đã từ chối Phán Xét.\nNgươi sẽ bắt đầu lại. \n\nCho đến khi ngươi hiểu ra."
+        },
+        {
+          "id": 286,
+          "text": "Phán Xét đã bị chinh phục.\nPhi Công đã bị đánh bại. \nTa đang hấp hối.\n\nNếu ta phải chết, ta sẽ nuốt chửng thế giới của ngươi trước.\n\nNgươi sẽ cứu nó chứ?"
+        },
+        {
+          "id": 287,
+          "text": "Trở thành Phi Công mới của ta.\nNgươi sẽ giữ được sức mạnh.\nNgươi sẽ dẫn ta đến một thế giới mới để hút dưỡng chất.\nThế giới của ngươi sẽ được cứu.\n\nTừ bỏ sức mạnh của ngươi. \nTa sẽ ăn thịt ngươi và hỗn mang của ngươi.\nTa sẽ nuốt chửng thế giới của ngươi.\nKhi mọi thứ bị nuốt hết, ta sẽ biến mất. \n\nLựa chọn của ngươi là gì?"
+        },
+        {
+          "id": 288,
+          "text": "Trở thành Phi Công"
+        },
+        {
+          "id": 289,
+          "text": "Từ bỏ sức mạnh"
+        },
+        {
+          "id": 290,
+          "text": "Đến đây, Phi Công mới.\nHòa làm một với ta.\nCảm nhận sức mạnh.\nCảm nhận cơn đói."
+        },
+        {
+          "id": 291,
+          "text": "Phán Xét đi đến hồi kết.\nChu kỳ đã bị phá vỡ.\nNhưng trước tiên, ta sẽ nuốt chửng Hỗn mang của dân tộc ngươi."
+        },
+        {
+          "id": 292,
+          "text": "Nguồn Cội đòi hỏi sức mạnh của ngươi.\n\nNgươi sẽ từ bỏ tất cả cho Bánh Xe Hỗn mang chứ?"
+        },
+        {
+          "id": 293,
+          "text": "Ném toàn bộ Máu Thẩm phán của ngươi vào"
+        },
+        {
+          "id": 294,
+          "text": "Giữ lại Máu Thẩm phán"
+        },
+        {
+          "id": 295,
+          "text": "Nguồn Cội hài lòng.\n\nNhưng cần thêm sức mạnh"
+        },
+        {
+          "id": 296,
+          "text": "Một thứ gì đó tà ác sẽ trở lại..."
+        },
+        {
+          "id": 297,
+          "text": "Nếu bạn gặp khó khăn, hãy biết rằng một cú Đập chuẩn vào đạn đang bay tới sẽ phá tan chúng!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Chào mừng"
+        },
+        {
+          "id": 1,
+          "text": "Đổi hồ sơ"
+        },
+        {
+          "id": 2,
+          "text": "Cần có tài khoản Xbox Live để lưu tiến trình."
+        },
+        {
+          "id": 3,
+          "text": "Đăng nhập"
+        },
+        {
+          "id": 4,
+          "text": "Tiếp tục không lưu"
+        },
+        {
+          "id": 5,
+          "text": "Bạn đã bị đăng xuất khỏi Xbox Live."
+        },
+        {
+          "id": 6,
+          "text": "Về màn hình tiêu đề"
+        },
+        {
+          "id": 7,
+          "text": "Bạn đã làm được!\n\nBạn đã hoàn thành bản demo.\nNếu bạn thích trò chơi, hãy cân nhắc mua nó nhé! <3\n\nCứ thoải mái chơi tiếp!"
+        },
+        {
+          "id": 8,
+          "text": "Bạn đã làm được!\n\nBạn đã hoàn thành nội dung Early Access hiện tại.\nBản cập nhật tiếp theo sẽ mang đến các kết thúc + nội dung bí mật sau khi phá đảo + chế độ khó!\n\nBạn có thể xem lộ trình của chúng tôi trên diễn đàn hoặc trên Discord."
+        },
+        {
+          "id": 9,
+          "text": "Nhấn bất kỳ nút nào"
+        },
+        {
+          "id": 10,
+          "text": "- Bản xem trước -\n\nScourgeBringer chưa hoàn thiện và vẫn đang được phát triển tích cực.\n\nHãy chuẩn bị cho lỗi và những màn chơi còn thiếu...\n\n...và tất nhiên là các bản cập nhật nội dung định kỳ!"
+        },
+        {
+          "id": 11,
+          "text": "- Early Access -\n\nScourgeBringer chưa hoàn thiện và vẫn đang được phát triển tích cực.\n\nHãy chuẩn bị cho lỗi và những màn chơi còn thiếu...\n\n...và tất nhiên là các bản cập nhật nội dung định kỳ!"
+        },
+        {
+          "id": 12,
+          "text": "Vui lòng chờ..."
+        },
+        {
+          "id": 13,
+          "text": "Hồ sơ của bạn đã bị đăng xuất hoặc tay cầm đã mất kết nối.\nVui lòng đăng nhập lại."
+        },
+        {
+          "id": 14,
+          "text": "Tiến trình sẽ bị mất nếu bạn quay về màn hình tiêu đề."
+        },
+        {
+          "id": 15,
+          "text": "ScourgeBringer đã thay đổi rất nhiều kể từ lần cuối bạn chơi.\n\nChúng tôi khuyên bạn nên bắt đầu một bản lưu mới để cảm nhận trọn vẹn những thay đổi.\n\nBản lưu cũ của bạn sẽ được sao lưu."
+        },
+        {
+          "id": 16,
+          "text": "Bắt đầu bản lưu mới"
+        },
+        {
+          "id": 17,
+          "text": "Giữ bản lưu của tôi"
+        },
+        {
+          "id": 18,
+          "text": "- ScourgeBringer là một trò chơi đầy thử thách -\n\nNhưng đừng lo, trò chơi sử dụng hệ thống độ khó thích ứng, tự điều chỉnh theo kỹ năng của bạn để trải nghiệm mượt mà hơn.\n\nNếu bạn muốn thử thách thuần túy, bạn có thể tắt độ khó thích ứng trong cài đặt trợ năng bất cứ lúc nào."
+        },
+        {
+          "id": 19,
+          "text": "- Hệ thống độ khó thích ứng mới -\n\nScourgeBringer giờ đây sử dụng hệ thống độ khó thích ứng, tự điều chỉnh theo kỹ năng của bạn để trải nghiệm mượt mà hơn. Hệ thống này được bật mặc định.\n\nNếu bạn muốn thử thách thuần túy, bạn có thể tắt độ khó thích ứng trong cài đặt trợ năng bất cứ lúc nào."
+        },
+        {
+          "id": 20,
+          "text": "Bắt đầu thôi"
+        },
+        {
+          "id": 21,
+          "text": "Máu đầu tiên"
+        },
+        {
+          "id": 22,
+          "text": "Thắng trận chiến đầu tiên"
+        },
+        {
+          "id": 23,
+          "text": "Món quà Máu"
+        },
+        {
+          "id": 24,
+          "text": "Chọn Món quà Máu đầu tiên"
+        },
+        {
+          "id": 25,
+          "text": "Nhà thám hiểm"
+        },
+        {
+          "id": 26,
+          "text": "Khám phá trọn vẹn một Cõi"
+        },
+        {
+          "id": 27,
+          "text": "Quả sồi"
+        },
+        {
+          "id": 28,
+          "text": "Mở khóa hoàn toàn một nhánh của cây kỹ năng"
+        },
+        {
+          "id": 29,
+          "text": "Sồi non"
+        },
+        {
+          "id": 30,
+          "text": "Mở khóa hoàn toàn hai nhánh của cây kỹ năng"
+        },
+        {
+          "id": 31,
+          "text": "Sồi trẻ"
+        },
+        {
+          "id": 32,
+          "text": "Mở khóa hoàn toàn ba nhánh của cây kỹ năng"
+        },
+        {
+          "id": 33,
+          "text": "Sồi khỏe"
+        },
+        {
+          "id": 34,
+          "text": "Mở khóa hoàn toàn bốn nhánh của cây kỹ năng"
+        },
+        {
+          "id": 35,
+          "text": "Không còn dưa chuột"
+        },
+        {
+          "id": 36,
+          "text": "Khiến thế giới không còn dưa chuột"
+        },
+        {
+          "id": 37,
+          "text": "Cháy hàng"
+        },
+        {
+          "id": 38,
+          "text": "Nhận tất cả vật phẩm từ Greed"
+        },
+        {
+          "id": 39,
+          "text": "Cửa Ngõ Chằng Chịt"
+        },
+        {
+          "id": 40,
+          "text": "Đánh bại một Thẩm phán của Cửa Ngõ Chằng Chịt"
+        },
+        {
+          "id": 41,
+          "text": "Pháo Đài Tĩnh Lặng"
+        },
+        {
+          "id": 42,
+          "text": "Đánh bại một Thẩm phán của Pháo Đài Tĩnh Lặng"
+        },
+        {
+          "id": 43,
+          "text": "Hố Hoang Tàn"
+        },
+        {
+          "id": 44,
+          "text": "Đánh bại một Thẩm phán của Hố Hoang Tàn"
+        },
+        {
+          "id": 45,
+          "text": "Kịch trần"
+        },
+        {
+          "id": 46,
+          "text": "Nâng HP tối đa của bạn lên 20"
+        },
+        {
+          "id": 47,
+          "text": "Trúng hồng tâm"
+        },
+        {
+          "id": 48,
+          "text": "Hạ gục kẻ địch bằng cách đập ngược đạn về phía nó với Cú đập"
+        },
+        {
+          "id": 49,
+          "text": "Đánh chuẩn!"
+        },
+        {
+          "id": 50,
+          "text": "Làm choáng kẻ địch bằng cách ném một kẻ địch khác vào nó với Cú đập"
+        },
+        {
+          "id": 51,
+          "text": "Sàn là dung nham"
+        },
+        {
+          "id": 52,
+          "text": "Dọn sạch một phòng có ít nhất 3 kẻ địch mà không chạm đất"
+        },
+        {
+          "id": 53,
+          "text": "Màn trình diễn bắt đầu!"
+        },
+        {
+          "id": 54,
+          "text": "Tạo combo x2"
+        },
+        {
+          "id": 55,
+          "text": "Combo siêu cấp"
+        },
+        {
+          "id": 56,
+          "text": "Tạo combo x3 với Bàn thờ Combo Siêu cấp"
+        },
+        {
+          "id": 57,
+          "text": "Con đường của chiến binh"
+        },
+        {
+          "id": 58,
+          "text": "Hoàn thành một Cõi mà không bị trúng đòn"
+        },
+        {
+          "id": 59,
+          "text": "Con đường của kunoichi"
+        },
+        {
+          "id": 60,
+          "text": "Đánh bại một Thẩm phán mà không bị trúng đòn"
+        },
+        {
+          "id": 61,
+          "text": "Những Bức Tường Sống"
+        },
+        {
+          "id": 62,
+          "text": "Đánh bại Thẩm phán của Những Bức Tường Sống"
+        },
+        {
+          "id": 63,
+          "text": "Sồi hùng vĩ"
+        },
+        {
+          "id": 64,
+          "text": "Mở khóa hoàn toàn năm nhánh của cây kỹ năng"
+        },
+        {
+          "id": 65,
+          "text": "Bộ nạp khởi động"
+        },
+        {
+          "id": 66,
+          "text": "Tìm thấy máy tính NEXUS"
+        },
+        {
+          "id": 67,
+          "text": "Hành trình tìm kiếm tri thức"
+        },
+        {
+          "id": 68,
+          "text": "Tìm tất cả nhật ký của chuyến thám hiểm của Garo"
+        },
+        {
+          "id": 69,
+          "text": "Viên đại tá đã nhầm"
+        },
+        {
+          "id": 70,
+          "text": "Tìm tất cả nhật ký của các nhiệm vụ quân sự"
+        },
+        {
+          "id": 71,
+          "text": "Con đường giác ngộ"
+        },
+        {
+          "id": 72,
+          "text": "Tìm tất cả nhật ký của những kẻ lạc lối"
+        },
+        {
+          "id": 73,
+          "text": "Thế Giới Cũ"
+        },
+        {
+          "id": 74,
+          "text": "Đánh bại Thẩm phán của Thế Giới Cũ"
+        },
+        {
+          "id": 75,
+          "text": "Thử thách mới"
+        },
+        {
+          "id": 76,
+          "text": "Hoàn thành thành công phòng thử thách đầu tiên của bạn"
+        },
+        {
+          "id": 77,
+          "text": "Sồi Trăm Năm"
+        },
+        {
+          "id": 78,
+          "text": "Mở khóa hoàn toàn sáu nhánh của cây kỹ năng"
+        },
+        {
+          "id": 79,
+          "text": "Thợ săn kho báu"
+        },
+        {
+          "id": 80,
+          "text": "Tìm thấy một phòng bí mật"
+        },
+        {
+          "id": 81,
+          "text": "Bậc thầy thám hiểm"
+        },
+        {
+          "id": 82,
+          "text": "Đánh bại Thử luyện khi đã khám phá mọi phòng của mỗi Cõi"
+        },
+        {
+          "id": 83,
+          "text": "Cây Ngân Vang"
+        },
+        {
+          "id": 84,
+          "text": "Mở khóa hoàn toàn mọi nhánh của cây kỹ năng"
+        },
+        {
+          "id": 85,
+          "text": "Miền Bên Kia"
+        },
+        {
+          "id": 86,
+          "text": "Đánh bại Thẩm phán của Miền Bên Kia"
+        },
+        {
+          "id": 87,
+          "text": "Kẻ Tìm Kiếm Sức Mạnh"
+        },
+        {
+          "id": 88,
+          "text": "Đánh bại kẻ bị Hỗn mang nuốt chửng"
+        },
+        {
+          "id": 89,
+          "text": "Sức mạnh của cây sồi"
+        },
+        {
+          "id": 90,
+          "text": "Đánh bại Thử luyện mà không có bất kỳ phần thưởng máu nào (không vật phẩm, không phước lành)"
+        },
+        {
+          "id": 91,
+          "text": "Từ chối món quà"
+        },
+        {
+          "id": 92,
+          "text": "Đánh bại Thử luyện mà không chọn bất kỳ Phước lành nào"
+        },
+        {
+          "id": 93,
+          "text": "Phán Quyết"
+        },
+        {
+          "id": 94,
+          "text": "Chấp nhận Phán quyết của Kriterion"
+        },
+        {
+          "id": 95,
+          "text": "Vật chứa mới"
+        },
+        {
+          "id": 96,
+          "text": "Trở thành Phi công mới"
+        },
+        {
+          "id": 97,
+          "text": "Kết thúc của chu kỳ"
+        },
+        {
+          "id": 98,
+          "text": "Phá vỡ chu kỳ của Hỗn mang"
+        },
+        {
+          "id": 99,
+          "text": "Sự thật"
+        },
+        {
+          "id": 100,
+          "text": "Đọc tất cả bia đá"
+        },
+        {
+          "id": 101,
+          "text": "Ôm trọn Hỗn mang"
+        },
+        {
+          "id": 102,
+          "text": "Đánh bại Thử luyện với số điểm Hỗn mang ít nhất là 3"
+        },
+        {
+          "id": 103,
+          "text": "Hóa thân Hỗn mang"
+        },
+        {
+          "id": 104,
+          "text": "Đánh bại Thử luyện với số điểm Hỗn mang ít nhất là 5"
+        },
+        {
+          "id": 105,
+          "text": "Ở menu chính"
+        },
+        {
+          "id": 106,
+          "text": "Nghỉ ngơi bên Cây Ngân Vang"
+        },
+        {
+          "id": 107,
+          "text": "Khám phá Cửa Ngõ Chằng Chịt"
+        },
+        {
+          "id": 108,
+          "text": "Khám phá Pháo Đài Tĩnh Lặng"
+        },
+        {
+          "id": 109,
+          "text": "Khám phá Hố Hoang Tàn"
+        },
+        {
+          "id": 110,
+          "text": "Khám phá Những Bức Tường Sống"
+        },
+        {
+          "id": 111,
+          "text": "Khám phá Thế Giới Cũ"
+        },
+        {
+          "id": 112,
+          "text": "Khám phá Miền Bên Kia"
+        },
+        {
+          "id": 113,
+          "text": "Bắt đầu Thử luyện"
+        },
+        {
+          "id": 114,
+          "text": "Đã đạt được tất cả cúp"
+        },
+        {
+          "id": 115,
+          "text": "Bạn đã đạt được tất cả cúp"
+        },
+        {
+          "id": 116,
+          "text": "ScourgeBringer"
+        },
+        {
+          "id": 117,
+          "text": "Cúp"
+        },
+        {
+          "id": 118,
+          "text": "Đã xảy ra lỗi khi lưu hoặc tải dữ liệu lưu của bạn"
+        },
+        {
+          "id": 119,
+          "text": "Không đủ dung lượng trống trên bộ nhớ để lưu dữ liệu"
+        },
+        {
+          "id": 120,
+          "text": "Trò chơi yêu cầu bạn giải phóng:"
+        },
+        {
+          "id": 121,
+          "text": "Nếu không, mọi tiến trình sẽ không được lưu"
+        },
+        {
+          "id": 122,
+          "text": "Dữ liệu lưu của bạn bị hỏng và không thể tải"
+        },
+        {
+          "id": 123,
+          "text": "Dữ liệu lưu của bạn bị hỏng và không thể lưu"
+        },
+        {
+          "id": 124,
+          "text": "Thử lại thất bại"
+        },
+        {
+          "id": 125,
+          "text": "Thử khôi phục bản sao lưu"
+        },
+        {
+          "id": 126,
+          "text": "Không có bản sao lưu nào"
+        },
+        {
+          "id": 127,
+          "text": "Tiếp tục với dữ liệu lưu mới và xóa dữ liệu hỏng"
+        },
+        {
+          "id": 128,
+          "text": "Thử lưu lại"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Tham gia Discord của chúng tôi"
+        },
+        {
+          "id": 1,
+          "text": "Đăng ký nhận bản tin của chúng tôi"
+        },
+        {
+          "id": 2,
+          "text": "Tham gia nhóm QQ của chúng tôi: 1044781882"
+        },
+        {
+          "id": 3,
+          "text": "DEMO"
+        },
+        {
+          "id": 4,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 5,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 6,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 7,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 8,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 9,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 10,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 11,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 12,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 13,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 14,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 15,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 16,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 17,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 18,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 19,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 20,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 21,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 22,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 23,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 24,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 25,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 26,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 27,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 28,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 29,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 30,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 31,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 32,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 33,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 34,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 35,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 36,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 37,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 38,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 39,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 40,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 41,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 42,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 43,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 44,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 45,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 46,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 47,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 48,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 49,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 50,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 51,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 52,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 53,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 54,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 55,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 56,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 57,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 58,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 59,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 60,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 61,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 62,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 63,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 64,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 65,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 66,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 67,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 68,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 69,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 70,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 71,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 72,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 73,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 74,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 75,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 76,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 77,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 78,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 79,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 80,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 81,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 82,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 83,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 84,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 85,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 86,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 87,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 88,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 89,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 90,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 91,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 92,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 93,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 94,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 95,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 96,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 97,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 98,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 99,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 100,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 101,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 102,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 103,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 104,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 105,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 106,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 107,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 108,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 109,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 110,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 111,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 112,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 113,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 114,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 115,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 116,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 117,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 118,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 119,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 120,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 121,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 122,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 123,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 124,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 125,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 126,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 127,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 128,
+          "text": "MISSING_STRING"
+        }
+      ]
+    }
+  ]
+}

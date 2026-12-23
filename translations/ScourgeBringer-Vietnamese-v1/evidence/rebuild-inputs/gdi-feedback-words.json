@@ -1,0 +1,141 @@
+{
+    "font":  "Tahoma",
+    "size_pt":  9,
+    "line_height":  13,
+    "baseline":  10,
+    "sheet":  "D:\\Developer\\ScourgeBringer-Vietnamese\\work\\gdi-feedback-words.png",
+    "entries":  [
+                    {
+                        "name":  "btn-back",
+                        "text":  "QUAY LẠI GAME",
+                        "x":  0,
+                        "y":  0,
+                        "w":  84,
+                        "h":  13,
+                        "baseline":  10,
+                        "font":  "Tahoma",
+                        "size":  6.5,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "btn-write",
+                        "text":  "VIẾT GÓP Ý MỚI",
+                        "x":  84,
+                        "y":  0,
+                        "w":  86,
+                        "h":  13,
+                        "baseline":  10,
+                        "font":  "Tahoma",
+                        "size":  6.5,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "btn-previous",
+                        "text":  "GÓP Ý TRƯỚC ĐÓ",
+                        "x":  170,
+                        "y":  0,
+                        "w":  92,
+                        "h":  13,
+                        "baseline":  10,
+                        "font":  "Tahoma",
+                        "size":  6.5,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "send-1",
+                        "text":  "GỬI",
+                        "x":  262,
+                        "y":  0,
+                        "w":  25,
+                        "h":  13,
+                        "baseline":  10,
+                        "font":  "Tahoma",
+                        "size":  6.5,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "send-2",
+                        "text":  "GỬI",
+                        "x":  287,
+                        "y":  0,
+                        "w":  25,
+                        "h":  13,
+                        "baseline":  10,
+                        "font":  "Tahoma",
+                        "size":  6.5,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "press-left",
+                        "text":  "NHẤN",
+                        "x":  312,
+                        "y":  0,
+                        "w":  35,
+                        "h":  14,
+                        "baseline":  11,
+                        "font":  "Tahoma",
+                        "size":  7,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "press-right",
+                        "text":  "ĐỂ GỬI GÓP Ý",
+                        "x":  347,
+                        "y":  0,
+                        "w":  75,
+                        "h":  14,
+                        "baseline":  11,
+                        "font":  "Tahoma",
+                        "size":  7,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "info-anon",
+                        "text":  "GÓP Ý ĐƯỢC ẨN DANH",
+                        "x":  422,
+                        "y":  0,
+                        "w":  118,
+                        "h":  14,
+                        "baseline":  11,
+                        "font":  "Tahoma",
+                        "size":  7,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "info-discord",
+                        "text":  "VÀ CHIA SẺ TRÊN DISCORD",
+                        "x":  540,
+                        "y":  0,
+                        "w":  139,
+                        "h":  14,
+                        "baseline":  11,
+                        "font":  "Tahoma",
+                        "size":  7,
+                        "bold":  false
+                    },
+                    {
+                        "name":  "big-new",
+                        "text":  "GÓP Ý MỚI",
+                        "x":  679,
+                        "y":  0,
+                        "w":  75,
+                        "h":  17,
+                        "baseline":  13,
+                        "font":  "Tahoma",
+                        "size":  9,
+                        "bold":  true
+                    },
+                    {
+                        "name":  "big-previous",
+                        "text":  "GÓP Ý TRƯỚC ĐÓ",
+                        "x":  754,
+                        "y":  0,
+                        "w":  114,
+                        "h":  17,
+                        "baseline":  13,
+                        "font":  "Tahoma",
+                        "size":  9,
+                        "bold":  true
+                    }
+                ]
+}

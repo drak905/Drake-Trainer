@@ -1,0 +1,28 @@
+{
+  "slot": "IT",
+  "items": [
+    { "name": "new-game", "x0": 0, "x1": 107, "y0": 1088, "y1": 1098, "vi": "CHƠI MỚI" },
+    { "name": "continue", "x0": 144, "x1": 211, "y0": 1088, "y1": 1098, "vi": "TIẾP TỤC" },
+    { "name": "settings", "x0": 272, "x1": 376, "y0": 1088, "y1": 1098, "vi": "CÀI ĐẶT" },
+    { "name": "credits", "x0": 400, "x1": 522, "y0": 1088, "y1": 1098, "vi": "TÁC GIẢ" },
+    { "name": "quit", "x0": 528, "x1": 560, "y0": 1088, "y1": 1098, "vi": "THOÁT" },
+    { "name": "resume", "x0": 624, "x1": 691, "y0": 1088, "y1": 1098, "vi": "TIẾP TỤC" },
+    { "name": "restart", "x0": 752, "x1": 810, "y0": 1088, "y1": 1098, "vi": "CHƠI LẠI" },
+    { "name": "back-to-title", "x0": 896, "x1": 1016, "y0": 1088, "y1": 1098, "vi": "VỀ MÀN HÌNH CHÍNH" },
+    { "name": "save-and-exit", "x0": 304, "x1": 409, "y0": 1792, "y1": 1803, "vi": "LƯU VÀ THOÁT" },
+    { "name": "map", "x0": 1088, "x1": 1133, "y0": 1088, "y1": 1098, "vi": "BẢN ĐỒ" },
+    { "name": "skill-tree", "x0": 1152, "x1": 1268, "y0": 1085, "y1": 1098, "vi": "CÂY KỸ NĂNG" },
+    { "name": "altar-of-blood", "x0": 1344, "x1": 1475, "y0": 1088, "y1": 1098, "vi": "BÀN THỜ MÁU" },
+    { "name": "ordeal-continue", "x0": 1488, "x1": 1660, "y0": 1085, "y1": 1098, "vi": "THỬ LUYỆN SẼ TIẾP DIỄN..." },
+    { "name": "roots-of-chaos", "x0": 1808, "x1": 1930, "y0": 1088, "y1": 1098, "vi": "RỄ HỖN MANG" },
+    { "name": "realm-chiming-tree", "x0": 0, "x1": 159, "y0": 1440, "y1": 1451, "vi": "CÂY NGÂN VANG" },
+    { "name": "realm-unknown", "x0": 176, "x1": 240, "y0": 1440, "y1": 1451, "vi": "CÕI CHƯA BIẾT" },
+    { "name": "realm-entangled-ingress", "x0": 320, "x1": 483, "y0": 1440, "y1": 1451, "vi": "CỬA NGÕ CHẰNG CHỊT" },
+    { "name": "realm-still-bastion", "x0": 544, "x1": 714, "y0": 1440, "y1": 1451, "vi": "PHÁO ĐÀI TĨNH LẶNG" },
+    { "name": "realm-wasted-pit", "x0": 752, "x1": 936, "y0": 1440, "y1": 1451, "vi": "HỐ HOANG TÀN" },
+    { "name": "realm-living-walls", "x0": 944, "x1": 1069, "y0": 1440, "y1": 1451, "vi": "NHỮNG BỨC TƯỜNG SỐNG" },
+    { "name": "realm-old-world", "x0": 1136, "x1": 1271, "y0": 1440, "y1": 1451, "vi": "THẾ GIỚI CŨ" },
+    { "name": "realm-beyond", "x0": 1312, "x1": 1414, "y0": 1440, "y1": 1451, "vi": "MIỀN BÊN KIA" },
+    { "name": "press-any-button", "x0": 487, "x1": 575, "y0": 132, "y1": 142, "vi": "NHẤN BẤT KỲ NÚT NÀO", "size": 8 }
+  ]
+}

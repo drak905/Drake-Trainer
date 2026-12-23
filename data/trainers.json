@@ -2495,13 +2495,15 @@
       "Platformer",
       "Native AOT",
       "Pointer Path",
-      "Cheat Engine"
+      "Cheat Engine",
+      "Has Translation"
     ],
     "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/ScourgeBringer-Trainer-v1.zip",
     "description": "Direct module pointer path [[ScourgeBringer.exe+1F57F98]+8] anchored to player object; zero scripts needed.",
     "description_vi": "Đường dẫn con trỏ module trực tiếp [[ScourgeBringer.exe+1F57F98]+8] neo vào đối tượng người chơi, không cần script.",
     "version": "v1.0.0",
-    "hasTranslation": false,
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0",
     "engine": "Native AOT (64-bit)",
     "features": [
       "Infinite HP / Max HP Lock",
@@ -2571,7 +2573,13 @@
       "Chọn File > Load và mở ScourgeBringer.CT. Mọi giá trị được tìm ngay: không cần quét, không cần script."
     ],
     "uninstall": "Nothing is installed: close Cheat Engine. Nothing is copied into the game folder.",
-    "uninstall_vi": "Không có gì được cài: chỉ cần đóng Cheat Engine. Không có gì được chép vào thư mục game."
+    "uninstall_vi": "Không có gì được cài: chỉ cần đóng Cheat Engine. Không có gì được chép vào thư mục game.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/ScourgeBringer-Vietnamese-v1.zip",
+      "summary": "Replaces the game's Italian language slot with Tiếng Việt: all 1,268 text entries plus 23 baked UI labels in common_2.xnb, 9 controls-diagram labels in common_3.xnb and 11 F1 feedback-overlay labels in feedback.xnb, drawn with Tahoma; settings.ini is switched to the HD font. No exe, DLL or save is edited; Uninstall.bat restores the originals from .VANILLA backups. Seen live: main menu, pause menu, Settings (Ngôn ngữ = Tiếng Việt), Continue/loading and the Cây Ngân Vang hub. The controls diagram and F1 overlay were verified offline only, and a relaunch later hung on the loading spinner (cause unresolved). The translation is machine-assisted and has not been read by a native speaker.",
+      "summary_vi": "Gói Việt hóa thay ô ngôn ngữ Ý bằng Tiếng Việt: toàn bộ 1.268 mục chữ, cùng 23 nhãn giao diện vẽ sẵn trong common_2.xnb, 9 nhãn sơ đồ điều khiển trong common_3.xnb và 11 nhãn lớp phản hồi F1 trong feedback.xnb, vẽ bằng Tahoma; settings.ini được chuyển sang font nét cao. Không sửa exe, DLL hay tệp lưu; Uninstall.bat khôi phục bản gốc từ bản sao lưu .VANILLA. Đã thấy trực tiếp: menu chính, menu tạm dừng, Cài đặt (Ngôn ngữ = Tiếng Việt), màn Tiếp tục/tải và khu Cây Ngân Vang. Sơ đồ điều khiển và lớp F1 mới kiểm tra ngoài game; một lần mở lại sau đó bị treo ở vòng xoay màn hình tải (chưa rõ nguyên nhân). Bản dịch có hỗ trợ máy, chưa có người Việt bản ngữ đọc lại."
+    }
   },
   {
     "injection": "Chrome DevTools Protocol (CDP) WebSocket Injector",

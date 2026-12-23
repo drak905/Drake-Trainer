@@ -1,0 +1,423 @@
+{
+  "section": 5,
+  "source": "EN",
+  "count": 104,
+  "entries": [
+    {
+      "id": 0,
+      "text": "GROUND POUND"
+    },
+    {
+      "id": 1,
+      "text": "Creates a wave attack upon landing on the ground from a Dash."
+    },
+    {
+      "id": 2,
+      "text": "LIGHTNING TRAVEL"
+    },
+    {
+      "id": 3,
+      "text": "Allows you to fast travel to any visited room from the map."
+    },
+    {
+      "id": 4,
+      "text": "COMBO"
+    },
+    {
+      "id": 5,
+      "text": "Builds a combo meter based on your speed and attack variety. The bigger the meter, the more the droplets! Combo gets halved if hit."
+    },
+    {
+      "id": 6,
+      "text": "GYROSCOPIC COMPASS"
+    },
+    {
+      "id": 7,
+      "text": "When standing still, BLAST.32 will point toward the next Guardian, or toward the Judge if the Guardians have been taken down."
+    },
+    {
+      "id": 8,
+      "text": "STARTING PACKAGE"
+    },
+    {
+      "id": 9,
+      "text": "Allows you to start a run with 500 Blood droplets and a combo of x2.0"
+    },
+    {
+      "id": 10,
+      "text": "DEEP BREATH"
+    },
+    {
+      "id": 11,
+      "text": "Combos break 25% slower when there's no enemy around and completely stop close to shops or altars."
+    },
+    {
+      "id": 12,
+      "text": "DEADLY COMBO"
+    },
+    {
+      "id": 13,
+      "text": "Taking down enemies counts twice as much for the ongoing combo."
+    },
+    {
+      "id": 14,
+      "text": "FURY"
+    },
+    {
+      "id": 15,
+      "text": "Allows you to perform a Fury that recharges over time, and that also destroys all enemy projectiles."
+    },
+    {
+      "id": 16,
+      "text": "LIVING DANGEROUSLY"
+    },
+    {
+      "id": 17,
+      "text": "Smashing a looted item has a 40% chance to transmute it into a superior version of the same item (otherwise the item is converted into 25% of its Blood value)."
+    },
+    {
+      "id": 18,
+      "text": "LETHAL CLUB"
+    },
+    {
+      "id": 19,
+      "text": "Allows you to throw bullets back at enemies with the Smash, inflicting a lot of damage on impact, and also using the force to slighty recharge BLAST.32."
+    },
+    {
+      "id": 20,
+      "text": "STRIKING SMASH"
+    },
+    {
+      "id": 21,
+      "text": "Smashed enemies are projected toward other enemies, inflicting more damage upon contact (and stunning them if vulnerable)."
+    },
+    {
+      "id": 22,
+      "text": "DRAGON PUNCH"
+    },
+    {
+      "id": 23,
+      "text": "Allows you to combine the Smash and Dash attacks together to perform the most savage counter attack. Has a 4.0 seconds cooldown."
+    },
+    {
+      "id": 24,
+      "text": "EXTREME TORQUE"
+    },
+    {
+      "id": 25,
+      "text": "The more an enemy has been rapidly hit by slashes, the more a Smash will be powerful on it."
+    },
+    {
+      "id": 26,
+      "text": "MANUAL OVERRIDE"
+    },
+    {
+      "id": 27,
+      "text": "Allows you to prioritize an attack zone during the Fury by aiming."
+    },
+    {
+      "id": 28,
+      "text": "BITING BACK"
+    },
+    {
+      "id": 29,
+      "text": "When an enemy hits you, it will get marked for 2.0 seconds and will receive 50% more damage while the mark lasts."
+    },
+    {
+      "id": 30,
+      "text": "CHARGING FURY"
+    },
+    {
+      "id": 31,
+      "text": "Projectiles destroyed by the Fury are converted into ammunition for BLAST.32, and maybe HP."
+    },
+    {
+      "id": 32,
+      "text": "OAK SKIN"
+    },
+    {
+      "id": 33,
+      "text": "Gives 1 more permanent max HP."
+    },
+    {
+      "id": 34,
+      "text": "RESILIENT"
+    },
+    {
+      "id": 35,
+      "text": "Gives 2 more permanent max HP."
+    },
+    {
+      "id": 36,
+      "text": "DIRTY BARRY"
+    },
+    {
+      "id": 37,
+      "text": "Bullets fired by BLAST.32 deal 50% more damage to stunned enemies."
+    },
+    {
+      "id": 38,
+      "text": "DASH LINKING"
+    },
+    {
+      "id": 39,
+      "text": "You can perform a very long Dash attack right after eliminating an enemy with a Dash attack."
+    },
+    {
+      "id": 40,
+      "text": "CRYSTALLIZATION"
+    },
+    {
+      "id": 41,
+      "text": "The accumulated Blood converts into Judge Blood when going back to the Tree from being knocked out (1 for 1300)."
+    },
+    {
+      "id": 42,
+      "text": "BET"
+    },
+    {
+      "id": 43,
+      "text": "Smashing an item from Greed will transmute it into a more rare item of the same type, adding 50% to its expected price (up to a maximum of 200%, and a rotation of 3 items)."
+    },
+    {
+      "id": 44,
+      "text": "CONCUSSION"
+    },
+    {
+      "id": 45,
+      "text": "Smashed enemies are stunned for 50% longer (or 25% on Judges) if they hit a wall or another enemy while being stunned."
+    },
+    {
+      "id": 46,
+      "text": "PERSISTENT BLESSING"
+    },
+    {
+      "id": 47,
+      "text": "Allows you to start a run with a random Blood Blessing from the previous run, providing that you found at least 3 Blessings during your previous run."
+    },
+    {
+      "id": 48,
+      "text": "ROUND-TRIP SLAP"
+    },
+    {
+      "id": 49,
+      "text": "Dashing on a stunned enemy will extend the stun duration by 50%."
+    },
+    {
+      "id": 50,
+      "text": "LET'S ROLL"
+    },
+    {
+      "id": 51,
+      "text": "Allows you to sacrifice HP to an Altar of Blood so that it yields a set of new Blessings."
+    },
+    {
+      "id": 52,
+      "text": "ACCURSED"
+    },
+    {
+      "id": 53,
+      "text": "Unlocks the Cursed Altars. You will have to pick at least one per run."
+    },
+    {
+      "id": 54,
+      "text": "TRUTH SEEKER"
+    },
+    {
+      "id": 55,
+      "text": "You denied Kriterion's Judgment. Allows access to the Roots of Chaos by diving into the pool by the Tree. What can possibly lie beyond?"
+    },
+    {
+      "id": 56,
+      "text": "DEEP UNDERSTANDING"
+    },
+    {
+      "id": 57,
+      "text": "Allows you to understand the language written on the stones."
+    },
+    {
+      "id": 58,
+      "text": "RAINING BLOOD"
+    },
+    {
+      "id": 59,
+      "text": "Judges drop 200% more Judge Blood."
+    },
+    {
+      "id": 60,
+      "text": "THE TRUTH"
+    },
+    {
+      "id": 61,
+      "text": "Kriterion will decide humanity's fate. You will not reach what's beyond its Judgment."
+    },
+    {
+      "id": 62,
+      "text": "You will challenge Kriterion's Judgment and reach what lies beyond."
+    },
+    {
+      "id": 63,
+      "text": "You will challenge Kriterion's Judgment and reach what lies beyond."
+    },
+    {
+      "id": 64,
+      "text": "DIFFICULTY"
+    },
+    {
+      "id": 65,
+      "text": "Difficulty remains normal."
+    },
+    {
+      "id": 66,
+      "text": "50% of the rooms will be more difficult."
+    },
+    {
+      "id": 67,
+      "text": "All of the rooms will be more difficult."
+    },
+    {
+      "id": 68,
+      "text": "BLOOD"
+    },
+    {
+      "id": 69,
+      "text": "Blood droplets gain remains normal."
+    },
+    {
+      "id": 70,
+      "text": "You will gain 50% less Blood droplets."
+    },
+    {
+      "id": 71,
+      "text": "You will not gain any Blood droplets."
+    },
+    {
+      "id": 72,
+      "text": "ENEMIES"
+    },
+    {
+      "id": 73,
+      "text": "Enemies remains normal."
+    },
+    {
+      "id": 74,
+      "text": "Enemies and bosses will have 50% more HP."
+    },
+    {
+      "id": 75,
+      "text": "Enemies and bosses will have 100% more HP, will be more aggressive, and will have faster movements."
+    },
+    {
+      "id": 76,
+      "text": "REALMS"
+    },
+    {
+      "id": 77,
+      "text": "Realms' size remains normal."
+    },
+    {
+      "id": 78,
+      "text": "All Realms will have a minimum of 20 rooms."
+    },
+    {
+      "id": 79,
+      "text": "All Realms will have a minimum of 25 rooms."
+    },
+    {
+      "id": 80,
+      "text": "MAX HP"
+    },
+    {
+      "id": 81,
+      "text": "Your maximum HP remains normal."
+    },
+    {
+      "id": 82,
+      "text": "You will start the Ordeal with 3 maximum HP."
+    },
+    {
+      "id": 83,
+      "text": "You will start the Ordeal with 1 maximum HP."
+    },
+    {
+      "id": 84,
+      "text": "HP"
+    },
+    {
+      "id": 85,
+      "text": "Health items drop rate remains normal."
+    },
+    {
+      "id": 86,
+      "text": "50% of health items will be replaced by cucumbers."
+    },
+    {
+      "id": 87,
+      "text": "All of health items will be replaced by cucumbers."
+    },
+    {
+      "id": 88,
+      "text": "ESCALATION CHALLENGE"
+    },
+    {
+      "id": 89,
+      "text": "The number of HP lost per hit remains normal."
+    },
+    {
+      "id": 90,
+      "text": "After each completed Realm, you will lose one more HP per hit."
+    },
+    {
+      "id": 91,
+      "text": "After each completed Realm, you will lose one more HP per hit."
+    },
+    {
+      "id": 92,
+      "text": "OPPRESSION CHALLENGE"
+    },
+    {
+      "id": 93,
+      "text": "Enemy waves remain normal."
+    },
+    {
+      "id": 94,
+      "text": "The next enemy wave will be triggered as soon as there are 3 enemies left."
+    },
+    {
+      "id": 95,
+      "text": "The next enemy wave will be triggered as soon as there are 3 enemies left."
+    },
+    {
+      "id": 96,
+      "text": "DANGEROUS CHALLENGE"
+    },
+    {
+      "id": 97,
+      "text": "Traps remain normal."
+    },
+    {
+      "id": 98,
+      "text": "Traps will inflict 4 points of damage."
+    },
+    {
+      "id": 99,
+      "text": "Traps will inflict 4 points of damage."
+    },
+    {
+      "id": 100,
+      "text": "JUMPING CHALLENGE"
+    },
+    {
+      "id": 101,
+      "text": "You can stay on the ground."
+    },
+    {
+      "id": 102,
+      "text": "When there are enemies around, you lose one HP every time you stay more than 1.0 second(s) on ground."
+    },
+    {
+      "id": 103,
+      "text": "When there are enemies around, you lose one HP every time you stay more than 1.0 second(s) on ground."
+    }
+  ]
+}

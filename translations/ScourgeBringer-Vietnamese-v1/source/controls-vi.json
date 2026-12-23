@@ -1,0 +1,14 @@
+{
+  "slot": "IT",
+  "items": [
+    { "name": "controls-heading", "x0": 1177, "x1": 1238, "y0": 733, "y1": 743, "vi": "ĐIỀU KHIỂN", "size": 10, "bold": true, "color": [255, 173, 59], "placeX": 1177, "baselineY": 743 },
+    { "name": "controls-dash", "x0": 1288, "x1": 1306, "y0": 762, "y1": 768, "vi": "LƯỚT", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1280, "baselineY": 768 },
+    { "name": "controls-slash", "x0": 1333, "x1": 1356, "y0": 776, "y1": 782, "vi": "CHÉM", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1333, "baselineY": 782 },
+    { "name": "controls-smash", "x0": 1338, "x1": 1362, "y0": 788, "y1": 794, "vi": "ĐẬP", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1338, "baselineY": 794 },
+    { "name": "controls-blast-top", "x0": 1343, "x1": 1367, "y0": 800, "y1": 806, "vi": "BẮN", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1343, "baselineY": 808 },
+    { "name": "controls-move", "x0": 1192, "x1": 1211, "y0": 797, "y1": 803, "vi": "CHẠY", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1182, "baselineY": 803 },
+    { "name": "controls-jump", "x0": 1332, "x1": 1351, "y0": 822, "y1": 828, "vi": "NHẢY", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1332, "baselineY": 828 },
+    { "name": "controls-blast-bottom", "x0": 1278, "x1": 1302, "y0": 851, "y1": 857, "vi": "BẮN", "size": 8, "bold": false, "color": [255, 173, 59], "placeX": 1277, "baselineY": 860 },
+    { "name": "controls-continue", "x0": 1324, "x1": 1361, "y0": 879, "y1": 885, "vi": "TIẾP TỤC", "size": 7, "bold": false, "color": [31, 24, 51], "placeX": 1314, "baselineY": 886, "growButton": true }
+  ]
+}

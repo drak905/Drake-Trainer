@@ -1,0 +1,5122 @@
+{
+  "version": 9,
+  "sections": [
+    {
+      "id": 0,
+      "entries": [
+        {
+          "id": 0,
+          "text": "KEBAB PROIETTILE"
+        },
+        {
+          "id": 1,
+          "text": "Restituisce 1 PS"
+        },
+        {
+          "id": 2,
+          "text": "UOVO STRAMBO"
+        },
+        {
+          "id": 3,
+          "text": "Restituisce 2 PS"
+        },
+        {
+          "id": 4,
+          "text": "CORNO DEMONIACO"
+        },
+        {
+          "id": 5,
+          "text": "Restituisce 3 PS"
+        },
+        {
+          "id": 6,
+          "text": "CUORE <3"
+        },
+        {
+          "id": 7,
+          "text": "Aumenta i PS massimi di 1"
+        },
+        {
+          "id": 8,
+          "text": "CUORE DI CRISTALLO <3"
+        },
+        {
+          "id": 9,
+          "text": "Aumenta i PS massimi di 2"
+        },
+        {
+          "id": 10,
+          "text": "SCUDO"
+        },
+        {
+          "id": 11,
+          "text": "Impedisce di perdere 1 PS dopo essere stati colpiti"
+        },
+        {
+          "id": 12,
+          "text": "SCUDO POTENTE"
+        },
+        {
+          "id": 13,
+          "text": "Impedisce di perdere 1 PS dopo essere stati colpiti, due volte"
+        },
+        {
+          "id": 14,
+          "text": "PACCHETTO POTENZIATO"
+        },
+        {
+          "id": 15,
+          "text": "Restituisce 1 PS e ricarica completamente il BLAST.32"
+        },
+        {
+          "id": 16,
+          "text": "CARICATORI INFETTIVI"
+        },
+        {
+          "id": 17,
+          "text": "Aumenta le munizioni massime di 10%"
+        },
+        {
+          "id": 18,
+          "text": "PROIETTILI PESANTI"
+        },
+        {
+          "id": 19,
+          "text": "Aumenta le munizioni massime di 20%"
+        },
+        {
+          "id": 20,
+          "text": "PACCHETTO ENERGIA"
+        },
+        {
+          "id": 21,
+          "text": "Aumenta le munizioni massime di 10% e i PS massimi di 1"
+        },
+        {
+          "id": 22,
+          "text": "PACCHETTO FORZA"
+        },
+        {
+          "id": 23,
+          "text": "Aumenta le munizioni massime di 20% e i PS massimi di 2"
+        },
+        {
+          "id": 24,
+          "text": "FUNGO SOSPETTO"
+        },
+        {
+          "id": 25,
+          "text": "Aggiunge 1 Squarcio alla Furia"
+        },
+        {
+          "id": 26,
+          "text": "PILLOLA BLU"
+        },
+        {
+          "id": 27,
+          "text": "Aggiunge 2 Squarci alla Furia"
+        },
+        {
+          "id": 28,
+          "text": "CONDENSATORE"
+        },
+        {
+          "id": 29,
+          "text": "Aumenta la velocità di ricarica del BLAST.32 di 5%"
+        },
+        {
+          "id": 30,
+          "text": "RESISTENZA"
+        },
+        {
+          "id": 31,
+          "text": "Aumenta la velocità di ricarica del BLAST.32 di 10%"
+        },
+        {
+          "id": 32,
+          "text": "BARRETTA ENERGETICA"
+        },
+        {
+          "id": 33,
+          "text": "Aumenta la velocità di ricarica della Furia di 7%"
+        },
+        {
+          "id": 34,
+          "text": "BEVANDA ENERGETICA"
+        },
+        {
+          "id": 35,
+          "text": "Aumenta la velocità di ricarica della Furia di 14%"
+        },
+        {
+          "id": 36,
+          "text": "CASSA DI MUNIZIONI"
+        },
+        {
+          "id": 37,
+          "text": "Ricarica completamente il BLAST.32"
+        },
+        {
+          "id": 38,
+          "text": "GOMMA DA MASTICARE"
+        },
+        {
+          "id": 39,
+          "text": "Aumenta le combo x0,5"
+        },
+        {
+          "id": 40,
+          "text": "KUNAI"
+        },
+        {
+          "id": 41,
+          "text": "Aumenta i danni da spada di 5%"
+        },
+        {
+          "id": 42,
+          "text": "SHURIKEN"
+        },
+        {
+          "id": 43,
+          "text": "Aumenta i danni da spada di 10%"
+        },
+        {
+          "id": 44,
+          "text": "CARICATORI EXTRA"
+        },
+        {
+          "id": 45,
+          "text": "Aumenta i danni da BLAST.32 di 5%"
+        },
+        {
+          "id": 46,
+          "text": "DOPPI CARICATORI EXTRA"
+        },
+        {
+          "id": 47,
+          "text": "Aumenta i danni da BLAST.32 di 10%"
+        },
+        {
+          "id": 48,
+          "text": "PADELLATA"
+        },
+        {
+          "id": 49,
+          "text": "Aumenta i danni sui nemici storditi di 5%"
+        },
+        {
+          "id": 50,
+          "text": "BADILATA"
+        },
+        {
+          "id": 51,
+          "text": "Aumenta i danni sui nemici storditi di 10%"
+        },
+        {
+          "id": 52,
+          "text": "MAPPA COMPLETA"
+        },
+        {
+          "id": 53,
+          "text": "Rivela l'intera mappa"
+        },
+        {
+          "id": 54,
+          "text": "OCCHIO DEL GIUDICE"
+        },
+        {
+          "id": 55,
+          "text": "Rivela la posizione di Guardiani e Giudici sulla mappa"
+        },
+        {
+          "id": 56,
+          "text": "FRAMMENTO DI MAPPA"
+        },
+        {
+          "id": 57,
+          "text": "Rivela alcune stanze della mappa"
+        },
+        {
+          "id": 58,
+          "text": "FURIA IMMEDIATA"
+        },
+        {
+          "id": 59,
+          "text": "Ricarica completamente la Furia"
+        },
+        {
+          "id": 60,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 61,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 62,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 63,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 64,
+          "text": "CETRIOLO"
+        },
+        {
+          "id": 65,
+          "text": "Che schifo, portatelo via per favore"
+        },
+        {
+          "id": 66,
+          "text": "CHIAVE"
+        },
+        {
+          "id": 67,
+          "text": "Potrebbe aprire qualcosa?"
+        },
+        {
+          "id": 68,
+          "text": "REGISTRO DELLA SPEDIZIONE"
+        },
+        {
+          "id": 69,
+          "text": "Una testimonianza del passato... Può essere archiviata con un computer Nexus"
+        },
+        {
+          "id": 70,
+          "text": "COMPUTER NEXUS"
+        },
+        {
+          "id": 71,
+          "text": "Un computer che può tornare utile, Garo può saperne qualcosa"
+        },
+        {
+          "id": 72,
+          "text": "SOVRACCARICO"
+        },
+        {
+          "id": 73,
+          "text": "Aumenta le munizioni massime di 20% e la velocità di ricarica del BLAST.32 di 10%"
+        },
+        {
+          "id": 74,
+          "text": "DRONEZERKING"
+        },
+        {
+          "id": 75,
+          "text": "Aumenta i danni da BLAST.32 di 10% e la velocità di ricarica di 10%"
+        },
+        {
+          "id": 76,
+          "text": "GUN KATA"
+        },
+        {
+          "id": 77,
+          "text": "Aumenta i danni da BLAST.32 di 10% e i danni da spada di 10%"
+        },
+        {
+          "id": 78,
+          "text": "COLPO PESANTE"
+        },
+        {
+          "id": 79,
+          "text": "Aumenta i danni sui nemici storditi di 10% e i danni da spada di 10%"
+        },
+        {
+          "id": 80,
+          "text": "IPER-RICARICA"
+        },
+        {
+          "id": 81,
+          "text": "Aumenta la velocità di ricarica della Furia di 14% e la velocità di ricarica del BLAST.32 di 10%"
+        },
+        {
+          "id": 82,
+          "text": "FURIA PESANTE"
+        },
+        {
+          "id": 83,
+          "text": "Aumenta la velocità di ricarica della Furia di 14% e i danni sui nemici storditi di 10%"
+        },
+        {
+          "id": 84,
+          "text": "SUPER SCUDO"
+        },
+        {
+          "id": 85,
+          "text": "Aumenta i PS massimi di 2 e impedisce di perdere 1 PS dopo essere stati colpiti"
+        },
+        {
+          "id": 86,
+          "text": "MOD EMORRAGIA"
+        },
+        {
+          "id": 87,
+          "text": "Le creature subiscono 200% dei danni da spada per 2,5 s (dimezzato sui boss)"
+        },
+        {
+          "id": 88,
+          "text": "MOD INTERFASE"
+        },
+        {
+          "id": 89,
+          "text": "I costrutti subiscono 200% dei danni da spada per 2,5 s (dimezzato sui boss)"
+        },
+        {
+          "id": 90,
+          "text": "MOD ESILIO"
+        },
+        {
+          "id": 91,
+          "text": "I diavoli subiscono 200% dei danni da spada per 2,5 s (dimezzato sui boss)"
+        },
+        {
+          "id": 92,
+          "text": "MOD STRORDIMENTO"
+        },
+        {
+          "id": 93,
+          "text": "I proiettili hanno una chance di stordire i nemici quando sono vulnerabili"
+        },
+        {
+          "id": 94,
+          "text": "MOD PERFORAZIONE"
+        },
+        {
+          "id": 95,
+          "text": "I proiettili hanno la possibilità di ignorare l'armatura dei nemici"
+        },
+        {
+          "id": 96,
+          "text": "MOD RIMBALZO"
+        },
+        {
+          "id": 97,
+          "text": "I proiettili rimbalzano sui muri (o smettono di rimbalzare se rimbalzavano già)"
+        },
+        {
+          "id": 98,
+          "text": "MOD NARCOSI"
+        },
+        {
+          "id": 99,
+          "text": "I proiettili dei bersagli rallentano per 2,0 s (dimezzati sui boss)"
+        },
+        {
+          "id": 100,
+          "text": "MOD INQUIETUDINE"
+        },
+        {
+          "id": 101,
+          "text": "Alcuni proiettili infliggono il 300% dei danni, ma la maggior parte infligge il 50%"
+        },
+        {
+          "id": 102,
+          "text": "MOD ESPANSIONE"
+        },
+        {
+          "id": 103,
+          "text": "Aggiunge uno slot di modifica all'arma equipaggiata (fino a un massimo di 3 slot)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Lingua"
+        },
+        {
+          "id": 1,
+          "text": "Italiano"
+        },
+        {
+          "id": 2,
+          "text": "Stile gamepad"
+        },
+        {
+          "id": 3,
+          "text": "Vibrazione schermo"
+        },
+        {
+          "id": 4,
+          "text": "Vibrazione"
+        },
+        {
+          "id": 5,
+          "text": "Mostra le statistiche a fine partita"
+        },
+        {
+          "id": 6,
+          "text": "Timer in partita"
+        },
+        {
+          "id": 7,
+          "text": "Analisi dati (anonimo)"
+        },
+        {
+          "id": 8,
+          "text": "Risoluzione"
+        },
+        {
+          "id": 9,
+          "text": "Schermo intero"
+        },
+        {
+          "id": 10,
+          "text": "Senza bordi"
+        },
+        {
+          "id": 11,
+          "text": "SÌ"
+        },
+        {
+          "id": 12,
+          "text": "NO"
+        },
+        {
+          "id": 13,
+          "text": "Framerate"
+        },
+        {
+          "id": 14,
+          "text": "V-sync (consigliato)"
+        },
+        {
+          "id": 15,
+          "text": "60 FPS"
+        },
+        {
+          "id": 16,
+          "text": "75 FPS"
+        },
+        {
+          "id": 17,
+          "text": "144 FPS"
+        },
+        {
+          "id": 18,
+          "text": "165 FPS"
+        },
+        {
+          "id": 19,
+          "text": "240 FPS"
+        },
+        {
+          "id": 20,
+          "text": "Illimitato"
+        },
+        {
+          "id": 21,
+          "text": "Pixel perfect"
+        },
+        {
+          "id": 22,
+          "text": "Volume musica"
+        },
+        {
+          "id": 23,
+          "text": "Volume effetti"
+        },
+        {
+          "id": 24,
+          "text": "Stile mappa"
+        },
+        {
+          "id": 25,
+          "text": "Tieni premuto per mostrare"
+        },
+        {
+          "id": 26,
+          "text": "Premi per attivare/disattivare"
+        },
+        {
+          "id": 27,
+          "text": "Mira mouse"
+        },
+        {
+          "id": 28,
+          "text": "Solo sparo"
+        },
+        {
+          "id": 29,
+          "text": "Sparo e squarcio"
+        },
+        {
+          "id": 30,
+          "text": "Su"
+        },
+        {
+          "id": 31,
+          "text": "Giù"
+        },
+        {
+          "id": 32,
+          "text": "Sinistra"
+        },
+        {
+          "id": 33,
+          "text": "Destra"
+        },
+        {
+          "id": 34,
+          "text": "Salto"
+        },
+        {
+          "id": 35,
+          "text": "Squarcio"
+        },
+        {
+          "id": 36,
+          "text": "Distruzione"
+        },
+        {
+          "id": 37,
+          "text": "Attacco a scatto"
+        },
+        {
+          "id": 38,
+          "text": "Sparo"
+        },
+        {
+          "id": 39,
+          "text": "Blocco movimento"
+        },
+        {
+          "id": 40,
+          "text": "Attacco Furia"
+        },
+        {
+          "id": 41,
+          "text": "Mappa"
+        },
+        {
+          "id": 42,
+          "text": "Ripristina predefiniti"
+        },
+        {
+          "id": 43,
+          "text": "Tieni premuto per squarcio automatico"
+        },
+        {
+          "id": 44,
+          "text": "Velocità di gioco"
+        },
+        {
+          "id": 45,
+          "text": "Sfondo lampeggiante per PS bassi"
+        },
+        {
+          "id": 46,
+          "text": "Rendering testo"
+        },
+        {
+          "id": 47,
+          "text": "Effetto pixel"
+        },
+        {
+          "id": 48,
+          "text": "Alta definizione"
+        },
+        {
+          "id": 49,
+          "text": "SÌ"
+        },
+        {
+          "id": 50,
+          "text": "NO"
+        },
+        {
+          "id": 51,
+          "text": "Partita"
+        },
+        {
+          "id": 52,
+          "text": "Video e audio"
+        },
+        {
+          "id": 53,
+          "text": "Audio"
+        },
+        {
+          "id": 54,
+          "text": "Comandi"
+        },
+        {
+          "id": 55,
+          "text": "Accessibilità"
+        },
+        {
+          "id": 56,
+          "text": "Indietro"
+        },
+        {
+          "id": 57,
+          "text": "Applica modifiche"
+        },
+        {
+          "id": 58,
+          "text": "Seleziona"
+        },
+        {
+          "id": 59,
+          "text": "Ripeti introduzione"
+        },
+        {
+          "id": 60,
+          "text": "Sempre"
+        },
+        {
+          "id": 61,
+          "text": "Una sola volta"
+        },
+        {
+          "id": 62,
+          "text": "Mai"
+        },
+        {
+          "id": 63,
+          "text": "Velocità dei proiettili nemici"
+        },
+        {
+          "id": 64,
+          "text": "Assistenza rigenerazione PS"
+        },
+        {
+          "id": 65,
+          "text": "Nessuna"
+        },
+        {
+          "id": 66,
+          "text": "Più oggetti PS generati"
+        },
+        {
+          "id": 67,
+          "text": "Invulnerabilità"
+        },
+        {
+          "id": 68,
+          "text": "Alcuni obiettivi saranno disabilitati"
+        },
+        {
+          "id": 69,
+          "text": "Alcuni trofei saranno disabilitati"
+        },
+        {
+          "id": 70,
+          "text": "Alcune sfide saranno disabilitate"
+        },
+        {
+          "id": 71,
+          "text": "Levetta destra"
+        },
+        {
+          "id": 72,
+          "text": "Levetta destra"
+        },
+        {
+          "id": 73,
+          "text": "Stick destro"
+        },
+        {
+          "id": 74,
+          "text": "Disabilitato (consigliato)"
+        },
+        {
+          "id": 75,
+          "text": "Solo mira manuale"
+        },
+        {
+          "id": 76,
+          "text": "Mira + spara"
+        },
+        {
+          "id": 77,
+          "text": "I comandi sono progettati per essere più maneggevoli senza puntamento manuale"
+        },
+        {
+          "id": 78,
+          "text": "Video"
+        },
+        {
+          "id": 79,
+          "text": "Stile musica"
+        },
+        {
+          "id": 80,
+          "text": "Dinamica (predefinito)"
+        },
+        {
+          "id": 81,
+          "text": "Solo esplorazione"
+        },
+        {
+          "id": 82,
+          "text": "Solo battaglia"
+        },
+        {
+          "id": 83,
+          "text": "Se ripeti l'introduzione, la partita in corso finirà"
+        },
+        {
+          "id": 84,
+          "text": "Difficoltà adattativa"
+        },
+        {
+          "id": 85,
+          "text": "Questa opzione sarà sempre disattivata quando giochi dalla Radici del Caos"
+        },
+        {
+          "id": 86,
+          "text": "Notifiche sfida"
+        },
+        {
+          "id": 87,
+          "text": "Riduci gli effetti lampeggianti"
+        },
+        {
+          "id": 88,
+          "text": "Alcune transizioni potranno sembrare improvvise"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "entries": [
+        {
+          "id": 0,
+          "text": "FUCILE PESANTE"
+        },
+        {
+          "id": 1,
+          "text": "Fucile pesante standard con gittata breve"
+        },
+        {
+          "id": 2,
+          "text": "REVOLVER"
+        },
+        {
+          "id": 3,
+          "text": "Pistola manuale di base"
+        },
+        {
+          "id": 4,
+          "text": "MITRAGLIATORE"
+        },
+        {
+          "id": 5,
+          "text": "Automatico e veloce, con ampiezza di fuoco notevole"
+        },
+        {
+          "id": 6,
+          "text": "MITRAGLIATORE TRIPLO"
+        },
+        {
+          "id": 7,
+          "text": "Triplica il divertimento"
+        },
+        {
+          "id": 8,
+          "text": "MITRAGLIETTA"
+        },
+        {
+          "id": 9,
+          "text": "Arma automatica veloce con buona ampiezza di fuoco"
+        },
+        {
+          "id": 10,
+          "text": "MINIGUN"
+        },
+        {
+          "id": 11,
+          "text": "Ti serve potenza di fuoco pura?"
+        },
+        {
+          "id": 12,
+          "text": "FUCILE D'ASSALTO"
+        },
+        {
+          "id": 13,
+          "text": "Arma a raffica efficiente"
+        },
+        {
+          "id": 14,
+          "text": "FUCILE PESANTE DOPPIO"
+        },
+        {
+          "id": 15,
+          "text": "Fucile pesante a breve gittata con altissimo potenziale"
+        },
+        {
+          "id": 16,
+          "text": "FUCILE PESANTE A CANNE MOZZE"
+        },
+        {
+          "id": 17,
+          "text": "Fucile pesante con ampiezza di fuoco molto ampia"
+        },
+        {
+          "id": 18,
+          "text": "FUCILE PESANTE AUTOMATICO"
+        },
+        {
+          "id": 19,
+          "text": "A breve distanza è devastante"
+        },
+        {
+          "id": 20,
+          "text": "REVOLVER SPECIALE"
+        },
+        {
+          "id": 21,
+          "text": "Per colpi di precisione potenti"
+        },
+        {
+          "id": 22,
+          "text": "FUCILE PESANTE A ENERGIA"
+        },
+        {
+          "id": 23,
+          "text": "Ampia gittata con capacità di respingere"
+        },
+        {
+          "id": 24,
+          "text": "FUCILE PESANTE PURO"
+        },
+        {
+          "id": 25,
+          "text": "Fucile pesante con ampiezza di gittata molto limitata"
+        },
+        {
+          "id": 26,
+          "text": "MINIUGUN DOPPIA"
+        },
+        {
+          "id": 27,
+          "text": "Contaaattooo!!!"
+        },
+        {
+          "id": 28,
+          "text": "PISTOLA STORDENTE"
+        },
+        {
+          "id": 29,
+          "text": "Stordisce il bersaglio, se è vulnerabile"
+        },
+        {
+          "id": 30,
+          "text": "ONDA D'URTO"
+        },
+        {
+          "id": 31,
+          "text": "Arma difensiva che respinge nemici e proiettili"
+        },
+        {
+          "id": 32,
+          "text": "ONDA STORDENTE"
+        },
+        {
+          "id": 33,
+          "text": "Versione avanzata di Onda d'urto che stordisce anche i nemici"
+        },
+        {
+          "id": 34,
+          "text": "LASER A IMPULSO"
+        },
+        {
+          "id": 35,
+          "text": "Railgun pesante che frigge tutto quel che tocca"
+        },
+        {
+          "id": 36,
+          "text": "LASER RAPIDO"
+        },
+        {
+          "id": 37,
+          "text": "Railgun semiautomatico"
+        },
+        {
+          "id": 38,
+          "text": "LANCIARAZZI"
+        },
+        {
+          "id": 39,
+          "text": "Lanciarazzi standard, boom"
+        },
+        {
+          "id": 40,
+          "text": "LANCIAGRANATE"
+        },
+        {
+          "id": 41,
+          "text": "Lanciagranate a cadenza rapida"
+        },
+        {
+          "id": 42,
+          "text": "MINI-BOMBA NUCLEARE"
+        },
+        {
+          "id": 43,
+          "text": "Lanciarazzi devastante, con una ricarica molto lenta"
+        },
+        {
+          "id": 44,
+          "text": "LASER A DIFFRAZIONE"
+        },
+        {
+          "id": 45,
+          "text": "Diffrazione all'impatto"
+        },
+        {
+          "id": 46,
+          "text": "GRANATA A CROCE"
+        },
+        {
+          "id": 47,
+          "text": "Un boom niente male"
+        },
+        {
+          "id": 48,
+          "text": "DOPPIO REVOLVER"
+        },
+        {
+          "id": 49,
+          "text": "Raddoppia il divertimento"
+        },
+        {
+          "id": 50,
+          "text": "LASER PESANTE"
+        },
+        {
+          "id": 51,
+          "text": "ZZAAAAPP"
+        },
+        {
+          "id": 52,
+          "text": "Non personalizzabile"
+        },
+        {
+          "id": 53,
+          "text": "Slot vuoto"
+        },
+        {
+          "id": 54,
+          "text": "Emorragia"
+        },
+        {
+          "id": 55,
+          "text": "Interfase"
+        },
+        {
+          "id": 56,
+          "text": "Esilio"
+        },
+        {
+          "id": 57,
+          "text": "Stordimento"
+        },
+        {
+          "id": 58,
+          "text": "Perforazione"
+        },
+        {
+          "id": 59,
+          "text": "Rimbalzo"
+        },
+        {
+          "id": 60,
+          "text": "Narcosi"
+        },
+        {
+          "id": 61,
+          "text": "Inquietudine"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Genera"
+        },
+        {
+          "id": 1,
+          "text": "Negozio - Greed"
+        },
+        {
+          "id": 2,
+          "text": "Negozio - Xip'os"
+        },
+        {
+          "id": 3,
+          "text": "Negozio - Lefanu"
+        },
+        {
+          "id": 4,
+          "text": "Mini-boss"
+        },
+        {
+          "id": 5,
+          "text": "Boss"
+        },
+        {
+          "id": 6,
+          "text": "Vuoto"
+        },
+        {
+          "id": 7,
+          "text": "Spostamento rapido"
+        },
+        {
+          "id": 8,
+          "text": "Altare di sangue"
+        },
+        {
+          "id": 9,
+          "text": "Prova"
+        },
+        {
+          "id": 10,
+          "text": "Segreto"
+        },
+        {
+          "id": 11,
+          "text": "Scegli una Benedizione di sangue"
+        },
+        {
+          "id": 12,
+          "text": "Scegli"
+        },
+        {
+          "id": 13,
+          "text": "Ritenta -2PS"
+        },
+        {
+          "id": 14,
+          "text": "La resilienza sarà premiata"
+        },
+        {
+          "id": 15,
+          "text": "Sblocca"
+        },
+        {
+          "id": 16,
+          "text": "Sconfiggi il Giudice I per sbloccare questo ramo."
+        },
+        {
+          "id": 17,
+          "text": "Sconfiggi il Giudice II per sbloccare questo ramo."
+        },
+        {
+          "id": 18,
+          "text": "Sconfiggi il Giudice III per sbloccare questo ramo."
+        },
+        {
+          "id": 19,
+          "text": "Sconfiggi il Giudice IV per sbloccare questo ramo."
+        },
+        {
+          "id": 20,
+          "text": "Sconfiggi il quinto Giudice per sbloccare questo ramo."
+        },
+        {
+          "id": 21,
+          "text": "Questo ramo si sbloccherà in un aggiornamento futuro."
+        },
+        {
+          "id": 22,
+          "text": "Questo ramo non è disponibile nella demo."
+        },
+        {
+          "id": 23,
+          "text": "Attiva"
+        },
+        {
+          "id": 24,
+          "text": "Disattiva"
+        },
+        {
+          "id": 25,
+          "text": "Cambia"
+        },
+        {
+          "id": 26,
+          "text": "Miglior Caos"
+        },
+        {
+          "id": 27,
+          "text": "Inizio della Prova"
+        },
+        {
+          "id": 28,
+          "text": "- I progressi andranno persi -\nConserverai solo il Sangue di Giudice e le scoperte."
+        },
+        {
+          "id": 29,
+          "text": "Energia in ricarica"
+        },
+        {
+          "id": 30,
+          "text": "ARCHIVI"
+        },
+        {
+          "id": 31,
+          "text": "Registri spedizione"
+        },
+        {
+          "id": 32,
+          "text": "REGISTRI SPEDIZIONE"
+        },
+        {
+          "id": 33,
+          "text": "Bestiario"
+        },
+        {
+          "id": 34,
+          "text": "BESTIARIO - XENO"
+        },
+        {
+          "id": 35,
+          "text": "BESTIARIO - XENO ALFA"
+        },
+        {
+          "id": 36,
+          "text": "BESTIARIO - GUARDIANI"
+        },
+        {
+          "id": 37,
+          "text": "BESTIARIO - GIUDICI"
+        },
+        {
+          "id": 38,
+          "text": "Informazioni incomplete. Occorrono maggiori ricerche."
+        },
+        {
+          "id": 39,
+          "text": "Pagina"
+        },
+        {
+          "id": 40,
+          "text": "Pagina successiva"
+        },
+        {
+          "id": 41,
+          "text": "File mancante"
+        },
+        {
+          "id": 42,
+          "text": "Recupero disco richiesto."
+        },
+        {
+          "id": 43,
+          "text": "Sfide"
+        },
+        {
+          "id": 44,
+          "text": "SFIDE"
+        },
+        {
+          "id": 45,
+          "text": "Statistiche"
+        },
+        {
+          "id": 46,
+          "text": "STATISTICHE"
+        },
+        {
+          "id": 47,
+          "text": "NEMICI"
+        },
+        {
+          "id": 48,
+          "text": "TENTATIVI"
+        },
+        {
+          "id": 49,
+          "text": "Sfida completata!"
+        },
+        {
+          "id": 50,
+          "text": "Sfida nascosta"
+        },
+        {
+          "id": 51,
+          "text": "Sì"
+        },
+        {
+          "id": 52,
+          "text": "No"
+        },
+        {
+          "id": 53,
+          "text": "Sei sicuro?"
+        },
+        {
+          "id": 54,
+          "text": "-1PS"
+        },
+        {
+          "id": 55,
+          "text": "Giudice Sangue"
+        },
+        {
+          "id": 56,
+          "text": "MassoColosso"
+        },
+        {
+          "id": 57,
+          "text": "BodyBoulder"
+        },
+        {
+          "id": 58,
+          "text": "Giudice MassoColosso"
+        },
+        {
+          "id": 59,
+          "text": "Solido come una roccia. Fai attenzione a quando batte le mani e non perdere la calma quando piovono pallottole."
+        },
+        {
+          "id": 60,
+          "text": "MasKandela"
+        },
+        {
+          "id": 61,
+          "text": "CandleMask"
+        },
+        {
+          "id": 62,
+          "text": "Giudice MasKandela"
+        },
+        {
+          "id": 63,
+          "text": "Il posatore di candele. Resta sempre nel suo punto cieco."
+        },
+        {
+          "id": 64,
+          "text": "Bileranha"
+        },
+        {
+          "id": 65,
+          "text": "Bileranha"
+        },
+        {
+          "id": 66,
+          "text": "Giudice Bileranha"
+        },
+        {
+          "id": 67,
+          "text": "Il più disgustoso di tutti. Fai attenzione alla sua bocca, non ne esce mai niente di buono."
+        },
+        {
+          "id": 68,
+          "text": "TessiNotte"
+        },
+        {
+          "id": 69,
+          "text": "NightWeaver"
+        },
+        {
+          "id": 70,
+          "text": "Giudice TessiNotte"
+        },
+        {
+          "id": 71,
+          "text": "Il terrore sceso dal cielo. Non puoi nasconderti, ma puoi usare i suoi attacchi contro di lei."
+        },
+        {
+          "id": 72,
+          "text": "Kriterion"
+        },
+        {
+          "id": 73,
+          "text": "Kriterion"
+        },
+        {
+          "id": 74,
+          "text": "Kriterion, Araldo del Giudizio"
+        },
+        {
+          "id": 75,
+          "text": "Kriterion, incarnazione del giudizio, è giudice e carnefice dell'umanità. È la personificazione dell'avarizia e detiene l'autorità ultima."
+        },
+        {
+          "id": 76,
+          "text": "Terminatore"
+        },
+        {
+          "id": 77,
+          "text": "EndMonger"
+        },
+        {
+          "id": 78,
+          "text": "Terminatore, il predatore di mondi"
+        },
+        {
+          "id": 79,
+          "text": "La fine di tutto. Mietitore del Caos."
+        },
+        {
+          "id": 80,
+          "text": "Greed"
+        },
+        {
+          "id": 81,
+          "text": "Greed"
+        },
+        {
+          "id": 82,
+          "text": "Greed, il cercatore di potere"
+        },
+        {
+          "id": 83,
+          "text": "Consumato dal Caos, Greed ora è l'ombra di se stesso."
+        },
+        {
+          "id": 84,
+          "text": "Kriterion, Avatar del Potere"
+        },
+        {
+          "id": 85,
+          "text": "TENTATIVO"
+        },
+        {
+          "id": 86,
+          "text": "TEMPO"
+        },
+        {
+          "id": 87,
+          "text": "GIUDICI"
+        },
+        {
+          "id": 88,
+          "text": "SANGUE"
+        },
+        {
+          "id": 89,
+          "text": "STANZE"
+        },
+        {
+          "id": 90,
+          "text": "DANNI DA SPADA"
+        },
+        {
+          "id": 91,
+          "text": "DANNI DA BLAST.32"
+        },
+        {
+          "id": 92,
+          "text": "DANNI DA DISTRUZIONE"
+        },
+        {
+          "id": 93,
+          "text": "MUNIZIONI MAX"
+        },
+        {
+          "id": 94,
+          "text": "ENERGIA DI RICARICA"
+        },
+        {
+          "id": 95,
+          "text": "SQUARCI FURIA"
+        },
+        {
+          "id": 96,
+          "text": "RECUPERO FURIA"
+        },
+        {
+          "id": 97,
+          "text": "GIUDICATO da"
+        },
+        {
+          "id": 98,
+          "text": "BENEDIZIONI"
+        },
+        {
+          "id": 99,
+          "text": "Continua"
+        },
+        {
+          "id": 100,
+          "text": "Diavolo"
+        },
+        {
+          "id": 101,
+          "text": "Comune predatore di un mondo antico."
+        },
+        {
+          "id": 102,
+          "text": "Lumaca mordace"
+        },
+        {
+          "id": 103,
+          "text": "Mastica le calzature più resistenti."
+        },
+        {
+          "id": 104,
+          "text": "Granchio-bot"
+        },
+        {
+          "id": 105,
+          "text": "Un vecchio robot di sorveglianza. Una volta era pericoloso."
+        },
+        {
+          "id": 106,
+          "text": "Elettro-mosca"
+        },
+        {
+          "id": 107,
+          "text": "Produce un'intensa carica elettrostatica con le ali."
+        },
+        {
+          "id": 108,
+          "text": "Ignis"
+        },
+        {
+          "id": 109,
+          "text": "Una sorta di fuoco fatuo che emette fiamme spettrali capaci di consumare ogni cosa."
+        },
+        {
+          "id": 110,
+          "text": "Scoppia-mosca"
+        },
+        {
+          "id": 111,
+          "text": "Fondamentalmente innocua, ma esplode sotto stress."
+        },
+        {
+          "id": 112,
+          "text": "Morsa prismatica"
+        },
+        {
+          "id": 113,
+          "text": "Ti blocca e ti spara. Attenzione al suo laser."
+        },
+        {
+          "id": 114,
+          "text": "Casca-bot"
+        },
+        {
+          "id": 115,
+          "text": "La morte piomba dal cielo e cerca di trapassarti. Puoi Distruggerlo mentre cade e prima che cada."
+        },
+        {
+          "id": 116,
+          "text": "Diavolo temprato"
+        },
+        {
+          "id": 117,
+          "text": "Un predatore che ha imparato a sopravvivere negli ambienti più ostili."
+        },
+        {
+          "id": 118,
+          "text": "Gelatina rimbalzante"
+        },
+        {
+          "id": 119,
+          "text": "Spara salve di colpi per non farsi colpire."
+        },
+        {
+          "id": 120,
+          "text": "Sentinella-bot"
+        },
+        {
+          "id": 121,
+          "text": "Ti troverà e ti inseguirà."
+        },
+        {
+          "id": 122,
+          "text": "Scoppia-mosca adulta"
+        },
+        {
+          "id": 123,
+          "text": "Più grossa e fetida degli esemplari più giovani."
+        },
+        {
+          "id": 124,
+          "text": "Scatto-strello"
+        },
+        {
+          "id": 125,
+          "text": "Non disturbarlo o partirà alla carica."
+        },
+        {
+          "id": 126,
+          "text": "Gonfia-strello"
+        },
+        {
+          "id": 127,
+          "text": "Non sottovalutare la sua forza, si dice che si mangi i diavoli in un sol boccone."
+        },
+        {
+          "id": 128,
+          "text": "Esplora-bot"
+        },
+        {
+          "id": 129,
+          "text": "Robot inoffensivo che cerca intrusioni in ScourgeBringer. Il suo unico scopo è trasmettere informazioni agli Allarme-bot."
+        },
+        {
+          "id": 130,
+          "text": "Allarme-bot"
+        },
+        {
+          "id": 131,
+          "text": "Un robot che mette automaticamente in allarme la zona circostante e il sistema di difesa di ScourgeBringer in caso di intrusione."
+        },
+        {
+          "id": 132,
+          "text": "Difesa-bot"
+        },
+        {
+          "id": 133,
+          "text": "Un antico robot con il compito di difendere ScourgeBringer dagli intrusi."
+        },
+        {
+          "id": 134,
+          "text": "Diavolo cornuto"
+        },
+        {
+          "id": 135,
+          "text": "Un demone dalle profondità del nostro mondo. Imprevedibile e aggressivo."
+        },
+        {
+          "id": 136,
+          "text": "Cercatore prismatico"
+        },
+        {
+          "id": 137,
+          "text": "Versione evoluta dei prisma-bot. Segue il bersaglio mentre spara."
+        },
+        {
+          "id": 138,
+          "text": "Diavolo deforme"
+        },
+        {
+          "id": 139,
+          "text": "Un predatore che ha attraversato le dimensioni e ne è stato deformato."
+        },
+        {
+          "id": 140,
+          "text": "Spora"
+        },
+        {
+          "id": 141,
+          "text": "Un parassita intelligente mobile cresciuto sul suo ambiente."
+        },
+        {
+          "id": 142,
+          "text": "Tessitore"
+        },
+        {
+          "id": 143,
+          "text": "Un piccolo ragno che sputa sostanze tossiche. Ma dove sarà sua madre?"
+        },
+        {
+          "id": 144,
+          "text": "Diavolo tossico"
+        },
+        {
+          "id": 145,
+          "text": "Un diavolo che si è nutrito di rifiuti tossici. Altamente velenoso."
+        },
+        {
+          "id": 146,
+          "text": "Bomba quantica"
+        },
+        {
+          "id": 147,
+          "text": "Un organismo esplosivo autoconsapevole. Esplode quando qualcuno le si avvicina."
+        },
+        {
+          "id": 148,
+          "text": "Diavolo del Caos"
+        },
+        {
+          "id": 149,
+          "text": "Una forma ultraterrena di diavolo nata dal Caos."
+        },
+        {
+          "id": 150,
+          "text": "Sentinella di sangue"
+        },
+        {
+          "id": 151,
+          "text": "Una creatura che si nutriva di sangue."
+        },
+        {
+          "id": 152,
+          "text": "Prisma di sangue"
+        },
+        {
+          "id": 153,
+          "text": "Un prisma alimentato dal sangue stesso."
+        },
+        {
+          "id": 154,
+          "text": "Mosca di sangue"
+        },
+        {
+          "id": 155,
+          "text": "Una mosca corrotta dal sangue."
+        },
+        {
+          "id": 156,
+          "text": "Vespa tossica"
+        },
+        {
+          "id": 157,
+          "text": "Fai attenzione al suo pungiglione maleodorante."
+        },
+        {
+          "id": 158,
+          "text": "Affetta-bot"
+        },
+        {
+          "id": 159,
+          "text": "Robot di sorveglianza rotante, affilato come un rasoio."
+        },
+        {
+          "id": 160,
+          "text": "Granchio-bot rosso"
+        },
+        {
+          "id": 161,
+          "text": "Una versione frenetica del granchio-bot standard."
+        },
+        {
+          "id": 162,
+          "text": "Gelatina rossa"
+        },
+        {
+          "id": 163,
+          "text": "Una gelatina più resistente, ma altrettanto rimbalzante."
+        },
+        {
+          "id": 164,
+          "text": "Lumaca blu"
+        },
+        {
+          "id": 165,
+          "text": "Occhio al soffitto! Potrebbe caderti addosso e lasciare una macchia."
+        },
+        {
+          "id": 166,
+          "text": "Prisma radiante"
+        },
+        {
+          "id": 167,
+          "text": "Un prisma radioattivo, spara un laser che lascia scie tossiche."
+        },
+        {
+          "id": 168,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 169,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 170,
+          "text": "Diavolo alfa"
+        },
+        {
+          "id": 171,
+          "text": "Il predatore supremo. Sputa proiettili senza mai interrompersi."
+        },
+        {
+          "id": 172,
+          "text": "Diavolo temprato alfa"
+        },
+        {
+          "id": 173,
+          "text": "Ha una potenza devastante. È meglio aggirarlo."
+        },
+        {
+          "id": 174,
+          "text": "Morsa prismatica alfa"
+        },
+        {
+          "id": 175,
+          "text": "Se ti blocca, scappa via!"
+        },
+        {
+          "id": 176,
+          "text": "Gelatina alfa"
+        },
+        {
+          "id": 177,
+          "text": "Innocua, ma può far precipitare rapidamente la situazione se genera troppe gelatine."
+        },
+        {
+          "id": 178,
+          "text": "Nido di scoppia-mosche"
+        },
+        {
+          "id": 179,
+          "text": "Scoppia-mosche, scoppia-mosche ovunque!"
+        },
+        {
+          "id": 180,
+          "text": "Sentinella-bot alfa"
+        },
+        {
+          "id": 181,
+          "text": "Un colosso di rottami che è meglio non fare arrabbiare. I suoi colpi esplodono su un'area ampia."
+        },
+        {
+          "id": 182,
+          "text": "Scoppia-mosca alfa"
+        },
+        {
+          "id": 183,
+          "text": "Le scoppia-mosche si radunano insieme per essere ancora più fetide. Il loro sciamare produce vapori tossici."
+        },
+        {
+          "id": 184,
+          "text": "Granchio-bot alfa"
+        },
+        {
+          "id": 185,
+          "text": "Versione meno innocua del granchio-bot. Quando parte alla carica, trova un riparo."
+        },
+        {
+          "id": 186,
+          "text": "Attacca-bot"
+        },
+        {
+          "id": 187,
+          "text": "Una versione più pesante degli antichi robot, cerca attivamente di eliminare ogni elemento sconosciuto in ScourgeBringer."
+        },
+        {
+          "id": 188,
+          "text": "Cercatore prismatico alfa"
+        },
+        {
+          "id": 189,
+          "text": "Una versione più potente e pericolosa dei prisma-bot, spara laser di grande ampiezza."
+        },
+        {
+          "id": 190,
+          "text": "Diavolo deforme alfa"
+        },
+        {
+          "id": 191,
+          "text": "Un essere deforme con molti liquami da sputare."
+        },
+        {
+          "id": 192,
+          "text": "Spora alfa"
+        },
+        {
+          "id": 193,
+          "text": "Una spora adulta che espelle un anello più ampio di sostanze contaminanti."
+        },
+        {
+          "id": 194,
+          "text": "Diavolo tossico alfa"
+        },
+        {
+          "id": 195,
+          "text": "Un predatore che incarna tutto il potenziale tossico dei rifiuti in cui è cresciuto."
+        },
+        {
+          "id": 196,
+          "text": "Ignis alfa"
+        },
+        {
+          "id": 197,
+          "text": "Un fuoco"
+        },
+        {
+          "id": 198,
+          "text": "Ignis protettore alfa"
+        },
+        {
+          "id": 199,
+          "text": "Un'entità guardiana che ha il compito di proteggere gli altri ignis."
+        },
+        {
+          "id": 200,
+          "text": "Bomba quantica alfa"
+        },
+        {
+          "id": 201,
+          "text": "Scappa, o il suo campo quantico ti intrappolerà."
+        },
+        {
+          "id": 202,
+          "text": "Diavolo cornuto alfa"
+        },
+        {
+          "id": 203,
+          "text": "Un demone brutale e selvaggio. Spara imprevedibili raffiche di proiettili."
+        },
+        {
+          "id": 204,
+          "text": "Diavolo del Caos alfa"
+        },
+        {
+          "id": 205,
+          "text": "Un diavolo che ha assorbito il Caos da ScourgeBringer."
+        },
+        {
+          "id": 206,
+          "text": "Sentinella di sangue alfa"
+        },
+        {
+          "id": 207,
+          "text": "Una Sentinella di sangue che spara in ogni direzione."
+        },
+        {
+          "id": 208,
+          "text": "Guardiano di sangue alfa"
+        },
+        {
+          "id": 209,
+          "text": "Una forma teletrasportante di Sentinella di sangue."
+        },
+        {
+          "id": 210,
+          "text": "Blocco del Caos"
+        },
+        {
+          "id": 211,
+          "text": "Una roccia che ha preso coscienza di sé grazie alla vicinanza con il Caos."
+        },
+        {
+          "id": 212,
+          "text": "Affetta-bot alfa"
+        },
+        {
+          "id": 213,
+          "text": "Un bot affilato come un rasoio, si muove con grande slancio."
+        },
+        {
+          "id": 214,
+          "text": "Prisma radiante alfa"
+        },
+        {
+          "id": 215,
+          "text": "C'è chi dice che le tracce tossiche siano una complotto per coltivare cetrioli."
+        },
+        {
+          "id": 216,
+          "text": "Prisma di sangue alfa"
+        },
+        {
+          "id": 217,
+          "text": "Il miglior giocatore del campionato dei laser."
+        },
+        {
+          "id": 218,
+          "text": "Occhio meccanico"
+        },
+        {
+          "id": 219,
+          "text": "Un robot che vede ogni cosa e schiva ogni cosa. Estremamente vulnerabile alla Distruzione."
+        },
+        {
+          "id": 220,
+          "text": "Prisma-bot omega"
+        },
+        {
+          "id": 221,
+          "text": "Macchinario all'avanguardia. Resta all'erta quando si mette in posizione centrale."
+        },
+        {
+          "id": 222,
+          "text": "Scoppia-mosca regina"
+        },
+        {
+          "id": 223,
+          "text": "La madre delle mosche, la più grossa e fetida di tutte."
+        },
+        {
+          "id": 224,
+          "text": "Cercatore prismatico omega"
+        },
+        {
+          "id": 225,
+          "text": "Un prisma-bot avanzato che sa come sfruttare il suo ambiente."
+        },
+        {
+          "id": 226,
+          "text": "Re diavolo cornuto"
+        },
+        {
+          "id": 227,
+          "text": "Chi si immaginava che i demoni avessero una monarchia?"
+        },
+        {
+          "id": 228,
+          "text": "Diavolo antico"
+        },
+        {
+          "id": 229,
+          "text": "Il più vecchio dei diavoli, maestro delle bordate di proiettili."
+        },
+        {
+          "id": 230,
+          "text": "Diavolo temprato primitivo"
+        },
+        {
+          "id": 231,
+          "text": "Il più antico diavolo temprato, duro come la pietra."
+        },
+        {
+          "id": 232,
+          "text": "Affetta-bot plasma"
+        },
+        {
+          "id": 233,
+          "text": "Un affetta-bot dotato di un cutter al plasma, che può anche sparare il plasma in eccesso."
+        },
+        {
+          "id": 234,
+          "text": "Diavolo tossico decadente"
+        },
+        {
+          "id": 235,
+          "text": "Un diavolo diventato tutt'uno con i rifiuti."
+        },
+        {
+          "id": 236,
+          "text": "Diavolo deforme preistorico"
+        },
+        {
+          "id": 237,
+          "text": "Un diavolo di un'altra epoca, tanto antico quanto pericoloso."
+        },
+        {
+          "id": 238,
+          "text": "Bomba iniziale"
+        },
+        {
+          "id": 239,
+          "text": "Tic tac... Kaboom! Fai attenzione all'esplosione finale."
+        },
+        {
+          "id": 240,
+          "text": "Prima spora"
+        },
+        {
+          "id": 241,
+          "text": "Una spora del ceppo originale, il più forte e raro."
+        },
+        {
+          "id": 242,
+          "text": "Ignis primordiale"
+        },
+        {
+          "id": 243,
+          "text": "Un essere di puro fuoco delle ere passate, tanto antico quanto pericoloso."
+        },
+        {
+          "id": 244,
+          "text": "Diavolo del Caos crepuscolare"
+        },
+        {
+          "id": 245,
+          "text": "L'essenza stessa del Caos."
+        },
+        {
+          "id": 246,
+          "text": "Granchio-bot originale"
+        },
+        {
+          "id": 247,
+          "text": "La versione più pura e perfetta del granchio-bot."
+        },
+        {
+          "id": 248,
+          "text": "Occhio onniveggente"
+        },
+        {
+          "id": 249,
+          "text": "Un occhio di Terminatore che ha preso vita da sé."
+        },
+        {
+          "id": 250,
+          "text": "Gelatina primordiale"
+        },
+        {
+          "id": 251,
+          "text": "La madre di tutte le gelatine. Le piace organizzare feste a base di gelatina."
+        },
+        {
+          "id": 252,
+          "text": "Punte"
+        },
+        {
+          "id": 253,
+          "text": "Se senti uno scatto, scatta via."
+        },
+        {
+          "id": 254,
+          "text": "Getto tossico"
+        },
+        {
+          "id": 255,
+          "text": "Qualcuno conosce un buon idraulico?"
+        },
+        {
+          "id": 256,
+          "text": "Vapori stagnanti"
+        },
+        {
+          "id": 257,
+          "text": "Ecco cosa succede quando non sei capace di far male a una scoppia-mosca."
+        },
+        {
+          "id": 258,
+          "text": "Caos"
+        },
+        {
+          "id": 259,
+          "text": "Una sostanza dalle molte forme. Può essere placata con un attacco Distruzione."
+        },
+        {
+          "id": 260,
+          "text": "Tipo: costrutto"
+        },
+        {
+          "id": 261,
+          "text": "Tipo: creatura"
+        },
+        {
+          "id": 262,
+          "text": "Tipo: diavolo"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "entries": [
+        {
+          "id": 0,
+          "text": "SCHIVATA"
+        },
+        {
+          "id": 1,
+          "text": "Kyhra è invulnerabile durante uno Scatto, ma non conta più come attacco e il tempo di recupero è più lungo"
+        },
+        {
+          "id": 2,
+          "text": "NUCLEO DI FUSIONE"
+        },
+        {
+          "id": 3,
+          "text": "L'energia del BLAST.32 si ricarica lentamente in automatico quando ci sono nemici nelle vicinanze"
+        },
+        {
+          "id": 4,
+          "text": "BOTTINO TURBO"
+        },
+        {
+          "id": 5,
+          "text": "I Giudici rilasciano più oggetti, con almeno un oggetto salute"
+        },
+        {
+          "id": 6,
+          "text": "REGALO IMMEDIATO"
+        },
+        {
+          "id": 7,
+          "text": "Ottieni immediatamente del Sangue di Giudice in base ai tuoi progressi attuali (10% del totale speso)"
+        },
+        {
+          "id": 8,
+          "text": "STORDI-BLOCCO"
+        },
+        {
+          "id": 9,
+          "text": "I nemici sono storditi per 50% di tempo in più (o 25% nel caso dei boss) e subiscono {NUMERO}% di danni in più mentre sono storditi"
+        },
+        {
+          "id": 10,
+          "text": "OCCHIO FINO"
+        },
+        {
+          "id": 11,
+          "text": "Rivela la posizione di tutti i negozi sulla mappa in ogni Regno"
+        },
+        {
+          "id": 12,
+          "text": "COMBO ULTRA"
+        },
+        {
+          "id": 13,
+          "text": "Il moltiplicatore combo massimo sale a x3,0 e non può scendere al di sotto di x1,5 in caso di colpi subiti"
+        },
+        {
+          "id": 14,
+          "text": "SMORZA-RISCHIO"
+        },
+        {
+          "id": 15,
+          "text": "I nemici hanno il 25% di vita in meno (10% nel caso dei boss)"
+        },
+        {
+          "id": 16,
+          "text": "NEGOZIO MAGNANIMO"
+        },
+        {
+          "id": 17,
+          "text": "Sconto di 5% per ogni PS mancante (fino a un massimo di 50%)"
+        },
+        {
+          "id": 18,
+          "text": "ROBA CHE SCOTTA"
+        },
+        {
+          "id": 19,
+          "text": "Rallenta i proiettili fino al 60% della velocità finché resti immobile a terra"
+        },
+        {
+          "id": 20,
+          "text": "GIÙ LE ARMI"
+        },
+        {
+          "id": 21,
+          "text": "Le armi vengono rilasciate in modo casuale al termine di una stanza"
+        },
+        {
+          "id": 22,
+          "text": "COLPO LIBERO"
+        },
+        {
+          "id": 23,
+          "text": "Concede immediatamente un punto armatura, più un altro punto ogni volta che si arriva in un nuovo Regno"
+        },
+        {
+          "id": 24,
+          "text": "AMULETO FORTUNATO"
+        },
+        {
+          "id": 25,
+          "text": "Maggiori probabilità di rilasciare oggetti casuali al termine di una stanza"
+        },
+        {
+          "id": 26,
+          "text": "PELLACCIA"
+        },
+        {
+          "id": 27,
+          "text": "Aumenta i PS massimi di 33%"
+        },
+        {
+          "id": 28,
+          "text": "DETERMINAZIONE"
+        },
+        {
+          "id": 29,
+          "text": "Restituisce tutti i PS, tutte le munizioni e ricarica la Furia (se è sbloccata"
+        },
+        {
+          "id": 30,
+          "text": "CAMPO DI INSENSIBILITÀ"
+        },
+        {
+          "id": 31,
+          "text": "Aumenta il tempo di invulnerabilità tra due colpi"
+        },
+        {
+          "id": 32,
+          "text": "SANGUE DOPPIO"
+        },
+        {
+          "id": 33,
+          "text": "Raddoppia la tua attuale scorta di sangue (o offre 500 gocce se il tuo sangue attuale è al di sotto di 250)"
+        },
+        {
+          "id": 34,
+          "text": "SPIRITO ORSO"
+        },
+        {
+          "id": 35,
+          "text": "5% di danni aggiuntivi per PS mancanti"
+        },
+        {
+          "id": 36,
+          "text": "IL PAVIMENTO È LAVA"
+        },
+        {
+          "id": 37,
+          "text": "Per ogni nemico ucciso mentre non tocca il suolo, Kyhra ottiene +10% di danni da spada (è consentita la corsa su muro)"
+        },
+        {
+          "id": 38,
+          "text": "DOPPIA RABBIA"
+        },
+        {
+          "id": 39,
+          "text": "Puoi accumulare una Furia aggiuntiva"
+        },
+        {
+          "id": 40,
+          "text": "BOTTINO RAFFINATO"
+        },
+        {
+          "id": 41,
+          "text": "Gli oggetti lasciati dai nemici hanno il 33% di probabilità di essere di grado più alto, e il 16% di essere di grado perfetto"
+        },
+        {
+          "id": 42,
+          "text": "POTENZIAMENTO"
+        },
+        {
+          "id": 43,
+          "text": "La Furia si ricarica in automatico anche quando non ci sono nemici nelle vicinanze"
+        },
+        {
+          "id": 44,
+          "text": "DOMINATORE DEI PROIETTILI"
+        },
+        {
+          "id": 45,
+          "text": "Ricevi 0,5 secondi di invulnerabilità dopo aver deviato proiettili con la Distruzione"
+        },
+        {
+          "id": 46,
+          "text": "ALTARE GENEROSO"
+        },
+        {
+          "id": 47,
+          "text": "Tutti gli Altari di sangue successivi daranno 4 Benedizioni"
+        },
+        {
+          "id": 48,
+          "text": "MORSO PROFONDO"
+        },
+        {
+          "id": 49,
+          "text": "Quando ti colpiscono, tutti i nemici vengono marchiati per 2,0 secondi e subiscono 50% di danni in più finché dura il marchio"
+        },
+        {
+          "id": 50,
+          "text": "COLPI PESANTI"
+        },
+        {
+          "id": 51,
+          "text": "Le pallottole Distrutte infliggono 50% di danni in più"
+        },
+        {
+          "id": 52,
+          "text": "SOLIDA SICUREZZA"
+        },
+        {
+          "id": 53,
+          "text": "Infligge il 5% di danni in più ai droni per stanza superata senza farsi colpire. Si ripristina se colpito ha un limite del 50%"
+        },
+        {
+          "id": 54,
+          "text": "MOD IMMEDIATA"
+        },
+        {
+          "id": 55,
+          "text": "Aggiunge una mod casuale alla tua arma attuale (o ne sostituisce una se l'arma è al massimo)"
+        },
+        {
+          "id": 56,
+          "text": "FAVORE DI SANGUE"
+        },
+        {
+          "id": 57,
+          "text": "Infligge il 5% di danni in più ogni 1000 di sangue che tieni per te (limitato a 50%)"
+        },
+        {
+          "id": 58,
+          "text": "MASSIMO PREDATORE"
+        },
+        {
+          "id": 59,
+          "text": "Quando sei a PS massimi, tutti i danni sono aumentati del 50%"
+        },
+        {
+          "id": 60,
+          "text": "SCONTRO FINALE"
+        },
+        {
+          "id": 61,
+          "text": "Quando ti rimane 1 PS, tutti i danni aumentano del 50%"
+        },
+        {
+          "id": 62,
+          "text": "SERIE POSITIVA"
+        },
+        {
+          "id": 63,
+          "text": "Spaccare gli oggetti del negozio non aumenta il loro costo"
+        },
+        {
+          "id": 64,
+          "text": "DRAGONE RAPIDO"
+        },
+        {
+          "id": 65,
+          "text": "Riduce del 50% il tempo di recupero del Colpo del drago"
+        },
+        {
+          "id": 66,
+          "text": "DISTRUZIONE ENORME"
+        },
+        {
+          "id": 67,
+          "text": "Aumenta la portata della Distruzione"
+        },
+        {
+          "id": 68,
+          "text": "COLPO DEL DRAGO MALEDETTO"
+        },
+        {
+          "id": 69,
+          "text": "I proiettili deviati dal Colpo del drago prenderanno di mira i nemici, ma il loro tempo di recupero aumenta del 50%"
+        },
+        {
+          "id": 70,
+          "text": "RIPRESA MALEDETTA"
+        },
+        {
+          "id": 71,
+          "text": "Quando raggiungi 0 PS, non muori e recuperi 34% dei tuoi HP massimi, ma perdi tutte le Benedizioni"
+        },
+        {
+          "id": 72,
+          "text": "CANNONE DI VETRO MALEDETTO"
+        },
+        {
+          "id": 73,
+          "text": "Perdi 50% dei tuoi PS massimi, ma infliggi il 50% in più di danni da spada"
+        },
+        {
+          "id": 74,
+          "text": "DISTRUZIONE MALEDETTA"
+        },
+        {
+          "id": 75,
+          "text": "Invece di riflettere i proiettili, la Distruzione trasferisce energia di ricarica al BLAST.32 quando colpisce i proiettili"
+        },
+        {
+          "id": 76,
+          "text": "COLPO MALEDETTO"
+        },
+        {
+          "id": 77,
+          "text": "A seconda della tua fortuna attuale, potresti non perdere PS quando ti colpiscono, altrimenti perderai 2 PS"
+        },
+        {
+          "id": 78,
+          "text": "TRASMUTAZIONE MALEDETTA"
+        },
+        {
+          "id": 79,
+          "text": "Converti tutto il sangue di giudice acquisito durante questa partita in sangue normale (1 a 1000)"
+        },
+        {
+          "id": 80,
+          "text": "VITALITÀ MALEDETTA"
+        },
+        {
+          "id": 81,
+          "text": "Perdi 67% sciolta dei PS massimi e gli oggetti curativi non hanno più effetto, ma guadagni 1 PS ogni 1000 sangue raccolto"
+        },
+        {
+          "id": 82,
+          "text": "PATTO MALEDETTO"
+        },
+        {
+          "id": 83,
+          "text": "Recuperi 50% dei tuoi HP, ma la tua arma viene sostituita con il revolver predefinito senza modifiche"
+        },
+        {
+          "id": 84,
+          "text": "ARMA MALEDETTA"
+        },
+        {
+          "id": 85,
+          "text": "Potenzia la tua arma in un'arma a livello massimo dello stesso tipo, ma perderai 50% dei PS massimi"
+        },
+        {
+          "id": 86,
+          "text": "MOD MALEDETTA"
+        },
+        {
+          "id": 87,
+          "text": "Gli effetti delle modifiche delle armi sono più forti di un 50%, ma i danni dell'arma sono più deboli di un 50%"
+        },
+        {
+          "id": 88,
+          "text": "MUNIZIONI MALEDETTE"
+        },
+        {
+          "id": 89,
+          "text": "Ogni proiettile sparato consuma anche 200 sangue, ma è il 100% più potente"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "entries": [
+        {
+          "id": 0,
+          "text": "SCHIANTO TERRESTRE"
+        },
+        {
+          "id": 1,
+          "text": "Crea un attacco a onda quando si atterra dopo uno scatto."
+        },
+        {
+          "id": 2,
+          "text": "SPOSTAMENTO FULMINEO"
+        },
+        {
+          "id": 3,
+          "text": "Permette di spostarsi velocemente in qualsiasi stanza visitata sulla mappa."
+        },
+        {
+          "id": 4,
+          "text": "COMBO"
+        },
+        {
+          "id": 5,
+          "text": "Crea un contatore di combo in base alla velocità e alla varietà degli attacchi. Più grande sarà il contatore, maggiori saranno le goccioline! La combo viene dimezzata se si viene colpiti."
+        },
+        {
+          "id": 6,
+          "text": "BUSSOLA GIROSCOPICA"
+        },
+        {
+          "id": 7,
+          "text": "Restando in posizione, il BLAST.32 indicherà il Guardiano più vicino (o il Giudice, se i Guardiani sono stati abbattuti)."
+        },
+        {
+          "id": 8,
+          "text": "PACCHETTO DI PARTENZA"
+        },
+        {
+          "id": 9,
+          "text": "Permette di iniziare con 500 goccioline di sangue e una combo x2,0"
+        },
+        {
+          "id": 10,
+          "text": "RESPIRO PROFONDO"
+        },
+        {
+          "id": 11,
+          "text": "Le combo rallentano di 25% quando non c'è nemico nelle vicinanze, e si fermano completamente vicino a negozi o altari."
+        },
+        {
+          "id": 12,
+          "text": "COMBO MORTALE"
+        },
+        {
+          "id": 13,
+          "text": "Abbattere i nemici ha valore doppio per la combo in corso."
+        },
+        {
+          "id": 14,
+          "text": "FURIA"
+        },
+        {
+          "id": 15,
+          "text": "Permette di eseguire una Furia che si ricarica nel tempo e distrugge tutti i proiettili nemici."
+        },
+        {
+          "id": 16,
+          "text": "VIVERE PERICOLOSAMENTE"
+        },
+        {
+          "id": 17,
+          "text": "Distruggendo un oggetto del bottino, si ha una probabilità di 40% di tramutarlo in una versione superiore dello stesso oggetto (in caso contrario, l'oggetto viene distrutto)."
+        },
+        {
+          "id": 18,
+          "text": "MAZZATA LETALE"
+        },
+        {
+          "id": 19,
+          "text": "Permette di rilanciare i proiettili contro i nemici con Distruzione, infliggendo danni elevati all'impatto e usando la forza per ricaricare leggermente il BLAST.32."
+        },
+        {
+          "id": 20,
+          "text": "DISTRUZIONE RABBIOSA"
+        },
+        {
+          "id": 21,
+          "text": "I nemici colpiti vengono scagliati verso altri nemici, infliggendo più danni al contatto (e stordendoli se vulnerabili)."
+        },
+        {
+          "id": 22,
+          "text": "COLPO DEL DRAGO"
+        },
+        {
+          "id": 23,
+          "text": "Consente di combinare gli attacchi Distruzione e Scatto per scatenare un contrattacco devastante. Ha un tempo di recupero di 4,0 secondi."
+        },
+        {
+          "id": 24,
+          "text": "COPPIA ESTREMA"
+        },
+        {
+          "id": 25,
+          "text": "Più un nemico è stato colpito rapidamente dagli squarci, più potente sarà la Distruzione usata contro di lui."
+        },
+        {
+          "id": 26,
+          "text": "AZIONAMENTO MANUALE"
+        },
+        {
+          "id": 27,
+          "text": "Permette di dare priorità a una zona di attacco durante la Furia prendendo la mira."
+        },
+        {
+          "id": 28,
+          "text": "RISPONDI A MORSI"
+        },
+        {
+          "id": 29,
+          "text": "Quando un nemico ti colpisce, viene marchiato per 2,0 secondi e subisce 50% di danni in più finché dura il marchio"
+        },
+        {
+          "id": 30,
+          "text": "FURIA IN CARICA"
+        },
+        {
+          "id": 31,
+          "text": "I proiettili distrutti dalla Furia vengono convertiti in munizioni per il BLAST.32 e forse in PS."
+        },
+        {
+          "id": 32,
+          "text": "CORTECCIA DI QUERCIA"
+        },
+        {
+          "id": 33,
+          "text": "Fornisce altri 1 PS massimi permanenti."
+        },
+        {
+          "id": 34,
+          "text": "RESILIENZA"
+        },
+        {
+          "id": 35,
+          "text": "Fornisce altri 2 PS massimi permanenti."
+        },
+        {
+          "id": 36,
+          "text": "GROSSO CALIBRO"
+        },
+        {
+          "id": 37,
+          "text": "I proiettili sparati da BLAST.32 infliggono 50% di danni in più ai nemici storditi."
+        },
+        {
+          "id": 38,
+          "text": "SCATTO COLLEGATO"
+        },
+        {
+          "id": 39,
+          "text": "Puoi sferrare un Attacco a scatto molto lungo subito dopo aver eliminato un nemico con un Attacco a scatto."
+        },
+        {
+          "id": 40,
+          "text": "CRISTALLIZZAZIONE"
+        },
+        {
+          "id": 41,
+          "text": "Quando si ritorna all'Albero dopo un tramortimento, il sangue accumulato si cristallizza in Sangue di Giudice (1 per 1300)."
+        },
+        {
+          "id": 42,
+          "text": "SCOMMESSA"
+        },
+        {
+          "id": 43,
+          "text": "Distruggere un oggetto di Greed lo trasformerà in un oggetto raro dello stesso tipo, aggiungendo un 50% al suo costo (fino a un massimo di 200% e una rotazione di 3 oggetti)."
+        },
+        {
+          "id": 44,
+          "text": "TRAUMA CRANICO"
+        },
+        {
+          "id": 45,
+          "text": "La Distruzione stordisce i nemici per il 50% in più (25% per i Giudici) se colpiscono una parete o un altro nemico mentre sono storditi."
+        },
+        {
+          "id": 46,
+          "text": "BENEDIZIONE PERSISTENTE"
+        },
+        {
+          "id": 47,
+          "text": "Permette di iniziare una corsa con una Benedizione di sangue casuale della corsa precedente, purché tu abbia trovato almeno 3 Benedizioni nella corsa precedente"
+        },
+        {
+          "id": 48,
+          "text": "SCHIAFFO DI RITORNO"
+        },
+        {
+          "id": 49,
+          "text": "Scattare su un nemico stordito aumenta la durata dello stordimento di 50%."
+        },
+        {
+          "id": 50,
+          "text": "DIAMOCI DENTRO"
+        },
+        {
+          "id": 51,
+          "text": "Permette di sacrificare PS su un Altare di sangue per produrre una serie di nuove Benedizioni."
+        },
+        {
+          "id": 52,
+          "text": "MALEDIZIONE"
+        },
+        {
+          "id": 53,
+          "text": "Sblocca gli Altari maledetti. Dovrai sceglierne almeno uno per partita."
+        },
+        {
+          "id": 54,
+          "text": "CERCATRICE DELLA VERITÀ"
+        },
+        {
+          "id": 55,
+          "text": "Hai rifiutato il Giudizio di Kriterion. Questo ti permette di accedere alle Radici del Caos tuffandoti nella piscina vicino all'Albero. Cosa può esserci oltre?"
+        },
+        {
+          "id": 56,
+          "text": "COMPRENSIONE PROFONDA"
+        },
+        {
+          "id": 57,
+          "text": "Permette di capire la lingua scritta sulle pietre."
+        },
+        {
+          "id": 58,
+          "text": "PIOGGIA DI SANGUE"
+        },
+        {
+          "id": 59,
+          "text": "I Giudici rilasciano un 200% di Sangue di Giudice in più."
+        },
+        {
+          "id": 60,
+          "text": "LA VERITÀ"
+        },
+        {
+          "id": 61,
+          "text": "Kriterion deciderà il destino dell'umanità. Non raggiungerai ciò che è oltre il suo Giudizio."
+        },
+        {
+          "id": 62,
+          "text": "Sfiderai il Giudizio di Kriterion e raggiungerai ciò che è oltre."
+        },
+        {
+          "id": 63,
+          "text": "Sfiderai il Giudizio di Kriterion e raggiungerai ciò che è oltre."
+        },
+        {
+          "id": 64,
+          "text": "DIFFICOLTÀ"
+        },
+        {
+          "id": 65,
+          "text": "La difficoltà rimane normale."
+        },
+        {
+          "id": 66,
+          "text": "Il 50% delle stanze sarà più difficile."
+        },
+        {
+          "id": 67,
+          "text": "Tutte le stanze saranno più difficili."
+        },
+        {
+          "id": 68,
+          "text": "SANGUE"
+        },
+        {
+          "id": 69,
+          "text": "Il guadagno di gocce di sangue rimane normale."
+        },
+        {
+          "id": 70,
+          "text": "Otterrai il 50% di gocce di sangue in meno."
+        },
+        {
+          "id": 71,
+          "text": "Non otterrai nessuna goccia di sangue."
+        },
+        {
+          "id": 72,
+          "text": "NEMICI"
+        },
+        {
+          "id": 73,
+          "text": "I nemici rimangono normali."
+        },
+        {
+          "id": 74,
+          "text": "Nemici e boss avranno il 50% di PS in più."
+        },
+        {
+          "id": 75,
+          "text": "Nemici e boss avranno il 100% di PS in più, saranno più aggressivi e si muoveranno più velocemente."
+        },
+        {
+          "id": 76,
+          "text": "REGNI"
+        },
+        {
+          "id": 77,
+          "text": "Le dimensioni dei Regni rimangono normali."
+        },
+        {
+          "id": 78,
+          "text": "Tutti i Regni avranno un minimo di 20 stanze."
+        },
+        {
+          "id": 79,
+          "text": "Tutti i Regni avranno un minimo di 25 stanze."
+        },
+        {
+          "id": 80,
+          "text": "PS MASSIMI"
+        },
+        {
+          "id": 81,
+          "text": "I tuoi PS massimi rimangono normali."
+        },
+        {
+          "id": 82,
+          "text": "Inizierai la Prova con 3 PS massimi."
+        },
+        {
+          "id": 83,
+          "text": "Inizierai la Prova con 1 PS massimi."
+        },
+        {
+          "id": 84,
+          "text": "PS"
+        },
+        {
+          "id": 85,
+          "text": "La chance di ottenere oggetti curativi rimane normale."
+        },
+        {
+          "id": 86,
+          "text": "Il 50% degli oggetti curativi verrà sostituita da cetrioli."
+        },
+        {
+          "id": 87,
+          "text": "Tutti gli oggetti curativi verranno sostituiti da cetrioli."
+        },
+        {
+          "id": 88,
+          "text": "SFIDA ESCALATION"
+        },
+        {
+          "id": 89,
+          "text": "Il numero di PS persi per colpo rimane normale."
+        },
+        {
+          "id": 90,
+          "text": "Dopo ogni Regno completato, perderai un PS in più per colpo."
+        },
+        {
+          "id": 91,
+          "text": "Dopo ogni Regno completato, perderai un PS in più per colpo."
+        },
+        {
+          "id": 92,
+          "text": "SFIDA OPPRESSIONE"
+        },
+        {
+          "id": 93,
+          "text": "Le ondate di nemici rimangono normali."
+        },
+        {
+          "id": 94,
+          "text": "La prossima ondata di nemici verrà attivata non appena saranno rimasti 3 nemici."
+        },
+        {
+          "id": 95,
+          "text": "La prossima ondata di nemici verrà attivata non appena saranno rimasti 3 nemici."
+        },
+        {
+          "id": 96,
+          "text": "SFIDA PERICOLOSA"
+        },
+        {
+          "id": 97,
+          "text": "Le trappole rimangono normali."
+        },
+        {
+          "id": 98,
+          "text": "Le trappole infliggeranno 4 punti di danno."
+        },
+        {
+          "id": 99,
+          "text": "Le trappole infliggeranno 4 punti di danno."
+        },
+        {
+          "id": 100,
+          "text": "SFIDA DEL SALTO"
+        },
+        {
+          "id": 101,
+          "text": "Puoi restare a terra."
+        },
+        {
+          "id": 102,
+          "text": "Quando sono presenti nemici, perdi un PS ogni volta che resti a terra per più di 1,0 s."
+        },
+        {
+          "id": 103,
+          "text": "Quando sono presenti nemici, perdi un PS ogni volta che resti a terra per più di 1,0 s."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "entries": [
+        {
+          "id": 0,
+          "text": "GARO"
+        },
+        {
+          "id": 1,
+          "text": "GREED"
+        },
+        {
+          "id": 2,
+          "text": "BLAST.32"
+        },
+        {
+          "id": 3,
+          "text": "PEPPY"
+        },
+        {
+          "id": 4,
+          "text": "XIP'OS"
+        },
+        {
+          "id": 5,
+          "text": "LEFANU"
+        },
+        {
+          "id": 6,
+          "text": "Benvenuta, cara.\nCosa ci fa una ragazza come te in un posto come questo?"
+        },
+        {
+          "id": 7,
+          "text": "La Prova, giusto, giusto. \nQuanto sei nobile, eh eh...\nBeh, potrei esserti d'aiuto!"
+        },
+        {
+          "id": 8,
+          "text": "Sono Greed, per servirti.\nMercante girovago e intenditore di sangue."
+        },
+        {
+          "id": 9,
+          "text": "Cosa può farti felice?\nDai un'occhiata, \nnon fare complimenti..."
+        },
+        {
+          "id": 10,
+          "text": "Oh, e non mi servono soldi.\nVoglio quelle tue goccioline luccicanti...\nSono molto utili, da queste parti..."
+        },
+        {
+          "id": 11,
+          "text": "Passa di qui quando vuoi... Basta che tu abbia le goccioline."
+        },
+        {
+          "id": 12,
+          "text": "Prego, fai pure, eh eh eh..."
+        },
+        {
+          "id": 13,
+          "text": "Uhmm, sento odore di sangue..."
+        },
+        {
+          "id": 14,
+          "text": "Uhmm, sento odore di spie. \nC'è qualcuno? Peppy, sei tu?\nDov'è quella carognetta..."
+        },
+        {
+          "id": 15,
+          "text": "*conta il suo sangue* \nCentoquarantasette, \ncentoquarantotto... \nCento... Ah!"
+        },
+        {
+          "id": 16,
+          "text": "Kyhra! Cosa vuoi, cara?\nNon è rubare, è crescere."
+        },
+        {
+          "id": 17,
+          "text": "Ho tanta fame... Perché ho ancora fame?"
+        },
+        {
+          "id": 18,
+          "text": "Bentornata, cara.\nVediamo quanto sei potente..."
+        },
+        {
+          "id": 19,
+          "text": "Le tue goccioline sono le migliori..."
+        },
+        {
+          "id": 20,
+          "text": "Che piacere rivederti..."
+        },
+        {
+          "id": 21,
+          "text": "Uhm... Pensa, pensa... *tossisce* *tossisce*"
+        },
+        {
+          "id": 22,
+          "text": "Uhm, maledetta testa... *coff*"
+        },
+        {
+          "id": 23,
+          "text": "Perché non riesco a ricordare? Oh, beh..."
+        },
+        {
+          "id": 24,
+          "text": "Dobbiamo cercare la verità...\nO forse no?"
+        },
+        {
+          "id": 25,
+          "text": "Per favore, torna, avrò delle risposte. *coff*"
+        },
+        {
+          "id": 26,
+          "text": "Ah!! *coff*\nBenvenuta all'Albero risuonante.\nÈ l'Albero che ci tiene in vita."
+        },
+        {
+          "id": 27,
+          "text": "Chi sono? \nGa... Garo, o almeno credo. Sono della spedizione 6. O era la 16?"
+        },
+        {
+          "id": 28,
+          "text": "Non sei una cercatrice...\nVediamo... Una guerriera...\nOh, beh... *coff*"
+        },
+        {
+          "id": 29,
+          "text": "Aspetto qui da un'eternità. Per aiutare quelli chi ha bisogno di me. Questo me lo ricordo."
+        },
+        {
+          "id": 30,
+          "text": "Ora vai! Sangue... Il sangue è potere... Uhm, devo pensare."
+        },
+        {
+          "id": 31,
+          "text": "Il Dono... *coff*\nQuel piccolo Altare luminoso vicino all'Albero...\nPensa, pensa..."
+        },
+        {
+          "id": 32,
+          "text": "E così hai incontrato Greed..."
+        },
+        {
+          "id": 33,
+          "text": "È in giro da parecchio tempo. \nMa non da più tempo di me.\n*coff*"
+        },
+        {
+          "id": 34,
+          "text": "Non dovresti commerciare con lui.\nIl sangue... Troppo prezioso... Troppo pericoloso."
+        },
+        {
+          "id": 35,
+          "text": "Zzz..."
+        },
+        {
+          "id": 36,
+          "text": "Zzz... No... Basta... cetrioli"
+        },
+        {
+          "id": 37,
+          "text": "Zzz... Zzz..."
+        },
+        {
+          "id": 38,
+          "text": "Zzz... Pi... zzz... a..."
+        },
+        {
+          "id": 39,
+          "text": "Zzz... La verità... Trovare..."
+        },
+        {
+          "id": 40,
+          "text": "Non sappiamo da dove provenga.\n\nAbbiamo perso le date e i luoghi, le scritture di questi tempi tenebrosi."
+        },
+        {
+          "id": 41,
+          "text": "Ha distrutto le città, ancora vaghiamo per i loro resti.\n\nHa ucciso miriadi di persone, ora siamo pochi. \n\nSi muove e viaggia, noi ci muoviamo e fuggiamo."
+        },
+        {
+          "id": 42,
+          "text": "Lo chiamiamo ScourgeBringer. \n\nQualcuno ci si è avventurato, in cerca di risposte.\n\nNessuno ha mai fatto ritorno dai suoi abissi."
+        },
+        {
+          "id": 43,
+          "text": "Kyhra.\n\nFatti avanti, figlia mia.\nSei la più forte di tutti noi."
+        },
+        {
+          "id": 44,
+          "text": "Scopri quale peccato indicibile abbiamo commesso. \n\nAffronta la Prova, cambia il Giudizio."
+        },
+        {
+          "id": 45,
+          "text": "ScourgeBringer ti aspetta..."
+        },
+        {
+          "id": 46,
+          "text": "Continua"
+        },
+        {
+          "id": 47,
+          "text": "Rilevato ambiente ostile. Attivazione protocolli anti-minaccia. Procedere con cautela."
+        },
+        {
+          "id": 48,
+          "text": "Blocco in corso. Minaccia sconosciuta individuata. Si consiglia l'utilizzo della forza per sollevare il blocco."
+        },
+        {
+          "id": 49,
+          "text": "Nemici fuori portata. Si consigliano attacchi a scatto per raggiungere minacce lontane."
+        },
+        {
+          "id": 50,
+          "text": "Attenzione. Puoi subire danni durante gli attacchi a scatto."
+        },
+        {
+          "id": 51,
+          "text": "È necessario un lungo tragitto per uscire. Si consiglia di combinare un doppio salto con un attacco a scatto."
+        },
+        {
+          "id": 52,
+          "text": "Analisi punti deboli. Un attacco Distruzione sarà molto efficace se coordinato al momento giusto."
+        },
+        {
+          "id": 53,
+          "text": "Attivazione armamento a lunga gittata. Le unità BLAST.32 possono sparare proiettili usando energia. L'energia si ricarica con la forza dell'impatto di chi lo utilizza."
+        },
+        {
+          "id": 54,
+          "text": "Si consiglia di usare la forza nel combattimento ravvicinato per ricaricare l'energia dell'unità BLAST.32."
+        },
+        {
+          "id": 55,
+          "text": "Armamento ricaricato. Proiettili a lunga gittata disponibili. Usa l'Esplosione per eliminare rapidamente le minacce."
+        },
+        {
+          "id": 56,
+          "text": "Rilevate distorsioni quantistiche. Analisi in corso..."
+        },
+        {
+          "id": 57,
+          "text": "Identificazione di un portale per una destinazione sconosciuta. Possibile uscita. Attivazione sensori di mappatura."
+        },
+        {
+          "id": 58,
+          "text": "Se desideri sopravvivere, \nprendi il sangue.\n\nSe vuoi la Prova,\nprendi il sangue. \n\nSe cerchi il Giudizio,\nprendi il sangue.\n\nIl sangue dà potere.\nIl potere di creare Caos.\nCerca il potere."
+        },
+        {
+          "id": 59,
+          "text": "Arrivo in destinazione sconosciuta. Rilevata alta densità di minacce. Procedere con estrema cautela."
+        },
+        {
+          "id": 60,
+          "text": "Caveau blindato. Distorsioni quantistiche rilevate all'esterno."
+        },
+        {
+          "id": 61,
+          "text": "Rilevata attività sismica. Lo smaltimento di questa minaccia potrebbe aver sbloccato un'uscita."
+        },
+        {
+          "id": 62,
+          "text": "Esplorazione completata, bottino massimizzato."
+        },
+        {
+          "id": 63,
+          "text": "Psst, ehi, tu!\nSei nuova, vero?"
+        },
+        {
+          "id": 64,
+          "text": "Hai parlato con Garo? \nLavori con lui? Bene!"
+        },
+        {
+          "id": 65,
+          "text": "Io sono Peppy!"
+        },
+        {
+          "id": 66,
+          "text": "Vedo che hai bisogno di aiuto.\nEcco, prendi questo!"
+        },
+        {
+          "id": 67,
+          "text": "No, non voglio il tuo sangue.\nNon dovresti darlo via.\nIl sangue è più che potere..."
+        },
+        {
+          "id": 68,
+          "text": "Stammi bene!"
+        },
+        {
+          "id": 69,
+          "text": "Vedo che te la stai cavando bene.\nPosso ravvivare la situazione?"
+        },
+        {
+          "id": 70,
+          "text": "Ti propongo un patto:\nraggiungi un Regno abbastanza in fretta\ne io sarò lì per sorprenderti!"
+        },
+        {
+          "id": 71,
+          "text": "Cosa ci guadagno?\nIl disprezzo di Greed.\nE a me va bene così."
+        },
+        {
+          "id": 72,
+          "text": "Ecco il tuo primo regalo di congratulazioni!\nContinua così!"
+        },
+        {
+          "id": 73,
+          "text": "Serve una mano? Prendi!"
+        },
+        {
+          "id": 74,
+          "text": "Oh, ho trovato questo per te..."
+        },
+        {
+          "id": 75,
+          "text": "Psst, questo è per te."
+        },
+        {
+          "id": 76,
+          "text": "Prendi questo, amica mia!"
+        },
+        {
+          "id": 77,
+          "text": "Questo ti aiuterà..."
+        },
+        {
+          "id": 78,
+          "text": "Evviva! Ottimo lavoro!\nStai battendo il tempo!"
+        },
+        {
+          "id": 79,
+          "text": "Più veloce di un porcospino blu.\nEcco a te!"
+        },
+        {
+          "id": 80,
+          "text": "Giusto in tempo, stavo per andarmene.\nPer tua fortuna, ho ancora un regalo."
+        },
+        {
+          "id": 81,
+          "text": "Un patto è un patto.\nEcco un regalo per te!"
+        },
+        {
+          "id": 82,
+          "text": "Saluta Garo da parte mia."
+        },
+        {
+          "id": 83,
+          "text": "Stai attenta, là fuori."
+        },
+        {
+          "id": 84,
+          "text": "Ricorda: il sangue è potere..."
+        },
+        {
+          "id": 85,
+          "text": "Non dovrei restare qui..."
+        },
+        {
+          "id": 86,
+          "text": "Hai visto Greed, ultimamente?"
+        },
+        {
+          "id": 87,
+          "text": "Come sta il buon Peppy?\nSì, sì, a volte parliamo..."
+        },
+        {
+          "id": 88,
+          "text": "A differenza di me, lui può viaggiare\ne tenere d'occhio qualcuno per me...\n*coff*"
+        },
+        {
+          "id": 89,
+          "text": "E così, hai parlato con Peppy. Che fortunata. \nLa prossima volta che lo vedi, digli che anch'io voglio parlare con lui.\nEh eh eh..."
+        },
+        {
+          "id": 90,
+          "text": "Rilevata presenza di tecnologia a base terrestre. Consigliata indagine per recuperare informazioni."
+        },
+        {
+          "id": 91,
+          "text": "Non trovato"
+        },
+        {
+          "id": 92,
+          "text": "Registro n. 01"
+        },
+        {
+          "id": 93,
+          "text": "Registro n. 02"
+        },
+        {
+          "id": 94,
+          "text": "Registro n. 03"
+        },
+        {
+          "id": 95,
+          "text": "Registro n. 04"
+        },
+        {
+          "id": 96,
+          "text": "Registro n. 05"
+        },
+        {
+          "id": 97,
+          "text": "Registro n. 06"
+        },
+        {
+          "id": 98,
+          "text": "Registro n. 07"
+        },
+        {
+          "id": 99,
+          "text": "Registro n. 08"
+        },
+        {
+          "id": 100,
+          "text": "Registro n. 09"
+        },
+        {
+          "id": 101,
+          "text": "Registro n. 10"
+        },
+        {
+          "id": 102,
+          "text": "Registro n. 11"
+        },
+        {
+          "id": 103,
+          "text": "Registro n. 12"
+        },
+        {
+          "id": 104,
+          "text": "Registro n. 13"
+        },
+        {
+          "id": 105,
+          "text": "Registro n. 14"
+        },
+        {
+          "id": 106,
+          "text": "Registro n. 15"
+        },
+        {
+          "id": 107,
+          "text": "Strano disco 1"
+        },
+        {
+          "id": 108,
+          "text": "Strano disco 2"
+        },
+        {
+          "id": 109,
+          "text": "Strano disco 3"
+        },
+        {
+          "id": 110,
+          "text": "Strano disco 4"
+        },
+        {
+          "id": 111,
+          "text": "Strano disco 5"
+        },
+        {
+          "id": 112,
+          "text": "Rapporto missione 1"
+        },
+        {
+          "id": 113,
+          "text": "Rapporto missione 2"
+        },
+        {
+          "id": 114,
+          "text": "Rapporto missione 3"
+        },
+        {
+          "id": 115,
+          "text": "Rapporto missione 4"
+        },
+        {
+          "id": 116,
+          "text": "Rapporto missione 5"
+        },
+        {
+          "id": 117,
+          "text": "Disco danneggiato"
+        },
+        {
+          "id": 118,
+          "text": "Disco antico"
+        },
+        {
+          "id": 119,
+          "text": "Vecchio disco"
+        },
+        {
+          "id": 120,
+          "text": "Disco dell'erudito"
+        },
+        {
+          "id": 121,
+          "text": "Disco illuminato"
+        },
+        {
+          "id": 122,
+          "text": "Registro acquisito. Strano disco 1. Riproduzione in corso..."
+        },
+        {
+          "id": 123,
+          "text": "Registro acquisito. Strano disco 2. Riproduzione in corso..."
+        },
+        {
+          "id": 124,
+          "text": "Registro acquisito. Strano disco 3. Riproduzione in corso..."
+        },
+        {
+          "id": 125,
+          "text": "Registro acquisito. Strano disco 4. Riproduzione in corso..."
+        },
+        {
+          "id": 126,
+          "text": "Registro acquisito. Strano disco 5. Riproduzione in corso..."
+        },
+        {
+          "id": 127,
+          "text": "Registro acquisito. Rapporto missione 1. Riproduzione in corso..."
+        },
+        {
+          "id": 128,
+          "text": "Registro acquisito. Rapporto missione 2. Riproduzione in corso..."
+        },
+        {
+          "id": 129,
+          "text": "Registro acquisito. Rapporto missione 3. Riproduzione in corso..."
+        },
+        {
+          "id": 130,
+          "text": "Registro acquisito. Rapporto missione 4. Riproduzione in corso..."
+        },
+        {
+          "id": 131,
+          "text": "Registro acquisito. Rapporto missione 5. Riproduzione in corso..."
+        },
+        {
+          "id": 132,
+          "text": "Registro acquisito. Disco danneggiato. Riproduzione in corso..."
+        },
+        {
+          "id": 133,
+          "text": "Registro acquisito. Disco antico. Riproduzione in corso..."
+        },
+        {
+          "id": 134,
+          "text": "Registro acquisito. Vecchio disco. Riproduzione in corso..."
+        },
+        {
+          "id": 135,
+          "text": "Registro acquisito. Disco dell'erudito. Riproduzione in corso..."
+        },
+        {
+          "id": 136,
+          "text": "Registro acquisito. Disco illuminato. Riproduzione in corso..."
+        },
+        {
+          "id": 137,
+          "text": "Fine registro. Archiviazione in NEXUS."
+        },
+        {
+          "id": 138,
+          "text": "Siamo entrati nel Tour per scoprire i suoi segreti e riportare la conoscenza alla nostra gente."
+        },
+        {
+          "id": 139,
+          "text": "Il tempo è passato. Non abbiamo trovato niente."
+        },
+        {
+          "id": 140,
+          "text": "Come potremmo mai tornare dalle nostre famiglie, con questi libri vuoti e senza segreti da condividere?"
+        },
+        {
+          "id": 141,
+          "text": "Abbiamo deciso insieme di continuare."
+        },
+        {
+          "id": 142,
+          "text": "Abbiamo trovato qualcosa!\nNon riusciamo ancora a spiegarlo..."
+        },
+        {
+          "id": 143,
+          "text": "Più cerchiamo segreti, più cerchiamo,\npiù dobbiamo cercare, pensare, cercare e pensare..."
+        },
+        {
+          "id": 144,
+          "text": "E ora lo sappiamo.\nQuesto è ciò che facciamo."
+        },
+        {
+          "id": 145,
+          "text": "Ecco come lo facciamo.\nFacendo quello che facciamo."
+        },
+        {
+          "id": 146,
+          "text": "Garo ci ha lasciato. \nResterà vicino all'albero strano per aiutare gli altri."
+        },
+        {
+          "id": 147,
+          "text": "Gli abbiamo dato tutto il cibo che ci era rimasto. Cetrioli. Una cassa piena di cetrioli."
+        },
+        {
+          "id": 148,
+          "text": "Non c'è niente qui.\nNessuna verità da trovare.\nNessuna pietà da implorare."
+        },
+        {
+          "id": 149,
+          "text": "Come possiamo avvertirli\ndi non inviare altre squadre?"
+        },
+        {
+          "id": 150,
+          "text": "Abbiamo incontrato altre persone."
+        },
+        {
+          "id": 151,
+          "text": "Sono intrappolati qui. \nCome noi."
+        },
+        {
+          "id": 152,
+          "text": "Dovremmo smettere di cercare."
+        },
+        {
+          "id": 153,
+          "text": "Se continuiamo a pensare,\nlo sentiamo diventare più forte."
+        },
+        {
+          "id": 154,
+          "text": "Più cerchiamo, \npiù diventa potente."
+        },
+        {
+          "id": 155,
+          "text": "Dobbiamo trovare una via d'uscita. \nIl colonnello si sbagliava:\nlo specchio è a senso unico."
+        },
+        {
+          "id": 156,
+          "text": "Va' a quel paese.\nNon riesce nemmeno a leggere i nostri rapporti."
+        },
+        {
+          "id": 157,
+          "text": "Siamo qui da così tanto tempo\nche le notizie dal mondo esterno sembrano racconti."
+        },
+        {
+          "id": 158,
+          "text": "Niente più città, niente più stati.\nBambini dai capelli bianchi, addestrati a combattere il Monolito.\nMa che è successo là fuori?"
+        },
+        {
+          "id": 159,
+          "text": "Dobbiamo per forza affrontare questa Prova del cavolo, ancora e ancora.\nNon ci è nemmeno permesso morire.\nGli altri stanno uscendo di testa."
+        },
+        {
+          "id": 160,
+          "text": "Abbiamo incontrato i nuovi arrivati.\nChiamano questo posto ScourgeBringer."
+        },
+        {
+          "id": 161,
+          "text": "Credono che sia qui per giudicarci.\nCosa è successo ai libri?"
+        },
+        {
+          "id": 162,
+          "text": "Questo affare funziona ancora? Non ne ho mai visto uno così vecchio.\nUno, due, tre, prova."
+        },
+        {
+          "id": 163,
+          "text": "Siamo il team bravo-2547\nin missione per raggiungere il cuore del Monolito."
+        },
+        {
+          "id": 164,
+          "text": "Siamo stati compromessi.\nRipeto, siamo stati... Aaah! Merda!"
+        },
+        {
+          "id": 165,
+          "text": "Ascoltaci... trovato... qui... siamo dentro... pensiamo di aver raggiunto... è un ciclo... sacrificio..."
+        },
+        {
+          "id": 166,
+          "text": "Sono così stanco. \nNon sono mai stato così potente,\neppure la mia anima vuole morire."
+        },
+        {
+          "id": 167,
+          "text": "Mi piace così tanto, l'Albero risuonante.\nLa sua dolce musica...\nplaca la mia anima."
+        },
+        {
+          "id": 168,
+          "text": "È questo è il problema di questo posto: l'albero della risurrezione guarisce tutte le ferite causate dal Monolito, ma non quelle che avevi quando ci sei entrato."
+        },
+        {
+          "id": 169,
+          "text": "Immagino che questo ginocchio mi farà male per l'eternità."
+        },
+        {
+          "id": 170,
+          "text": "Oggi ho trovato uno strano simbolo.\nÈ una lingua?\nSono abbastanza sicuro che non significhi nulla."
+        },
+        {
+          "id": 171,
+          "text": "Essere vicini alla morte è un'esperienza dolorosa... *coff*"
+        },
+        {
+          "id": 172,
+          "text": "Non ho mai capito *coff* come l'Albero risuonante ci riporta indietro."
+        },
+        {
+          "id": 173,
+          "text": "Beh, serve il Monolito.\nCi tiene in vita così possiamo affrontarla per sempre."
+        },
+        {
+          "id": 174,
+          "text": "Ah! *coff* \nQuesto è un computer NEXUS! Una macchina antica... \nUn tempo ne avevo uno."
+        },
+        {
+          "id": 175,
+          "text": "*borbotta* Devo cercare... La conoscenza? Bene."
+        },
+        {
+          "id": 176,
+          "text": "Passami il computer, così posso installarlo qui.\nPotremo raccogliere altre informazioni su questo luogo. *coff*"
+        },
+        {
+          "id": 177,
+          "text": "Per favore, torna! Per allora avrò preparato il computer."
+        },
+        {
+          "id": 178,
+          "text": "Rieccoti qui! *coff*"
+        },
+        {
+          "id": 179,
+          "text": "Visto? Il computer funziona!\nSiamo pronti a leggere i registri!\nForza, fai una prova! *coff*"
+        },
+        {
+          "id": 180,
+          "text": "Forza, fai una prova con il computer! *coff*"
+        },
+        {
+          "id": 181,
+          "text": "Il MassoColosso... *coff* \nÈ terrificante, ma mantieni la calma..."
+        },
+        {
+          "id": 182,
+          "text": "Meglio evitare la sua pioggia di proiettili. \nPuoi anche spazzarla via con la Distruzione! \n*coff*"
+        },
+        {
+          "id": 183,
+          "text": "E così, hai incontrato MasKandela. \nHa un punto cieco, sì!"
+        },
+        {
+          "id": 184,
+          "text": "Uhm... Non ricordo dove. \nDovrai trovarlo... O saltare oltre i suoi laser!\n*coff*"
+        },
+        {
+          "id": 185,
+          "text": "Quel fetore! *coff* \nPuzzi come Bileranha."
+        },
+        {
+          "id": 186,
+          "text": "Non lasciar proliferare le scoppia-mosche. \nMa soprattutto non avvicinarti alla sua bocca. Bleah..."
+        },
+        {
+          "id": 187,
+          "text": "Ragnatele? \nFammi indovinare... *coff*\nHai incontrato la TessiNotte! *coff*"
+        },
+        {
+          "id": 188,
+          "text": "Per batterla basta un colpo ben assestato ai suoi proiettili."
+        },
+        {
+          "id": 189,
+          "text": "È incredibile! *coff*\nNessuno di noi è mai arrivato avanti quanto te nella Prova..."
+        },
+        {
+          "id": 190,
+          "text": "Non posso nemmeno immaginare cosa puoi aver visto.\nMi spiace... Io... non posso più aiutarti.\nDevi andare avanti da sola."
+        },
+        {
+          "id": 191,
+          "text": "Buona fortuna, Kyhra."
+        },
+        {
+          "id": 192,
+          "text": "La Prova vuole che tu combatta.\nGuadagna ciò che cerchi. \nLotta.\nUccidi."
+        },
+        {
+          "id": 193,
+          "text": "Accetta"
+        },
+        {
+          "id": 194,
+          "text": "Vattene"
+        },
+        {
+          "id": 195,
+          "text": "Hai superato la Prova. \nOra affronterai il Giudizio.\n\nL'umanità crea il Caos.\nIl Caos attira il Giudizio.\nIl Giudizio divora il Caos.\n\nL'umanità scomparirà.\n\nAccetterai il Giudizio?"
+        },
+        {
+          "id": 196,
+          "text": "Lo accetto..."
+        },
+        {
+          "id": 197,
+          "text": "Mai!"
+        },
+        {
+          "id": 198,
+          "text": "E così, Greed se n'è andato.\n*coff*"
+        },
+        {
+          "id": 199,
+          "text": "Addio, fedele nemico..."
+        },
+        {
+          "id": 200,
+          "text": "È vero?\nGreed è... morto?"
+        },
+        {
+          "id": 201,
+          "text": "Dopo tutto questo tempo...\nChe sollievo!\nGrazie."
+        },
+        {
+          "id": 202,
+          "text": "Cos'hai fatto?\nXip'os è perduto!\nTriste e perduto!"
+        },
+        {
+          "id": 203,
+          "text": "Hai distrutto i suoi sogni..."
+        },
+        {
+          "id": 204,
+          "text": "Devi comprare armi.\nPer lenire l'anima.\nXip'os non ti odierà."
+        },
+        {
+          "id": 205,
+          "text": "Lo faremo?"
+        },
+        {
+          "id": 206,
+          "text": "Hai combinato un pasticcio. \nDavvero un pasticcio."
+        },
+        {
+          "id": 207,
+          "text": "Ma non ho niente in contrario al fatto che tu uccida la concorrenza.\nChe cosa? Uno... sconto?\nAh ah ah!"
+        },
+        {
+          "id": 208,
+          "text": "Kyhra!\nCo-cosa hai fatto?\n*coff*"
+        },
+        {
+          "id": 209,
+          "text": "*coff* *coff*\nSei... diversa...\nCosì vicina al Monolito!"
+        },
+        {
+          "id": 210,
+          "text": "Oh! Cos'hai fatto!\nScusami... Io... L'albero!\nCerca la verità, bambina."
+        },
+        {
+          "id": 211,
+          "text": "Vai... Vai!"
+        },
+        {
+          "id": 212,
+          "text": "Eccoti qua, piccola ribelle!\nNon ti arrendi mai."
+        },
+        {
+          "id": 213,
+          "text": "Riesci a sentirlo, Kyhra?\nCome questo posto ti ha cambiata?"
+        },
+        {
+          "id": 214,
+          "text": "Se mi permettessi di guidarti...\nHo detto anche troppo... Eh eh eh!"
+        },
+        {
+          "id": 215,
+          "text": "Buona fortuna, cara."
+        },
+        {
+          "id": 216,
+          "text": "Hai freddo?\n*coff*"
+        },
+        {
+          "id": 217,
+          "text": "Deve essere...\nSì! Il luogo tranquillo!\nTroppo composto per vivere..."
+        },
+        {
+          "id": 218,
+          "text": "Anche se siamo diversi...\nIl cervello... La chimica...\nSiamo tutti uguali. *coff*"
+        },
+        {
+          "id": 219,
+          "text": "Il normale non esiste!"
+        },
+        {
+          "id": 220,
+          "text": "Posso avvertire la tua fame...\nBeh, *coff*, non sei affamata quanto Greed!"
+        },
+        {
+          "id": 221,
+          "text": "Questo posto si è nutrito di se stesso.\nTe lo garantisco!"
+        },
+        {
+          "id": 222,
+          "text": "Conosci questo posto... vero?\nCapisco... Capisco..."
+        },
+        {
+          "id": 223,
+          "text": "Non mi sono allontanato così tanto.\n*coff* *coff*"
+        },
+        {
+          "id": 224,
+          "text": "*coff*\nStai attenta, Kyhra!"
+        },
+        {
+          "id": 225,
+          "text": "Questo posto... è speciale...\nLo sento persino io..."
+        },
+        {
+          "id": 226,
+          "text": "Hai visto Greed?\nLui sa di me?"
+        },
+        {
+          "id": 227,
+          "text": "Oh, santo cielo..."
+        },
+        {
+          "id": 228,
+          "text": "Ciao!\nHai bisogno di un'arma nuova?\nTi parla Xip'os."
+        },
+        {
+          "id": 229,
+          "text": "Segue gli insegnamenti del Maestro Greed.\nDue volte più intelligente di te..."
+        },
+        {
+          "id": 230,
+          "text": "Ha decifrato il codice!\nPiù potenza di fuoco,\npiù BOOM!"
+        },
+        {
+          "id": 231,
+          "text": "Prendi un'arma, sopravvivi più a lungo!"
+        },
+        {
+          "id": 232,
+          "text": "E saluta Maestro Greed!"
+        },
+        {
+          "id": 233,
+          "text": "Xip'os ti dà il benvenuto."
+        },
+        {
+          "id": 234,
+          "text": "Da' un'occhiata!"
+        },
+        {
+          "id": 235,
+          "text": "Le migliori armi di... ehm... qui."
+        },
+        {
+          "id": 236,
+          "text": "Cosa può fare Xip'os per te?"
+        },
+        {
+          "id": 237,
+          "text": "Guarda queste novità!"
+        },
+        {
+          "id": 238,
+          "text": "Armi, munizioni, spuntini!"
+        },
+        {
+          "id": 239,
+          "text": "Tu. Sei. Condannata.\nEquipaggiamento a basso costo... \nArmi di pessima qualità..."
+        },
+        {
+          "id": 240,
+          "text": "*sigh*\nGreed e Xip'os...\nSe la cavano bene."
+        },
+        {
+          "id": 241,
+          "text": "Ma per sopravvivere qui,\nhai bisogno degli oggetti migliori."
+        },
+        {
+          "id": 242,
+          "text": "E io non prendo le tue sciocche goccioline, no no."
+        },
+        {
+          "id": 243,
+          "text": "A me serve la tua vita. \nNon tutti qui possono uccidere per sopravvivere."
+        },
+        {
+          "id": 244,
+          "text": "Oh, a proposito, mi chiamo Lefanu."
+        },
+        {
+          "id": 245,
+          "text": "So che il mio prezzo è alto, ma ne vale la pena."
+        },
+        {
+          "id": 246,
+          "text": "Vendo solo merci della massima qualità."
+        },
+        {
+          "id": 247,
+          "text": "Prendere o lasciare. Non ho tutto il giorno."
+        },
+        {
+          "id": 248,
+          "text": "Tu sì che sai pensare a lungo termine..."
+        },
+        {
+          "id": 249,
+          "text": "Sì, c'è chi non può permettersi la mia merce."
+        },
+        {
+          "id": 250,
+          "text": "Se lo tocchi, lo compri!"
+        },
+        {
+          "id": 251,
+          "text": "Maestro Greed non c'è più.\nMa il suo negozio gli sopravviverà!\nDa' un'occhiata..."
+        },
+        {
+          "id": 252,
+          "text": "Continua"
+        },
+        {
+          "id": 253,
+          "text": "Non capisco"
+        },
+        {
+          "id": 254,
+          "text": "Questo è il nostro segreto.\n\nAbbiamo cercato la verità in tutto l'universo.\n\nQuando l'abbiamo trovata, era troppo grande per noi."
+        },
+        {
+          "id": 255,
+          "text": "Questa è la nostra città.\n\nSilenziosa e immobile.\n\nIl potere delle nostre menti ha attirato la sua rovina."
+        },
+        {
+          "id": 256,
+          "text": "Il normale non è reale.\n\nAbbiamo migliorato lo spirito.\n\nAbbiamo pensato così tanto.\n\nCome una luce nel cosmo."
+        },
+        {
+          "id": 257,
+          "text": "Abbiamo desiderato...\n\nCi siamo nutriti...\n\nAbbiamo divorato.\n\nFinché non è arrivata.\n\nUna fame senza fine."
+        },
+        {
+          "id": 258,
+          "text": "Non c'è nessun Giudizio. \n\nÈ un nome, un trucco, una bugia. \n\nComunicazione. \n\nQualcosa di inventato.\n\nPer rendere più tollerabile l'idea della nostra distruzione."
+        },
+        {
+          "id": 259,
+          "text": "Uhmm... E così l'hai trovata...\nUna stele è un oggetto sacro.\nPorta la... *coff*"
+        },
+        {
+          "id": 260,
+          "text": "Verità!"
+        },
+        {
+          "id": 261,
+          "text": "Un'altra stele... *coff*\nDev'essere importante.\nCercale! *coff*"
+        },
+        {
+          "id": 262,
+          "text": "Stai svelando la verità...\n*coff*\nContinua a cercare le stele."
+        },
+        {
+          "id": 263,
+          "text": "Sì! *coff*\n*coff* *coff*"
+        },
+        {
+          "id": 264,
+          "text": "Troppo entusiasmo!\nI misteri... mi fanno questo... effetto..."
+        },
+        {
+          "id": 265,
+          "text": "Allora, Kyhra...\nCosa hai scoperto?"
+        },
+        {
+          "id": 266,
+          "text": "Ha... Ha...\n*coff*\nHa... senso?"
+        },
+        {
+          "id": 267,
+          "text": "Non dirmelo... Per favore!"
+        },
+        {
+          "id": 268,
+          "text": "Eccoti qua, Kyhra."
+        },
+        {
+          "id": 269,
+          "text": "Tutta cresciuta e forte!\nGrazie al mio aiuto, oserei dire."
+        },
+        {
+          "id": 270,
+          "text": "Tuttavia, bambina mia, temo che tu abbia raggiunto il tuo limite."
+        },
+        {
+          "id": 271,
+          "text": "Mi sono nutrito di sangue per millenni, seguendo la volontà del Monolito. \nDopotutto, siamo entrambi predatori."
+        },
+        {
+          "id": 272,
+          "text": "Ma l'ho battuto. E questo mi ha cambiato. Ora nemmeno il Monolito non può fermarmi."
+        },
+        {
+          "id": 273,
+          "text": "Mi combatterai, ragazza guerriera?"
+        },
+        {
+          "id": 274,
+          "text": "Ne vuoi ancora?\nCombattimi, ragazza guerriera!"
+        },
+        {
+          "id": 275,
+          "text": "La volontà... del Monolito...\nmi ha riportato... indietro!"
+        },
+        {
+          "id": 276,
+          "text": "La Ruota del Caos... girerà!"
+        },
+        {
+          "id": 277,
+          "text": "Uaarrgh!"
+        },
+        {
+          "id": 278,
+          "text": "Il Giudizio è stato accettato..."
+        },
+        {
+          "id": 279,
+          "text": "La Terra scomparirà, consumata dal Monolito. Altri mondi attireranno il suo Giudizio e saranno distrutti."
+        },
+        {
+          "id": 280,
+          "text": "Kyhra è scomparsa ed è nata un'altra entità chiamata \"il Pilota\"."
+        },
+        {
+          "id": 281,
+          "text": "Il Pilota ha condotto il Monolito famelico verso altri mondi, risparmiando la Terra."
+        },
+        {
+          "id": 282,
+          "text": "In un ultimo atto di furia, il Monolito ha consumato ciò che restava della Terra."
+        },
+        {
+          "id": 283,
+          "text": "Poi è morto, ponendo fine al ciclo.\n\nL'universo è tornato in quiete."
+        },
+        {
+          "id": 284,
+          "text": "Hai accettato il Giudizio.\nIl Caos scomparirà."
+        },
+        {
+          "id": 285,
+          "text": "Hai rifiutato il Giudizio.\nRicomincerai. \n\nFinché non capirai."
+        },
+        {
+          "id": 286,
+          "text": "Il Giudizio è stato vinto.\nIl Pilota è sconfitto. \nSto morendo.\n\nSe morirò, prima divorerò il tuo mondo.\n\nLo salverai?"
+        },
+        {
+          "id": 287,
+          "text": "Diventa il mio nuovo Pilota.\nManterrai il tuo potere.\nMi guiderai verso un nuovo mondo di cui nutrirmi.\nIl tuo mondo sarà risparmiato.\n\nRinuncia al tuo potere. \nDivorerò te e il tuo Caos.\nDivorerò il tuo mondo.\nQuando tutto sarà divorato, scomparirò. \n\nQual'è la tua scelta?"
+        },
+        {
+          "id": 288,
+          "text": "Diventa il Pilota"
+        },
+        {
+          "id": 289,
+          "text": "Rinuncia al potere"
+        },
+        {
+          "id": 290,
+          "text": "Vieni, nuovo Pilota.\nDiventa una cosa sola con me.\nSperimenta il potere.\nSperimenta la fame."
+        },
+        {
+          "id": 291,
+          "text": "Il Giudizio giunge al termine.\nIl ciclo è spezzato.\nMa prima divorerò il Caos della tua gente."
+        },
+        {
+          "id": 292,
+          "text": "La Fonte esige il tuo potere.\n\nLo abbandonerai tutto alla Ruota del Caos?"
+        },
+        {
+          "id": 293,
+          "text": "Versa dentro tutto il sangue di giudice"
+        },
+        {
+          "id": 294,
+          "text": "Tieni il sangue di giudice"
+        },
+        {
+          "id": 295,
+          "text": "La Fonte è soddisfatta.\n\nMa occorre più potere."
+        },
+        {
+          "id": 296,
+          "text": "Qualcosa di sinistro tornerà..."
+        },
+        {
+          "id": 297,
+          "text": "Se hai difficoltà, sappi che una buona Distruzione sui proiettili in arrivo li farà a pezzi!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Benvenuti"
+        },
+        {
+          "id": 1,
+          "text": "Cambia profilo"
+        },
+        {
+          "id": 2,
+          "text": "Per salvare i progressi è richiesto un account Xbox Live."
+        },
+        {
+          "id": 3,
+          "text": "Accedi"
+        },
+        {
+          "id": 4,
+          "text": "Continua senza salvare"
+        },
+        {
+          "id": 5,
+          "text": "Sei stato disconnesso da Xbox Live."
+        },
+        {
+          "id": 6,
+          "text": "Torna al titolo"
+        },
+        {
+          "id": 7,
+          "text": "Ce l'hai fatta!\n\nHai completato il contenuto di prova.\nValuta la possibilità di acquistare il gioco per ulteriori contenuti! <3\n\nContinua pure a giocare!"
+        },
+        {
+          "id": 8,
+          "text": "Ce l'hai fatta!\n\nHai completato il contenuto ad accesso anticipato.\nNel prossimo aggiornamento troverai i finali, contenuti segreti post-gioco e la modalità difficile!\n\nPuoi consultare la nostra tabella di marcia sui forum o su Discord."
+        },
+        {
+          "id": 9,
+          "text": "Premi un tasto qualsiasi"
+        },
+        {
+          "id": 10,
+          "text": "- Anteprima del gioco -\n\nScourgeBringer non è ancora completo ed è in fase di sviluppo.\n\nAspettati di trovare bug e livelli mancanti...\n\n... E ovviamente aggiornamenti periodici dei contenuti!"
+        },
+        {
+          "id": 11,
+          "text": "- Accesso anticipato -\n\nScourgeBringer non è ancora completo ed è in fase di sviluppo.\n\nAspettati di trovare bug e livelli mancanti...\n\n... E ovviamente aggiornamenti periodici dei contenuti!"
+        },
+        {
+          "id": 12,
+          "text": "Attendi..."
+        },
+        {
+          "id": 13,
+          "text": "Il tuo profilo o il tuo controller si sono disconnessi.\nAccedi di nuovo."
+        },
+        {
+          "id": 14,
+          "text": "Perderai i progressi se torni alla schermata del titolo."
+        },
+        {
+          "id": 15,
+          "text": "ScourgeBringer è cambiato molto dall'ultima volta che hai giocato.\n\nTi suggeriamo di iniziare un nuovo salvataggio per apprezzare appieno le novità.\n\nFaremo un backup del vecchio salvataggio."
+        },
+        {
+          "id": 16,
+          "text": "Sì"
+        },
+        {
+          "id": 17,
+          "text": "No"
+        },
+        {
+          "id": 18,
+          "text": "- ScourgeBringer è un gioco difficile -\n\nMa non temere: il gioco usa un sistema di difficoltà adattativa che segue il progredire della tua abilità, per un'esperienza più fluida.\n\nSe cerchi la sfida originaria, puoi disattivare la difficoltà adattativa nelle impostazioni di accessibilità."
+        },
+        {
+          "id": 19,
+          "text": "- Nuovo sistema di difficoltà adattativa -\n\nOra ScourgeBringer usa un sistema di difficoltà adattativa che segue il progredire della tua abilità, per un'esperienza più fluida. È attivato come predefinito\n\nSe cerchi la sfida originaria, puoi disattivare la difficoltà adattativa nelle impostazioni di accessibilità."
+        },
+        {
+          "id": 20,
+          "text": "Facciamolo"
+        },
+        {
+          "id": 21,
+          "text": "Primo sangue"
+        },
+        {
+          "id": 22,
+          "text": "Concludi la tua prima battaglia"
+        },
+        {
+          "id": 23,
+          "text": "Il Dono di sangue"
+        },
+        {
+          "id": 24,
+          "text": "Raccogli il tuo primo Dono di sangue"
+        },
+        {
+          "id": 25,
+          "text": "Esploratrice"
+        },
+        {
+          "id": 26,
+          "text": "Esplora completamente un Regno"
+        },
+        {
+          "id": 27,
+          "text": "Ghianda"
+        },
+        {
+          "id": 28,
+          "text": "Sblocca completamente un ramo dell'albero abilità"
+        },
+        {
+          "id": 29,
+          "text": "Germoglio"
+        },
+        {
+          "id": 30,
+          "text": "Sblocca completamente due rami dell'albero abilità"
+        },
+        {
+          "id": 31,
+          "text": "Giovane quercia"
+        },
+        {
+          "id": 32,
+          "text": "Sblocca completamente tre rami dell'albero abilità"
+        },
+        {
+          "id": 33,
+          "text": "Quercia robusta"
+        },
+        {
+          "id": 34,
+          "text": "Sblocca completamente quattro rami dell'albero abilità"
+        },
+        {
+          "id": 35,
+          "text": "Decetriolizzazione"
+        },
+        {
+          "id": 36,
+          "text": "Libera il mondo dai cetrioli"
+        },
+        {
+          "id": 37,
+          "text": "Esaurito"
+        },
+        {
+          "id": 38,
+          "text": "Ottieni tutti gli oggetti da Greed"
+        },
+        {
+          "id": 39,
+          "text": "L'Ingresso intricato"
+        },
+        {
+          "id": 40,
+          "text": "Sconfiggi un Giudice dell'Ingresso intricato"
+        },
+        {
+          "id": 41,
+          "text": "Il Bastione immobile"
+        },
+        {
+          "id": 42,
+          "text": "Sconfiggi un Giudice del Bastione immobile"
+        },
+        {
+          "id": 43,
+          "text": "Il Pozzo della miseria"
+        },
+        {
+          "id": 44,
+          "text": "Sconfiggi un Giudice del Pozzo della miseria"
+        },
+        {
+          "id": 45,
+          "text": "Al limite"
+        },
+        {
+          "id": 46,
+          "text": "Massimizza i tuoi PS a 20"
+        },
+        {
+          "id": 47,
+          "text": "Centro!"
+        },
+        {
+          "id": 48,
+          "text": "Sconfiggi un nemico rilanciandogli contro un proiettile utilizzando Distruzione"
+        },
+        {
+          "id": 49,
+          "text": "Strike!"
+        },
+        {
+          "id": 50,
+          "text": "Stordisci un nemico lanciandogli contro un altro nemico utilizzando Distruzione"
+        },
+        {
+          "id": 51,
+          "text": "Il pavimento è lava"
+        },
+        {
+          "id": 52,
+          "text": "Completa una stanza con almeno 3 nemici senza toccare terra"
+        },
+        {
+          "id": 53,
+          "text": "Comincia lo spettacolo!"
+        },
+        {
+          "id": 54,
+          "text": "Crea una combo x2"
+        },
+        {
+          "id": 55,
+          "text": "Combo ultra"
+        },
+        {
+          "id": 56,
+          "text": "Crea una combo x3 con l'Altare Combo ultra"
+        },
+        {
+          "id": 57,
+          "text": "La via dei guerrieri"
+        },
+        {
+          "id": 58,
+          "text": "Completa un Regno senza subire colpi"
+        },
+        {
+          "id": 59,
+          "text": "La via della kunoichi"
+        },
+        {
+          "id": 60,
+          "text": "Sconfiggi un Giudice senza subire colpi"
+        },
+        {
+          "id": 61,
+          "text": "Le Mura viventi"
+        },
+        {
+          "id": 62,
+          "text": "Sconfiggi il Giudice delle Mura viventi"
+        },
+        {
+          "id": 63,
+          "text": "Quercia maestosa"
+        },
+        {
+          "id": 64,
+          "text": "Sblocca completamente cinque rami dell'albero abilità"
+        },
+        {
+          "id": 65,
+          "text": "Tecnico informatico"
+        },
+        {
+          "id": 66,
+          "text": "Trova il computer NEXUS"
+        },
+        {
+          "id": 67,
+          "text": "Alla ricerca della conoscenza"
+        },
+        {
+          "id": 68,
+          "text": "Trova tutti i registri della spedizione di Garo"
+        },
+        {
+          "id": 69,
+          "text": "Il colonnello aveva torto"
+        },
+        {
+          "id": 70,
+          "text": "Trova tutti i registri delle missioni militari"
+        },
+        {
+          "id": 71,
+          "text": "Sentiero dell'illuminazione"
+        },
+        {
+          "id": 72,
+          "text": "Trova tutti i registri dei perduti"
+        },
+        {
+          "id": 73,
+          "text": "Il Vecchio mondo"
+        },
+        {
+          "id": 74,
+          "text": "Sconfiggi il Giudice del Vecchio mondo"
+        },
+        {
+          "id": 75,
+          "text": "Nuovo sfidante"
+        },
+        {
+          "id": 76,
+          "text": "Supera la tua prima stanza sfida"
+        },
+        {
+          "id": 77,
+          "text": "Quercia secolare"
+        },
+        {
+          "id": 78,
+          "text": "Sblocca completamente sei rami dell'albero abilità"
+        },
+        {
+          "id": 79,
+          "text": "Cacciatrice di tesori"
+        },
+        {
+          "id": 80,
+          "text": "Trova una stanza segreta"
+        },
+        {
+          "id": 81,
+          "text": "Maestra esploratrice"
+        },
+        {
+          "id": 82,
+          "text": "Supera la Prova esplorando tutte le stanze di tutti i Regni"
+        },
+        {
+          "id": 83,
+          "text": "L'Albero risuonante"
+        },
+        {
+          "id": 84,
+          "text": "Sblocca completamente tutti i rami dell'albero abilità"
+        },
+        {
+          "id": 85,
+          "text": "L'Oltretomba"
+        },
+        {
+          "id": 86,
+          "text": "Sconfiggi il Giudice dell'Oltretomba"
+        },
+        {
+          "id": 87,
+          "text": "Il Cercatore di Potere"
+        },
+        {
+          "id": 88,
+          "text": "Batti colui che è consumato dal caos"
+        },
+        {
+          "id": 89,
+          "text": "La forza della quercia"
+        },
+        {
+          "id": 90,
+          "text": "Completa la Prova senza bonus alla salute (né da oggetti né da Benedizioni)"
+        },
+        {
+          "id": 91,
+          "text": "Rifiuta il dono"
+        },
+        {
+          "id": 92,
+          "text": "Completa la Prova senza raccogliere nessuna Benedizione"
+        },
+        {
+          "id": 93,
+          "text": "Il Giudizio"
+        },
+        {
+          "id": 94,
+          "text": "Accetta il Giudizio di Kriterion"
+        },
+        {
+          "id": 95,
+          "text": "La nuova incarnazione"
+        },
+        {
+          "id": 96,
+          "text": "Diventa il nuovo Pilota"
+        },
+        {
+          "id": 97,
+          "text": "La fine del ciclo"
+        },
+        {
+          "id": 98,
+          "text": "Spezza il ciclo del Caos"
+        },
+        {
+          "id": 99,
+          "text": "La verità"
+        },
+        {
+          "id": 100,
+          "text": "Leggi tutte le stele"
+        },
+        {
+          "id": 101,
+          "text": "Abbraccia il Caos"
+        },
+        {
+          "id": 102,
+          "text": "Completa la Prova con un punteggio di almeno 3 Caos"
+        },
+        {
+          "id": 103,
+          "text": "Diventa il Caos"
+        },
+        {
+          "id": 104,
+          "text": "Completa la Prova con un punteggio di almeno 5 Caos"
+        },
+        {
+          "id": 105,
+          "text": "Nel menu principale"
+        },
+        {
+          "id": 106,
+          "text": "Riposo all'Albero risuonante"
+        },
+        {
+          "id": 107,
+          "text": "Esplorazione Ingresso intricato"
+        },
+        {
+          "id": 108,
+          "text": "Esplorazione Bastione immobile"
+        },
+        {
+          "id": 109,
+          "text": "Esplorazione Pozzo della miseria"
+        },
+        {
+          "id": 110,
+          "text": "Esplorazione Mura viventi"
+        },
+        {
+          "id": 111,
+          "text": "Esplorazione Vecchio mondo"
+        },
+        {
+          "id": 112,
+          "text": "Esplorazione Oltretomba"
+        },
+        {
+          "id": 113,
+          "text": "Inizio della Prova"
+        },
+        {
+          "id": 114,
+          "text": "Tutti i trofei ottenuti"
+        },
+        {
+          "id": 115,
+          "text": "Hai ottenuto tutti i trofei"
+        },
+        {
+          "id": 116,
+          "text": "ScourgeBringer"
+        },
+        {
+          "id": 117,
+          "text": "Trofei"
+        },
+        {
+          "id": 118,
+          "text": "Si è verificato un errore durante il salvataggio o il caricamento dei tuoi dati salvati"
+        },
+        {
+          "id": 119,
+          "text": "I tuoi dati non sono stati salvati poiché la memoria di archiviazione del tuo dispositivo è insufficiente"
+        },
+        {
+          "id": 120,
+          "text": "È necessario disporre di uno spazio di archiviazione di:"
+        },
+        {
+          "id": 121,
+          "text": "Altrimenti, i tuoi progressi non saranno salvati"
+        },
+        {
+          "id": 122,
+          "text": "I tuoi dati sono corrotti e non possono essere caricati"
+        },
+        {
+          "id": 123,
+          "text": "I tuoi dati sono corrotti e non possono essere salvati"
+        },
+        {
+          "id": 124,
+          "text": "Tentativo di recupero fallito"
+        },
+        {
+          "id": 125,
+          "text": "Prova a ripristinare i dati da un file di backup"
+        },
+        {
+          "id": 126,
+          "text": "Nessun file di backup disponibile"
+        },
+        {
+          "id": 127,
+          "text": "Prosegui con i nuovi dati salvati e eliminare i dati corrotti"
+        },
+        {
+          "id": 128,
+          "text": "Riprova per salvare"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "entries": [
+        {
+          "id": 0,
+          "text": "Partecipa al nostro Discord"
+        },
+        {
+          "id": 1,
+          "text": "Iscriviti alla nostra newsletter"
+        },
+        {
+          "id": 2,
+          "text": "Entra nel nostro gruppo su QQ: 1044781882"
+        },
+        {
+          "id": 3,
+          "text": "DEMO"
+        },
+        {
+          "id": 4,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 5,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 6,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 7,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 8,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 9,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 10,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 11,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 12,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 13,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 14,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 15,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 16,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 17,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 18,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 19,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 20,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 21,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 22,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 23,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 24,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 25,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 26,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 27,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 28,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 29,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 30,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 31,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 32,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 33,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 34,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 35,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 36,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 37,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 38,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 39,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 40,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 41,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 42,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 43,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 44,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 45,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 46,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 47,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 48,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 49,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 50,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 51,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 52,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 53,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 54,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 55,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 56,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 57,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 58,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 59,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 60,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 61,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 62,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 63,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 64,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 65,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 66,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 67,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 68,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 69,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 70,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 71,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 72,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 73,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 74,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 75,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 76,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 77,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 78,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 79,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 80,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 81,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 82,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 83,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 84,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 85,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 86,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 87,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 88,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 89,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 90,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 91,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 92,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 93,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 94,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 95,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 96,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 97,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 98,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 99,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 100,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 101,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 102,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 103,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 104,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 105,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 106,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 107,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 108,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 109,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 110,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 111,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 112,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 113,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 114,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 115,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 116,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 117,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 118,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 119,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 120,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 121,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 122,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 123,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 124,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 125,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 126,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 127,
+          "text": "MISSING_STRING"
+        },
+        {
+          "id": 128,
+          "text": "MISSING_STRING"
+        }
+      ]
+    }
+  ]
+}

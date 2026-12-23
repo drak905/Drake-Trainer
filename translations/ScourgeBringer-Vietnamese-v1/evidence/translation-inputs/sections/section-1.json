@@ -1,0 +1,363 @@
+{
+  "section": 1,
+  "source": "EN",
+  "count": 89,
+  "entries": [
+    {
+      "id": 0,
+      "text": "Language"
+    },
+    {
+      "id": 1,
+      "text": "English"
+    },
+    {
+      "id": 2,
+      "text": "Gamepad style"
+    },
+    {
+      "id": 3,
+      "text": "Screenshake"
+    },
+    {
+      "id": 4,
+      "text": "Vibration"
+    },
+    {
+      "id": 5,
+      "text": "Display stats upon gameover"
+    },
+    {
+      "id": 6,
+      "text": "In-game timer"
+    },
+    {
+      "id": 7,
+      "text": "Data analytics (anonymous)"
+    },
+    {
+      "id": 8,
+      "text": "Resolution"
+    },
+    {
+      "id": 9,
+      "text": "Fullscreen"
+    },
+    {
+      "id": 10,
+      "text": "Borderless"
+    },
+    {
+      "id": 11,
+      "text": "ON"
+    },
+    {
+      "id": 12,
+      "text": "OFF"
+    },
+    {
+      "id": 13,
+      "text": "Framerate"
+    },
+    {
+      "id": 14,
+      "text": "V-sync (recommended)"
+    },
+    {
+      "id": 15,
+      "text": "60 FPS"
+    },
+    {
+      "id": 16,
+      "text": "75 FPS"
+    },
+    {
+      "id": 17,
+      "text": "144 FPS"
+    },
+    {
+      "id": 18,
+      "text": "165 FPS"
+    },
+    {
+      "id": 19,
+      "text": "240 FPS"
+    },
+    {
+      "id": 20,
+      "text": "Uncapped"
+    },
+    {
+      "id": 21,
+      "text": "Pixel perfect"
+    },
+    {
+      "id": 22,
+      "text": "Music volume"
+    },
+    {
+      "id": 23,
+      "text": "Sfx volume"
+    },
+    {
+      "id": 24,
+      "text": "Map display style"
+    },
+    {
+      "id": 25,
+      "text": "Hold to display"
+    },
+    {
+      "id": 26,
+      "text": "Press to toggle"
+    },
+    {
+      "id": 27,
+      "text": "Mouse aim"
+    },
+    {
+      "id": 28,
+      "text": "Shoot only"
+    },
+    {
+      "id": 29,
+      "text": "Shoot and slash"
+    },
+    {
+      "id": 30,
+      "text": "Up"
+    },
+    {
+      "id": 31,
+      "text": "Down"
+    },
+    {
+      "id": 32,
+      "text": "Left"
+    },
+    {
+      "id": 33,
+      "text": "Right"
+    },
+    {
+      "id": 34,
+      "text": "Jump"
+    },
+    {
+      "id": 35,
+      "text": "Slash"
+    },
+    {
+      "id": 36,
+      "text": "Smash"
+    },
+    {
+      "id": 37,
+      "text": "Dash attack"
+    },
+    {
+      "id": 38,
+      "text": "Shoot"
+    },
+    {
+      "id": 39,
+      "text": "Block movement"
+    },
+    {
+      "id": 40,
+      "text": "Fury attack"
+    },
+    {
+      "id": 41,
+      "text": "Map"
+    },
+    {
+      "id": 42,
+      "text": "Reset to default"
+    },
+    {
+      "id": 43,
+      "text": "Hold to auto-slash"
+    },
+    {
+      "id": 44,
+      "text": "Game speed"
+    },
+    {
+      "id": 45,
+      "text": "Low HP blinking background"
+    },
+    {
+      "id": 46,
+      "text": "Text rendering"
+    },
+    {
+      "id": 47,
+      "text": "Pixelated"
+    },
+    {
+      "id": 48,
+      "text": "High definition"
+    },
+    {
+      "id": 49,
+      "text": "ON"
+    },
+    {
+      "id": 50,
+      "text": "OFF"
+    },
+    {
+      "id": 51,
+      "text": "Game"
+    },
+    {
+      "id": 52,
+      "text": "Video and Audio"
+    },
+    {
+      "id": 53,
+      "text": "Audio"
+    },
+    {
+      "id": 54,
+      "text": "Controls"
+    },
+    {
+      "id": 55,
+      "text": "Accessibility"
+    },
+    {
+      "id": 56,
+      "text": "Back"
+    },
+    {
+      "id": 57,
+      "text": "Apply changes"
+    },
+    {
+      "id": 58,
+      "text": "Select"
+    },
+    {
+      "id": 59,
+      "text": "Replay introduction"
+    },
+    {
+      "id": 60,
+      "text": "Always"
+    },
+    {
+      "id": 61,
+      "text": "Once"
+    },
+    {
+      "id": 62,
+      "text": "Never"
+    },
+    {
+      "id": 63,
+      "text": "Enemy bullets speed"
+    },
+    {
+      "id": 64,
+      "text": "HP regen assist"
+    },
+    {
+      "id": 65,
+      "text": "None"
+    },
+    {
+      "id": 66,
+      "text": "More HP drops"
+    },
+    {
+      "id": 67,
+      "text": "Invulnerability"
+    },
+    {
+      "id": 68,
+      "text": "Some achievements will be disabled"
+    },
+    {
+      "id": 69,
+      "text": "Some trophies will be disabled"
+    },
+    {
+      "id": 70,
+      "text": "Some challenges will be disabled"
+    },
+    {
+      "id": 71,
+      "text": "Right stick"
+    },
+    {
+      "id": 72,
+      "text": "Right stick"
+    },
+    {
+      "id": 73,
+      "text": "Right stick"
+    },
+    {
+      "id": 74,
+      "text": "Disabled (recommended)"
+    },
+    {
+      "id": 75,
+      "text": "Manual aim only"
+    },
+    {
+      "id": 76,
+      "text": "Aim + shoot"
+    },
+    {
+      "id": 77,
+      "text": "The controls are designed to feel better without manual aiming"
+    },
+    {
+      "id": 78,
+      "text": "Graphics"
+    },
+    {
+      "id": 79,
+      "text": "Music style"
+    },
+    {
+      "id": 80,
+      "text": "Dynamic (default)"
+    },
+    {
+      "id": 81,
+      "text": "Exploration only"
+    },
+    {
+      "id": 82,
+      "text": "Battle only"
+    },
+    {
+      "id": 83,
+      "text": "Replaying the introduction will trigger a game over"
+    },
+    {
+      "id": 84,
+      "text": "Adaptive difficulty"
+    },
+    {
+      "id": 85,
+      "text": "This option will always be turned off when playing from the Chaos Roots"
+    },
+    {
+      "id": 86,
+      "text": "Challenge notifications"
+    },
+    {
+      "id": 87,
+      "text": "Reduce flashy effects"
+    },
+    {
+      "id": 88,
+      "text": "Some transitions might look off"
+    }
+  ]
+}

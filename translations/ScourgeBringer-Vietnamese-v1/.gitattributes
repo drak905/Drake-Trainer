@@ -1,0 +1,3 @@
+# Keep this portable pack byte-exact. SHA256SUMS.txt and the release ZIP cover
+# these files, so Git must not convert line endings on checkout.
+* -text

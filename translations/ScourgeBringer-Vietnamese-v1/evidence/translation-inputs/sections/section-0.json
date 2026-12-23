@@ -1,0 +1,423 @@
+{
+  "section": 0,
+  "source": "EN",
+  "count": 104,
+  "entries": [
+    {
+      "id": 0,
+      "text": "SLUG KEBAB"
+    },
+    {
+      "id": 1,
+      "text": "Gives back 1 HP"
+    },
+    {
+      "id": 2,
+      "text": "STRANGE EGG"
+    },
+    {
+      "id": 3,
+      "text": "Gives back 2 HP"
+    },
+    {
+      "id": 4,
+      "text": "DEMON HORN"
+    },
+    {
+      "id": 5,
+      "text": "Gives back 3 HP"
+    },
+    {
+      "id": 6,
+      "text": "HEART <3"
+    },
+    {
+      "id": 7,
+      "text": "Increases max HP by 1"
+    },
+    {
+      "id": 8,
+      "text": "CRYSTAL HEART <3"
+    },
+    {
+      "id": 9,
+      "text": "Increases max HP by 2"
+    },
+    {
+      "id": 10,
+      "text": "SHIELD"
+    },
+    {
+      "id": 11,
+      "text": "Prevents losing 1 HP upon getting hit"
+    },
+    {
+      "id": 12,
+      "text": "STRONG SHIELD"
+    },
+    {
+      "id": 13,
+      "text": "Prevents losing 1 HP upon getting hit, twice"
+    },
+    {
+      "id": 14,
+      "text": "CHARGED PACK"
+    },
+    {
+      "id": 15,
+      "text": "Gives back 1 HP and fully reloads BLAST.32"
+    },
+    {
+      "id": 16,
+      "text": "INFECTED ROUNDS"
+    },
+    {
+      "id": 17,
+      "text": "Increases max ammo by 10%"
+    },
+    {
+      "id": 18,
+      "text": "HEAVY BULLETS"
+    },
+    {
+      "id": 19,
+      "text": "Increases max ammo by 20%"
+    },
+    {
+      "id": 20,
+      "text": "POWER PACK"
+    },
+    {
+      "id": 21,
+      "text": "Increases max ammo by 10% and max HP by 1"
+    },
+    {
+      "id": 22,
+      "text": "FORCE PACK"
+    },
+    {
+      "id": 23,
+      "text": "Increases max ammo by 20% and max HP by 2"
+    },
+    {
+      "id": 24,
+      "text": "SUSPICIOUS SHROOM"
+    },
+    {
+      "id": 25,
+      "text": "Adds 1 more slash to the Fury"
+    },
+    {
+      "id": 26,
+      "text": "BLUE PILL"
+    },
+    {
+      "id": 27,
+      "text": "Adds 2 more slashes to the Fury"
+    },
+    {
+      "id": 28,
+      "text": "CAPACITOR"
+    },
+    {
+      "id": 29,
+      "text": "Increases BLAST.32 reload speed by 5%"
+    },
+    {
+      "id": 30,
+      "text": "RESISTOR"
+    },
+    {
+      "id": 31,
+      "text": "Increases BLAST.32 reload speed by 10%"
+    },
+    {
+      "id": 32,
+      "text": "ENERGY BAR"
+    },
+    {
+      "id": 33,
+      "text": "Increases Fury recharge speed by 7%"
+    },
+    {
+      "id": 34,
+      "text": "ENERGY DRINK"
+    },
+    {
+      "id": 35,
+      "text": "Increases Fury recharge speed by 14%"
+    },
+    {
+      "id": 36,
+      "text": "AMMO CRATE"
+    },
+    {
+      "id": 37,
+      "text": "Fully reloads BLAST.32"
+    },
+    {
+      "id": 38,
+      "text": "BUBBLEGUM"
+    },
+    {
+      "id": 39,
+      "text": "Increases the combo by x0.5"
+    },
+    {
+      "id": 40,
+      "text": "KUNAI"
+    },
+    {
+      "id": 41,
+      "text": "Increases sword damage by 5%"
+    },
+    {
+      "id": 42,
+      "text": "SHURIKEN"
+    },
+    {
+      "id": 43,
+      "text": "Increases sword damage by 10%"
+    },
+    {
+      "id": 44,
+      "text": "EXTRA ROUNDS"
+    },
+    {
+      "id": 45,
+      "text": "Increases BLAST.32 damage by 5%"
+    },
+    {
+      "id": 46,
+      "text": "DOUBLE EXTRA ROUNDS"
+    },
+    {
+      "id": 47,
+      "text": "Increases BLAST.32 damage by 10%"
+    },
+    {
+      "id": 48,
+      "text": "PAN"
+    },
+    {
+      "id": 49,
+      "text": "Increases damage to stunned enemies by 5%"
+    },
+    {
+      "id": 50,
+      "text": "SHOVEL"
+    },
+    {
+      "id": 51,
+      "text": "Increases damage to stunned enemies by 10%"
+    },
+    {
+      "id": 52,
+      "text": "FULL MAP"
+    },
+    {
+      "id": 53,
+      "text": "Reveals the entire map"
+    },
+    {
+      "id": 54,
+      "text": "JUDGE EYE"
+    },
+    {
+      "id": 55,
+      "text": "Reveals the Guardians' and Judge's positions on the map"
+    },
+    {
+      "id": 56,
+      "text": "MAP FRAGMENT"
+    },
+    {
+      "id": 57,
+      "text": "Reveals a few rooms on the map"
+    },
+    {
+      "id": 58,
+      "text": "INSTANT FURY"
+    },
+    {
+      "id": 59,
+      "text": "Fully recharges the Fury"
+    },
+    {
+      "id": 60,
+      "text": "MISSING_STRING"
+    },
+    {
+      "id": 61,
+      "text": "MISSING_STRING"
+    },
+    {
+      "id": 62,
+      "text": "MISSING_STRING"
+    },
+    {
+      "id": 63,
+      "text": "MISSING_STRING"
+    },
+    {
+      "id": 64,
+      "text": "CUCUMBER"
+    },
+    {
+      "id": 65,
+      "text": "Disgusting, please make it disappear"
+    },
+    {
+      "id": 66,
+      "text": "KEY"
+    },
+    {
+      "id": 67,
+      "text": "Opens things, maybe?"
+    },
+    {
+      "id": 68,
+      "text": "EXPEDITION LOG"
+    },
+    {
+      "id": 69,
+      "text": "A testimony of the past... Can be archived with a Nexus computer"
+    },
+    {
+      "id": 70,
+      "text": "NEXUS COMPUTER"
+    },
+    {
+      "id": 71,
+      "text": "A computer that may come in useful, Garo might know about it"
+    },
+    {
+      "id": 72,
+      "text": "OVERLOAD"
+    },
+    {
+      "id": 73,
+      "text": "Increases max ammo by 20% and BLAST.32 reload speed by 10%"
+    },
+    {
+      "id": 74,
+      "text": "DRONEZERKING"
+    },
+    {
+      "id": 75,
+      "text": "Increases BLAST.32 damage by 10% and reload speed by 10%"
+    },
+    {
+      "id": 76,
+      "text": "GUN KATA"
+    },
+    {
+      "id": 77,
+      "text": "Increases BLAST.32 damage by 10% and sword damage by 10%"
+    },
+    {
+      "id": 78,
+      "text": "HEAVY BLOW"
+    },
+    {
+      "id": 79,
+      "text": "Increases damage to stunned enemies by 10% and sword damage by 10%"
+    },
+    {
+      "id": 80,
+      "text": "HYPER RECHARGE"
+    },
+    {
+      "id": 81,
+      "text": "Increases Fury recharge speed by 14% and BLAST.32 reload speed by 10%"
+    },
+    {
+      "id": 82,
+      "text": "HEAVY FURY"
+    },
+    {
+      "id": 83,
+      "text": "Increases Fury recharge speed by 14% and damage to stunned enemies by 10%"
+    },
+    {
+      "id": 84,
+      "text": "SUPER SHIELD"
+    },
+    {
+      "id": 85,
+      "text": "Increases max HP by 2 and prevents losing 1 HP upon getting hit"
+    },
+    {
+      "id": 86,
+      "text": "BLEEDING MOD"
+    },
+    {
+      "id": 87,
+      "text": "Creatures take 200% sword damage for 2.5s (halved on bosses)"
+    },
+    {
+      "id": 88,
+      "text": "PHASING MOD"
+    },
+    {
+      "id": 89,
+      "text": "Constructs take 200% sword damage for 2.5s (halved on bosses)"
+    },
+    {
+      "id": 90,
+      "text": "BANISHING MOD"
+    },
+    {
+      "id": 91,
+      "text": "Devils take 200% more sword damage for 2.5s (halved on bosses)"
+    },
+    {
+      "id": 92,
+      "text": "STUNNING MOD"
+    },
+    {
+      "id": 93,
+      "text": "Bullets have a chance to stun enemies when they are vulnerable"
+    },
+    {
+      "id": 94,
+      "text": "PIERCING MOD"
+    },
+    {
+      "id": 95,
+      "text": "Bullets have a chance to ignore enemies armor"
+    },
+    {
+      "id": 96,
+      "text": "BOUNCING MOD"
+    },
+    {
+      "id": 97,
+      "text": "Bullets bounce on walls (or stop bouncing if they already were)"
+    },
+    {
+      "id": 98,
+      "text": "TRANQUILIZING MOD"
+    },
+    {
+      "id": 99,
+      "text": "Targets have their projectiles slowed down for 2.0s (halved on bosses)"
+    },
+    {
+      "id": 100,
+      "text": "UNSETTLING MOD"
+    },
+    {
+      "id": 101,
+      "text": "Some bullets will do 300% damage, but most will do 50%"
+    },
+    {
+      "id": 102,
+      "text": "MOD EXPANDER"
+    },
+    {
+      "id": 103,
+      "text": "Adds a modification slot to the equipped weapon (up to a maximum of 3 slots)"
+    }
+  ]
+}

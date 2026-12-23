@@ -85,7 +85,7 @@ Every trainer in this repository is built to be **100% portable, non-destructive
 
 ## Preserved Vietnamese Localization Packs
 
-In addition to trainers, this repository preserves 37 complete Vietnamese language packs developed alongside the reverse-engineering toolchain (+ macOS ports):
+In addition to trainers, this repository preserves 39 complete Vietnamese language packs developed alongside the reverse-engineering toolchain (+ macOS ports):
 
 | Game | Version | Method | Directory |
 | :--- | :---: | :--- | :--- |
@@ -127,6 +127,7 @@ In addition to trainers, this repository preserves 37 complete Vietnamese langua
 | **Voidwrought** | v1.0.0 | BepInEx Unity Localization Interceptor | [translations/Voidwrought-Vietnamese-v1](translations/Voidwrought-Vietnamese-v1) |
 | **Wizard of Legend** | v1.0.0 | BepInEx 5 Plugin (Harmony) Language Entry | [translations/WizardOfLegend-Vietnamese-v1](translations/WizardOfLegend-Vietnamese-v1) |
 | **Wonder Boy: The Dragon's Trap** | v1.0.0 | Language Overlay Slot Swap (`lang_04_sv.csv`, 514 Strings) + 2 Dragon Viet Sans Fonts (Josefin Sans, OFL) | [translations/WonderBoyDT-Vietnamese-v1](translations/WonderBoyDT-Vietnamese-v1) |
+| **ScourgeBringer** | v1.0.0 | Italian Slot Replaced with Vietnamese (`Content\Localizations\IT`, 1,268 entries; shown as **Tiếng Việt**; fixed 4-file patch: catalog + 23 baked labels in `common_2.xnb` + 9 controls-diagram labels in `common_3.xnb` + 11 F1 feedback-overlay labels in `feedback.xnb`; GDI-hinted Tahoma labels; byte-exact uninstall via `*.VANILLA`; portable Windows PowerShell installer; seen live: main menu, pause menu, Settings (`Ngôn ngữ = Tiếng Việt`), Continue/loading and Cây Ngân Vang hub; controls diagram and F1 overlay verified offline only; relaunch hung on a pink loading spinner during testing; machine-assisted, not proofread by a native speaker) | [translations/ScourgeBringer-Vietnamese-v1](translations/ScourgeBringer-Vietnamese-v1) |
 
 ---
 

@@ -1,0 +1,1059 @@
+{
+  "section": 3,
+  "source": "EN",
+  "count": 263,
+  "entries": [
+    {
+      "id": 0,
+      "text": "Spawn"
+    },
+    {
+      "id": 1,
+      "text": "Shop - Greed"
+    },
+    {
+      "id": 2,
+      "text": "Shop - Xip'os"
+    },
+    {
+      "id": 3,
+      "text": "Shop - Lefanu"
+    },
+    {
+      "id": 4,
+      "text": "Mini-boss"
+    },
+    {
+      "id": 5,
+      "text": "Boss"
+    },
+    {
+      "id": 6,
+      "text": "Empty"
+    },
+    {
+      "id": 7,
+      "text": "Fast travel"
+    },
+    {
+      "id": 8,
+      "text": "Altar of Blood"
+    },
+    {
+      "id": 9,
+      "text": "Trial"
+    },
+    {
+      "id": 10,
+      "text": "Secret"
+    },
+    {
+      "id": 11,
+      "text": "Choose one Blood Blessing"
+    },
+    {
+      "id": 12,
+      "text": "Choose"
+    },
+    {
+      "id": 13,
+      "text": "Reroll -2HP"
+    },
+    {
+      "id": 14,
+      "text": "Resilience shall be rewarded."
+    },
+    {
+      "id": 15,
+      "text": "Unlock"
+    },
+    {
+      "id": 16,
+      "text": "Defeat Judge I to unlock this branch."
+    },
+    {
+      "id": 17,
+      "text": "Defeat Judge II to unlock this branch."
+    },
+    {
+      "id": 18,
+      "text": "Defeat Judge III to unlock this branch."
+    },
+    {
+      "id": 19,
+      "text": "Defeat Judge IV to unlock this branch."
+    },
+    {
+      "id": 20,
+      "text": "Defeat the fifth Judge to unlock this branch."
+    },
+    {
+      "id": 21,
+      "text": "This branch will unlock in a future game update."
+    },
+    {
+      "id": 22,
+      "text": "This branch is not available in the demo."
+    },
+    {
+      "id": 23,
+      "text": "Enable"
+    },
+    {
+      "id": 24,
+      "text": "Disable"
+    },
+    {
+      "id": 25,
+      "text": "Switch"
+    },
+    {
+      "id": 26,
+      "text": "Best Chaos"
+    },
+    {
+      "id": 27,
+      "text": "Start the Ordeal"
+    },
+    {
+      "id": 28,
+      "text": "- Progress will be lost -\nOnly Judge Blood and discoveries will carry over."
+    },
+    {
+      "id": 29,
+      "text": "Reloading energy"
+    },
+    {
+      "id": 30,
+      "text": "ARCHIVES"
+    },
+    {
+      "id": 31,
+      "text": "Expedition Logs"
+    },
+    {
+      "id": 32,
+      "text": "EXPEDITION LOGS"
+    },
+    {
+      "id": 33,
+      "text": "Bestiary"
+    },
+    {
+      "id": 34,
+      "text": "BESTIARY - XENOS"
+    },
+    {
+      "id": 35,
+      "text": "BESTIARY - ALPHA XENOS"
+    },
+    {
+      "id": 36,
+      "text": "BESTIARY - GUARDIANS"
+    },
+    {
+      "id": 37,
+      "text": "BESTIARY - JUDGES"
+    },
+    {
+      "id": 38,
+      "text": "Information incomplete. More research needed."
+    },
+    {
+      "id": 39,
+      "text": "Page"
+    },
+    {
+      "id": 40,
+      "text": "Next page"
+    },
+    {
+      "id": 41,
+      "text": "File missing"
+    },
+    {
+      "id": 42,
+      "text": "Disk retrieval required."
+    },
+    {
+      "id": 43,
+      "text": "Challenges"
+    },
+    {
+      "id": 44,
+      "text": "CHALLENGES"
+    },
+    {
+      "id": 45,
+      "text": "Stats"
+    },
+    {
+      "id": 46,
+      "text": "STATS"
+    },
+    {
+      "id": 47,
+      "text": "ENEMIES"
+    },
+    {
+      "id": 48,
+      "text": "ATTEMPTS"
+    },
+    {
+      "id": 49,
+      "text": "Challenge completed!"
+    },
+    {
+      "id": 50,
+      "text": "Hidden challenge"
+    },
+    {
+      "id": 51,
+      "text": "Yes"
+    },
+    {
+      "id": 52,
+      "text": "No"
+    },
+    {
+      "id": 53,
+      "text": "Are you sure?"
+    },
+    {
+      "id": 54,
+      "text": "-1HP"
+    },
+    {
+      "id": 55,
+      "text": "Judge Blood"
+    },
+    {
+      "id": 56,
+      "text": "BodyBoulder"
+    },
+    {
+      "id": 57,
+      "text": "BodyBoulder"
+    },
+    {
+      "id": 58,
+      "text": "Judge BodyBoulder"
+    },
+    {
+      "id": 59,
+      "text": "Tough as rock. Mind its claps, and stay calm when bullets are raining."
+    },
+    {
+      "id": 60,
+      "text": "CandleMask"
+    },
+    {
+      "id": 61,
+      "text": "CandleMask"
+    },
+    {
+      "id": 62,
+      "text": "Judge CandleMask"
+    },
+    {
+      "id": 63,
+      "text": "The one who lays candles. Always be in its blind spot."
+    },
+    {
+      "id": 64,
+      "text": "Bileranha"
+    },
+    {
+      "id": 65,
+      "text": "Bileranha"
+    },
+    {
+      "id": 66,
+      "text": "Judge Bileranha"
+    },
+    {
+      "id": 67,
+      "text": "The stinkiest of all. Be aware of its mouth, nothing good will come out of it."
+    },
+    {
+      "id": 68,
+      "text": "NightWeaver"
+    },
+    {
+      "id": 69,
+      "text": "NightWeaver"
+    },
+    {
+      "id": 70,
+      "text": "Judge NightWeaver"
+    },
+    {
+      "id": 71,
+      "text": "The terror from above. You can't hide from it, but you can use its attack against it."
+    },
+    {
+      "id": 72,
+      "text": "Kriterion"
+    },
+    {
+      "id": 73,
+      "text": "Kriterion"
+    },
+    {
+      "id": 74,
+      "text": "Kriterion, Herald of Judgment"
+    },
+    {
+      "id": 75,
+      "text": "The embodiment of Judgment. Kriterion is the judge and executioner of humanity. It personifies avarice and holds the final Judgment."
+    },
+    {
+      "id": 76,
+      "text": "EndMonger"
+    },
+    {
+      "id": 77,
+      "text": "EndMonger"
+    },
+    {
+      "id": 78,
+      "text": "EndMonger, the preyer of worlds"
+    },
+    {
+      "id": 79,
+      "text": "The end of everything. Harvester of Chaos."
+    },
+    {
+      "id": 80,
+      "text": "Greed"
+    },
+    {
+      "id": 81,
+      "text": "Greed"
+    },
+    {
+      "id": 82,
+      "text": "Greed, the seeker of power"
+    },
+    {
+      "id": 83,
+      "text": "Consumed by Chaos, Greed is now a shadow of his former self."
+    },
+    {
+      "id": 84,
+      "text": "Kriterion, Avatar of Power"
+    },
+    {
+      "id": 85,
+      "text": "ATTEMPT"
+    },
+    {
+      "id": 86,
+      "text": "TIME"
+    },
+    {
+      "id": 87,
+      "text": "JUDGES"
+    },
+    {
+      "id": 88,
+      "text": "BLOOD"
+    },
+    {
+      "id": 89,
+      "text": "ROOMS"
+    },
+    {
+      "id": 90,
+      "text": "SWORD DAMAGE"
+    },
+    {
+      "id": 91,
+      "text": "BLAST.32 DAMAGE"
+    },
+    {
+      "id": 92,
+      "text": "SMASH DAMAGE"
+    },
+    {
+      "id": 93,
+      "text": "MAX AMMO"
+    },
+    {
+      "id": 94,
+      "text": "RELOAD ENERGY"
+    },
+    {
+      "id": 95,
+      "text": "FURY SLASHES"
+    },
+    {
+      "id": 96,
+      "text": "FURY COOLDOWN"
+    },
+    {
+      "id": 97,
+      "text": "JUDGED By"
+    },
+    {
+      "id": 98,
+      "text": "BLESSINGS"
+    },
+    {
+      "id": 99,
+      "text": "Continue"
+    },
+    {
+      "id": 100,
+      "text": "Devil"
+    },
+    {
+      "id": 101,
+      "text": "Common predator from an ancient world."
+    },
+    {
+      "id": 102,
+      "text": "Munching-slug"
+    },
+    {
+      "id": 103,
+      "text": "Can bite through the hardest of shoes."
+    },
+    {
+      "id": 104,
+      "text": "Crab-bot"
+    },
+    {
+      "id": 105,
+      "text": "Old security bot that used to be dangerous."
+    },
+    {
+      "id": 106,
+      "text": "Electro-fly"
+    },
+    {
+      "id": 107,
+      "text": "Can produce strong static electricity with its wings."
+    },
+    {
+      "id": 108,
+      "text": "Ignis"
+    },
+    {
+      "id": 109,
+      "text": "Wispy-like creature emitting eerie flames which can consume everything."
+    },
+    {
+      "id": 110,
+      "text": "Splat-fly"
+    },
+    {
+      "id": 111,
+      "text": "Mostly harmless, but explodes when stressed."
+    },
+    {
+      "id": 112,
+      "text": "Lock-prism"
+    },
+    {
+      "id": 113,
+      "text": "Locks and shoots. Be aware of its laser."
+    },
+    {
+      "id": 114,
+      "text": "Fall-bot"
+    },
+    {
+      "id": 115,
+      "text": "Death from above. It will try to pierce through you. Can be Smashed while, and before falling."
+    },
+    {
+      "id": 116,
+      "text": "Hardened-devil"
+    },
+    {
+      "id": 117,
+      "text": "A predator that learned to survive in hostile environments."
+    },
+    {
+      "id": 118,
+      "text": "Bouncy-Jello"
+    },
+    {
+      "id": 119,
+      "text": "Shoots barrage of bullets to avoid getting hit."
+    },
+    {
+      "id": 120,
+      "text": "Sentinel-bot"
+    },
+    {
+      "id": 121,
+      "text": "It will find you, and it will chase you."
+    },
+    {
+      "id": 122,
+      "text": "Adult splat-fly"
+    },
+    {
+      "id": 123,
+      "text": "Bigger, and stinkier than its former self."
+    },
+    {
+      "id": 124,
+      "text": "Dash-bat"
+    },
+    {
+      "id": 125,
+      "text": "Don't disturb it, or it will dash."
+    },
+    {
+      "id": 126,
+      "text": "Puff-bat"
+    },
+    {
+      "id": 127,
+      "text": "Don't underestimate its muscles, it is said that it can munch an entire Devil."
+    },
+    {
+      "id": 128,
+      "text": "Scout-bot"
+    },
+    {
+      "id": 129,
+      "text": "An inoffensive bot scouting for intrusions in the ScourgeBringer. Their sole purpose is to act as a transmission array for Alarm-bots."
+    },
+    {
+      "id": 130,
+      "text": "Alarm-bot"
+    },
+    {
+      "id": 131,
+      "text": "A bot that automatically alarms its surrounding and the ScourgeBringer defense system upon an intrusion."
+    },
+    {
+      "id": 132,
+      "text": "Defense-bot"
+    },
+    {
+      "id": 133,
+      "text": "A ancient bot that carries the task to defend the ScourgeBringer against intruders."
+    },
+    {
+      "id": 134,
+      "text": "Horned-devil"
+    },
+    {
+      "id": 135,
+      "text": "A demon from the depth of our world. Unpredictable and aggressive."
+    },
+    {
+      "id": 136,
+      "text": "Search-prism"
+    },
+    {
+      "id": 137,
+      "text": "A more evolved prism version. Follows its target while firing."
+    },
+    {
+      "id": 138,
+      "text": "Deformed-devil"
+    },
+    {
+      "id": 139,
+      "text": "A predator that traveled dimensions and came out deformed."
+    },
+    {
+      "id": 140,
+      "text": "Spore"
+    },
+    {
+      "id": 141,
+      "text": "A moving intelligent parasite that grew out of its environment."
+    },
+    {
+      "id": 142,
+      "text": "Weaver"
+    },
+    {
+      "id": 143,
+      "text": "A small toxic spewing spiderling. Where's its mother?"
+    },
+    {
+      "id": 144,
+      "text": "Waste-devil"
+    },
+    {
+      "id": 145,
+      "text": "A devil nourished by wastes. Highly toxic."
+    },
+    {
+      "id": 146,
+      "text": "Quantum bomb"
+    },
+    {
+      "id": 147,
+      "text": "A self-aware explosive organism. It will explode whenever it is approached."
+    },
+    {
+      "id": 148,
+      "text": "Chaos-devil"
+    },
+    {
+      "id": 149,
+      "text": "An otherwordly form of devil born from Chaos."
+    },
+    {
+      "id": 150,
+      "text": "Blood sentinel"
+    },
+    {
+      "id": 151,
+      "text": "A creature that feeds on Blood."
+    },
+    {
+      "id": 152,
+      "text": "Blood prism"
+    },
+    {
+      "id": 153,
+      "text": "A prism which is fueled by the Blood itself."
+    },
+    {
+      "id": 154,
+      "text": "Blood fly"
+    },
+    {
+      "id": 155,
+      "text": "A fly corrupted by the Blood."
+    },
+    {
+      "id": 156,
+      "text": "Toxic wasp"
+    },
+    {
+      "id": 157,
+      "text": "Watch out for its stinky sting."
+    },
+    {
+      "id": 158,
+      "text": "Saw-bot"
+    },
+    {
+      "id": 159,
+      "text": "Razor-sharp rotating security bot."
+    },
+    {
+      "id": 160,
+      "text": "Red crab-bot"
+    },
+    {
+      "id": 161,
+      "text": "An excited version of the standard crab-bot."
+    },
+    {
+      "id": 162,
+      "text": "Red jello"
+    },
+    {
+      "id": 163,
+      "text": "A tougher jello, though as bouncy."
+    },
+    {
+      "id": 164,
+      "text": "Blue slug"
+    },
+    {
+      "id": 165,
+      "text": "Watch out for the ceiling, it might fall on you and leave a stain."
+    },
+    {
+      "id": 166,
+      "text": "Rad-prism"
+    },
+    {
+      "id": 167,
+      "text": "A radioactive prism which fires a laser that leaves trails of toxicity."
+    },
+    {
+      "id": 168,
+      "text": "MISSING_STRING"
+    },
+    {
+      "id": 169,
+      "text": "MISSING_STRING"
+    },
+    {
+      "id": 170,
+      "text": "Alpha devil"
+    },
+    {
+      "id": 171,
+      "text": "The top predator. Can spew a continuous stream of bullets."
+    },
+    {
+      "id": 172,
+      "text": "Alpha hardened-devil"
+    },
+    {
+      "id": 173,
+      "text": "Packs a punch. It’s safer to flank it."
+    },
+    {
+      "id": 174,
+      "text": "Alpha lock-prism"
+    },
+    {
+      "id": 175,
+      "text": "If it locks onto you, better run away!"
+    },
+    {
+      "id": 176,
+      "text": "Alpha jello"
+    },
+    {
+      "id": 177,
+      "text": "Harmless, but can pretty quickly clutter things with bullets if it spawns too many jellos."
+    },
+    {
+      "id": 178,
+      "text": "Splat-fly nest"
+    },
+    {
+      "id": 179,
+      "text": "Splat-flies, splat-flies everywhere."
+    },
+    {
+      "id": 180,
+      "text": "Alpha sentinel-bot"
+    },
+    {
+      "id": 181,
+      "text": "A clunky piece of metal that is best to not let get angry. Its shot has a large blast area."
+    },
+    {
+      "id": 182,
+      "text": "Alpha splat-fly"
+    },
+    {
+      "id": 183,
+      "text": "Splat-flies might stick together in order to stink forever. Their common agitation produces toxic fumes."
+    },
+    {
+      "id": 184,
+      "text": "Alpha crab-bot"
+    },
+    {
+      "id": 185,
+      "text": "An actually dangerous greater version of the crab-bot. Get cover whenever it charges."
+    },
+    {
+      "id": 186,
+      "text": "Attack-bot"
+    },
+    {
+      "id": 187,
+      "text": "A heavier version of ancient bots that actively seeks to eliminate any unknown elements to the ScourgeBringer."
+    },
+    {
+      "id": 188,
+      "text": "Alpha search-prism"
+    },
+    {
+      "id": 189,
+      "text": "A dangerous upgrade of prism that fires extra wide lasers."
+    },
+    {
+      "id": 190,
+      "text": "Alpha deformed-devil"
+    },
+    {
+      "id": 191,
+      "text": "A deformity that packs a lot of spewing capacity."
+    },
+    {
+      "id": 192,
+      "text": "Alpha spore"
+    },
+    {
+      "id": 193,
+      "text": "An adult spore that ejects a vast ring of contaminants."
+    },
+    {
+      "id": 194,
+      "text": "Alpha waste-devil"
+    },
+    {
+      "id": 195,
+      "text": "A predator that harnessed the full toxicity of the wastes it grew in."
+    },
+    {
+      "id": 196,
+      "text": "Alpha Ignis"
+    },
+    {
+      "id": 197,
+      "text": "An evolved and wider wisp capable of maintaining its all-consuming fire for longer."
+    },
+    {
+      "id": 198,
+      "text": "Alpha Ignis protector"
+    },
+    {
+      "id": 199,
+      "text": "A protective entity tasked to guard its fellow Ignis."
+    },
+    {
+      "id": 200,
+      "text": "Alpha Quantum bomb"
+    },
+    {
+      "id": 201,
+      "text": "Run away, or be trapped in its quantum field."
+    },
+    {
+      "id": 202,
+      "text": "Alpha Horned-devil"
+    },
+    {
+      "id": 203,
+      "text": "A brutal and savage demon. It fires unpredictable streams of bullets."
+    },
+    {
+      "id": 204,
+      "text": "Alpha Chaos-devil"
+    },
+    {
+      "id": 205,
+      "text": "A devil which absorbed the Chaos from the ScourgeBringer."
+    },
+    {
+      "id": 206,
+      "text": "Alpha Blood sentinel"
+    },
+    {
+      "id": 207,
+      "text": "A Blood sentinel spewing in every direction."
+    },
+    {
+      "id": 208,
+      "text": "Alpha Blood watcher"
+    },
+    {
+      "id": 209,
+      "text": "A teleporting form of Blood sentinel."
+    },
+    {
+      "id": 210,
+      "text": "Chaos block"
+    },
+    {
+      "id": 211,
+      "text": "A rock which became self-aware from its proximity with Chaos."
+    },
+    {
+      "id": 212,
+      "text": "Alpha saw-bot"
+    },
+    {
+      "id": 213,
+      "text": "An high impulse razor-sharp bot."
+    },
+    {
+      "id": 214,
+      "text": "Alpha rad-prism"
+    },
+    {
+      "id": 215,
+      "text": "Some say that toxic-trails are a conspiracy to grow cucumbers."
+    },
+    {
+      "id": 216,
+      "text": "Alpha Blood prism"
+    },
+    {
+      "id": 217,
+      "text": "The best player in the lasers league."
+    },
+    {
+      "id": 218,
+      "text": "Eye construct"
+    },
+    {
+      "id": 219,
+      "text": "An all seeing bot, prompt to evade. Extremely vulnerable to Smash attacks."
+    },
+    {
+      "id": 220,
+      "text": "Omega prism-bot"
+    },
+    {
+      "id": 221,
+      "text": "A High-end machine. Be careful whenever it goes to a central position."
+    },
+    {
+      "id": 222,
+      "text": "Splat-fly queen"
+    },
+    {
+      "id": 223,
+      "text": "The mother of flies, biggest and stinkiest of all."
+    },
+    {
+      "id": 224,
+      "text": "Omega search-prism"
+    },
+    {
+      "id": 225,
+      "text": "An advanced prism, knows how to take advantage of its environment."
+    },
+    {
+      "id": 226,
+      "text": "Horned-devil King"
+    },
+    {
+      "id": 227,
+      "text": "Who knew there was a monarchy among devils?"
+    },
+    {
+      "id": 228,
+      "text": "Ancient devil"
+    },
+    {
+      "id": 229,
+      "text": "The oldest of the devils. It mastered bullet barrages."
+    },
+    {
+      "id": 230,
+      "text": "Primitive hardened-devil"
+    },
+    {
+      "id": 231,
+      "text": "The most ancient hardened-devil, tough as nail."
+    },
+    {
+      "id": 232,
+      "text": "Plasma saw-bot"
+    },
+    {
+      "id": 233,
+      "text": "A saw-bot equipped with a plasma cutter, which can also fire excess plasma."
+    },
+    {
+      "id": 234,
+      "text": "Decadent waste-devil"
+    },
+    {
+      "id": 235,
+      "text": "A devil who made itself one with the wastes."
+    },
+    {
+      "id": 236,
+      "text": "Prehistoric deformed-devil"
+    },
+    {
+      "id": 237,
+      "text": "A devil from another age, as ancient as it is dangerous."
+    },
+    {
+      "id": 238,
+      "text": "Initial bomb"
+    },
+    {
+      "id": 239,
+      "text": "Tic tac... Kaboom! Watch out for its final explosion."
+    },
+    {
+      "id": 240,
+      "text": "First spore"
+    },
+    {
+      "id": 241,
+      "text": "A spore from the original strain, the strongest and rarest."
+    },
+    {
+      "id": 242,
+      "text": "Primordial Ignis"
+    },
+    {
+      "id": 243,
+      "text": "A raw and old wisp being. As dangerous as it is ancient."
+    },
+    {
+      "id": 244,
+      "text": "Twilight Chaos-devil"
+    },
+    {
+      "id": 245,
+      "text": "The essence of Chaos itself."
+    },
+    {
+      "id": 246,
+      "text": "Original crab-bot"
+    },
+    {
+      "id": 247,
+      "text": "The very first version, and best version of the crab-bot."
+    },
+    {
+      "id": 248,
+      "text": "All-seeing eye"
+    },
+    {
+      "id": 249,
+      "text": "An eye of the EndMonger which grew its own life."
+    },
+    {
+      "id": 250,
+      "text": "Earliest jello"
+    },
+    {
+      "id": 251,
+      "text": "The mother of all jellos, which likes to throw jello parties."
+    },
+    {
+      "id": 252,
+      "text": "Spikes"
+    },
+    {
+      "id": 253,
+      "text": "If you hear it click, better be quick."
+    },
+    {
+      "id": 254,
+      "text": "Toxic jet"
+    },
+    {
+      "id": 255,
+      "text": "Does anyone know a good plumber?"
+    },
+    {
+      "id": 256,
+      "text": "Stagnant fumes"
+    },
+    {
+      "id": 257,
+      "text": "That's what you get from leaving splat-flies be."
+    },
+    {
+      "id": 258,
+      "text": "Chaos"
+    },
+    {
+      "id": 259,
+      "text": "A substance of many forms. Can be appeased with a Smash attack."
+    },
+    {
+      "id": 260,
+      "text": "Type: construct"
+    },
+    {
+      "id": 261,
+      "text": "Type: creature"
+    },
+    {
+      "id": 262,
+      "text": "Type: devil"
+    }
+  ]
+}

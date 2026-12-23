@@ -1,0 +1,255 @@
+{
+  "section": 2,
+  "source": "EN",
+  "count": 62,
+  "entries": [
+    {
+      "id": 0,
+      "text": "SHOTGUN"
+    },
+    {
+      "id": 1,
+      "text": "Standard shotgun with a short range"
+    },
+    {
+      "id": 2,
+      "text": "REVOLVER"
+    },
+    {
+      "id": 3,
+      "text": "Basic manual gun"
+    },
+    {
+      "id": 4,
+      "text": "MACHINE GUN"
+    },
+    {
+      "id": 5,
+      "text": "Automatic and fast, with notable spread"
+    },
+    {
+      "id": 6,
+      "text": "TRIPLE MACHINE GUN"
+    },
+    {
+      "id": 7,
+      "text": "Thrice the fun"
+    },
+    {
+      "id": 8,
+      "text": "SMG"
+    },
+    {
+      "id": 9,
+      "text": "Fast automatic weapon with important spread"
+    },
+    {
+      "id": 10,
+      "text": "MINIGUN"
+    },
+    {
+      "id": 11,
+      "text": "Do you need raw fire power?"
+    },
+    {
+      "id": 12,
+      "text": "ASSAULT RIFLE"
+    },
+    {
+      "id": 13,
+      "text": "Efficient burst weapon"
+    },
+    {
+      "id": 14,
+      "text": "DOUBLE SHOTGUN"
+    },
+    {
+      "id": 15,
+      "text": "Short range shotgun that packs a lot"
+    },
+    {
+      "id": 16,
+      "text": "SAWED-OFF SHOTGUN"
+    },
+    {
+      "id": 17,
+      "text": "Shotgun with very large spread"
+    },
+    {
+      "id": 18,
+      "text": "AUTO SHOTGUN"
+    },
+    {
+      "id": 19,
+      "text": "Devastating at short range"
+    },
+    {
+      "id": 20,
+      "text": "MASTER REVOLVER"
+    },
+    {
+      "id": 21,
+      "text": "For powerful precision shot"
+    },
+    {
+      "id": 22,
+      "text": "SURGE SHOTGUN"
+    },
+    {
+      "id": 23,
+      "text": "Large spread with the ability to push back"
+    },
+    {
+      "id": 24,
+      "text": "STRAIGHT SHOTGUN"
+    },
+    {
+      "id": 25,
+      "text": "Precise shotgun with very limited spread"
+    },
+    {
+      "id": 26,
+      "text": "DOUBLE MINIGUN"
+    },
+    {
+      "id": 27,
+      "text": "Contaaaccctttt!!"
+    },
+    {
+      "id": 28,
+      "text": "STUN GUN"
+    },
+    {
+      "id": 29,
+      "text": "Can stun if the target is vulnerable"
+    },
+    {
+      "id": 30,
+      "text": "SHOCK WAVE"
+    },
+    {
+      "id": 31,
+      "text": "Protective weapon that repels enemies and bullets"
+    },
+    {
+      "id": 32,
+      "text": "STUN WAVE"
+    },
+    {
+      "id": 33,
+      "text": "Enhanced Shock Wave that also stuns enemies"
+    },
+    {
+      "id": 34,
+      "text": "PULSE LASER"
+    },
+    {
+      "id": 35,
+      "text": "Heavy railgun to instantly fry things up"
+    },
+    {
+      "id": 36,
+      "text": "RAPID LASER"
+    },
+    {
+      "id": 37,
+      "text": "Semi-automatic railgun"
+    },
+    {
+      "id": 38,
+      "text": "ROCKET LAUNCHER"
+    },
+    {
+      "id": 39,
+      "text": "Standard rocket launcher, boom"
+    },
+    {
+      "id": 40,
+      "text": "GRENADE LAUNCHER"
+    },
+    {
+      "id": 41,
+      "text": "High throughput grenade launcher"
+    },
+    {
+      "id": 42,
+      "text": "MINI NUKE"
+    },
+    {
+      "id": 43,
+      "text": "Devastating rocket launcher, very slow to reload"
+    },
+    {
+      "id": 44,
+      "text": "DIFFRACT LASER"
+    },
+    {
+      "id": 45,
+      "text": "Diffract on impact"
+    },
+    {
+      "id": 46,
+      "text": "CROSS GRENADE"
+    },
+    {
+      "id": 47,
+      "text": "The big kind of boom"
+    },
+    {
+      "id": 48,
+      "text": "DOUBLE REVOLVER"
+    },
+    {
+      "id": 49,
+      "text": "Double the fun"
+    },
+    {
+      "id": 50,
+      "text": "HEAVY LASER"
+    },
+    {
+      "id": 51,
+      "text": "PEEWWWWW"
+    },
+    {
+      "id": 52,
+      "text": "Not customizable"
+    },
+    {
+      "id": 53,
+      "text": "Empty slot"
+    },
+    {
+      "id": 54,
+      "text": "Bleeding"
+    },
+    {
+      "id": 55,
+      "text": "Phasing"
+    },
+    {
+      "id": 56,
+      "text": "Banishing"
+    },
+    {
+      "id": 57,
+      "text": "Stunning"
+    },
+    {
+      "id": 58,
+      "text": "Piercing"
+    },
+    {
+      "id": 59,
+      "text": "Bouncing"
+    },
+    {
+      "id": 60,
+      "text": "Tranquilizing"
+    },
+    {
+      "id": 61,
+      "text": "Unsettling"
+    }
+  ]
+}
