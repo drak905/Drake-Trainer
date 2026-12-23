@@ -6459,5 +6459,148 @@
       "summary": "macOS Universal UnityPlayer.dylib proxy injecting a native 16th 'Tiếng Việt' language option ('vietnamese') into LanguageSettings and LanguageSettingsMenu.AllLanguages (4x4 grid slot #16), with 100% full-game Vietnamese translation built in (2,011 entries / 17,614+ words covering base game, The Heat Is On DLC, Deeper Underground DLC, Multiplayer, Weekly Challenges, Saloon minigames, Mayor's tips, Credits, and 3 hardcoded UI strings; ~1ms hash load; all @{...}/{Confirm}/TMP tags preserved). Renders uniformly with bundled SIL OFL 1.1 Spectral-Regular & Spectral-Bold 2048x2048 SDFAA dynamic TMP fonts (134/134 Vietnamese diacritics, keeping CJK/Cyrillic language buttons intact), handles legacy UI.Text CursorTooltips, persists cleanly via PlayerPrefs('TurmoilVI.Enabled') so uninstalling never breaks startup, toggles live via F10 / Cmd+Shift+V, and coexists with the Mono Trainer proxy.",
       "summary_vi": "Gói proxy UnityPlayer.dylib bản macOS Universal thêm trực tiếp tùy chọn ngôn ngữ thứ 16 'Tiếng Việt' ('vietnamese') vào LanguageSettings và lưới 4x4 của LanguageSettingsMenu.AllLanguages, kèm bản dịch Tiếng Việt 100% toàn bộ trò chơi (2.011 mục / >17.614 từ phủ game gốc, cả 2 DLC The Heat Is On & Deeper Underground, Multiplayer, thử thách hằng tuần, trò chơi nhỏ Quán rượu, mẹo Thị trưởng, credits và 3 chuỗi UI cứng; nạp ~1ms; giữ nguyên toàn bộ thẻ @{...}/{Confirm}/TMP). Dùng bộ phông động SDFAA Spectral Regular & Bold (SIL OFL 1.1, 2048x2048, 134/134 dấu Tiếng Việt đồng đều nét chữ), giữ nguyên nút CJK/Cyrillic, hỗ trợ đổi phông cho chú giải UI.Text cổ điển, lưu bằng PlayerPrefs('TurmoilVI.Enabled') an toàn khi gỡ cài đặt, chuyển nhanh F10 / Cmd+Shift+V và chạy song song với Trainer."
     }
+  },
+  {
+    "id": "dungeon-clawler",
+    "title": "Dungeon Clawler",
+    "thumbnail": "assets/thumbnails/dungeon-clawler.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity 6000.0.58f2 (Mono x64)",
+    "injection": "BepInEx 5.4.23.3 + HarmonyX Plugin (winhttp.dll)",
+    "tags": [
+      "Roguelike",
+      "Deckbuilder",
+      "Unity",
+      "BepInEx",
+      "Harmony",
+      "In-Game Menu",
+      "Has Translation"
+    ],
+    "hasTranslation": true,
+    "translationName": "Vietnamese v1.0.0 (100% Full Game — 1,437 terms)",
+    "downloadUrl": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DungeonClawler-Trainer-v1.zip",
+    "repoFolder": "trainers/54.Dungeon-Clawler",
+    "description": "Portable BepInEx 5 + HarmonyX in-game trainer for Dungeon Clawler (Stray Fawn Studio, Epic Games Store build, Unity 6000.0.58f2 Mono x64). Modifies zero original game files: verifies EXE & DungeonClawler.dll SHA-256, provides a draggable bilingual VI/EN IMGUI overlay (F11/Insert), and coexists cleanly with DungeonClawler-Vietnamese-v1 via shared BepInEx core manifest.",
+    "description_vi": "Trainer BepInEx 5 + HarmonyX di động chạy ngay trong game cho Dungeon Clawler (Stray Fawn Studio, bản Epic Games Store, Unity 6000.0.58f2 Mono x64). Không chỉnh sửa bất kỳ tệp gốc nào của game: kiểm tra SHA-256 của EXE và DungeonClawler.dll, có menu IMGUI kéo thả song ngữ VI/EN (F11/Insert) và chạy song song hoàn toàn với gói Việt hóa qua manifest lõi BepInEx dùng chung.",
+    "features": [
+      "God Mode (F1)",
+      "Add +500 Gold (F2)",
+      "Unlimited Drops / Zero Round Limit (F3)",
+      "Unlimited Money & Free Shop (F4)",
+      "Move & Game Speed x2 / x3 / x1.5 (F5)",
+      "Show All Items & Map Rooms ESP (F6)",
+      "One-Hit Kill (F7)",
+      "Super Magnet / 100% Crit / +100 Luck (F8)",
+      "Full Heal + 50 Block (F9)",
+      "Spawn +3 Upgraded Items (F10)",
+      "Hide / Show Draggable Menu (F11 / Insert)",
+      "Menu Language VI / EN (F12)"
+    ],
+    "features_vi": [
+      "Bất tử / God Mode (F1)",
+      "Cộng +500 Vàng (F2)",
+      "Thả càng không giới hạn (F3)",
+      "Tiền vô hạn & Mua đồ miễn phí (F4)",
+      "Tăng tốc độ gắp & game x2 / x3 / x1.5 (F5)",
+      "Hiện toàn bộ vật phẩm & phòng trên bản đồ ESP (F6)",
+      "Hạ gục 1 đòn (F7)",
+      "Siêu Nam châm / 100% Chí mạng / +100 May mắn (F8)",
+      "Hồi đầy máu & +50 Giáp (F9)",
+      "Thả +3 Vật phẩm nâng cấp vào máy (F10)",
+      "Ẩn / Hiện menu kéo thả (F11 / Insert)",
+      "Đổi ngôn ngữ Menu VI / EN (F12)"
+    ],
+    "hotkeys": [
+      {
+        "key": "F1",
+        "effect": "God Mode: blocks damage to Fighter & Pet and prevents Fighter.Die.",
+        "effect_vi": "Bất tử: chặn toàn bộ sát thương lên người chơi & thú cưng và ngăn chết."
+      },
+      {
+        "key": "F2",
+        "effect": "Add +500 Gold via official Game.AddCurrency (updates UI & save).",
+        "effect_vi": "Cộng +500 Vàng qua hàm gốc Game.AddCurrency (đồng bộ UI & bản lưu)."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Drops: freezes round counter and claw timer (authentic equivalent of unlimited jump).",
+        "effect_vi": "Thả càng không giới hạn: đóng băng số lượt thả và bộ đếm thời gian (tương đương nhảy không giới hạn)."
+      },
+      {
+        "key": "F4",
+        "effect": "Unlimited Money & Free Shop: HasCurrency always true, RemoveCurrency skipped, coin floor 9,999.",
+        "effect_vi": "Tiền vô hạn & Mua miễn phí: mua đồ không tốn tiền, giữ xu tối thiểu 9.999."
+      },
+      {
+        "key": "F5",
+        "effect": "Speed Multiplier: cycles 2.0x -> 3.0x -> 1.5x -> OFF across claw speed and game speed.",
+        "effect_vi": "Tăng tốc độ: xoay vòng 2.0x -> 3.0x -> 1.5x -> TẮT cho cả càng gắp và hoạt ảnh trận đấu."
+      },
+      {
+        "key": "F6",
+        "effect": "Items & Map ESP: labels all items inside the claw machine (with rarity colors) and all rooms on the map.",
+        "effect_vi": "ESP Vật phẩm & Bản đồ: hiện tên/độ hiếm mọi vật phẩm trong máy gắp và mọi phòng trên bản đồ."
+      },
+      {
+        "key": "F7",
+        "effect": "One-Hit Kill: deals 999,999 damage to enemies.",
+        "effect_vi": "Hạ gục 1 đòn: gây 999.999 sát thương lên kẻ địch."
+      },
+      {
+        "key": "F8",
+        "effect": "Super Stats: 2.5x Magnetism, 100% Crit, +100 Luck, >=50% Duplication (restores on OFF).",
+        "effect_vi": "Siêu chỉ số: Nam châm 2.5x, Chí mạng 100%, May mắn +100, Nhân bản >=50% (phục hồi khi tắt)."
+      },
+      {
+        "key": "F9",
+        "effect": "Full Heal + 50 Block.",
+        "effect_vi": "Hồi đầy máu & +50 Giáp."
+      },
+      {
+        "key": "F10",
+        "effect": "Spawn +3 random upgraded items into the active claw machine.",
+        "effect_vi": "Thả thêm +3 vật phẩm nâng cấp ngẫu nhiên vào máy gắp."
+      },
+      {
+        "key": "F11 / Insert",
+        "effect": "Hide / Show the draggable trainer menu.",
+        "effect_vi": "Ẩn / Hiện bảng menu trainer."
+      },
+      {
+        "key": "F12",
+        "effect": "Switch menu language between Tiếng Việt and English.",
+        "effect_vi": "Đổi ngôn ngữ menu giữa Tiếng Việt và English."
+      }
+    ],
+    "install": [
+      "Close Dungeon Clawler and unzip DungeonClawler-Trainer-v1.zip anywhere.",
+      "Double-click Install.bat (auto-detects Epic Games install or drag the game folder onto it).",
+      "Start Dungeon Clawler via Epic Games Launcher. Press F11 / Insert to toggle the menu."
+    ],
+    "install_vi": [
+      "Đóng Dungeon Clawler và giải nén DungeonClawler-Trainer-v1.zip vào bất kỳ đâu.",
+      "Nhấp đúp Install.bat (tự tìm thư mục Epic Games hoặc kéo thả thư mục game vào).",
+      "Mở game qua Epic Games Launcher. Nhấn F11 / Insert để ẩn/hiện menu."
+    ],
+    "uninstall": "Close the game and double-click Uninstall.bat. Removes trainer files and removes the shared BepInEx core only when no other plugin remains.",
+    "uninstall_vi": "Đóng game và nhấp đúp Uninstall.bat. Xóa trainer và chỉ gỡ lõi BepInEx dùng chung khi không còn plugin nào khác.",
+    "warnings": [
+      "Offline single-player only. Built for the Epic Games Store Unity 6000.0.58f2 Mono x64 build (verified by SHA-256).",
+      "Dungeon Clawler has no jumping mechanic; F3 (Unlimited Drops) serves as the equivalent.",
+      "Launch through Epic Games Launcher for Epic authentication past the intro video."
+    ],
+    "warnings_vi": [
+      "Chỉ dùng chơi đơn offline cho bản Epic Games Store Unity 6000.0.58f2 Mono x64 (đã kiểm tra SHA-256).",
+      "Dungeon Clawler không có cơ chế nhảy; phím F3 (Thả càng không giới hạn) thay thế tương đương.",
+      "Cần mở qua Epic Games Launcher để vượt qua bước đăng nhập Epic sau video mở đầu."
+    ],
+    "verification": "Verified via automated BepInEx 5.4.23.3 + Doorstop 4.4.0 boot self-test (PASS_READY_FOR_HUMAN on Unity 6000.0.58f2, 4/4 reflection checks passed, zero Harmony exceptions, original EXE & DLL SHA-256 untouched). Interactive Epic in-run testing requires launching via Epic Games Launcher.",
+    "verification_vi": "Đã xác minh qua khởi động tự động BepInEx 5.4.23.3 + Doorstop 4.4.0 (PASS_READY_FOR_HUMAN trên Unity 6000.0.58f2, đạt 4/4 kiểm tra reflection, 0 ngoại lệ Harmony, nguyên vẹn SHA-256 tệp gốc). Thử nghiệm tương tác trong trận cần mở qua Epic Games Launcher.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/DungeonClawler-Vietnamese-v1.zip",
+      "summary": "Full-game Vietnamese localization (1,437 / 1,437 I2.Loc terms, 0 placeholder/tag mismatches) injected at runtime via BepInEx 5 + HarmonyX with bundled dynamic SDFAA Noto Sans Regular & Bold fallback fonts. Zero original files modified; displays cleanly as Tiếng Việt in Options → Language and coexists with the trainer.",
+      "summary_vi": "Bản Việt hóa 100% toàn bộ trò chơi (1.437 / 1.437 mục I2.Loc, 0 lỗi thẻ/biến) nạp trực tiếp lúc chạy qua BepInEx 5 + HarmonyX kèm bộ phông động SDFAA Noto Sans Regular & Bold. Không sửa tệp gốc; hiển thị gọn là Tiếng Việt trong Cài đặt → Ngôn ngữ và chạy song song với Trainer."
+    }
   }
 ]

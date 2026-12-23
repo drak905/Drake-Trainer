@@ -1,0 +1,19 @@
+[2026-12-23] Dungeon Clawler RE & Build Evidence Log
+Engine: Unity 6000.0.58f2 Mono x64 (Stray Fawn Studio, Epic Games Store)
+Loader: BepInEx 5.4.23.3 x64 + Unity Doorstop 4.4.0 + HarmonyX
+Main Assembly: DungeonClawler.dll (446 types)
+Localization: L2Localization.dll (I2.Loc, 1 source, 12 built-in languages, 1437 terms)
+Fonts: MainFont_Dimbo-Regular SDF (Dynamic), MainFont_Dimbo-Outline SDF (Dynamic)
+Bundled VI Fonts: NotoSans-Regular.ttf, NotoSans-Bold.ttf (SIL OFL) -> Dynamic SDFAA fallback attached in PlatformSettings.ApplySettings Postfix + TMP_Settings.fallbackFontAssets
+
+Target Hooks:
+- Combatant.GetAttacked(Combatant, double, bool, bool, bool, Random) -> God Mode (Fighter/Pet=0) & One-Hit Kill (Enemy=999999)
+- Fighter.Die() -> Skip coroutine when God Mode active (returns empty IEnumerator)
+- ClawMachine.IncreaseRoundCount() -> Skip when Unlimited Drops active; _roundCounter reset to 0 & _remainingClawTime frozen
+- Game.HasCurrency() / RemoveCurrency() -> Unlimited Money & Free Shop
+- Game.CalculateGameSpeed() / Claw.MoveRight() / Claw.MoveLeft() -> Speed multiplier (2x / 3x / 1.5x)
+- GameData magnetism/crit/luck/duplication -> Super Stats with clean baseline restore
+- ClawMachine.AddRandomItems() -> Spawn +3 upgraded items
+- PickupItem.Data & Map._nodes / MapNode.Data -> World & Map ESP overlay
+- PlatformSettings.ApplySettings() -> Re-attach dynamic Vietnamese SDF font fallbacks
+- OptionsMenu.LanguageSetting.ToString() -> Display "Tiếng Việt" for internal "Vietnamese" (code "vi")

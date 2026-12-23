@@ -1,0 +1,1438 @@
+# Dungeon Clawler Vietnamese v1.0.0 - 100% localized I2.Loc terms
+Beta/Bugreport/ContactInformationHeader	Thông tin liên hệ (nếu bạn muốn chúng tôi phản hồi)
+Beta/Bugreport/DescriptionField	Mô tả*
+Beta/Bugreport/DescriptionHeader	Vui lòng mô tả lỗi gặp phải và cách tái hiện lỗi. *bắt buộc
+Beta/Bugreport/Email	Email
+Beta/Bugreport/EnterEmail	Nhập email...
+Beta/Bugreport/EnterText	Nhập nội dung...
+Beta/Bugreport/Header	Báo lỗi
+Beta/Bugreport/Send	Gửi
+Beta/CallToAction	Mua bản đầy đủ
+Beta/EndText	Chúng tôi rất trân trọng sự tham gia của bạn trong giai đoạn chơi thử.\\nPhản hồi của bạn giúp chúng tôi tạo ra trải nghiệm game tốt hơn cho mọi người!\\n\\nHào hứng cho những chuyến phiêu lưu tiếp theo?\\nHãy xem phiên bản đầy đủ của Dungeon Clawler trên trang web của chúng tôi và tham gia Discord nhé.\\n\\nHẹn gặp lại bạn trong hầm ngục!
+Beta/EndTextHeader	Cảm ơn bạn đã chơi Dungeon Clawler!
+Beta/InternetRequired	Cần kết nối Internet
+Beta/Retry	Thử lại
+Buttons/Apply	Áp dụng
+Buttons/Back	Quay lại
+Buttons/Cancel	Hủy
+Buttons/Close	Đóng
+Buttons/Continue	Tiếp tục
+Buttons/Exit	Thoát
+Buttons/ExitToMenu	Về Menu
+Buttons/Next	Tiếp
+Buttons/No	Không
+Buttons/Ok	OK
+Buttons/RestartRun	Chơi lại
+Buttons/Resume	Tiếp tục
+Buttons/SaveAndExit	Lưu và Thoát
+Buttons/Skip	Bỏ qua
+Buttons/Start	Bắt đầu
+Buttons/Yes	Có
+Enums/ClawTouchInput/Button	Nút bấm
+Enums/ClawTouchInput/DoubleTap	Chạm hai lần
+Enums/ClawTouchInput/Tap	Chạm
+Enums/EDifficultyLevel/Hard	Khó
+Enums/EDifficultyLevel/Nightmare	Ác mộng
+Enums/EDifficultyLevel/Normal	Bình thường
+Enums/EDifficultyLevel/VeryHard	Rất khó
+Enums/EMapTileType/Abyss	Hố sâu
+Enums/EMapTileType/Crack	Sàn nứt
+Enums/EMapTileType/Entrance	Lối vào
+Enums/EMapTileType/Exit	Lối ra
+Enums/EStatisticType/EnemiesKilled	Kẻ địch đã tiêu diệt:
+Enums/EStatisticType/FloorReached	Tầng đã đạt:
+Enums/EStatisticType/HighestBlock	Giáp cao nhất:
+Enums/EStatisticType/HighestCoinAmount	Số Xu cao nhất:
+Enums/EStatisticType/HighestItemUseCount	Số lần kích hoạt Vật phẩm cao nhất:
+Enums/EStatisticType/HighestStrength	Sức mạnh cao nhất:
+Enums/EStatisticType/ItemsRerolled	Số lần đổi thưởng:
+Enums/EStatisticType/TotalAmountHealed	Máu đã hồi:
+Enums/EStatisticType/TotalAttackDamageDealt	Sát thương đã gây:
+Enums/EStatisticType/TotalBlockGained	Giáp đã nhận:
+Enums/EStatisticType/TotalCoinsGained	Tổng Xu đã nhận:
+Enums/EStatisticType/TotalDamageAvoided	Sát thương đã né:
+Enums/EStatisticType/TotalDamageReflected	Sát thương đã phản:
+Enums/EStatisticType/TotalSelfDamageDealt	Sát thương tự gây:
+Enums/EStatisticType/TotalStrengthGained	Sức mạnh đã nhận:
+Enums/EStatisticType/TotalTimeInSeconds	Thời gian trong hầm ngục:
+Enums/FullScreenMode/ExclusiveFullScreen	Toàn màn hình độc quyền
+Enums/FullScreenMode/FullScreenWindow	Cửa sổ toàn màn hình
+Enums/FullScreenMode/Windowed	Cửa sổ
+Enums/GameSpeed/Fast	Bình thường
+Enums/GameSpeed/Normal	Chậm
+Enums/GameSpeed/Ultra	Nhanh
+Enums/OnOff/Off	Tắt
+Enums/OnOff/On	Bật
+Enums/QualitySetting/High	Cao
+Enums/QualitySetting/Low	Thấp
+Enums/QualitySetting/Normal	Bình thường
+Enums/QualitySetting/VeryLow	Rất thấp
+Game/Characters/AnneBunny/Description	Từ khi còn nhỏ, Anne Bunny đã ra khơi để trở thành cướp biển và truy tìm những kho báu thất lạc trên thế giới. Bị mê hoặc bởi lời hứa về sự giàu sang vô tận, cô bước vào hầm ngục. Nào ngờ lần này chính cô lại mất đi thứ mình trân quý... chiếc chân của mình!
+Game/Characters/AnneBunny/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:HarpoonClaw]}.
+Game/Characters/AnneBunny/LuckyPawName	Chân May Mắn của Anne Bunny
+Game/Characters/AnneBunny/Name	Anne Bunny
+Game/Characters/AnneBunny/PerkDescription	Càng gắp thứ hai luôn là {[cl:HarpoonClaw]}. Tăng {[BlockAmount]} {[st:Block]} khi chỉ gắp được duy nhất một vật phẩm.
+Game/Characters/AnneBunny/UnlockDescription	Kích hoạt một vật phẩm {[Value]} lần trong một đòn tấn công để mở khóa Anne Bunny.
+Game/Characters/Beaver/Description	Benny luôn có niềm đam mê mãnh liệt với gỗ, nên sau khi ra trường cậu gia nhập một nhóm hải ly du mục để theo đuổi ước mơ xây đập.
+Game/Characters/Beaver/LuckyPawDescription	Bạn bắt đầu mỗi trận đấu với một {[pt:Dam]} và {[StrengthAmount]} {[st:Strength]}.
+Game/Characters/Beaver/LuckyPawName	Chân May Mắn của Benny Beaver
+Game/Characters/Beaver/Name	Benny Beaver
+Game/Characters/Beaver/PerkDescription	Bạn bắt đầu mỗi trận đấu với một {[pt:Dam]} và {[StrengthAmount]} {[st:Strength]}. {[st:Health]} của bạn bị giảm {[HealthDecrease]}.
+Game/Characters/Beaver/UnlockDescription	Đạt {[Value]} {[st:Block]} trong một lượt chơi để mở khóa Benny.
+Game/Characters/Felina/Description	Felina luôn bị chế giễu vì niềm yêu thích các loài thú ăn thịt. Cô thề một ngày nào đó sẽ thuần hóa được một con hổ! Nhưng đến giờ cô mới chỉ thuần hóa được một chú mèo nhà.
+Game/Characters/Felina/LuckyPawDescription	{[pt:CreamPuff]} luôn sát cánh chiến đấu cùng bạn. Bạn bắt đầu trận đấu với {[StrengthAmount]} {[st:Strength]}.
+Game/Characters/Felina/LuckyPawName	Chân May Mắn của Felina
+Game/Characters/Felina/Name	Felina
+Game/Characters/Felina/PerkDescription	{[pt:CreamPuff]} luôn sát cánh chiến đấu cùng bạn. Bạn bắt đầu trận đấu với {[StrengthAmount]} {[st:Strength]}.
+Game/Characters/Greg/Description	Garbage Greg chẳng hề rác rưởi chút nào! Ông là bác lao công của hầm ngục, luôn giữ cho khu máy gắp gọn gàng và sạch sẽ. Ông thích quây quần bên 74 đứa cháu và cậu con trai cả Bernie (dù dạo này cậu ấy quá bận).
+Game/Characters/Greg/LuckyPawDescription	Sát thương của bạn tăng {[DamageIncreasePercentage]}% cho mỗi vật phẩm trong Kho đồ.
+Game/Characters/Greg/LuckyPawName	Chân May Mắn của Garbage Greg
+Game/Characters/Greg/Name	Garbage Greg
+Game/Characters/Greg/PerkDescription	{[ClearPercentage]}% tổng số vật phẩm sẽ bị loại bỏ sau lượt của bạn. Sát thương của bạn tăng {[DamageIncreasePercentage]}% cho mỗi vật phẩm trong Kho đồ.
+Game/Characters/Greg/UnlockDescription	Có hơn {[Value]} vật phẩm trong Kho đồ để mở khóa Garbage Greg.
+Game/Characters/Scrappy/Description	Scrappy là người anh em họ kỳ quặc của Sir Bunalot, bị ám ảnh bởi kim loại. Có lẽ vì cậu lớn lên ở bãi phế liệu.
+Game/Characters/Scrappy/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:MagnetClaw]}.
+Game/Characters/Scrappy/LuckyPawName	Chân May Mắn của Scrappy
+Game/Characters/Scrappy/Name	Scrappy
+Game/Characters/Scrappy/PerkDescription	Càng gắp thứ hai luôn là {[cl:MagnetClaw]}.\\nNhận {[Amount]} {[st:Strength]} nếu bạn gắp được ít nhất {[ItemCount]} vật phẩm {[mt:Metal]} cùng lúc.
+Game/Characters/SirBunalot/Description	Sir Bunalot từng là một hiệp sĩ, nhưng anh đã nướng sạch số Xu của mình vào cờ bạc rồi sa cơ lỡ vận. Giờ anh lên đường tìm lại Chân May Mắn đã bị chúa tể hầm ngục độc ác chặt mất.
+Game/Characters/SirBunalot/LuckyPawDescription	{[st:Health]} của bạn tăng thêm {[HealthAmount]}.\\nBắt đầu mỗi lượt với {[BlockAmount]} {[st:Block]}.
+Game/Characters/SirBunalot/LuckyPawName	Chân May Mắn của Sir Bunalot
+Game/Characters/SirBunalot/Name	Sir Bunalot
+Game/Characters/SirBunalot/PerkDescription	{[st:Health]} của bạn tăng thêm {[HealthAmount]}.\\nBắt đầu mỗi lượt với {[BlockAmount]} {[st:Block]}.
+Game/Characters/Squiddy/Description	Squiddy là kết quả của mối tình vụng trộm trên biển của Lãnh chúa Squidula. Đúng vậy, Lãnh chúa Squidula đã có vợ và hắn là một người chồng, người cha tồi tệ!
+Game/Characters/Squiddy/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:TentacleClaw]}.
+Game/Characters/Squiddy/LuckyPawName	Xúc tu may mắn của Squiddy
+Game/Characters/Squiddy/Name	Squiddy
+Game/Characters/Squiddy/PerkDescription	Nhận {[StrengthAmount]} {[st:Strength]} mỗi khi bạn đổ đầy chất lỏng vào máy. Càng gắp thứ hai luôn là {[cl:TentacleClaw]}.
+Game/Characters/Squiddy/UnlockDescription	Đổ đầy {[lq:Water]} vào máy ít nhất {[Value]} lần trong một trận để mở khóa Squiddy.
+Game/Characters/Vampire/Description	Bá tước Clawcula bị đuổi khỏi lâu đài vì nướng quá nhiều tiền vào cá cược đua dơi và không còn khả năng trả tiền thuê.
+Game/Characters/Vampire/LuckyPawDescription	Hồi cho bản thân lượng Máu bằng {[Percentage]}% tổng sát thương gây lên kẻ địch.
+Game/Characters/Vampire/LuckyPawName	Chân May Mắn của Bá tước Clawcula
+Game/Characters/Vampire/Name	Bá tước Clawcula
+Game/Characters/Vampire/PerkDescription	Không thể nhận Giáp chặn sát thương, hồi Máu bằng {[Percentage]}% tổng sát thương gây lên kẻ địch.
+Game/Characters/Vodoo/Description	Không ai thực sự biết Dolly đến từ đâu, một ngày nọ họ bỗng nhiên xuất hiện trong hầm ngục. Phần lớn đều cho rằng Dolly là một chiếc gối cắm kim bị bỏ đi.
+Game/Characters/Vodoo/LuckyPawDescription	Mỗi khi bạn tự gây sát thương lên bản thân, bạn gây lượng sát thương tương đương lên kẻ địch gần nhất.
+Game/Characters/Vodoo/LuckyPawName	Chân May Mắn của Dolly
+Game/Characters/Vodoo/Name	Dolly
+Game/Characters/Vodoo/PerkDescription	Mỗi khi bạn tự gây sát thương lên bản thân, bạn gây lượng sát thương tương đương lên kẻ địch gần nhất. {[st:Health]} tăng {[HealthIncrease]} và {[st:Block]} giảm {[BlockReduction]}%.
+Game/Characters/Vodoo/UnlockDescription	Tự gây {[Value]} sát thương lên bản thân trong một lượt để mở khóa Dolly.
+Game/Characters/Worker/Description	Bernie luôn dốc hết sức trong công việc và đã tích góp được một khoản kha khá cho tuổi già. Sau vô số đêm thức trắng ở văn phòng, đôi giày của anh vẫn bóng loáng, nhưng đôi mắt đã tắt dần ánh sáng.
+Game/Characters/Worker/LuckyPawDescription	Bạn nhận thêm {[Percentage]}% {[cr:Coins]}.
+Game/Characters/Worker/LuckyPawName	Chân May Mắn của Bernie
+Game/Characters/Worker/Name	Bernie
+Game/Characters/Worker/PerkDescription	Có giới hạn thời gian ngắn để dùng càng gắp. Nhận thêm {[Percentage]}% {[cr:Coins]}.
+Game/Characters/Worker/UnlockDescription	Tích lũy hơn {[Value]} {[cr:Coins]} trong một lượt chơi để mở khóa Bernie.
+Game/Currencies/CoinDescription	Xu có thể dùng để trả phí dịch vụ hoặc thử vận may kiếm vật phẩm hiếm.
+Game/Currencies/CoinName	Xu
+Game/Enemies/Beeatrice	Nữ hoàng Beeatrice
+Game/Enemies/BigKnight	Chỉ huy Hiệp sĩ Dòng Defendalot
+Game/Enemies/Bomb	Robo-Bomb
+Game/Enemies/Bootshroom	Nấm Ủng
+Game/Enemies/Bullhog	Lợn Bò
+Game/Enemies/Burple	Burple
+Game/Enemies/Bushling	Quái Bụi
+Game/Enemies/CleverMoth	Mothilda
+Game/Enemies/Clown	Avoidini
+Game/Enemies/DynamicDuo	Bộ Đôi Năng Động
+Game/Enemies/Squidula	Lãnh chúa Squidula
+Game/Enemies/Fighter	Punchy
+Game/Enemies/Fish	Barrakiddo
+Game/Enemies/Fleye	Fleye
+Game/Enemies/Frog	Groaker
+Game/Enemies/Goobert	Goobert, Vua Slime
+Game/Enemies/Gunrat	Chuột Súng
+Game/Enemies/Hamster	Fluffster
+Game/Enemies/Healer	Wizzclops
+Game/Enemies/IceSlime	Slime Băng
+Game/Enemies/Inky	Inky
+Game/Enemies/Knight	Hiệp sĩ Defendalot
+Game/Enemies/LavaSlime	Slime Dung Nham
+Game/Enemies/MelimonBoss	Melimon
+Game/Enemies/MirrorClown	Sproing
+Game/Enemies/Monohive	Tổ Ong Độc Nhãn
+Game/Enemies/PlantSlime	Slime Thực Vật
+Game/Enemies/PoisonSlime	Slimy
+Game/Enemies/Rogue	Stabigator
+Game/Enemies/Sapling	Cỏ Gai
+Game/Enemies/SaplingBoss	Prickwood
+Game/Enemies/Spookolotl	Spookolotl
+Game/Enemies/StrongMoth	Mothjamin
+Game/Enemies/Walwrath	Walwrath Hải Mã Cuồng
+Game/Enemies/WaterMoth	Mothaniel
+Game/EnemyIntents/AddItems	Kẻ địch này định thả thêm vật phẩm vào máy.
+Game/EnemyIntents/Attack	Kẻ địch này định tấn công bạn.
+Game/EnemyIntents/Block	Kẻ địch này định tăng {[st:Block]} của nó.
+Game/EnemyIntents/Buff	Kẻ địch này định tăng sức mạnh cho bản thân hoặc đồng minh.
+Game/EnemyIntents/Debuff	Kẻ địch này định gây hiệu ứng bất lợi lên bạn.
+Game/EnemyIntents/Heal	Kẻ địch này định hồi Máu cho bản thân hoặc đồng minh.
+Game/EnemyIntents/ModifyItems	Kẻ địch này định biến đổi vật phẩm trong máy.
+Game/EnemyIntents/Summon	Kẻ địch này định triệu hồi tay sai.
+Game/ItemEffects/Enlarged/Description	Vật phẩm to hơn {[Percentage]}%
+Game/ItemEffects/Enlarged/Name	Phóng to
+Game/ItemEffects/Haunted/Description	Vật phẩm này bị ám và tự di chuyển ngẫu nhiên.
+Game/ItemEffects/Haunted/Name	Bị ám
+Game/ItemEffects/Magnet/Description	Cộng thêm {[Number]} sát thương cho mọi đòn tấn công
+Game/ItemEffects/Magnet/Name	Nhiễm từ
+Game/ItemEffects/Oiled/Description	Tăng {[BlockAmount]} {[st:Block]}.
+Game/ItemEffects/Oiled/Name	Phủ dầu
+Game/ItemEffects/Sharpened/Description	Tăng {[DamageAmount]} sát thương.
+Game/ItemEffects/Sharpened/Name	Mài sắc
+Game/ItemEffects/Shrunken/Description	Vật phẩm nhỏ hơn {[Percentage]}%
+Game/ItemEffects/Shrunken/Name	Thu nhỏ
+Game/ItemMaterials/Cloth/Name	Vải
+Game/ItemMaterials/Glass/Name	Thủy tinh
+Game/ItemMaterials/Metal/Name	Kim loại
+Game/ItemMaterials/Plastic/Name	Nhựa
+Game/ItemMaterials/Wood/Name	Gỗ
+Game/ItemProperties/Ethereal/Description	Vật phẩm này chỉ có thể gắp một lần mỗi trận.
+Game/ItemProperties/Ethereal/Name	Hư ảo
+Game/ItemProperties/Stackable/Description	Phúc lợi này có thể cộng dồn.
+Game/ItemProperties/Stackable/Name	Cộng dồn
+Game/ItemProperties/Upgradeable/Description	Vật phẩm này có thể nâng cấp.
+Game/ItemProperties/Upgradeable/Name	Có thể nâng cấp
+Game/Items/Claws/HarpoonClaw/Description	Vật phẩm gắp được bằng lao móc sẽ kích hoạt hai lần.
+Game/Items/Claws/HarpoonClaw/Name	Lao móc
+Game/Items/Claws/MagnetClaw/Description	Hút các vật phẩm {[mt:Metal]}.
+Game/Items/Claws/MagnetClaw/Name	Càng Nam Châm
+Game/Items/Claws/TentacleClaw/Description	Các xúc tu dính sẽ xòe ra khi ngập trong chất lỏng.
+Game/Items/Claws/TentacleClaw/Name	Càng Xúc Tu
+Game/Items/Combat/Antidote/Description	Loại bỏ toàn bộ cộng dồn {[se:Poison]} khỏi bạn.
+Game/Items/Combat/Antidote/Name	Thuốc Giải Độc
+Game/Items/Combat/Battery/Description	Nếu ngập trong chất lỏng, giật điện toàn bộ vật phẩm {[mt:Metal]} trong phạm vi nhỏ, khiến chúng gây {[Percentage]}% sát thương lên mọi kẻ địch.
+Game/Items/Combat/Battery/Name	Pin
+Game/Items/Combat/Battery/UpgradeDescription	Nếu ngập trong chất lỏng, giật điện toàn bộ vật phẩm {[mt:Metal]} trong phạm vi lớn, khiến chúng gây {[Percentage]}% sát thương lên mọi kẻ địch.
+Game/Items/Combat/BattleAxe/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương và xóa sạch {[st:Block]} của nó.
+Game/Items/Combat/BattleAxe/Name	Rìu Chiến
+Game/Items/Combat/BigShield/Description	Tăng {[BlockAmount]} {[st:Block]} khi gắp được. Nhân đôi lượng {[st:Block]} nếu gắp riêng một mình.
+Game/Items/Combat/BigShield/Name	Khiên Lớn
+Game/Items/Combat/BodyArmor/Description	Nhận {[BlockAmount]} {[st:Block]} vào đầu mỗi lượt.
+Game/Items/Combat/BodyArmor/Name	Giáp Thân
+Game/Items/Combat/BrassKnuckle/Description	Tấn công kẻ địch đầu tiên gây {[DamageAmount]} sát thương và cho bạn {[DodgeAmount]} {[se:Dodge]}.
+Game/Items/Combat/BrassKnuckle/Name	Nắm Đấm Đồng
+Game/Items/Combat/Cactus/Description	Gây {[DamageAmount]} sát thương lên bản thân. Tăng {[BlockAmount]} {[st:Block]}.
+Game/Items/Combat/Cactus/Name	Xương Rồng
+Game/Items/Combat/Catbox/Description	{[pt:CreamPuff]} chiến đấu bên cạnh bạn trong {[TurnCount]} lượt.
+Game/Items/Combat/Catbox/Name	Lồng Mèo của Felina
+Game/Items/Combat/Creditcard/Description	Tấn công kẻ địch đầu tiên gây {[DamageAmount]} sát thương, tiêu {[Price]} {[cr:Coins]} và tăng vĩnh viễn sát thương của nó thêm {[DamageIncrease]}.
+Game/Items/Combat/Creditcard/Name	Thẻ Tín Dụng
+Game/Items/Combat/Dagger/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương.
+Game/Items/Combat/Dagger/Name	Dao Găm
+Game/Items/Combat/DarkSword/Description	Gây {[DamageAmount]} sát thương lên kẻ địch gần nhất, mất {[HealthAmount]} {[st:Health]} cho mỗi Vật phẩm gắp được trong cùng lượt.
+Game/Items/Combat/DarkSword/Name	Hắc Kiếm
+Game/Items/Combat/DoubleBladedSword/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương nhưng mất {[HealthAmount]} {[st:Health]}.
+Game/Items/Combat/DoubleBladedSword/Name	Kiếm Hai Lưỡi
+Game/Items/Combat/EnergyDrink/Description	Chuyển hóa toàn bộ {[st:Block]} thành {[st:Strength]} theo tỷ lệ {[Rate]}.
+Game/Items/Combat/EnergyDrink/Name	Nước Tăng Lực
+Game/Items/Combat/FortuneCookie/Description	Nhận một hiệu ứng có lợi ngẫu nhiên. Có {[Percentage]}% cơ hội bị nhiễm {[se:Poison]}.
+Game/Items/Combat/FortuneCookie/Name	Bánh May Mắn
+Game/Items/Combat/FortuneCookie/UpgradeDescription	Nhận {[BuffCount]} hiệu ứng có lợi ngẫu nhiên. Có {[Percentage]}% cơ hội bị nhiễm {[se:Poison]}.
+Game/Items/Combat/Gauntlet/Description	Nhận {[BlockAmount]} {[st:Block]} mỗi khi bạn dùng một vật phẩm.
+Game/Items/Combat/Gauntlet/Name	Găng Tay Sắt
+Game/Items/Combat/GoldDagger/Description	Tấn công kẻ địch gần nhất, gây {[BaseDamage]} sát thương cộng thêm {[DamageAmount]} sát thương cho mỗi {[CoinAmount]} {[cr:Coins]} bạn đang có.
+Game/Items/Combat/GoldDagger/Name	Dao Găm Vàng
+Game/Items/Combat/GreatSword/Description	Tấn công mọi kẻ địch gây {[DamageAmount]} sát thương.
+Game/Items/Combat/GreatSword/Name	Đại Kiếm
+Game/Items/Combat/HandMirror/Description	Phản lại một đòn tấn công hoặc hiệu ứng bất lợi về phía kẻ tấn công ở lượt kế tiếp.
+Game/Items/Combat/HandMirror/Name	Gương Cầm Tay
+Game/Items/Combat/HandofMidas/Description	Chuyển hóa toàn bộ {[it:Fluff]} trong phạm vi nhỏ thành {[it:Coin Fluff]}.
+Game/Items/Combat/HandofMidas/Name	Bàn Tay Midas
+Game/Items/Combat/HandofMidas/UpgradeDescription	Chuyển hóa toàn bộ {[it:Fluff]} trong phạm vi lớn thành {[it:Coin Fluff]}.
+Game/Items/Combat/HealingFlask/Description	Hồi {[HealthAmount]} {[st:Health]} khi gắp được.
+Game/Items/Combat/HealingFlask/Name	Bình Hồi Máu
+Game/Items/Combat/HeatGun/Description	Tấn công kẻ địch cuối cùng gây {[DamageAmount]} sát thương và thu nhỏ {[ItemAmount]} vật phẩm.
+Game/Items/Combat/HeatGun/Name	Súng Khò Nhiệt
+Game/Items/Combat/Helmet/Description	Nhân đôi {[st:Block]} của bạn.
+Game/Items/Combat/Helmet/DescriptionUpgrade	Nhân ba {[st:Block]} của bạn.
+Game/Items/Combat/Helmet/Name	Mũ Giáp
+Game/Items/Combat/HolyShield/Description	Giảm sát thương nhận vào còn {[Amount]} trong một lượt nhưng xóa sạch {[st:Block]} của bạn.
+Game/Items/Combat/HolyShield/Name	Khiên Thánh
+Game/Items/Combat/HoneyBall/Description	Mọi vật phẩm chạm vào sẽ dính chặt vào nó. Vật phẩm sẽ tách ra khi ngập trong chất lỏng.
+Game/Items/Combat/HoneyBall/Name	Bóng Mật Ong
+Game/Items/Combat/Laserpointer/Description	Khiến đồng minh của bạn tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương.
+Game/Items/Combat/Laserpointer/Name	Bút Laser
+Game/Items/Combat/Laserpointer/UpgradeDescription	Khiến đồng minh của bạn tấn công kẻ địch gần nhất hai lần gây {[DamageAmount]} sát thương.
+Game/Items/Combat/LavaBathbomb/Description	Biến {[lq:Water]} thành {[lq:Lava]}.
+Game/Items/Combat/LavaBathbomb/Name	Bom Tắm Dung Nham
+Game/Items/Combat/LuckyStick/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. {[ip:LuckyAbility]}: Có {[LuckyChance]}% cơ hội gây {[LuckyDamageAmount]} sát thương.
+Game/Items/Combat/LuckyStick/Name	Gậy May Mắn
+Game/Items/Combat/MagicWand/Description	Tấn công kẻ địch cuối cùng gây {[DamageAmount]} sát thương và hồi {[HealthAmount]} {[st:Health]} cho bạn.
+Game/Items/Combat/MagicWand/Name	Đũa Phép
+Game/Items/Combat/Magnet/Description	Hút tất cả vật phẩm {[mt:Metal]} trong phạm vi nhỏ.
+Game/Items/Combat/Magnet/Name	Nam Châm
+Game/Items/Combat/Magnet/UpgradeDescription	Hút tất cả vật phẩm {[mt:Metal]} trong phạm vi lớn.
+Game/Items/Combat/Melibomb/Description	Phát nổ và gây {[ExplosionDamage]} sát thương lên bạn nếu không được lấy ra khỏi máy. Gây {[DamageAmount]} sát thương lên kẻ địch gần nhất khi gắp được.
+Game/Items/Combat/Melibomb/Name	Bom Meli
+Game/Items/Combat/MetalShield/Description	Tăng {[BlockAmount]} {[st:Block]}.
+Game/Items/Combat/MetalShield/Name	Khiên Kim Loại
+Game/Items/Combat/MorningStar/Description	Tấn công kẻ địch gần nhất, gây sát thương bằng {[DamagePercentage]}% {[st:Block]} của bạn, và mất {[LossPercentage]}% {[st:Block]}.
+Game/Items/Combat/MorningStar/Name	Chùy Gai
+Game/Items/Combat/OpenTreasureChest/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương.
+Game/Items/Combat/OpenTreasureChest/Name	Rương Báu Mở
+Game/Items/Combat/Paperclip/Description	Tấn công kẻ địch đầu tiên gây {[DamageAmount]} sát thương, sát thương được nhân với {[st:Strength]} của bạn.
+Game/Items/Combat/Paperclip/Name	Kẹp Giấy
+Game/Items/Combat/Pearl/Description	Không có tác dụng
+Game/Items/Combat/Pearl/Name	Ngọc Trai
+Game/Items/Combat/Pearl/UpgradeDescription	Nhân đôi số cộng dồn của mọi hiệu ứng có lợi bạn đang có.
+Game/Items/Combat/PiggyBank/Description	Thưởng {[MinCoins]}-{[MaxCoins]} {[cr:Coins]} khi gắp được.
+Game/Items/Combat/PiggyBank/Name	Heo Đất
+Game/Items/Combat/Piranha/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Bơi quanh khi ngập nước và ăn {[it:Fluff]}. Tăng {[DamageIncrease]} sát thương cho mỗi {[it:Fluff]} ăn được. Đặt lại sau mỗi trận.
+Game/Items/Combat/Piranha/Name	Cá Piranha Đồ Chơi
+Game/Items/Combat/PlasticKnife/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Giảm {[Amount]} sát thương mỗi lần sử dụng. Đặt lại sau mỗi trận.
+Game/Items/Combat/PlasticKnife/Name	Dao Nhựa
+Game/Items/Combat/PlasticShield/Description	Tăng {[BlockAmount]} {[st:Block]}. Giảm {[Amount]} Giáp mỗi lần sử dụng. Đặt lại sau mỗi trận.
+Game/Items/Combat/PlasticShield/Name	Khiên Nhựa
+Game/Items/Combat/PoisonBathbomb/Description	Biến {[lq:Water]} thành {[lq:Poison Water]}.
+Game/Items/Combat/PoisonBathbomb/Name	Bom Tắm Độc
+Game/Items/Combat/PoisonDagger/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương và gây {[PoisonAmount]} {[se:Poison]}.
+Game/Items/Combat/PoisonDagger/Name	Dao Găm Độc
+Game/Items/Combat/PoisonFlask/Description	Nhân đôi {[se:Poison]} của kẻ địch gần nhất.
+Game/Items/Combat/PoisonFlask/DescriptionUpgrade	Nhân ba {[se:Poison]} của kẻ địch gần nhất.
+Game/Items/Combat/PoisonFlask/Name	Bình Độc
+Game/Items/Combat/PoisonGrenade/Description	Áp dụng {[PoisonAmount]} {[se:Poison]} lên tất cả kẻ địch.
+Game/Items/Combat/PoisonGrenade/Name	Lựu Đạn Độc
+Game/Items/Combat/PoisonSpore/Description	Bạn nhận {[PoisonAmount]} {[se:Poison]} khi nhặt vật phẩm này.
+Game/Items/Combat/PoisonSpore/Name	Bào Tử Độc
+Game/Items/Combat/RecyclingBin/Description	Thu gom mọi vật phẩm {[mt:Plastic]} trong bán kính nhỏ và tăng sát thương thêm {[DamageIncrease]} cho mỗi vật phẩm thu được. Gây {[TotalDamage]} sát thương lên kẻ địch gần nhất khi nhặt.
+Game/Items/Combat/RecyclingBin/Name	Thùng Rác Tái Chế
+Game/Items/Combat/RecyclingBin/UpgradeDescription	Thu gom mọi vật phẩm {[mt:Plastic]} trong bán kính lớn và tăng sát thương thêm {[DamageIncrease]} cho mỗi vật phẩm thu được. Gây {[TotalDamage]} sát thương lên kẻ địch gần nhất khi nhặt.
+Game/Items/Combat/RingOfStrength/Description	Tăng {[st:Strength]} của bạn thêm {[Amount]}.
+Game/Items/Combat/RingOfStrength/Name	Nhẫn Sức Mạnh
+Game/Items/Combat/Shuriken/Description	Áp dụng {[PoisonAmount]} {[se:Poison]} lên kẻ địch cuối cùng.
+Game/Items/Combat/Shuriken/Name	Phi Tiêu Shuriken
+Game/Items/Combat/Sickle/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Có {[CritChance]}% tỉ lệ gây {[st:Crit]}.
+Game/Items/Combat/Sickle/Name	Liềm
+Game/Items/Combat/SmallShield/Description	Tăng {[st:Block]} thêm {[BlockAmount]}
+Game/Items/Combat/SmallShield/Name	Khiên Nhỏ
+Game/Items/Combat/SmallSword/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Gây gấp đôi sát thương khi gắp một mình.
+Game/Items/Combat/SmallSword/Name	Kiếm Nhỏ
+Game/Items/Combat/Spike/Description	Bạn chịu {[DamageAmount]} sát thương khi nhặt vật phẩm này.
+Game/Items/Combat/Spike/Name	Gai
+Game/Items/Combat/SpikeyShield/Description	Tăng {[st:Block]} của bạn thêm {[BlockAmount]} và cho bạn {[BuffAmount]} {[se:Spikes]}.
+Game/Items/Combat/SpikeyShield/Name	Khiên Gai
+Game/Items/Combat/Sponge/Description	Tấn công kẻ địch gần nhất gây {[Damage]} sát thương. Tăng sát thương thêm {[DamageIncrease]} mỗi khi máy được đổ đầy chất lỏng.
+Game/Items/Combat/Sponge/Name	Bọt Biển
+Game/Items/Combat/StrengthAmulet/Description	Tăng {[st:Strength]} của bạn thêm {[StrengthAmount]}.
+Game/Items/Combat/StrengthAmulet/Name	Bùa Sức Mạnh
+Game/Items/Combat/StrengthPotion/Description	Nhân đôi {[st:Strength]} của bạn.
+Game/Items/Combat/StrengthPotion/Name	Thuốc Sức Mạnh
+Game/Items/Combat/StrengthPotion/UpgradeDescription	Nhân ba {[st:Strength]} của bạn.
+Game/Items/Combat/Stressball/Description	Tăng {[st:Strength]} thêm {[StrengthIncrease]} nhưng thêm {[ItemCount]} {[it:Stressball Spikes]} vào máy.
+Game/Items/Combat/Stressball/Name	Bóng Xả Stress Gai
+Game/Items/Combat/StressballSpikes/Description	Tấn công kẻ địch gần nhất gây {[AttackDamage]} sát thương. Bạn chịu {[DamageAmount]} sát thương khi nhặt vật phẩm này.
+Game/Items/Combat/StressballSpikes/Name	Gai Bóng Xả Stress
+Game/Items/Combat/Syringe/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Tăng sát thương thêm {[Amount]} sau mỗi lần sử dụng. Đặt lại sau mỗi trận đấu.
+Game/Items/Combat/Syringe/Name	Ống Tiêm
+Game/Items/Combat/Thermometer/Description	Tấn công kẻ địch gần nhất, gây {[DamageAmount]} sát thương cho mỗi {[st:Health]} bạn đã mất.
+Game/Items/Combat/Thermometer/Name	Nhiệt Kế
+Game/Items/Combat/TickingBomb/Description	Cho bạn hiệu ứng {[se:Bomb]}.\\nPhát nổ sau {[TurnCount]} lượt và gây {[DamageAmount]} sát thương lên tất cả kẻ địch.
+Game/Items/Combat/TickingBomb/Name	Bom Hẹn Giờ
+Game/Items/Combat/TowerShield/Description	Tăng {[st:Block]} thêm {[BlockAmount]}.
+Game/Items/Combat/TowerShield/Name	Khiên Tháp
+Game/Items/Combat/TreasureChest/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Mở ra khi bị ngập nước vào cuối lượt của bạn và thêm {[ItemCount]} vật phẩm ngẫu nhiên vào máy gắp.
+Game/Items/Combat/TreasureChest/Name	Rương Kho Báu
+Game/Items/Combat/VitaminPill/Description	Chuyển toàn bộ {[st:Strength]} thành {[st:Block]} theo tỉ lệ chuyển đổi {[Rate]}.
+Game/Items/Combat/VitaminPill/Name	Viên Vitamin
+Game/Items/Combat/Warhammer/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương\\nTăng {[st:Block]} của bạn thêm {[BlockAmount]}.
+Game/Items/Combat/Warhammer/Name	Búa Chiến
+Game/Items/Combat/WaterBottle/Description	Đổ đầy {[lq:Water]} vào máy. Nếu máy đã có chất lỏng bên trong, nó sẽ làm đầy lại chất lỏng hiện tại.
+Game/Items/Combat/WaterBottle/Name	Chai Nước
+Game/Items/Combat/Waterpistol/Description	Tự nạp chất lỏng nếu bị ngập vào cuối lượt của bạn, mang lại hiệu ứng khác nhau tùy theo loại chất lỏng.
+Game/Items/Combat/Waterpistol/Name	Súng Nước
+Game/Items/Combat/Waterpistol_Ink/Description	Tấn công tất cả kẻ địch gây {[Damage]} sát thương và áp dụng {[DebuffAmount]} {[se:Inked]}.
+Game/Items/Combat/Waterpistol_Ink/Name	Súng Nước (Mực)
+Game/Items/Combat/Waterpistol_Lava/Description	Tấn công tất cả kẻ địch gây {[Damage]} sát thương và áp dụng {[DebuffAmount]} {[se:Fire]}.
+Game/Items/Combat/Waterpistol_Lava/Name	Súng Nước (Dung nham)
+Game/Items/Combat/Waterpistol_Poison/Description	Tấn công tất cả kẻ địch gây {[Damage]} sát thương và áp dụng {[PoisonAmount]} {[se:Poison]}.
+Game/Items/Combat/Waterpistol_Poison/Name	Súng Nước (Độc)
+Game/Items/Combat/Waterpistol_Water/Description	Tấn công tất cả kẻ địch gây {[Damage]} sát thương và áp dụng {[DebuffAmount]} {[se:Soaked]}.
+Game/Items/Combat/Waterpistol_Water/Name	Súng Nước (Nước)
+Game/Items/Combat/Whetstone/Description	Tăng sát thương của vật phẩm {[mt:Metal]} trong bán kính nhỏ thêm {[DamageAmount]}.
+Game/Items/Combat/Whetstone/Name	Đá Mài
+Game/Items/Combat/Whetstone/UpgradeDescription	Tăng sát thương của vật phẩm {[mt:Metal]} trong bán kính lớn thêm {[DamageAmount]}.
+Game/Items/Combat/WoodOil/Description	Tăng {[st:Block]} của vật phẩm {[mt:Wood]} trong bán kính nhỏ thêm {[BlockAmount]}.
+Game/Items/Combat/WoodOil/Name	Dầu Bảo Quản Gỗ
+Game/Items/Combat/WoodOil/UpgradeDescription	Tăng {[st:Block]} của vật phẩm {[mt:Wood]} trong bán kính lớn thêm {[BlockAmount]}.
+Game/Items/Combat/WoodenBracelet/Description	Tăng {[st:Strength]} thêm {[StrengthAmount]} và {[st:Block]} thêm {[BlockAmount]}.
+Game/Items/Combat/WoodenBracelet/Name	Vòng Tay Gỗ
+Game/Items/Fluff/BurningFluff/Description	Gây {[DamageAmount]} sát thương và áp dụng {[BurningAmount]} {[se:Fire]} lên kẻ địch gần nhất.
+Game/Items/Fluff/BurningFluff/Name	Bông Gòn Cháy
+Game/Items/Fluff/CoinFluff/Description	Thưởng {[CoinAmount]} {[cr:Coins]} khi nhặt.
+Game/Items/Fluff/CoinFluff/Name	Đồng Xu Vàng
+Game/Items/Fluff/InkFluff/Description	Áp dụng {[DebuffAmount]} {[se:Inked]} lên kẻ địch gần nhất.
+Game/Items/Fluff/InkFluff/Name	Bông Gòn Mực
+Game/Items/Fluff/NormalFluff/Description	Bông gòn dùng để đệm quanh các vật phẩm của bạn.
+Game/Items/Fluff/NormalFluff/Name	Bông Gòn
+Game/Items/Fluff/PoisonFluff/Description	Áp dụng {[PoisonAmount]} {[se:Poison]} lên kẻ địch gần nhất.
+Game/Items/Fluff/PoisonFluff/Name	Bông Gòn Độc
+Game/Items/Mystery/ItemChest/Description	Thưởng cho bạn một vật phẩm ngẫu nhiên khi nhặt.
+Game/Items/Mystery/ItemChest/Name	Rương Bí Ẩn
+Game/Items/Mystery/MysteryPerk/Description	Thưởng cho bạn một phúc lợi ngẫu nhiên khi nhặt.
+Game/Items/Mystery/MysteryPerk/Name	Phúc Lợi Bí Ẩn
+Game/Items/Mystery/RareChest/Description	Thưởng cho bạn một vật phẩm hiếm khi nhặt.
+Game/Items/Mystery/RareChest/Name	Rương Bí Ẩn Hiếm
+Game/Items/NoLuckyPaw	Không có Chân May Mắn
+Game/Items/OnlyOnce	Chỉ một lần mỗi trận.
+Game/Items/Perks/AlchemistCoupon/Description	Bạn có thể biến đổi miễn phí một vật phẩm mỗi lần ghé thăm Nhà giả kim.
+Game/Items/Perks/AlchemistCoupon/Name	Phiếu Nhà Giả Kim
+Game/Items/Perks/Bargain/Description	Giảm giá tất cả dịch vụ đi {[Amount]}%.
+Game/Items/Perks/Bargain/Title	Mặc Cả
+Game/Items/Perks/Berserker/Description	Nhận {[StrengthAmount]} {[st:Strength]} mỗi khi bạn chịu sát thương.
+Game/Items/Perks/Berserker/Name	Cuồng Chiến
+Game/Items/Perks/BlacksmithCoupon/Description	Bạn có thể nâng cấp miễn phí một vật phẩm mỗi lần ghé thăm Thợ rèn.
+Game/Items/Perks/BlacksmithCoupon/Name	Phiếu Thợ Rèn
+Game/Items/Perks/Blockmaster/Description	Giữ lại tối đa {[BlockAmount]}% {[st:Block]} qua các lượt.
+Game/Items/Perks/Blockmaster/Name	Bậc Thầy Giáp
+Game/Items/Perks/BonusClaw/Description	Thêm một Càng gắp bổ sung
+Game/Items/Perks/BonusClaw/Name	Càng Gắp Bổ Sung
+Game/Items/Perks/Bulwark/Description	Bắt đầu mỗi trận đấu với {[BlockAmount]} {[st:Block]}.
+Game/Items/Perks/Bulwark/Name	Thành Lũy
+Game/Items/Perks/Catnip/Description	Tăng sát thương do thú cưng gây ra thêm {[Increase]}%.
+Game/Items/Perks/Catnip/Name	Cỏ Mèo
+Game/Items/Perks/Catsuit/Description	Giữ lại tối đa {[Amount]} {[se:Dodge]} qua các lượt.
+Game/Items/Perks/Catsuit/Name	Đồ Mèo
+Game/Items/Perks/ContagiousVenom/Description	Nếu bạn hạ gục kẻ địch bị nhiễm độc, áp dụng số cộng dồn {[se:Poison]} của nó lên tất cả kẻ địch còn lại.
+Game/Items/Perks/ContagiousVenom/Name	Nọc Độc Lây Lan
+Game/Items/Perks/CriticalHealing/Description	Hồi {[HealAmount]} {[st:Health]} nếu bạn hạ gục kẻ địch bằng {[st:Crit]}.
+Game/Items/Perks/CriticalHealing/Name	Hồi Máu Chí Mạng
+Game/Items/Perks/Deflation/Description	{[ItemCount]} vật phẩm ngẫu nhiên bị thu nhỏ lại vào cuối lượt của bạn.
+Game/Items/Perks/Deflation/Name	Giảm Phát
+Game/Items/Perks/Dodgy/Description	Mỗi khi bạn né tránh một đòn tấn công, gây {[DamageAmount]} sát thương lên kẻ tấn công.
+Game/Items/Perks/Dodgy/Name	Lanh Lẹ
+Game/Items/Perks/Fluffy/Description	Tăng số lượng {[it:Fluff]} trong máy thêm {[Amount]}.
+Game/Items/Perks/Fluffy/Name	Bồng Bềnh
+Game/Items/Perks/Giantism/Description	Tăng {[st:Health]} tối đa của bạn thêm {[Amount]}.
+Game/Items/Perks/Giantism/Name	Khổng Lồ Hóa
+Game/Items/Perks/GoldenArmor/Description	Tăng {[st:Health]} tối đa thêm {[IncreaseAmount]} cho mỗi {[CoinAmount]} {[cr:Coins]} bạn sở hữu, tối đa {[MaximumAmount]}.
+Game/Items/Perks/GoldenArmor/Name	Giáp Vàng
+Game/Items/Perks/GoldenTentacle/Description	Phòng của Bà giờ đây ngập nước và bạn có thể dùng {[cl:TentacleClaw]} để nhặt vật phẩm.
+Game/Items/Perks/GoldenTentacle/Name	Xúc Tu Vàng
+Game/Items/Perks/Greedy/Description	Nhận thêm một càng gắp để thu thập vật phẩm trong phòng của Bà.
+Game/Items/Perks/Greedy/Name	Tham Lam
+Game/Items/Perks/HardHits/Description	Tăng tỉ lệ {[st:Crit]} thêm {[Amount]}%.
+Game/Items/Perks/HardHits/Name	Đánh Mạnh
+Game/Items/Perks/HealingPotion/Description	Hồi {[Percentage]}% {[st:Health]} của bạn.
+Game/Items/Perks/HealingPotion/Name	Thuốc Hồi Máu
+Game/Items/Perks/Hedgehog/Description	Nhận {[SpikeAmount]} {[se:Spikes]} mỗi khi bạn chịu sát thương.
+Game/Items/Perks/Hedgehog/Name	Nhím Gai
+Game/Items/Perks/Hoarder/Description	Tăng số vật phẩm tối đa có thể thả vào máy thêm {[Amount]}.
+Game/Items/Perks/Hoarder/Name	Tích Trữ
+Game/Items/Perks/JunkJet/Description	Gây {[DamageAmount]} sát thương lên một kẻ địch ngẫu nhiên mỗi khi có vật phẩm được thêm vào máy sau lượt đầu tiên.
+Game/Items/Perks/JunkJet/Name	Súng Phóng Rác
+Game/Items/Perks/Lucky/Description	Nhận thêm một lựa chọn phúc lợi từ Máy Phúc Lợi.
+Game/Items/Perks/Lucky/Name	May Mắn
+Game/Items/Perks/MagicMirror/Description	Vật phẩm đầu tiên mỗi lượt được sử dụng hai lần.
+Game/Items/Perks/MagicMirror/Name	Gương Thần
+Game/Items/Perks/Magnetism/Description	Tăng tầm hút của nam châm thêm {[Percentage]}%.
+Game/Items/Perks/Magnetism/Name	Từ Tính
+Game/Items/Perks/MasterClaw/Description	Bạn chỉ có một càng gắp, nhưng mỗi vật phẩm nhặt được sẽ dùng {[Amount]} lần.
+Game/Items/Perks/MasterClaw/Name	Càng Gắp Bậc Thầy
+Game/Items/Perks/Minimalist/Description	Nhận {[StrengthAmount]} {[st:Strength]} nếu không còn vật phẩm nào trong máy vào cuối lượt của bạn.
+Game/Items/Perks/Minimalist/Name	Tối Giản
+Game/Items/Perks/NaturalStrenght/Description	Bắt đầu mỗi trận đấu với {[Amount]} {[st:Strength]}.
+Game/Items/Perks/NaturalStrenght/Name	Sức Mạnh Tự Nhiên
+Game/Items/Perks/Picky/Description	Nếu bạn chỉ gắp đúng một vật phẩm trong một lượt, nó sẽ được dùng hai lần.
+Game/Items/Perks/Picky/Name	Kén Chọn
+Game/Items/Perks/PinCushion/Description	Mỗi khi bạn chịu bất kỳ sát thương nào, 1 vật phẩm hoàn toàn ngẫu nhiên sẽ được thêm vào máy.
+Game/Items/Perks/PinCushion/Name	Gối Ghim
+Game/Items/Perks/PoisonWeapons/Description	Mỗi đòn tấn công áp dụng {[Amount]} {[se:Poison]}.
+Game/Items/Perks/PoisonWeapons/Name	Vũ Khí Độc
+Game/Items/Perks/RerollCoupon/Description	Nhận một lượt đổi lại miễn phí khi chọn phần thưởng.
+Game/Items/Perks/RerollCoupon/Name	Phiếu Đổi Lại
+Game/Items/Perks/Resilient/Description	Hồi {[HealthAmount]} {[st:Health]} sau mỗi trận đấu.
+Game/Items/Perks/Resilient/Name	Bền Bỉ
+Game/Items/Perks/SavingsAccount/Description	Nhận {[Percentage]}% số {[cr:Coins]} của bạn vào cuối trận đấu, tối đa {[Limit]} {[cr:Coins]}.
+Game/Items/Perks/SavingsAccount/Name	Sổ Tiết Kiệm
+Game/Items/Perks/ShredderCoupon/Description	Bạn có thể hủy miễn phí một vật phẩm mỗi lần ghé thăm phòng hủy đồ.
+Game/Items/Perks/ShredderCoupon/Name	Phiếu Hủy Đồ
+Game/Items/Perks/Spikes/Description	Bắt đầu mỗi trận đấu với {[BuffAmount]} {[se:Spikes]}.
+Game/Items/Perks/Spikes/Name	Gai
+Game/Items/Perks/Swamp/Description	Luôn có {[Percentage]}% {[lq:Water]} bên trong máy.
+Game/Items/Perks/Swamp/Name	Đầm Lầy
+Game/Items/Perks/Thief/Description	Nhận {[CoinAmount]} {[cr:Coins]} mỗi khi bạn tấn công kẻ địch.
+Game/Items/Perks/Thief/Name	Kẻ Trộm
+Game/Items/Perks/Vaccine/Description	Loại bỏ {[Percentage]}% {[se:Poison]} của bạn vào cuối mỗi lượt.
+Game/Items/Perks/Vaccine/Name	Vắc-xin
+Game/Items/Perks/VampireFangs/Description	Bạn hồi {[Amount]} {[st:Health]} khi gây sát thương.
+Game/Items/Perks/VampireFangs/Name	Nanh Ma Cà Rồng
+Game/Items/Perks/Weaklings/Description	Giảm {[st:Health]} của tất cả kẻ địch đi {[Percentage]}%
+Game/Items/Perks/Weaklings/Name	Kẻ Yếu Đuối
+Game/Liquids/Ink/Description	Biến {[it:Fluff]} thành {[it:Ink Fluff]}.
+Game/Liquids/Ink/Name	Mực
+Game/Liquids/Lava/Description	Biến {[it:Fluff]} thành {[it:Burning Fluff]}.
+Game/Liquids/Lava/Name	Dung Nham
+Game/Liquids/Poison/Description	Biến {[it:Fluff]} thành {[it:Poison Fluff]}.
+Game/Liquids/Poison/Name	Nước Độc
+Game/Liquids/Water/Description	Nước thường, làm vật phẩm nổi hoặc chìm tùy theo chất liệu của chúng.
+Game/Liquids/Water/Name	Nước
+Game/Map/FloorNumber	Tầng {[Floornumber]}
+Game/Map/Rooms/Alchemist/Description	Dùng {[cr:Coins]} để biến đổi vật phẩm và thay đổi chất liệu của chúng.
+Game/Map/Rooms/Alchemist/Name	Nhà Giả Kim
+Game/Map/Rooms/BossRoom/Description	Đánh bại trùm này để tiến vào tầng tiếp theo!
+Game/Map/Rooms/BossRoom/Name	Đấu Trùm
+Game/Map/Rooms/FightRoom/Description	Chiến đấu với kẻ địch để nhận vật phẩm mới.
+Game/Map/Rooms/FightRoom/Name	Chiến Đấu
+Game/Map/Rooms/HardFightRoom/Description	Chiến đấu với kẻ địch để nhận vật phẩm mới.
+Game/Map/Rooms/HardFightRoom/Name	Trận Khó
+Game/Map/Rooms/MysteryRoom/Description	Bạn không biết điều gì đang chờ đợi mình ở đây.
+Game/Map/Rooms/MysteryRoom/Name	Phòng Bí Ẩn
+Game/Map/Rooms/PachinkoRoom/Description	Dùng {[cr:Coins]} của bạn để thử vận may lấy vật phẩm mới.
+Game/Map/Rooms/PachinkoRoom/Name	Phòng Cờ Bạc
+Game/Map/Rooms/PerkRewardRoom/Description	Nhận phúc lợi mới từ Máy Phúc Lợi.
+Game/Map/Rooms/PerkRewardRoom/Name	Máy Phúc Lợi
+Game/Map/Rooms/RecyclerRoom/Description	Dùng {[cr:Coins]} của bạn để hủy bỏ vật phẩm.
+Game/Map/Rooms/RecyclerRoom/Name	Phòng Hủy Đồ
+Game/Map/Rooms/RewardRoom/Description	Nghỉ ngơi một lát và hồi phục trong phòng của Bà.
+Game/Map/Rooms/RewardRoom/Name	Phòng của Bà
+Game/Map/Rooms/UpgradeRoom/Description	Dùng {[cr:Coins]} để nâng cấp vật phẩm của bạn.
+Game/Map/Rooms/UpgradeRoom/Name	Thợ Rèn
+Game/Map/Tiles/AbyssDescription	Hố quá lớn để nhảy qua...
+Game/Map/Tiles/CrackDescription	Sàn sẽ vỡ khi bạn bước qua vết nứt này và tạo thành một hố sâu, khiến bạn không thể đi qua lần nữa.
+Game/NPCs/Alchemist/Name	Đại Pháp Sư Augmentus
+Game/NPCs/Blacksmith/Name	Thợ Rèn Barb
+Game/NPCs/Granny/Name	Bà Lão
+Game/Pets/CreamPuff/Description	Đồng bộ {[st:Strength]} với chủ nhân. Phản đòn tất cả kẻ địch tấn công chủ nhân. Không thể bị kẻ địch chọn làm mục tiêu.
+Game/Pets/CreamPuff/Name	Bánh Su Kem
+Game/Pets/Dam/Description	Tiêu thụ vật phẩm {[mt:Wood]} để tăng {[st:Block]} của Đập Hải Ly bằng giá trị {[st:Strength]} của bạn. Bạn nhận {[StrengthIncrease]} {[st:Strength]} mỗi khi nó chịu sát thương. Tăng vĩnh viễn {[st:Health]} thêm {[HealthIncreaseEndOfCombat]} nếu sống sót sau trận đấu.
+Game/Pets/Dam/Name	Đập Hải Ly
+Game/Player/PlayerName	Hiệp Sĩ Bunalot
+Game/PlayerStats/CriticalHitChance	Tỉ lệ chí mạng:
+Game/PlayerStats/CurrencyIncrease	Tăng giá trị xu:
+Game/PlayerStats/Damage	Tăng sát thương:
+Game/PlayerStats/FluffCount	Số lượng bông gòn:
+Game/PlayerStats/ItemsPerTurn	Vật phẩm tối đa mỗi lượt:
+Game/PlayerStats/MagnetStrength	Lực hút nam châm:
+Game/PlayerStats/PerkChoiceCount	Phần thưởng Máy Phúc Lợi:
+Game/PlayerStats/PetDamage	Tăng sát thương thú cưng:
+Game/PlayerStats/PriceReduction	Giảm giá dịch vụ:
+Game/PlayerStats/RewardClawCount	Càng gắp ở phòng Bà:
+Game/Stats/Block/Description	Giảm sát thương từ các đòn tấn công đến
+Game/Stats/Block/Name	Giáp
+Game/Stats/Crit/Description	Đòn chí mạng gây {[Multiplier]}x sát thương.
+Game/Stats/Crit/Name	Chí mạng
+Game/Stats/Health/Description	Nếu máu về 0, bạn sẽ chết
+Game/Stats/Health/Name	Máu
+Game/Stats/Strength/Description	Tăng sát thương cho các đòn tấn công của bạn
+Game/Stats/Strength/Name	Sức mạnh
+Game/StatusEffects/BodyArmor/Description	Nhận {[BlockAmount]} {[st:Block]} vào đầu mỗi lượt.
+Game/StatusEffects/BodyArmor/Name	Áo Giáp
+Game/StatusEffects/Bomb/Description	Phát nổ vào đầu lượt của bạn và gây {[DamageAmount]} sát thương lên tất cả kẻ địch.
+Game/StatusEffects/Bomb/Name	Bom
+Game/StatusEffects/BombEnemy/Description	Phát nổ vào đầu lượt kẻ địch và gây {[DamageAmount]} sát thương lên người chơi.
+Game/StatusEffects/BombEnemy/Name	Bom
+Game/StatusEffects/Dodge/Description	Né tránh 1 đòn tấn công trong lượt tiếp theo.
+Game/StatusEffects/Dodge/Name	Né tránh
+Game/StatusEffects/Gauntlet/Description	Nhận {[BlockAmount]} {[st:Block]} mỗi khi bạn dùng một vật phẩm.
+Game/StatusEffects/Gauntlet/Name	Găng Tay Sắt
+Game/StatusEffects/HolyShield/Description	Giảm mọi sát thương nhận vào xuống còn 1 trong một lượt.
+Game/StatusEffects/HolyShield/Name	Khiên Thánh
+Game/StatusEffects/Inked/Description	Mọi đòn tấn công có {[MissChance]}% tỉ lệ trượt. Giảm số cộng dồn đi {[ReduceAmount]} vào cuối lượt.
+Game/StatusEffects/Inked/Name	Dính Mực
+Game/StatusEffects/Mirror/Description	Phản lại một đòn tấn công hoặc hiệu ứng bất lợi về phía kẻ tấn công trong lượt tiếp theo.
+Game/StatusEffects/Mirror/Name	Gương
+Game/StatusEffects/PersistentArmor/Description	Giáp không bị đặt lại giữa các lượt.
+Game/StatusEffects/PersistentArmor/Name	Giáp Bền Vững
+Game/StatusEffects/Poison/Description	Gây {[DamageAmount]} sát thương vào đầu mỗi lượt và giảm lượng độc đi 1.
+Game/StatusEffects/Poison/Name	Độc
+Game/StatusEffects/PoisonGas/Description	Thêm {[PoisonAmount]} {[se:Poison]} cho người chơi vào cuối lượt.
+Game/StatusEffects/PoisonGas/Name	Khí Độc
+Game/StatusEffects/PoisonousAttacks/Description	Mỗi đòn tấn công áp dụng {[PoisonAmount]} {[se:Poison]}.
+Game/StatusEffects/PoisonousAttacks/Name	Đòn Đánh Độc
+Game/StatusEffects/ShrinkWrap/Description	Vào đầu lượt của bạn, một vật phẩm ngẫu nhiên trong máy gắp sẽ bị thu nhỏ.
+Game/StatusEffects/ShrinkWrap/Name	Màng Co
+Game/StatusEffects/Soaked/Description	Tăng sát thương phải chịu thêm {[Percentage]}% và giảm số cộng dồn đi {[ReduceAmount]} vào cuối lượt.
+Game/StatusEffects/Soaked/Name	Ướt Sũng
+Game/StatusEffects/Spikes/Description	Gây {[DamageAmount]} sát thương lên kẻ tấn công khi bị đánh.
+Game/StatusEffects/Spikes/Name	Gai
+Game/StatusEffects/VampireFangs/Description	Hồi {[Amount]} {[st:Health]} sau mỗi đòn tấn công.
+Game/StatusEffects/VampireFangs/Name	Nanh Ma Cà Rồng
+Game/StatusEffects/Warcry/Description	Nhân đôi sức mạnh vào cuối mỗi lượt.
+Game/StatusEffects/Warcry/Name	Tiếng Thét Chiến Trận
+Game/Unlocks/FinishFloorItemUnlock	Hoàn thành tầng {[FloorNumber]} với {[Fighter]} để mở khóa vật phẩm này.
+Game/Unlocks/LockedInDemo	Nhân vật này sẽ chơi được khi game ra mắt chính thức và chưa có trong bản demo.
+MainScene/Achievements	Thành tựu
+MainScene/AlchemistScreen/TransmuteButton	Biến đổi
+MainScene/CombatOverlay/StatsTitle	Chỉ số
+MainScene/CombatOverlay/Title	Tổng quan hầm ngục
+MainScene/DemoEndScreen/ExitButton	Về menu
+MainScene/DemoEndScreen/PlayButton	Chơi tiếp
+MainScene/DemoEndScreen/Text	Vượt qua mọi nghịch cảnh, bạn đã gắp đường đến chiến thắng!!!\\nNhưng đó chỉ là tạm thời, vì chúa tể hầm ngục độc ác vẫn đang chờ bạn ngoài kia...\\n\\nBạn đã đi đến cuối bản demo này. Bạn có thể chơi tiếp, nhưng sẽ không có nội dung mới ở thời điểm này, tuy nhiên trò chơi vẫn sẽ tiếp tục tăng độ khó.\\n\\nCảm ơn bạn đã chơi! Chúng tôi RẤT mong nhận được góp ý của bạn cho bản demo trên Discord và hãy cân nhắc thêm game vào danh sách mong muốn trên Steam nhé :)
+MainScene/DemoEndScreen/Title	Chúc mừng, bạn đã phá đảo bản demo!
+MainScene/Endscreen/ContinueButton	Tiếp tục chế độ vô tận
+MainScene/Endscreen/ExitButton	Thoát lượt chơi
+MainScene/Endscreen/Text	Bạn đã đánh bại Chúa Tể Hầm Ngục độc ác và giành lại Chân May Mắn bị mất. Bạn có thể về nhà nghỉ ngơi hoặc tiếp tục khám phá sâu hơn trong hầm ngục này.
+MainScene/Endscreen/Title	Chúc mừng, bạn đã làm được!
+MainScene/GameOverScreen/BetterLuckText	Chúc may mắn lần sau!
+MainScene/GameOverScreen/DifficultyLevel	Độ khó:
+MainScene/GameOverScreen/FloorReached	Tầng đạt được: {[FloorNumber]}
+MainScene/GameOverScreen/Title	Thua cuộc...
+MainScene/GameOverScreen/TitleWon	Bạn đã thắng!
+MainScene/General/DeckTitle	Kho đồ
+MainScene/General/DescriptionTitle	Mô tả
+MainScene/General/ItemsTitle	Vật phẩm
+MainScene/General/LeaveRoomButton	Rời phòng
+MainScene/General/LuckyPawsTitle	Chân May Mắn
+MainScene/General/PerksTitle	Phúc lợi
+MainScene/General/PlayButton	Chơi
+MainScene/General/ShowItemDetails	Xem chi tiết
+MainScene/Hotkeys/ShowClawmachineOverview	Tổng quan máy gắp
+MainScene/Hotkeys/ShowDungeonOverview	Tổng quan hầm ngục
+MainScene/Hotkeys/ShowInventory	Túi đồ và chỉ số
+MainScene/Hotkeys/SkipTurn	Bỏ lượt
+MainScene/ItemOverlay/Title	Tổng quan máy gắp
+MainScene/Notifications/NewCharacterUnlocked	Bạn đã mở khóa nhân vật mới: {[CharacterName]}! 
+MainScene/Notifications/NewItemUnlocked	Bạn đã mở khóa vật phẩm mới: {[ItemName]}! 
+MainScene/PopupDialog/RestartConfirmation	Bạn có chắc muốn bỏ lượt chơi này và bắt đầu lại từ tầng đầu tiên không?
+MainScene/RecycleScreen/RecycleButton	Hủy đồ
+MainScene/RecycleScreen/RecyclerTitle	Máy hủy đồ
+MainScene/RewardScreen/ButtonMultipleItems	Nhận thưởng
+MainScene/RewardScreen/ButtonOneItem	Nhận thưởng
+MainScene/RewardScreen/CongratulationsTitle	Chúc mừng! \\nĐây là phần thưởng của bạn:
+MainScene/RewardScreen/DeckTitle	Kho đồ của bạn
+MainScene/RewardScreen/Healing	Bạn đã gắp được {[Count]} bình thuốc và hồi {[HealAmount]}% {[st:Health]}
+MainScene/RewardScreen/RerollButton	Đổi lại
+MainScene/RewardScreen/StatsTitle	Chỉ số của bạn
+MainScene/RewardScreen/Title	Chọn phần thưởng
+MainScene/RewardScreen/TitleMultipleItems	Chọn tối đa {[Count]} phần thưởng
+MainScene/RewardScreen/TitleOneItem	Chọn một phần thưởng
+MainScene/SignIn	Đăng nhập
+MainScene/StageChange/EnemyTurn	Lượt kẻ địch
+MainScene/StageChange/PlayerTurn	Lượt của bạn
+MainScene/UpgradeScreen/UpgradeButton	Nâng cấp
+Mobile/Tutorial/ClawClose	{0} lần nữa để đóng càng gắp sớm. (tùy chọn)
+Mobile/Tutorial/ClawDropButton	{0} nút để thả càng gắp.
+Mobile/Tutorial/ClawMovement	{0} để di chuyển càng gắp.
+Mobile/Tutorial/ClawmachineButton	{0} nút máy gắp để xem tổng quan.
+Mobile/Tutorial/ClawmachineOverview	Đây là danh sách mọi vật phẩm đang có trong máy gắp.
+Mobile/Tutorial/DungeonButton	{0} nút hầm ngục để xem tổng quan.
+Mobile/Tutorial/DungeonOverview	Tại đây bạn xem được tổng quan nhân vật và các hiệu ứng trạng thái.
+Mobile/Tutorial/Inventory	Đây là danh sách vật phẩm và phúc lợi của bạn; phúc lợi cho hiệu ứng bị động, còn vật phẩm có thể gắp ra từ máy.
+Mobile/Tutorial/InventoryButton	{0} nút ba lô để xem thêm thông tin về túi đồ.
+Mobile/Tutorial/MapMovement	{0} để di chuyển nhân vật
+Mobile/Tutorial/Reward	Bạn nhận được phần thưởng sau mỗi trận thắng.
+Options/GameSpeed	Tốc độ game:
+Options/KeyboardHotkeys	Hiện phím tắt:
+Options/Language	Ngôn ngữ:
+Options/Mobile/ClawDropInput	Cách thả càng gắp:
+Options/MouseInput	Hiện điều khiển chuột:
+Options/MusicVolume	Âm lượng nhạc:
+Options/OptionsTitle	Cài đặt
+Options/PhysicsQuality	Chất lượng vật lý:
+Options/ResetTutorial	Đặt lại hướng dẫn
+Options/Resolution	Độ phân giải:
+Options/SFXVolume	Âm lượng hiệu ứng:
+Options/ScreenMode	Chế độ màn hình:
+Options/SkipIntro	Bỏ qua cắt cảnh:
+Options/TargetFps	FPS mục tiêu:
+Options/UIVolume	Âm lượng giao diện:
+Options/VSync	VSync:
+StartMenu/CustomizationTitle	Chọn nhân vật
+StartMenu/DeleteSave	Xóa bản lưu
+StartMenu/HighscoreLabel	Kỷ lục: Tầng {[FloorNumber]}
+StartMenu/HighscoreLabelDifficulty	{[DifficultyLevel]}: Tầng {[FloorNumber]}
+StartMenu/HighscoreTitle	Kỷ lục
+StartMenu/HowToPlayButton	Cách chơi
+StartMenu/ItemLocked	Đã khóa
+StartMenu/ItemOverviewButton	Tổng quan vật phẩm
+StartMenu/ItemOverviewTitle	Tổng quan vật phẩm
+StartMenu/ItemsTitle	Vật phẩm
+StartMenu/LoadingItems	Đang tải vật phẩm...
+StartMenu/NextFestPopup/ButtonText	Hoàn thành một lượt chơi với 3 nhân vật khác nhau để dự rút thăm 100 Steam Key\\nNhấn vào đây để xem thêm thông tin.
+StartMenu/NextFestPopup/JoinDiscord	Vào Discord
+StartMenu/NextFestPopup/Text1	Đây là cơ hội để bạn trúng 1 trong 100 Steam key cho bản đầy đủ! \\nĐể tham gia rút thăm, hãy hoàn thành lượt chơi và đánh bại trùm tầng 5 với 3 nhân vật khác nhau. Mã bí mật bên dưới sẽ mở khóa:
+StartMenu/NextFestPopup/Text2	Hãy vào Discord của chúng tôi và đăng mã vào kênh #nextfestraffle trước ngày 17 tháng 6 để tham gia rút thăm. Chúc may mắn!
+StartMenu/NextFestPopup/Title	Thử thách Steam Next Fest
+StartMenu/RewardForCompletionTitle	Thưởng khi hoàn thành lượt chơi
+StartMenu/SaveSlot	Ô lưu {[Slotnumber]}
+StartMenu/SelectSaveSlot	Chọn ô lưu
+StartMenu/StartGameTitle	Bắt đầu lượt mới
+StartScene/DifficultySelectionScreen/EnemyHealthModifier	Kẻ địch có thêm {[Percentage]}% {[st:Health]}.
+StartScene/DifficultySelectionScreen/EnemyStrengthModifier	Đòn tấn công của kẻ địch mạnh hơn {[Percentage]}%.
+StartScene/DifficultySelectionScreen/HardDescription	Mang theo một Chân May Mắn để đối mặt thử thách!
+StartScene/DifficultySelectionScreen/LessHealthModifier	Bạn có ít hơn {[Percentage]}% {[st:Health]}
+StartScene/DifficultySelectionScreen/ModifierExplanation	Mỗi độ khó sẽ tăng sức mạnh kẻ địch và thêm một hiệu ứng bất lợi khiến trò chơi khó hơn.
+StartScene/DifficultySelectionScreen/NightmareDescription	Mang theo ba Chân May Mắn để có cơ hội vượt qua cơn ác mộng này!
+StartScene/DifficultySelectionScreen/NoHealingModifier	Bạn không còn hồi Máu sau khi hạ trùm
+StartScene/DifficultySelectionScreen/NormalDescription	Đây là độ khó mặc định.\\nThắng một lượt với nhân vật này để mở khóa các độ khó khác.
+StartScene/DifficultySelectionScreen/NormalModifier	Không có biến đổi
+StartScene/DifficultySelectionScreen/Title	Chọn độ khó
+StartScene/DifficultySelectionScreen/VeryHardDescription	Mang theo hai Chân May Mắn để vượt qua thử thách này!
+StartScene/DiscordButton	Discord
+StartScene/HowToPlayText	- Gắp vật phẩm bằng càng gắp để chiến đấu với kẻ địch\\n- Rê chuột vào mọi thứ để xem thêm thông tin\\n- Dùng <color=#F4CC51><b> W,A,S,D</b></color> để di chuyển trên bản đồ\\n- Dùng phím <color=#F4CC51><b>A và D</b></color> để di chuyển càng gắp\\n- Nhấn <color=#F4CC51><b>Space</b></color> để thả càng gắp\\n- Nhấn <color=#F4CC51><b>Space</b></color> để đóng càng gắp thủ công (tùy chọn)\\n- Nhấn <color=#F4CC51><b>Backspace</b> </color>để bỏ lượt (tùy chọn)\\n- Bạn có thể chỉnh tốc độ game trong phần cài đặt
+StartScene/HowToPlayText/Mobile	- Gắp vật phẩm bằng càng gắp để chiến đấu với kẻ địch\\n- Nhấn giữ ngón tay lên vật để xem thêm thông tin\\n- Dùng <color=#F4CC51><b>cử chỉ vuốt</b></color> để di chuyển trên bản đồ\\n- Dùng <color=#F4CC51><b>vuốt ngang</b></color> để di chuyển càng gắp\\n- <color=#F4CC51><b>Chạm</b></color> màn hình để thả càng gắp\\n- <color=#F4CC51><b>Chạm</b></color> lần nữa để đóng càng gắp thủ công (tùy chọn)\\n- <color=#F4CC51><b>Chạm đúp bằng hai ngón</b> </color>để bỏ lượt (tùy chọn)\\n- Bạn có thể chỉnh tốc độ game trong phần cài đặt
+StartScene/HowToPlayTitle	Cách chơi
+StartScene/WelcomeText	Xin chào, chúng tôi là Stray Fawn Studio, một nhóm indie nhỏ đến từ Thụy Sĩ. Cảm ơn bạn rất nhiều vì đã trải nghiệm bản demo alpha rất sớm này của trò chơi mới!\\n\\nTrò chơi chưa có nhiều nội dung, còn nhiều thứ cần hoàn thiện và lỗi vẫn rình rập khắp nơi, nhưng chúng tôi hy vọng bạn sẽ có những giây phút vui vẻ và rất mong nhận được góp ý của bạn.\\n\\nHãy thêm trò chơi vào danh sách yêu thích trên Steam và tham gia Discord nhé!
+StartScene/WelcomeTitle	Chào mừng đến Hầm Ngục! Đã mang càng gắp chưa?
+StartScene/WishlistButton	Yêu thích
+Game/Items/Perks/Enraged/Name	Nổi giận
+Game/Items/Perks/Enraged/Description	Tăng {[CritChance]}% tỉ lệ {[st:Crit]} khi bạn có dưới {[HealthPercentage]}% {[st:Health]}.
+Game/Items/Perks/DeepCuts/Name	Vết cắt sâu
+Game/Items/Perks/DeepCuts/Description	Tăng {[Percentage]}% sát thương {[st:Crit]}.
+StartScene/WelcomeTextEarlyAccess	Chúng tôi là Stray Fawn Studio, một nhóm indie đến từ Thụy Sĩ. Cảm ơn bạn rất nhiều vì đã chơi game!\\n\\nDungeon Clawler hiện đang trong giai đoạn Early Access nên còn nhiều phần chưa hoàn thiện. Nếu bạn gặp lỗi, có góp ý cải thiện hoặc ý tưởng về vật phẩm hay nhân vật mới, hãy tham gia Discord và cho chúng tôi biết nhé!\\n\\nChúc bạn có chuyến phiêu lưu vui vẻ trong hầm ngục!
+Game/PlayerStats/CriticalDamage	Sát thương chí mạng:
+StartScene/DifficultySelectionScreen/TwoBossesModifier	Các tầng sau giờ sẽ có hai trùm.
+Game/Enemies/Bugabooh/Name	Bugabooh
+Game/Items/Claws/HarpoonClaw/KeyChainDescription	Bạn có thể dùng thêm một {[cl:HarpoonClaw]} vào lượt sau.
+Game/Items/Claws/MagnetClaw/KeyChainDescription	Bạn có thể dùng thêm một {[cl:MagnetClaw]} vào lượt sau.
+Game/Items/Claws/TentacleClaw/SecondDescription	Bạn có thể dùng thêm một {[cl:TentacleClaw]} vào lượt sau.
+Game/Enemies/Squalo	Squalo "Cho Vay" Fishetti
+Game/StatusEffects/DeadlyLoan/Name	Khoản vay tử thần
+Game/StatusEffects/DeadlyLoan/Description	Nhận thêm {[Amount]} {[st:Strength]} với mỗi Xu bạn nhặt được.
+Game/StatusEffects/Bomb/Description2	Phát nổ sau {[TurnCount]} lượt và gây {[DamageAmount]} sát thương lên tất cả kẻ địch.
+Game/StatusEffects/BombEnemy/Description2	Phát nổ sau {[TurnCount]} lượt và gây {[DamageAmount]} sát thương lên người chơi.
+Game/Characters/HareLQuinn/Name	Hare L. Quinn
+Game/Characters/HareLQuinn/LuckyPawName	Chân May Mắn của Hare L. Quinn
+Game/Characters/HareLQuinn/LuckyPawDescription	Vật phẩm có {[UpgradeChance]}% cơ hội được nâng cấp tạm thời khi thả vào máy.
+Game/Characters/HareLQuinn/PerkDescription	Mỗi lượt bắt đầu với ngẫu nhiên 1-3 càng gắp. Vật phẩm có {[UpgradeChance]}% cơ hội được nâng cấp tạm thời khi thả vào máy.
+Game/Characters/HareLQuinn/Description	Hare L. Quinn là một gã hề vui tính nhưng bị ép làm nô lệ gán nợ sau khi không trả nổi khoản vay cho chúa tể hầm ngục. Họ được tiếp thêm cảm hứng đứng lên chống lại thế lực tà ác khi thấy những chú thỏ khác cũng chiến đấu!
+Game/Items/Mystery/Key/Name	Chìa khóa bí ẩn
+Game/Items/Mystery/Key/Description	Có thể mở được thứ gì đó.
+Mobile/Tutorial/ClawDropQuestion	Bạn có muốn đổi cách thả càng gắp không? <br>Bạn có thể chỉnh lại trong cài đặt.
+Game/Characters/HareLQuinn/StandinName	Người đóng thế của Hare L. Quinn
+StartMenu/BetaLabel	Phiên bản Beta
+Game/Characters/SirBunalot/Skins/SupporterSkinName	Ngài Fawnalot
+Game/Characters/SirBunalot/Skins/SupporterSkinDescription	Trang phục độc quyền dành cho người ủng hộ Stray Fawn.
+Game/Skins/DefaultSkinDescription	Trang phục mặc định.
+Game/Characters/ChiefBunner/Description	Đội trưởng Bunner là một cựu binh từng tham chiến trong Đại chiến Rừng Lapin. Từ sau khi trở về, ông bị ám ảnh đặc biệt với an toàn và đã tự chế tạo bộ giáp ngoài có thể chịu được lượng sát thương khổng lồ.
+Game/Characters/ChiefBunner/Name	Đội trưởng Bunner
+Game/Characters/ChiefBunner/LuckyPawName	Chân May Mắn của Đội trưởng Bunner
+Game/Characters/ChiefBunner/LuckyPawDescription	Giữ lại {[BlockPercentage]}% {[st:Block]} qua các lượt.
+Game/Characters/ChiefBunner/PerkDescription	Giữ lại {[BlockPercentage]}% {[st:Block]} qua các lượt. Nhận {[ChargeAmount]} {[se:Charge]} cho mỗi {[BlockValue]} {[st:Block]} còn lại khi bắt đầu lượt.
+Game/PlayerStats/RetainedBlock	Giáp giữ lại:
+Game/PlayerStats/RetainedDodge	Né tránh giữ lại:
+Game/Characters/ChiefBunner/UnlockDescription	Đạt {[Percentage]}% giữ {[st:Block]} qua lượt để mở khóa Đội trưởng Bunner.
+Game/StatusEffects/Charge/Name	Tụ lực
+Game/StatusEffects/Charge/Description	Đòn tấn công của bạn gây thêm {[Amount]} sát thương trong một lượt.
+Game/Items/Perks/PinCushion/SecondDescription	Mỗi khi nhận sát thương, một vật phẩm còn lại trong kho đồ sẽ được thả vào máy.
+StartScene/MobileButton	Di động
+Mobile/Tutorial/Recycle	Tại đây bạn có thể loại bỏ các vật phẩm không cần thiết.
+Mobile/Tutorial/Alchemist	Tại đây bạn có thể thay đổi chất liệu vật phẩm.
+Mobile/Tutorial/Upgrade	Tại đây bạn có thể nâng cấp vật phẩm để cải thiện hoặc đổi hiệu ứng.
+StartScene/EmbargoPopup	Bạn đang truy cập phiên bản chưa phát hành của Dungeon Clawler. Vui lòng không chia sẻ nội dung trước {[EmbargoDate]}. Cảm ơn bạn đã hỗ trợ ngày ra mắt suôn sẻ!
+StartScene/Credits/CreditsTitle	Đội ngũ thực hiện
+StartScene/Credits/ProjectLead	Trưởng dự án
+StartScene/Credits/Programming	Lập trình
+StartScene/Credits/GameDesign	Thiết kế trò chơi
+StartScene/Credits/ArtLead	Trưởng nhóm mỹ thuật
+StartScene/Credits/Art	Mỹ thuật
+StartScene/Credits/Animation	Hoạt ảnh
+StartScene/Credits/Marketing	Tiếp thị
+StartScene/Credits/Testing	Kiểm thử & QA
+StartScene/Credits/Localization	Bản địa hóa
+StartScene/Credits/GermanLoca	Tiếng Đức
+StartScene/Credits/ItalianLoca	Tiếng Ý
+StartScene/Credits/FrenchLoca	Tiếng Pháp
+StartScene/Credits/BrazilLoca	Tiếng Bồ Đào Nha (Brazil) 
+StartScene/Credits/SpanishLoca	Tiếng Tây Ban Nha
+StartScene/Credits/JapaneseLoca	Tiếng Nhật
+StartScene/Credits/KoreanLoca	Tiếng Hàn
+StartScene/Credits/RussianLoca	Tiếng Nga
+StartScene/Credits/TurkishLoca	Tiếng Thổ Nhĩ Kỳ
+StartScene/Credits/PolishLoca	Tiếng Ba Lan
+StartScene/Credits/ChineseLoca	Tiếng Trung
+StartScene/Credits/MobilePort	Chuyển hệ di động
+StartScene/Credits/Music	Âm nhạc và âm thanh
+Game/Enemies/Purrpurr	Purrpurr
+Options/RedeemCodeButton	Nhập mã
+Options/RedeemCodeText	Nhập mã bạn nhận được bên dưới:
+Buttons/SkipAndCollect	Bỏ qua và nhận thưởng
+Game/Characters/Cuddline/Name	Cuddline Floofington
+Game/Characters/Cuddline/Description	Thế giới của Cuddline ngập tràn nắng ấm và cầu vồng! Cô thường ghé hầm ngục để cố thuyết phục mọi người hòa thuận và ngừng những cuộc đánh nhau vô nghĩa!
+Game/Characters/Cuddline/PerkDescription	Bắt đầu với thêm {[FluffIncrease]} {[it:Fluff]} trong máy.\\nNhận 1 tầng {[se:Tantrum]} cuối lượt cho mỗi {[Threshold]} {[it:Fluff]} đã gắp.
+Game/Characters/Cuddline/LuckyPawName	Chân May Mắn của Cuddline
+Game/Characters/Cuddline/LuckyPawDescription	Bắt đầu với thêm {[FluffIncrease]} {[it:Fluff]} trong máy.
+Game/Items/Combat/Teddy/Name	Gấu bông
+Game/Items/Combat/Teddy/Description	Hồi cho bạn {[HealthAmount]} {[st:Health]} và thả {[FluffAmount]} {[it:Fluff]} vào máy.
+Game/Items/Combat/Eyepatch/Name	Băng bịt mắt
+Game/Items/Combat/Eyepatch/Description	Tăng {[CritChance]}% tỉ lệ {[st:Crit]} trong lượt này.
+Game/Items/Combat/GlassCleaner/Name	Nước lau kính
+Game/Items/Combat/GlassCleaner/Description	Tất cả vật phẩm {[mt:Glass]} trong phạm vi được dùng thêm một lần khi gắp.
+Game/Items/Perks/Cuddly/Name	Ôm ấp
+Game/Items/Perks/Cuddly/Description	Mỗi {[it:Fluff]} gắp được hồi cho bạn {[Amount]} {[st:Health]}.
+Game/Items/Perks/CriticalStrength/Name	Sức mạnh chí mạng
+Game/Items/Perks/CriticalStrength/Description	Nhận {[Amount]} {[st:Strength]} khi gây {[st:Crit]} bằng đòn đánh trực tiếp.
+Game/StatusEffects/FluffCounter/Name	Bông gòn đã gắp
+Game/StatusEffects/FluffCounter/Description	Số lượng {[it:Fluff]} đã gắp trong lượt này.
+Game/StatusEffects/Tantrum/Name	Nổi cơn
+Game/StatusEffects/Tantrum/Description	Tăng {[Amount]}% sát thương tấn công. Bị xóa nếu không nhận thêm tầng nào trong lượt của bạn.
+Game/StatusEffects/EagleEye/Name	Mắt đại bàng
+Game/StatusEffects/EagleEye/Description	Tăng {[CritChance]}% tỉ lệ {[st:Crit]} trong một lượt.
+Game/ItemEffects/Shiny/Name	Lấp lánh
+Game/ItemEffects/Shiny/Description	Vật phẩm này được dùng thêm một lần khi gắp.
+Game/Characters/Cuddline/UnlockDescription	Có hơn {[Value]} {[it:Fluff]} trong máy để mở khóa Cuddline Floofington.
+Game/NPCs/ChristmasGreg/Name	Greg Giáng Sinh
+Game/Items/Mystery/ChristmasPresent/Name	Quà Giáng Sinh
+Game/Items/Mystery/ChristmasPresent/Description	Cho bạn một phần thưởng khi gắp.
+MainScene/Notifications/NewSkinUnlocked	Bạn đã mở khóa trang phục mới cho {[CharacterName]}: {[OutfitName]}!
+Game/ItemProperties/Cooldown/Name	Hồi chiêu
+Game/ItemProperties/Cooldown/Description	Vật phẩm này cần hồi {[Number]} lượt trước khi có thể thả vào máy lại.
+StartMenu/Compendium	Bách khoa
+Game/StatusEffects/Coins/Name	Xu
+Game/StatusEffects/Coins/Description	Thưởng cho bạn {[CoinAmount]} {[cr:Coins]} khi bị hạ gục.
+Game/Enemies/Coink	Coink
+Game/Items/Combat/ChocolateBathbomb/Name	Bom tắm sô-cô-la
+Game/Items/Combat/ChocolateBathbomb/Description	Biến {[lq:Water]} thành {[lq:Hot Chocolate]}.
+Game/Items/Perks/DirtyMoney/Name	Tiền bẩn
+Game/Items/Perks/DirtyMoney/Description	Mỗi khi kẻ địch chết với {[PoisonAmount]} tầng {[se:Poison]} trở lên, nhận {[CoinAmount]} {[cr:Coins]}.
+Game/Items/Combat/GardenShears/Name	Kéo làm vườn
+Game/Items/Combat/GardenShears/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương và xóa toàn bộ tầng {[se:Spikes]}, gây thêm {[AdditionalAmount]} sát thương cho mỗi tầng bị xóa.
+Game/Items/Combat/HolyWater/Name	Nước thánh
+Game/Items/Combat/HolyWater/Description	Xóa toàn bộ tầng {[se:Poison]} của kẻ địch gần nhất, gây {[DamageAmount]} sát thương cho mỗi tầng bị xóa.
+Game/Liquids/HotChocolate/Name	Sô-cô-la nóng
+Game/Liquids/HotChocolate/Description	Biến {[it:Fluff]} thành {[it:Marshmallow Fluff]}.
+Game/Items/Combat/Leech/Name	Đỉa
+Game/Items/Combat/Leech/Description	Xóa toàn bộ tầng {[se:Poison]} của kẻ địch gần nhất, hồi {[HealAmount]} {[st:Health]} cho mỗi tầng bị xóa.
+Game/Items/Fluff/MarshmallowFluff/Name	Bông gòn kẹo dẻo
+Game/Items/Fluff/MarshmallowFluff/Description	Hồi cho bạn {[HealthAmount]} {[st:Health]} khi gắp.
+Game/Items/Perks/NoxiousCape/Name	Áo choàng độc
+Game/Items/Perks/NoxiousCape/Description	Cuối lượt, nhận {[BlockAmount]} {[st:Block]} cho mỗi kẻ địch đang trúng Độc.
+Game/Items/Combat/SerratedBlade/Name	Lưỡi cưa
+Game/Items/Combat/SerratedBlade/Description	Tấn công kẻ địch gần nhất và gây {[DamageAmount]} sát thương cho mỗi tầng {[se:Poison]} trên kẻ địch.
+Game/Items/Combat/SmogBomb/Name	Bom khói độc
+Game/Items/Combat/SmogBomb/Description	Cho bạn {[DodgeCount]} {[se:Dodge]} và gây {[PoisonAmount]} {[se:Poison]} lên tất cả, bao gồm cả bạn.
+Game/Items/Perks/GreenRod/Name	Thanh xanh khả nghi
+Game/Items/Perks/GreenRod/Description	Khi bắt đầu mỗi trận, gây {[Amount]} {[se:Poison]} lên mọi kẻ địch.
+Game/Items/Combat/ToxicBulwark/Name	Khiên độc
+Game/Items/Combat/ToxicBulwark/Description	Tăng {[st:Block]} thêm {[BlockAmount]}. Tăng vĩnh viễn {[IncreaseAmount]} nếu có kẻ địch chết vì {[se:Poison]} khi vật phẩm đang ở trong máy.
+Game/Items/Combat/ToxicarlsFlask/Name	Bình của Toxicarl
+Game/Items/Combat/ToxicarlsFlask/Description	Gây {[PoisonAmount]} {[se:Poison]} lên kẻ địch gần nhất. Tăng vĩnh viễn {[IncreaseAmount]} nếu có kẻ địch chết vì {[se:Poison]} khi vật phẩm đang ở trong máy.
+Game/Characters/Toxicarl/Name	Toxicarl
+Game/Characters/Toxicarl/Description	Nhiều năm trước, Toxicarl từng học giả kim dưới trướng Đại Pháp Sư Augmentus. Khi luyện tập, anh thí nghiệm với độc dược cực mạnh và lỡ hít phải! Trong cơn cuồng loạn vì chất độc, anh phá hủy toàn bộ sách vở học thuật của sư phụ nên bị trục xuất. Giờ Toxicarl lang thang khắp hầm ngục cùng bình độc của mình...
+Game/Characters/Toxicarl/LuckyPawDescription	Mỗi lần gây {[se:Poison]} lên kẻ địch, bạn gây thêm 1 tầng.
+Game/Characters/Toxicarl/LuckyPawName	Chân May Mắn của Toxicarl
+Game/Characters/Toxicarl/PerkDescription	Bạn có thể dùng {[it:Toxicarl's Flask]}, vật phẩm này mạnh hơn khi hạ kẻ địch bằng Độc. Mỗi lần gây {[se:Poison]} lên kẻ địch, bạn gây thêm 1 tầng.
+StartScene/DebtLevelScreen/Title	Chọn Mức Nợ
+StartScene/DebtLevelScreen/Subtitle	Mức nợ càng cao nghĩa là bạn càng nợ chúa tể hầm ngục nhiều tiền hơn. Mỗi mức nợ thêm một biến đổi làm trò chơi khó hơn. Thắng một lượt để mở khóa mức nợ tiếp theo.
+Game/DifficultyModifiers/Normal	Độ khó Thường
+Game/DifficultyModifiers/EnemyDamageIncrease	Sát thương kẻ địch tăng {[Percentage]}%
+Game/DifficultyModifiers/PoisonStart	Bạn bắt đầu trận đấu với {[Amount]} tầng {[se:Poison]}
+Game/DifficultyModifiers/ReducedHealing	Bạn chỉ hồi {[Percentage]}% sau khi hạ trùm
+Game/DifficultyModifiers/StartBlock	Mọi kẻ địch bắt đầu trận với {[Amount]} {[st:Block]}
+Game/DifficultyModifiers/UpgradePrice	Chi phí nâng cấp vật phẩm tăng {[Percentage]}%
+Game/DifficultyModifiers/EnemyHealth	Kẻ địch có thêm {[Percentage]}% {[st:Health]}
+Game/DifficultyModifiers/GlassShards	Bạn bắt đầu với {[Amount]} {[it:Glass Shard]} trong kho đồ
+Game/DifficultyModifiers/ShreddingCost	Chi phí hủy đồ tăng {[Percentage]}%
+Game/DifficultyModifiers/EnemyDodge	Mọi kẻ địch bắt đầu mỗi trận với {[Amount]} {[se:Dodge]}
+Game/DifficultyModifiers/NoHealing	Bạn không còn hồi Máu sau khi hạ trùm
+Game/DifficultyModifiers/TransmuteCost	Chi phí biến đổi vật phẩm tăng {[Percentage]}%
+Game/DifficultyModifiers/ReducedPerks	Bạn chỉ nhận 1 phúc lợi từ Perk-o-mat
+Game/DifficultyModifiers/MeliBomb	Bạn bắt đầu với {[Amount]} {[it:Meli-Bomb]} trong kho đồ
+Game/DifficultyModifiers/EnemyStrength	Mọi kẻ địch nhận {[Amount]} {[st:Strength]} vào cuối mỗi lượt
+Game/DifficultyModifiers/RerollCost	Chi phí đổi lại tăng {[Percentage]}%
+Game/DifficultyModifiers/DoubleBosses	Các tầng sau giờ sẽ có hai trùm
+StartScene/LuckyPawScreen/Title	Chọn Chân May Mắn
+StartScene/LuckyPawScreen/Subtitle	Chọn các Chân May Mắn bạn muốn mang theo. Chúng có thể kết hợp để giúp bạn mạnh hơn! Thắng lượt chơi với nhiều nhân vật khác nhau để mở khóa thêm.
+StartScene/LuckyPawScreen/UnlockText	Thắng một lượt với nhân vật này để mở khóa Chân May Mắn!
+StartScene/LuckyPawScreen/AssignPaw	Nhấn để gán chân
+MainScene/DebtLevelLabel	Mức Nợ: {[Level]}
+MainScene/GameOverScreen/DebtLevel	Mức Nợ:
+Game/Items/Combat/GlassShard/Description	Bạn nhận {[DamageAmount]} sát thương khi gắp vật phẩm này.
+Game/Items/Combat/GlassShard/Name	Mảnh kính
+Game/Characters/Toxicarl/UnlockDescription	Gây hơn {[Value]} {[se:Poison]} lên một kẻ địch để mở khóa Toxicarl.
+Game/Items/Combat/Waterpistol_Chocolate/Name	Súng nước (Sô-cô-la nóng)
+Game/Items/Combat/Waterpistol_Chocolate/Description	Tấn công mọi kẻ địch gây {[Damage]} sát thương và hồi {[HealthAmount]} {[st:Health]}.
+Game/DifficultyModifiers/GrannySpikes	Cứ mỗi hai vật phẩm trong phòng Bà Lão thì có một là {[it:Spike]}
+Game/DifficultyModifiers/GrannyHeal	Có ít bình hồi máu hơn trong phòng Bà Lão
+Game/DifficultyModifiers/Cooldown	Mọi vật phẩm giờ có thời gian hồi {[TurnCount]} lượt
+Game/DifficultyModifiers/Cooldown1Turn	Mọi vật phẩm giờ có thời gian hồi 1 lượt
+MainScene/Endscreen/DebtLevelUnlocked	Bạn đã mở khóa Mức Nợ {[Level]}!
+Game/StatusEffects/Vanish/Name	Biến mất
+Game/StatusEffects/Vanish/Description	Kẻ địch này sẽ biến mất sau vài lượt.
+Game/StatusEffects/Thief/Name	Đạo tặc
+Game/StatusEffects/Thief/Description	Đánh cắp {[CoinAmount]} {[cr:Coins]} sau mỗi đòn tấn công.
+Game/Enemies/Thief	Tên Móc Xu
+Game/DifficultyModifiers/BossHealthModifier	Trùm có thêm {[Percentage]}% {[st:Health]}
+Game/DifficultyModifiers/ReducedCoins	Bạn nhận ít hơn {[Percentage]}% {[cr:Coins]} khi hạ kẻ địch
+Game/Characters/Vampire/Skins/Reaper/Name	Móng Tử Thần
+Game/Characters/Vampire/Skins/Reaper/Description	Gặt linh hồn, từng cú gắp một.
+Game/Characters/AnneBunny/Skins/Shipwreck/Name	Anne Thủy Triều
+Game/Characters/AnneBunny/Skins/Shipwreck/Description	Lạc giữa thủy triều, nhưng đã trở lại tìm kho báu!
+Game/Enemies/Monkfish	Cá Thầy Tu
+Game/Enemies/Snatchling	Bé Chộp
+Game/StatusEffects/Cleanse/Name	Thanh tẩy
+Game/StatusEffects/Cleanse/Description	Xóa toàn bộ hiệu ứng bất lợi vào đầu lượt.
+Game/ItemEffects/Electrified/Description	Đòn đánh từ vật phẩm này gây {[Percentage]}% sát thương lên tất cả kẻ địch.
+Game/ItemEffects/Electrified/Name	Nhiễm điện
+Game/StatusEffects/StolenItem/Name	Vật phẩm bị trộm
+Game/StatusEffects/StolenItem/Description	Hạ kẻ địch này để lấy lại vật phẩm.
+Game/Items/Combat/WaterBalloon/Name	Bóng nước
+Game/Items/Combat/WaterBalloon/Description	Gây {[Amount]} {[se:Soaked]} lên kẻ địch gần nhất.
+StartScene/DebtLevelScreen/Level	Cấp {[Number]}
+Game/Items/Perks/GhostlyConnection/Name	Liên kết ma quái
+Game/Items/Perks/GhostlyConnection/Description	Vật phẩm Hư ảo có {[Percentage]}% cơ hội không biến mất sau khi gắp.
+Game/NPCs/EasterBunner/Name	Thỏ Phục Sinh Bunner
+Game/Items/Mystery/EasterEgg/Name	Trứng Phục Sinh
+Game/Items/Mystery/EasterEgg/Description	Cho bạn một phần thưởng khi gắp.
+Game/Items/Mystery/ChocolateBunny/Name	Thỏ Sô-cô-la
+Game/Items/Mystery/Carrot/Name	Cà rốt
+Game/Items/Claws/AntiGravityClaw/Name	Pháo Phản Trọng Lực
+Game/Items/Claws/AntiGravityClaw/Description	Đảo ngược trọng lực và đẩy các vật phẩm sang một bên.
+Game/Items/Combat/Marble/Name	Viên bi
+Game/Items/Combat/Marble/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Sát thương tăng thêm {[DamageIncrease]} với mỗi {[it:Marble]} bạn có trong máy.
+Game/Items/Combat/ForestSpirit/Name	Linh hồn Rừng
+Game/Items/Combat/ForestSpirit/Description	Ám các vật phẩm {[mt:Wood]} trong bán kính nhỏ khiến chúng nhảy nhót lung tung. Tăng {[st:Block]} thêm {[BlockAmount]} khi gắp được.
+Game/Items/Combat/ForestSpirit/UpgradeDescription	Ám các vật phẩm {[mt:Wood]} trong bán kính lớn khiến chúng nhảy nhót lung tung. Tăng {[st:Block]} thêm {[BlockAmount]} khi gắp được.
+Game/Enemies/Frostbite	Tê cóng
+Game/Characters/Astrobun/Name	Astrobun
+Game/Characters/Astrobun/Description	Astrobun đã dành hàng thập kỷ khám phá vũ trụ bao la để tìm kiếm mảnh vỡ không gian quý giá - cho đến một ngày khẩu pháo phản trọng lực đáng tin cậy của anh trục trặc, bắn thẳng anh xuống hầm ngục. Giờ đây anh đang tìm cách quay lại vũ trụ vô tận.
+Game/Characters/Astrobun/PerkDescription	Càng gắp thứ hai luôn là {[cl:AntiGravityClaw]} và sau mỗi trận chiến, vật phẩm dùng sau cùng sẽ tự động được nhân đôi.
+Game/Characters/Astrobun/LuckyPawName	Chân May Mắn của Astrobun
+Game/Characters/Astrobun/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:AntiGravityClaw]}.
+Game/Characters/Astrobun/UnlockDescription	Có hơn {[Value]} bản sao của cùng một vật phẩm trong kho đồ để mở khóa Astrobun.
+Game/Characters/MrBoney/Name	Mr. Boney
+Game/Characters/MrBoney/Description	Mr. Boney là anh em cùng cha khác mẹ của Hare L. Quinn. Có tin đồn rằng các máy cờ bạc của hắn đều bị gian lận và nằm dưới sự kiểm soát của hắn. Hoặc có lẽ hắn chỉ có một bàn chân cực kỳ may mắn khi đánh bạc.
+Game/Characters/MrBoney/LuckyPawName	Chân May Mắn của Mr. Boney
+Game/Characters/MrBoney/LuckyPawDescription	Đòn chí mạng gây thêm {[CritDamageIncrease]}% sát thương.
+Game/Characters/MrBoney/PerkDescription	Không thể tăng {[st:Strength]}, nhưng đòn chí mạng gây thêm {[CritDamageIncrease]}% sát thương. Có thể thao túng các máy cờ bạc.
+Game/NPCs/MagicalBunny/Name	Thỏ Phép thuật
+Game/Liquids/IceWater/Name	Nước đá
+Game/Liquids/IceWater/Description	Biến {[it:Fluff]} thành {[it:Ice Fluff]}.
+Game/Items/Combat/FrostyBathbomb/Name	Bom tắm Băng giá
+Game/Items/Combat/FrostyBathbomb/Description	Biến {[lq:Water]} thành {[lq:Ice Water]}.
+Game/Items/Perks/GlobalWarming/Name	Nóng lên Toàn cầu
+Game/Items/Perks/GlobalWarming/Description	Vào đầu lượt của bạn, chuyển hóa toàn bộ {[se:Frost]} thành {[se:Soaked]} theo tỉ lệ {[Rate]}.
+Game/Items/Fluff/IceFluff/Name	Viên đá lạnh
+Game/Items/Fluff/IceFluff/Description	Áp dụng {[FrostAmount]} {[se:Frost]} lên kẻ địch gần nhất.
+Game/Items/Combat/IcePack/Name	Túi chườm đá
+Game/Items/Combat/IcePack/Description	Các đòn tấn công của bạn áp dụng {[FrostAmount]} {[se:Frost]} lên mục tiêu.
+Game/Items/Combat/Icicle/Name	Nhũ băng
+Game/Items/Combat/Icicle/Description	Tấn công kẻ địch gần nhất và gây {[DamageAmount]} sát thương với mỗi cộng dồn {[se:Frost]} trên kẻ địch.
+Game/Items/Combat/LiquidNitrogenFlask/Name	Bình Nitơ Lỏng
+Game/Items/Combat/LiquidNitrogenFlask/Description	Nhân đôi lượng {[se:Frost]} của kẻ địch gần nhất.
+Game/Items/Perks/Permafrost/Name	Băng vĩnh cửu
+Game/Items/Perks/Permafrost/Description	Vào đầu mỗi trận chiến, áp dụng {[Amount]} {[se:Frost]} lên tất cả kẻ địch.
+Game/Items/Combat/Popsicle/Name	Kem que
+Game/Items/Combat/Popsicle/Description	Hồi cho bạn {[HealAmount]} {[st:Health]} nhưng áp dụng {[DebuffAmount]} {[se:Frost]} lên bản thân.
+Game/Items/Perks/Porcupine/Name	Nhím gai
+Game/Items/Perks/Porcupine/Description	Vào cuối lượt của bạn, gây {[DamageAmount]} sát thương cho mỗi cộng dồn {[se:Spikes]} bạn có lên kẻ địch gần nhất.
+Game/Items/Combat/SnowGlobe/Name	Quả cầu Tuyết
+Game/Items/Combat/SnowGlobe/Description	Áp dụng {[DebuffAmount]} {[se:Frost]} lên tất cả mọi người kể cả bản thân.
+Game/Items/Combat/SnowShovel/Name	Xẻng xúc tuyết
+Game/Items/Combat/SnowShovel/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương, nhưng áp dụng {[FrostAmount]} {[se:Frost]} lên bạn.
+Game/Items/Combat/Snowball/Name	Quả cầu tuyết
+Game/Items/Combat/Snowball/Description	Áp dụng {[FrostAmount]} {[se:Frost]} lên kẻ địch gần nhất.
+Game/Items/Combat/Waterpistol_Ice/Name	Súng nước (Băng)
+Game/Items/Combat/Waterpistol_Ice/Description	Tấn công tất cả kẻ địch gây {[Damage]} sát thương và áp dụng {[FrostAmount]} {[se:Frost]}.
+Game/Items/Combat/WinterGloves/Name	Găng tay Mùa đông
+Game/Items/Combat/WinterGloves/Description	Chuyển hóa toàn bộ cộng dồn {[se:Frost]} trên bạn thành {[st:Strength]} theo tỉ lệ {[Rate]}.
+Game/StatusEffects/Frost/Name	Băng giá
+Game/StatusEffects/Frost/Description	Giảm sát thương của các đòn tấn công đi {[Amount]}. Mỗi đòn tấn công giảm số cộng dồn đi {[Percentage]}%.
+Game/StatusEffects/IcyAttacks/Name	Đòn đánh Băng giá
+Game/StatusEffects/IcyAttacks/Description	Mỗi đòn tấn công áp dụng {[FrostAmount]} {[se:Frost]}.
+Game/Items/Combat/LiquidNitrogenFlask/UpgradeDescription	Nhân ba lượng {[se:Frost]} của kẻ địch gần nhất.
+Game/ItemMaterials/Ice/Name	Băng
+Game/Items/Combat/Minifridge/Name	Tủ lạnh mini
+Game/Items/Combat/Minifridge/Description	Tăng {[st:Block]} thêm {[TotalBlock]}. Thu thập mọi vật phẩm {[mt:Ice]} trong bán kính nhỏ và tăng giá trị {[st:Block]} thêm {[BlockIncrease]} cho mỗi vật phẩm thu thập được.
+Game/Items/Combat/Minifridge/UpgradeDescription	Tăng {[st:Block]} thêm {[TotalBlock]}. Thu thập mọi vật phẩm {[mt:Ice]} trong bán kính lớn và tăng giá trị {[st:Block]} thêm {[BlockIncrease]} cho mỗi vật phẩm thu thập được.
+Game/Items/FortuneTokens/BlockToken/Name	Tín vật Giáp
+Game/Items/FortuneTokens/BlockToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[st:Block]}.
+Game/Items/FortuneTokens/CoinToken/Name	Tín vật Xu
+Game/Items/FortuneTokens/CoinToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[cr:Coins]}.
+Game/Items/FortuneTokens/CritToken/Name	Tín vật Chí mạng
+Game/Items/FortuneTokens/CritToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[st:Crit]}.
+Game/Items/FortuneTokens/DamageToken/Name	Tín vật Sát thương
+Game/Items/FortuneTokens/DamageToken/Description	Tăng cơ hội nhận được các vật phẩm gây sát thương hoặc tăng sát thương của bạn.
+Game/Items/FortuneTokens/DodgeToken/Name	Tín vật Né tránh
+Game/Items/FortuneTokens/DodgeToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[se:Dodge]}.
+Game/Items/FortuneTokens/FluffToken/Name	Tín vật Bông gòn
+Game/Items/FortuneTokens/FluffToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[it:Fluff]}.
+Game/Items/FortuneTokens/FrostToken/Name	Tín vật Băng giá
+Game/Items/FortuneTokens/FrostToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[se:Frost]}.
+Game/Items/FortuneTokens/HealingToken/Name	Tín vật Hồi máu
+Game/Items/FortuneTokens/HealingToken/Description	Tăng cơ hội nhận được các vật phẩm hồi máu.
+Game/Items/FortuneTokens/PetToken/Name	Tín vật Đồng hành
+Game/Items/FortuneTokens/PetToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với bạn đồng hành.
+Game/Items/FortuneTokens/PoisonToken/Name	Tín vật Độc
+Game/Items/FortuneTokens/PoisonToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[se:Poison]}.
+Game/Items/FortuneTokens/SelfDamageToken/Name	Tín vật Tự thương
+Game/Items/FortuneTokens/SelfDamageToken/Description	Tăng cơ hội nhận được các vật phẩm tự gây sát thương hoặc kích hoạt hiệu ứng khi bạn bị đánh.
+Game/Items/FortuneTokens/SpikeToken/Name	Tín vật Gai
+Game/Items/FortuneTokens/SpikeToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[se:Spikes]}.
+Game/Items/FortuneTokens/StrengthToken/Name	Tín vật Sức mạnh
+Game/Items/FortuneTokens/StrengthToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[st:Strength]}.
+Game/Items/FortuneTokens/WaterToken/Name	Tín vật Nước
+Game/Items/FortuneTokens/WaterToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[lq:Water]}.
+Game/Map/Rooms/FortuneTeller/Name	Thầy bói
+Game/Map/Rooms/FortuneTeller/Description	Hé lộ vận mệnh và gia tăng may mắn của bạn.
+MainScene/FortuneTellerScreen/TakeButton	Lấy Tín vật đã chọn
+MainScene/SlotMachineScreen/JackpotLabel	Độc đắc: {[Number]}
+Game/Items/Combat/Fan/Name	Quạt
+Game/Items/Combat/Fan/Description	Di chuyển ngẫu nhiên và tạo luồng gió yếu đẩy các vật phẩm khác ra xa.
+Game/Items/Combat/Fan/UpgradeDescription	Di chuyển ngẫu nhiên và tạo luồng gió mạnh đẩy các vật phẩm khác ra xa.
+Game/StatusEffects/ShatteringAttack/Name	Đòn đánh Vỡ vụn
+Game/StatusEffects/ShatteringAttack/Description	Đòn tấn công tiếp theo sẽ xóa toàn bộ cộng dồn {[se:Frost]} và gây thêm {[DamageAmount]} sát thương cho mỗi cộng dồn bị xóa.
+Game/Items/Perks/ColdShower/Name	Tắm nước lạnh
+Game/Items/Perks/ColdShower/Description	Mỗi khi một kẻ địch chết với từ {[FrostAmount]} cộng dồn {[se:Frost]} trở lên, hồi {[HealAmount]} {[st:Health]}.
+Game/Items/Perks/ColdSteel/Name	Thép lạnh
+Game/Items/Perks/ColdSteel/Description	Mỗi đòn tấn công áp dụng {[Amount]} {[se:Frost]}.
+Game/Enemies/Frosty	Frosty
+Game/Characters/Baroness/Name	Baroness von Frost
+Game/Characters/Baroness/Description	Quyết liệt và lạnh như băng, Baroness von Frost không ngần ngại nắm quyền quản lý điền trang gia tộc sau cái chết của cha mình. Dù công việc kinh doanh và tầm ảnh hưởng của bà phát triển nhanh chóng, tất cả đều phải đánh đổi bằng vai trò người mẹ của Cuddline.
+Game/Characters/Baroness/PerkDescription	Kẻ địch chịu thêm {[Percentage]}% sát thương cho mỗi cộng dồn {[se:Frost]} trên người chúng. Nếu bạn hạ gục kẻ địch đang có {[se:Frost]}, cộng dồn {[se:Frost]} của chúng sẽ lan sang tất cả kẻ địch khác.
+Game/Characters/Baroness/LuckyPawName	Chân May Mắn của Baroness von Frost
+Game/Characters/Baroness/LuckyPawDescription	Kẻ địch chịu thêm {[Percentage]}% sát thương cho mỗi cộng dồn {[se:Frost]} trên người chúng.
+Game/Characters/Baroness/UnlockDescription	Áp dụng hơn {[Value]} {[se:Frost]} lên một kẻ địch để mở khóa Baroness von Frost.
+Game/Characters/Squiddy/Skins/CrabSkinName	Snibby
+MainScene/General/FortuneTokensTitle	Tín vật Vận mệnh
+Game/NPCs/FortuneTeller/Name	Fiffy Fortuna
+Game/Characters/Nanny/Name	Nanny Fran
+Game/Characters/Nanny/Description	Sau khi kết thúc thời gian làm việc tại điền trang Von Frost, Nanny Fran bắt đầu làm việc cho một gia đình có ba đứa trẻ nghịch ngợm. Bộ ba này thử thách giới hạn của bà mỗi ngày, nhất là khi chúng lẻn vào hầm ngục và bà phải đuổi theo!
+Game/Characters/Nanny/PerkDescription	Chỉ có {[BaseHealth]} {[st:Health]}. Bắt đầu mỗi trận chiến với {[PetCount]} {[pt:Kiddo]}.
+Game/Characters/Nanny/LuckyPawName	Chân May Mắn của Nanny Fran
+Game/Characters/Nanny/LuckyPawDescription	Bắt đầu mỗi trận chiến với {[PetCount]} {[pt:Kiddo]}.
+Game/Characters/Nanny/UnlockDescription	Có từ {[Value]} bạn đồng hành hoạt động trở lên để mở khóa Nanny Fran.
+Game/Items/Combat/Whistle/Name	Còi
+Game/Items/Combat/Whistle/Description	Triệu hồi một {[pt:Kiddo]} chiến đấu bên cạnh bạn trong {[TurnCount]} lượt.
+Game/Items/Perks/GuardianAngel/Name	Thiên thần Hộ mệnh
+Game/Items/Perks/GuardianAngel/Description	Nhận {[BlockAmount]} {[st:Block]} mỗi khi bạn đồng hành tấn công.
+Game/Items/Perks/LeaderOfThePack/Name	Thủ lĩnh Bầy đàn
+Game/Items/Perks/LeaderOfThePack/Description	Nhận {[StrengthAmount]} {[st:Strength]} mỗi khi bạn đồng hành tấn công.
+Game/Items/Perks/PetInsurance/Name	Bảo hiểm Thú cưng
+Game/Items/Perks/PetInsurance/Description	Mỗi khi một thú cưng biến mất, {[st:Strength]}, hiệu ứng có lợi và bất lợi của nó được chuyển sang người chơi.
+Game/Pets/Kiddo/Name	Kiddo
+Game/Pets/Kiddo/Description	Bắt chước mọi hành động của bạn, biến mất sau một lượt.
+Game/StatusEffects/Kiddo/Description	Sẽ biến mất sau {[Amount]} lượt.
+Game/NPCs/Shredder/Name	Shreddy
+Game/Enemies/LavaSlime/Description	Slime dung nham tung ra nhiều đòn tấn công nhanh nhờ sức mạnh lửa! Người ta đồn rằng slime dung nham sinh ra từ những ngọn đuốc bị bỏ quên trong hầm ngục.
+Game/Enemies/PlantSlime/Description	Slime thực vật là loại slime thường gặp nhất, tấn công bằng các đòn đánh thông thường. Các nhà khoa học suy đoán rằng slime thực vật hình thành khi rêu có tri giác.
+Game/Enemies/IceSlime/Description	Slime băng là loại slime duy nhất không mềm. Nó tập trung phòng thủ trước khi tấn công. Các nhà khoa học giả thuyết rằng slime băng hình thành ở những tầng thấp hơn, lạnh hơn của hầm ngục.
+Game/Enemies/Rogue/Description	Stabigator là một đối thủ phiền toái dùng dao găm tẩm độc để tấn công. Sau trận chiến, người ta thường thấy nó rút lui xuống cống ngầm của hầm ngục.
+Game/Enemies/Sapling/Description	Thornweed là loài thực vật ăn thịt đôi khi bị bắt gặp đang nuốt chửng slime. Gai của nó là cơ chế phòng vệ tuyệt vời, gây sát thương ngược lại khi bị tấn công.
+Game/Enemies/PoisonSlime/Description	Slime độc trông có vẻ đáng thương nhưng đừng xem thường nó: các đòn đánh độc của nó mạnh dần sau mỗi lượt! Các nhà nghiên cứu cho rằng slime độc hình thành từ bùn thải ô nhiễm.
+Game/Enemies/Knight/Description	Các hiệp sĩ của Hội Defendalot nổi tiếng với khả năng phòng thủ cao và đòn tấn công mạnh mẽ. Họ là những lính đánh thuê làm việc cho kẻ trả giá cao nhất – mà hiện tại là chúa tể hầm ngục độc ác...
+Game/Enemies/Fighter/Description	Punchy đúng là đấm đau thật đấy! Nó tấn công bằng những cú đấm nhanh, mạnh và người ta nói nó không ngừng gầm thét tiếng xung trận.
+Game/Enemies/Clown/Description	Avoidini là một con rối hộp bất ngờ có tri giác, né đòn cực kỳ điêu luyện. Có tin đồn rằng Avoidini và người bạn đồng hành Sproing đều bị một pháp sư phù phép từ lâu.
+Game/Enemies/Frog/Description	Groaker là sinh vật giống ếch có khả năng phóng to vật phẩm trong máy gắp. Không ai biết chúng làm cách nào, nhưng người ta cho rằng chúng sở hữu một loại phép thuật nào đó.
+Game/Enemies/Fish/Description	Barrakiddo là cá non có thể thêm gai vào máy gắp. Những chiếc gai này gây sát thương cho bạn khi bị gắp trúng. Một ngư dân kể rằng ông từng thấy tới 12 con Barrakiddo ngủ chung trong một hộp cá mòi.
+Game/Enemies/MirrorClown/Description	Sproing là một con rối hộp bất ngờ có tri giác, phản đòn lại kẻ tấn công bằng chiếc lò xo gắn dưới thân. Có tin đồn rằng Sproing và Avoidini được một pháp sư quyền năng thổi hồn.
+Game/Enemies/Bootshroom/Description	Bootshroom là loài nấm độc có thể rải bào tử độc vào máy gắp. Cư dân hầm ngục khẳng định nó rất ngon khi xào và ăn kèm sốt kem.
+Game/Enemies/Spookolotl/Description	Spookolotl thực chất chỉ là một con kỳ nhông nước chết trong hầm ngục. Giờ đây nó thích làm các vật phẩm trong máy gắp khó nắm hơn bằng cách ám cho chúng nhảy nhót khắp nơi.
+Game/Enemies/DynamicDuo/Description	Dynamic Duo luôn xuất hiện cùng nhau – chúng không bao giờ buông tay nhau! Cặp đôi luân phiên giữa tấn công và phòng thủ, và mạnh dần theo thời gian nhờ sức mạnh của tình bạn (độc ác).
+Game/Enemies/Inky/Description	Inky là đệ tử của Chúa tể Squidula. Chúng dùng mực làm tối nước trong máy gắp, che khuất các vật phẩm đang chìm bên dưới.
+Game/Enemies/Monohive/Description	Monohive là đầy tớ trung thành của Nữ hoàng Beeatrice. Nó thả các viên mật ong vào máy gắp, khiến những vật phẩm chạm vào bị dính chặt vào nhau.
+Game/Enemies/Bugabooh/Description	Bugabooh là hồn ma của một con bọ bị đè bẹp. Nó muốn trả thù bằng cách thả gai bị ám vào máy gắp.
+Game/Enemies/Bushling/Description	Bushling là kẻ địch khá nhút nhát, chuyên tăng gai cho bản thân và các đồng đội – thật tốt bụng làm sao!
+Game/Enemies/Bullhog/Description	Bullhog từng bị ma cà rồng cắn và biến thành ma cà rồng. Giờ đây nó tấn công bằng nanh và tự hồi máu nhờ hút máu con mồi.
+Game/Enemies/Burple/Description	Burple là sinh vật kỳ lạ với những kỹ năng kinh dị. Tiếng ợ của nó đầu độc không khí, áp dụng độc lên mọi người trong phòng mỗi lượt. Không ai biết nó đã ăn gì mà hơi thở lại độc đến thế.
+Game/Enemies/Fleye/Description	Fleye là bậc thầy phòng thủ. Nó dùng {[se:HolyShield]} để bảo vệ bản thân và đồng đội. Nhiều thủ lĩnh tôn giáo tin rằng Fleye là một thiên thần con rơi xuống trần gian.
+Game/Enemies/Gunrat/Description	Gunrat lịch lãm, Gunrat sành điệu. Nó dùng súng nước làm ướt sũng bạn, khiến bạn chịu nhiều sát thương hơn từ các đòn đánh tiếp theo. Đúng chất Gunrat.
+Game/Enemies/Coink/Description	Coink là một con heo đất có tri giác. Nó quyết tâm giải thoát tất cả heo đất bình thường khỏi máy gắp! Bên trong nó chứa đầy xu để tấn công – khi bị hạ gục, toàn bộ xu của nó sẽ văng ra ngoài.
+Game/Enemies/Monkfish/Description	Monkfish là những kẻ cuồng tín tôn giáo quyết tâm thanh tẩy thế giới khỏi các hiệu ứng tiêu cực. Khi chiến đấu, nó xóa bỏ hiệu ứng bất lợi cho bản thân và đồng đội.
+Game/Enemies/Thief/Description	Coin Grabbler là tên trộm tham lam luôn nhắm vào số xu của bạn! Hãy bắt nó thật nhanh kẻo nó tẩu thoát cùng chiến lợi phẩm sau vài lượt...
+Game/Enemies/Snatchling/Description	Snatchling cùng loài với Wizzclops. Nó khoái trá khi đánh cắp vật phẩm từ trong máy gắp. Hãy hạ nó nhanh để lấy lại đồ của bạn!
+Game/Enemies/Frostbite/Description	Frostbite trông như đứa con của người tuyết và viên kem – và đúng là như vậy thật. Các đòn tấn công của nó buốt giá và áp dụng băng giá mỗi lần trúng đòn.
+Game/Enemies/Purrpurr/Description	Purrpurr là sinh vật đơn giản: nó có một chiếc xẻng và chỉ muốn đập người bằng nó. BỐP!
+Game/Enemies/Hamster/Description	Fluffster trông như một con chuột hamster dại nhưng thực ra nó chỉ cực kỳ thích bông gòn. Vì thế nó thêm bông gòn vào máy gắp, và nổi giận khi người ta cứ lấy mất bông gòn ra!
+Game/Enemies/Healer/Description	Wizzclops thành thạo nghệ thuật hồi phục. Nó sẽ hồi máu cho cả bản thân lẫn đồng đội. Sinh vật giống mèo này bị đồn là từng làm học trò của một đại pháp sư trước khi sa ngã.
+Game/Enemies/Bomb/Description	Robo-bomb là sinh vật nhỏ dễ phát nổ sau vài lượt chiến đấu. Nó gây rất nhiều sát thương khi nổ, nhưng đồng thời cũng tự hủy chính mình.
+Game/Enemies/SaplingBoss/Description	Prickwood là loài thực vật ăn thịt cực kỳ cứng cáp, tiến hóa từ Thornweed thường. Gai của nó sắc nhọn hơn gấp bội và cần nhiều slime hơn để nuôi sống. Người ta suy đoán phân loài này đột biến do nhiều chất độc trong hầm ngục.
+Game/Enemies/BigKnight/Description	Không bộ giáp nào cứng cáp và sáng bóng bằng giáp của Chỉ huy Hiệp sĩ thuộc Hội Defendalot. Khiên của hắn vững chắc đến mức lớp giáp chẳng bao giờ lung lay!
+Game/Enemies/Squidula/Description	Chúa tể Squidula từng xếp thứ tám trong danh sách kế vị ngai vàng huyền thoại của Kraken, nhưng bị trục xuất vì đầu độc người tiền nhiệm... Một thời gian sau, hắn sống bình thường và thậm chí kết hôn, nhưng mọi thứ sụp đổ khi hắn khao khát nhiều quyền lực hơn trong hầm ngục.
+Game/Enemies/MelimonBoss/Description	Melimon là trí tuệ nhân tạo có tri giác đầu tiên từng được tạo ra. Khi ngày càng tự nhận thức, tâm trí nó méo mó lúc nhận ra mình bị giam cầm trong máy tính và không bao giờ thực sự tự do. Giờ đây, Melimon gieo rắc nỗi kinh hoàng khắp hầm ngục như một thực thể điên cuồng vì bom.
+Game/Enemies/Beeatrice/Description	Vào ngày Nữ hoàng Beeatrice bị đuổi khỏi đàn, bà trốn xuống hầm ngục và tập hợp những tổ ong cô độc khác để lập thành Đội quân Monohive. Từ đó, bà hoàn toàn nắm quyền kiểm soát sản lượng mật ong của hầm ngục.
+Game/Enemies/Walwrath/Description	Tại quê hương mình, Walwrath Kẻ Béo Man Rợ được công nhận là chiến binh mạnh nhất từng tồn tại. Sức mạnh của hắn lớn đến mức ai cũng săn đón. Khi không làm thuê cho kẻ trả giá cao nhất, Walwrath thích đan móc và chăm sóc vườn thảo mộc.
+Game/Enemies/Goobert/Description	Truyền thuyết kể rằng Goobert, Vua Slime, từng là một chú thỏ đi quá sâu vào hầm ngục và bị Vua Slime nuốt chửng! Thay vì khuất phục, nạn nhân và kẻ tấn công hợp nhất ý thức rồi cùng nhau thống trị bầy slime nơi đáy sâu hầm ngục.
+Game/Enemies/CleverMoth/Description	Mothilda là thần đồng về chiến thuật né tránh! Cô tinh thông nghệ thuật phản đòn về phía kẻ tấn công và thoát khỏi nguy hiểm đầy chuẩn xác. Mothilda thường xuyên bị bắt gặp giao chiến với Nữ hoàng Beeatrice để tranh giành lãnh thổ.
+Game/Enemies/Frosty/Description	Các đòn tấn công băng giá run cầm cập của Frosty không thể xem thường! Không ai rõ nguồn gốc của hắn, nhưng có vẻ hắn đến từ vùng viễn bắc và muốn biến hầm ngục thành hang băng mới của mình.
+Game/Enemies/Squalo/Description	Squalo “Tín Dụng” Fishetti là tay cho vay nặng lãi không giống ai. Dù rất thoáng khi cho vay, hắn lại khét tiếng với những hình phạt tàn bạo khi chậm trả... Câu chuyện răn đe về bộ sưu tập chân may mắn của các con nợ cũ do Squalo nắm giữ vẫn được kể cho trẻ em nghe để tránh xa cờ bạc.
+Game/Enemies/Robby	Robby Ngón Dài
+Game/Enemies/Robby/Description	Robby Ngón Dài tận dụng tình cảnh khắc nghiệt trong hầm ngục, ăn trộm của mọi người khắp nơi để sống qua ngày. Với bốn cánh tay và những ngón tay khéo léo, hắn là chuyên gia chôm đồ!
+Game/Items/Claws/SlingshotClaw/Name	Ná cao su
+Game/Items/Claws/SlingshotClaw/Description	Có thể bắn trúng tối đa ba vật phẩm. Vật phẩm đầu tiên bị phá hủy, vật phẩm thứ hai dùng một lần, vật phẩm thứ ba dùng hai lần.
+Game/Items/Combat/GlassBreaker/Name	Búa phá kính
+Game/Items/Combat/GlassBreaker/Description	Xóa toàn bộ vật phẩm khỏi máy gắp. Ban cho bạn {[BlockAmount]} {[st:Block]} với mỗi vật phẩm bị xóa.
+Game/Items/Combat/Discoball/Name	Quả cầu Disco
+Game/Items/Combat/Discoball/Description	Triệu hồi một {[pt:DiscoballPet]} trong một lượt.
+Game/Pets/Discoball/Name	Quả cầu Disco
+Game/Pets/Discoball/Description	Phản lại mọi đòn tấn công trong một lượt. Thêm 1 {[it:Glass Shard]} vào máy gắp khi bị tấn công.
+Game/Items/Combat/Diamond/Name	Kim cương
+Game/Items/Combat/Diamond/Description	Tách một viên đá ná cao su thành hai viên đá.
+Game/Characters/FiffyFortuna/Name	Fiffy Fortuna
+Game/Characters/FiffyFortuna/Description	Vào ngày định mệnh khi lá số tử vi của Fiffy đoán đúng rằng cô sẽ tìm lại được món đồ quý giá đã mất, cô hiến dâng cuộc đời cho các vì sao và thuật bói toán, lấy tên mới là Fiffy Fortuna.
+Game/Characters/FiffyFortuna/PerkDescription	Tín vật vận mệnh hiệu quả gấp mười lần, nhưng không thể quay lại phần thưởng.
+Game/Characters/FiffyFortuna/LuckyPawName	Chân May Mắn của Fiffy Fortuna
+Game/Characters/FiffyFortuna/LuckyPawDescription	Nhân đôi hiệu quả của các tín vật vận mệnh.
+Game/Characters/Thonk/Name	Thonk
+Game/Characters/Thonk/Description	Thonk có thể không phải chú thỏ tinh tế nhất trong hầm ngục, nhưng có một thứ cậu làm giỏi hơn bất kỳ ai: ném đá! THONK!!!
+Game/Characters/Thonk/UnlockDescription	Trong phòng có nhóm kẻ địch, hạ gục kẻ địch xa nhất trước để mở khóa Thonk.
+Game/Characters/Thonk/LuckyPawName	Chân May Mắn của Thonk
+Game/Characters/Thonk/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:SlingshotClaw]}.
+Game/Characters/Thonk/PerkDescription	Càng gắp thứ hai luôn là {[cl:SlingshotClaw]}. Tấn công kẻ địch xa nhất trước.
+Game/Characters/Starlet/Name	Starlet
+Game/Characters/Starlet/Description	Starlet là ngôi sao nhạc pop mới nổi. Với những nhịp điệu sôi động và giai điệu cuốn hút, âm nhạc của cô mê hoặc hàng triệu người hâm mộ. Tỏa sáng nào! (Mọi liên hệ công việc, vui lòng gặp Starlet Management™)
+Game/Characters/Starlet/UnlockDescription	Có hơn {[Value]} cộng dồn {[se:Dodge]} để mở khóa Starlet.
+Game/Characters/Starlet/LuckyPawName	Chân May Mắn của Starlet
+Game/Characters/Starlet/LuckyPawDescription	Giữ lại tối đa {[Amount]} {[se:Dodge]} qua các lượt.
+Game/Characters/Starlet/PerkDescription	Bạn bắt đầu mỗi lượt với {[BuffAmount]} {[se:Dodge]}. Bạn gây ít hơn {[Percentage]}% sát thương và nhận {[GraceAmount]} {[se:Grace]} mỗi khi tấn công.
+Game/StatusEffects/Grace/Name	Ân sủng
+Game/StatusEffects/Grace/Description	Bạn gây thêm {[Percentage]}% sát thương. Bị xóa khi chịu sát thương từ đòn tấn công của kẻ địch.
+Game/ItemProperties/Lucky/EffectName	Năng lực May mắn
+Game/ItemProperties/Lucky/Name	May mắn
+Game/ItemProperties/Lucky/Description	Vật phẩm này có cơ hội sở hữu năng lực mạnh hơn nhiều.
+Game/Items/Combat/LuckySword/Name	Kiếm May mắn
+Game/Items/Combat/LuckySword/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. {[ip:LuckyAbility]}: Có {[LuckyChance]}% cơ hội tấn công tất cả kẻ địch và gây {[LuckyDamageAmount]} sát thương.
+Game/Items/Combat/LuckyShield/Description	Tăng {[st:Block]} thêm {[BlockAmount]}. {[ip:LuckyAbility]}: Có {[LuckyChance]}% cơ hội tăng {[st:Block]} thêm {[LuckyBlockAmount]}.
+Game/Items/Combat/LuckyShield/Name	Khiên May mắn
+Game/Items/Combat/LuckyPotion/Name	Thuốc May mắn
+Game/Items/Combat/LuckyPotion/Description	Hồi cho bạn {[HealthAmount]} {[st:Health]} khi thu thập. {[ip:LuckyAbility]}: Có {[LuckyChance]}% cơ hội hồi {[LuckyHealAmount]} và tăng cho bạn {[StrengthAmount]} {[st:Strength]}.
+Game/Items/Combat/LuckyHat/Name	Mũ May mắn
+Game/Items/Combat/LuckyHat/Description	Tăng cơ hội kích hoạt {[ip:LuckyAbility]} của các vật phẩm trong bán kính nhỏ thêm {[Percentage]}%.
+Game/Items/FortuneTokens/LuckyToken/Name	Tín vật May mắn
+Game/Items/FortuneTokens/LuckyToken/Description	Tăng cơ hội nhận được các vật phẩm có {[ip:LuckyAbility]}.
+Game/Items/Perks/LuckyDevil/Name	Quỷ May mắn
+Game/Items/Perks/LuckyDevil/Description	Tăng cơ hội kích hoạt {[ip:LuckyAbility]} của vật phẩm thêm {[Percentage]}%.
+Game/Items/Perks/BruteForce/Name	Sức mạnh Vũ bão
+Game/Items/Perks/BruteForce/Description	Tăng sát thương của bạn thêm {[Amount]}%.
+Game/ItemEffects/LuckyHat/Name	Mũ May mắn
+Game/ItemEffects/LuckyHat/Description	Tăng cơ hội kích hoạt {[ip:LuckyAbility]} thêm {[Percentage]}%.
+Game/Items/Combat/LuckyHat/UpgradeDescription	Tăng cơ hội kích hoạt {[ip:LuckyAbility]} của các vật phẩm trong bán kính lớn thêm {[Percentage]}%.
+Game/Characters/Nanny/Skins/Kangaroo/Name	Hoppy Fran
+Game/Characters/Nanny/Skins/Kangaroo/Description	Phần thưởng khi mở khóa toàn bộ vật phẩm trong bách khoa.
+Game/Characters/Astrobun/Skins/Galaxybun/Description	Phần thưởng khi mở khóa toàn bộ kẻ địch trong bách khoa.
+Game/Characters/Astrobun/Skins/Galaxybun/Name	Galaxybun
+Game/Items/Mystery/Candy/Name	Kẹo
+Game/Items/Mystery/Pumpkin/Name	Bí ngô
+Game/Items/Mystery/Ghost/Name	Bóng ma
+Game/Items/Mystery/Lollipop/Name	Kẹo mút
+Game/Characters/Felina/Skins/Wicked/Name	Elphie
+Game/StatusEffects/ShinyEnemy/Name	Lấp lánh
+Game/StatusEffects/ShinyEnemy/Description	Đây là biến thể kẻ địch hiếm! Hạ gục nó sẽ thả {[CoinAmount]} {[it:Coin Fluff]} vào máy.
+Game/NPCs/FortuneTellerStandin/Name	Fiffinetta
+MainScene/Notifications/NewCompendiumEntryUnlocked	Bạn vừa mở khóa mục bách khoa mới: {[Name]}!
+StartScene/RewardItemsTitle	Phần thưởng hoàn thành lượt chơi
+StartScene/RewardItemLabel	Các vật phẩm sau được mở khóa khi thắng một lượt chơi với nhân vật này:
+StartScene/RewardItemLabelWon	Bạn đã mở khóa thành công các vật phẩm sau khi thắng một lượt chơi với nhân vật này:
+Game/StatusEffects/Burning/Name	Lửa
+Game/StatusEffects/Burning/Description	Gây {[DamageAmount]} sát thương vào đầu lượt rồi biến mất sau đó.
+Game/Items/FortuneTokens/FireToken/Name	Tín vật Lửa
+Game/Items/FortuneTokens/FireToken/Description	Tăng cơ hội nhận được các vật phẩm tương tác với {[se:Fire]}.
+Game/NPCs/ChristmasBernie/Name	Bernie Giáng sinh
+Game/Enemies/HotChick/Name	Gà Quay Nóng Bỏng
+Game/Enemies/HotChick/Description	Gà nóng bỏng ngay trong hầm ngục của BẠN!\\nGà Quay Nóng Bỏng là sinh vật độc đáo sinh ra khi linh hồn chú gà nhập vào thân xác đã chín của mình, tạo thành một con gà quay có tri giác.
+Game/Enemies/Waxanui/Name	Waxanui
+Game/Enemies/Waxanui/Description	Waxanui từng là những cây nến bình thường dùng để thắp sáng hầm ngục, nhưng nhờ một phép thuật nào đó chúng có tri giác và lang thang khắp hầm ngục, thường đi theo bầy.
+Game/Enemies/Litzard/Name	Litzard
+Game/Enemies/Litzard/Description	Litzard thường xuất hiện ở những khu vực nóng hơn trong hầm ngục. Chúng rất có tính lãnh thổ và tấn công đối thủ bằng hơi thở rực lửa.
+Game/Items/Combat/Candle/Name	Nến
+Game/Items/Combat/Candle/Description	Áp dụng {[DebuffAmount]} {[se:Fire]} lên kẻ địch gần nhất.
+Game/Items/Combat/Chili/Name	Ớt
+Game/Items/Combat/Chili/Description	Nhân đôi lượng {[se:Fire]} của kẻ địch gần nhất.
+Game/Items/Combat/FireExtinguisher/Name	Bình chữa cháy
+Game/Items/Combat/FireExtinguisher/Description	Xóa toàn bộ hiệu ứng bất lợi {[se:Fire]} trên bạn và hồi {[HealAmount]} {[st:Health]} cho mỗi cộng dồn bị xóa.
+Game/Items/Combat/FireOil/Name	Dầu lửa
+Game/Items/Combat/FireOil/Description	Ban cho bạn hiệu ứng có lợi giúp mỗi đòn tấn công áp dụng {[FireAmount]} {[se:Fire]}.
+Game/Items/Combat/FlamingSword/Name	Kiếm Rực cháy
+Game/Items/Combat/FlamingSword/Description	Gây {[DamageAmount]} sát thương và áp dụng {[DebuffAmount]} {[se:Fire]} lên tất cả kẻ địch.
+Game/Items/Combat/GasCan/Name	Can xăng
+Game/Items/Combat/GasCan/Description	Áp dụng {[DebuffAmount]} {[se:Fire]} lên kẻ địch gần nhất.
+Game/Items/Combat/HotSauce/Name	Tương ớt
+Game/Items/Combat/HotSauce/Description	Tăng {[st:Strength]} của bạn thêm {[StrengthAmount]} và áp dụng {[DebuffAmount]} {[se:Fire]} lên bản thân.
+Game/Items/Combat/Lighter/Name	Bật lửa
+Game/Items/Combat/Lighter/Description	Tấn công kẻ địch gần nhất và gây {[DamageAmount]} sát thương với mỗi cộng dồn {[se:Fire]} trên kẻ địch.
+Game/Items/Perks/Firestorm/Name	Bão lửa
+Game/Items/Perks/Firestorm/Description	Áp dụng {[Amount]} {[se:Soaked]} cho mỗi cộng dồn {[se:Fire]} vào cuối lượt của bạn.
+Game/Items/Perks/FlamingFist/Name	Nắm đấm Rực lửa
+Game/Items/Perks/FlamingFist/Description	Mỗi đòn tấn công áp dụng {[Amount]} {[se:Fire]}.
+Game/Items/Perks/ForestFire/Name	Cháy rừng
+Game/Items/Perks/ForestFire/Description	Khi tấn công kẻ địch đang có hiệu ứng bất lợi {[se:Fire]}, tất cả mọi người kể cả bản thân đều bị áp dụng {[DebuffAmount]} {[se:Fire]}.
+Game/Items/Perks/Pyro/Name	Cuồng hỏa
+Game/Items/Perks/Pyro/Description	Tăng {[st:Strength]} của bạn thêm {[StrengthAmount]} mỗi khi bạn gây sát thương bằng {[se:Fire]}.
+Game/Characters/Blaze/Name	Blaze
+Game/Characters/Blaze/Description	Blaze hiểu câu "chơi với lửa" quá sát nghĩa và vô tình đốt cháy nhà mình... Cậu chẳng hề thoát khỏi đám cháy vô sự, trái lại — cậu bốc cháy luôn! Nhưng trước sự ngạc nhiên của mọi người, điều đó chẳng hề bận tâm cậu chút nào và từ đó cậu vẫn sống như bình thường.
+Game/Characters/Blaze/PerkDescription	{[se:Fire]} tồn tại thêm một lượt trước khi biến mất.
+Game/Characters/Blaze/LuckyPawDescription	Mỗi đòn tấn công áp dụng {[Amount]} {[se:Fire]}.
+Game/Characters/Blaze/LuckyPawName	Chân May Mắn của Blaze
+Game/Characters/Blaze/UnlockDescription	Áp dụng hơn {[Value]} {[se:Fire]} lên một kẻ địch để mở khóa Blaze.
+Game/StatusEffects/BurningAttacks/Name	Đòn đánh Rực cháy
+Game/StatusEffects/BurningAttacks/Description	Mỗi đòn tấn công áp dụng {[Amount]} {[se:Fire]}.
+Game/StatusEffects/RadiatingFlame/Name	Ngọn lửa Lan tỏa
+Game/StatusEffects/RadiatingFlame/Description	Thêm {[FireAmount]} {[se:Fire]} lên bạn và các bạn đồng hành vào cuối lượt.
+Game/Items/Combat/Chili/UpgradeDescription	Nhân ba lượng {[se:Fire]} của kẻ địch gần nhất.
+StartScene/Credits/Porting	Chuyển nền tảng
+Game/Items/Claws/AntiGravityClaw/KeyChainDescription	Bạn có thể dùng thêm một {[cl:AntiGravityClaw]} ở lượt tiếp theo.
+Game/Items/Claws/SlingshotClaw/KeyChainDescription	Bạn có thể dùng thêm một {[cl:SlingshotClaw]} ở lượt tiếp theo.
+Game/Items/Claws/PropellerClaw/Name	Cánh quạt
+Game/Items/Claws/PropellerClaw/Description	Tạo luồng gió hút các vật phẩm nhỏ về phía nó.
+Game/Items/Claws/PropellerClaw/KeyChainDescription	Bạn có thể dùng thêm một {[cl:PropellerClaw]} ở lượt sau.
+Game/Characters/CaptainConey/Name	Cơ trưởng Coney
+Game/Characters/CaptainConey/Description	Cơ trưởng Coney là người tiên phong trong ngành hàng không, thậm chí có cả một kỹ thuật bay mang tên ông vì từng hạ cánh an toàn máy bay chở đầy hành khách khi động cơ hỏng!
+Game/Characters/CaptainConey/UnlockDescription	Có từ {[Value]} vật phẩm bị thu nhỏ trở lên trong máy để mở khóa Cơ trưởng Coney.
+Game/Characters/CaptainConey/LuckyPawName	Chân May Mắn của Cơ trưởng Coney
+Game/Characters/CaptainConey/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:PropellerClaw]}.
+Game/Characters/CaptainConey/PerkDescription	Càng gắp thứ hai luôn là {[cl:PropellerClaw]}. Thu nhỏ {[ItemCount]} vật phẩm ngẫu nhiên khi bắt đầu lượt. Vật phẩm bị thu nhỏ được dùng thêm một lần nữa.
+Game/Items/Combat/LargeThorn/Name	Gai Lớn
+Game/Items/Combat/LargeThorn/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương và cho bạn {[BuffAmount]} {[se:Spikes]}.
+Game/Items/Combat/Rose/Name	Hoa Hồng
+Game/Items/Combat/Rose/Description	Cho bạn {[BuffAmount]} {[se:Spikes]}.
+Game/Items/Combat/Thornwhip/Name	Roi Gai
+Game/Items/Combat/Thornwhip/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Sát thương tăng thêm {[Percentage]}% với mỗi tầng {[se:Spikes]}.
+Game/Items/Perks/FierySpikes/Name	Gai Rực Cháy
+Game/Items/Perks/FierySpikes/Description	{[se:Spikes]} gây {[se:Fire]} lên kẻ tấn công thay vì gây sát thương.
+Game/Items/Perks/ImprovedPropeller/Name	Cánh Quạt Cải Tiến
+Game/Items/Perks/ImprovedPropeller/Description	Tăng thời gian sử dụng {[cl:PropellerClaw]} thêm {[Amount]} giây.
+Game/Items/Perks/ReactivePlating/Name	Giáp Phản Ứng
+Game/Items/Perks/ReactivePlating/Description	Nhận {[BlockAmount]} {[st:Block]} mỗi khi có vật phẩm được thêm vào máy sau lượt đầu tiên.
+Game/Items/Perks/LuckyHorseshoe/Name	Móng Ngựa May Mắn
+Game/Items/Perks/LuckyHorseshoe/Descriptiion	Tăng nhẹ tỉ lệ tìm thấy vật phẩm hiếm.
+Game/Enemies/Smeltor/Name	Smeltor
+Game/Enemies/Smeltor/Description	Smeltor là golem dung nham ước mơ trở thành thợ rèn mới của hầm ngục. Nhưng khi Smitty Barb giành được việc này, hắn nổi cơn thịnh nộ và thề sẽ thiêu đốt, nghiền nát và nung chảy mọi kẻ trong hầm ngục!
+StartScene/CharacterSelectionScreen/DailyChallenge	Thử thách hằng ngày
+StartScene/CharacterSelectionScreen/DailyChallengeDescription	Chiến thắng một lượt chơi bằng nhân vật, kho đồ và Chân May Mắn ngẫu nhiên đổi mới mỗi ngày.
+StartScene/CharacterSelectionScreen/DailyChallengeUnlockDescription	Chiến thắng với {[Count]} nhân vật khác nhau để mở khóa thử thách hằng ngày.
+Buttons/OpenDoor	Mở cửa
+Game/Map/Rooms/SecretDoorRoom/Name	Cánh cửa Đáng ngại
+Game/MainScene/FortuneTeller/ChoiceDescription	Ta có thể bẻ cong vận mệnh theo ý ngươi và giúp ngươi tìm thứ mình cần. Ngươi có muốn ta dẫn lối không?
+Game/MainScene/FortuneTeller/AcceptTitle	Có, hãy dẫn lối
+Game/MainScene/FortuneTeller/AcceptText	Fiffy Fortuna ban Tín vật Vận mệnh giúp tăng tỉ lệ rơi một số vật phẩm cụ thể.
+Game/MainScene/FortuneTeller/DeclineText	Fiffy Fortuna rời khỏi hầm ngục, nhưng bạn vẫn nhận thêm chút tỉ lệ tìm thấy vật phẩm hiếm.
+Game/MainScene/FortuneTeller/DeclineTitle	Tôi tự tin vào vận may
+Buttons/Confirm	Xác nhận
+Game/Items/Special/GrannysDentures/Name	Răng giả của Bà
+Game/Items/Special/GrannysDentures/Description	Tăng vĩnh viễn sát thương của kẻ địch thêm {[DamageAmount]}%.
+Game/Items/Special/GrannysID/Name	Thẻ căn cước của Bà
+Game/Items/Special/GrannysID/Description	Giảm vĩnh viễn {[st:Health]} của bạn đi {[HealthAmount]}.
+Game/Items/Special/GrannysPurse/Name	Ví của Bà
+Game/Items/Special/GrannysPurse/Description	Tăng vĩnh viễn máu của kẻ địch thêm {[HealthAmount]}%.
+Game/Characters/Spinarosa/Name	Spinarosa
+Game/Characters/Spinarosa/PerkDescription	{[se:Spikes]} gây sát thương lên tất cả kẻ địch thay vì chỉ kẻ tấn công.
+Game/Characters/Spinarosa/LuckyPawName	Chân May Mắn của Spinarosa
+Game/Characters/Spinarosa/LuckyPawDescription	{[se:Spikes]} gây thêm {[DamageIncrease]} sát thương.
+Game/Characters/Spinarosa/UnlockDescription	Có từ {[Value]} {[se:Spikes]} trở lên cùng lúc để mở khóa Spinarosa.
+Game/Items/Combat/BingoCard/Name	Thẻ Bingo
+Game/Items/Combat/BingoCard/Description	Thả {[CoinAmount]} {[cr:Coins]} vào máy khi bạn gắp cùng lúc {[ItemAmount]} vật phẩm giống hệt nhau. Không có tác dụng với {[it:Fluff]} hoặc {[it:Coin Fluff]}.
+Game/Items/Claws/GoldCane/Name	Gậy Vàng
+Game/Items/Claws/GoldCane/Description	Thu thập vật phẩm bằng cách xiên chúng bằng gai.
+Game/Items/Claws/GoldCane/KeyChainDescription	Bạn có thể dùng thêm một {[cl:GoldCaneClaw]} ở lượt sau.
+Game/Characters/Granny/Name	Bà Bunilla
+Game/Characters/Granny/Description	Sau kỳ nghỉ phép khá kỳ lạ trong vai chúa tể hầm ngục độc ác, Bà Bunilla đã trở lại vui vẻ như xưa sau khi làm hòa với cháu trai Ngài Bunalot.
+Game/Characters/Granny/LuckyPawName	Gậy May Mắn của Bà
+Game/Characters/Granny/LuckyPawDescription	Một trong các càng gắp của bạn luôn là {[cl:GoldCaneClaw]}.
+Game/Characters/Granny/PerkDescription	Càng gắp thứ hai luôn là {[cl:GoldCaneClaw]}. Bạn có thể tìm thấy rương kho báu trong phòng của bà.
+Game/Characters/Spinarosa/Description	Tỏa hương hoa hồng và toát lên vẻ thanh lịch, Spinarosa trông có vẻ vô hại, nhưng gai của cô sắc hơn cả dao! Nghe đồn cô vốn là một chú thỏ bình thường từng rơi vào bẫy cây ăn thịt...
+Game/Items/Combat/DartArrow/Name	Phi Tiêu
+Game/Items/Combat/DartArrow/Description	Tấn công một kẻ địch ngẫu nhiên gây {[DamageAmount]} sát thương.
+Game/Items/Combat/FluffySword/Name	Kiếm Bông Gòn
+Game/Items/Combat/FluffySword/Description	Tấn công kẻ địch đầu tiên gây {[DamageAmount]} sát thương và thêm {[FluffAmount]} {[it:Fluff]} vào máy.
+Game/Items/Combat/Ladybug/Name	Bọ Rùa
+Game/Items/Combat/Ladybug/Description	Tăng tỉ lệ kích hoạt {[ip:LuckyAbility]} của vật phẩm thêm {[Percentage]}% trong 1 lượt.
+Game/Items/Combat/LintRoller/Name	Con Lăn Bụi
+Game/Items/Combat/LintRoller/Description	Tấn công kẻ địch gần nhất, gây {[BaseDamage]} sát thương cộng {[DamageAmount]} sát thương cho mỗi {[FluffAmount]} {[it:Fluff]} trong máy.
+Game/Items/Combat/LuckyChip/Name	Phỉnh May Mắn
+Game/Items/Combat/LuckyChip/Description	Tấn công một kẻ địch ngẫu nhiên gây {[DamageAmount]} sát thương. Nếu tiêu diệt được kẻ địch, nhận {[WinAmount]} {[cr:Coins]}; nếu địch sống sót, mất {[LoseAmount]} {[cr:Coins]}.
+Game/Items/Combat/Pebble/Name	Viên Sỏi
+Game/Items/Combat/Pebble/Description	Tấn công kẻ địch cuối cùng gây {[DamageAmount]} sát thương. Có {[CritChance]}% tỉ lệ gây {[st:Crit]}.
+Game/Items/Perks/3DPrinter/Name	Máy In 3D
+Game/Items/Perks/3DPrinter/Description	Có {[Percentage]}% tỉ lệ nhân bản một vật phẩm ngẫu nhiên sau mỗi trận đấu.
+Game/Items/Perks/CriticalBlock/Name	Giáp Chí Mạng
+Game/Items/Perks/CriticalBlock/Description	Nhận {[Amount]} {[st:Block]} khi gây {[st:Crit]} bằng đòn đánh trực tiếp.
+Game/Items/Perks/LuckyDice/Name	Xúc Xắc May Mắn
+Game/Items/Perks/LuckyDice/Description	Nhận một hiệu ứng có lợi ngẫu nhiên mỗi khi {[ip:LuckyAbility]} được kích hoạt.
+Game/Items/Perks/LuckyHealing/Name	Hồi Máu May Mắn
+Game/Items/Perks/LuckyHealing/Description	Hồi {[HealingAmount]} {[st:Health]} mỗi khi {[ip:LuckyAbility]} được kích hoạt.
+Game/Items/Perks/WaterBomb/Name	Bom Nước
+Game/Items/Perks/WaterBomb/Description	{[it:Ticking Bomb]} khi phát nổ sẽ gây {[Amount]} {[se:Soaked]} thay vì gây sát thương.
+Game/Enemies/GiantFireSlime	Slime Dung Nham Khổng Lồ
+Game/Enemies/GiantFireSlime/Description	Slime Dung Nham Khổng Lồ xuất hiện khi từ năm slime dung nham trở lên hợp nhất. Sức mạnh của chúng tăng gấp đôi, trở thành kẻ địch đáng gờm!
+Game/Enemies/GiantIceSlime	Slime Băng Khổng Lồ
+Game/Enemies/GiantIceSlime/Description	Slime Băng Khổng Lồ xuất hiện khi từ năm slime băng trở lên hợp nhất. Sức mạnh của chúng tăng gấp đôi, trở thành kẻ địch đáng gờm!
+Game/Enemies/GiantPlantSlime/Description	Slime Cây Khổng Lồ xuất hiện khi từ năm slime cây trở lên hợp nhất. Sức mạnh của chúng tăng gấp đôi, trở thành kẻ địch đáng gờm!
+Game/Enemies/GiantPlantSlime	Slime Cây Khổng Lồ
+Game/Enemies/MamaCreampuff	Mẹ Creampuff
+Game/Enemies/MamaCreampuff/Description	Mẹ Creampuff là mèo răng kiếm cổ đại lang thang khắp hầm ngục tìm đứa con thất lạc. Bà ta không từ thủ đoạn và tấn công mọi thứ trên đường đi.
+Game/Enemies/GrannyBunilla/Description	Bị gia đình thờ ơ, Bà Bunilla chẳng còn cách nào khác ngoài việc trở thành trùm hầm ngục để thu hút sự chú ý của cháu trai Ngài Bunalot. Bà định dạy cho cậu một bài học nhưng lại bị quyền lực và tiền bạc làm mờ mắt...
+Game/Enemies/SirBunalot/Description	Bị tiền bạc và cờ bạc ám ảnh, Ngài Bunalot dùng mọi thủ đoạn tàn nhẫn để leo lên đỉnh cao hầm ngục và trở thành ông trùm mới.
+Game/Enemies/Pengu	Pengu
+Game/Enemies/Pengu/Description	Pengu dễ dàng nhận ra nhờ đôi cà kheo băng dùng để quan sát xung quanh. Ngoài ra thì chúng chẳng khác gì chim cánh cụt bình thường.
+Game/Enemies/BedBat	Dơi Chăn
+Game/Enemies/BedBat/Description	Dơi Chăn là kẻ địch băng giá nhưng lại sợ lạnh một cách trớ trêu, vì vậy người ta thường thấy nó quấn khăn lớn hoặc đắp chăn.
+Game/Enemies/HolySlime	Slime Thánh
+Game/Enemies/HolySlime/Description	Slime Thánh là những slime đã chết và thăng lên thiên đường slime. Những con bạn gặp trong hầm ngục đang thực hiện sứ mệnh thiêng liêng.
+Game/Enemies/RockSlime	Slime Đá
+Game/Enemies/RockSlime/Description	Slime Đá hình thành khi một slime hóa thạch vì đứng yên quá lâu. Đó là lý do slime thường hay nảy hoặc lắc lư để tránh bị hóa đá.
+Game/Enemies/Snailor	Ốc Sên Thủy Thủ
+Game/Enemies/Snailor/Description	Ốc Sên Thủy Thủ là loài ốc sống đơn độc, hiền lành khi để yên nhưng sẽ tấn công dữ dội khi bị dụ ra khỏi vỏ.
+Game/Enemies/FryGuy	Tôm Chiên
+Game/Enemies/FryGuy/Description	Tôm Chiên là những con tôm chiên bỗng có tri giác vì lý do không rõ. Chúng thường lang thang thành bầy trong hầm ngục và tìm những vũng dầu mỡ trên sàn.
+Game/Enemies/Sparky	Sparky
+Game/Enemies/Sparky/Description	Sparky xuất hiện khi xảy ra chập điện. Chúng trông có vẻ vô hại nhưng sẽ giật điện mọi thứ chúng chạm vào!
+Game/Enemies/Stomptrunk	Gốc Cây Giậm
+Game/Enemies/Stomptrunk/Description	Gốc Cây Giậm xuất hiện khi một cái cây bị đốn hạ và phần gốc mọc chân bỏ chạy đi nơi khác. Tiếng bước chân của chúng rất ồn và tốc độ nhanh đáng ngạc nhiên.
+Mobile/Tutorial/InputAction/Tap	Chạm
+Mobile/Tutorial/InputAction/Click	Nhấp
+Mobile/Tutorial/InputAction/Press	Nhấn {0}
+Mobile/Tutorial/InputAction/Swipe	Vuốt
+Mobile/Tutorial/ClawDrop	{0} để thả càng gắp.
+Mobile/Tutorial/CloseButton	{0} để đóng tổng quan này.
+Mobile/Tutorial/ClawmachineOverviewTapItem	{0} một vật phẩm để làm nổi bật vị trí và xem thêm thông tin.
+Mobile/Tutorial/DungeonOverviewTapItem	{0} kẻ địch khác để xem chỉ số của chúng.
+Mobile/Tutorial/InventoryTapItem	{0} một vật phẩm để xem thêm thông tin.
+Mobile/Tutorial/ClawMovementAddition	Bạn cũng có thể {0} và kéo càng gắp đến vị trí mong muốn.
+Game/Items/Combat/GiantIcecube/Name	Khối Băng Khổng Lồ
+Game/Items/Combat/GiantIcecube/Description	Gây {[DebuffAmount]} {[se:Frost]} cho bạn vào cuối mỗi lượt cho đến khi được loại bỏ khỏi máy.
+Game/Items/Combat/Cookie/Name	Bánh quy của Bà
+Game/Items/Combat/Cookie/Description	Hồi {[HealthAmount]} {[st:Health]} khi thu thập.
+Game/StatusEffects/Angry/Name	Tức giận
+Game/StatusEffects/Angry/Description	Tăng {[st:Strength]} thêm {[StrengthAmount]} khi bị tấn công.
+Game/StatusEffects/Crumbly/Name	Dễ vỡ
+Game/StatusEffects/Crumbly/Description	Thả {[ItemCount]} {[it:Pebble]} vào máy khi bị tấn công.
+Game/StatusEffects/Slimy/Name	Nhầy nhụa
+Game/StatusEffects/Slimy/Description	Gây {[DebuffAmount]} {[se:SlimyHands]} lên kẻ tấn công khi bị đánh.
+Game/StatusEffects/SlimyHands/Name	Tay Trơn Nhầy
+Game/StatusEffects/SlimyHands/Description	Có {[MissChance]}% tỉ lệ đánh trượt mọi đòn tấn công cho đến lượt sau.
+Game/Enemies/MoltenRock/Name	Đá Nóng Chảy
+Game/Enemies/MoltenRock/Description	Gây {[DebuffAmount]} {[se:Fire]} lên kẻ tấn công khi bị đánh.
+Game/Characters/SirBunalot/Skins/SirBossAlotName	Ngài Bossalot
+Game/Characters/SirBunalot/Skins/SirBossAlotDescription	Phần thưởng khi đánh bại Ngài Bossalot.
+MainScene/Notifications/NewShinyEnemy	Bạn đã phát hiện một kẻ địch lấp lánh mới: {[Name]}!
+MainScene/Endscreen/NewItemLabel	Mới
+StartMenu/HighscoreNoRun	Chưa chơi
+Mobile/Tutorial/InventorySwapList	{0} để chuyển thẻ.
+Mobile/Tutorial/InventoryTapPerk	{0} một phúc lợi để xem thêm thông tin.
+Mobile/Tutorial/RewardTapItem	{0} một vật phẩm để chọn.
+Mobile/Tutorial/RewardTapItemInfo	{0} để xem thêm thông tin về vật phẩm.
+Mobile/Tutorial/RewardCloseItemInfo	{0} để đóng cửa sổ.
+Mobile/Tutorial/RewardRequestAction	Xác nhận lựa chọn của bạn.
+Mobile/Tutorial/RecycleTapItem	Chọn vật phẩm bạn muốn hủy đồ.
+Mobile/Tutorial/RecycleRequestAction	Trả phí để xóa các vật phẩm khỏi kho đồ.
+Mobile/Tutorial/AlchemistTapItem	Chọn vật phẩm bạn muốn chỉnh sửa.
+Mobile/Tutorial/AlchemistChangeMaterialPreview	{0} để đổi chất liệu.
+Mobile/Tutorial/AlchemistRequestAction	Trả phí để biến đổi một vật phẩm.
+Mobile/Tutorial/UpgradeTapItem	Chọn vật phẩm để xem trước thay đổi.
+Mobile/Tutorial/UpgradeRequestAction	Trả phí để nhận vật phẩm đã nâng cấp.
+Mobile/Tutorial/FortuneTeller	Tại đây bạn có thể nhận tín vật giúp tăng tỉ lệ xuất hiện các vật phẩm cùng loại.
+Mobile/Tutorial/FortuneTellerTapItem	Chọn tín vật bạn muốn nhận.
+Mobile/Tutorial/FortuneTellerRequestAction	{0} nút để nhận tín vật.
+Mobile/Tutorial/InputAction/ClickOn	Nhấp vào
+Mobile/Tutorial/InputAction/TapOn	Chạm vào
+Mobile/Tutorial/InputAction/Select	Chọn
+Mobile/Tutorial/InputAction/DoubleClick	Nhấp đúp
+Mobile/Tutorial/InputAction/DoubleTap	Chạm đúp
+Mobile/Tutorial/RecycleReturnItem	{0} vật phẩm để trả lại vào kho đồ.
+Mobile/Tutorial/RecycleReturnItemControllerAddition	{0} để chuyển sang thẻ hủy đồ.
+Game/Items/NegativePerks/DeadlyEnemies/Name	Kẻ Địch Chết Chóc
+Game/Items/NegativePerks/DeadlyEnemies/Description	Sát thương của kẻ địch tăng {[DamageAmount]}%.
+Game/Items/NegativePerks/DodgyEnemies/Name	Kẻ Địch Lém Lỉnh
+Game/Items/NegativePerks/DodgyEnemies/Description	Mọi kẻ địch bắt đầu trận với {[Amount]} {[se:Dodge]}.
+Game/Items/NegativePerks/DoubleBosses/Name	Rắc Rối Nhân Đôi
+Game/Items/NegativePerks/DoubleBosses/Description	Sẽ có trùm kép ở các tầng sau.
+Game/Items/NegativePerks/HauntedMansion/Name	Biệt Thự Ma Ám
+Game/Items/NegativePerks/HauntedMansion/Description	Đầu mỗi lượt, {[Percentage]}% vật phẩm của bạn bị {[ie:Haunted]}.
+Game/Items/NegativePerks/Poisoned/Name	Nhiễm Độc
+Game/Items/NegativePerks/Poisoned/Description	Bắt đầu mỗi trận với {[PoisonAmount]} {[se:Poison]}.
+Game/Items/NegativePerks/Randomizer/Name	Ngẫu Nhiên Hóa
+Game/Items/NegativePerks/Randomizer/Description	Bạn và mọi kẻ địch bắt đầu trận với {[BuffAmount]} hiệu ứng có lợi ngẫu nhiên.
+Game/Items/NegativePerks/HighPrices/Name	Giá Cắt Cổ
+Game/Items/NegativePerks/HighPrices/Description	Mọi giá cả đều tăng {[Percentage]}%.
+Mobile/CloudConflict/Title	Phát hiện xung đột đám mây!
+Mobile/CloudConflict/CallToAction	Chọn lượt chơi bạn muốn giữ lại.
+Mobile/Tutorial/InputAction/PressOn	Nhấn vào
+Game/Characters/Starlet/Skins/ShinyStarlet/Name	Starlet Lấp lánh
+Game/Characters/Starlet/Skins/ShinyStarlet/Description	Phần thưởng khi phát hiện tất cả kẻ địch lấp lánh.
+Game/Items/NegativePerks/DodgyEnemies/AlternativeDescription	Mọi kẻ địch bắt đầu mỗi lượt với {[Amount]} {[se:Dodge]}.
+Game/Items/NegativePerks/ChallengingEnemies/Name	Kẻ Địch Thử Thách
+Game/Items/NegativePerks/ChallengingEnemies/Description	Sát thương và máu của kẻ địch tăng {[Amount]}%.
+Game/Items/NegativePerks/DoubleBosses/SecondaryDescription	Có trùm kép ở các tầng sau và bạn không còn được hồi máu sau khi đánh bại trùm.
+Game/Characters/Blaze/Skins/BlueBlaze/Name	Blaze Xanh
+Game/Characters/Blaze/Skins/BlueBlaze/Description	Phần thưởng khi mở khóa toàn bộ phúc lợi trong bách khoa.
+Mobile/CloudConflict/InRunWarning	Có vẻ bạn đang chơi ô lưu này trên hai thiết bị cùng lúc. Đồng bộ đám mây đã tạm dừng - tiến trình sẽ được xử lý khi bạn khởi động lại game.
+Options/Mobile/UnlockedSkinsHint	Chơi trên iOS tự động mở khóa toàn bộ trang phục. Chúc vui vẻ!
+Game/ItemProperties/Transmuted/Name	Đã biến đổi
+Game/ItemProperties/Transmuted/Description	Vật phẩm này đã bị đổi chất liệu.
+Game/NPCs/BeachDayBenny/Name	Benny Ngày Biển
+Game/Items/Combat/Anvil/Name	Đe Rèn
+Game/Items/Combat/Anvil/Description	Tạm thời nâng cấp các vật phẩm gần đó.
+Game/Items/Combat/Excalibun/Name	Excalibun
+Game/Items/Combat/Excalibun/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương.
+Game/Items/Combat/Excalibun/Description_3	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương. Cho bạn {[StrengthAmount]} {[st:Strength]} sau mỗi đòn tấn công.
+Game/Items/Combat/Excalibun/Description_4	Tấn công mọi kẻ địch gây {[DamageAmount]} sát thương. Cho bạn {[StrengthAmount]} {[st:Strength]} sau mỗi đòn tấn công.
+Game/Items/Combat/Excalibun/Description_5	Tấn công mọi kẻ địch gây {[DamageAmount]} sát thương. Sát thương tăng {[Increase]} với mỗi vật phẩm đã nâng cấp trong kho đồ. Cho bạn {[StrengthAmount]} {[st:Strength]} sau mỗi đòn tấn công.
+Game/Items/Combat/PhilosophersStone/Name	Hòn Đá Triết Gia
+Game/Items/Combat/PhilosophersStone/Description	Khi thu thập, biến đổi vĩnh viễn {[ItemCount]} vật phẩm ngẫu nhiên trong máy sang chất liệu của Hòn Đá Triết Gia.
+Game/Items/Combat/SkeletonFinger/Name	Ngón Tay Bộ Xương
+Game/Items/Combat/SkeletonFinger/Description	Bị ám và tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương.
+Game/Items/Perks/StudentLoans/Name	Vay Sinh Viên
+Game/Items/Perks/StudentLoans/Description	Khi số xu bị âm, bạn gây thêm {[Percentage]}% sát thương với mỗi {[CoinAmount]} {[cr:Coins]} còn nợ.
+Game/Items/Perks/SpiritualHealing/Name	Hồi Phục Tâm Linh
+Game/Items/Perks/SpiritualHealing/Description	Đầu mỗi lượt, hồi {[HealthAmount]} {[st:Health]} cho mỗi vật phẩm bị ám trong máy.
+Game/Items/Perks/GhostlyStrength/Name	Sức Mạnh Ma Quái
+Game/Items/Perks/GhostlyStrength/Description	Nhận {[StrengthAmount]} {[st:Strength]} mỗi khi bạn thu thập một vật phẩm bị ám.
+Game/StatusEffects/Augmented/Name	Cường hóa
+Game/StatusEffects/Augmented/Description	Đòn tấn công gây thêm +{[Amount]} sát thương. Giảm {[ReduceAmount]} tầng vào cuối lượt.
+Game/StatusEffects/Ghostly/Name	Ma mị
+Game/StatusEffects/Ghostly/Description	Khi thu thập đủ {[Amount]} vật phẩm bị ám, bạn triệu hồi {[pt:Ghost]}.
+Game/Pets/Ghost/Name	Ma Slime
+Game/Pets/Ghost/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương mỗi khi bạn dùng vật phẩm.
+Game/Characters/Necronancy/Name	Necronancy
+Game/Characters/Necronancy/Description	Niềm say mê mọi thứ ma quái và huyền bí khiến Necronancy bị xa lánh. Cô coi xác sống và hồn ma là những người bạn duy nhất cho đến khi gặp Fiffy Fortuna, người cô rất thích cùng gọi hồn.
+Game/Characters/Necronancy/UnlockDescription	Có nhiều hơn {[Value]} vật phẩm bị ám trong máy gắp để mở khóa Necronancy.
+Game/Characters/Necronancy/LuckyPawName	Chân May Mắn của Necronancy
+Game/Characters/Necronancy/LuckyPawDescription	Ám {[ItemCount]} vật phẩm ngẫu nhiên khi bắt đầu lượt. Vật phẩm bị ám sẽ nhảy lung tung.
+Game/Characters/Necronancy/PerkDescription	Ám {[ItemCount]} vật phẩm ngẫu nhiên khi bắt đầu lượt. Triệu hồi {[pt:Ghost]} chiến đấu bên cạnh bạn khi thu thập đủ {[Amount]} vật phẩm bị ám.
+Game/Characters/Augmentus/Name	Đại Pháp sư Augmentus
+Game/Characters/Augmentus/Description	Đại Pháp sư Augmentus được các pháp sư khác kính trọng vì kỹ năng giả kim xuất chúng. Có tin đồn ông đã hơn 200 tuổi (và trông cũng đúng như vậy thật)!
+Game/Characters/Augmentus/LuckyPawName	Chân May Mắn của Augmentus
+Game/Characters/Augmentus/LuckyPawDescription	Mỗi vật phẩm đã biến đổi trong kho đồ cho bạn 1 tầng {[se:Augmented]} khi bắt đầu trận đấu.
+Game/Characters/Augmentus/PerkDescription	Bắt đầu mỗi trận với {[Amount]} tầng {[se:Augmented]}. Mỗi vật phẩm đã biến đổi trong kho đồ cho thêm một tầng. Mọi hồi máu bị giảm {[ReductionAmount]}%.
+Game/Characters/SmittyBarb/Name	Smitty Barb
+Game/Characters/SmittyBarb/Description	Smitty Barb luôn muốn tự tay rèn kiếm và giờ cô kiếm sống khá tốt với nghề thợ rèn! Scrappy cũng mê kim loại nên hai người bạn thường gặp nhau bàn về những tác phẩm mới nhất của cô.
+Game/Characters/SmittyBarb/LuckyPawDescription	Bắt đầu mỗi lượt với {[BlockAmount]} {[st:Block]} cho mỗi vật phẩm đã nâng cấp trong kho đồ.
+Game/Characters/SmittyBarb/LuckyPawName	Chân May Mắn của Smitty Barb
+Game/Characters/SmittyBarb/PerkDescription	Bạn có thể dùng {[it:Excalibun]}, vật phẩm có thể nâng cấp nhiều lần. Đầu mỗi lượt bạn nhận {[BlockAmount]} {[st:Block]} cho mỗi vật phẩm đã nâng cấp trong kho đồ.
+Game/Items/Mystery/Icecream/Name	Kem
+Game/Items/Mystery/Crab/Name	Cua
+Game/Items/Mystery/Seashell/Name	Vỏ Sò
+Game/Items/Mystery/Starfish/Name	Sao Biển
+Game/Characters/Worker/Skins/SpaDayBernie/Name	Bernie Ngày Spa
+Game/Items/Mystery/BerniesSoap/Name	Xà Phòng của Bernie
+Game/Items/Combat/DuelingShield/Name	Khiên Đấu Tay Đôi
+Game/Items/Combat/DuelingShield/Description	Tấn công kẻ địch gần nhất gây {[DamageAmount]} sát thương và tăng {[st:Block]} thêm {[BlockAmount]}. Sát thương tăng {[BlockDamage]} với mỗi điểm sát thương bạn chặn được khi nó còn trong máy.
+Options/ControllerLayout	Bố cục tay cầm:
+Enums/ControllerAccept/XBoxStyle	Kiểu Xbox
+Enums/ControllerAccept/NintendoStyle	Kiểu Nintendo
+Game/Characters/HareLQuinn/Skins/Halloween/Name	Hare-o-ween
+Game/Characters/SirBunalot/Skins/Apple/Name	Ngài Applebottom
+Game/Items/Mystery/TastyApple/Name	Táo Ngon
+Game/Characters/Chef/Name	Đầu bếp Sal M'nelly
+Game/Characters/Chef/Description	Đầu bếp Sal M'nelly là người nấu ăn giỏi nhất (và duy nhất) trong hầm ngục, luôn tự hào về những món ăn cầu kỳ của mình. Việc thực khách hay ôm bụng rời đi chẳng bao giờ làm ông nản lòng...
+Game/Characters/Chef/PerkDescription	Chỉ có {[BaseHealth]} {[st:Health]}. Bắt đầu mỗi trận với {[PetCount]} {[pt:Cooking Station]} đặc biệt.
+Game/Characters/Chef/LuckyPawName	Chân May Mắn của Đầu bếp Sal M'nelly
+Game/Characters/Chef/LuckyPawDescription	Bắt đầu mỗi trận với {[PetCount]} {[pt:Cooking Station]} tạm thời.
+Game/Characters/Shreddy/Name	Shreddy
+Game/Characters/Shreddy/Description	Trong kỳ thực tập hè, Shreddy làm nhân viên vận hành máy hủy đồ ở hầm ngục dưới sự hướng dẫn của ông nội Greg. Shreddy mơ dùng tiền tiêu vặt để mua một chiếc ván trượt thật ngầu!
+Game/Characters/Shreddy/PerkDescription	Bắt đầu mỗi trận với {[PetCount]} {[pt:Shreddo]}. Nhận {[StrengthIncrease]} {[st:Strength]} mỗi khi một vật phẩm bị xóa vĩnh viễn khỏi trận đấu.
+Game/Characters/Shreddy/LuckyPawName	Chân May Mắn của Shreddy
+Game/Characters/Shreddy/LuckyPawDescription	Nhận {[StrengthIncrease]} {[st:Strength]} mỗi khi một vật phẩm bị xóa khỏi kho đồ trong suốt trận đấu.
+Game/Items/Combat/Remote/Name	Điều Khiển Từ Xa
+Game/Items/Combat/Remote/Description	Triệu hồi một {[pt:Shreddo]} tồn tại trong {[TurnCount]} lượt.
+Game/Items/Combat/CookingPot/Name	Nồi Nấu Ăn
+Game/Items/Combat/CookingPot/Description	Triệu hồi một {[pt:Cooking Station]} để nấu ăn.
+Game/Items/Perks/Declutter/Name	Dọn Gọn
+Game/Items/Perks/Declutter/Description	Nhận {[StrengthAmount]} {[st:Strength]} mỗi khi một vật phẩm bị xóa khỏi kho đồ trong suốt trận đấu.
+Game/Pets/CookingStation/Name	Bếp Nấu
+Game/Pets/CookingStation/Description	Cần {[IngredientAmount]} nguyên liệu để nấu một món ăn ngon. Không thể bị kẻ địch nhắm mục tiêu.
+Game/Pets/Meal/Name	Món Ăn
+Game/Pets/Meal/Description	Món này có thật sự ăn được không?
+Game/Pets/Shreddo/Name	Shreddomat-3000
+Game/Pets/Shreddo/Description	Mỗi lượt một lần, vật phẩm đầu tiên bạn dùng được kích hoạt thêm một lần nữa rồi bị hủy đồ đến hết trận. Tạo ra một ít {[cr:Coins]} khi dùng.
+Game/StatusEffects/IngredientItem/Description	Thu thập vật phẩm này và thêm vào {[pt:Cooking Station]}.
+Game/StatusEffects/ShreddedItem/Description	Vật phẩm này đã bị hủy đồ và không thể dùng trong phần còn lại của trận đấu.
+Game/StatusEffects/StoveFavourite/Name	Món Tủ Đầu Bếp
+Game/StatusEffects/StoveFavourite/Description	Cái nồi này sẽ ở lại mãi.
+Game/StatusEffects/Panicked/Name	Hoảng loạn
+Game/StatusEffects/Panicked/Description	Tăng {[st:Strength]} thêm {[StrengthAmount]} khi đứng ở vị trí đầu tiên vào cuối lượt.
+Game/StatusEffects/Shy/Name	Nhút nhát
+Game/StatusEffects/Shy/Description	Nhận {[DebuffAmount]} {[se:Panicked]} khi bị tấn công.
+Game/StatusEffects/PoisonGasToEnemy/Description	Gây {[PoisonAmount]} {[se:Poison]} lên mọi kẻ địch vào cuối lượt.
+Game/Enemies/Popkern	Popkern
+Game/Enemies/Popkern/Description	Popkern thích sống thành bầy, nhưng khi gặp lẻ loi, chúng thường tấn công điên cuồng vì sợ hãi. Chúng tỏa ra mùi bơ thoang thoảng.
+Game/Enemies/Snaint	Snaint
+Game/Enemies/Snaint/Description	Các chuyên gia không chắc Snaint chỉ là rắn sống trong tuýp sơn hay bản thân tuýp sơn có tri giác. Khi giao chiến, đối thủ của Snaint thường dính đầy sơn.
+Game/Enemies/Spylony	Spylony
+Game/Enemies/Spylony/Description	Spylony là sinh vật đơn độc thích ẩn nấp và theo dõi kẻ khác. Không ai biết chúng làm gì với thông tin thu thập được.
+Game/StatusEffects/StoveTimer/Name	Hẹn giờ
+Game/StatusEffects/StoveTimer/Description	{[pt:Cooking Station]} giữ ấm trong {[Amount]} lượt.
+Game/Items/Combat/PhoenixIdol/Name	Tượng Phượng Hoàng
+Game/Items/Combat/PhoenixIdol/Description	Khi thu thập, trả lại {[ItemCount]} vật phẩm đã bị xóa trước đó vào máy.
+Game/Characters/Chef/UnlockDescription	Có từ {[Value]} món ăn trở lên trong kho đồ để mở khóa Đầu bếp Sal M'Nelly.
+Game/StatusEffects/IngredientItem/Name	Vật phẩm Nguyên liệu
+Game/StatusEffects/ShreddedItem/Name	Vật phẩm Đã hủy đồ

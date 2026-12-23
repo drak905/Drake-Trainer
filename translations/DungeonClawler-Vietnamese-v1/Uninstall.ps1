@@ -1,0 +1,63 @@
+# Removes the Dungeon Clawler Vietnamese pack. Shared BepInEx core is removed ONLY when no other plugin remains.
+param([string]$GameDir = "", [switch]$Quiet)
+$ErrorActionPreference = "Stop"
+$ExeName = "Dungeon Clawler.exe"
+$OwnManifestName  = "DungeonClawlerVietnamese_install_manifest.txt"
+$CoreManifestName = "DungeonClawler_core_manifest.txt"
+
+function Find-Installed {
+  $manifestDir = Join-Path $env:ProgramData "Epic\EpicGamesLauncher\Data\Manifests"
+  if (Test-Path $manifestDir) {
+    foreach ($f in Get-ChildItem $manifestDir -Filter "*.item" -ErrorAction SilentlyContinue) {
+      try {
+        $j = Get-Content $f.FullName -Raw -ErrorAction Stop | ConvertFrom-Json
+        if ($j.InstallLocation -and (Test-Path (Join-Path $j.InstallLocation $OwnManifestName))) { return $j.InstallLocation }
+      } catch {}
+    }
+  }
+  foreach ($d in (Get-PSDrive -PSProvider FileSystem | Where-Object { $_.Root -match '^[A-Za-z]:\\$' })) {
+    foreach ($rel in @("EpicGames","Epic Games","Program Files\Epic Games","Program Files (x86)\Epic Games","Games")) {
+      $base = Join-Path $d.Root $rel
+      if (-not (Test-Path $base)) { continue }
+      foreach ($c in @($base) + @(Get-ChildItem $base -Directory -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName })) {
+        if (Test-Path (Join-Path $c $OwnManifestName)) { return $c }
+      }
+    }
+  }
+  return ""
+}
+
+if (-not $GameDir) { $GameDir = Find-Installed }
+if (-not $GameDir -and -not $Quiet) { $GameDir = Read-Host "Drag the folder that contains '$ExeName' into this window and press Enter" }
+if (-not $GameDir) { throw "Game folder not found automatically." }
+$GameDir = $GameDir.Trim().Trim('"').TrimEnd('\')
+if (Get-Process -Name "Dungeon Clawler" -ErrorAction SilentlyContinue | Where-Object { $_.Path -and $_.Path -like "$GameDir*" }) { throw "Close the game first." }
+
+$ownManifest  = Join-Path $GameDir $OwnManifestName
+$coreManifest = Join-Path $GameDir $CoreManifestName
+if (-not (Test-Path $ownManifest)) { throw "No Vietnamese install manifest in '$GameDir' - nothing to remove." }
+
+Remove-Item (Join-Path $GameDir "BepInEx\plugins\DungeonClawlerVietnamese") -Recurse -Force -ErrorAction SilentlyContinue
+Remove-Item (Join-Path $GameDir "BepInEx\config\drake.dungeonclawler.vietnamese.cfg") -Force -ErrorAction SilentlyContinue
+Remove-Item $ownManifest -Force
+
+$others = @()
+foreach ($d in @("BepInEx\plugins","BepInEx\patchers")) {
+  $p = Join-Path $GameDir $d
+  if (Test-Path $p) { $others += @(Get-ChildItem $p -Force -ErrorAction SilentlyContinue) }
+}
+if ($others.Count -gt 0) {
+  Write-Host "Other BepInEx plugins found ($($others.Name -join ', ')) - shared BepInEx core kept so they continue working."
+} elseif (-not (Test-Path $coreManifest)) {
+  Write-Host "Shared BepInEx core was not installed by this pack - left untouched."
+} else {
+  $files = @(Get-Content $coreManifest)
+  foreach ($r in $files) {
+    $p = Join-Path $GameDir $r
+    if (Test-Path $p -PathType Leaf) { Remove-Item $p -Force }
+  }
+  if ($files -contains "BepInEx\core\BepInEx.dll") { Remove-Item (Join-Path $GameDir "BepInEx") -Recurse -Force -ErrorAction SilentlyContinue }
+  Remove-Item $coreManifest -Force
+  Write-Host "BepInEx core removed (no other plugin remained)."
+}
+Write-Host "Dungeon Clawler Vietnamese removed from $GameDir"
