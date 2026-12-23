@@ -1,0 +1,10 @@
+[ENGINE_TRIAGE] Beacon Pines (Epic Games Store), Unity 2021.3.6f1 (2021.3.6.8233869), Mono x86 (0x014C), D3D11, New Input System (Unity.InputSystem).
+[VANILLA_HASHES] EXE=212386637EE5820188A537F37D256D5A99476CDF281C5FA4867D5C276BABAA34 DLL=2F925AD5157A570BA71853B6ACB004B478C336D7BEF4A1ED0BAF4691B81244FC
+[STRIPPED_CORLIB_FIX] Patched BepInEx.Preloader (GetPEKind ARM check), MonoMod.Utils (GetPEKind ARM check + SafeGetTarget catch Exception), BepInEx (UnityLogSource..cctor, Chainloader::get_UnityVersion, Chainloader::get_IsHeadless), and Windows unstripped mscorlib (GCHandle::get_Target & set_Target direct native calls).
+[GUI_FIX] UnityEngine.IMGUIModule.dll stripped GUILayout.Button/GUI.Window -> rebuilt trainer UI as native Unity uGUI Canvas + Button + TextMeshProUGUI with Mouse.current drag support.
+[HOOKS_15_OF_15_OK] ElectricFence.OnTriggerEnter, ElectricFence.OnCollisionEnter, Electricutable.Electricute, Character.get_defaultVelocity, Character.get_jumping, Character.Jump, Character.Update, ManyWorlds.HasCard, ManyWorlds.RemoveCard, ManyWorlds.ClearCards, AddCardNode.Start, StoryTrigger.get_shouldHint, Fishing.Update, TextAnimator.Update, Hud.Start.
+[LOCALIZATION_ASSETS] Addressables bundle defaultlocalgroup_assets_all_d735fa7031e9894c4ff2b8f30630817e.bundle -> 481 Lukascript JSON stories -> 7,103 unique lines (6,534 statements, 388 book pages, 158 bubbles, 31 todos, 11 bookChoices) + 33 charms + 77 built-in UI terms.
+[FONT_AUDIT] OpenSans-Regular/Bold/Semibold/Italic, Merriweather-Regular, PaytoneOne-Regular, PlayfairDisplay, main all missing 0/74 Vietnamese diacritics. Dynamic SDFAA fallbacks generated directly from built-in OpenSans-Regular, OpenSans-Bold, Merriweather-Regular.
+[VI_AUDIT] empty=0, tag_errs=0, var_errs=0, slot_errs=0 across all 7,103 unique lines.
+[RUNTIME_SELFTEST] overall_status=PASS_READY_FOR_HUMAN | active_scene=_load_screen | charm_catalog_count=32 | ui_font_resolved=TrainerViDynamicSDF | hooks_applied=15 | manyworlds_ready=true | hascard_delta_ok=true.
+[POST_TEST_INTEGRITY] EXE & Assembly-CSharp.dll SHA-256 unchanged.

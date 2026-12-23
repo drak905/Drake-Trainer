@@ -6602,5 +6602,121 @@
       "summary": "Full-game Vietnamese localization (1,437 / 1,437 I2.Loc terms, 0 placeholder/tag mismatches) injected at runtime via BepInEx 5 + HarmonyX with bundled dynamic SDFAA Noto Sans Regular & Bold fallback fonts. Zero original files modified; displays cleanly as Tiếng Việt in Options → Language and coexists with the trainer.",
       "summary_vi": "Bản Việt hóa 100% toàn bộ trò chơi (1.437 / 1.437 mục I2.Loc, 0 lỗi thẻ/biến) nạp trực tiếp lúc chạy qua BepInEx 5 + HarmonyX kèm bộ phông động SDFAA Noto Sans Regular & Bold. Không sửa tệp gốc; hiển thị gọn là Tiếng Việt trong Cài đặt → Ngôn ngữ và chạy song song với Trainer."
     }
+  },
+  {
+    "id": "beacon-pines",
+    "title": "Beacon Pines",
+    "thumbnail": "assets/thumbnails/beacon-pines.jpg",
+    "version": "v1.0.0",
+    "engine": "Unity 2021.3.6f1 (Mono x86)",
+    "injection": "BepInEx 5.4.23.3 x86 + HarmonyX (winhttp.dll, native uGUI)",
+    "distribution": "Epic Games Store",
+    "store": "Epic",
+    "platform": "Windows",
+    "tags": [
+      "adventure",
+      "story",
+      "bepinex",
+      "unity",
+      "mono",
+      "x86",
+      "vietnamese",
+      "gui"
+    ],
+    "summary": "In-game uGUI trainer overlay (F11/Insert, VI/EN via F12) for Beacon Pines (Epic Games Store, Unity 2021.3.6f1 Mono x86). Zero original game files modified; includes God Mode / Hazard Shield, Unlock All 32 Charms, Unlimited Jump, Infinite Charms, 2x/3x/1.5x Move Speed, Items & Map ESP, Instant Fishing, Camera Zoom Out, Chronicle Unlock, Fast Dialogue, and Quick Utilities. Coexists cleanly with the 100% Vietnamese pack.",
+    "summary_vi": "Menu trainer uGUI ngay trong game (F11/Insert, đổi VI/EN bằng F12) cho Beacon Pines (Epic Games Store, Unity 2021.3.6f1 Mono x86). Không sửa bất kỳ tệp gốc nào của game; tích hợp Bất tử / Chống điện giật, Mở khóa 32 Bùa, Nhảy không giới hạn, Bùa vô hạn, Tăng tốc độ 2x/3x/1.5x, ESP vật phẩm & bản đồ, Câu cá tức thì, Thu phóng góc nhìn, Mở Biên Niên Sử, Tua nhanh thoại và Tiện ích nhanh. Chạy song song mượt mà với gói Việt hóa 100%.",
+    "download_url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/BeaconPines-Trainer-v1.zip",
+    "source_url": "https://github.com/drak905/Drake-Trainer/tree/main/trainers/55.Beacon-Pines",
+    "readme_url": "https://github.com/drak905/Drake-Trainer/blob/main/trainers/55.Beacon-Pines/README.md",
+    "features": [
+      {
+        "key": "F1",
+        "effect": "God Mode / Hazard Shield (ON by default): blocks ElectricFence and Electricutable shocks.",
+        "effect_vi": "Bất tử / Chống điện giật (mặc định BẬT): chặn hàng rào điện và hiệu ứng bị giật."
+      },
+      {
+        "key": "F2",
+        "effect": "Unlock All Charms (+32): calls ManyWorlds.AddCard() for every official Charm so UI and saves sync cleanly.",
+        "effect_vi": "Mở khóa toàn bộ Bùa (+32): gọi hàm gốc ManyWorlds.AddCard() để đồng bộ UI và bản lưu."
+      },
+      {
+        "key": "F3",
+        "effect": "Unlimited Jump (Space): removes jump cooldown and lets Luka hop endlessly during free roam.",
+        "effect_vi": "Nhảy không giới hạn (Space): bỏ hồi chiêu nhảy, nhảy liên tục khi di chuyển tự do."
+      },
+      {
+        "key": "F4",
+        "effect": "Infinite Charms & All Choices: keeps all Charms and returns true for HasCard (preserving AddCard popups).",
+        "effect_vi": "Bùa vô hạn & Mọi lựa chọn: giữ nguyên toàn bộ Bùa và luôn thỏa điều kiện HasCard (giữ hiệu ứng nhặt Bùa mới)."
+      },
+      {
+        "key": "F5",
+        "effect": "Move Speed Multiplier: cycles 2.0x -> 3.0x -> 1.5x -> OFF (1.0x) via Character.get_defaultVelocity().",
+        "effect_vi": "Tăng tốc độ di chuyển: xoay vòng 2.0x -> 3.0x -> 1.5x -> TẮT (1.0x) qua Character.get_defaultVelocity()."
+      },
+      {
+        "key": "F6",
+        "effect": "Show All Items & Map ESP: world-to-screen labels for StoryTriggers, NavigationTriggers, Carriables, ElectricFences, and NPCs.",
+        "effect_vi": "ESP Vật phẩm & Bản đồ: hiện nhãn vị trí mọi điểm sự kiện, cổng chuyển cảnh, vật phẩm cầm nắm, bẫy điện và NPC."
+      },
+      {
+        "key": "F7",
+        "effect": "Instant Fishing: instant bite (timeTillBite=0) and zero line snap tension (reelAmount=0).",
+        "effect_vi": "Câu cá tức thì: cá cắn ngay (timeTillBite=0) và không bao giờ đứt dây (reelAmount=0)."
+      },
+      {
+        "key": "F8",
+        "effect": "Camera Zoom Out: cycles 1.35x -> 1.75x -> 1.00x orthographic view.",
+        "effect_vi": "Thu phóng góc nhìn bản đồ: xoay vòng 1.35x -> 1.75x -> 1.00x."
+      },
+      {
+        "key": "F9",
+        "effect": "Unlock & Open Chronicle: enables HUD Chronicle and Charm Bag icons anywhere.",
+        "effect_vi": "Mở khóa & Mở Biên Niên Sử: bật nút Biên Niên Sử và Túi Bùa ở mọi lúc."
+      },
+      {
+        "key": "F10",
+        "effect": "Fast Dialogue (10x): boosts TextAnimator speed for quick replays.",
+        "effect_vi": "Tua nhanh hội thoại (10x): tăng tốc chạy chữ để chơi lại nhánh nhanh."
+      },
+      {
+        "key": "F11 / Insert",
+        "effect": "Hide / Show the draggable uGUI trainer menu.",
+        "effect_vi": "Ẩn / Hiện bảng menu trainer (kéo thanh tiêu đề để di chuyển)."
+      },
+      {
+        "key": "F12",
+        "effect": "Switch menu language between Tiếng Việt and English.",
+        "effect_vi": "Đổi ngôn ngữ menu giữa Tiếng Việt và English."
+      }
+    ],
+    "install": [
+      "Close Beacon Pines and unzip BeaconPines-Trainer-v1.zip anywhere.",
+      "Double-click Install.bat (auto-detects Epic Games install or drag the game folder onto it).",
+      "Start Beacon Pines via Epic Games Launcher. Press F11 / Insert to toggle the menu."
+    ],
+    "install_vi": [
+      "Đóng Beacon Pines và giải nén BeaconPines-Trainer-v1.zip vào bất kỳ đâu.",
+      "Nhấp đúp Install.bat (tự tìm thư mục Epic Games hoặc kéo thả thư mục game vào).",
+      "Mở game qua Epic Games Launcher. Nhấn F11 / Insert để ẩn/hiện menu."
+    ],
+    "uninstall": "Close the game and double-click Uninstall.bat. Removes trainer files and removes the shared BepInEx x86 core only when no other plugin remains.",
+    "uninstall_vi": "Đóng game và nhấp đúp Uninstall.bat. Xóa trainer và chỉ gỡ lõi BepInEx x86 dùng chung khi không còn plugin nào khác.",
+    "warnings": [
+      "Offline single-player only. Built for the Epic Games Store Unity 2021.3.6f1 Mono x86 build (verified by SHA-256).",
+      "Beacon Pines has no RPG HP bar or currency wallet — Charms are its core resource (F2 / F4) and ElectricFence is its hazard (F1)."
+    ],
+    "warnings_vi": [
+      "Chỉ dùng chơi đơn offline cho bản Epic Games Store Unity 2021.3.6f1 Mono x86 (đã kiểm tra SHA-256).",
+      "Beacon Pines không có thanh máu RPG hay tiền tệ — Bùa (Charms) là tài nguyên chính (F2 / F4) và hàng rào điện là mối nguy hiểm vật lý (F1)."
+    ],
+    "verification": "Verified live in Beacon Pines.exe (TRAINER_SELFTEST=1): PASS_READY_FOR_HUMAN, 15/15 Harmony hooks OK, 32 Charms cataloged, ManyWorlds.HasCard delta verified live, TrainerViDynamicSDF font resolved, 0 missing original file hashes changed.",
+    "verification_vi": "Đã kiểm định trực tiếp trong Beacon Pines.exe (TRAINER_SELFTEST=1): PASS_READY_FOR_HUMAN, đạt 15/15 hook Harmony, nhận đủ 32 Bùa, xác minh delta ManyWorlds.HasCard live, font TrainerViDynamicSDF hoạt động và nguyên vẹn SHA-256 tệp gốc.",
+    "pack": {
+      "version": "v1.0.0",
+      "url": "https://github.com/drak905/Drake-Trainer/raw/main/packages/BeaconPines-Vietnamese-v1.zip",
+      "summary": "Full-game Vietnamese localization (7,103 / 7,103 unique story lines + 33 Charms + 77 UI terms — 100%, 0 tag/variable/slot errors) injected at runtime via BepInEx 5 x86 + HarmonyX with dynamic SDFAA fallbacks built from the game's native OpenSans & Merriweather fonts (0/74 missing Vietnamese diacritics). Zero original files modified; coexists with the trainer.",
+      "summary_vi": "Bản Việt hóa 100% toàn bộ trò chơi (7.103 / 7.103 câu thoại/trang sách + 33 Bùa + 77 mục UI, 0 lỗi thẻ/biến/slot) nạp trực tiếp lúc chạy qua BepInEx 5 x86 + HarmonyX kèm SDFAA fallback động từ chính phông OpenSans & Merriweather của game (đủ 74/74 dấu tiếng Việt). Không sửa tệp gốc; chạy song song với Trainer."
+    }
   }
 ]
